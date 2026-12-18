@@ -1,0 +1,160 @@
+{
+  "award": "Filmfare Awards",
+  "year": 2024,
+  "ceremonyNumber": 69,
+  "source": "https://www.filmfare.com/awards/filmfare-awards-2024/winners",
+  "scope": "Every distinct award heading displayed on the original Filmfare 2024 winners page, including lifetime and R. D. Burman special awards. Ties under same heading count once.",
+  "categoryCrosswalk": [
+    {
+      "sourceHeading": "Best Film",
+      "siteCategoryId": "film"
+    },
+    {
+      "sourceHeading": "Best Director",
+      "siteCategoryId": "director"
+    },
+    {
+      "sourceHeading": "Best Actor In A Leading Role (Male)",
+      "siteCategoryId": "actor"
+    },
+    {
+      "sourceHeading": "Best Actor In A Leading Role (Female)",
+      "siteCategoryId": "actress"
+    },
+    {
+      "sourceHeading": "Best Actor (Critics')",
+      "siteCategoryId": "critics-actor"
+    },
+    {
+      "sourceHeading": "Best Actress (Critics')",
+      "siteCategoryId": "critics-actress"
+    },
+    {
+      "sourceHeading": "Best Film (Critics')",
+      "siteCategoryId": "critics-film"
+    },
+    {
+      "sourceHeading": "Best Actor In A Supporting Role (Male)",
+      "siteCategoryId": "supporting-actor"
+    },
+    {
+      "sourceHeading": "Best Actor In A Supporting Role (Female)",
+      "siteCategoryId": "supporting-actress"
+    },
+    {
+      "sourceHeading": "Best Debut Director",
+      "siteCategoryId": "debut-director"
+    },
+    {
+      "sourceHeading": "Best Debut Female",
+      "siteCategoryId": "female-debut"
+    },
+    {
+      "sourceHeading": "Best Debut Male",
+      "siteCategoryId": "male-debut"
+    },
+    {
+      "sourceHeading": "Best Playback Singer (Male)",
+      "siteCategoryId": "male-playback"
+    },
+    {
+      "sourceHeading": "Best Playback Singer (Female)",
+      "siteCategoryId": "female-playback"
+    },
+    {
+      "sourceHeading": "Best Music Album",
+      "siteCategoryId": "music-director"
+    },
+    {
+      "sourceHeading": "Best Lyrics",
+      "siteCategoryId": "lyricist"
+    },
+    {
+      "sourceHeading": "Best Dialogue",
+      "siteCategoryId": "dialogue"
+    },
+    {
+      "sourceHeading": "Best Screenplay",
+      "siteCategoryId": "screenplay"
+    },
+    {
+      "sourceHeading": "Best Story",
+      "siteCategoryId": "story"
+    },
+    {
+      "sourceHeading": "Best VFX",
+      "siteCategoryId": "vfx"
+    },
+    {
+      "sourceHeading": "Best Sound Design",
+      "siteCategoryId": "sound-design"
+    },
+    {
+      "sourceHeading": "Best Production Design",
+      "siteCategoryId": "production-design"
+    },
+    {
+      "sourceHeading": "Best Editing",
+      "siteCategoryId": "editing"
+    },
+    {
+      "sourceHeading": "Best Costume",
+      "siteCategoryId": "costume-design"
+    },
+    {
+      "sourceHeading": "Best Cinematography",
+      "siteCategoryId": "cinematography"
+    },
+    {
+      "sourceHeading": "Best Choreography",
+      "siteCategoryId": "choreography"
+    },
+    {
+      "sourceHeading": "Best Background Score",
+      "siteCategoryId": "background-score"
+    },
+    {
+      "sourceHeading": "Best Action",
+      "siteCategoryId": "action"
+    },
+    {
+      "sourceHeading": "Lifetime Achievement Award",
+      "siteCategoryId": "lifetime"
+    },
+    {
+      "sourceHeading": "R D Burman Award For Upcoming Music Talent",
+      "siteCategoryId": "rd-burman"
+    }
+  ],
+  "specificOriginalCredits": [
+    {
+      "id": "film",
+      "recipient": "12th Fail"
+    },
+    {
+      "id": "actor",
+      "recipient": "Ranbir Kapoor"
+    },
+    {
+      "id": "story",
+      "recipient": "Amit Rai"
+    },
+    {
+      "id": "story",
+      "recipient": "Devashish Makhija"
+    },
+    {
+      "id": "rd-burman",
+      "recipient": "Shreyas Puranik"
+    },
+    {
+      "id": "lifetime",
+      "recipient": "David Dhawan"
+    }
+  ],
+  "historicalCompletionCertified": false,
+  "limitations": [
+    "Organiser individual results page contains duplicated descriptive paragraphs and several joint recipients; category headings are deduplicated.",
+    "2024 category coverage is not evidence for all 1954–2025 years."
+  ]
+}

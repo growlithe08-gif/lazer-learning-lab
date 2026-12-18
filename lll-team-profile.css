@@ -1,0 +1,37 @@
+/* Team profile layer (lll-team-profile.js). The full-screen frame, Back button and × come from lll-profile-modal.css. */
+.lll-team-detail .ltp-card{max-width:980px;margin:0 auto;padding:clamp(20px,3vw,36px);background:#141A2E;border:1px solid rgba(212,175,55,.28);border-radius:14px;color:#e8ecf5;box-sizing:border-box}
+.ltp-eyebrow{margin:0 0 8px;font:600 .72rem/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#D4AF37}
+.ltp-title{margin:0 0 6px;font:700 clamp(1.8rem,4.2vw,2.8rem)/1.1 Georgia,'Times New Roman',serif;color:#fff;outline:none}
+.ltp-sub{margin:0 0 20px;color:#b9c3d9;font-size:1rem}
+.ltp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin:0 0 8px}
+.ltp-fact{margin:0;padding:12px 14px;background:#0B1021;border:1px solid rgba(255,255,255,.08);border-radius:10px;min-width:0}
+.ltp-fact dt{margin:0 0 4px;font:600 .7rem/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#8f9bb8}
+.ltp-fact dd{margin:0;font-size:1.05rem;font-weight:600;color:#fff;overflow-wrap:anywhere}
+.ltp-fact dd small{display:block;margin-top:3px;font-size:.78rem;font-weight:400;color:#9fabc6;line-height:1.4}
+.ltp-fact.ltp-missing dd{color:#9fabc6;font-weight:400;font-style:italic}
+.ltp-h{margin:28px 0 10px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font:700 1.2rem/1.2 Georgia,'Times New Roman',serif;color:#D4AF37}
+.ltp-gh{margin:18px 0 8px;font-size:.98rem;color:#fff}
+.ltp-gh span{color:#9fabc6;font-weight:400}
+.ltp-note{margin:0 0 8px;color:#c6cfe2;line-height:1.55}
+.ltp-fine{margin:8px 0 0;font-size:.82rem;line-height:1.5;color:#9fabc6}
+.ltp-fine a{color:#9be0d3}
+.ltp-src{margin-top:26px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.ltp-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.ltp-chips li{padding:5px 12px;border:1px solid rgba(212,175,55,.45);border-radius:999px;background:rgba(212,175,55,.08);color:#f4e7b4;font-size:.9rem}
+.ltp-roster{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 12px;margin:0;padding:0}
+.ltp-roster li{display:flex;align-items:baseline;gap:10px;padding:7px 10px;background:#0B1021;border:1px solid rgba(255,255,255,.06);border-radius:8px;min-width:0}
+.ltp-no{flex:0 0 2.2em;text-align:right;font:600 .8rem ui-monospace,SFMono-Regular,Menlo,monospace;color:#D4AF37}
+.ltp-nm{flex:1 1 auto;min-width:0;color:#fff;overflow-wrap:anywhere}
+.ltp-pos{flex:0 0 auto;font-size:.76rem;color:#9fabc6}
+.ltp-link{cursor:pointer}
+@media (max-width:560px){.ltp-roster{grid-template-columns:1fr}}
+.ltp-static{cursor:default;opacity:.85}
+.ltp-namebtn{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer;text-decoration:underline dotted rgba(212,175,55,.6);text-underline-offset:3px}
+.ltp-namebtn:hover,.ltp-namebtn:focus-visible{color:#D4AF37;outline:none}
+/* T18: notable former players */
+.ltp-former-t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:4px 0 8px}
+.ltp-former-t th{text-align:left;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:#A5B0C8;font-weight:600;padding:8px 10px;border-bottom:1px solid #2A3558}
+.ltp-former-t td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.06);color:#F3EEE2}
+.ltp-former-t td a{color:#F3EEE2;text-decoration:underline;text-decoration-color:rgba(216,180,106,.5);text-underline-offset:3px}
+.ltp-former-t td a:hover{color:#D8B46A}
+@media (max-width:520px){.ltp-former-t th,.ltp-former-t td{padding:8px 6px}}

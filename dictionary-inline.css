@@ -1,0 +1,13 @@
+.lll-term{border-bottom:1.5px dotted #D4AF37;cursor:help;color:inherit;background:rgba(212,175,55,.08);border-radius:2px;padding:0 1px}
+.lll-term:hover,.lll-term:focus-visible{background:rgba(212,175,55,.22);outline:none}
+.lll-term:focus-visible{outline:2px solid #D4AF37;outline-offset:2px}
+.lll-term-pop{position:fixed;z-index:2147483000;width:min(340px,calc(100vw - 24px));box-sizing:border-box;background:#141A2E;color:#eaf0ff;border:1px solid #D4AF37;border-radius:10px;padding:14px 16px 12px;box-shadow:0 10px 30px rgba(0,0,0,.55);font:400 .92rem/1.5 system-ui,sans-serif;text-align:left;text-indent:0}
+.lll-term-pop h3{margin:0 28px 2px 0;font:700 1.05rem Georgia,serif;color:#D4AF37}
+.lll-term-pop .tp-wing{display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#9fb0d6;margin-bottom:6px}
+.lll-term-pop p{margin:0 0 8px}
+.lll-term-pop .tp-feat{font-size:.82rem;color:#c9d4f0;margin:0 0 8px}
+.lll-term-pop .tp-feat a,.lll-term-pop .tp-ox{color:#D4AF37;text-decoration:underline;text-underline-offset:2px}
+.lll-term-pop .tp-feat a{margin-right:.6rem;white-space:nowrap}
+.lll-term-pop .tp-ox{display:inline-block;font-size:.82rem}
+.lll-term-pop .tp-x{position:absolute;top:6px;right:8px;background:none;border:0;color:#c9d4f0;font-size:1.3rem;line-height:1;cursor:pointer;padding:4px 8px}
+.lll-term-pop .tp-x:focus-visible{outline:2px solid #D4AF37}

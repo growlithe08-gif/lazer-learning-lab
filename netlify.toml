@@ -1,0 +1,49 @@
+# Pure static publish: drag and drop this folder onto Netlify Drop, or connect it to a repo with no build command.
+# No build step runs, so nothing here depends on build scripts.
+[build]
+  publish = "."
+
+# Production security headers (T8ce, tightened T12). Scripts, styles and fonts come only from this site (three.js, jsvectormap and the fonts are self-hosted in vendor/ and fonts/). Outside connections: the World Bank and Wikipedia APIs, and circuit outlines from jsDelivr (data only).
+# If you connect Beam to an LLM endpoint in beam-config.js, add its origin to connect-src below and in _headers.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' https://api.worldbank.org https://en.wikipedia.org https://commons.wikimedia.org https://cdn.jsdelivr.net; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "accelerometer=(), camera=(), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=(), fullscreen=(self)"
+    Cross-Origin-Opener-Policy = "same-origin"
+
+# Keep development folders out of the public site.
+[[redirects]]
+  from = "/qa/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/beam-server/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+# Claude Code skills and the Figma MCP config are developer tooling, not public pages.
+[[redirects]]
+  from = "/.claude/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.mcp.json"
+  to = "/404.html"
+  status = 404
+  force = true

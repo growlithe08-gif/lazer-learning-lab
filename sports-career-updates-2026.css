@@ -1,0 +1,8 @@
+/* Supplements existing museum / sports CSS; never replaces the theme. */
+.sports-career-reference{max-width:1200px;margin:2rem auto;padding:1rem 1.3rem;border:1px solid rgba(175,212,234,.35);border-radius:14px;background:rgba(10,29,46,.84);color:#e9f4f6}
+.sports-career-reference>summary{cursor:pointer;font-weight:750;font-size:1.02rem;color:#f6dca7}
+.sports-career-reference>p{line-height:1.6;color:#d8e7eb}
+.sports-career-reference section{margin:.65rem 0;padding:.65rem 0;border-top:1px solid rgba(175,212,234,.15)}
+.sports-career-reference section h3{font-size:.96rem;margin:.1rem 0;color:#f5d99c}
+.sports-career-reference section p{font-size:.89rem;line-height:1.55;margin:.25rem 0;color:#dfedf2}
+@media (max-width:640px){.sports-career-reference{margin:1.4rem .55rem;padding:1rem}}

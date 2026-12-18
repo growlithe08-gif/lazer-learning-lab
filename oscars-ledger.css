@@ -1,0 +1,14 @@
+.oc-hero{padding:1.2rem 1rem;margin:0 16px 1rem;border-radius:14px;background:linear-gradient(135deg,#2a2005,#0b1021 70%);border:1px solid rgba(234,200,140,.6)}
+.oc-kick{font:600 .72rem/1 monospace;letter-spacing:.14em;color:#eac88c}.oc-hero h1{margin:.4rem 0;font-size:clamp(1.6rem,5vw,2.6rem)}.oc-hero p{max-width:70ch}
+#oc-root{padding:0 16px;max-width:1200px;margin:0 auto;box-sizing:border-box}#oc-root h2{margin:1.4rem 0 .4rem;font-size:1.05rem}
+.oc-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-end}.oc-bar label{display:flex;flex-direction:column;gap:.2rem;font-size:.8rem}.oc-bar .oc-chk{flex-direction:row;align-items:center;gap:.4rem;min-height:40px}
+.oc-bar input[type=search],.oc-bar select{min-height:40px;padding:.3rem .5rem;border-radius:8px;border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.3);color:inherit;font:inherit;max-width:100%}
+.oc-bar input[type=search]{min-width:min(280px,100%)}
+.oc-btn{min-height:40px;padding:.3rem .9rem;border-radius:999px;border:1px solid rgba(234,200,140,.7);background:rgba(234,200,140,.12);color:inherit;font:inherit;cursor:pointer}
+.oc-more{text-align:center;margin:.8rem 0}
+.oc-tbl{width:100%;border-collapse:collapse;font-size:.88rem}.oc-tbl th{text-align:left;padding:.4rem;border-bottom:1px solid rgba(255,255,255,.3)}.oc-tbl td{padding:.4rem;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}
+.oc-win td{background:rgba(234,200,140,.08)}.oc-win b{color:#eac88c}.oc-tbl small{opacity:.75}
+a.oc-l{color:#9fd8ff;text-decoration:underline;text-underline-offset:2px}a.oc-l:hover,a.oc-l:focus-visible{color:#fff;outline:2px solid #eac88c}
+.oc-lb{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.oc-lb h3{font-size:.9rem;margin:.2rem 0}.oc-lb ol{margin:0;padding-left:1.3rem;font-size:.86rem}.oc-lb li{margin:.15rem 0}.oc-lb li span{opacity:.7;font-size:.78rem}
+.oc-fine{opacity:.75;font-size:.8rem;margin:1.2rem 0 2rem}
+@media(max-width:640px){.oc-tbl thead{display:none}.oc-tbl,.oc-tbl tbody,.oc-tbl tr,.oc-tbl td{display:block;width:100%;box-sizing:border-box}.oc-tbl tr{padding:.4rem 0;border-bottom:1px solid rgba(255,255,255,.2)}.oc-tbl td{border:0;padding:.15rem .3rem;overflow-wrap:anywhere}.oc-tbl td:before{content:attr(data-l) ": ";opacity:.6;font-size:.75rem}}

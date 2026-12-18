@@ -1,0 +1,15 @@
+/* Grand Atrium brand polish: small, additive touches shared by every page. */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1)}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.22s ease-out both lll-fade-out}
+::view-transition-new(root){animation:.34s var(--ease-out) both lll-fade-in}
+@keyframes lll-fade-out{to{opacity:0}}@keyframes lll-fade-in{from{opacity:0}}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+::selection{background:#7fe0d6;color:#06202a}
+:where(header nav a,.site-head nav a,.head nav a,.drive-head nav a,.dict-head nav a,.wing-head nav a){position:relative;text-decoration:none}
+:where(header nav a,.site-head nav a,.head nav a,.drive-head nav a,.dict-head nav a,.wing-head nav a)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:linear-gradient(90deg,#7fe0d6,#ffd27a);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+:where(header nav a,.site-head nav a,.head nav a,.drive-head nav a,.dict-head nav a,.wing-head nav a):hover::after,:where(header nav a,.site-head nav a,.head nav a):focus-visible::after{transform:scaleX(1)}
+:where(a,button,input,select,summary):focus-visible{outline:3px solid #f4d57e;outline-offset:3px}
+::-webkit-scrollbar{width:12px;height:12px}::-webkit-scrollbar-track{background:#060d18}::-webkit-scrollbar-thumb{background:#2c4a63;border-radius:8px;border:2px solid #060d18}::-webkit-scrollbar-thumb:hover{background:#3f6a8a}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}::view-transition-old(root),::view-transition-new(root){animation:none}:where(header nav a,.site-head nav a,.head nav a)::after{transition:none}}
+@media(prefers-reduced-motion:no-preference){:where(button,.btn,[role=button],[role=tab],.az-tab):not(:disabled){transition:transform .16s var(--ease-out)}:where(button,.btn,[role=button],[role=tab],.az-tab):not(:disabled):active{transform:scale(.97)}}

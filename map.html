@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html data-lab-wing="01" data-lab-page="map.html" lang="en">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>World Map — Lazer Learning Lab</title>
+<meta name="description" content="Hover a country to preview it, click to pin its card and open its field notes, or browse continent by continent below. New here? Read the map FAQ ↓">
+<meta property="og:title" content="World Map — Lazer Learning Lab">
+<meta property="og:description" content="Hover a country to preview it, click to pin its card and open its field notes, or browse continent by continent below. New here? Read the map FAQ ↓">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/map.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="vendor/jsvectormap-1.7.0/jsvectormap.min.css" rel="stylesheet"/>
+<link href="session10-accessibility.css" rel="stylesheet"/>
+<link href="lab-wing-wayfinding.css" rel="stylesheet"/><script defer="" src="lab-wing-routes.js"></script><script defer="" src="lab-wing-wayfinding.js"></script><link href="beam-high19.css" rel="stylesheet"/><link href="museum-rebrand-27.css" rel="stylesheet"/><script defer="" src="museum-rebrand-27.js"></script><link href="museum-high28.css" rel="stylesheet"/><script defer="" src="museum-high28.js"></script><link href="museum-high35-consistency.css" rel="stylesheet"/><link href="museum-high36-interactions.css" rel="stylesheet"/><script defer="" src="museum-high36-interactions.js"></script>
+<link href="museum-high37-global-fit.css" rel="stylesheet"/><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
+<link rel="stylesheet" href="museum-readability-immersion.css">
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+<link rel="stylesheet" href="map-grid-t25.css"/></head>
+<body>
+<a class="site-skip-link" href="#main-content">Skip to main content</a>
+<header class="site-head">
+<div class="head-inner">
+<a class="brand" href="index.html"><svg class="brand-logo" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="logoGrad" x1="4" x2="36" y1="4" y2="36">
+<stop offset="0%" stop-color="#45e8d6"></stop>
+<stop offset="100%" stop-color="#ff4fa0"></stop>
+</lineargradient>
+</defs>
+<circle cx="20" cy="20" fill="#0e1420" r="18.5" stroke="url(#logoGrad)" stroke-width="2"></circle>
+<path d="M14 12 L14 28 L26 28" fill="none" stroke="url(#logoGrad)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"></path>
+<line opacity="0.9" stroke="url(#logoGrad)" stroke-linecap="round" stroke-width="2.2" x1="12.5" x2="28" y1="21" y2="9"></line>
+</svg> LAZER LEARNING LAB</a>
+<nav class="tabs">
+<a href="index.html">Home</a>
+<a href="about.html">About</a><a href="manual.html">Manual</a>
+<a href="countries.html">Countries</a>
+<a class="active" href="map.html">World Map</a>
+<a href="alliances.html">Alliances</a>
+<a href="quotes.html">Quotes</a>
+<a href="animals.html">Animals</a>
+<a href="fossils.html">Fossils</a>
+<a href="periodic-table.html">Elements</a>
+<a href="anatomy.html">Anatomy</a>
+<a href="wing-experiences.html?wing=6">Sports</a>
+<a href="awards.html">Awards</a>
+<a href="makers.html">Makers</a>
+<a href="moments.html">Moments</a>
+<a href="passport.html">Passport</a>
+<a href="fact-or-fiction.html">Fact or Fiction</a>
+<a href="exam.html">Exam</a>
+<a href="updates.html">What's New</a>
+</nav>
+<button aria-label="Toggle menu" class="nav-toggle">☰</button>
+</div>
+</header>
+<main class="legacy-page-main" id="main-content"><a class="lll-wing-label" href="wing-experiences.html?wing=1" aria-label="Wing 01 · Cosmos"><b>01</b><span>WING · Cosmos</span></a>
+<section class="hero" style="padding-bottom:50px;">
+<canvas class="hero-canvas" aria-hidden="true"></canvas>
+<div class="scanline"></div>
+<div class="wrap">
+<span class="eyebrow">Field Notebook · World Map</span>
+<h1>Explore by <span class="scan">map</span>.</h1>
+<p class="lede">Hover a country to preview it, click to pin its card and open its field notes, or browse continent by continent below. <a class="map-faq-link" href="#map-faq">New here? Read the map FAQ ↓</a></p>
+<p class="lll-scope-note map-compare-link"><strong>Compare countries:</strong> pick two or three from the map and read their verified metrics side by side in the <a href="atlas-comparison-lab.html">Atlas Comparison Lab ↗</a>.</p>
+</div>
+</section>
+<div class="hazard"></div>
+<section class="section">
+<div class="wrap">
+<div class="search-row" style="margin-bottom: 18px;">
+<input aria-label="Find a country on the world map" autocomplete="off" class="search-input" id="map-locate-input" list="map-country-datalist" placeholder="Type a country to locate it on the map…" type="text"/>
+<datalist id="map-country-datalist"></datalist>
+<button class="btn" id="map-locate-btn">📍 Locate</button>
+</div>
+<p id="map-locate-feedback" style="margin: -8px 0 18px; font-size: 0.82rem; color: var(--text-dim);"></p>
+<div aria-label="Map view" class="pt-mode" id="view-switch" role="group" style="margin: 0 0 14px;">
+<button aria-pressed="true" class="pt-mode-btn active" data-view="flat" type="button">🗺️ Flat map</button>
+<button aria-pressed="false" class="pt-mode-btn" data-view="astral" type="button">🛰️ Astral view</button>
+</div>
+<label class="map-toggle"><input id="toggle-fossils" type="checkbox"/> 🦴 Show fossil discovery sites <span class="map-toggle-note">(pink pins)</span></label>
+<label class="map-toggle"><input id="toggle-elements" type="checkbox"/> ⚛️ Show element discovery sites <span class="map-toggle-note note-violet">(violet pins)</span></label>
+<label class="map-toggle"><input id="toggle-f1" type="checkbox"/> 🏁 Show Formula 1 circuits <span class="map-toggle-note note-orange">(orange pins)</span></label>
+<label class="map-toggle"><input id="toggle-wonders" type="checkbox"/> 🏛️ Show the Seven Wonders <span class="map-toggle-note note-ruby">(ruby pins = standing, faded ruby pins = lost ancient wonders)</span></label>
+<div class="map-layout">
+<div id="world-map"></div>
+<div class="astral-wrap" hidden="" id="astral-wrap"></div>
+<div class="map-info-panel" id="map-info-panel">
+<p class="map-info-placeholder">Hover a country on the map to preview it here.</p>
+</div>
+</div>
+<div class="map-legend">
+<p class="map-legend-summary">Color shows how complete a country's field notes are. Pins mark places too small to color as their own shape, or places outside our 195-country roster. Click anything to pin its card and highlight it; click the “Pinned” bar at the top of the card to release the highlight.</p>
+<ul class="map-legend-list">
+<li><span class="legend-swatch" style="background:linear-gradient(90deg,#3a4666,#45e8d6)"></span><span><strong>Blue → Cyan shapes</strong> — one of our 195 countries, shaded by how complete its field notes are (blue = no doc yet, cyan = ready)</span></li>
+<li><span class="legend-swatch" style="background:#5b5560"></span><span><strong>Flat gray shapes</strong> — outside our 195-country system entirely; the map draws many territories that simply aren't part of our roster</span></li>
+<li><span class="legend-dot" style="background:#ffc94a"></span><span><strong>Amber pin</strong> — one of 32 small nations too tiny to show as its own colored shape at this zoom</span></li>
+<li><span class="legend-dot" style="background:#8a93a8"></span><span><strong>Gray pin</strong> — one of 38 well-known territories or disputed regions outside our roster (a good-faith list, not guaranteed complete). Its card shows which of three other bodies (the IOC, FIFA, and ISO 3166-1) list it — see our <a href="policy.html#suggestions">Editorial Policy</a> for how that is used</span></li>
+<li><span class="legend-dot" style="background:#ff4fa0"></span><span><strong>Pink pin</strong> — a dinosaur or extinct creature's discovery site (only visible when the fossil layer below is switched on)</span></li>
+<li><span class="legend-dot" style="background:#b388ff"></span><span><strong>Violet pin</strong> — a city where chemical elements were first found (only visible when the element layer below is switched on). One pin per city, since many elements share one, so click it, or any country, to see which</span></li>
+<li><span class="legend-dot" style="background:#ff3b5c"></span><span><strong>Ruby pin</strong> — one of the Seven Wonders that still stands: the New Seven Wonders of 2007, plus the Great Pyramid. <strong>Faded pins</strong> are the six lost Ancient Wonders, shown where they once stood (only visible when the Wonders layer is switched on)</span></li>
+<li><span class="legend-dot" style="background:#ff9f43"></span><span><strong>Orange pin</strong> — a Formula 1 circuit (only visible when the circuit layer is switched on). Click one to see how many Grands Prix it has hosted and who has won there</span></li>
+<li><span class="legend-dot" style="background:#ffffff; box-shadow: 0 0 0 1px rgba(0,0,0,0.4);"></span><span><strong>White highlight</strong> — whatever you just searched for or clicked, whether it's a country, an amber pin, or a gray pin</span></li>
+</ul>
+<p class="map-legend-note">A note on zoom: amber and gray pins mark a location but aren't a fillable shape on this map, so there's no reliable way to zoom the view to them — only to highlight them. Real countries (blue-to-cyan shapes) can be zoomed to directly.</p>
+</div>
+<div class="section-head">
+<div>
+<span class="tag">Browse</span>
+<h2>By continent</h2>
+</div>
+<p>Click a continent to filter the list below.</p>
+</div>
+<div class="continent-boxes" id="continent-boxes">
+<!-- filled by script.js from data.js -->
+</div>
+<div class="search-row">
+<input aria-label="Search the map by name or region" class="search-input" id="map-search" placeholder="Search by name or region…" type="text"/>
+</div>
+<div class="grid" id="map-country-list">
+<!-- filled by script.js from data.js -->
+</div>
+</div>
+</section>
+<section class="section" id="map-faq" style="padding-top:0;">
+<div class="wrap">
+<div class="section-head">
+<div>
+<span class="tag">Map Help</span>
+<h2>Using the map</h2>
+</div>
+<p>Tap a question to expand it.</p>
+</div>
+<div class="faq-list" id="map-faq-list">
+<!-- filled by script.js from data.js -->
+</div>
+</div>
+</section>
+</main>
+
+<script src="data.js"></script>
+<script src="sports-data.js"></script>
+<script src="vendor/jsvectormap-1.7.0/jsvectormap.min.js"></script>
+<script src="vendor/jsvectormap-1.7.0/maps/world.js"></script>
+<script src="airports-data.js"></script>
+<script src="flight.js"></script>
+<script src="script.js"></script>
+<script src="astral.js"></script>
+<script defer="" src="release-polish.js"></script>
+<script src="museum-room-index.js"></script><script src="wing-navigation.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+<script defer="" src="lab-assistant.js"></script>
+<script defer="" src="museum-high35-photo-frames.js"></script>
+<script defer src="museum-release.js"></script>
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-verified-polish.js"></script><script defer src="lll-tabs-core.js"></script><script defer src="lll-room-tabs.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body>
+</html>

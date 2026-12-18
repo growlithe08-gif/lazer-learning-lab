@@ -1,0 +1,298 @@
+// AWARDS DATA for awards.html. Recent results (2026 ceremonies, the EGOT table) checked against published results in October 2026.
+
+// The awards guide: what each award is, where it's from, and how winners are chosen. country = our country code.
+const AWARD_GROUPS = ['Film', 'Film festivals', 'Film around the world', 'Television', 'Music', 'Theatre', 'Career honours', 'Popular vote', 'Architecture', 'Discovery & innovation', 'Literature & books', 'Games & interactive arts'];
+const AWARDS = [
+  { id: 'european-film', group: 'Film around the world', icon: '🏅', name: 'European Film Awards', country: 'de', since: 1988, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 1988 in West Berlin; presented by the European Film Academy, which is headquartered in Berlin." },
+  { id: 'asian-film', group: 'Film around the world', icon: '🏅', name: 'Asian Film Awards', country: 'hk', since: 2007, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 2007 in Hong Kong, organised by the Hong Kong International Film Festival Society." },
+  { id: 'independent-spirit', group: 'Film around the world', icon: '🏅', name: 'Film Independent Spirit Awards', country: 'us', since: 1986, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "Established in 1984; the first ceremony was held in 1986." },
+  { id: 'gotham', group: 'Film around the world', icon: '🏅', name: 'Gotham Awards', country: 'us', since: 1991, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 1991 by the Gotham Film & Media Institute, then called the Independent Filmmaker Project." },
+  { id: 'annie', group: 'Film around the world', icon: '🏅', name: 'Annie Awards', country: 'us', since: 1972, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in November 1972; conceived by June Foray and organised by ASIFA-Hollywood." },
+  { id: 'seoul-drama', group: 'Television', icon: '🏅', name: 'Seoul International Drama Awards', country: 'kr', since: 2006, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 2006 in South Korea." },
+  { id: 'rose-dor', group: 'Television', icon: '🏅', name: 'Rose d\'Or Awards', country: 'ch', since: 1961, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "Founded in 1961 in Montreux, Switzerland, by Swiss Television; now organised by the European Broadcasting Union with C21Media." },
+  { id: 'mama', group: 'Music', icon: '🏅', name: 'MAMA Awards (Mnet Asian Music Awards)', country: 'kr', since: 1999, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 1999 in Seoul as the Mnet Music Video Festival; now called MAMA." },
+  { id: 'melon', group: 'Music', icon: '🏅', name: 'Melon Music Awards (MMAs)', country: 'kr', since: 2005, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 2005 in South Korea, initially as an online fan-voted award." },
+  { id: 'golden-melody', group: 'Music', icon: '🏅', name: 'Golden Melody Awards', country: 'tw', since: 1990, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held on 6 January 1990 in Taiwan." },
+  { id: 'bet', group: 'Music', icon: '🏅', name: 'BET Awards', country: 'us', since: 2001, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 2001 in the United States." },
+  { id: 'soul-train', group: 'Music', icon: '🏅', name: 'Soul Train Music Awards', country: 'us', since: 1987, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held on 23 March 1987 in the United States." },
+  { id: 'drama-desk', group: 'Theatre', icon: '🏅', name: 'Drama Desk Awards', country: 'us', since: 1955, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First presented in 1955 in the United States." },
+  { id: 'obie', group: 'Theatre', icon: '🏅', name: 'Obie Awards', country: 'us', since: 1956, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First presented in 1956 in the United States." },
+  { id: 'game-awards', group: 'Games & interactive arts', icon: '🏅', name: 'The Game Awards', country: 'us', since: 2014, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 2014 in the United States." },
+  { id: 'dice', group: 'Games & interactive arts', icon: '🏅', name: 'D.I.C.E. Awards', country: 'us', since: 1998, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 1998 as the Interactive Achievement Awards, in the United States." },
+  { id: 'golden-joystick', group: 'Games & interactive arts', icon: '🏅', name: 'Golden Joystick Awards', country: 'gb', since: 1983, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First held in 1983 in the United Kingdom." },
+  { id: 'pritzker', group: 'Architecture', icon: '🏛️', name: 'Pritzker Architecture Prize', country: 'us', since: 1979, who: 'Annual award for architectural achievement', trophy: 'Award programme', fact: 'Explore historical and retired category records in the archive.' },
+  { id: 'nobel', group: 'Discovery & innovation', icon: '🏅', name: 'Nobel Prizes', country: 'se', since: 1901, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First awarded in 1901. Laureates receive their prizes in Stockholm, except the Peace Prize, which is presented in Oslo." },
+  { id: 'turing', group: 'Discovery & innovation', icon: '💻', name: 'ACM A.M. Turing Award', country: 'us', since: 1966, who: 'Annual award for computing contributions', trophy: 'Award programme', fact: 'Explore historical and retired category records in the archive.' },
+  { id: 'booker', group: 'Literature & books', icon: '📖', name: 'Booker Prize', country: 'gb', since: 1969, who: 'Annual English-language fiction prize', trophy: 'Award programme', fact: 'Explore historical and retired category records in the archive.' },
+  { id: 'international-booker', group: 'Literature & books', icon: '📚', name: 'International Booker Prize', country: 'gb', since: 2005, who: 'Prize for translated fiction; earlier editions recognised lifetime achievements', trophy: 'Award programme', fact: 'Explore historical and retired category records in the archive.' },
+  { id: 'hugo', group: 'Literature & books', icon: '🏅', name: 'Hugo Awards', country: 'us', since: 1953, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First presented in 1953." },
+  { id: 'nebula', group: 'Literature & books', icon: '🏅', name: 'Nebula Awards', country: 'us', since: 1966, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First presented in 1966." },
+  { id: 'national-book', group: 'Literature & books', icon: '🏅', name: 'National Book Awards', country: 'us', since: 1950, who: 'Explore the programme’s award categories and recorded winners.', trophy: 'Award programme', fact: "First presented in 1950 in the United States." },
+  { id: 'oscars', group: 'Film', icon: '🏆', name: 'Academy Awards (Oscars)', country: 'us', since: 1929, who: 'Voted by the roughly 10,000 members of the Academy of Motion Picture Arts and Sciences, mostly people who work in film.', trophy: 'A gold-plated statuette of a knight holding a sword, standing on a film reel', trophySpecial: 'A few special honours look different: the Irving G. Thalberg Memorial Award, for producers, is a bust of Thalberg rather than the statuette.', fact: 'Walt Disney won more Oscars than anyone: 22 competitive awards, plus 4 honorary ones. Three films share the record of 11 wins: Ben-Hur, Titanic, and The Lord of the Rings: The Return of the King.', egot: 'O', big5: true },
+  { id: 'globes', group: 'Film', icon: '🌐', name: 'Golden Globe Awards', country: 'us', since: 1944, who: 'Voted by a group of a few hundred entertainment journalists from around the world.', trophy: 'A golden globe wrapped in a film strip', fact: 'The Globes split the top film and lead acting awards into Drama and Musical or Comedy, and they honour television as well as film on the same night.', big5: true },
+  { id: 'bafta', group: 'Film', icon: '🎭', name: 'BAFTA Film and Television Awards', country: 'gb', since: 1949, who: 'Voted by members of the British Academy of Film and Television Arts.', trophy: 'A bronze theatrical mask, designed by the American sculptor Mitzi Cunliffe', fact: 'Britain\'s top film and television awards (the TV awards began in 1955). The film awards also have a special prize for Outstanding British Film, which Hamnet won in 2026.', big5: true },
+  { id: 'actor-awards', group: 'Film', icon: '🎬', name: 'Actor Awards (formerly the SAG Awards)', country: 'us', since: 1995, who: 'Voted by members of SAG-AFTRA, the actors\' union: actors judging other actors.', trophy: '"The Actor": a nude male figure holding a comedy mask and a tragedy mask', fact: 'Called the Screen Actors Guild Awards until 2025. Their top film prize goes to a whole cast (the ensemble), not to a single film or director.', big5: true },
+  { id: 'critics-choice', group: 'Film', icon: '📝', name: 'Critics Choice Awards', country: 'us', since: 1996, who: 'Voted by the Critics Choice Association, several hundred film and TV critics.', trophy: 'A golden statuette, presented by the Critics Choice Association', fact: 'Usually the first big ceremony of the season, held in early January, so people watch it closely as a clue to who might win the Oscars.', big5: true },
+
+  { id: 'cannes', group: 'Film festivals', icon: '🌴', name: 'Palme d\'Or, Cannes Film Festival', country: 'fr', since: 1955, who: 'Chosen by a small jury of filmmakers and actors, which changes every year.', trophy: 'A gold palm frond resting on a crystal base', fact: 'Only two films have won both the Palme d\'Or and the Oscar for Best Picture: Marty (1955) and Parasite (2019). The festival itself began in 1946.' },
+  { id: 'venice', group: 'Film festivals', icon: '🦁', name: 'Golden Lion, Venice Film Festival', country: 'it', since: 1949, who: 'Chosen by an international jury.', trophy: 'A golden winged lion, the symbol of Venice', fact: 'The Venice festival, first held in 1932, is the oldest film festival in the world.' },
+  { id: 'berlin', group: 'Film festivals', icon: '🐻', name: 'Golden Bear, Berlin Film Festival', country: 'de', since: 1951, who: 'Chosen by an international jury.', trophy: 'A golden bear, the symbol of Berlin', fact: 'The Berlinale is one of the few big festivals open to the public: anyone can buy a ticket, and hundreds of thousands do each year.' },
+
+  { id: 'cesar', group: 'Film around the world', icon: '🇫🇷', name: 'César Awards', country: 'fr', since: 1976, who: 'Voted by the French Academy of Cinema Arts and Techniques.', trophy: 'A compressed-metal sculpture by the artist César Baldaccini, after whom the award is named', fact: 'France\'s national film awards, often called the French Oscars.' },
+  { id: 'goya', group: 'Film around the world', icon: '🇪🇸', name: 'Goya Awards', country: 'es', since: 1987, who: 'Voted by Spain\'s Academy of Cinematographic Arts and Sciences.', trophy: 'A bronze bust of the painter Francisco de Goya', fact: 'Named after Goya because, like cinema, his paintings captured movement, light, and everyday life.' },
+  { id: 'filmfare', group: 'Film around the world', icon: '🇮🇳', name: 'Filmfare Awards', country: 'in', since: 1954, who: 'Decided by a mix of public votes and a jury, run by Filmfare magazine.', trophy: 'The "Black Lady", a statuette of a dancing woman', fact: 'The oldest major awards for Hindi-language films. India makes more films each year than any other country.' },
+  { id: 'golden-horse', group: 'Film around the world', icon: '🐎', name: 'Golden Horse Awards', country: 'tw', since: 1962, who: 'Chosen by a jury of film professionals.', trophy: 'A gilded horse head, based on an ancient Shang dynasty horse-head emblem; the current design has been used since 2005', fact: 'One of the most important awards for Chinese-language films from anywhere in the world.' },
+  { id: 'japan-academy', group: 'Film around the world', icon: '🇯🇵', name: 'Japan Academy Film Prize', country: 'jp', since: 1978, who: 'Voted by members of the Nippon Academy-shō Association.', trophy: 'A statuette 27 cm tall for each winner; every nominee also receives a smaller version', fact: 'Japan\'s national film awards. Studio Ghibli films such as Spirited Away have won its top prize.' },
+  { id: 'blue-dragon', group: 'Film around the world', icon: '🐉', name: 'Blue Dragon Film Awards', country: 'kr', since: 1963, who: 'Chosen by a panel of critics and film experts, with some public voting.', trophy: 'The Blue Dragon trophy, presented by the newspaper Sports Chosun', fact: 'One of South Korea\'s top film awards. Parasite won its top prize in 2019, the same year it took the Palme d\'Or at Cannes.' },
+  { id: 'aacta', group: 'Film around the world', icon: '🇦🇺', name: 'AACTA Awards', country: 'au', since: 1958, who: 'Voted by members of the Australian Academy of Cinema and Television Arts.', trophy: 'A 22-karat gold human silhouette shaped after the Southern Cross constellation, on a base of Australian tiger iron, designed by the sculptor Ron Gomboc', fact: 'Began in 1958 as the Australian Film Institute Awards and took its current name in 2011.' },
+  { id: 'canadian-screen', group: 'Film around the world', icon: '🇨🇦', name: 'Canadian Screen Awards', country: 'ca', since: 2013, who: 'Voted by members of the Academy of Canadian Cinema and Television.', trophy: 'A metal statuette introduced in 2013, when the Genie and Gemini Awards merged; its design reflects the awards\' logo', fact: 'Created in 2013 by merging Canada\'s film awards (the Genies) and TV awards (the Geminis).' },
+
+  { id: 'emmys', group: 'Television', icon: '📺', name: 'Primetime Emmy Awards', country: 'us', since: 1949, who: 'Voted by members of the Television Academy.', trophy: 'A winged woman holding up an atom', trophySpecial: 'The International Emmys use exactly the same winged-woman statuette. The design is identical; only the people who win it are different.', fact: 'There are several Emmy ceremonies: Primetime, Daytime, Sports, News, and International. Game of Thrones holds the record for most wins by a drama series: 59.', egot: 'E' },
+  { id: 'intl-emmys', group: 'Television', icon: '🌍', name: 'International Emmy Awards', country: 'us', since: 1973, who: 'Voted by the International Academy of Television Arts and Sciences.', trophy: 'A winged woman holding up an atom, the same statuette as the Primetime Emmys', trophySpecial: 'The design is identical to the Primetime Emmy; only the people who win it are different, since these honour TV made outside the United States.', fact: 'For TV made outside the United States, so shows from every continent compete.' },
+  { id: 'logies', group: 'Television', icon: '🇦🇺', name: 'Logie Awards', country: 'au', since: 1959, who: 'A mix of public votes and industry juries.', trophy: 'A small statuette of a man holding up a television, in silver or gold depending on the award; the design has barely changed since 1959', fact: 'Australia\'s TV awards. The top prize, the Gold Logie, goes to the most popular personality on TV.' },
+
+  { id: 'grammys', group: 'Music', icon: '🎙️', name: 'Grammy Awards', country: 'us', since: 1959, who: 'Voted by members of the Recording Academy: musicians, producers, and engineers.', trophy: 'A gold gramophone', fact: 'Beyoncé holds the record for the most Grammy wins, and Taylor Swift for the most Album of the Year wins (four). The "Big Four" are Album, Record, and Song of the Year, and Best New Artist.', egot: 'G' },
+  { id: 'latin-grammys', group: 'Music', icon: '🎺', name: 'Latin Grammy Awards', country: 'us', since: 2000, who: 'Voted by members of the Latin Recording Academy.', trophy: 'A gold gramophone', fact: 'For music in Spanish and Portuguese from anywhere in the world, so artists from Spain, Brazil, and Latin America compete side by side.' },
+  { id: 'bbmas', group: 'Music', icon: '📈', name: 'Billboard Music Awards (BBMAs)', country: 'us', since: 1990, who: 'Nobody votes: winners are decided by Billboard chart data, meaning sales, streams, and radio play.', trophy: 'A silver-chrome trophy featuring the Billboard logo and a microphone, redesigned in 2017', fact: 'Because the charts decide, the most popular artist of the year wins, not the critics\' favourite. Drake holds the record for the most BBMA wins. The awards weren\'t held from 2007 to 2010.' },
+  { id: 'amas', group: 'Music', icon: '🗳️', name: 'American Music Awards', country: 'us', since: 1974, who: 'Voted by fans.', trophy: 'A tall, clear Lucite spike that looks like crystal', fact: 'Created by TV host Dick Clark as a fan-voted rival to the Grammys.' },
+  { id: 'vmas', group: 'Music', icon: '🚀', name: 'MTV Video Music Awards', country: 'us', since: 1984, who: 'A mix of fan votes and industry voters.', trophy: 'The "Moon Person": an astronaut planting an MTV flag on the Moon', fact: 'The only major award show built around music videos.' },
+  { id: 'brits', group: 'Music', icon: '🇬🇧', name: 'Brit Awards', country: 'gb', since: 1977, who: 'Voted by an academy of music industry members.', trophy: 'A statuette of Britannia, redesigned each year by a different artist', fact: 'First held in 1977 for the Queen\'s Silver Jubilee, then every year from 1982. Robbie Williams has won more Brits than anyone.' },
+  { id: 'mercury', group: 'Music', icon: '💿', name: 'Mercury Prize', country: 'gb', since: 1992, who: 'Chosen by a panel of musicians, critics, and music experts.', trophy: 'A trophy and a cash prize', fact: 'Picks the best album of the year from the UK and Ireland. PJ Harvey is the only artist to have won it twice.' },
+  { id: 'junos', group: 'Music', icon: '🍁', name: 'Juno Awards', country: 'ca', since: 1970, who: 'A mix of sales and votes by the Canadian Academy of Recording Arts and Sciences.', trophy: 'A 24-karat gold human figure wrapped in a spiralling musical staff (the very first Juno, in 1970, was shaped like a metronome)', fact: 'Canada\'s music awards, won over the years by stars such as Céline Dion, Drake, Shania Twain, and The Weeknd.' },
+  { id: 'aria', group: 'Music', icon: '🎸', name: 'ARIA Music Awards', country: 'au', since: 1987, who: 'Voted by industry members, with some categories based on sales.', trophy: 'A tall, narrow stainless-steel pyramid, used since 1990', fact: 'Australia\'s music awards, run by the Australian Recording Industry Association.' },
+  { id: 'polar', group: 'Music', icon: '❄️', name: 'Polar Music Prize', country: 'se', since: 1992, who: 'Chosen by a committee.', trophy: 'A prize presented by the King of Sweden', fact: 'Founded with money from Stig Anderson, the manager of ABBA, and sometimes called the Nobel Prize of music.' },
+
+  { id: 'tonys', group: 'Theatre', icon: '🎟️', name: 'Tony Awards', country: 'us', since: 1947, who: 'Voted by several hundred theatre professionals.', trophy: 'A medallion showing the masks of comedy and tragedy', fact: 'Named after Antoinette "Tony" Perry, an actress and director. The Producers holds the record for most wins by a single show: 12.', egot: 'T' },
+  { id: 'oliviers', group: 'Theatre', icon: '🎭', name: 'Laurence Olivier Awards', country: 'gb', since: 1976, who: 'Voted by theatre professionals and members of the public.', trophy: 'A bronze bust of the actor Laurence Olivier', fact: 'London\'s answer to the Tonys, for shows in the West End.' },
+  { id: 'helpmann', group: 'Theatre', icon: '🎶', name: 'Helpmann Awards', country: 'au', since: 2001, who: 'Voted by members of Live Performance Australia.', trophy: 'A trophy designed by the silversmith Hendrik Forster', fact: 'Australia\'s version of the Tonys and the Oliviers. The awards were last presented in 2019, and the 2020 and 2021 ceremonies were cancelled because of the pandemic.' },
+
+  { id: 'kennedy', group: 'Career honours', icon: '🎖️', name: 'Kennedy Center Honors', country: 'us', since: 1978, who: 'Chosen by the Kennedy Center\'s board.', trophy: 'A rainbow ribbon medallion', fact: 'Honours a whole lifetime of work in the arts rather than a single year.' },
+  { id: 'rock-hall', group: 'Career honours', icon: '🎸', name: 'Rock and Roll Hall of Fame', country: 'us', since: 1986, who: 'Voted by more than 1,000 artists, historians, and music industry members.', trophy: 'Induction into the Hall of Fame in Cleveland, Ohio', fact: 'Artists can only be considered 25 years after their first record. Elton John is the only competitive EGOT winner who has also been inducted.' },
+  { id: 'pulitzer-music', group: 'Career honours', icon: '📜', name: 'Pulitzer Prize for Music', country: 'us', since: 1943, who: 'Chosen by a jury and the Pulitzer Prize board.', trophy: 'A certificate and a cash prize', fact: 'In 2018, Kendrick Lamar\'s album DAMN. became the first winner from outside classical music and jazz.' },
+  { id: 'peabody', group: 'Career honours', icon: '📻', name: 'Peabody Awards', country: 'us', since: 1941, who: 'Chosen by a board at the University of Georgia.', trophy: 'A bronze medallion', fact: 'Honours storytelling in TV, radio, and online. Winning one on top of an EGOT makes you a "PEGOT".' },
+  { id: 'kids-choice', group: 'Popular vote', icon: '🟠', name: "Nickelodeon Kids' Choice Awards", country: 'us', since: 1988, who: 'Voted for by kids, online and through the Nickelodeon app.', trophy: 'An orange blimp with the Nickelodeon logo', fact: 'Winners and presenters are often covered in green slime on stage, which is part of the fun.' },
+  { id: 'american-comedy', group: 'Popular vote', icon: '😂', name: 'American Comedy Awards', country: 'us', since: 1987, who: 'Chosen by voters from the comedy industry; the 2014 revival also added a public online vote.', trophy: 'A statuette nicknamed "the Lucy", named in 1989 in honour of Lucille Ball', fact: 'The show ran every year from 1987 to 2001 and returned once, in 2014.' },
+  { id: 'razzies', group: 'Popular vote', icon: '🍓', name: 'Golden Raspberry Awards (Razzies)', country: 'us', since: 1981, who: 'Voted by members of the Golden Raspberry Award Foundation; anyone can pay to join.', trophy: 'A golf-ball-sized plastic raspberry on a film reel, spray-painted gold', fact: 'The prizes go to the year\'s worst films. Sandra Bullock collected her Razzie in person in 2010, the night before she won the Oscar for Best Actress.' }
+];
+
+// Oscars: [ceremony number, year, Best Picture, Best Director, Best Actor, Best Actress]
+const OSCARS = [
+[1,1929,"Wings","Frank Borzage (7th Heaven); Lewis Milestone (Two Arabian Knights)","Emil Jannings (The Last Command)","Janet Gaynor (7th Heaven)"],
+[2,1930,"The Broadway Melody","Frank Lloyd (The Divine Lady)","Warner Baxter (In Old Arizona)","Mary Pickford (Coquette)"],
+[3,1930,"All Quiet on the Western Front","Lewis Milestone (All Quiet on the Western Front)","George Arliss (Disraeli)","Norma Shearer (The Divorcee)"],
+[4,1931,"Cimarron","Norman Taurog (Skippy)","Lionel Barrymore (A Free Soul)","Marie Dressler (Min and Bill)"],
+[5,1932,"Grand Hotel","Frank Borzage (Bad Girl)","Fredric March (Dr. Jekyll and Mr. Hyde) and Wallace Beery (The Champ), a tie","Helen Hayes (The Sin of Madelon Claudet)"],
+[6,1934,"Cavalcade","Frank Lloyd (Cavalcade)","Charles Laughton (The Private Life of Henry VIII)","Katharine Hepburn (Morning Glory)"],
+[7,1935,"It Happened One Night","Frank Capra (It Happened One Night)","Clark Gable (It Happened One Night)","Claudette Colbert (It Happened One Night)"],
+[8,1936,"Mutiny on the Bounty","John Ford (The Informer)","Victor McLaglen (The Informer)","Bette Davis (Dangerous)"],
+[9,1937,"The Great Ziegfeld","Frank Capra (Mr. Deeds Goes to Town)","Paul Muni (The Story of Louis Pasteur)","Luise Rainer (The Great Ziegfeld)"],
+[10,1938,"The Life of Emile Zola","Leo McCarey (The Awful Truth)","Spencer Tracy (Captains Courageous)","Luise Rainer (The Good Earth)"],
+[11,1939,"You Can't Take It with You","Frank Capra (You Can't Take It with You)","Spencer Tracy (Boys Town)","Bette Davis (Jezebel)"],
+[12,1940,"Gone with the Wind","Victor Fleming (Gone with the Wind)","Robert Donat (Goodbye, Mr. Chips)","Vivien Leigh (Gone with the Wind)"],
+[13,1941,"Rebecca","John Ford (The Grapes of Wrath)","James Stewart (The Philadelphia Story)","Ginger Rogers (Kitty Foyle)"],
+[14,1942,"How Green Was My Valley","John Ford (How Green Was My Valley)","Gary Cooper (Sergeant York)","Joan Fontaine (Suspicion)"],
+[15,1943,"Mrs. Miniver","William Wyler (Mrs. Miniver)","James Cagney (Yankee Doodle Dandy)","Greer Garson (Mrs. Miniver)"],
+[16,1944,"Casablanca","Michael Curtiz (Casablanca)","Paul Lukas (Watch on the Rhine)","Jennifer Jones (The Song of Bernadette)"],
+[17,1945,"Going My Way","Leo McCarey (Going My Way)","Bing Crosby (Going My Way)","Ingrid Bergman (Gaslight)"],
+[18,1946,"The Lost Weekend","Billy Wilder (The Lost Weekend)","Ray Milland (The Lost Weekend)","Joan Crawford (Mildred Pierce)"],
+[19,1947,"The Best Years of Our Lives","William Wyler (The Best Years of Our Lives)","Fredric March (The Best Years of Our Lives)","Olivia de Havilland (To Each His Own)"],
+[20,1948,"Gentleman's Agreement","Elia Kazan (Gentleman's Agreement)","Ronald Colman (A Double Life)","Loretta Young (The Farmer's Daughter)"],
+[21,1949,"Hamlet","John Huston (The Treasure of the Sierra Madre)","Laurence Olivier (Hamlet)","Jane Wyman (Johnny Belinda)"],
+[22,1950,"All the King's Men","Joseph L. Mankiewicz (A Letter to Three Wives)","Broderick Crawford (All the King's Men)","Olivia de Havilland (The Heiress)"],
+[23,1951,"All About Eve","Joseph L. Mankiewicz (All About Eve)","José Ferrer (Cyrano de Bergerac)","Judy Holliday (Born Yesterday)"],
+[24,1952,"An American in Paris","George Stevens (A Place in the Sun)","Humphrey Bogart (The African Queen)","Vivien Leigh (A Streetcar Named Desire)"],
+[25,1953,"The Greatest Show on Earth","John Ford (The Quiet Man)","Gary Cooper (High Noon)","Shirley Booth (Come Back, Little Sheba)"],
+[26,1954,"From Here to Eternity","Fred Zinnemann (From Here to Eternity)","William Holden (Stalag 17)","Audrey Hepburn (Roman Holiday)"],
+[27,1955,"On the Waterfront","Elia Kazan (On the Waterfront)","Marlon Brando (On the Waterfront)","Grace Kelly (The Country Girl)"],
+[28,1956,"Marty","Delbert Mann (Marty)","Ernest Borgnine (Marty)","Anna Magnani (The Rose Tattoo)"],
+[29,1957,"Around the World in 80 Days","George Stevens (Giant)","Yul Brynner (The King and I)","Ingrid Bergman (Anastasia)"],
+[30,1958,"The Bridge on the River Kwai","David Lean (The Bridge on the River Kwai)","Alec Guinness (The Bridge on the River Kwai)","Joanne Woodward (The Three Faces of Eve)"],
+[31,1959,"Gigi","Vincente Minnelli (Gigi)","David Niven (Separate Tables)","Susan Hayward (I Want to Live!)"],
+[32,1960,"Ben-Hur","William Wyler (Ben-Hur)","Charlton Heston (Ben-Hur)","Simone Signoret (Room at the Top)"],
+[33,1961,"The Apartment","Billy Wilder (The Apartment)","Burt Lancaster (Elmer Gantry)","Elizabeth Taylor (BUtterfield 8)"],
+[34,1962,"West Side Story","Robert Wise and Jerome Robbins (West Side Story)","Maximilian Schell (Judgment at Nuremberg)","Sophia Loren (Two Women)"],
+[35,1963,"Lawrence of Arabia","David Lean (Lawrence of Arabia)","Gregory Peck (To Kill a Mockingbird)","Anne Bancroft (The Miracle Worker)"],
+[36,1964,"Tom Jones","Tony Richardson (Tom Jones)","Sidney Poitier (Lilies of the Field)","Patricia Neal (Hud)"],
+[37,1965,"My Fair Lady","George Cukor (My Fair Lady)","Rex Harrison (My Fair Lady)","Julie Andrews (Mary Poppins)"],
+[38,1966,"The Sound of Music","Robert Wise (The Sound of Music)","Lee Marvin (Cat Ballou)","Julie Christie (Darling)"],
+[39,1967,"A Man for All Seasons","Fred Zinnemann (A Man for All Seasons)","Paul Scofield (A Man for All Seasons)","Elizabeth Taylor (Who's Afraid of Virginia Woolf?)"],
+[40,1968,"In the Heat of the Night","Mike Nichols (The Graduate)","Rod Steiger (In the Heat of the Night)","Katharine Hepburn (Guess Who's Coming to Dinner)"],
+[41,1969,"Oliver!","Carol Reed (Oliver!)","Cliff Robertson (Charly)","Katharine Hepburn (The Lion in Winter) and Barbra Streisand (Funny Girl), a tie"],
+[42,1970,"Midnight Cowboy","John Schlesinger (Midnight Cowboy)","John Wayne (True Grit)","Maggie Smith (The Prime of Miss Jean Brodie)"],
+[43,1971,"Patton","Franklin J. Schaffner (Patton)","George C. Scott (Patton), who turned it down","Glenda Jackson (Women in Love)"],
+[44,1972,"The French Connection","William Friedkin (The French Connection)","Gene Hackman (The French Connection)","Jane Fonda (Klute)"],
+[45,1973,"The Godfather","Bob Fosse (Cabaret)","Marlon Brando (The Godfather), who turned it down","Liza Minnelli (Cabaret)"],
+[46,1974,"The Sting","George Roy Hill (The Sting)","Jack Lemmon (Save the Tiger)","Glenda Jackson (A Touch of Class)"],
+[47,1975,"The Godfather Part II","Francis Ford Coppola (The Godfather Part II)","Art Carney (Harry and Tonto)","Ellen Burstyn (Alice Doesn't Live Here Anymore)"],
+[48,1976,"One Flew Over the Cuckoo's Nest","Miloš Forman (One Flew Over the Cuckoo's Nest)","Jack Nicholson (One Flew Over the Cuckoo's Nest)","Louise Fletcher (One Flew Over the Cuckoo's Nest)"],
+[49,1977,"Rocky","John G. Avildsen (Rocky)","Peter Finch (Network), the first posthumous acting win","Faye Dunaway (Network)"],
+[50,1978,"Annie Hall","Woody Allen (Annie Hall)","Richard Dreyfuss (The Goodbye Girl)","Diane Keaton (Annie Hall)"],
+[51,1979,"The Deer Hunter","Michael Cimino (The Deer Hunter)","Jon Voight (Coming Home)","Jane Fonda (Coming Home)"],
+[52,1980,"Kramer vs. Kramer","Robert Benton (Kramer vs. Kramer)","Dustin Hoffman (Kramer vs. Kramer)","Sally Field (Norma Rae)"],
+[53,1981,"Ordinary People","Robert Redford (Ordinary People)","Robert De Niro (Raging Bull)","Sissy Spacek (Coal Miner's Daughter)"],
+[54,1982,"Chariots of Fire","Warren Beatty (Reds)","Henry Fonda (On Golden Pond)","Katharine Hepburn (On Golden Pond)"],
+[55,1983,"Gandhi","Richard Attenborough (Gandhi)","Ben Kingsley (Gandhi)","Meryl Streep (Sophie's Choice)"],
+[56,1984,"Terms of Endearment","James L. Brooks (Terms of Endearment)","Robert Duvall (Tender Mercies)","Shirley MacLaine (Terms of Endearment)"],
+[57,1985,"Amadeus","Miloš Forman (Amadeus)","F. Murray Abraham (Amadeus)","Sally Field (Places in the Heart)"],
+[58,1986,"Out of Africa","Sydney Pollack (Out of Africa)","William Hurt (Kiss of the Spider Woman)","Geraldine Page (The Trip to Bountiful)"],
+[59,1987,"Platoon","Oliver Stone (Platoon)","Paul Newman (The Color of Money)","Marlee Matlin (Children of a Lesser God)"],
+[60,1988,"The Last Emperor","Bernardo Bertolucci (The Last Emperor)","Michael Douglas (Wall Street)","Cher (Moonstruck)"],
+[61,1989,"Rain Man","Barry Levinson (Rain Man)","Dustin Hoffman (Rain Man)","Jodie Foster (The Accused)"],
+[62,1990,"Driving Miss Daisy","Oliver Stone (Born on the Fourth of July)","Daniel Day-Lewis (My Left Foot)","Jessica Tandy (Driving Miss Daisy)"],
+[63,1991,"Dances with Wolves","Kevin Costner (Dances with Wolves)","Jeremy Irons (Reversal of Fortune)","Kathy Bates (Misery)"],
+[64,1992,"The Silence of the Lambs","Jonathan Demme (The Silence of the Lambs)","Anthony Hopkins (The Silence of the Lambs)","Jodie Foster (The Silence of the Lambs)"],
+[65,1993,"Unforgiven","Clint Eastwood (Unforgiven)","Al Pacino (Scent of a Woman)","Emma Thompson (Howards End)"],
+[66,1994,"Schindler's List","Steven Spielberg (Schindler's List)","Tom Hanks (Philadelphia)","Holly Hunter (The Piano)"],
+[67,1995,"Forrest Gump","Robert Zemeckis (Forrest Gump)","Tom Hanks (Forrest Gump)","Jessica Lange (Blue Sky)"],
+[68,1996,"Braveheart","Mel Gibson (Braveheart)","Nicolas Cage (Leaving Las Vegas)","Susan Sarandon (Dead Man Walking)"],
+[69,1997,"The English Patient","Anthony Minghella (The English Patient)","Geoffrey Rush (Shine)","Frances McDormand (Fargo)"],
+[70,1998,"Titanic","James Cameron (Titanic)","Jack Nicholson (As Good as It Gets)","Helen Hunt (As Good as It Gets)"],
+[71,1999,"Shakespeare in Love","Steven Spielberg (Saving Private Ryan)","Roberto Benigni (Life Is Beautiful)","Gwyneth Paltrow (Shakespeare in Love)"],
+[72,2000,"American Beauty","Sam Mendes (American Beauty)","Kevin Spacey (American Beauty)","Hilary Swank (Boys Don't Cry)"],
+[73,2001,"Gladiator","Steven Soderbergh (Traffic)","Russell Crowe (Gladiator)","Julia Roberts (Erin Brockovich)"],
+[74,2002,"A Beautiful Mind","Ron Howard (A Beautiful Mind)","Denzel Washington (Training Day)","Halle Berry (Monster's Ball)"],
+[75,2003,"Chicago","Roman Polanski (The Pianist)","Adrien Brody (The Pianist)","Nicole Kidman (The Hours)"],
+[76,2004,"The Lord of the Rings: The Return of the King","Peter Jackson (The Return of the King)","Sean Penn (Mystic River)","Charlize Theron (Monster)"],
+[77,2005,"Million Dollar Baby","Clint Eastwood (Million Dollar Baby)","Jamie Foxx (Ray)","Hilary Swank (Million Dollar Baby)"],
+[78,2006,"Crash","Ang Lee (Brokeback Mountain)","Philip Seymour Hoffman (Capote)","Reese Witherspoon (Walk the Line)"],
+[79,2007,"The Departed","Martin Scorsese (The Departed)","Forest Whitaker (The Last King of Scotland)","Helen Mirren (The Queen)"],
+[80,2008,"No Country for Old Men","Joel and Ethan Coen (No Country for Old Men)","Daniel Day-Lewis (There Will Be Blood)","Marion Cotillard (La Vie en Rose)"],
+[81,2009,"Slumdog Millionaire","Danny Boyle (Slumdog Millionaire)","Sean Penn (Milk)","Kate Winslet (The Reader)"],
+[82,2010,"The Hurt Locker","Kathryn Bigelow (The Hurt Locker), the first woman to win","Jeff Bridges (Crazy Heart)","Sandra Bullock (The Blind Side)"],
+[83,2011,"The King's Speech","Tom Hooper (The King's Speech)","Colin Firth (The King's Speech)","Natalie Portman (Black Swan)"],
+[84,2012,"The Artist","Michel Hazanavicius (The Artist)","Jean Dujardin (The Artist)","Meryl Streep (The Iron Lady)"],
+[85,2013,"Argo","Ang Lee (Life of Pi)","Daniel Day-Lewis (Lincoln), his record third Best Actor win","Jennifer Lawrence (Silver Linings Playbook)"],
+[86,2014,"12 Years a Slave","Alfonso Cuarón (Gravity)","Matthew McConaughey (Dallas Buyers Club)","Cate Blanchett (Blue Jasmine)"],
+[87,2015,"Birdman","Alejandro G. Iñárritu (Birdman)","Eddie Redmayne (The Theory of Everything)","Julianne Moore (Still Alice)"],
+[88,2016,"Spotlight","Alejandro G. Iñárritu (The Revenant)","Leonardo DiCaprio (The Revenant)","Brie Larson (Room)"],
+[89,2017,"Moonlight","Damien Chazelle (La La Land)","Casey Affleck (Manchester by the Sea)","Emma Stone (La La Land)"],
+[90,2018,"The Shape of Water","Guillermo del Toro (The Shape of Water)","Gary Oldman (Darkest Hour)","Frances McDormand (Three Billboards Outside Ebbing, Missouri)"],
+[91,2019,"Green Book","Alfonso Cuarón (Roma)","Rami Malek (Bohemian Rhapsody)","Olivia Colman (The Favourite)"],
+[92,2020,"Parasite, the first non-English-language winner","Bong Joon-ho (Parasite)","Joaquin Phoenix (Joker)","Renée Zellweger (Judy)"],
+[93,2021,"Nomadland","Chloé Zhao (Nomadland)","Anthony Hopkins (The Father)","Frances McDormand (Nomadland)"],
+[94,2022,"CODA","Jane Campion (The Power of the Dog)","Will Smith (King Richard)","Jessica Chastain (The Eyes of Tammy Faye)"],
+[95,2023,"Everything Everywhere All at Once","Daniel Kwan and Daniel Scheinert (Everything Everywhere All at Once)","Brendan Fraser (The Whale)","Michelle Yeoh (Everything Everywhere All at Once)"],
+[96,2024,"Oppenheimer","Christopher Nolan (Oppenheimer)","Cillian Murphy (Oppenheimer)","Emma Stone (Poor Things)"],
+[97,2025,"Anora","Sean Baker (Anora)","Adrien Brody (The Brutalist)","Mikey Madison (Anora)"],
+[98,2026,"One Battle After Another","Paul Thomas Anderson (One Battle After Another)","Michael B. Jordan (Sinners)","Jessie Buckley (Hamnet)"]
+];
+
+// Awards-season sweeps. 2026 checked against published results for all five shows (October 2026).
+const SWEEP_2026 = [
+  { who: 'Jessie Buckley', what: 'Best Actress, Hamnet', won: ['Critics Choice', 'Golden Globe', 'BAFTA', 'Actor Award', 'Oscar'], note: 'A Big 5 sweep, the only one of 2026, and the first Oscar for an Irish actress.' },
+  { who: 'Paul Thomas Anderson', what: 'Best Director, One Battle After Another', won: ['Critics Choice', 'Golden Globe', 'BAFTA', 'Oscar'], note: 'The Actor Awards have no directing prize, so four out of four.' },
+  { who: 'Sean Penn', what: 'Best Supporting Actor, One Battle After Another', won: ['BAFTA', 'Actor Award', 'Oscar'], note: 'Won the last three of the season. The Golden Globe went to Stellan Skarsgård and the Critics Choice to Jacob Elordi.' },
+  { who: 'Michael B. Jordan', what: 'Best Actor, Sinners', won: ['Actor Award', 'Oscar'], note: 'A split race: Timothée Chalamet won the Critics Choice and a Golden Globe, Wagner Moura the other Globe, and Robert Aramayo the BAFTA, before Jordan took the Actor Award and the Oscar.' }
+];
+// BIG 5 SWEEPS: one performance winning all five big film awards in the same season — checked against each show's
+// own winner list in October 2026 (Benicio del Toro, 2001, is NOT one: the Critics Choice went to Joaquin Phoenix) —
+// Critics Choice, Golden Globe, BAFTA, Actor Award (SAG), and Oscar. Leading and supporting roles both count, and so does
+// any category a show used for that performance (the Globes split Drama from Musical or Comedy). The first season with all
+// five shows was 1995–96, as the Critics Choice Awards began in January 1996.
+// [ceremony year, name, category, film, note]
+const BIG5_SWEEPS = [
+  [1997, 'Geoffrey Rush', 'Lead actor', 'Shine', 'The first Big 5 sweep.'],
+  [2001, 'Julia Roberts', 'Lead actress', 'Erin Brockovich', ''],
+  [2004, 'Renée Zellweger', 'Supporting actress', 'Cold Mountain', ''],
+  [2005, 'Jamie Foxx', 'Lead actor', 'Ray', ''],
+  [2006, 'Philip Seymour Hoffman', 'Lead actor', 'Capote', ''],
+  [2006, 'Reese Witherspoon', 'Lead actress', 'Walk the Line', ''],
+  [2007, 'Forest Whitaker', 'Lead actor', 'The Last King of Scotland', ''],
+  [2007, 'Helen Mirren', 'Lead actress', 'The Queen', ''],
+  [2007, 'Jennifer Hudson', 'Supporting actress', 'Dreamgirls', 'In her first film role.'],
+  [2008, 'Daniel Day-Lewis', 'Lead actor', 'There Will Be Blood', ''],
+  [2008, 'Javier Bardem', 'Supporting actor', 'No Country for Old Men', ''],
+  [2009, 'Heath Ledger', 'Supporting actor', 'The Dark Knight', 'All five came after his death in 2008.'],
+  [2009, 'Kate Winslet', 'Lead actress', 'The Reader', 'Counted as a lead at the Oscars and BAFTAs, but as supporting at the other three.'],
+  [2010, 'Christoph Waltz', 'Supporting actor', 'Inglourious Basterds', ''],
+  [2010, "Mo'Nique", 'Supporting actress', 'Precious', ''],
+  [2011, 'Colin Firth', 'Lead actor', "The King's Speech", ''],
+  [2011, 'Natalie Portman', 'Lead actress', 'Black Swan', ''],
+  [2012, 'Christopher Plummer', 'Supporting actor', 'Beginners', 'At 82, the oldest acting Oscar winner at the time.'],
+  [2012, 'Octavia Spencer', 'Supporting actress', 'The Help', ''],
+  [2013, 'Daniel Day-Lewis', 'Lead actor', 'Lincoln', 'His second Big 5 sweep.'],
+  [2013, 'Anne Hathaway', 'Supporting actress', 'Les Misérables', ''],
+  [2014, 'Cate Blanchett', 'Lead actress', 'Blue Jasmine', ''],
+  [2015, 'Julianne Moore', 'Lead actress', 'Still Alice', ''],
+  [2015, 'J.K. Simmons', 'Supporting actor', 'Whiplash', ''],
+  [2015, 'Patricia Arquette', 'Supporting actress', 'Boyhood', ''],
+  [2016, 'Leonardo DiCaprio', 'Lead actor', 'The Revenant', ''],
+  [2016, 'Brie Larson', 'Lead actress', 'Room', ''],
+  [2017, 'Viola Davis', 'Supporting actress', 'Fences', ''],
+  [2018, 'Gary Oldman', 'Lead actor', 'Darkest Hour', ''],
+  [2018, 'Frances McDormand', 'Lead actress', 'Three Billboards Outside Ebbing, Missouri', ''],
+  [2018, 'Sam Rockwell', 'Supporting actor', 'Three Billboards Outside Ebbing, Missouri', ''],
+  [2018, 'Allison Janney', 'Supporting actress', 'I, Tonya', 'All four acting winners swept that season.'],
+  [2019, 'Mahershala Ali', 'Supporting actor', 'Green Book', ''],
+  [2020, 'Joaquin Phoenix', 'Lead actor', 'Joker', ''],
+  [2020, 'Renée Zellweger', 'Lead actress', 'Judy', 'Her second, 16 years after her first.'],
+  [2020, 'Brad Pitt', 'Supporting actor', 'Once Upon a Time in Hollywood', ''],
+  [2020, 'Laura Dern', 'Supporting actress', 'Marriage Story', 'All four acting winners swept again.'],
+  [2021, 'Daniel Kaluuya', 'Supporting actor', 'Judas and the Black Messiah', ''],
+  [2022, 'Will Smith', 'Lead actor', 'King Richard', ''],
+  [2022, 'Ariana DeBose', 'Supporting actress', 'West Side Story', ''],
+  [2024, 'Robert Downey Jr.', 'Supporting actor', 'Oppenheimer', ''],
+  [2024, "Da'Vine Joy Randolph", 'Supporting actress', 'The Holdovers', ''],
+  [2025, 'Kieran Culkin', 'Supporting actor', 'A Real Pain', ''],
+  [2025, 'Zoe Saldaña', 'Supporting actress', 'Emilia Pérez', ''],
+  [2026, 'Jessie Buckley', 'Lead actress', 'Hamnet', 'The first Irish actress to win the Oscar.']
+];
+// Films that won the Oscar "Big Five": Picture, Director, Actor, Actress, and Screenplay
+const OSCAR_BIG_FIVE = [[1935, "It Happened One Night"], [1976, "One Flew Over the Cuckoo's Nest"], [1992, "The Silence of the Lambs"]];
+
+// EGOT: [name, country, Emmy year, Grammy year, Oscar year, Tony year, year completed, known for]
+const EGOT_COMPETITIVE = [
+  ['Richard Rodgers', 'us', 1962, 1960, 1946, 1950, 1962, 'Composer (The Sound of Music)'],
+  ['Helen Hayes', 'us', 1953, 1977, 1932, 1947, 1977, 'Actress; the first woman to EGOT'],
+  ['Rita Moreno', 'us', 1977, 1973, 1962, 1975, 1977, 'Actress and singer (West Side Story)'],
+  ['John Gielgud', 'gb', 1991, 1979, 1982, 1961, 1991, 'Actor and director; the first non-American'],
+  ['Audrey Hepburn', 'gb', 1993, 1994, 1954, 1954, 1994, 'Actress; completed it after her death'],
+  ['Marvin Hamlisch', 'us', 1995, 1974, 1974, 1976, 1995, 'Composer (A Chorus Line)'],
+  ['Jonathan Tunick', 'us', 1982, 1988, 1978, 1997, 1997, 'Orchestrator and arranger'],
+  ['Mel Brooks', 'us', 1967, 1998, 1969, 2001, 2001, 'Comedy writer and director (The Producers)'],
+  ['Mike Nichols', 'us', 2001, 1961, 1968, 1964, 2001, 'Director (The Graduate)'],
+  ['Whoopi Goldberg', 'us', 2002, 1986, 1991, 2002, 2002, 'Comedian and actress (Ghost)'],
+  ['Scott Rudin', 'us', 1984, 2012, 2008, 1994, 2012, 'Producer'],
+  ['Robert Lopez', 'us', 2008, 2012, 2014, 2004, 2014, 'Songwriter (Frozen); the only double EGOT'],
+  ['Andrew Lloyd Webber', 'gb', 2018, 1980, 1997, 1980, 2018, 'Composer (The Phantom of the Opera)'],
+  ['Tim Rice', 'gb', 2018, 1980, 1993, 1980, 2018, 'Lyricist (The Lion King)'],
+  ['John Legend', 'us', 2018, 2006, 2015, 2017, 2018, 'Singer and songwriter'],
+  ['Alan Menken', 'us', 2020, 1991, 1990, 2012, 2020, 'Disney composer (Aladdin)'],
+  ['Jennifer Hudson', 'us', 2021, 2009, 2007, 2022, 2022, 'Singer and actress (Dreamgirls)'],
+  ['Viola Davis', 'us', 2015, 2023, 2017, 2001, 2023, 'Actress (Fences)'],
+  ['Elton John', 'gb', 2024, 1987, 1995, 2000, 2024, 'Singer and songwriter'],
+  ['Benj Pasek', 'us', 2024, 2018, 2017, 2017, 2024, 'Songwriter (La La Land), the fastest EGOT'],
+  ['Justin Paul', 'us', 2024, 2018, 2017, 2017, 2024, 'Songwriter (La La Land), the fastest EGOT'],
+  ['Steven Spielberg', 'us', 1991, 2026, 1994, 2022, 2026, 'Director; the newest member, February 2026']
+];
+// One of the four was an honorary or special award: [name, country, completed, which one was honorary]
+const EGOT_HONORARY = [
+  ['Barbra Streisand', 'us', 1970, 'a special Tony'], ['Liza Minnelli', 'us', 1990, 'the Grammy Legend Award'],
+  ['James Earl Jones', 'us', 2011, 'an honorary Oscar'], ['Harry Belafonte', 'us', 2014, 'the Jean Hersholt Humanitarian Award (an Oscar)'],
+  ['Quincy Jones', 'us', 2016, 'the Jean Hersholt Humanitarian Award (an Oscar)'], ['Frank Marshall', 'us', 2023, 'the Irving G. Thalberg Memorial Award (an Oscar)']
+];
+// Famous names one competitive award away: [name, missing letter, note]
+const EGOT_ONE_AWAY = [
+  ['Lin-Manuel Miranda', 'O', 'Hamilton and In the Heights; also has a Pulitzer'], ['Hugh Jackman', 'O', 'Nominated for Les Misérables'],
+  ['Cynthia Erivo', 'O', 'Nominated for Harriet and Wicked'], ['Bette Midler', 'O', 'Two Oscar nominations'],
+  ['Kristen Anderson-Lopez', 'T', 'Co-wrote Frozen with her husband, EGOT winner Robert Lopez'],
+  ['Cher', 'T', 'Has an Oscar (Moonstruck), an Emmy, and a Grammy'], ['John Williams', 'T', 'Composer of Star Wars and Jaws'],
+  ['Martin Scorsese', 'T', 'Won his Grammy for a music documentary'], ['Al Pacino', 'G', 'Has an Oscar, two Emmys, and two Tonys'],
+  ['Helen Mirren', 'G', 'Has an Oscar (The Queen), Emmys, and a Tony'], ['Jessica Lange', 'G', 'Has two Oscars, Emmys, and a Tony']
+];
+
+// PEGOT: an EGOT plus a Pulitzer Prize or a Peabody Award (people disagree about which "P" counts, so both are listed).
+// [name, 'Pulitzer' or 'Peabody', year or null, what it was for, 'competitive' or 'honorary' EGOT]
+// Checked in October 2026 against Wikipedia's EGOT list and the Peabody Awards' own announcements.
+const PEGOT = [
+  ['Richard Rodgers', 'Pulitzer', 1944, 'a special Pulitzer citation for Oklahoma! (1944), then the Drama prize for South Pacific (1950)', 'competitive'],
+  ['Marvin Hamlisch', 'Pulitzer', 1976, 'the Drama prize for A Chorus Line, shared with its writers', 'competitive'],
+  ['Mike Nichols', 'Peabody', null, 'a Peabody for the TV film Wit, which also won him the Emmy that completed his EGOT', 'competitive'],
+  ['Mel Brooks', 'Peabody', 2024, 'the Peabody Career Achievement Award, for comedy used as "a form of resistance"', 'competitive'],
+  ['Rita Moreno', 'Peabody', 2019, 'a Peabody for her whole career, the first for a Latina', 'competitive'],
+  ['Barbra Streisand', 'Peabody', null, 'a Peabody Award (her Tony was a special award, so her EGOT counts as honorary)', 'honorary']
+];
+// One letter short of a PEGOT, with the P already won: [name, missing letter, note]
+const PEGOT_ALMOST = [
+  ['Lin-Manuel Miranda', 'O', 'He won the Pulitzer Prize for Drama for Hamilton in 2016, and already has an Emmy, Grammys, and Tonys.']
+];

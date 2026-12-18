@@ -1,0 +1,100 @@
+/* T16 exhibit entrance band, roaming masters and the "now entering" card. */
+.lx-band{--lx-a:#d8b46a;max-width:1180px;margin:18px auto 10px;padding:0 16px;box-sizing:border-box;font-family:inherit}
+.lx-stage{position:relative;overflow:hidden;border-radius:20px;min-height:236px;padding:22px 26px 92px;box-sizing:border-box;
+  background:radial-gradient(120% 140% at 85% 0%,color-mix(in srgb,var(--lx-a) 22%,#101a33) 0%,#0c1427 58%,#0a1122 100%);
+  border:1px solid color-mix(in srgb,var(--lx-a) 40%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -22px rgba(0,0,0,.7)}
+.lx-motif{position:absolute;inset:0;opacity:.16;pointer-events:none;color:var(--lx-a)}
+.lx-band[data-wing="1"] .lx-motif{background:radial-gradient(circle at 20% 30%,currentColor 1px,transparent 1.6px) 0 0/46px 46px,radial-gradient(circle at 70% 80%,currentColor 1.2px,transparent 1.8px) 0 0/71px 71px}
+.lx-band[data-wing="2"] .lx-motif{background:repeating-linear-gradient(135deg,currentColor 0 2px,transparent 2px 22px)}
+.lx-band[data-wing="3"] .lx-motif{background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 9px,currentColor 9px 10px,transparent 10px 26px)}
+.lx-band[data-wing="4"] .lx-motif{background:linear-gradient(currentColor 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,currentColor 1px,transparent 1px) 0 0/28px 28px}
+.lx-band[data-wing="5"] .lx-motif{background:repeating-radial-gradient(circle at 80% 120%,currentColor 0 1px,transparent 1px 18px)}
+.lx-band[data-wing="6"] .lx-motif{background:repeating-linear-gradient(90deg,currentColor 0 44px,transparent 44px 88px);opacity:.07}
+.lx-band[data-wing="7"] .lx-motif{background:linear-gradient(currentColor 2px,transparent 2px) 0 0/64px 52px,linear-gradient(90deg,currentColor 2px,transparent 2px) 0 0/64px 52px;opacity:.1}
+.lx-band[data-wing="8"] .lx-motif{background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 9px,currentColor 9px 13px,transparent 13px 22px);opacity:.09}
+.lx-band[data-wing="9"] .lx-motif{background:conic-gradient(currentColor 25%,transparent 0 50%,currentColor 0 75%,transparent 0) 0 0/32px 32px;opacity:.07}
+.lx-band[data-wing="0"] .lx-motif{background:repeating-linear-gradient(160deg,currentColor 0 1px,transparent 1px 34px)}
+.lx-diorama{position:absolute;right:10px;top:6px;height:calc(100% - 58px);width:auto;max-width:48%;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.lx-plaque{position:relative;max-width:min(560px,54%);z-index:1}
+.lx-kick{margin:0 0 6px;font:600 .74rem/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--lx-a)}
+.lx-kick span{color:#cdd6ea;opacity:.8;margin-left:.6em;letter-spacing:.08em}
+html body .lx-band .lx-kick img.lx-crest{display:inline-block;width:28px;height:28px;object-fit:contain;vertical-align:middle;margin:-4px 8px 0 0;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+.lx-title{margin:0 0 14px;font:600 clamp(1.25rem,2.4vw,1.7rem)/1.15 "Playfair Display",Georgia,serif;color:#f6f1e6}
+.lx-who{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.lx-meet{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:7px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lx-a) 55%,transparent);background:rgba(10,17,34,.72);color:#f6f1e6;font:600 .86rem/1.2 inherit;cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 160ms ease}
+.lx-meet small{font-weight:500;font-size:.7rem;color:#aeb9d1}
+.lx-meet:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.lx-meet:hover{background:color-mix(in srgb,var(--lx-a) 18%,#0a1122)}}
+.lx-meet:focus-visible,.lx-walker:focus-visible{outline:2px solid var(--lx-a);outline-offset:3px}
+.lx-floor{position:absolute;left:0;right:0;bottom:0;height:84px;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0,rgba(0,0,0,0) 54px,color-mix(in srgb,var(--lx-a) 30%,#2a2036) 54px,#151025 100%);
+  border-top:0}
+.lx-floor:before{content:"";position:absolute;left:0;right:0;top:54px;height:2px;background:linear-gradient(90deg,transparent,var(--lx-a) 12%,var(--lx-a) 88%,transparent);opacity:.7}
+.lx-walker{position:absolute;left:0;bottom:12px;width:56px;height:76px;padding:0;border:0;background:none;cursor:pointer;will-change:transform;display:block}
+.lx-sprite{display:block;width:56px;height:72px;background-repeat:no-repeat;background-size:300% auto;background-position:0 100%}
+.lx-walker:after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:7px;border-radius:50%;background:rgba(0,0,0,.4);z-index:-1}
+.lx-name{position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);white-space:nowrap;font:600 .68rem/1 inherit;color:#0b1222;background:var(--lx-a);padding:4px 7px;border-radius:8px;opacity:0;transition:opacity 160ms ease}
+.lx-walker:focus-visible .lx-name{opacity:1}
+@media (hover:hover) and (pointer:fine){.lx-walker:hover .lx-name{opacity:1}}
+@media (max-width:640px){
+  .lx-band{margin-top:12px;padding:0 10px}
+  .lx-stage{padding:16px 16px 92px;min-height:0}
+  .lx-plaque{max-width:100%}
+  .lx-diorama{position:relative;display:block;right:auto;top:auto;height:auto;width:72%;max-width:300px;margin:-4px auto 2px}
+  .lx-meet{padding:6px 11px;font-size:.8rem}
+  .lx-who{gap:6px}
+  .lx-title{margin-bottom:10px}
+}
+.lx-enter{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;pointer-events:none;background:rgba(7,11,24,.78);
+  animation:lxFade 260ms ease-out both}
+.lx-enter.out{opacity:0;transition:opacity 380ms ease}
+.lx-enter-card{text-align:center;animation:lxRise 460ms cubic-bezier(.23,1,.32,1) both}
+.lx-enter-card img{width:min(420px,80vw);height:auto;filter:drop-shadow(0 22px 30px rgba(0,0,0,.55))}
+.lx-enter-card p{margin:6px 0 4px;font:600 .74rem/1 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--lx-a)}
+.lx-enter-card b{display:block;font:600 clamp(1.4rem,3vw,2rem)/1.15 "Playfair Display",Georgia,serif;color:#f6f1e6;padding:0 20px}
+@keyframes lxFade{from{opacity:0}}
+@keyframes lxRise{from{opacity:0;transform:translateY(10px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.lx-enter{display:none}}
+.lx-name::after{content:attr(data-n)}
+/* T21: the Welcome Plinth. The masters stand on a small clay pedestal in front of the entrance diorama. */
+.lx-plinth{position:absolute;z-index:2;right:calc(24% - 96px);bottom:14px;display:flex;align-items:flex-end;justify-content:center;gap:6px;padding:0 22px;min-width:150px}
+.lx-plinth-top{position:absolute;left:0;right:0;bottom:22px;height:26px;border-radius:50%;
+  background:radial-gradient(70% 90% at 50% 35%,#3a3350 0%,#262238 70%,#1b1829 100%);
+  box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--lx-a) 70%,transparent),inset 0 3px 6px rgba(255,255,255,.08)}
+.lx-plinth-face{position:absolute;left:0;right:0;bottom:0;height:35px;border-radius:0 0 50% 50% / 0 0 13px 13px;z-index:-1;
+  background:linear-gradient(180deg,#2a2540 0%,#17142a 100%);box-shadow:0 10px 18px -6px rgba(0,0,0,.65)}
+.lx-plinth-face span{position:absolute;left:0;right:0;bottom:6px;text-align:center;font:600 .58rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;color:color-mix(in srgb,var(--lx-a) 80%,#fff)}
+.lx-plinth:before{content:"";position:absolute;left:-10px;right:-10px;bottom:-6px;height:14px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(4px);z-index:-2}
+.lx-host{position:relative;z-index:1;display:block;width:64px;height:110px;margin-bottom:30px;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lx-host:after{content:"";position:absolute;left:12px;right:12px;bottom:-3px;height:8px;border-radius:50%;background:rgba(0,0,0,.42);z-index:-1}
+.lx-fig,.lx-breath{display:block;width:100%;height:100%;transform-origin:50% 100%}
+.lx-breath{animation:lxBreath 3.4s ease-in-out infinite}
+@keyframes lxBreath{0%,100%{transform:scale(1,1)}50%{transform:scale(.992,1.02)}}
+.lx-host .lx-sprite{width:100%;height:100%;background-repeat:no-repeat;background-size:500% 100%;background-position:0 0}
+.lx-host.lx-old .lx-sprite{background-size:300% auto;background-position:0 100%}
+.lx-host .lx-name{bottom:calc(100% + 4px)}
+.lx-host:focus-visible{outline:2px solid var(--lx-a);outline-offset:3px;border-radius:12px}
+.lx-host:focus-visible .lx-name{opacity:1}
+@media (hover:hover) and (pointer:fine){.lx-host:hover .lx-name{opacity:1}}
+.lx-hi{position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);margin:0;white-space:nowrap;pointer-events:none;
+  padding:6px 10px;border-radius:10px;background:#f6f1e6;color:#0b1222;font:600 .72rem/1.2 inherit;box-shadow:0 6px 14px -6px rgba(0,0,0,.6);
+  opacity:0;animation:lxHi 4.2s 1.1s ease forwards}
+.lx-hi:after{content:"";position:absolute;left:50%;top:100%;margin-left:-5px;border:5px solid transparent;border-top-color:#f6f1e6}
+@keyframes lxHi{0%{opacity:0;transform:translate(-50%,4px)}10%,85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
+@media (max-width:640px){
+  .lx-plinth{right:auto;left:50%;transform:translateX(-50%);bottom:10px}
+  .lx-host{width:56px;height:96px}
+}
+@media (prefers-reduced-motion:reduce){.lx-breath{animation:none}.lx-hi{display:none}}
+@media (max-width:640px){.lx-band .lx-stage{padding-bottom:178px}}
+/* T21 State Tree states for the plinth masters (lll-exhibit.js) */
+.lx-host{transition:transform 220ms cubic-bezier(.23,1,.32,1)}
+.lx-host[data-state="talk"] .lx-fig{animation:lxNod 1.8s ease-in-out infinite;transform-origin:50% 100%}
+.lx-host[data-state="wait"]{filter:saturate(.85) brightness(.92)}
+@keyframes lxNod{0%,100%{transform:none}30%{transform:rotate(-1.4deg) translateY(1px)}60%{transform:rotate(.8deg)}}
+@media (prefers-reduced-motion:reduce){.lx-host{transition:none}.lx-host[data-state="talk"] .lx-fig{animation:none}}
+/* T22: section guide plinth (a smaller band, no diorama) */
+.lx-band.lx-mini .lx-stage{min-height:0;padding-bottom:88px}
+.lx-band.lx-mini .lx-title{font-size:clamp(1.1rem,2.2vw,1.45rem)}
+.lx-go{text-decoration:none}
+@media (max-width:720px){.lx-band.lx-mini .lx-stage{padding-bottom:184px}}

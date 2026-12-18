@@ -1,0 +1,9 @@
+/* Accessible cross-wing investigations. No external assets or services required. */
+.crossroads-stage{background:radial-gradient(circle at 100% 0%,#1b525a 0%,transparent 50%),#10253a;border:1px solid #668496;border-radius:14px;margin:2.5rem 0;padding:clamp(1rem,3vw,2rem)}
+.crossroads-stage h2{font:normal clamp(1.5rem,3vw,2.4rem) Georgia,serif;color:#f4d79e}
+.stage-head{max-width:78ch}.stage-head p{line-height:1.7}.stage-question{border-left:3px solid #e6c586;padding:.6rem 1rem;background:#0c1929;font-style:italic}.stage-stops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.stage-stop{padding:1.2rem;border-radius:14px;background:#0a1e2f;border:1px solid #648398}.stage-stop h3{font-size:1.15rem;color:#eddaaf}.stage-stop p{color:#d7e8f5}.stage-stop a{font-weight:750}.stage-stop button,.crossroads-reset,.crossroads-open{color:#0b2431;background:#d7c58a;border:0;border-radius:8px;padding:.62rem 1rem;font-weight:800;cursor:pointer}
+.stage-stop button{margin-top:1rem;display:block;width:100%}.stage-stop button[aria-pressed="true"]{background:#a8edd2}.crossroads-open{margin-top:auto}.crossroads-open:focus-visible,.crossroads-reset:focus-visible,.stage-stop button:focus-visible{outline:3px solid #f9e6a2;outline-offset:3px}
+.crossroads-reset{background:#1a4252;color:#e4f7ff;border:1px solid #7b9eb3}.entry.selected{border-color:#e9ce8f;box-shadow:inset 0 0 0 1px #e9ce8f}.entry .actions{margin-top:auto} .entry .label{margin:0}.entry .mini-stat{font-size:.83rem;color:#bed9e8}.crossroads-stage a{color:#9ef0e4}
+@media(max-width:800px){.stage-stops{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.entry,.stage-stop{animation:none!important}}

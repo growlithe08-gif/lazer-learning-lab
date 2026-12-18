@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T09:00:00Z",
+  "title": "Design System: Lazer Learning Lab",
+  "extensions": {
+    "colorMeta": {
+      "museum-gold": { "role": "primary", "displayName": "Museum Gold", "canonical": "#D8B46A", "tonalRamp": ["#D4AF37", "#D8B46A", "#E8CF85"] },
+      "celestial": { "role": "secondary", "displayName": "Celestial Blue", "canonical": "#4A90E2", "tonalRamp": ["#4A90E2", "#8FBDF3"] },
+      "ink-midnight": { "role": "neutral", "displayName": "Ink Midnight", "canonical": "#0B1021", "tonalRamp": ["#070A14", "#0B1021", "#141A2E", "#1B2342"] }
+    },
+    "shadows": [
+      { "name": "lift", "value": "inset 0 1px 0 rgb(255 255 255 / .05), 0 16px 36px rgb(0 0 0 / .40)", "purpose": "Pressable cards and panels." },
+      { "name": "glow-gold", "value": "0 0 38px rgb(212 175 55 / .22)", "purpose": "The one focused or featured item." }
+    ],
+    "motion": [
+      { "name": "spring-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Every enter, hover and press transition." },
+      { "name": "press", "value": "scale(0.985), 120ms", "purpose": "Tactile press feedback." }
+    ],
+    "breakpoints": [ { "name": "phone", "value": "375px" }, { "name": "desktop", "value": "1280px" } ],
+    "lighting": {
+      "key": "#FFE3B0 from upper left, about 35 degrees",
+      "bounce": "#3A5A9A at low alpha on shadow sides",
+      "contactShadow": "soft ellipse under every standing thing, offset down-right",
+      "haze": "distant layers fade toward the sky colour",
+      "speculars": "gold streak, glass and water reflection band, foliage warm rim, strata top edge",
+      "vignette": "gentle darkening at the frame edge"
+    }
+  },
+  "components": [
+    { "name": "Primary Button", "kind": "button", "refersTo": "button-primary", "description": "One primary action per view.", "html": "<button class=\"ds-btn\">Begin exploring</button>", "css": ".ds-btn{background:#D8B46A;color:#070A14;border:0;border-radius:999px;padding:10px 20px;font:600 14px/1 system-ui;transition:transform .16s cubic-bezier(.22,1,.36,1)}.ds-btn:hover{transform:translateY(-2px)}.ds-btn:active{transform:scale(.985)}.ds-btn:focus-visible{outline:2px solid #E8CF85;outline-offset:3px}" },
+    { "name": "Plaque", "kind": "card", "refersTo": "plaque", "description": "Museum label for a fact or exhibit.", "html": "<div class=\"ds-plaque\"><b>Aardvark</b><small>Mammalia · Tubulidentata · Orycteropodidae</small></div>", "css": ".ds-plaque{display:grid;gap:4px;background:#0B1021;color:#E8CF85;border:1px solid rgb(212 175 55 / .38);border-radius:10px;padding:12px 16px;font:600 15px Georgia,serif}.ds-plaque small{font:500 11px ui-monospace,monospace;color:#BCC5DA;letter-spacing:.06em}" }
+  ],
+  "narrative": {
+    "northStar": "The Night-Lit Toy Museum",
+    "overview": "A museum after hours: dark halls, warm gold lamps and handmade dioramas lit like exhibits in a case. The page stays quiet so the dioramas carry the depth.",
+    "keyCharacteristics": ["Obsidian and navy grounds with warm gold", "One warm key light, cool bounce, contact shadows", "Short eased-out motion, off under reduced motion"],
+    "rules": [ { "name": "The Lamp Rule", "body": "Gold is light, not paint.", "section": "colors" }, { "name": "The No-Violet Rule", "body": "No violet in the Lab's own design; Wing 07 lavender is its emblem only.", "section": "colors" } ],
+    "dos": ["Do light every scene with warm key, cool bounce, contact shadows and haze."],
+    "donts": ["Don't use neon gradients, violet, glassmorphism or bounce easing.", "Don't float a figure without a contact shadow."]
+  }
+}

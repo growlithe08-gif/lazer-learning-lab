@@ -1,0 +1,33 @@
+.pp-hero{padding:1.2rem 1rem;margin:0 16px 1rem;border-radius:14px;background:linear-gradient(135deg,#1b1740,#0b1021 70%);border:1px solid rgba(159,216,255,.5)}
+.pp-kick{font:600 .72rem/1 monospace;letter-spacing:.14em;color:#9fd8ff}.pp-hero h1{margin:.4rem 0;font-size:clamp(1.6rem,5vw,2.6rem)}.pp-hero p{max-width:70ch}
+#pp-root{padding:0 16px;max-width:1200px;margin:0 auto;box-sizing:border-box}
+.pp-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-end}.pp-bar label{display:flex;flex-direction:column;gap:.2rem;font-size:.8rem}
+.pp-bar input[type=search]{min-height:44px;min-width:min(320px,100%);padding:.3rem .6rem;border-radius:8px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3);color:inherit;font:inherit}
+.pp-chips{display:flex;flex-wrap:wrap;gap:6px}.pp-chip,.pp-btn,.pp-az-b{min-height:40px;padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:inherit;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.pp-chip[aria-pressed=true],.pp-az-b[aria-pressed=true]{background:rgba(159,216,255,.25);border-color:#9fd8ff}
+.pp-az{display:flex;flex-wrap:wrap;gap:4px;margin:.6rem 0}.pp-az-b{min-height:36px;min-width:36px;justify-content:center;padding:.1rem .4rem;font-size:.8rem}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.pp-card{display:flex;flex-direction:column;gap:.3rem;padding:.8rem;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:inherit;text-decoration:none;min-height:44px}
+.pp-card:hover,.pp-card:focus-visible{border-color:#9fd8ff;outline:2px solid #9fd8ff}.pp-card small{opacity:.75;overflow-wrap:anywhere}
+.pp-bs{display:flex;flex-wrap:wrap;gap:4px;margin:.2rem 0}.pp-b{font-size:.68rem;padding:.1rem .5rem;border-radius:999px;border:1px solid currentColor}
+.pp-f1{color:#ff8a8a}.pp-ath{color:#8fe3a8}.pp-chef{color:#ffcf7a}.pp-nobel{color:#eac88c}.pp-mem{color:#c9b6ff}.pp-osc{color:#9fd8ff}
+.pp-more,.pp-back{text-align:center;margin:.8rem 0}.pp-back{text-align:left}
+.pp-person h2{font-size:clamp(1.5rem,4vw,2.2rem);margin:.2rem 0}.pp-person h2:focus{outline:none}
+.pp-sec{margin:1rem 0;padding:.8rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04)}.pp-sec h3{margin:0 0 .3rem;font-size:1rem}
+.pp-act{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.pp-go{border-color:#9fd8ff}
+.pp-t{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:.6rem}.pp-t th{text-align:left;padding:.4rem;border-bottom:1px solid rgba(255,255,255,.3)}.pp-t td{padding:.4rem;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top}.pp-win td{background:rgba(234,200,140,.08)}.pp-t a{color:#9fd8ff}
+.pp-osc-t{flex-basis:100%;overflow-x:auto}.pp-fine{opacity:.75;font-size:.8rem;margin:1.2rem 0 2rem}
+@media(max-width:640px){.pp-t thead{display:none}.pp-t,.pp-t tbody,.pp-t tr,.pp-t td{display:block;width:100%;box-sizing:border-box}.pp-t td{border:0;padding:.15rem .3rem;overflow-wrap:anywhere}.pp-t td:before{content:attr(data-l) ": ";opacity:.6;font-size:.75rem}.pp-t tr{border-bottom:1px solid rgba(255,255,255,.2);padding:.3rem 0}}
+.pp-dates{display:flex;flex-wrap:wrap;gap:8px 28px;margin:.4rem 0 1rem}.pp-dates div{min-width:150px}.pp-dates dt{font:600 .7rem ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#c8d6e5}.pp-dates dd{margin:2px 0 0;font-size:1rem}
+
+/* T9a: chef dossier inside the People Registry */
+.pp-chef-d{margin-top:14px}
+.pp-chef-dossier h4{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:1.05rem;margin:18px 0 8px;color:#f1e3bd}
+.pp-chef-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 12px}
+.pp-chef-facts div{border:1px solid var(--hair,rgba(255,255,255,.1));border-radius:var(--r-inner,10px);padding:10px 12px;background:rgba(255,255,255,.02)}
+.pp-chef-facts dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#aab4ca}
+.pp-chef-facts dd{margin:4px 0 0;color:#f4efe2}
+.pp-chef-bio{max-width:70ch;line-height:1.6}
+.pp-chef-list{margin:0;padding-left:1.1rem;line-height:1.6}
+.pp-chef-list small{color:#98a2ba}
+.pp-dsrc{margin:-.6rem 0 1rem;font-size:.8rem;opacity:.75}

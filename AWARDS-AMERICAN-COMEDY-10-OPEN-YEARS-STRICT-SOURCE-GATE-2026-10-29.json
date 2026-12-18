@@ -1,0 +1,2529 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "american-comedy",
+  "outcome": "NOT_FULLY_CERTIFIED",
+  "reason": "Ten annual ceremony-wide independent category and winner lists still lack full original archival checks. Partial confirmations cannot prove there were no extra omitted categories, specials, or no-award distinctions.",
+  "openYears": [
+    1990,
+    1991,
+    1992,
+    1993,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000
+  ],
+  "indexedRowsInOpenYears": 157,
+  "rowsWithAtLeastOneNamedIndependentWitness": 155,
+  "rowsWithoutAnyNamedIndependentWitness": 2,
+  "rowsWithSecondaryOnlyWitness": 70,
+  "rowsWithoutOriginalOrContemporaryWitness": 72,
+  "rowsCorroboratedContemporary": 67,
+  "rowsCorroboratedStandupSpecialist": 20,
+  "verifiedWholeCeremoniesFromExistingFixtures": [
+    1987,
+    1988,
+    1989,
+    1994,
+    2001,
+    2014
+  ],
+  "session2SourcesCount": 37,
+  "periodNamedWithUnclearExactAwardCategory": 2,
+  "disputedNewWitnesses": 2,
+  "openYearInventories": [
+    {
+      "year": 1990,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 14,
+      "stillWithoutIndependentNamedWitness": 1,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Billy Crystal",
+          "work": "When Harry Met Sally...",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Meg Ryan",
+          "work": "When Harry Met Sally...",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "John Goodman",
+          "work": "Roseanne",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Tracey Ullman",
+          "work": "The Tracey Ullman Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Rick Moranis",
+          "work": "Parenthood",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001548/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Julie Kavner",
+          "work": "New York Stories",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "Dana Carvey",
+          "work": "Saturday Night Live",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001022/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Julie Kavner",
+          "work": "The Tracey Ullman Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1990-03-12-ca-93-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Robin Williams",
+          "work": "Comic Relief III",
+          "note": "",
+          "witnesses": [],
+          "stillNeedsIndependentWinnerWitness": true,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Carol Burnett",
+          "work": "Julie & Carol: Together Again",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0000993/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Garry Marshall",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_named_recipient",
+              "url": "https://www.upi.com/Archives/1990/03/11/People/5550637131600/",
+              "notes": "Period UPI reports Garry Marshall as lifetime achievement; site maps the separate Lifetime Creative Achievement recognition to Creative Achievement."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Art Carney",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_named_recipient",
+              "url": "https://www.upi.com/Archives/1990/03/11/People/5550637131600/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "club-male",
+          "category": "Comedy Club Stand-Up Comic — Male (1988–1991)",
+          "recipient": "Jeff Foxworthy",
+          "work": "",
+          "note": "Comedy Club Stand-Up Comic of the Year",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "club-female",
+          "category": "Comedy Club Stand-Up Comic — Female (1988–1991)",
+          "recipient": "Rita Rudner",
+          "work": "",
+          "note": "Comedy Club Stand-Up Comic of the Year",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Betty White",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_named_recipient",
+              "url": "https://www.upi.com/Archives/1990/03/11/People/5550637131600/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 15,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Macaulay Culkin",
+          "work": "Home Alone",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Meryl Streep",
+          "work": "Postcards From The Edge",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Ted Danson",
+          "work": "Cheers",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Tracey Ullman",
+          "work": "The Tracey Ullman Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Al Pacino",
+          "work": "Dick Tracy",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Whoopi Goldberg",
+          "work": "Ghost",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "Dana Carvey",
+          "work": "Saturday Night Live",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Estelle Getty",
+          "work": "The Golden Girls",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Jonathan Winters",
+          "work": "Jonathan Winters and His Traveling Road Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Lily Tomlin",
+          "work": "An Evening With... Friends of the Environment",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Carl Reiner",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.paleycenter.org/collection/item?item=T%3A21522&p=51&q=fred"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Jack Lemmon",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "club-male",
+          "category": "Comedy Club Stand-Up Comic — Male (1988–1991)",
+          "recipient": "Dennis Wolfberg",
+          "work": "",
+          "note": "Comedy Club Stand-Up Comic of the Year",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "club-female",
+          "category": "Comedy Club Stand-Up Comic — Female (1988–1991)",
+          "recipient": "Ellen DeGeneres",
+          "work": "",
+          "note": "Comedy Club Stand-Up Comic of the Year",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Doris Day",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1991/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 15,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Billy Crystal",
+          "work": "City Slickers",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1992-03-30-ca-149-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Lily Tomlin",
+          "work": "The Search for Signs of Intelligent Life in the Universe",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1992-03-30-ca-149-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Jerry Seinfeld",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1992-03-30-ca-149-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Candice Bergen",
+          "work": "Murphy Brown",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1992-03-30-ca-149-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Jack Palance",
+          "work": "City Slickers",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001588/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Mercedes Ruehl",
+          "work": "The Fisher King",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001689/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "Jason Alexander",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0004517/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Estelle Getty",
+          "work": "The Golden Girls",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/title/tt0088526/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Billy Crystal",
+          "work": "The 63rd Annual Academy Awards",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1992-03-30-ca-149-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Tracey Ullman",
+          "work": "Funny Women of Television",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.traceyullman.net/p/about_4.html",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Penny Marshall",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_named_recipient_disputed",
+              "url": "https://www.imdb.com/name/nm0001508/awards/",
+              "notes": "DISPUTED: IMDb calls this a winner; Encyclopedia.com calls it a nomination; unresolved until original-broadcast or organiser evidence."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Johnny Carson",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001992/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Phyllis Diller",
+          "work": "",
+          "note": "Ceremony year 1992; Smithsonian trophy dates artifact 1991 — conflicting year labels documented",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.biography.com/actors/phyllis-diller",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Bill Engvall",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Cathy Ladman",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 15,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Joe Pesci",
+          "work": "My Cousin Vinny",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Whoopi Goldberg",
+          "work": "Sister Act",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Jerry Seinfeld",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Roseanne Barr",
+          "work": "Roseanne",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Tom Hanks",
+          "work": "A League of Their Own",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/title/tt0104694/awards/",
+              "notes": "Independently corroborated also by tom-hanks.net biography, derivative of indexed data."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Kathy Najimy",
+          "work": "Sister Act",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "Jason Alexander",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Julia Louis-Dreyfus",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Billy Crystal",
+          "work": "The 64th Annual Academy Awards",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Bette Midler",
+          "work": "The Tonight Show Starring Johnny Carson: 2nd to Last Tonight Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/title/tt0055708/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Billy Crystal",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Richard Pryor",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Shirley MacLaine",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1993-03-02-ca-30-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Richard Jeni",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Pam Stone",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 14,
+      "stillWithoutIndependentNamedWitness": 1,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Tom Hanks",
+          "work": "Forrest Gump",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Jamie Lee Curtis",
+          "work": "True Lies",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Kelsey Grammer",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Helen Hunt",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Martin Landau",
+          "work": "Ed Wood",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Dianne Wiest",
+          "work": "Bullets Over Broadway",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Julia Louis-Dreyfus",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "David Letterman",
+          "work": "Late Show with David Letterman: Video Special",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001468/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Ellen DeGeneres",
+          "work": "The 46th Annual Primetime Emmy Awards",
+          "note": "",
+          "witnesses": [],
+          "stillNeedsIndependentWinnerWitness": true,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Rodney Dangerfield",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Bob Hope",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Audrey Meadows",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "George Wallace",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            },
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Margaret Smith",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1995-02-28-ca-36814-story.html"
+            },
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "indexedWinnerRecords": 16,
+      "independentlyWitnessedRows": 16,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "John Travolta",
+          "work": "Get Shorty",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Alicia Silverstone",
+          "work": "Clueless",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Kelsey Grammer",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Helen Hunt",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Dennis Farina",
+          "work": "Get Shorty",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Bette Midler",
+          "work": "Get Shorty",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Christine Baranski",
+          "work": "Cybill",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Dennis Miller",
+          "work": "Dennis Miller: State of the Union Undressed",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Tracey Ullman",
+          "work": "Women of the Night IV",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "James Burrows",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Milton Berle",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Anne Bancroft",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1996-02-13-ca-35200-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Debbie Reynolds",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_named_recipient_disputed",
+              "url": "https://www.sagaftra.org/debbie-reynolds-be-honored-2014-sag-life-achievement-award-0",
+              "notes": "CONFLICT: SAG-AFTRA describes both 1996 and 1997, while estate lists 1997 only. This witness does not settle 1996 year."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Brian Regan",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Kathleen Madigan",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "indexedWinnerRecords": 18,
+      "independentlyWitnessedRows": 18,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Nathan Lane",
+          "work": "The Birdcage",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1997-02-11-ca-27564-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Frances McDormand",
+          "work": "Fargo",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1997-02-11-ca-27564-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "John Lithgow",
+          "work": "3rd Rock from the Sun",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1997-02-11-ca-27564-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Rosie O'Donnell",
+          "work": "The Rosie O'Donnell Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-1997-02-11-ca-27564-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-series",
+          "category": "Funniest Television Series",
+          "recipient": "3rd Rock from the Sun",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Cuba Gooding Jr.",
+          "work": "Jerry Maguire",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Dianne Wiest",
+          "work": "The Birdcage",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Julia Louis-Dreyfus",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "George Carlin",
+          "work": "George Carlin Back in Town",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Kathy Bates",
+          "work": "The Late Shift",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-male",
+          "category": "Funniest Male Guest Appearance in a TV Series",
+          "recipient": "Mel Brooks",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-female",
+          "category": "Funniest Female Guest Appearance in a TV Series",
+          "recipient": "Carol Burnett",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Rob Reiner",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Walter Matthau",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-female",
+          "category": "Lifetime Achievement Award in Comedy – Female",
+          "recipient": "Debbie Reynolds",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/1997/1"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Craig Shoemaker",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Wendy Liebman",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "indexedWinnerRecords": 16,
+      "independentlyWitnessedRows": 16,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Jack Nicholson",
+          "work": "As Good as It Gets",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0119822/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Helen Hunt",
+          "work": "As Good as It Gets",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0119822/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Garry Shandling",
+          "work": "The Larry Sanders Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0788009/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Tracey Ullman",
+          "work": "Tracey Takes On...",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.traceyullman.net/p/about_4.html",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Rupert Everett",
+          "work": "My Best Friend's Wedding",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0000391/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Joan Cusack",
+          "work": "In & Out",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0000349/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_named_recipient",
+              "url": "https://www.latimes.com/archives/la-xpm-1998-mar-15-tv-29507-story.html",
+              "notes": "Period preview says he earned television honors; 1998 specific award identity is backed by annual-indexed records, so this is named winner but the article itself does not label his category."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Julia Louis-Dreyfus",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/title/tt0098904/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "George Carlin",
+          "work": "George Carlin: 40 Years of Comedy",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0137506/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Bette Midler",
+          "work": "Bette Midler in Concert: Diva Las Vegas",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.aceshowbiz.com/celebrity/bette_midler/awards.html",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-male",
+          "category": "Funniest Male Guest Appearance in a TV Series",
+          "recipient": "Jerry Stiller",
+          "work": "Seinfeld",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.tvguide.com/celebrities/jerry-stiller/bio/3000188879/",
+              "notes": "Annual person biography explicitly says 1998 American Comedy guest award winner; not original broadcast."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-female",
+          "category": "Funniest Female Guest Appearance in a TV Series",
+          "recipient": "Carol Burnett",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_named_recipient",
+              "url": "https://www.latimes.com/archives/la-xpm-1998-mar-15-tv-29507-story.html",
+              "notes": "Period preview says she earned television honors; annual records supply guest role classification."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Frank Oz",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.washingtonpost.com/archive/lifestyle/tv/1998/03/15/american-comedy-awards/0de095bd-74ad-4c5f-b570-401fa9f258d9/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Jerry Lewis",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/jerry-lewis",
+              "notes": "Independent encyclopaedia biography lists the 1998 American Comedy Lifetime Achievement award."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Jeff Dunham",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Mary Ellen Hooper",
+          "work": "",
+          "note": "Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "indexedWinnerRecords": 17,
+      "independentlyWitnessedRows": 17,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Roberto Benigni",
+          "work": "Life Is Beautiful",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0118799/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Cameron Diaz",
+          "work": "There's Something About Mary",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0129387/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Garry Shandling",
+          "work": "The Larry Sanders Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0788009/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Tracey Ullman",
+          "work": "Tracey Takes On...",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.traceyullman.net/p/about_4.html",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "Bill Murray",
+          "work": "Rushmore",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/title/tt0128445/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Kathy Bates",
+          "work": "Primary Colors",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0000870/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0001383/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Doris Roberts",
+          "work": "Everybody Loves Raymond",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0005368/awards/",
+              "notes": ""
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Billy Crystal",
+          "work": "The 70th Annual Academy Awards",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0284808/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Carol Burnett",
+          "work": "The Marriage Fool",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_named_recipient_disputed",
+              "url": "https://www.imdb.com/name/nm0000993/awards/",
+              "notes": "The Carol Burnett entry has a DISPUTED 1999 possible co-winner Rosie O’Donnell: IMDb recipient pages say tie, while another historical compilation calls Rosie a nominee. Original broadcaster confirmation required."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-male",
+          "category": "Funniest Male Guest Appearance in a TV Series",
+          "recipient": "David Duchovny",
+          "work": "The Larry Sanders Show",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "independent_secondary_recipient_or_title_index",
+              "url": "https://www.imdb.com/name/nm0000141/awards/",
+              "notes": "Reviewable, not original organiser contemporary record."
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-female",
+          "category": "Funniest Female Guest Appearance in a TV Series",
+          "recipient": "Tracey Ullman",
+          "work": "Ally McBeal",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/title/tt0118254/awards/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "creative-achievement",
+          "category": "Creative Achievement Award",
+          "recipient": "Barry Levinson",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.washingtonpost.com/archive/lifestyle/tv/1999/03/14/american-comedy-awards/59773e94-36c6-4921-bc68-0d2a367c399a/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "John Pinette",
+          "work": "",
+          "note": "Tie — Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-male",
+          "category": "Stand-Up Comic Audience Award — Male (1992–1999)",
+          "recipient": "Robert Schimmel",
+          "work": "",
+          "note": "Tie — Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Etta May",
+          "work": "",
+          "note": "Tie — Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "audience-standup-female",
+          "category": "Stand-Up Comic Audience Award — Female (1992–1999)",
+          "recipient": "Felicia Michaels",
+          "work": "",
+          "note": "Tie — Stand-Up Comic Audience Award",
+          "witnesses": [
+            {
+              "type": "period_standup_trade_archive",
+              "url": "https://www.sheckymagazine.com/aca.htm"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "indexedWinnerRecords": 15,
+      "independentlyWitnessedRows": 15,
+      "stillWithoutIndependentNamedWitness": 0,
+      "requiresCompleteOriginalCeremonyInventory": true,
+      "rows": [
+        {
+          "categoryId": "film-actor",
+          "category": "Funniest Actor in a Motion Picture (Leading Role)",
+          "recipient": "Mike Myers",
+          "work": "Austin Powers: The Spy Who Shagged Me",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-actress",
+          "category": "Funniest Actress in a Motion Picture (Leading Role)",
+          "recipient": "Annette Bening",
+          "work": "American Beauty",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actor",
+          "category": "Funniest Male Performer in a TV Series (Leading Role)",
+          "recipient": "Ray Romano",
+          "work": "Everybody Loves Raymond",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-actress",
+          "category": "Funniest Female Performer in a TV Series (Leading Role)",
+          "recipient": "Tracey Ullman",
+          "work": "Tracey Takes On...",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film",
+          "category": "Funniest Motion Picture",
+          "recipient": "Analyze This",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-series",
+          "category": "Funniest Television Series",
+          "recipient": "Frasier",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actor",
+          "category": "Funniest Supporting Actor in a Motion Picture",
+          "recipient": "John Malkovich",
+          "work": "Being John Malkovich",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "film-supp-actress",
+          "category": "Funniest Supporting Actress in a Motion Picture",
+          "recipient": "Joan Cusack",
+          "work": "Runaway Bride",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actor",
+          "category": "Funniest Supporting Male Performer in a TV Series",
+          "recipient": "David Hyde Pierce",
+          "work": "Frasier",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-supp-actress",
+          "category": "Funniest Supporting Female Performer in a TV Series",
+          "recipient": "Lisa Kudrow",
+          "work": "Friends",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-male",
+          "category": "Funniest Male Performer in a TV Special",
+          "recipient": "Chris Rock",
+          "work": "Chris Rock: Bigger & Blacker",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-special-female",
+          "category": "Funniest Female Performer in a TV Special",
+          "recipient": "Kathy Bates",
+          "work": "Annie",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-male",
+          "category": "Funniest Male Guest Appearance in a TV Series",
+          "recipient": "Mel Brooks",
+          "work": "Mad About You",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "tv-guest-female",
+          "category": "Funniest Female Guest Appearance in a TV Series",
+          "recipient": "Betty White",
+          "work": "Ally McBeal",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "original_contemporary_or_broadcast_archive",
+              "url": "https://www.latimes.com/archives/la-xpm-2000-feb-08-ca-62067-story.html"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        },
+        {
+          "categoryId": "lifetime-achievement-male",
+          "category": "Lifetime Achievement Award in Comedy – Male",
+          "recipient": "Steve Martin",
+          "work": "",
+          "note": "",
+          "witnesses": [
+            {
+              "type": "secondary_indexed_annual_event_database_not_original_organiser",
+              "url": "https://www.imdb.com/event/ev0000019/2000/1/"
+            }
+          ],
+          "stillNeedsIndependentWinnerWitness": false,
+          "originalFullCeremonyArchiveReconciled": false
+        }
+      ]
+    }
+  ],
+  "sourceManifest": [
+    "AWARDS-AMERICAN-COMEDY-1987-2001-STANDUP-ORIGINAL-TAXONOMY-CHECK.json",
+    "AWARDS-AMERICAN-COMEDY-PARTIAL-CONTEMPORARY-NEWS-WITNESSES-2026-10-29.json",
+    "AWARDS-AMERICAN-COMEDY-38-SECONDARY-NAMED-WINNER-CHECKS-2026-10-29.json",
+    "AWARDS-AMERICAN-COMEDY-ORIGINAL-NEWSPAPER-CATEGORY-NOTICES-2026-10-29.json",
+    "AWARDS-AMERICAN-COMEDY-SESSION2-37-SOURCE-REVIEWED-WITNESSES.json"
+  ],
+  "specificConflicts": [
+    "1996/1997 Debbie Reynolds dual-year credit versus personal official 1997-only; original presenting footage needed",
+    "1992 Penny Marshall Creative Achievement recipient classification reported inconsistently; organizer award/show original needed"
+  ]
+}

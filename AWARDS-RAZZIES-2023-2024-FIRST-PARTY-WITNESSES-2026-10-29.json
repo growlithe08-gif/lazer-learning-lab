@@ -1,0 +1,113 @@
+{
+  "program": "razzies",
+  "years": [
+    2023,
+    2024
+  ],
+  "verifiedAsOf": "2026-10-29",
+  "scope": "43rd/44th original organisers’ complete winner rosters, including exceptional self-awarded 2023 Worst Actress and 2024 Worst Screen Couple naming. Historical 1981–2022 remains outside this scope.",
+  "sources": [
+    {
+      "year": 2023,
+      "url": "https://razzies.com/razz-newz.html",
+      "originalCategoryNote": "2023 Worst Actress specifically awarded to the organising Razzies for their nomination mistake."
+    },
+    {
+      "year": 2024,
+      "url": "https://www.razzies.com/razz-blogz/category/all",
+      "originalCategoryNote": "2024 source called the Screen Combo prize SCREEN COUPLE; site groups it with the continuing Screen Combo historical family."
+    }
+  ],
+  "ceremonies": [
+    {
+      "year": 2023,
+      "sourceWinners": [
+        {
+          "categoryId": "worst-picture",
+          "winner": "Blonde"
+        },
+        {
+          "categoryId": "worst-actor",
+          "winner": "Jared Leto"
+        },
+        {
+          "categoryId": "worst-actress",
+          "winner": "The Razzies"
+        },
+        {
+          "categoryId": "worst-director",
+          "winner": "Colson Baker (aka Machine Gun Kelly) and Mod Sun"
+        },
+        {
+          "categoryId": "worst-screenplay",
+          "winner": "Blonde"
+        },
+        {
+          "categoryId": "worst-supporting-actor",
+          "winner": "Tom Hanks"
+        },
+        {
+          "categoryId": "worst-supporting-actress",
+          "winner": "Adria Arjona"
+        },
+        {
+          "categoryId": "worst-screen-combo",
+          "winner": "Tom Hanks and his latex-laden face (and ludicrous accent)"
+        },
+        {
+          "categoryId": "worst-prequel-sequel",
+          "winner": "Disney's Pinocchio"
+        },
+        {
+          "categoryId": "redeemer",
+          "winner": "Colin Farrell"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "sourceWinners": [
+        {
+          "categoryId": "worst-picture",
+          "winner": "Winnie-the-Pooh: Blood and Honey"
+        },
+        {
+          "categoryId": "worst-actor",
+          "winner": "Jon Voight"
+        },
+        {
+          "categoryId": "worst-actress",
+          "winner": "Megan Fox"
+        },
+        {
+          "categoryId": "worst-director",
+          "winner": "Rhys Frake-Waterfield"
+        },
+        {
+          "categoryId": "worst-screenplay",
+          "winner": "Winnie-the-Pooh: Blood and Honey"
+        },
+        {
+          "categoryId": "worst-supporting-actor",
+          "winner": "Sylvester Stallone"
+        },
+        {
+          "categoryId": "worst-supporting-actress",
+          "winner": "Megan Fox"
+        },
+        {
+          "categoryId": "worst-screen-combo",
+          "winner": "Pooh and Piglet as Blood-Thirsty Slasher/Killers"
+        },
+        {
+          "categoryId": "worst-prequel-sequel",
+          "winner": "Winnie-the-Pooh: Blood and Honey"
+        },
+        {
+          "categoryId": "redeemer",
+          "winner": "Fran Drescher"
+        }
+      ]
+    }
+  ]
+}

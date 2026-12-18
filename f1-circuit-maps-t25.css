@@ -1,0 +1,22 @@
+/* T25 F1 circuit maps grid */
+.f1m{max-width:1180px;margin:2.2rem auto;padding:0 clamp(14px,3vw,24px)}
+.f1m-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.6rem 1.4rem;margin-bottom:1.1rem}
+.f1m-head h2{margin:.2rem 0 .3rem}
+.f1m-head p{margin:0;max-width:60ch;color:#e9dfc8}
+.f1m-head strong{color:#d8b46a;font-size:1.05rem}
+.f1m-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.f1m-card{background:linear-gradient(180deg,#0f1e31,#0a1524);border:1px solid rgba(216,180,106,.32);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform 200ms cubic-bezier(.23,1,.32,1),border-color 200ms ease}
+@media (hover:hover) and (pointer:fine){.f1m-card:hover{transform:translateY(-2px);border-color:rgba(216,180,106,.7)}}
+.f1m-card svg{display:block;width:100%;aspect-ratio:1;background:radial-gradient(circle at 50% 40%,#183049,#0b1626 70%)}
+.f1m-kerb{fill:none;stroke:#d8b46a;stroke-width:4.2;stroke-linejoin:round;opacity:.55}
+.f1m-road{fill:none;stroke:#f6ecd6;stroke-width:1.8;stroke-linejoin:round}
+.f1m-start{fill:#e2463b;stroke:#fff;stroke-width:.8}
+.f1m-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.f1m-round{font:700 .72rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d8b46a}
+.f1m-body h3{margin:0;font-size:1.02rem;color:#f6ecd6}
+.f1m-body p{margin:0;color:#c9bfa8;font-size:.9rem}
+.f1m-body dl{display:flex;gap:16px;margin:.35rem 0 .5rem}
+.f1m-body dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:#a99f8a}
+.f1m-body dd{margin:0;font-weight:700;color:#f6ecd6}
+.f1m-body a{margin-top:auto;font-weight:700;color:#d8b46a!important;min-height:44px;display:flex;align-items:center}
+.f1m-note{margin-top:1rem;font-size:.85rem;color:#b9ae99}

@@ -1,0 +1,21 @@
+/* T8co Evening Awards Gala */
+.ag-hall{position:relative;overflow:hidden;max-width:1180px;margin:18px auto;padding:30px 24px 0;border-radius:14px;border:1px solid #8a1d3a;background:radial-gradient(ellipse at 50% 0,#4a1226,#14081a 70%);color:#f4f2eb}
+.ag-hall h2{font:700 clamp(1.8rem,3.6vw,2.6rem)/1.1 Georgia,serif;margin:.3rem 0 .5rem;color:#fff}.ag-hall p{max-width:760px;color:#f0dbe3}
+.ag-kick{font:600 .74rem/1.3 ui-monospace,monospace;letter-spacing:.14em;color:#ffd27a;text-transform:uppercase}
+.ag-beams i{position:absolute;top:-30px;width:90px;height:300px;background:linear-gradient(180deg,rgba(255,236,170,.4),transparent);transform-origin:top;pointer-events:none}
+.ag-beams i:nth-child(1){left:12%;transform:rotate(14deg)}.ag-beams i:nth-child(2){left:48%;transform:rotate(-4deg)}.ag-beams i:nth-child(3){right:10%;transform:rotate(-16deg)}
+.ag-stage{position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:16px}
+.ag-trophy{position:relative;display:grid;gap:2px;text-align:center;padding:6px 8px 12px;border-radius:14px;border:1px solid rgba(255,210,122,.35);background:rgba(10,4,14,.5);color:#f4f2eb;cursor:pointer;font:inherit}
+.ag-trophy:hover,.ag-trophy:focus-visible{border-color:#ffd27a;outline:none;background:rgba(74,18,38,.55)}.ag-trophy svg{width:100%;height:auto;display:block}.ag-trophy b{font:700 .95rem Georgia,serif;color:#fff}.ag-trophy small{color:#f0dbe3}
+.ag-spot{position:absolute;left:50%;top:0;width:80%;height:60%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 0,rgba(255,236,170,.28),transparent 70%);pointer-events:none}
+.ag-carpet{height:26px;margin:18px -24px 0;background:repeating-linear-gradient(90deg,#9a1230 0 40px,#7a0e26 40px 80px);border-top:3px solid #ffd27a;box-shadow:inset 0 8px 14px rgba(0,0,0,.4)}
+.ag-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:10px auto;padding:6px 16px;border-radius:14px;border:1px solid #8a1d3a;background:linear-gradient(90deg,#4a1226,#14081a);border-bottom:4px solid #9a1230}
+.ag-home{color:#fff;text-decoration:none;display:grid}.ag-home b{font:700 1rem Georgia,serif}.ag-home small{color:#ffd27a}.ag-row{display:flex;gap:2px}.ag-row svg{width:54px;height:auto}
+@media(max-width:700px){.ag-row{display:none}.ag-hall{margin:14px 12px;padding:22px 16px 0}.ag-carpet{margin:18px -16px 0}}
+.ag-modal{position:fixed;inset:0;z-index:2000;background:rgba(4,2,8,.86);display:flex;align-items:center;justify-content:center;padding:14px}.ag-modal[hidden]{display:none}
+.ag-m{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;max-width:900px;width:100%;max-height:92vh;overflow:auto;background:radial-gradient(ellipse at 50% 0,#4a1226,#14081a 75%);border:2px solid #ffd27a;border-radius:14px;padding:22px;color:#f4f2eb}
+.ag-big{background:radial-gradient(ellipse at 50% 20%,rgba(255,236,170,.25),transparent 70%);border-radius:10px;align-self:start}.ag-big svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.ag-m{grid-template-columns:1fr;padding:16px}}
+.ag-m h2{font:700 1.5rem/1.15 Georgia,serif;margin:.2rem 0 .5rem;color:#fff}.ag-m dl{margin:10px 0;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,2fr);gap:6px 14px}.ag-m dt{color:#ffd27a;font:600 .74rem ui-monospace,monospace;text-transform:uppercase}.ag-m dd{margin:0;overflow-wrap:anywhere}
+.ag-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid #ffd27a;background:#14081a;color:#fff;font-size:1.3rem;cursor:pointer;z-index:2}
+.ag-btn{display:inline-block;margin:4px 6px 0 0;padding:9px 14px;border:1px solid #ffd27a;border-radius:10px;color:#fff;text-decoration:none;font:700 .85rem system-ui;background:#2a0f1c}

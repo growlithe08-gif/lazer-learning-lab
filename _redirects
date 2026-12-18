@@ -1,0 +1,45 @@
+# T12 security: developer folders and notes are never public pages, even if they are uploaded by mistake.
+/.claude/* /404.html 404!
+/.mcp.json /404.html 404!
+/.git/* /404.html 404!
+/.gitignore /404.html 404!
+/qa/* /404.html 404!
+/scripts/* /404.html 404!
+/beam-server/* /404.html 404!
+/netlify/* /404.html 404!
+/lll3d-src/* /404.html 404!
+/dist/* /404.html 404!
+/README.md /404.html 404!
+/PRODUCT.md /404.html 404!
+/DATA-FIRST-ARCHIVE-POLICY-2026-10-30.md /404.html 404!
+/PROGRESS-80-SOURCES.md /404.html 404!
+/PROGRESS-81-SOURCES.md /404.html 404!
+/PROGRESS-82-SOURCES.md /404.html 404!
+/PROGRESS-83-SOURCES.md /404.html 404!
+/PROGRESS-84-SOURCES.md /404.html 404!
+/PROGRESS-85-SOURCES.md /404.html 404!
+/lazer-learning-lab-T8ay.zip /404.html 404!
+/lazer-learning-lab-T8ba.zip /404.html 404!
+
+/circuits-stadiums.html /f1.html 301
+/sports-championships.html /wing-experiences.html?wing=6 301
+/sports-command-centre.html /wing-experiences.html?wing=6 301
+/sports-comparison-lab.html /wing-experiences.html?wing=6 301
+/world-championships.html /wing-experiences.html?wing=6 301
+/global-championships-explorer.html /wing-experiences.html?wing=6 301
+/domestic-league-atlas.html /wing-experiences.html?wing=6 301
+/champion-journeys.html /wing-experiences.html?wing=6 301
+/stadium-night.html /wing-experiences.html?wing=6 301
+/f1-circuit-results.html /f1.html 301
+/f1-team-garage.html /f1.html 301
+
+/cosmic-atlas.html /solar-system.html 301
+/f1-databank.html /f1.html 301
+/newtons-garden.html /time-machine.html#era-1666 301
+/michelin-singapore-2026.html /michelin.html#edition-singapore-2026 301
+/michelin-hk-macau-2026.html /michelin.html#edition-hk-macau-2026 301
+/michelin-dubai-2026.html /michelin.html#edition-dubai-2026 301
+/michelin-malaysia-2026.html /michelin.html#edition-malaysia-2026 301
+/michelin-malaysia-2027.html /michelin.html#edition-malaysia-2027 301
+/michelin-world.html /michelin.html#directory 301
+/newtons-garden.html /time-machine.html 301

@@ -1,0 +1,525 @@
+{
+  "asOf": "2026-10-28",
+  "goal": "Only the 31 uncertified programmes: original-source evidence for every historical category and award year; no sports, memorials or Phase 2 work.",
+  "historicalCategoryCertificationRule": "Do not claim all historical categories are present until a complete organiser source category inventory for EVERY ceremony year has been transcribed and matched to site category IDs, with retired, one-off, honorary and no-award exceptions reconciled.",
+  "scopeNotes": [
+    "An internal data-quality pass is not source completeness proof.",
+    "A matched recent ceremony or matching number of categories is not proof for earlier years.",
+    "Published future-category rosters are tracked separately from winners.",
+    "No historical certification is granted based on number of research sessions."
+  ],
+  "pendingProgrammeCount": 31,
+  "fullyHistoricalCategoryCertifiedOfPending": 0,
+  "previouslyCertifiedOtherProgrammes": 8,
+  "totalSiteCategories": 1853,
+  "totalSiteWinnerRows": 49998,
+  "cesarRestoration": {
+    "categories": 6,
+    "rows": 19,
+    "yearsWithIndividualFirstPartyWitnesses": "1984–1986, 1989, 1995, 2018–2020, 2019–2026",
+    "unresolved": "Original general history says advertising category through 1987 but 1987 ceremony list does not carry a winner; see fixture."
+  },
+  "futureAnnounced": {
+    "cesar": [
+      {
+        "award": "Best Makeup/Hairstyling",
+        "source": "https://www.academie-cinema.org/lacademie/reglement/reglement-complet/",
+        "note": "Named in October 14, 2026 regulations; no previously held winner is invented."
+      }
+    ],
+    "latin-grammys": [
+      {
+        "award": "Best Portuguese Language Urban Album",
+        "note": "Announced for November 2026; no past winner yet."
+      }
+    ]
+  },
+  "programmes": [
+    {
+      "id": "globes",
+      "name": "Golden Globes",
+      "indexedCategories": 48,
+      "indexedWinnerRows": 2086,
+      "firstIndexedYear": 1944,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://goldenglobes.com/nominations/2026",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "critics-choice",
+      "name": "Critics Choice Awards",
+      "indexedCategories": 80,
+      "indexedWinnerRows": 1063,
+      "firstIndexedYear": 1996,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "44 film and TV winner-heading categories checked against the original 2026 announcement",
+          "scope": "complete source-heading check for a single ceremony",
+          "source": "https://www.criticschoice.com/2026-cca-winners/"
+        }
+      ],
+      "officialResearchEntry": "https://www.criticschoice.com/2026-cca-winners/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "cannes",
+      "name": "Cannes Film Festival",
+      "indexedCategories": 34,
+      "indexedWinnerRows": 1213,
+      "firstIndexedYear": 1939,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.festival-cannes.com/en/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "venice",
+      "name": "Venice Film Festival",
+      "indexedCategories": 24,
+      "indexedWinnerRows": 736,
+      "firstIndexedYear": 1932,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.labiennale.org/en/cinema",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "berlin",
+      "name": "Berlinale",
+      "indexedCategories": 54,
+      "indexedWinnerRows": 1146,
+      "firstIndexedYear": 1951,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.berlinale.de/en/archive/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "grammys",
+      "name": "Grammy Awards",
+      "indexedCategories": 188,
+      "indexedWinnerRows": 5007,
+      "firstIndexedYear": 1959,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "95 indexed winner categories and new Best Album Cover; 95 is a count check, not a name-by-name full inventory",
+          "scope": "count-only",
+          "source": "https://www.grammy.com/awards"
+        }
+      ],
+      "officialResearchEntry": "https://www.grammy.com/awards",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "emmys",
+      "name": "Emmys",
+      "indexedCategories": 69,
+      "indexedWinnerRows": 3261,
+      "firstIndexedYear": 1951,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "18 source-restored recent category types with original winner pages; not the entire Television Academy category taxonomy",
+          "scope": "partial",
+          "source": "https://www.televisionacademy.com/awards/nominees-winners/2026/"
+        }
+      ],
+      "officialResearchEntry": "https://www.televisionacademy.com/awards/nominees-winners/2026/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "bafta",
+      "name": "BAFTA",
+      "indexedCategories": 72,
+      "indexedWinnerRows": 2719,
+      "firstIndexedYear": 1948,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "years": "2023–2026",
+          "what": "BAFTA Film 2023 (26), 2024 (27), 2025 (28), 2026 (28) original organiser prize-category headings matched to existing categories",
+          "scope": "Four BAFTA Film ceremonies only, not TV/Craft/Games or earlier Film years",
+          "source": "AWARDS-BAFTA-FILMFARE-2023-2026-STRICT-CATEGORY-YEARS.json"
+        }
+      ],
+      "officialResearchEntry": "https://www.bafta.org/awards/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "cesar",
+      "name": "César Awards",
+      "indexedCategories": 36,
+      "indexedWinnerRows": 1127,
+      "firstIndexedYear": 1976,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "years": "1984–1986, 1989, 1995, 2018–2020, 2019–2026",
+          "what": "Six retired, retrospective or separately voted student category collections; 19 original winner credits; overlaps are intentionally retained",
+          "scope": "partial original-source category-year credits",
+          "source": "AWARDS-CESAR-OFFICIAL-RETIRED-CATEGORY-YEARS-2026-10-28.json"
+        }
+      ],
+      "officialResearchEntry": "https://www.academie-cinema.org/ceremonie-par-annee/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "goya",
+      "name": "Goya Awards",
+      "indexedCategories": 30,
+      "indexedWinnerRows": 1071,
+      "firstIndexedYear": 1987,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "30 statuettes, including two honorary awards, versus 30 site categories with 2026 recipients",
+          "scope": "count and distinct category label comparison; not full older history",
+          "source": "https://www.premiosgoya.com/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/"
+        }
+      ],
+      "officialResearchEntry": "https://www.premiosgoya.com/notas-de-prensa/palmares-de-la-40-edicion-de-los-premios-goya/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "vmas",
+      "name": "MTV Video Music Awards",
+      "indexedCategories": 64,
+      "indexedWinnerRows": 972,
+      "firstIndexedYear": 1984,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.mtv.com/vma",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "brits",
+      "name": "BRIT Awards",
+      "indexedCategories": 34,
+      "indexedWinnerRows": 659,
+      "firstIndexedYear": 1977,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "18 indexed 2026 categories compared against the first-party organiser winners and honour announcement",
+          "scope": "ceremony category inventory comparison",
+          "source": "https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/"
+        }
+      ],
+      "officialResearchEntry": "https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "razzies",
+      "name": "Golden Raspberry Awards",
+      "indexedCategories": 19,
+      "indexedWinnerRows": 495,
+      "firstIndexedYear": 1981,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [
+        {
+          "years": "2025–2026",
+          "what": "10 categories and winning credits checked in each ceremony",
+          "scope": "two complete ceremonies",
+          "source": "https://www.razzies.com/razzie-rewind/"
+        }
+      ],
+      "officialResearchEntry": "https://www.razzies.com/razzie-rewind/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "latin-grammys",
+      "name": "Latin Grammy Awards",
+      "indexedCategories": 67,
+      "indexedWinnerRows": 1262,
+      "firstIndexedYear": 2000,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [
+        {
+          "year": 2025,
+          "what": "All 60 competitive headings mapped to site collections; two additional site special collections",
+          "scope": "one ceremony category names",
+          "source": "https://www.latingrammy.com/en/awards/categories/2025/"
+        },
+        {
+          "year": 2026,
+          "what": "All 60 announced category names listed; winners not yet presented",
+          "scope": "announced only",
+          "source": "https://www.latingrammy.com/en/awards/categories/2026/"
+        }
+      ],
+      "officialResearchEntry": "https://www.latingrammy.com/en/awards/categories/2025/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "oliviers",
+      "name": "Laurence Olivier Awards",
+      "indexedCategories": 48,
+      "indexedWinnerRows": 1137,
+      "firstIndexedYear": 1976,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://officiallondontheatre.com/olivier-awards/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "japan-academy",
+      "name": "Japan Academy Film Prize",
+      "indexedCategories": 17,
+      "indexedWinnerRows": 955,
+      "firstIndexedYear": 1978,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.japan-academy-prize.jp/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "filmfare",
+      "name": "Filmfare Awards",
+      "indexedCategories": 34,
+      "indexedWinnerRows": 1622,
+      "firstIndexedYear": 1954,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [
+        {
+          "years": "2023–2025",
+          "what": "Original Filmfare 2023/2024 each 30 prize headings and 2025 32 headings matched; original 2024 additional Joram Best Story winner restored",
+          "scope": "Three recent Filmfare ceremonies only, not entire programme back to 1954",
+          "source": "AWARDS-BAFTA-FILMFARE-2023-2026-STRICT-CATEGORY-YEARS.json"
+        }
+      ],
+      "officialResearchEntry": "https://www.filmfare.com/awards/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "junos",
+      "name": "Juno Awards",
+      "indexedCategories": 76,
+      "indexedWinnerRows": 1973,
+      "firstIndexedYear": 1970,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://junoawards.ca/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "aacta",
+      "name": "AACTA Awards",
+      "indexedCategories": 109,
+      "indexedWinnerRows": 2007,
+      "firstIndexedYear": 1967,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.aacta.org/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "aria",
+      "name": "ARIA Awards",
+      "indexedCategories": 52,
+      "indexedWinnerRows": 1180,
+      "firstIndexedYear": 1987,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.aria.com.au/awards/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "intl-emmys",
+      "name": "International Emmy Awards",
+      "indexedCategories": 32,
+      "indexedWinnerRows": 602,
+      "firstIndexedYear": 1973,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [
+        {
+          "year": 2026,
+          "what": "All 16 announced entry/nomination categories accounted for, ceremony not yet held",
+          "scope": "announced only",
+          "source": "https://www.iemmys.tv/entries-judging/categories-key-dates/"
+        }
+      ],
+      "officialResearchEntry": "https://www.iemmys.tv/entries-judging/categories-key-dates/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "canadian-screen",
+      "name": "Canadian Screen Awards",
+      "indexedCategories": 51,
+      "indexedWinnerRows": 1525,
+      "firstIndexedYear": 1949,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.academy.ca/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "logies",
+      "name": "Logie Awards",
+      "indexedCategories": 67,
+      "indexedWinnerRows": 1188,
+      "firstIndexedYear": 1960,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://tvweeklogies.com.au/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "helpmann",
+      "name": "Helpmann Awards",
+      "indexedCategories": 51,
+      "indexedWinnerRows": 805,
+      "firstIndexedYear": 2001,
+      "lastIndexedYear": 2021,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://liveperformance.com.au/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "bbmas",
+      "name": "Billboard Music Awards",
+      "indexedCategories": 101,
+      "indexedWinnerRows": 1047,
+      "firstIndexedYear": 1990,
+      "lastIndexedYear": 2024,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.billboardmusicawards.com/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "amas",
+      "name": "American Music Awards",
+      "indexedCategories": 91,
+      "indexedWinnerRows": 1259,
+      "firstIndexedYear": 1974,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.theamas.com/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "blue-dragon",
+      "name": "Blue Dragon Film Awards",
+      "indexedCategories": 30,
+      "indexedWinnerRows": 952,
+      "firstIndexedYear": 1963,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.blueaward.co.kr/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "golden-horse",
+      "name": "Golden Horse Awards",
+      "indexedCategories": 27,
+      "indexedWinnerRows": 967,
+      "firstIndexedYear": 1962,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.goldenhorse.org.tw/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "kids-choice",
+      "name": "Kids' Choice Awards",
+      "indexedCategories": 91,
+      "indexedWinnerRows": 766,
+      "firstIndexedYear": 1988,
+      "lastIndexedYear": 2025,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://nickkcapress.com/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "peabody",
+      "name": "Peabody Awards",
+      "indexedCategories": 9,
+      "indexedWinnerRows": 2116,
+      "firstIndexedYear": 1941,
+      "lastIndexedYear": 2026,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://peabodyawards.com/awards/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    },
+    {
+      "id": "american-comedy",
+      "name": "American Comedy Awards",
+      "indexedCategories": 36,
+      "indexedWinnerRows": 230,
+      "firstIndexedYear": 1987,
+      "lastIndexedYear": 2014,
+      "partialSourceChecks": [],
+      "officialResearchEntry": "https://www.imdb.com/event/ev0000038/",
+      "fullYearByYearCategoryTaxonomyVerified": false,
+      "fullHistoricCategoryCertificate": false,
+      "blockedBy": "No complete, source-enumerated year-by-year organiser category list matched across all ceremonies, including discontinued/honorary/no-award categories."
+    }
+  ]
+}

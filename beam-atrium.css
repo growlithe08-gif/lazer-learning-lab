@@ -1,0 +1,25 @@
+
+/* Focused institute navigation, leaving the exhibits inside their wings. */
+.lll-compact-nav{display:flex;gap:clamp(.5rem,1.3vw,1.4rem);align-items:center;flex-wrap:wrap}
+.lll-compact-nav a{white-space:nowrap}
+.beam-atrium-host{max-width:900px;margin:1.4rem auto 2rem;padding:1rem 1.25rem;border:1px solid #89b9e288;border-radius:14px;background:linear-gradient(115deg,#112f4edc,#17223cdd);color:#f4f8ff;box-shadow:0 16px 40px #0004;display:flex;gap:1rem;align-items:center}
+.beam-atrium-avatar{width:76px;height:76px;flex:0 0 76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#a9f7ff,#4d9bcf 45%,#162b61 72%);box-shadow:0 0 26px #74dff988;animation:beam-hover 3s ease-in-out infinite;font-size:2.3rem}
+.beam-atrium-host h3{margin:0 0 .4rem;font:500 1.35rem Georgia,serif;color:#fff}
+.beam-atrium-host p{margin:.2rem 0;color:#e0effb;line-height:1.55}
+.beam-atrium-host a{color:#a8ecff}
+.beam-atrium-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.6rem}
+@keyframes beam-hover{50%{transform:translateY(-7px);box-shadow:0 0 38px #74dff9bb}}
+@media(prefers-reduced-motion:reduce){.beam-atrium-avatar{animation:none}}
+@media(max-width:520px){.beam-atrium-host{align-items:flex-start}.beam-atrium-avatar{width:52px;height:52px;flex-basis:52px;font-size:1.5rem}}
+
+/* Beam welcome and waving gesture: keyboard-accessible and motion-sensitive. */
+.beam-atrium-content{min-width:0;flex:1}
+.beam-atrium-avatar{position:relative;isolation:isolate}
+.beam-atrium-face{display:block}
+.beam-atrium-hand{position:absolute;right:-.38rem;top:-.65rem;font-size:1.65rem;transform-origin:35% 85%;opacity:0}
+.beam-atrium-avatar.beam-wave .beam-atrium-hand{animation:beam-hand-wave 1.65s ease-in-out both}
+.beam-atrium-actions button{background:#204b68;color:#f4f8ff;border:1px solid #a8ecff;border-radius:.65rem;padding:.35rem .65rem;font:inherit;cursor:pointer}
+.beam-atrium-actions button:focus-visible,.beam-atrium-actions a:focus-visible{outline:3px solid #ffda80;outline-offset:3px}
+.beam-intro-skipped .beam-atrium-avatar{animation:none}
+@keyframes beam-hand-wave{0%{opacity:0;transform:rotate(0deg) scale(.7)}15%{opacity:1;transform:rotate(-20deg) scale(1)}35%{transform:rotate(25deg)}55%{transform:rotate(-20deg)}75%{transform:rotate(22deg)}100%{opacity:1;transform:rotate(0deg)}}
+@media(prefers-reduced-motion:reduce){.beam-atrium-avatar.beam-wave .beam-atrium-hand{animation:none;opacity:1}.beam-atrium-avatar{animation:none}}

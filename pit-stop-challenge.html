@@ -1,0 +1,124 @@
+<!doctype html><html data-lab-wing="06" data-lab-page="pit-stop-challenge.html" lang="en"><head><script src="lll-security.js"></script><script src="lll-universal.js"></script><meta charset="utf-8"><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0d14"><script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="icon" href="favicon.svg"><title>Lights Out &amp; Pit Stop Challenge · Lazer Learning Lab</title>
+<meta name="description" content="Two quick F1 challenges. First nail the start: react the moment the five red lights go out. Then run a pit stop: jack the car up, change all four wheels, and drop it. Faster than your last best wins.">
+<meta property="og:title" content="Lights Out &amp; Pit Stop Challenge · Lazer Learning Lab">
+<meta property="og:description" content="Two quick F1 challenges. First nail the start: react the moment the five red lights go out. Then run a pit stop: jack the car up, change all four wheels, and drop it. Faster than your last best wins.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/pit-stop-challenge.html">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b0d14;color:#eef3ff;font:16px/1.55 system-ui,sans-serif}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:9}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px clamp(14px,4vw,36px)}header a{color:#bff7ef;text-decoration:none;margin-left:16px}header a:first-child{margin:0;font-weight:800}
+main{max-width:900px;margin:0 auto;padding:0 clamp(12px,3vw,24px) 50px}.eyebrow{letter-spacing:.16em;font-size:.75rem;color:#ff6b5e;font-weight:800;margin:0}h1{font:800 clamp(1.8rem,4.5vw,3rem)/1.1 Georgia,serif;margin:.2rem 0 .5rem}.lede{color:#c3cde0;max-width:64ch}
+.card{margin-top:18px;padding:20px;border-radius:18px;border:1px solid #33405e;background:linear-gradient(160deg,#141a2b,#0d1120)}.card h2{margin:0 0 6px;font:700 1.3rem Georgia,serif}
+.lights{display:flex;gap:clamp(8px,2vw,18px);justify-content:center;background:#05060a;padding:18px;border-radius:14px;margin:12px 0}
+.lamp{width:clamp(38px,9vw,70px);aspect-ratio:1;border-radius:50%;background:#2a0f10;border:3px solid #000;box-shadow:inset 0 0 12px #000}.lamp.on{background:radial-gradient(circle at 35% 30%,#ff8a80,#e00 60%);box-shadow:0 0 22px #f22}
+.go{display:block;width:100%;padding:18px;font:800 1.2rem system-ui;border-radius:12px;border:2px solid #ff6b5e;background:#2a1010;color:#fff;cursor:pointer}.go:focus-visible,.wheel:focus-visible,.pbtn:focus-visible{outline:3px solid #f4d57e;outline-offset:3px}
+.read{text-align:center;font:800 2.2rem ui-monospace,monospace;min-height:2.8rem;margin:.4rem 0}.sub{text-align:center;color:#9fb0cc;min-height:1.6em}
+.car{position:relative;width:min(560px,100%);height:230px;margin:10px auto;background:#101626;border-radius:14px;border:1px solid #33405e}
+.carart{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.carart .chassis{transition:transform .25s}.car.up .carart .chassis{transform:translateY(-12px)}.car-shadow{transition:opacity .25s,transform .25s;transform-origin:282px 124px}.car.up .car-shadow{opacity:.5;transform:scale(.94)}
+.wheel{position:absolute;z-index:2;width:84px;height:40px;border-radius:9px;border:3px solid #0b0c10;background:repeating-linear-gradient(90deg,#252a35 0 9px,#14171d 9px 12px);color:#fff!important;text-shadow:none;font:800 .7rem system-ui;cursor:pointer;display:grid;place-items:center;box-shadow:0 7px 0 #080a10,0 12px 14px #0008}.wheel::after{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:#e0231f;border-radius:6px 6px 0 0}
+.wheel[data-w="0"]{left:8%;top:6%}.wheel[data-w="1"]{left:8%;bottom:6%}.wheel[data-w="2"]{right:8%;top:6%}.wheel[data-w="3"]{right:8%;bottom:6%}
+.wheel.hot{background:repeating-linear-gradient(90deg,#ffd24a 0 9px,#d9a91c 9px 12px);color:#0b1021!important;box-shadow:0 7px 0 #8a6a10,0 0 22px #ffd24a;animation:pulse .5s infinite alternate}.wheel.old{filter:saturate(.8)}.wheel.new{background:repeating-linear-gradient(90deg,#3fcfbb 0 9px,#2a9d8d 9px 12px);color:#0b1021!important}.wheel.loose{opacity:.55;transform:translateY(-4px);filter:grayscale(.6)}
+@keyframes pulse{to{transform:scale(1.1)}}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:8px 0}.pbtn{padding:12px 20px;border-radius:999px;border:1px solid #4a7a96;background:#12203a;color:#e5f2ff;font:800 .95rem system-ui;cursor:pointer}.pbtn[disabled]{opacity:.35;cursor:default}.pbtn.hot{background:#ffd24a;color:#111;border-color:#ffd24a;animation:pulse .5s infinite alternate}
+.steps{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:.8rem;color:#8ea0be}.steps b{color:#ffd24a}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:10px}.res div{padding:14px;border:1px solid #33405e;border-radius:12px;background:#0b1020}.res small{display:block;color:#8ea0be;letter-spacing:.08em;font-weight:700}.res b{font:800 1.5rem ui-monospace,monospace}
+.note{font-size:.85rem;color:#8ea0be;margin-top:18px}@media(prefers-reduced-motion:reduce){.wheel.hot,.pbtn.hot{animation:none}.car .carart .chassis{transition:none}}
+</style><link rel="stylesheet" href="brand-polish.css"><link rel="stylesheet" href="session10-accessibility.css">
+<link rel="stylesheet" href="lab-wing-wayfinding.css"><script defer src="lab-wing-routes.js"></script><script defer src="lab-wing-wayfinding.js"></script><link rel="stylesheet" href="beam-high19.css"><link rel="stylesheet" href="museum-rebrand-27.css"><script defer src="museum-rebrand-27.js"></script><link rel="stylesheet" href="museum-high28.css"><script defer src="museum-high28.js"></script><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><script defer src="museum-high36-interactions.js"></script>
+<link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head><body><a class="skip" href="#main">Skip to the game</a>
+<header><a href="index.html">← Grand Atrium</a><nav aria-label="Navigation"><a href="f1.html#vh-f1">Drive a circuit</a><a href="wing-experiences.html?wing=6">Sports Wing</a><a href="dictionary.html">Dictionary</a></nav></header>
+<main id="main"><a class="lll-wing-label" href="wing-experiences.html?wing=6" aria-label="Wing 06 · Sports &amp; Champions"><b>06</b><span>WING · Sports &amp; Champions</span></a><p class="eyebrow">SPORTS &amp; CHAMPIONS WING · F1 MINIGAME</p><h1>Lights out. Pit in.</h1><p class="lede">Two quick F1 challenges. First nail the start: react the moment the five red lights go out. Then run a pit stop: jack the car up, change all four wheels, and drop it. Faster than your last best wins.</p>
+<section class="card" aria-labelledby="g1"><h2 id="g1">1 · Lights out</h2><div class="lights" id="lights" aria-hidden="true"><span class="lamp"></span><span class="lamp"></span><span class="lamp"></span><span class="lamp"></span><span class="lamp"></span></div>
+<button class="go" id="go" type="button">Start sequence</button><div class="read" id="r1" aria-live="assertive"></div><div class="sub" id="s1" aria-live="polite">Press the button (or the space bar) as soon as the lights go out. Pressing early is a jump start.</div></section>
+<section class="card" aria-labelledby="g2"><h2 id="g2">2 · Pit stop</h2><div class="steps" id="steps"></div>
+<div class="car" id="car" role="group" aria-label="Race car with four wheels"><svg class="carart" viewBox="0 0 560 230" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="cg-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5483b"/><stop offset=".5" stop-color="#e5483b"/><stop offset=".5" stop-color="#a5221b"/><stop offset="1" stop-color="#a5221b"/></linearGradient>
+<linearGradient id="cg-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343b4d"/><stop offset=".5" stop-color="#343b4d"/><stop offset=".5" stop-color="#171b27"/><stop offset="1" stop-color="#171b27"/></linearGradient>
+<linearGradient id="cg-wing" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4b546a"/><stop offset=".5" stop-color="#4b546a"/><stop offset=".5" stop-color="#232938"/><stop offset="1" stop-color="#232938"/></linearGradient>
+<radialGradient id="cg-shadow"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<ellipse class="car-shadow" cx="282" cy="124" rx="262" ry="70" fill="url(#cg-shadow)"/>
+<g class="chassis">
+<!-- suspension arms -->
+<g stroke="#2a2f3a" stroke-width="3" stroke-linecap="round"><path d="M98 48 L172 100M98 182 L172 130M98 72 L180 108M98 158 L180 122"/><path d="M462 48 L372 98M462 182 L372 132M462 72 L360 106M462 158 L360 124"/></g>
+<!-- front wing: main plane, flaps, endplates -->
+<g><rect x="30" y="16" width="9" height="198" rx="3" fill="#d9dde6"/><rect x="30" y="16" width="9" height="198" rx="3" fill="none" stroke="#0a0c12" stroke-width="1"/>
+<path d="M40 22 H72 L66 208 H40 Z" fill="url(#cg-wing)"/><path d="M52 24 H84 L80 206 H52 Z" fill="#e0231f" opacity=".95"/><path d="M64 28 H92 L90 202 H64 Z" fill="url(#cg-wing)"/><path d="M76 34 H98 L97 196 H76 Z" fill="url(#cg-wing)"/><path d="M76 34 H81 L81 196 H76 Z" fill="#aab2c2"/>
+<g fill="#f2c94c"><rect x="30" y="16" width="9" height="12" rx="2"/><rect x="30" y="202" width="9" height="12" rx="2"/></g></g>
+<!-- rear wing -->
+<g><rect x="508" y="26" width="9" height="178" rx="3" fill="#d9dde6" stroke="#0a0c12"/><path d="M470 30 H510 V200 H470 Z" fill="url(#cg-wing)"/><path d="M482 34 H506 V196 H482 Z" fill="#e0231f"/><path d="M494 38 H508 V192 H494 Z" fill="#14171f"/><rect x="494" y="38" width="3" height="154" fill="#f2c94c"/></g>
+<!-- rear crash structure + gearbox -->
+<path d="M376 98 H474 V132 H376 Z" fill="url(#cg-dark)"/><path d="M420 104 H470 V126 H420 Z" fill="#0b0d12"/>
+<!-- nose cone -->
+<path d="M72 112 Q110 108 196 96 L196 134 Q110 122 72 118 Z" fill="url(#cg-red)" stroke="#7d1812" stroke-width="1"/><rect x="72" y="110" width="12" height="10" rx="3" fill="#cfd5df"/>
+
+<!-- floor edge + sidepods -->
+<path d="M186 70 L330 54 Q372 54 388 80 L394 150 Q372 176 330 176 L186 160 Z" fill="#12151c" opacity=".55"/>
+<path d="M214 66 L318 60 Q356 62 378 84 L382 112 H214 Z" fill="url(#cg-red)" stroke="#7d1812" stroke-width="1"/>
+<path d="M214 164 L318 170 Q356 168 378 146 L382 118 H214 Z" fill="url(#cg-red)" stroke="#7d1812" stroke-width="1"/>
+<path d="M222 70 L250 68 L250 84 L222 86 Z M222 160 L250 162 L250 146 L222 144 Z" fill="#0b0d12"/>
+<!-- monocoque / engine cover -->
+<path d="M190 94 Q230 84 300 88 L420 102 V128 L300 142 Q230 146 190 136 Z" fill="url(#cg-red)" stroke="#7d1812" stroke-width="1"/>
+<path d="M260 100 H410 V106 H260 Z" fill="#fff" opacity=".85"/><path d="M260 124 H410 V130 H260 Z" fill="#fff" opacity=".35"/>
+
+<!-- airbox + cockpit + halo -->
+<ellipse cx="300" cy="115" rx="26" ry="14" fill="#0b0d12"/><circle cx="284" cy="115" r="10" fill="#f2c94c" stroke="#0b0d12" stroke-width="2"/><rect x="278" y="111" width="12" height="8" rx="3" fill="#0b0d12" opacity=".75"/>
+<path d="M254 100 Q246 115 254 130" stroke="#cfd5df" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M254 115 H300" stroke="#cfd5df" stroke-width="4" stroke-linecap="round"/><path d="M300 106 L306 115 L300 124" stroke="#cfd5df" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="338" y="119" font-family="system-ui,Arial,sans-serif" font-size="13" font-weight="800" fill="#0b0d12" text-anchor="middle" letter-spacing="1">LLL</text>
+</g></svg><button class="wheel" data-w="0" aria-label="Front left wheel">FL</button><button class="wheel" data-w="1" aria-label="Rear left wheel">RL</button><button class="wheel" data-w="2" aria-label="Front right wheel">FR</button><button class="wheel" data-w="3" aria-label="Rear right wheel">RR</button></div>
+<div class="row"><button class="pbtn" id="pstart">Car arrives in the box</button><button class="pbtn" id="jup" disabled>Jack up</button><button class="pbtn" id="jdn" disabled>Jack down · Go!</button></div><div class="read" id="r2" aria-live="polite">0.00 s</div><div class="sub" id="s2" aria-live="polite">Press “Car arrives in the box” to start the clock.</div></section>
+<section class="card" aria-labelledby="g3"><h2 id="g3">Your weekend</h2><div class="res"><div><small>BEST REACTION</small><b id="b1">—</b></div><div><small>BEST PIT STOP</small><b id="b2">—</b></div><div><small>RATING</small><b id="rt" style="font-size:1.1rem">—</b></div></div></section>
+<p class="note">A game of reflexes, not a simulation: real crews change all four wheels in roughly two seconds using wheel guns, with a dozen or more people working in a choreographed routine. Best times are saved only in this browser.</p></main>
+<script>
+(function(){'use strict';
+const $=id=>document.getElementById(id),KEY='lll_pit_best';
+let best={r:null,p:null};try{best=Object.assign(best,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(best))}catch(e){}paint()}
+function paint(){$('b1').textContent=best.r?(best.r/1000).toFixed(3)+' s':'—';$('b2').textContent=best.p?(best.p/1000).toFixed(2)+' s':'—';
+ let t='—';if(best.p){t=best.p<3500?'Pro crew 🏆':best.p<5000?'Great stop':best.p<7000?'Good stop':'Keep practising'}$('rt').textContent=t}
+paint();
+/* --- lights out --- */
+const lamps=[...document.querySelectorAll('.lamp')];let st='idle',timers=[],goAt=0;
+function clr(){timers.forEach(clearTimeout);timers=[]}
+function reset(){lamps.forEach(l=>l.classList.remove('on'));st='idle';$('go').textContent='Start sequence'}
+function start(){clr();reset();st='seq';$('r1').textContent='';$('s1').textContent='Get ready…';$('go').textContent='Wait for it…';
+ lamps.forEach((l,i)=>timers.push(setTimeout(()=>l.classList.add('on'),(i+1)*800)));
+ timers.push(setTimeout(()=>{st='hold';timers.push(setTimeout(()=>{lamps.forEach(l=>l.classList.remove('on'));st='go';goAt=performance.now();$('go').textContent='GO!';},600+Math.random()*2200))},5*800))}
+function press(){
+ if(st==='idle'||st==='done'){start();return}
+ if(st==='seq'||st==='hold'){clr();reset();st='done';$('r1').textContent='JUMP START';$('s1').textContent='You went before the lights went out. A drive-through penalty in a real race. Try again.';$('go').textContent='Try again';return}
+ if(st==='go'){const ms=performance.now()-goAt;st='done';$('r1').textContent=(ms/1000).toFixed(3)+' s';$('s1').textContent=ms<250?'Lightning start!':ms<350?'Strong reaction.':'Decent. Aim for under 0.3 s.';$('go').textContent='Go again';if(!best.r||ms<best.r){best.r=ms;save()}}}
+$('go').addEventListener('click',press);
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.target.closest('button')&&!e.target.closest('input')){e.preventDefault();press()}});
+/* --- pit stop --- */
+const car=$('car'),wh=[...document.querySelectorAll('.wheel')];let ps='idle',idx=0,t0=0,raf=0;
+const S=['Jack up','Wheels off','Fit new wheels','Jack down'];$('steps').innerHTML=S.map((s,i)=>`<span data-s="${i}">${i+1}. ${s}</span>`).join(' → ');
+function mark(n){document.querySelectorAll('#steps span').forEach((x,i)=>x.innerHTML=(i===n?'<b>'+(i+1)+'. '+S[i]+'</b>':(i+1)+'. '+S[i]))}
+function tickT(){$('r2').textContent=((performance.now()-t0)/1000).toFixed(2)+' s';raf=requestAnimationFrame(tickT)}
+function setHot(i){wh.forEach((w,k)=>w.classList.toggle('hot',k===i))}
+const order=[0,2,1,3];
+function reset2(){cancelAnimationFrame(raf);ps='idle';idx=0;car.classList.remove('up');wh.forEach(w=>{w.className='wheel old'});setHot(-1);$('jup').disabled=true;$('jdn').disabled=true;$('jup').classList.remove('hot');$('jdn').classList.remove('hot');mark(-1)}
+reset2();
+$('pstart').onclick=()=>{reset2();ps='jack';t0=performance.now();tickT();$('jup').disabled=false;$('jup').classList.add('hot');mark(0);$('s2').textContent='Jack the car up!'};
+$('jup').onclick=()=>{if(ps!=='jack')return;car.classList.add('up');$('jup').disabled=true;$('jup').classList.remove('hot');ps='off';idx=0;setHot(order[0]);mark(1);$('s2').textContent='Take the wheels off: press the glowing wheel, then the next.'};
+wh.forEach(w=>w.addEventListener('click',()=>{const i=+w.dataset.w;
+ if(ps==='off'&&i===order[idx]){w.className='wheel loose';idx++;if(idx<4)setHot(order[idx]);else{ps='on';idx=0;setHot(order[0]);mark(2);$('s2').textContent='Fit the new wheels, same order.'}}
+ else if(ps==='on'&&i===order[idx]){w.className='wheel new';idx++;if(idx<4)setHot(order[idx]);else{ps='drop';setHot(-1);$('jdn').disabled=false;$('jdn').classList.add('hot');mark(3);$('s2').textContent='All four on. Drop the car!'}}
+ else if(ps==='off'||ps==='on'){$('s2').textContent='Wrong wheel. Follow the glow.';t0-=400}}));
+$('jdn').onclick=()=>{if(ps!=='drop')return;cancelAnimationFrame(raf);const ms=performance.now()-t0;car.classList.remove('up');ps='idle';$('jdn').disabled=true;$('jdn').classList.remove('hot');$('r2').textContent=(ms/1000).toFixed(2)+' s';mark(-1);
+ $('s2').textContent=ms<3500?'Pro-level work!':ms<5000?'Great stop. Shave a little more.':ms<7000?'Good. Smooth hands win time.':'Slow stop. Try again, follow the glow.';if(!best.p||ms<best.p){best.p=ms;save()}else paint()};
+})();
+</script><script defer src="release-polish.js"></script>
+<script src="museum-room-index.js"></script><script src="wing-navigation.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script><script defer src="lab-assistant.js"></script>
+<script defer src="museum-high35-photo-frames.js"></script>
+<script defer src="museum-release.js"></script><script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body></html>

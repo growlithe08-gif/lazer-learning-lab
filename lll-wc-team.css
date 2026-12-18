@@ -1,0 +1,5 @@
+.wc-card{max-width:860px}.wc-head{display:flex;gap:14px;align-items:center;margin-bottom:10px}.wc-head h3{margin:0}.wc-flag{width:64px;height:auto;border-radius:6px;box-shadow:0 0 0 1px #fff3}.wc-flag-ph{font-size:40px}
+.wc-players{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}button.wc-player,button.ally-chip{cursor:pointer;font:inherit;color:inherit}
+.wc-squad{margin:10px 0 18px}.wc-pos{margin:8px 0 2px}.wc-titles{margin:8px 0}
+@media(max-width:480px){.wc-flag{width:48px}.wc-card{max-width:100%}}
+.lll-standings{margin:28px auto}.lll-standings h2{margin:0 0 6px}.lll-standings h3{margin:18px 0 6px}

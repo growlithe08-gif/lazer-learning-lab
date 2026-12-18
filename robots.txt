@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /*.html$
+Allow: /
+Disallow: /qa/
+Disallow: /beam-server/
+Disallow: /netlify/
+Disallow: /*.json$
+Disallow: /*.csv$
+
+Sitemap: https://lazer-learning-lab.netlify.app/sitemap.xml

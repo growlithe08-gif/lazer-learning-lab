@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html data-lab-wing="06" data-lab-page="nhl.html" lang="en">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NHL · Lazer Learning Lab</title>
+<meta name="description" content="Every Stanley Cup champion, all 32 franchises, the 2026–27 standings and the career record holders.">
+<meta property="og:title" content="NHL · Lazer Learning Lab">
+<meta property="og:description" content="Every Stanley Cup champion, all 32 franchises, the 2026–27 standings and the career record holders.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/nhl.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><link rel="stylesheet" href="lll-team-profile.css"><link rel="stylesheet" href="sports-room.css"><script defer src="lll-profile-modal.js"></script>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
+.pl-formation{margin:1.4rem 0;padding:1rem;border:1px solid var(--line,#ccd5df);border-radius:12px}
+.pl-pitch{padding:1rem .5rem;border:2px solid rgba(255,255,255,.8);border-radius:12px;background:linear-gradient(90deg,#195c43,#227c53 50%,#195c43);color:white;display:flex;flex-direction:column;gap:1.1rem;min-height:360px;justify-content:space-around}
+.pl-pitch-row{display:flex;justify-content:space-around;align-items:center;gap:.4rem;flex-wrap:wrap}
+.pl-pitch-player{max-width:23%;min-width:68px;border:1px solid #fff8;background:#fff;color:#163f30;padding:.55rem .3rem;border-radius:8px;cursor:pointer;font-weight:700;font-size:.8rem}
+.pl-pitch-player:focus-visible{outline:3px solid #ffe072;outline-offset:2px}
+@media(max-width:520px){.pl-pitch-player{font-size:.68rem;min-width:54px}}
+/* Batch 61 · championships and position maps */
+.league-history{margin:1.2rem 0 2.3rem;padding:1.25rem;border:1px solid var(--line,#64748b);border-radius:14px}
+.league-year-bar{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin:1rem 0}
+.league-year-bar select{padding:.6rem;max-width:100%;background:var(--panel,#14202a);color:inherit;border:1px solid var(--line,#64748b);border-radius:8px}
+.league-year-champion{font-size:1.1rem;padding:.7rem 0}
+.league-team-link{cursor:pointer;color:var(--cyan,#32bed2);text-decoration:underline;text-underline-offset:3px;border:0;background:none;text-align:left;font:inherit}
+.league-team-link:hover{opacity:.8}
+.league-rank-table td:last-child{max-width:300px;line-height:1.4;font-size:.85rem}
+.league-history h4{margin:1.2rem 0 .8rem}
+.league-team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.7rem;margin:.5rem 0 1rem}
+.league-franchise{border:1px solid var(--line,#566171);padding:.75rem;display:flex;gap:.35rem;flex-direction:column;align-items:center;border-radius:10px;color:inherit;background:var(--panel,#182536);cursor:pointer;text-align:center}
+.league-franchise:hover,.league-franchise:focus-visible,.league-pos:hover,.league-pos:focus-visible{outline:2px solid var(--cyan,#33c9cf)}
+.league-franchise-mark{font-size:1.4rem}.league-franchise small{color:var(--muted,#97acbf)}
+.league-position-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}
+.league-pos-card{border:1px solid var(--line,#64748b);padding:.9rem;border-radius:10px;margin:.8rem 0}
+.league-pos-card h4{margin:0 0 .5rem}
+.league-position-field{display:flex;flex-direction:column;justify-content:space-around;min-height:280px;padding:.6rem .2rem;border:2px solid #b1e2ca;border-radius:12px;color:white;background:linear-gradient(90deg,#196342,#247f52 50%,#196342)}
+.league-position-row{display:flex;justify-content:space-around;gap:.2rem;align-items:center;flex-wrap:wrap}
+.league-pos{border:1px solid #92e1b1;background:#eef7f1;color:#183e2a;border-radius:8px;min-width:40px;padding:.55rem .25rem;cursor:pointer;font-size:.78rem;font-weight:700}
+.league-pos[aria-pressed="true"]{background:#ffe4a2}
+.league-position-explain{min-height:2.4rem;margin:.8rem 0 0;font-size:.9rem}
+@media(max-width:640px){.league-history{padding:.55rem}.league-history .sport-table{font-size:.78rem}.league-year-bar select{width:100%}.league-rank-table td:last-child{max-width:130px}}
+.calendar-view-switch{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+.calendar-view-switch [aria-pressed="true"]{outline:2px solid var(--cyan,#2bbcc9);outline-offset:2px}
+.circuit-round-number{font-weight:800;color:var(--cyan,#40c4c8);margin:.5rem 0}
+</style>
+<link href="f1-2026-season.css" rel="stylesheet"/><link href="release-polish.css" rel="stylesheet"/><link href="brand-polish.css" rel="stylesheet"/><script defer="" src="mega-photo-slots.js"></script><link href="sports-restoration.css" rel="stylesheet"/><link href="sports-unified.css" rel="stylesheet"/><link href="sports-rebrand-archive.css" rel="stylesheet"/><link href="sports-archive-hall.css" rel="stylesheet"/><link href="session10-accessibility.css" rel="stylesheet"/>
+<link href="lab-wing-wayfinding.css" rel="stylesheet"/><script defer="" src="lab-wing-routes.js"></script><script defer="" src="lab-wing-wayfinding.js"></script><link href="beam-high19.css" rel="stylesheet"/><link href="museum-rebrand-27.css" rel="stylesheet"/><script defer="" src="museum-rebrand-27.js"></script><link href="museum-high28.css" rel="stylesheet"/><script defer="" src="museum-high28.js"></script><link href="sports-high30-photo-atlas.css" rel="stylesheet"><link href="museum-high35-consistency.css" rel="stylesheet"/><link href="museum-high36-interactions.css" rel="stylesheet"/><script defer="" src="museum-high36-interactions.js"></script>
+<link href="museum-high37-global-fit.css" rel="stylesheet"/></link><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="sports-verified-rosters-2026.css">
+<link rel="stylesheet" href="sports-career-updates-2026.css">
+<link rel="stylesheet" href="sports-2026-championship-profiles.css"><link rel="stylesheet" href="wing-identity.css">
+<link rel="stylesheet" href="museum-readability-immersion.css">
+<link rel="stylesheet" href="lll-compare-mode.css"><link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="stadium-explorer.css"><link rel="stylesheet" href="sports-room-search.css"><link rel="stylesheet" href="lll-league-snapshot.css"><link rel="stylesheet" href="nhl.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body data-nhl-room="1"><a class="site-skip-link" href="#main-content">Skip to main content</a>
+<header class="site-head">
+<div class="head-inner">
+<a class="brand" href="index.html"><svg class="brand-logo" viewbox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="logoGrad" x1="4" x2="36" y1="4" y2="36">
+<stop offset="0%" stop-color="#45e8d6"></stop>
+<stop offset="100%" stop-color="#ff4fa0"></stop>
+</lineargradient>
+</defs>
+<circle cx="20" cy="20" fill="#0e1420" r="18.5" stroke="url(#logoGrad)" stroke-width="2"></circle>
+<path d="M14 12 L14 28 L26 28" fill="none" stroke="url(#logoGrad)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"></path>
+<line opacity="0.9" stroke="url(#logoGrad)" stroke-linecap="round" stroke-width="2.2" x1="12.5" x2="28" y1="21" y2="9"></line>
+</svg> LAZER LEARNING LAB</a>
+<nav class="tabs"><a href="index.html">Grand Atrium</a><a href="dictionary.html">Dictionary</a><a href="updates.html">What's New</a></nav>
+<button aria-label="Toggle menu" class="nav-toggle">☰</button>
+</div>
+</header>
+<main id="site-primary"><a class="lll-wing-label" href="wing-experiences.html?wing=6" aria-label="Wing 06 · Sports &amp; Champions"><b>06</b><span>WING · Sports &amp; Champions</span></a><section class="hero" id="main-content" style="padding-bottom:50px;"><canvas class="hero-canvas" aria-hidden="true"></canvas><div class="scanline"></div><div class="wrap"><span class="eyebrow">Wing 06 · Sports &amp; Champions · Championship room</span><h1>🏒 NHL</h1><p class="lede">Every Stanley Cup champion, all 32 franchises, the 2026–27 standings and the career record holders.</p></div></section><div class="hazard"></div>
+<div class="wrap"><div id="nhl-root"></div>
+<section class="nhl-sec" id="nhl-terms"><h2>Ice hockey terms</h2><p>Hat-trick, power play, short-handed, icing, offside and shutout are defined in the <a href="glossary.html">Cross-Sport Glossary</a>. Try the rink in the <a href="#league-stadium-mount">Stadium Simulator</a> below.</p></section>
+<p class="fossil-note">Data for this championship is updated by hand and may lag the newest results. See the credits on the <a href="policy.html" style="color:var(--cyan)">Editorial Policy</a> page.</p>
+<p style="margin-top: 18px;"><a class="suggest-link" data-label="Suggest a correction ↗" href="#">Suggest a correction ↗</a></p></div>
+</main>
+<script src="data.js"></script><script src="brackets-data.js"></script><script src="nhl-data.js"></script><script src="nhl-room.js"></script>
+<script src="map-venues.js"></script><script src="world-venue-expansion.js"></script><script src="league-venues.js"></script>
+<script src="beam-config.js"></script><script src="beam-knowledge-local.js"></script><script defer src="beam-index-lazy.js"></script><script defer src="lab-assistant.js"></script><script src="museum-room-index.js"></script><script defer src="wing-navigation.js"></script>
+<script defer src="release-polish.js"></script><script defer src="museum-release.js"></script><script src="room-descriptions.js"></script><script defer src="room-descriptions-render.js"></script><script src="championship-currency.js"></script>
+<script defer src="lll-contrast-fix.js"></script><section class="lll-league-venues" id="league-stadium-mount" data-room="nhl" aria-label="NHL stadium explorer"></section>
+<footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Manual</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="sports-isolation.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><link rel="stylesheet" href="venue-profile.css"><link rel="stylesheet" href="stadium-sim.css"><script defer src="f1-circuits-alltime.js"></script><script defer src="venue-atlas-data.js"></script><script defer src="venue-profile.js"></script><script defer src="stadium-sim.js"></script><script defer src="stadium-explorer.js"></script><script defer src="sports-room-search.js"></script><script defer src="sports-regulations-data.js"></script><script defer src="sports-regulations.js"></script><script defer src="sports-champions-ledger-data.js"></script><script defer src="sports-champions-ledger.js"></script><script defer src="sports-record-ledgers-data.js"></script><script defer src="sports-record-ledgers.js"></script><script src="league-snapshots-2026-12-15.js"></script><script src="lll-league-snapshot.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body>
+</html>

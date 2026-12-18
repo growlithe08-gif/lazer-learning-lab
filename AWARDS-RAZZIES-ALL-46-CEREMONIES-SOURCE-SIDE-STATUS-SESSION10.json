@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "razzies",
+  "goal": "Full source-side CATEGORY HEADINGS survey plus existing indexed recipient matching, by distinct source tier",
+  "completedCeremonies": 46,
+  "periods": [
+    {
+      "years": "1981–1989",
+      "ceremonies": 9,
+      "annualPrizeCategoryHeadings": 87,
+      "sourceTier": "retrospective independent yearly film archive; separately corroborated honours"
+    },
+    {
+      "years": "1990–2017",
+      "ceremonies": 28,
+      "annualPrizeCategoryHeadings": 290,
+      "sourceTier": "retrospective independent yearly film archive; six omitted specials checked separately"
+    },
+    {
+      "years": "2018–2026",
+      "ceremonies": 9,
+      "yearSpecificWinnerCategoryRecords": 94,
+      "sourceTier": "eight first-party winner lists, one contemporary full result list, extra independent specials"
+    }
+  ],
+  "sourceSideHistoricCategoryHeadings": 377,
+  "sourceOmittedSpecialsSeparatelyWitnessed": 6,
+  "alreadyIndexedWinnerRowsWithNamedSource": 495,
+  "sourceTierOriginalOrganiserWholeCeremonyCoverage": 8,
+  "recentWholeCeremoniesWithContemporaryFullResults": 9,
+  "errors": [],
+  "passed": true,
+  "completeOriginalOrganiserCertification": false,
+  "blockingConditions": [
+    "Thirty-seven early ceremonies (1981–2017) only have full independent retrospective category inventories, not a demonstrably exhaustive first-party original award/one-off honour list",
+    "The original 2019 organiser full-result page is not retrievable despite contemporaneous full-year lists",
+    "The convention for several early historical lifetime/career honour dates needs documented event-vs-eligibility reconciliation",
+    "Secondary absence of an award from annual summaries is not evidence that no additional one-off honour was presented"
+  ],
+  "nextResearch": "Replace or independently reconcile older secondary category indexes with actual dated original organiser press releases; preserve evidence from named source witnesses."
+}

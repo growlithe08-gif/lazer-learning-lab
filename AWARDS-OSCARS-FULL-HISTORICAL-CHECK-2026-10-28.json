@@ -1,0 +1,52 @@
+{
+  "verifiedAsOf": "2026-10-28",
+  "programme": "Academy Awards",
+  "id": "oscars",
+  "historicallyCertified": true,
+  "coverage": {
+    "mainAnnualCeremonies": 98,
+    "period": "1929–2026 (two in 1930, none in 1933)",
+    "indexedCategories": 43,
+    "indexedWinnerRows": 3516,
+    "mainAndGovernorsIndexedRows": 2518,
+    "scientificTechnicalIndexedRows": 998,
+    "officialMainAndGovernorsWinningItems": 2524,
+    "academyTechnicalDistinctCitations": 998,
+    "academyDatabaseHonoraryOverlapCitations": 6
+  },
+  "primarySources": [
+    "https://www.oscars.org/oscars/ceremonies/1929",
+    "https://www.oscars.org/oscars/ceremonies/2026",
+    "https://awardsdatabase.oscars.org/",
+    "https://www.oscars.org/governors/hersholt",
+    "https://www.oscars.org/governors/thalberg",
+    "https://aaspeechesdb.oscars.org/link/054-17/",
+    "https://aaspeechesdb.oscars.org/link/065-13/",
+    "https://www.oscars.org/sci-tech/ceremonies/2025"
+  ],
+  "sourceNotes": [
+    "98 annual main ceremony archives. The Academy labels its third–fifth archives by eligibility seasons 1931–33; the actual ceremonies were held in 1930–32.",
+    "Academy Awards Database honorary category 27 supplies historic Special/Honorary and seven precompetitive foreign-film awards; Hersholt/Thalberg official Governors lists include thirteen honorees not displayed as main ceremony page winners.",
+    "Scientific/Technical Academy Awards Database categories 30–35 cover 998 unique technical citations; six other database citations overlap general Honorary/Special awards and were reconciled there.",
+    "A jointly won early cinematography honour may be one website row for two Academy recipient items; source items and indexed row counts are intentionally not identical.",
+    "Academy speech records settle the 1982 Frédéric Back producer placeholder and the Academy website’s truncated 1993 Matthew W. Mungle credit; official 1935 Frederic Hope and 2025 Bei Shimeng spellings are corrected in the Lab loader.",
+    "Governors award rows are indexed by the related Oscars class number rather than the preceding autumn’s presentation date, explicitly identified in the history report."
+  ],
+  "reproducibility": {
+    "mainAuditScript": "audit-oscars-main-strict-associations.mjs",
+    "mainAuditReport": "AWARDS-OSCARS-MAIN-STRICT-PRIMARY-CHECK-2026-10-28.json",
+    "technicalAuditScript": "audit-oscars-scitech-2026.mjs",
+    "technicalAuditReport": "AWARDS-OSCARS-SCITECH-PRIMARY-CHECK-2026-10-28.json",
+    "archiveRequirement": "98 Academy ceremony HTML pages (1929–2026) + category-27 and category-30–35 Academy database search pages + both Academy Governors official histories"
+  },
+  "requirements": {
+    "allMainCeremonyPages": true,
+    "governorsAndHonoraryInventory": true,
+    "exactMainAndCredits": true,
+    "technicalCategoryAndAchievementMatches": true,
+    "completeIndexedRowCoverage": true,
+    "consistentIndependentReports": true
+  },
+  "unresolvedDiscrepancies": [],
+  "remainingOtherAwardsProgrammes": 31
+}

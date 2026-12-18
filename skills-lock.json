@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "emil-design-eng": {
+      "commit": "17a34418ac3085aa806f09be5669100ad13117a5",
+      "computedHash": "e66673cbf9a0bb6e215828f31f5e090a1e98ba61ae9bb69adfdaf1e4a3c0b859",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "playwright-skill": {
+      "commit": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
+      "computedHash": "11a5e9fbfdb24afdd7f7a682711f68a9caa6be91b70d8531e578fdce438e0fad",
+      "skillPath": "skills/playwright-skill/SKILL.md",
+      "source": "lackeyjb/playwright-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

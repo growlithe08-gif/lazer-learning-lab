@@ -1,0 +1,75 @@
+{
+  "asOf": "2026-10-29",
+  "scope": "six original-period newspaper pre-broadcast category notices; verifies each listed heading has an indexed winner, but neither proves the specific winner nor unlisted prizes",
+  "years": [
+    {
+      "year": 1990,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/1990/03/18/american-comedy-awards/90da5dfb-9c54-4434-a363-ec7d366826b9/",
+      "sourceHeadings": 15,
+      "indexedUniqueCategories": 15,
+      "covered": 15,
+      "missing": [],
+      "extraUnaddressed": [],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    },
+    {
+      "year": 1995,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/1995/03/05/american-comedy-awards/2f06909b-e639-44b1-abfa-fc09fc68f13b/",
+      "sourceHeadings": 15,
+      "indexedUniqueCategories": 15,
+      "covered": 15,
+      "missing": [],
+      "extraUnaddressed": [],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    },
+    {
+      "year": 1997,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/1997/02/16/american-comedy/dc4e4d20-002d-46ce-88fd-24888c480ddf/",
+      "sourceHeadings": 16,
+      "indexedUniqueCategories": 18,
+      "covered": 16,
+      "missing": [],
+      "extraUnaddressed": [
+        "tv-series",
+        "creative-achievement"
+      ],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    },
+    {
+      "year": 1998,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/1998/03/15/american-comedy-awards/0de095bd-74ad-4c5f-b570-401fa9f258d9/",
+      "sourceHeadings": 15,
+      "indexedUniqueCategories": 16,
+      "covered": 15,
+      "missing": [],
+      "extraUnaddressed": [
+        "lifetime-achievement-male"
+      ],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    },
+    {
+      "year": 1999,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/1999/03/14/american-comedy-awards/59773e94-36c6-4921-bc68-0d2a367c399a/",
+      "sourceHeadings": 15,
+      "indexedUniqueCategories": 15,
+      "covered": 15,
+      "missing": [],
+      "extraUnaddressed": [],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    },
+    {
+      "year": 2000,
+      "source": "https://www.washingtonpost.com/archive/lifestyle/tv/2000/03/19/american-comedy-awards/d52fda6d-0945-463e-b611-94ce78b172d6/",
+      "sourceHeadings": 15,
+      "indexedUniqueCategories": 15,
+      "covered": 15,
+      "missing": [],
+      "extraUnaddressed": [],
+      "status": "PASS_SOURCE_SCOPE_ONLY"
+    }
+  ],
+  "sourceDocumentedHeadingCount": 91,
+  "sourceHeadingsMatched": 91,
+  "passed": true,
+  "fullProgrammeCertified": false
+}

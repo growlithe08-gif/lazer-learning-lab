@@ -1,0 +1,9 @@
+/* High 43: a calm, consistent map of the museum. */
+#hall-of-doors .door-plaque{max-width:240px}
+#hall-of-doors .door:focus-visible{outline-offset:5px}
+#hall-of-doors .door-row{justify-items:center}
+#hall-of-doors .door{width:100%}
+#hall-of-doors .door-plaque span{max-width:26ch}
+@media(min-width:981px){#hall-of-doors .door-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){#hall-of-doors .door-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}}
+@media(max-width:390px){#hall-of-doors .door-plaque b{font-size:.91rem}}

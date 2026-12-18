@@ -1,0 +1,26 @@
+.nhl-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.2rem}
+.nhl-nav a{padding:.4rem .8rem;border:1px solid var(--line,#64748b);border-radius:999px;text-decoration:none;color:inherit}
+.nhl-sec{margin:0 0 2.2rem}
+.nhl-asof,.nhl-note{font-size:.9em;opacity:.9}
+.nhl-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1rem}
+.nhl-scroll{overflow-x:auto;max-width:100%}
+.nhl-table{border-collapse:collapse;width:100%}
+.nhl-table th,.nhl-table td{padding:.3rem .5rem;border-bottom:1px solid rgba(128,128,128,.28);text-align:left}
+.nhl-table .n{text-align:right;white-space:nowrap}
+.nhl-bar{display:flex;gap:1rem;flex-wrap:wrap;align-items:end;margin:.6rem 0}
+.nhl-bar select,.nhl-bar input{padding:.45rem;max-width:100%;background:var(--panel,#14202a);color:inherit;border:1px solid var(--line,#64748b);border-radius:8px}
+.nhl-teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:.7rem}
+.nhl-card{display:flex;flex-direction:column;gap:.15rem;text-align:left;padding:.7rem;border:1px solid var(--line,#566171);border-radius:10px;background:var(--panel,#182536);color:inherit;cursor:pointer;font:inherit}
+.nhl-card:hover,.nhl-card:focus-visible{outline:2px solid var(--cyan,#33c9cf)}
+.nhl-card span{font-size:.85em;opacity:.85}
+.nhl-link{border:0;background:none;color:var(--cyan,#32bed2);text-decoration:underline;text-underline-offset:3px;font:inherit;cursor:pointer;padding:0;text-align:left}
+.nhl-best{font-weight:800;color:var(--cyan,#32bed2)}
+.nhl-cmp th[scope=row]{text-align:center;font-weight:600}
+.nhl-notes{padding-left:1.1rem;font-size:.9em}
+.nhl-dim{opacity:.7}
+.nhl-dlg{max-width:min(92vw,560px);width:100%;border:1px solid var(--line,#64748b);border-radius:14px;background:var(--panel,#14202a);color:inherit;padding:1.2rem}
+.nhl-dlg::backdrop{background:rgba(0,0,0,.6)}
+.nhl-x{position:absolute;right:.6rem;top:.4rem;font-size:1.6rem;background:none;border:0;color:inherit;cursor:pointer}
+.nhl-dl{display:grid;grid-template-columns:max-content 1fr;gap:.35rem .9rem}
+.nhl-dl dt{font-weight:700}.nhl-dl dd{margin:0}
+@media(max-width:520px){.nhl-dl{grid-template-columns:1fr}.nhl-dl dd{margin-bottom:.4rem}}

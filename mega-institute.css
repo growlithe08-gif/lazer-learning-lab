@@ -1,0 +1,50 @@
+/* Lazer Learning Lab 2026 | New visual system across every exhibition page. */
+:root{--mega-ink:#f2f5fa;--mega-muted:#b9c9d9;--mega-surface:#101e31;--mega-border:#436279;--mega-accent:#82e8db;--mega-gold:#f1d09a;--mega-font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+body[data-mega-wing]{--mega-accent:#82e8db;background-color:#07111e;background-image:radial-gradient(ellipse 70vw 55vw at 100% -20%,color-mix(in srgb,var(--mega-accent) 12%,transparent),transparent 72%),radial-gradient(ellipse 70vw 45vw at -20% 60%,#28416d50,transparent 72%),linear-gradient(160deg,#07111e,#0a182a 50%,#0a1320);background-attachment:fixed;color:var(--mega-ink);font-family:var(--mega-font)}
+body[data-mega-wing="cosmos"]{--mega-accent:#7cdaf8}body[data-mega-wing="history"]{--mega-accent:#e6b986}body[data-mega-wing="arts"]{--mega-accent:#f3a8d9}body[data-mega-wing="science"]{--mega-accent:#9be6b3}body[data-mega-wing="world"]{--mega-accent:#d6e8a4}body[data-mega-wing="sports"]{--mega-accent:#f4c88a}body[data-mega-wing="people"]{--mega-accent:#ebddc2}body[data-mega-wing="library"]{--mega-accent:#a5dff5}
+body[data-mega-wing]::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.19;background-image:linear-gradient(#b1d0e20d 1px,transparent 1px),linear-gradient(90deg,#b1d0e20d 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 88%)}
+body[data-mega-wing] > :is(header,main,footer,section,aside){position:relative}
+body[data-mega-wing] :is(.site-head,.head,.drive-head,.dict-head,.wing-head,header.site-header){background:linear-gradient(110deg,#071321f5,#12283cf2)!important;backdrop-filter:blur(16px);border-bottom:1px solid color-mix(in srgb,var(--mega-accent) 42%,transparent);box-shadow:0 12px 38px #0209124d}
+body[data-mega-wing] :is(.site-head,.head,.drive-head,.dict-head,.wing-head) a{color:#f1f7fa}
+body[data-mega-wing] :is(h1,h2,h3){text-wrap:balance;letter-spacing:-.028em}
+body[data-mega-wing] h1{filter:drop-shadow(0 8px 28px #0005)}
+body[data-mega-wing] :is(.eyebrow,.tag,.num,.case-tag){letter-spacing:.14em;color:var(--mega-accent)}
+body[data-mega-wing] :is(.card,.wing,.complex-card,.portal-attractions-grid>a,.mich-guide-grid>article,.ally-panel,.dining-entry,.library-card,.profile-card){border-color:color-mix(in srgb,var(--mega-accent) 27%,#35465b);box-shadow:0 12px 38px #0003;transition:border-color .24s,box-shadow .24s,translate .24s}
+body[data-mega-wing] :is(.card,.wing,.complex-card,.portal-attractions-grid>a,.mich-guide-grid>article,.library-card):hover{border-color:color-mix(in srgb,var(--mega-accent) 65%,#3b4a5e);box-shadow:0 20px 48px #0005;translate:0 -2px}
+body[data-mega-wing] :is(button,.btn,[role="button"]){touch-action:manipulation;transition:background-color .2s,border-color .2s,box-shadow .2s,transform .2s}
+body[data-mega-wing] :is(button,.btn,[role="button"]):not(:disabled):active{transform:translateY(1px)}
+body[data-mega-wing] :is(input:not([type=checkbox]),select,textarea){border-radius:10px;accent-color:var(--mega-accent)}
+body[data-mega-wing] :is(a,button,input,select,summary):focus-visible{outline:3px solid var(--mega-accent);outline-offset:3px}
+body[data-mega-wing] a:not([class]){text-underline-offset:3px}
+body[data-mega-wing] :is(.site-foot,footer){border-top-color:color-mix(in srgb,var(--mega-accent) 28%,transparent)}
+.mega-city-nav{display:inline-flex!important;align-items:center;gap:.4rem;padding:.46rem .72rem!important;border:1px solid color-mix(in srgb,var(--mega-accent) 54%,transparent)!important;border-radius:999px;background:#17364d!important;color:#f5f8fb!important;font-size:.8rem;font-weight:750;text-decoration:none!important;white-space:nowrap}
+.mega-city-nav:hover{background:#244f62!important}
+.mega-city-fab{position:fixed;right:18px;bottom:20px;z-index:1200;display:flex;align-items:center;gap:.5rem;background:#142b40f5;color:#f4f8fb;border:1px solid var(--mega-accent);padding:11px 14px;border-radius:999px;text-decoration:none;font:700 13px var(--mega-font);box-shadow:0 10px 32px #0009;backdrop-filter:blur(12px)}
+.mega-city-fab:hover{background:#235068}
+body:has(.lab-assistant-panel) .mega-city-fab{bottom:90px}
+.mega-page-kicker{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mega-accent);font-weight:800}
+.mega-institute-banner{max-width:1100px;margin:16px auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px solid #49708288;border-radius:14px;background:linear-gradient(90deg,#112d42db,#1b2538e6)}
+.mega-institute-banner strong{font-size:.82rem;letter-spacing:.13em;text-transform:uppercase;color:var(--mega-accent)}
+.mega-institute-banner p{margin:0;color:#d1dfeb;font-size:.84rem}
+.mega-institute-banner a{color:#f6dca5;font-weight:700}
+.mega-photo-fallback{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:125px;width:100%;padding:14px;text-align:center;border:1px dashed #6f9aaa;border-radius:10px;background:radial-gradient(circle at 60% 35%,#32627b,#12293f 68%,#091b30);color:#dceef5;font-size:.8rem;overflow:hidden}
+.mega-photo-fallback::before{content:"";position:absolute;width:80px;height:80px;top:-30px;right:-30px;border:20px solid #e5d7a221;border-radius:50%}
+.mega-photo-fallback svg{width:45px;height:45px;fill:none;stroke:#e8d49e;stroke-width:1.6;flex-shrink:0}
+.mega-photo-fallback small{display:none;color:#f8e2b5;word-break:break-all;font-size:.66rem}
+body.mega-curator .mega-photo-fallback small{display:none}
+body.mega-curator .fn-fig-empty{display:block!important}
+body:not(.mega-curator) .fn-fig-empty{font-size:0!important}
+body:not(.mega-curator) .fn-fig-empty::after{content:"";font-size:.77rem;letter-spacing:.03em}
+body:not(.mega-curator) :is(.sport-image-placeholder,.circuit-photo-ph,.ath-portrait-placeholder){font-size:.75rem;color:#d4e6ef}
+body:not(.mega-curator) :is(.sport-image-placeholder,.circuit-photo-ph,.ath-portrait-placeholder) strong{display:none}
+body:not(.mega-curator) .weekly-photo-fallback{font-size:0}
+body:not(.mega-curator) .weekly-photo-fallback::after{content:"Portrait space · curator managed";font-size:.8rem}
+.mega-reveal{animation:mega-enter .7s ease both;animation-delay:var(--mega-delay,0ms)}
+@keyframes mega-enter{from{opacity:.65;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:720px){.mega-city-nav{padding:.32rem .5rem!important;font-size:.74rem}.mega-city-fab{right:10px;bottom:12px;font-size:.76rem;padding:9px 12px}.mega-institute-banner{margin:10px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.mega-reveal{animation:none}}
+.mega-athlete-directory{max-width:1180px;margin:32px auto;padding:26px;background:linear-gradient(145deg,#11283c,#0e1c30);border:1px solid #5a8992;border-radius:14px;color:#edf4f6}.mega-athlete-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.mega-athlete-heading h2{font:600 clamp(2rem,4vw,3rem) Georgia,serif;margin:6px 0}.mega-athlete-heading p{max-width:64ch;color:#c5d9e2;font-size:.92rem}.mega-athlete-heading>strong{border:1px solid #c9b783;padding:12px 18px;border-radius:14px;color:#ffe2a6}.mega-athlete-filters{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0}.mega-athlete-filters label{display:grid;gap:6px;color:#c4dce3;font-size:.78rem;font-weight:700}.mega-athlete-filters :is(input,select){padding:11px 14px;min-width:220px;max-width:90vw;background:#071c2c;color:#fff;border:1px solid #638b97}.mega-athlete-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;max-height:650px;overflow:auto}.mega-athlete-person{display:flex;flex-direction:column;text-align:left;gap:4px;background:#183349;color:#eef6f7;border:1px solid #3d6a79;border-radius:14px;padding:15px;min-height:126px;cursor:pointer}.mega-athlete-person:hover{background:#295164;border-color:#d7bf8d}.mega-athlete-person span{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:#f4d49c}.mega-athlete-person strong{font-size:1rem}.mega-athlete-person small{color:#c6d6e1}.mega-athlete-person em{font-size:.75rem;color:#a8e7d8;font-style:normal}.mega-athlete-more{display:block;margin:16px auto 0;padding:10px 25px;border:1px solid #8fd7ce;border-radius:999px;background:#204b57;color:#fff;cursor:pointer}
+
+/* No translucent exhibit filter or obsolete city interface. */
+body[data-mega-wing]::before{display:none!important}
+.mega-city-nav,.mega-city-fab{display:none!important}

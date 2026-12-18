@@ -1,0 +1,60 @@
+/* Lazer Learning Lab · High 36 · Consistent interaction states, not theme replacement.
+   Do not override WASD, map, world, cockpit or custom game controls. */
+:root{--museum36-focus:#ffe6ae;--museum36-active:#e6c497}
+.museum27-topbar .museum27-panel{overscroll-behavior:contain}
+.museum27-topbar .museum27-room-list a:focus-visible,
+.museum27-topbar .museum27-menu>summary:focus-visible,
+.museum28-chapter-links a:focus-visible,.museum28-chapter-toggle:focus-visible{
+ outline:3px solid var(--museum36-focus)!important;outline-offset:2px!important;
+ box-shadow:0 0 0 5px #0a1e2d!important
+}
+.museum27-room-list a[aria-current="page"]{
+ background:#eacb9333!important;border-color:#f4d4a3!important;color:#fff7e9!important
+}
+.museum36-no-rooms{margin:0!important;padding:13px;border-radius:10px;
+ border:1px dashed #aac8c6a6;background:#ffffff0b;color:#dbe7e4;
+ font:600 12px/1.5 Inter,system-ui,sans-serif
+}
+.museum36-no-rooms[hidden]{display:none!important}
+.museum28-chapter-links a[aria-current="location"]{
+ background:#e8d5b32a!important;border:1px solid #e8c99385!important;
+ color:#fff6e4!important;font-weight:750
+}
+/* Make selected states unmistakable without imposing one palette on each wing. */
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(
+  .pt-mode-btn[aria-pressed="true"],.pt-mode-btn.active,
+  button[aria-selected="true"],button[aria-pressed="true"]){
+ border-color:var(--museum28-accent,#e6c497)!important;
+ box-shadow:inset 0 0 0 1px var(--museum28-accent,#e6c497),0 3px 13px #0005;
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(button:disabled,[aria-disabled="true"]){
+ cursor:not-allowed;opacity:.56;box-shadow:none!important
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(button:not(.touch-control),a.btn,a.button,summary){
+ touch-action:manipulation
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(input[type="search"],input[type="text"],select,textarea):hover:not(:disabled){
+ border-color:#d1e3d3!important
+}
+/* A focused chapter target is an accessible place in the page, not a new visual card. */
+.legacy-page-main section[id^="museum28-exhibit-"][tabindex="-1"]:focus{outline:none}
+@media(max-width:620px){
+ .museum27-panel{max-height:min(76dvh,650px)}
+ .museum27-room-list a{min-height:44px;display:flex;flex-direction:column;justify-content:center}
+ .museum28-chapter-links a{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ .museum27-topbar :is(a,button,summary),.museum28-chapters :is(a,summary){transition:none!important}
+}
+
+/* The first keyboard stop on every museum page, including immersive wings. */
+.museum36-skip-link{position:fixed;top:8px;left:8px;z-index:100000;
+ transform:translateY(-160%);background:#f7dfb5;color:#142633!important;
+ border:2px solid #203e4a;border-radius:10px;padding:12px 17px;
+ font:800 13px/1.35 'Manrope',system-ui,sans-serif;text-decoration:none;
+ box-shadow:0 8px 26px #0007
+}
+.museum36-skip-link:focus,.museum36-skip-link:focus-visible{transform:translateY(0);
+ outline:3px solid #ffedcd!important;outline-offset:2px!important
+}
+:where(main,[role="main"])[tabindex="-1"]:focus{outline:none}

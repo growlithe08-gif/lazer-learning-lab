@@ -1,0 +1,54 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Plain static HTML, CSS and JavaScript, no build framework. Deployed by dropping the folder (without photos) onto Netlify. Walkable 3D rooms use three.js (ES module, vendored locally so rooms load without a CDN) drawing glTF models authored in Blender.
+
+## Users
+
+Students and families: curious learners of all ages exploring a learning museum at home or in class, on desktop and on phones. They wander, read plaques, play quizzes and walk an avatar through rooms.
+
+## Product Purpose
+
+Lazer Learning Lab is a virtual learning museum: a Grand Atrium and nine wings of rooms covering science, history, geography, the arts, sport and food. Success is a visitor who keeps exploring, finds what they came for, and trusts what they read.
+
+## Positioning
+
+A museum you walk through, written in the Lab's own words, that says "Not yet sourced" instead of guessing.
+
+## Capabilities and Constraints
+
+- Nine wings plus the Grand Atrium; 131 rooms and 195 Country Research Logs.
+- Walkable rooms: an avatar moves with WASD, arrow keys, click or tap, and talks to characters with E, Enter or Space.
+- Beam (the Chief Guide), Wing Curators and Room Masters are fictional characters.
+- The Lab becomes a read-only archive in 2027.
+- Wing 05 country pages (research-log, countries, wonders, alliances, passport) and visa.js / visa-data.js are frozen byte-for-byte.
+- Photos are .jpg files kept out of the deploy zip; photo slots stay empty until a real photo is saved.
+- What's New is logged by week, every week dated by the Wednesday it starts on.
+
+## Brand Commitments
+
+- Name: Lazer Learning Lab. Voice: calm, plain, precise.
+- Identity: dark obsidian and navy with warm gold.
+- Walkable 3D rooms: cartoonish toy-museum diorama, not realism (confirmed 10 December 2026).
+
+## Evidence on Hand
+
+All copy is written by the Lab itself. Facts carry sources or read "Not yet sourced"; "Not yet established" is only for events still to happen. Never fill a gap by guessing.
+
+## Product Principles
+
+1. Honesty over completeness: an empty field beats an invented one.
+2. Explore first: every room should invite a visitor to walk, look and click.
+3. Every room, wing and character held to one high standard of craft.
+4. Works for every visitor: phone and desktop, keyboard and touch, offline where possible.
+
+## Accessibility & Inclusion
+
+Students and families of all ages: readable text, keyboard and touch controls, reduced-motion respected, and a non-3D way to reach every room's content.

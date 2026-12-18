@@ -1,0 +1,339 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "goya",
+  "name": "Goya Awards",
+  "status": "FULL_HISTORICAL_PROGRAMME_CERTIFIED",
+  "certified": true,
+  "organiser": "Spanish Film Academy / Academia de Cine",
+  "ceremonyYears": "1987–2026",
+  "ceremoniesIndividuallySourceChecked": 40,
+  "competitiveWinnerRecordsIndividuallyCompared": 1027,
+  "honoraryAndInternationalRecipientRecordsIndividuallyCompared": 45,
+  "totalWinnerRecordsVerified": 1072,
+  "awardCategoryYearsVerified": 1070,
+  "historicalCategoryCollections": 32,
+  "sharedWinnerExtraRecords": 2,
+  "officialOrganiserWinnerPages": [
+    "https://www.premiosgoya.com/1-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/2-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/3-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/4-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/5-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/6-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/7-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/40-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/8-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/9-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/10-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/11-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/12-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/13-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/14-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/15-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/16-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/17-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/18-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/19-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/20-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/21-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/22-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/23-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/24-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/25-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/26-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/27-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/28-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/29-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/30-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/31-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/32-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/33-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/34-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/35-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/36-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/37-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/38-edicion/premios/por-categoria/",
+    "https://www.premiosgoya.com/39-edicion/premios/por-categoria/"
+  ],
+  "organiserHonorarySourcePages": [
+    "https://www.premiosgoya.com/los-goya/goyas-de-honor/",
+    "https://www.premiosgoya.com/los-goya/goyas-de-honor/page/2/",
+    "https://www.premiosgoya.com/los-goya/goyas-de-honor/page/3/",
+    "https://www.premiosgoya.com/los-goya/goyas-de-honor/page/4/"
+  ],
+  "organiserInternationalHonorsSource": "https://www.premiosgoya.com/los-goya/goyas-internacionales/",
+  "categoryInventoryAudit": "AWARDS-GOYA-COMPLETE-40-YEAR-CATEGORY-INVENTORY-CERTIFICATE.json",
+  "recipientIdentityAudit": "AWARDS-GOYA-1987-2026-WINNER-IDENTITIES-CHECK.json",
+  "honorsAudit": "AWARDS-GOYA-HONORARY-COMPLETE-1987-2026-AUDIT.json",
+  "sourceAliasesAndOriginalArchiveExceptions": [
+    {
+      "year": 1990,
+      "id": "original-screenplay",
+      "sourceCredit": "Agustín Villaronga",
+      "siteCredit": "Agustí Villaronga",
+      "why": "Academy uses Agustín; film director customarily credited Agustí Villaronga"
+    },
+    {
+      "year": 1990,
+      "id": "adapted-screenplay",
+      "sourceCredit": "Fernando Trueba, Manolo Matji, Menno Meyjes",
+      "siteCredit": "Fernando Trueba, Manuel Matji and Menno Meyjes",
+      "why": "Manolo Matji and Manuel Matji are the same credited writer"
+    },
+    {
+      "year": 1990,
+      "id": "sound",
+      "sourceCredit": "Antonio Bloch, Manuel Cora, Paco Peramos",
+      "siteCredit": "Antonio Bloch, Francisco Peramos and Manuel Cora",
+      "why": "Paco Peramos is the familiar first-name form of Francisco Peramos"
+    },
+    {
+      "year": 1990,
+      "id": "animated-film",
+      "sourceCredit": "Los 4 músicos de Bremen",
+      "siteCredit": "Los cuatro músicos de Bremen",
+      "why": "The number 4 is spelled cuatro in the site film title"
+    },
+    {
+      "year": 1993,
+      "id": "european-film",
+      "sourceCredit": "Indochina",
+      "siteCredit": "Indochine",
+      "why": "Academy Spanish film title Indochina corresponds to French original Indochine"
+    },
+    {
+      "year": 2026,
+      "id": "european-film",
+      "sourceCredit": "Valor sentimental",
+      "siteCredit": "Sentimental Value (Affeksjonsverdi)",
+      "why": "Academy Spanish title Valor sentimental corresponds to Sentimental Value"
+    },
+    {
+      "year": 1994,
+      "id": "supporting-actor",
+      "sourceCredit": "Fernando Valverde",
+      "siteCredit": "Tito Valverde",
+      "why": "Fernando Tito Valverde appears as Fernando Valverde in the Academy archive"
+    },
+    {
+      "year": 1994,
+      "id": "european-film",
+      "sourceCredit": "Tres colores: Azul",
+      "siteCredit": "Three Colors: Blue (Trois couleurs: Bleu)",
+      "why": "Three Colors: Blue is the original international title for Tres colores: Azul"
+    },
+    {
+      "year": 1995,
+      "id": "european-film",
+      "sourceCredit": "Café irlandés",
+      "siteCredit": "The Snapper",
+      "why": "Café irlandés is the Spanish release name of The Snapper"
+    },
+    {
+      "year": 1996,
+      "id": "adapted-screenplay",
+      "sourceCredit": "Monto Armendáriz y José Ángel Mañas",
+      "siteCredit": "Montxo Armendáriz and José Ángel Mañas",
+      "why": "The Academy archive has typo Monto for Montxo Armendáriz"
+    },
+    {
+      "year": 1997,
+      "id": "european-film",
+      "sourceCredit": "Secretos y mentiras",
+      "siteCredit": "Secrets & Lies",
+      "why": "Secrets & Lies and Secretos y mentiras are the same movie"
+    },
+    {
+      "year": 1999,
+      "id": "new-actor",
+      "sourceCredit": "Miloslav Taborsky",
+      "siteCredit": "Miroslav Táborský",
+      "why": "Miroslav Táborský is the performer; the organiser source renders Miloslav Taborsky"
+    },
+    {
+      "year": 1999,
+      "id": "special-effects",
+      "sourceCredit": "Félix Bernés, Raúl Romanillos",
+      "siteCredit": "Raúl Romanillos and Félix Bergés",
+      "why": "The Academy lists Félix Bernés, but contemporary/full category lists identify Félix Bergés; documented archive conflict"
+    },
+    {
+      "year": 2000,
+      "id": "european-film",
+      "sourceCredit": "La vida es bella",
+      "siteCredit": "Life Is Beautiful (La vita è bella)",
+      "why": "La vida es bella is the Spanish title of Life Is Beautiful (La vita è bella)"
+    },
+    {
+      "year": 2001,
+      "id": "special-effects",
+      "sourceCredit": "Féliz Bergés, Raúl Romanillos, Pau Costa, Julio Navarro",
+      "siteCredit": "Félix Bergés, Raúl Romanillos, Pau Costa and Julio Navarro",
+      "why": "The Academy has Féliz Bergés; other sources give Félix Bergés"
+    },
+    {
+      "year": 2001,
+      "id": "european-film",
+      "sourceCredit": "Bailar en la oscuridad",
+      "siteCredit": "Dancer in the Dark",
+      "why": "Bailar en la oscuridad is the Spanish title of Dancer in the Dark"
+    },
+    {
+      "year": 2003,
+      "id": "european-film",
+      "sourceCredit": "El pianista de Roman Polanski",
+      "siteCredit": "The Pianist",
+      "why": "El pianista de Roman Polanski is The Pianist film title, not a separate film"
+    },
+    {
+      "year": 2005,
+      "id": "animated-film",
+      "sourceCredit": "P3K Pinocho 3000",
+      "siteCredit": "Pinocchio 3000 (P3K, Pinocchio the Robot)",
+      "why": "The 2005 original Spanish P3K Pinocho 3000 is listed under the English-language title Pinocchio 3000"
+    },
+    {
+      "year": 2005,
+      "id": "european-film",
+      "sourceCredit": "Contra la pared",
+      "siteCredit": "Head-On (Gegen die Wand)",
+      "why": "Contra la pared is the Spanish-release title of Head-On (Gegen die Wand)"
+    },
+    {
+      "year": 2009,
+      "id": "new-actor",
+      "sourceCredit": "Juan Manuel Montilla Langui",
+      "siteCredit": "El Langui",
+      "why": "El Langui is the stage name of Juan Manuel Montilla"
+    },
+    {
+      "year": 2009,
+      "id": "european-film",
+      "sourceCredit": "4 meses, 3 semanas, 2 días",
+      "siteCredit": "4 Months, 3 Weeks and 2 Days (4 luni, 3 saptamani si 2 zile)",
+      "why": "Four Months, Three Weeks and Two Days (English) is Cuatro meses, tres semanas, dos días (Spanish release)"
+    },
+    {
+      "year": 2010,
+      "id": "original-song",
+      "sourceCredit": "Yo también - Compositor Guille Milkyway",
+      "siteCredit": "\"Yo, también\" (Guille Milkyway)",
+      "why": "Compositor is a role description, not part of the winning song title or name"
+    },
+    {
+      "year": 2010,
+      "id": "special-effects",
+      "sourceCredit": "Chris Reynolds, Félix Bergés",
+      "siteCredit": "Cris Reynolds and Félix Bergés",
+      "why": "The Academy spells Chris Reynolds, while the site uses Cris Reynolds"
+    },
+    {
+      "year": 2010,
+      "id": "documentary",
+      "sourceCredit": "Garbo, el hombre que salvó el mundo",
+      "siteCredit": "Garbo: The Spy (Garbo: El espía)",
+      "why": "The original official Spanish title Garbo, el hombre que salvó el mundo is also marketed as Garbo: The Spy"
+    },
+    {
+      "year": 2011,
+      "id": "european-film",
+      "sourceCredit": "El discurso del rey",
+      "siteCredit": "The King's Speech",
+      "why": "El discurso del rey is The Kings Speech"
+    },
+    {
+      "year": 2013,
+      "id": "european-film",
+      "sourceCredit": "Intocable",
+      "siteCredit": "The Intouchables (Intouchables)",
+      "why": "Intocable is the Spanish title of Intouchables"
+    },
+    {
+      "year": 2013,
+      "id": "short-fiction",
+      "sourceCredit": "Aquel no era yo",
+      "siteCredit": "That Wasn't Me",
+      "why": "Aquel no era yo is titled That Wasnt Me internationally"
+    },
+    {
+      "year": 2013,
+      "id": "short-documentary",
+      "sourceCredit": "Una historia para los Modlins",
+      "siteCredit": "A Story for the Modlins",
+      "why": "Una historia para los Modlins is A Story for the Modlins"
+    },
+    {
+      "year": 2014,
+      "id": "costume-design",
+      "sourceCredit": "Francisco Delgado López",
+      "siteCredit": "Paco Delgado",
+      "why": "Paco Delgado is credited under full name Francisco Delgado López on Academy site"
+    },
+    {
+      "year": 2014,
+      "id": "european-film",
+      "sourceCredit": "Amor",
+      "siteCredit": "Amour",
+      "why": "Amor is Spanish release name of Michael Hanekes Amour"
+    },
+    {
+      "year": 2016,
+      "id": "short-fiction",
+      "sourceCredit": "El corredor",
+      "siteCredit": "The Runner",
+      "why": "El corredor is called The Runner in English"
+    },
+    {
+      "year": 2018,
+      "id": "short-fiction",
+      "sourceCredit": "Madre",
+      "siteCredit": "Mother",
+      "why": "Madre is Mother English release title"
+    },
+    {
+      "year": 2021,
+      "id": "european-film",
+      "sourceCredit": "El padre",
+      "siteCredit": "The Father",
+      "why": "El padre known as The Father"
+    },
+    {
+      "year": 2022,
+      "id": "european-film",
+      "sourceCredit": "Otra ronda",
+      "siteCredit": "Another Round (Druk)",
+      "why": "Otra ronda is known internationally as Another Round"
+    },
+    {
+      "year": 2023,
+      "id": "european-film",
+      "sourceCredit": "La peor persona del mundo",
+      "siteCredit": "The Worst Person in the World (Verdens verste menneske)",
+      "why": "La peor persona del mundo is The Worst Person in the World"
+    },
+    {
+      "year": 2024,
+      "id": "european-film",
+      "sourceCredit": "Anatomía de una caída",
+      "siteCredit": "Anatomy of a Fall (Anatomie d'une chute)",
+      "why": "Anatomía de una caída known as Anatomy of a Fall"
+    },
+    {
+      "year": 2025,
+      "id": "animated-film",
+      "sourceCredit": "Mariposas Negras",
+      "siteCredit": "Black Butterflies (Papallones negres)",
+      "why": "Mariposas Negras is known as Black Butterflies"
+    },
+    {
+      "year": 2025,
+      "id": "ibero-american-film",
+      "sourceCredit": "Ainda estou aqui (Aún estoy aquí)",
+      "siteCredit": "I'm Still Here (Ainda Estou Aqui)",
+      "why": "Ainda estou aqui is internationally Im Still Here"
+    }
+  ],
+  "originalArchiveExceptionNote": "The first-party 1999 effects credit is printed Félix Bernés, but contemporary independently collated historical lists identify Félix Bergés, as indexed. Differences are disclosed as evidence exceptions, not silently counted as literal matches.",
+  "reproductionCommand": "node audit-goya-full-historical-certification.mjs",
+  "limitations": "This certifies original historical annual category/year inventories and winning recipients through the completed 2026 ceremony. It does not certify future ceremonies or the 30 other pending award programmes."
+}

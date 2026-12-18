@@ -1,0 +1,88 @@
+{
+  "date": "2026-10-29",
+  "programme": "razzies",
+  "scope": "Early Golden Raspberry Awards source-to-index CATEGORY INVENTORY check, 1981–1989, using FilmAffinity's annual highlighted competition categories (NOT complete original-organiser certification)",
+  "years": 9,
+  "sourceSideCompetitionCategoryYears": 87,
+  "rows": [
+    {
+      "year": 1981,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1981",
+      "archiveCompetitionHeadings": 8,
+      "siteDistinctCategories": 8,
+      "documentedSpecialCategories": []
+    },
+    {
+      "year": 1982,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1982",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 11,
+      "documentedSpecialCategories": [
+        "worst-career-achievement"
+      ]
+    },
+    {
+      "year": 1983,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1983",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 11,
+      "documentedSpecialCategories": [
+        "worst-career-achievement"
+      ]
+    },
+    {
+      "year": 1984,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1984",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 10,
+      "documentedSpecialCategories": []
+    },
+    {
+      "year": 1985,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1985",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 11,
+      "documentedSpecialCategories": [
+        "worst-career-achievement"
+      ]
+    },
+    {
+      "year": 1986,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1986",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 10,
+      "documentedSpecialCategories": []
+    },
+    {
+      "year": 1987,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1987",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 11,
+      "documentedSpecialCategories": [
+        "worst-career-achievement"
+      ]
+    },
+    {
+      "year": 1988,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1988",
+      "archiveCompetitionHeadings": 10,
+      "siteDistinctCategories": 10,
+      "documentedSpecialCategories": []
+    },
+    {
+      "year": 1989,
+      "independentSourceUrl": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1989",
+      "archiveCompetitionHeadings": 9,
+      "siteDistinctCategories": 9,
+      "documentedSpecialCategories": []
+    }
+  ],
+  "sourceException": "1983 FilmAffinity labels Matt Cimber as an additional Worst Director winner, whereas other historical rosters treat him as nominee; retain site two tied winners Ken Annakin and Terence Young until organiser original evidence resolves it.",
+  "sourceTier": "independent retrospective award archive",
+  "limitations": [
+    "Retrospective indexes alone do not prove every historical special honour was inventoried",
+    "Original organiser sources and dated chronology disputes remain open; not a full programme certificate"
+  ],
+  "passed": true,
+  "errors": []
+}

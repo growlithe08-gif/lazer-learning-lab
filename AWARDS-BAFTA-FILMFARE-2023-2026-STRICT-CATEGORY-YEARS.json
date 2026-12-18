@@ -1,0 +1,72 @@
+{
+  "asOf": "2026-10-28",
+  "scope": "Original organiser year-by-year award-category and site category-year reconciliation ONLY for 2023–2026 BAFTA Film and 2023–2024 Filmfare, with separate existing Filmfare 2025 audit.",
+  "programmes": [
+    "bafta",
+    "filmfare"
+  ],
+  "ceremonies": [
+    {
+      "programme": "bafta",
+      "year": 2023,
+      "source": "https://www.bafta.org/awards/film/?award-year=2023",
+      "originalOrganiserCategoryHeadings": 26,
+      "mappedSiteCategoryYears": 26,
+      "individualWinnerSpotChecks": 3,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    },
+    {
+      "programme": "bafta",
+      "year": 2024,
+      "source": "https://www.bafta.org/awards/film/?award-year=2024",
+      "originalOrganiserCategoryHeadings": 27,
+      "mappedSiteCategoryYears": 27,
+      "individualWinnerSpotChecks": 4,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    },
+    {
+      "programme": "bafta",
+      "year": 2025,
+      "source": "https://www.bafta.org/awards/film/?award-year=2025",
+      "originalOrganiserCategoryHeadings": 28,
+      "mappedSiteCategoryYears": 28,
+      "individualWinnerSpotChecks": 5,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    },
+    {
+      "programme": "bafta",
+      "year": 2026,
+      "source": "https://www.bafta.org/awards/film/",
+      "originalOrganiserCategoryHeadings": 28,
+      "mappedSiteCategoryYears": 28,
+      "individualWinnerSpotChecks": 0,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    },
+    {
+      "programme": "filmfare",
+      "year": 2023,
+      "source": "https://www.filmfare.com/awards/filmfare-awards-2023/winners",
+      "originalOrganiserCategoryHeadings": 30,
+      "mappedSiteCategoryYears": 30,
+      "individualWinnerSpotChecks": 5,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    },
+    {
+      "programme": "filmfare",
+      "year": 2024,
+      "source": "https://www.filmfare.com/awards/filmfare-awards-2024/winners",
+      "originalOrganiserCategoryHeadings": 30,
+      "mappedSiteCategoryYears": 30,
+      "individualWinnerSpotChecks": 6,
+      "status": "passed",
+      "fullProgrammeHistoricallyCertified": false
+    }
+  ],
+  "sourceCategoryYearMappings": 169,
+  "fullyHistoricalCertified": false
+}

@@ -1,0 +1,71 @@
+/* T19 · Conditions & Diseases Encyclopedia */
+#cond-app{display:grid;gap:28px}
+.cond-block{border:1px solid #2A3558;border-radius:18px;padding:clamp(16px,3vw,26px);background:#131B34}
+.cond-block h2{margin:0 0 14px}
+.cond-tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.cond-tools label{display:flex;flex-direction:column;gap:4px;font-size:14px;flex:1 1 240px;min-width:0}
+.cond-tools input,.cond-tools select{min-height:44px;border-radius:10px;border:1px solid #2A3558;background:#0f1630;color:inherit;padding:0 12px;font:inherit;max-width:100%}
+.cond-az{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 10px}
+.cond-az button{min-width:36px;min-height:40px;border-radius:8px;border:1px solid #2A3558;background:transparent;color:inherit;font-family:inherit;font-weight:600;font-size:14px;line-height:1;cursor:pointer;transition:transform 140ms cubic-bezier(.23,1,.32,1)}
+.cond-az button[aria-pressed=true]{background:#d8b46a;color:#14130f;border-color:#d8b46a}
+.cond-az button:disabled{opacity:.3;cursor:default}
+.cond-az button:active:not(:disabled){transform:scale(.95)}
+.cond-count{font-size:14px;opacity:.8;margin:4px 0 10px}
+.cond-list{display:grid;gap:8px}
+.cond-card{border:1px solid #2A3558;border-radius:12px;background:#0f1630}
+.cond-card summary{cursor:pointer;padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;min-height:44px;list-style:none}
+.cond-card summary::-webkit-details-marker{display:none}
+.cond-card summary::before{content:'+';font:600 18px/1 ui-monospace,monospace;color:#d8b46a;width:14px}
+.cond-card[open] summary::before{content:'−'}
+.cond-name{font-weight:650;font-size:16px}
+.cond-tags{display:flex;flex-wrap:wrap;gap:4px}
+.cond-tags span{font:600 11px/1 ui-monospace,monospace;letter-spacing:.04em;padding:5px 8px;border-radius:999px;border:1px solid #3a4670;color:#c9c3b3}
+.cond-body{padding:0 16px 14px 40px;display:grid;gap:4px}
+.cond-sec h4{margin:8px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d8b46a}
+.cond-sec p{margin:0;line-height:1.55}
+.cond-ns{opacity:.6;font-style:italic}
+.cond-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 0;font-size:14px}
+.cond-disclaimer{border:1px solid #6b4a2a;background:#2a1d12;color:#f1dcc0;border-radius:12px;padding:12px 14px;line-height:1.55;margin-bottom:12px}
+.cond-syms{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px;margin:10px 0}
+.cond-syms label{display:flex;align-items:center;gap:8px;min-height:40px;padding:4px 10px;border:1px solid #2A3558;border-radius:10px;cursor:pointer;font-size:14.5px}
+.cond-syms input{width:18px;height:18px;accent-color:#d8b46a}
+.cond-sx-acts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.cond-btn{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#d8b46a;color:#14130f;font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer;transition:transform 140ms cubic-bezier(.23,1,.32,1)}
+.cond-btn.ghost{background:transparent;color:inherit;border:1px solid #3a4670}
+.cond-btn:active{transform:scale(.97)}
+.cond-sx-list{line-height:1.7;padding-left:22px}
+.cond-sx-list small{opacity:.75}
+.cond-sx-note{font-size:14px;opacity:.85}
+@media (max-width:520px){.cond-body{padding:0 12px 12px 14px}.cond-syms{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cond-az button,.cond-btn{transition:none}}
+/* T20 Symptom Explorer */
+.sx-notice{font-size:15.5px;border-width:2px}
+.sx-form{display:grid;gap:12px;margin:10px 0}
+.sx-field{display:grid;gap:6px;min-width:0;border:0;padding:0;margin:0}
+.sx-field>span,.sx-field legend{font-weight:600;font-size:15px;color:#efe9da;padding:0;margin-bottom:6px}
+.sx-field textarea,.sx-field select{width:100%;min-height:44px;border-radius:10px;border:1px solid #2A3558;background:#0b1129;color:inherit;padding:10px 12px;font-family:inherit;font-size:15px;line-height:1.45}
+.sx-field textarea{resize:vertical}
+.sx-heard{margin:-4px 0 0;font-size:14px;color:#d8b46a;min-height:1.2em}
+.sx-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.sx-chips,.sx-seg{display:flex;flex-wrap:wrap;gap:6px}
+.sx-chips label,.sx-seg label{display:flex;align-items:center;gap:8px;min-height:40px;padding:4px 12px;border:1px solid #2A3558;border-radius:999px;cursor:pointer;font-size:14.5px}
+.sx-chips input,.sx-seg input{width:18px;height:18px;accent-color:#d8b46a}
+.sx-chips label:has(input:checked),.sx-seg label:has(input:checked){border-color:#d8b46a;background:#1d1a12}
+.sx-more summary{cursor:pointer;min-height:40px;display:flex;align-items:center;color:#f0d9a6}
+.sx-urgent{border:2px solid #b5483a;background:#2a1212;color:#f6dcd6;border-radius:12px;padding:12px 16px;margin:12px 0;line-height:1.55}
+.sx-urgent h3{margin:0 0 6px;color:#ffb4a6;font-size:18px}
+.sx-urgent ul{padding-left:20px;margin:6px 0}.sx-urgent a{color:#ffd0c4}
+.sx-results{list-style:none;padding:0;margin:10px 0;display:grid;gap:12px}
+.sx-res{border:1px solid #2A3558;border-radius:14px;background:#0b1129;padding:12px 16px}
+.sx-res-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px}
+.sx-res-h h3{margin:0;font-size:19px}.sx-res-h h3 a{color:#f0d9a6}
+.sx-rank{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#d8b46a;color:#14130f;font-weight:700}
+.sx-sys{font-size:13px;opacity:.75}
+.sx-res h4{margin:10px 0 4px;font-size:14px;color:#d8b46a;text-transform:uppercase;letter-spacing:.04em}
+.sx-why{margin:0;padding-left:20px;line-height:1.55}
+.sx-facts{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:4px 14px;margin:10px 0 4px;font-size:14.5px;line-height:1.5}
+.sx-facts dt{opacity:.75}.sx-facts dd{margin:0}
+.sx-src{font-size:13px;opacity:.8;margin:6px 0 0}
+.sx-next{border:1px solid #2A3558;border-radius:12px;padding:10px 16px;background:#0f1630}.sx-next h3{margin:4px 0;font-size:17px}.sx-next ul{padding-left:20px;line-height:1.6}
+@media (max-width:520px){.sx-facts{grid-template-columns:1fr}.sx-facts dt{margin-top:6px}}
+.sx-row{align-items:start}.sx-row select{height:44px}

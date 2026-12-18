@@ -1,0 +1,33 @@
+/* Lazer Learning Lab: true image-first Gallery, seven non-overlapping halls. */
+.archive-main[data-archive="gallery"] .museum-frame-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px;align-items:start;max-width:1190px;margin:30px auto 0;}
+.archive-main[data-archive="gallery"] .museum-hall-stage{min-height:560px;padding-bottom:38px;}
+.archive-main[data-archive="gallery"] .museum-artwork{min-height:0;display:flex;flex-direction:column;justify-content:start;align-items:center;gap:0;padding:14px 8px 12px;background:#281d17dd;border:1px solid #bb9960;border-radius:3px;box-shadow:0 12px 25px #0007;transition:transform .2s;}
+.archive-main[data-archive="gallery"] .museum-artwork::before{display:none;}
+.archive-main[data-archive="gallery"] .museum-artwork-display{width:100%;height:228px;display:flex;align-items:center;justify-content:center;padding:6px;min-width:0;}
+.archive-main[data-archive="gallery"] .museum-painting{--picture-ratio:1;position:relative;display:grid;place-items:center;flex:none;width:min(100%,calc(212px * var(--picture-ratio)));aspect-ratio:var(--picture-ratio);max-height:212px;min-height:56px;min-width:52px;background:#2d2725;border:9px ridge #b18a43;outline:2px solid #ead099;outline-offset:-5px;box-shadow:0 8px 18px #000c,inset 0 0 8px #000;overflow:hidden;}
+.archive-main[data-archive="gallery"] .museum-painting.has-reproduction{background:#16120f;}
+.archive-main[data-archive="gallery"] .museum-artwork-img{display:block!important;width:100%;height:100%;object-fit:contain!important;position:absolute;inset:0;background:transparent;}
+.archive-main[data-archive="gallery"] .museum-artwork-img[hidden]{display:none!important;}
+.archive-main[data-archive="gallery"] .museum-repro-status{color:#e9ddc4;font:11px/1.3 system-ui,sans-serif;padding:10px;text-align:center;max-width:100%;}
+.archive-main[data-archive="gallery"] .museum-artwork strong{width:100%;flex:0 0 auto;font:500 clamp(.8rem,1.35vw,.95rem)/1.3 Georgia,serif;text-align:center;padding:7px 5px 2px;background:transparent;box-shadow:none;min-height:0;}
+.archive-main[data-archive="gallery"] .museum-artwork .museum-artist{font:11px/1.35 system-ui,sans-serif;color:#e9d6af;display:block;text-align:center;padding:1px 3px 4px;}
+.archive-main[data-archive="gallery"] .museum-frame-row .museum-artwork:focus-visible,.archive-main[data-archive="gallery"] .museum-frame-row .museum-artwork:hover{outline:3px solid #f5d090;outline-offset:2px;transform:translateY(-3px);}
+.archive-main[data-archive="gallery"] .gallery-curator-shortcut a{display:inline-block;margin:5px 0;padding:12px 16px;border:1px solid #af864e;background:#473526;color:#ffe8b7;font-weight:650;border-radius:4px;}
+.archive-main[data-archive="gallery"] .gallery-curator-shortcut a:hover{background:#5d4228;color:#fff;}
+.archive-main[data-archive="gallery"] .gallery-card-image{display:grid;align-items:center;justify-items:center;width:100%;height:168px;overflow:hidden;border:5px ridge #ab854f;background:#34302a;color:#e7d6ba;}
+.archive-main[data-archive="gallery"] .gallery-card-art{display:block!important;width:100%;height:100%;object-fit:contain!important;}
+.archive-main[data-archive="gallery"] .gallery-card-art[hidden]{display:none!important;}
+.archive-main[data-archive="gallery"] .gallery-card-photo-note{grid-area:1/1;color:#d7c5a8;font:12px/1.4 system-ui,sans-serif;text-align:center;padding:12px;}
+.archive-main[data-archive="gallery"] .gallery-card-image.has-reproduction .gallery-card-photo-note{display:none;}
+.archive-main[data-archive="gallery"] .gallery-card-art{grid-area:1/1;}
+.archive-main[data-archive="gallery"] .archive-card{height:auto;}
+.archive-main[data-archive="gallery"] .museum-caption-note{font-size:13px;max-width:1020px;}
+.atrial-curator-card{max-width:1080px;margin:2rem auto;padding:24px clamp(18px,3vw,34px);display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(110deg,#1b3040,#223946);border:1px solid #75afc5;border-radius:14px;color:#eff7fb;box-shadow:0 6px 18px #0005;}
+.atrial-curator-card span{font-size:.72rem;letter-spacing:.14em;color:#9fdff1;}
+.atrial-curator-card h2{font:500 clamp(1.25rem,2.3vw,1.75rem)/1.18 Georgia,serif;margin:8px 0;color:#fff;}
+.atrial-curator-card p{margin:0;line-height:1.5;max-width:640px;color:#d1e2e9;}
+.atrial-curator-card a{display:inline-block;flex-shrink:0;padding:13px 18px;color:#102834;background:#d5f1f8;border-radius:7px;font-weight:750;}
+.atrial-curator-card a:hover{background:#fff;}
+@media(max-width:900px){.archive-main[data-archive="gallery"] .museum-frame-row{grid-template-columns:repeat(3,minmax(0,1fr));}.archive-main[data-archive="gallery"] .museum-artwork-display{height:190px}.archive-main[data-archive="gallery"] .museum-painting{width:min(100%,calc(174px * var(--picture-ratio)));max-height:174px;}}
+@media(max-width:580px){.archive-main[data-archive="gallery"] .museum-frame-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 9px;}.archive-main[data-archive="gallery"] .museum-artwork{padding:7px 3px;}.archive-main[data-archive="gallery"] .museum-artwork-display{height:154px;padding:3px;}.archive-main[data-archive="gallery"] .museum-painting{width:min(100%,calc(138px * var(--picture-ratio)));max-height:138px;border-width:6px;}.archive-main[data-archive="gallery"] .museum-artwork strong{font-size:.77rem;padding:7px 3px 1px;}.archive-main[data-archive="gallery"] .museum-artwork .museum-artist{font-size:10px;}.archive-main[data-archive="gallery"] .museum-hall-stage{padding:9px;min-height:unset;}.atrial-curator-card{margin:16px 10px;display:block;}.atrial-curator-card a{margin-top:16px;}}
+@media(prefers-reduced-motion:reduce){.archive-main[data-archive="gallery"] .museum-artwork{transition:none;}}

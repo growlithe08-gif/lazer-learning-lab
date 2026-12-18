@@ -1,0 +1,34 @@
+/* T25 Multi-Sport Simulation Arena */
+.ss-hero{max-width:1180px;margin:0 auto;padding:1.4rem clamp(14px,3vw,24px) .6rem}
+.ss-hero h1 em{color:#d8b46a;font-style:normal}
+.ss-hero .lead{max-width:70ch}
+.ss-diorama{max-width:1240px;margin:.6rem auto 1.4rem;padding:0 clamp(12px,3vw,28px)}
+.ss-diorama img{display:block;width:100%;height:auto;aspect-ratio:1600/640;object-fit:cover;border-radius:18px;border:1px solid rgba(216,180,106,.45);box-shadow:0 18px 40px rgba(0,0,0,.45);background:#101a26}
+.ss{max-width:1240px;margin:0 auto;padding:0 clamp(12px,3vw,28px)}
+.ss-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.ss-tabs button{font:600 .92rem system-ui,sans-serif;color:#f6ecd6;background:#10233a;border:1px solid rgba(216,180,106,.35);border-radius:999px;padding:.5rem .9rem;min-height:44px;display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),border-color 160ms ease,background-color 160ms ease}
+.ss-tabs button:active{transform:scale(.97)}
+.ss-tabs button[aria-selected="true"]{background:#d8b46a;color:#0b1626;border-color:#d8b46a}
+@media (hover:hover) and (pointer:fine){.ss-tabs button:hover{border-color:#d8b46a}}
+.ss-stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
+.ss-opts{display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:10px}
+.ss-opts[hidden]{display:none}
+.ss-opts label{display:flex;flex-direction:column;gap:4px;font:700 .78rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#d8b46a;min-width:0;max-width:100%}
+.ss-opts select{font:600 .95rem system-ui,sans-serif;color:#f6ecd6;background:#0f1e31;border:1px solid rgba(216,180,106,.45);border-radius:10px;padding:.5rem .6rem;min-height:44px;max-width:100%}
+.ss-canvas-wrap{border-radius:16px;overflow:hidden;border:2px solid rgba(216,180,106,.55);box-shadow:0 14px 34px rgba(0,0,0,.45);background:#0b1626}
+.ss-canvas-wrap canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;touch-action:none}
+.ss-canvas-wrap canvas:focus-visible{outline:3px solid #d8b46a;outline-offset:-3px}
+.ss-pad{display:grid;grid-template-columns:repeat(4,56px) 1fr 64px 84px;gap:8px;margin-top:10px;align-items:center}
+.ss-pad button{min-height:52px;font:800 1.1rem system-ui,sans-serif;color:#f6ecd6;background:#13253b;border:1px solid rgba(216,180,106,.4);border-radius:12px;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform 120ms cubic-bezier(.23,1,.32,1)}
+.ss-pad button.is-down,.ss-pad button:active{transform:scale(.95);background:#1d3552}
+.ss-pad .ss-b{grid-column:6}
+.ss-pad .ss-a{grid-column:7;background:#d8b46a;color:#0b1626}
+.ss-card{background:linear-gradient(180deg,#0f1e31,#0a1524);border:1px solid rgba(216,180,106,.35);border-radius:16px;padding:16px 18px;color:#e9dfc8}
+.ss-card h2{margin:0 0 .4rem;font-size:1.3rem;color:#f6ecd6}
+.ss-card h3{margin:1rem 0 .35rem;font:700 .78rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d8b46a}
+.ss-card ul{margin:0;padding-left:1.1rem;display:grid;gap:.4rem}
+.ss-card p{margin:0}
+.ss-fine{margin-top:1rem!important;font-size:.82rem;color:#b9ae99}
+.ss-note{max-width:1180px;margin:1.2rem auto 2rem;padding:0 clamp(14px,3vw,24px);font-size:.88rem;color:#b9ae99}
+@media (max-width:900px){.ss-stage{grid-template-columns:1fr}}
+@media (max-width:520px){.ss-pad{grid-template-columns:repeat(4,1fr);}.ss-pad .ss-b{grid-column:1/3}.ss-pad .ss-a{grid-column:3/5}.ss-tabs button{font-size:.84rem;padding:.45rem .7rem}}

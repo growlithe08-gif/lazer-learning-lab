@@ -1,0 +1,12 @@
+/* T12 before/after comparison. The top layer is clipped at the handle; only clip-path moves. */
+.tm-compare-sec{margin-block:40px}
+.tm-compare-lede{max-width:68ch;color:#c9d4e8}
+.tm-compare{position:relative;max-width:900px;aspect-ratio:800/420;margin:18px auto 8px;border-radius:16px;overflow:hidden;border:1px solid rgba(224,181,74,.45);box-shadow:0 26px 50px -30px rgba(0,0,0,.85);touch-action:pan-y}
+.tm-compare-layer{position:absolute;inset:0}.tm-compare-layer svg{display:block;width:100%;height:100%}
+.tm-after{clip-path:inset(0 0 0 var(--pos))}
+.tm-compare-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#f0cb6a;box-shadow:0 0 0 1px rgba(6,10,22,.6);pointer-events:none}
+.tm-compare-handle i{position:absolute;top:50%;left:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:#0b1022;border:2px solid #f0cb6a;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.tm-compare-handle i::before{content:"‹ ›";position:absolute;inset:0;display:grid;place-items:center;color:#f0cb6a;font:700 15px/1 system-ui,sans-serif;letter-spacing:2px}
+.tm-compare-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.tm-compare:has(.tm-compare-range:focus-visible){outline:2px solid #ffd98a;outline-offset:4px}
+.tm-compare-note{max-width:900px;margin:0 auto;color:#8d9bb6;font-size:.85rem}

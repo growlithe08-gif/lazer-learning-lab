@@ -1,0 +1,71 @@
+/* T19 · Wing 05 (World & Cultures) brought onto the shared presentation system.
+   Presentation only: no country fact, name, date or link is changed here. Tokens come from lll-t18.css. */
+
+/* ---------- Country case files (countries.html) ---------- */
+html body main .card[data-code]{
+  display:flex;flex-direction:column;gap:10px;
+  background:var(--t18-surface,#131B34)!important;border:1px solid var(--t18-line,#2A3558)!important;
+  border-radius:16px!important;box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 10px 28px -18px rgba(0,0,0,.7)!important;
+  padding:22px 22px 20px!important;
+  transition:transform var(--t18-mid,220ms) var(--t18-spring,cubic-bezier(.22,1,.36,1)),border-color var(--t18-mid,220ms) ease,box-shadow var(--t18-mid,220ms) ease;
+}
+html body main .card[data-code]::before,html body main .card[data-code]::after{display:none!important}
+html body main .card[data-code] .case-tag{order:-2;font:600 .72rem/1 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:.14em;text-transform:uppercase;color:var(--t18-muted,#A5B0C8)!important;background:none!important;border:0!important;padding:0!important}
+html body main .card[data-code] .flag-img,html body main .card[data-code] .flag-fallback{order:-1;width:72px!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;border-radius:6px!important;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 14px -8px rgba(0,0,0,.8)!important;margin:2px 0 4px!important;filter:none!important}
+html body main .card[data-code] h3{margin:0!important;font-size:1.35rem!important;line-height:1.2}
+html body main .card[data-code] h3 a{color:var(--t18-text,#F3EEE2)!important;text-decoration:none!important;background:none!important}
+html body main .card[data-code] .region-tags,html body main .card[data-code] .ally-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0!important}
+html body main .card[data-code] .region{background:none!important;border:0!important;padding:0!important;font:600 .78rem/1.3 inherit!important;letter-spacing:.06em;text-transform:uppercase;color:var(--t18-sec,#C9D1E2)!important}
+html body main .card[data-code] .ally-tag{font:600 .72rem/1 ui-monospace,SFMono-Regular,Menlo,monospace!important;letter-spacing:.04em;padding:5px 8px!important;border-radius:999px!important;border:1px solid var(--t18-line,#2A3558)!important;background:rgba(255,255,255,.02)!important;color:var(--t18-sec,#C9D1E2)!important;text-decoration:none!important;transition:border-color 160ms ease,color 160ms ease}
+html body main .card[data-code] .ally-tag:hover{border-color:var(--t18-gold,#D8B46A)!important;color:var(--t18-gold,#D8B46A)!important}
+html body main .card[data-code] .teaser{color:var(--t18-sec,#C9D1E2)!important;margin:2px 0 6px!important}
+html body main .card[data-code] .btn{margin-top:auto!important;align-self:stretch;text-align:center;border-radius:12px!important}
+html body main .card[data-code] .btn-ghost{margin-top:0!important;background:none!important;border:0!important;box-shadow:none!important;color:var(--t18-sec,#C9D1E2)!important;text-decoration:underline;text-underline-offset:.22em;font-size:.86rem!important;padding:4px 0!important;text-transform:none!important;letter-spacing:0!important}
+@media (hover:hover) and (pointer:fine){
+  html body main .card[data-code]:hover{transform:translateY(-2px);border-color:rgba(216,180,106,.55)!important;box-shadow:0 18px 40px -22px rgba(0,0,0,.85)!important}
+  html body main .card[data-code]:hover h3 a{color:var(--t18-gold,#D8B46A)!important}
+}
+html body main .card[data-code]:active{transform:scale(.985)}
+
+/* ---------- Passport stamp book (passport.html) ---------- */
+html body main .passport-slot{
+  background:var(--t18-surface,#131B34)!important;border:1px solid var(--t18-line,#2A3558)!important;border-radius:14px!important;
+  box-shadow:none!important;padding:18px 12px 16px!important;
+  transition:transform var(--t18-mid,220ms) var(--t18-spring,cubic-bezier(.22,1,.36,1)),border-color var(--t18-mid,220ms) ease;
+}
+html body main .passport-slot .flag-img{width:64px!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;border-radius:5px!important;box-shadow:0 0 0 1px rgba(255,255,255,.08)!important;filter:none!important}
+html body main .passport-slot h3{color:var(--t18-text,#F3EEE2)!important;font-size:1rem!important;margin:10px 0 4px!important}
+html body main .passport-slot .not-stamped-label{color:var(--t18-muted,#A5B0C8)!important;font-size:.72rem!important;letter-spacing:.1em}
+html body main .passport-slot:not(.stamped) .flag-img{opacity:.78}
+html body main .passport-slot.stamped{border-color:rgba(216,180,106,.6)!important;background:linear-gradient(180deg,rgba(216,180,106,.08),transparent 70%),var(--t18-surface,#131B34)!important}
+@media (hover:hover) and (pointer:fine){html body main .passport-slot:hover{transform:translateY(-2px);border-color:rgba(216,180,106,.5)!important}}
+
+/* ---------- Research Log (research-log.html) ---------- */
+/* one frame per chapter: inner entries become rows with hairlines, not boxes inside a box */
+.fn-sec .fn-people{display:grid;gap:0!important;margin:8px 0 14px!important;padding:0!important}
+.fn-sec .fn-people > li{background:none!important;border:0!important;border-top:1px solid var(--t18-line,#2A3558)!important;border-radius:0!important;box-shadow:none!important;padding:14px 2px!important;margin:0!important}
+.fn-sec .fn-people > li:last-child{border-bottom:1px solid var(--t18-line,#2A3558)!important}
+.fn-sec .fn-fun{background:rgba(216,180,106,.06)!important;border:0!important;border-left:2px solid var(--t18-gold,#D8B46A)!important;border-radius:0 10px 10px 0!important}
+html body .fn-sec dl.fn-facts{border:0!important;background:none!important;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))!important;gap:14px 24px;padding:0!important}
+.fn-sec .fn-facts > div{border:0!important;background:none!important;padding:0!important}
+.fn-sec .fn-facts dt{color:var(--t18-muted,#A5B0C8)!important}
+.fn-sec .fn-facts dd{color:var(--t18-text,#F3EEE2)!important;margin:2px 0 0!important}
+/* a flag is a flag, not a poster: cap its size and keep it crisp */
+.fn-flag{display:flex;justify-content:flex-start}
+.fn-flag img{width:min(100%,360px)!important;max-width:100%!important;height:auto!important;max-height:260px!important;object-fit:contain!important;border-radius:8px!important;background:none!important;border:0!important;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 14px 30px -18px rgba(0,0,0,.8)!important}
+/* a curator photo that has not been saved yet stays out of the reading line (it appears the moment its .jpg exists) */
+.fn-sec .fn-curator-image.awaiting{display:none!important}
+.fn-sec h3{color:var(--t18-text,#F3EEE2);margin-top:1.4em}
+
+/* ---------- Shared Wing 05 motion: reduced motion rests ---------- */
+@media (prefers-reduced-motion:reduce){
+  html body main .card[data-code],html body main .passport-slot{transition:none!important;transform:none!important}
+}
+
+/* ---------- Wonders of the World (wonders.html) ---------- */
+/* a card waiting for its curator photo shows a quiet lit ground, not an empty frame inside a frame */
+.wd-card .wd-img:has(> img.lll-awaiting){aspect-ratio:16/9;height:auto!important;background:radial-gradient(120% 90% at 50% 110%,rgba(216,180,106,.16),transparent 60%),linear-gradient(180deg,#162043,#10172f)!important}
+.wd-card .wd-img > img.lll-awaiting{opacity:0!important}
+html body main .wd-card{background:var(--t18-surface,#131B34)!important;border:1px solid var(--t18-line,#2A3558)!important;border-radius:16px!important;overflow:hidden}
+.wd-card .wd-body b{color:var(--t18-text,#F3EEE2)}
+@media (hover:hover) and (pointer:fine){html body main .wd-card:hover{border-color:rgba(216,180,106,.55)!important}}

@@ -1,0 +1,42 @@
+.csu-hero{max-width:820px;margin:1rem auto;padding:0 1.2rem}
+.csu-hero h1{font:600 clamp(1.6rem,3.2vw,2.4rem)/1.2 "Playfair Display",Georgia,serif;color:#fff8ee}
+.csu-stage{max-width:820px;margin:1.2rem auto 2rem;padding:1.4rem 1.3rem;border-radius:14px;border:1px solid rgba(121,220,247,.25);background:linear-gradient(160deg,#0c1a2e,#101828)}
+.csu-readout{text-align:center;margin-bottom:1.2rem}
+.csu-name{font:600 1.5rem/1.2 "Playfair Display",Georgia,serif;color:#fff;margin:0}
+.csu-size{font-size:1.25rem;color:#79dcf7;margin:.35rem 0;font-weight:750}
+.csu-vs{color:#c5d8e8;line-height:1.5;margin:.4rem auto;max-width:36rem}
+.csu-log{font-size:.88rem;color:#8eb4c8;letter-spacing:.04em}
+.csu-slider-label{display:block;text-align:center;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#9ec4d0;margin-bottom:.4rem}
+#csu-slider{width:100%;accent-color:#79dcf7}
+.csu-axis{display:flex;justify-content:space-between;font-size:.72rem;color:#7fa0b0;margin:.35rem 0 1.2rem;gap:.3rem}
+.csu-compare{display:flex;flex-direction:column;gap:.55rem;margin-top:.8rem}
+.csu-human-bar,.csu-object-bar{height:36px;border-radius:8px;display:flex;align-items:center;padding:0 .75rem;font-size:.85rem;font-weight:650}
+.csu-human-bar{width:50%;background:linear-gradient(90deg,#3d6b4f,#5a9a72);color:#eef8f0}
+.csu-object-bar{background:linear-gradient(90deg,#1a4a6e,#2a7aaa);color:#e8f6ff;min-width:8%;transition:width .2s ease}
+.csu-note{font-size:.82rem;color:#8aa0b0;margin-top:1.2rem;line-height:1.45}
+.csu-links{max-width:820px;margin:0 auto 2rem;padding:0 1.2rem;display:flex;flex-wrap:wrap;gap:1rem}
+.csu-links a{color:#9fe4d8}
+
+/* rebuild 20 Nov 2026: human in the middle, landmark chips */
+.csu-view{position:relative;height:200px;margin:0 0 1rem;border-radius:10px;background:radial-gradient(circle at 50% 100%,#17304d,#0a1424);display:flex;align-items:flex-end;justify-content:center;gap:1.5rem;padding:0 1rem 14px;overflow:hidden}
+.csu-orbwrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:.3rem;z-index:0}
+.csu-orb{border-radius:50%;background:radial-gradient(circle at 35% 30%,#bfeaff,#2a7aaa 60%,#0c3a5a);box-shadow:0 0 30px #79dcf755;transition:width .2s,height .2s}
+.csu-orb.big{opacity:.55}
+.csu-orbwrap span{font-size:.72rem;color:#cfe8f5;position:absolute;bottom:-1.3rem;white-space:nowrap}
+.csu-human{position:relative;z-index:1}
+.csu-you{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);font-size:.7rem;color:#9be7b4}
+.csu-track{position:relative;height:16px;margin-top:-4px}
+.csu-dots{position:absolute;inset:6px 8px 0}
+.csu-dot{position:absolute;top:0;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#79dcf7aa}
+.csu-dot.me{background:#9be7b4;width:9px;height:9px;top:-2px}
+.csu-marker{position:absolute;top:0;width:2px;height:16px;background:#e8c56a;margin-left:-1px;pointer-events:none;display:none}
+.csu-h{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:#9ec4d0;margin:1.2rem 0 .5rem}
+.csu-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.csu-chip{border:1px solid #79dcf744;background:#0f2238;color:#d5e8f3;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer}
+.csu-chip:hover,.csu-chip.on{background:#79dcf7;color:#06202e}
+.csu-orbwrap span{bottom:auto;top:-1.6rem}
+.csu-view{padding-top:2rem}
+
+/* T23: the selection is shown as its Blender clay model */
+.csu-orb.bl{background-color:transparent;background-position:center;background-size:contain;background-repeat:no-repeat;border-radius:0;box-shadow:none;filter:drop-shadow(0 6px 10px #0008)}.csu-orb.bl.big{opacity:.8}
+.sa-bl{object-fit:contain;filter:drop-shadow(0 4px 8px #0007)}

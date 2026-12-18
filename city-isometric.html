@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1730">
+<title>Campus Map · Lazer Learning Lab</title>
+<meta name="description" content="The Lab’s nine-wing university campus from above: tap a wing, a signpost or a Wing Master to go there.">
+<meta property="og:title" content="Campus Map · Lazer Learning Lab">
+<meta property="og:description" content="The Lab’s nine-wing university campus from above: tap a wing, a signpost or a Wing Master to go there.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/city-isometric.html">
+<style>
+:root{--bg1:#070A14;--bg2:#0B1021;--bg3:#141A2E;--ink:#F5F2EB;--muted:#b9c0d4;--gold:#D4AF37;--hair:rgba(212,175,55,.35);--road:#3a4258;--grass:#58c27d;--grass2:#4bb06f}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+html{background:#070A14}body{min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#1a2a52 0%,var(--bg2) 45%,var(--bg1) 100%) fixed;overflow-x:hidden}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:50}.skip:focus{left:8px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;max-width:1200px;margin:0 auto}
+header.top a{text-decoration:none;font-weight:700;letter-spacing:.04em;font-size:.85rem;padding:8px 14px;border:1px solid var(--hair);border-radius:99px;background:var(--bg3)}
+header.top a:hover,header.top a:focus-visible{background:#ffffff30;outline:2px solid var(--gold);outline-offset:2px}
+.hero{text-align:center;padding:4px 16px 0;max-width:760px;margin:0 auto}
+.eyebrow{font:500 .72rem 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+h1{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,5vw,2.8rem);margin:0 0 6px;line-height:1.1}
+.hero p.lede{margin:0;color:var(--muted);font-size:clamp(.9rem,2.4vw,1.05rem)}
+/* stage */
+.stage{position:relative;width:min(100%,1100px);margin:0 auto;aspect-ratio:840/570;touch-action:manipulation;-webkit-tap-highlight-color:transparent;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+#world{transform-origin:0 0;transition:transform 1s cubic-bezier(.65,0,.25,1);will-change:transform}
+.stage.travel #world{transition-duration:1s}
+.veil{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s ease .55s;background:radial-gradient(circle at 50% 45%,transparent 15%,var(--veil,#000) 120%)}
+.stage.travel .veil{opacity:1}
+.stage.travel .tip{opacity:0!important}
+.stage.travel .bld{pointer-events:none}
+/* ambient */
+.island{animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob{animation:bob 4.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.bld{cursor:pointer;outline:none;transition:transform .28s cubic-bezier(.3,1.5,.5,1),filter .25s}
+.bld:hover,.bld:focus-visible,.bld.hot{transform:scale(1.07);filter:drop-shadow(0 0 7px var(--c)) drop-shadow(0 0 2px #fff)}
+.bld .ring{opacity:0;transition:opacity .25s}
+.bld:hover .ring,.bld:focus-visible .ring,.bld.hot .ring{opacity:1}
+.win{fill:#ffe9a8;opacity:.9}
+.win.dim{fill:#2a3a5c;opacity:.85}
+.win.tw{animation:tw 5s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tw{0%,40%,100%{opacity:.95}46%,60%{opacity:.15}}
+.car{animation:drive var(--t,14s) linear infinite;animation-delay:var(--d,0s)}
+@keyframes drive{from{transform:translate(0,0)}to{transform:translate(var(--dx),var(--dy))}}
+.cloud{fill:#000;opacity:.2;animation:cloud var(--t,60s) linear infinite;animation-delay:var(--d,0s);pointer-events:none}
+@keyframes cloud{from{transform:translate(-520px,-260px)}to{transform:translate(520px,260px)}}
+.steam{animation:steam 3.4s ease-out infinite;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:center}
+@keyframes steam{0%{opacity:.0;transform:translateY(0) scale(.6)}30%{opacity:.7}100%{opacity:0;transform:translateY(-22px) scale(1.4)}}
+.beacon{animation:beacon 1.6s ease-in-out infinite}
+@keyframes beacon{0%,100%{opacity:1}50%{opacity:.2}}
+.star{animation:tw 4s ease-in-out infinite;animation-delay:var(--d,0s)}
+.spin{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* tooltip */
+.tip{position:absolute;left:0;top:0;transform:translate(-50%,-100%);pointer-events:none;opacity:0;transition:opacity .18s ease;z-index:5;white-space:nowrap}
+.tip.on{opacity:1}
+.tip .b{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:14px;background:#141A2Ef5;border:1px solid var(--c,#D4AF37);box-shadow:0 8px 22px #0007,0 0 18px var(--c);color:#fff}
+.tip .n{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--c);color:#0b1730;font-weight:800;font-size:.85rem}
+.tip b{display:block;font-size:.95rem;line-height:1.1}
+.tip small{display:block;color:#b8c8e6;font-size:.7rem;margin-top:2px}
+.tip:after{content:"";position:absolute;left:50%;bottom:-9px;width:14px;height:14px;background:#0b1730;border-right:2px solid var(--c,#fff);border-bottom:2px solid var(--c,#fff);transform:translateX(-50%) rotate(45deg)}
+/* list */
+.list{max-width:1000px;margin:8px auto 0;padding:0 16px}
+.list h2{font:600 1.15rem 'Playfair Display',Georgia,serif;letter-spacing:.04em;text-transform:none;text-transform:uppercase;color:var(--gold);text-align:center;margin:0 0 12px}
+.list ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.list a{display:flex;gap:10px;align-items:center;text-decoration:none;padding:10px 12px;border-radius:14px;background:var(--bg3);border:1px solid var(--hair);border-left:4px solid var(--c);box-shadow:0 6px 18px #0006}
+.list a:hover,.list a:focus-visible{background:#ffffff2a;outline:2px solid var(--c);outline-offset:2px}
+.list b{display:block;font-size:.92rem}.list small{color:var(--muted);font-size:.74rem}
+.list .n{font-weight:800;color:var(--c);font-size:1.1rem}
+.help{text-align:center;color:var(--muted);font-size:.82rem;margin:16px auto 28px;max-width:560px;padding:0 16px}
+@media(max-width:640px){.list ul{grid-template-columns:1fr 1fr}.list small{display:none}.tip small{display:none}.tip b{font-size:.8rem}.tip .n{width:24px;height:24px}header.top a{font-size:.75rem;padding:6px 10px}}
+@media(max-width:380px){.list ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.01s!important}.veil{transition-delay:0s!important}}
+</style>
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="stylesheet" href="lll-campus-walk.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+<script defer src="museum-cast.js"></script>
+</head>
+<body>
+<a class="skip" href="#city">Skip to the campus map</a>
+<header class="top"><a href="index.html">← Grand Atrium</a><a href="city-walk.html">Campus Walk</a></header>
+<section class="hero">
+<p class="eyebrow">CAMPUS MAP · NAVIGATION</p>
+<h1>Nine wings. One campus, from above.</h1>
+<p class="lede">The whole university at a glance: tap a wing, a signpost or a Wing Master to go there. Prefer to walk? <a href="city-walk.html">Take the Campus Walk</a>.</p>
+</section>
+
+<main id="city">
+<div class="cw-stage" id="cw-map"></div>
+<section class="cw-places" aria-label="Every place on the map"><h2>Every place on the map</h2><ul id="cw-list"></ul></section>
+<p class="help">Tip: on a phone, tap a place once to see its name and again to go there. Every place is also in the list above.</p>
+</main>
+<script src="lll-campus-walk.js"></script>
+<script>
+(function () {
+  var ul = document.getElementById('cw-list');
+  window.LLLCampusWalk.mount(document.getElementById('cw-map'), { view: 'map', onready: function (c) {
+    c.places.forEach(function (p) { var li = document.createElement('li'), a = document.createElement('a'); a.href = p.href; a.textContent = p.n; li.appendChild(a); ul.appendChild(li); });
+    c.npcs.forEach(function (n) { var li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.className = 'lllx-btn'; b.textContent = 'Talk to ' + n.name + ' (' + n.role + ')'; b.addEventListener('click', function () { c.use(n); }); li.appendChild(b); ul.appendChild(li); });
+  } });
+})();
+</script>
+<link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body>
+</html>

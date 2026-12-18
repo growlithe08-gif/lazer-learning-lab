@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-28",
+  "programme": "cesar",
+  "scope": "Six previously missing categories; 19 original-source winner-year records. Not exhaustive 1976–2026 certification.",
+  "sources": {
+    "public2018": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-2018/",
+    "public2019": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-2019/",
+    "public2020": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-2020/",
+    "lyceens": "https://www.academie-cinema.org/evenements/cesar-des-lyceens-2026/",
+    "history1984": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-1984/",
+    "history1985": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-1985/",
+    "history1986": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-1986/",
+    "community1989": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-1989/",
+    "cesars1995": "https://www.academie-cinema.org/evenements/ceremonie-des-cesar-1995/",
+    "categoryHistory": "https://www.academie-cinema.org/lacademie/histoire/"
+  },
+  "expected": {
+    "public-prize-retired": [
+      [
+        2018,
+        "Raid Dingue"
+      ],
+      [
+        2019,
+        "Les Tuche 3"
+      ],
+      [
+        2020,
+        "Les Misérables"
+      ]
+    ],
+    "lyceens": [
+      [
+        2019,
+        "Jusqu’à la garde"
+      ],
+      [
+        2020,
+        "Hors Normes"
+      ],
+      [
+        2021,
+        "Adieu les cons"
+      ],
+      [
+        2022,
+        "BAC Nord"
+      ],
+      [
+        2023,
+        "La Nuit du 12"
+      ],
+      [
+        2024,
+        "Je verrai toujours vos visages"
+      ],
+      [
+        2025,
+        "Le Comte de Monte-Cristo"
+      ],
+      [
+        2026,
+        "Dossier 137"
+      ]
+    ],
+    "francophone-film-retired": [
+      [
+        1984,
+        "Dans la ville blanche"
+      ],
+      [
+        1985,
+        "Wênd Kûuni"
+      ],
+      [
+        1986,
+        "Derborence"
+      ]
+    ],
+    "advertising-film-retired": [
+      [
+        1985,
+        "Les Vautours (Hertz)"
+      ],
+      [
+        1986,
+        "Citroën"
+      ]
+    ],
+    "european-community-film-1989": [
+      [
+        1989,
+        "Bagdad Café"
+      ]
+    ],
+    "cesar-of-cesars-retrospective": [
+      [
+        1985,
+        "Le Vieux Fusil"
+      ],
+      [
+        1995,
+        "Cyrano de Bergerac"
+      ]
+    ]
+  },
+  "cautions": [
+    "Académie category-history text states advertising-film 1985–1987, but its 1987 annual winner page does not list that award; 1987 remains unverified rather than inventing a recipient.",
+    "The film is correctly titled Derborence (Francis Reusser); the Academy archival page misspells it La déborance and the director Francis Reusseur. Académie category-history text says francophone film introduced 1985 and awarded once, but its 1984, 1985 and 1986 ceremony winner pages list recipients; original dated ceremony pages take precedence for those individual years.",
+    "César des Lycéens is a separately voted educational award. It must not be labelled a standard academy-voted competitive film prize.",
+    "The 14 October 2026 official regulation lists a Best Makeup/Hairstyling category for future ceremonies; no recipient is backfilled without a held ceremony.",
+    "A category existing in one verified year does not imply that every category in every ceremony from 1976 to 2026 is present."
+  ],
+  "verifiedRestoredCategoryCollections": 6,
+  "verifiedRestoredSourceRows": 19,
+  "currentCesarCategories": 36,
+  "completeHistoricalProgrammeCertificate": false
+}

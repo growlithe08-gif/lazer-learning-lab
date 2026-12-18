@@ -1,0 +1,10 @@
+/* T25 greetings atlas */
+.lg-greet{max-height:520px;overflow:auto;margin-top:.8rem;border:1px solid #2a3550;border-radius:12px}
+.lg-greet table{width:100%;border-collapse:collapse;font-size:.95rem}
+.lg-greet th{position:sticky;top:0;background:#141c2e;color:#d8b46a;text-align:left;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:.6rem .7rem}
+.lg-greet td{padding:.5rem .7rem;border-top:1px solid #1f2a40;vertical-align:middle}
+.lg-greet .lg-gw{font-size:1.3rem;font-weight:600;color:#f6ecd6}
+.lg-sl{background:none;border:1px solid #8a7246;color:#f0dcae;border-radius:999px;padding:.2rem .6rem;font:inherit;font-size:.82rem;cursor:pointer;min-height:32px}
+.lg-sl:hover{background:#d8b46a22}
+#lg-gs{width:min(100%,360px);margin-left:.4rem;padding:.55rem .7rem;border-radius:10px;border:1px solid #53687b;background:#10243a;color:#f6ecd6;font-weight:700}
+@media (max-width:560px){.lg-greet .lg-gw{font-size:1.02rem;overflow-wrap:anywhere}.lg-greet td,.lg-greet th{padding:.45rem .45rem}.lg-greet td:nth-child(4),.lg-greet th:nth-child(4){display:none}#lg-gs{margin:.4rem 0 0}}

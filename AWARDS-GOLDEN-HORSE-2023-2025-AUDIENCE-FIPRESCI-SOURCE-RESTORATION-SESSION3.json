@@ -1,0 +1,47 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "golden-horse",
+  "scope": "Official completed 2023–2025 audience choice and critics prizes; six previously missing winner rows in two separate prize collections. The full original-category 1962–2025 audit remains open.",
+  "sourceYears": {
+    "2023": "https://www.goldenhorse.org.tw/awards/nw/?ins=52&r=en&sc=8&search_regist_year=2023&serach_type=award",
+    "2024": "https://www.goldenhorse.org.tw/awards/nw/?ins=53&r=en&sc=8&search_regist_year=2024&serach_type=award"
+  },
+  "restoredAwardWinnerRecords": [
+    {
+      "year": 2023,
+      "category": "audience-choice",
+      "winner": "Time Still Turns the Pages",
+      "source": "https://www.goldenhorse.org.tw/awards/nw/?ins=52&r=en&sc=8&search_regist_year=2023&serach_type=award"
+    },
+    {
+      "year": 2023,
+      "category": "fipresci",
+      "winner": "Fly Me to the Moon",
+      "source": "https://www.goldenhorse.org.tw/awards/nw/?ins=52&r=en&sc=8&search_regist_year=2023&serach_type=award"
+    },
+    {
+      "year": 2024,
+      "category": "audience-choice",
+      "winner": "Bel Ami",
+      "source": "https://www.goldenhorse.org.tw/awards/nw/?ins=53&r=en&sc=8&search_regist_year=2024&serach_type=award"
+    },
+    {
+      "year": 2024,
+      "category": "fipresci",
+      "winner": "Some Rain Must Fall",
+      "source": "https://www.goldenhorse.org.tw/awards/nw/?ins=53&r=en&sc=8&search_regist_year=2024&serach_type=award"
+    }
+  ],
+  "two2025AlreadyRestored": [
+    {
+      "category": "audience-choice",
+      "winner": "A Foggy Tale"
+    },
+    {
+      "category": "fipresci",
+      "winner": "Amoeba"
+    }
+  ],
+  "totalNewPrizeRowsThisSession": 6,
+  "fullHistoricalCertified": false
+}

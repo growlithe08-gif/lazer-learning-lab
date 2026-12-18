@@ -1,0 +1,62 @@
+{
+  "asOf": "2026-10-28",
+  "purpose": "Document exact Golden Globes category-year exceptions independently supported outside the currently inconsistent annual-database Winner tags. This does not certify the programme.",
+  "independentlyEstablishedWins": [
+    {
+      "year": 1956,
+      "categoryId": "trailblazer-honor",
+      "winner": "Walt Disney",
+      "work": "",
+      "source": "https://goldenglobes.com/person/walt-disney/",
+      "corroboration": "https://goldenglobes.com/history-golden-globes/",
+      "type": "organiser historical account and recipient biography",
+      "qualification": "The organiser explicitly identifies a 1956 Trailblazer Award for American storytelling. This is kept as a separate historical honour, without guessing that it fills the blank 1956 Special Achievement Award card."
+    },
+    {
+      "year": 1956,
+      "categoryId": "special-achievement",
+      "winner": "James Dean",
+      "work": "East of Eden",
+      "source": "https://goldenglobes.com/person/james-dean/",
+      "corroboration": "https://goldenglobes.com/film/east-of-eden/",
+      "additionalSource": "https://goldenglobes.com/articles/1956-the-year-grace-kelly-quit-hollywood/",
+      "type": "organiser individual recipient and film profiles plus first-party contemporary-event retrospective",
+      "qualification": "The republished annual Special Achievement winner card has an empty name, but three distinct organiser pages expressly identify James Dean's posthumous 1956 Special Achievement Award for East of Eden. This does not make Walt Disney's separate Trailblazer honour the missing recipient."
+    },
+    {
+      "year": 1956,
+      "categoryId": "television-achievement",
+      "winner": "Lucille Ball",
+      "work": "American Comedy, The",
+      "source": "https://goldenglobes.com/history-golden-globes/",
+      "corroboration": "https://goldenglobes.com/nominations/1956",
+      "type": "organiser retrospective identifying a joint award alongside the annual page naming Desi Arnaz",
+      "qualification": "The organiser says Lucille Ball and Desi Arnaz were jointly recognised for American comedy; the annual Television Achievement card only lists Desi. This is a named co-recipient, not an inferred extra programme."
+    },
+    {
+      "year": 1988,
+      "categoryId": "tv-actress",
+      "winner": "Susan Dey",
+      "work": "L.A. Law",
+      "source": "https://www.latimes.com/archives/la-xpm-1988-01-25-ca-25651-story.html",
+      "corroboration": "https://www.youtube.com/watch?v=dDdnD45gipM",
+      "type": "original 1988 ceremony reporting and original televised acceptance footage",
+      "qualification": "Contemporary eyewitness coverage and filmed acceptance prove the 1988 Drama TV Actress award. The present organiser site incorrectly labels her as a 1988 nominee and leaves the annual winner card empty; her separately listed 1989 tied award is not displaced."
+    }
+  ],
+  "stillUnresolvedOrganiserArchiveFields": [
+    {
+      "year": 1964,
+      "heading": "Foreign Film - English Language",
+      "source": "https://goldenglobes.com/nominations/1964",
+      "explanation": "Annual heading has no marked winner; the organiser's Tom Jones film page explicitly marks the film as Nominee for this category. Neither a winner nor an official no-award decision has been proved."
+    }
+  ],
+  "knownFirstPartyDatabaseContradiction": {
+    "year": 1988,
+    "category": "TV Actress — Drama",
+    "source": "https://goldenglobes.com/person/susan-dey/",
+    "explanation": "Official person profile says 1988 Nominee, contrary to original 1988 public ceremony footage and contemporaneous reporting. Maintain a source-discrepancy note rather than silently declaring the official HTML correct."
+  },
+  "fullProgrammeCertified": false
+}

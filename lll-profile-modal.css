@@ -1,0 +1,71 @@
+/* Full-screen profile layers: 100vw / 100vh overlay, comfortable centred reading column, smooth open. */
+html.lll-profile-lock{overflow:hidden}
+@keyframes lll-prof-in{from{opacity:0;transform:translateY(14px) scale(.995)}to{opacity:1;transform:none}}
+.lll-profile-open{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;margin:0!important;z-index:100000;overflow:auto;
+  background:rgba(8,12,26,.997)!important;padding:0 max(18px,calc((100vw - 980px)/2)) 56px!important;box-sizing:border-box;border:0!important;border-radius:0!important;overscroll-behavior:contain;animation:lll-prof-in .28s ease both}
+.lll-profile-bar{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px;padding:12px 0;background:linear-gradient(#0B1021 70%,rgba(11,16,33,0))}
+.lll-profile-bar button{font:inherit;cursor:pointer;color:#f4f2eb;background:#141A2E;border:1px solid rgba(212,175,55,.55);border-radius:999px;padding:7px 16px}
+.lll-profile-bar button:hover,.lll-profile-bar button:focus-visible{border-color:#D4AF37;color:#D4AF37;outline:none}
+.lll-pb-close{font-size:1.3rem;line-height:1;padding:4px 14px!important}
+/* native dialog cards (names in Makers, Quotes, Nobel, Michelin chefs and more) */
+dialog.fig-modal[open]{display:block!important;padding:0!important;width:100vw!important;height:100vh!important;max-width:none!important;max-height:none!important;background:rgba(8,12,26,.997)!important;animation:lll-prof-in .28s ease both}
+dialog.fig-modal[open]::backdrop{background:rgba(8,12,26,.997)}
+dialog.fig-modal .fig-card{position:relative;width:100%!important;max-width:none!important;min-height:100vh;max-height:none!important;height:auto;margin:0!important;border:0!important;border-radius:0!important;box-sizing:border-box;overflow:visible;padding:clamp(56px,7vh,72px) max(20px,calc((100vw - 960px)/2)) 56px!important}
+dialog.fig-modal[open]{overflow:auto;overscroll-behavior:contain}
+dialog.fig-modal .fig-close{position:fixed;top:14px;right:max(14px,calc((100vw - 960px)/2 - 6px));z-index:3}
+/* athlete and team profile cards */
+.pt-modal.ath-modal:not([hidden]){padding:0!important;align-items:stretch;z-index:100000}
+.pt-modal.ath-modal .pt-backdrop{background:rgba(8,12,26,.997);backdrop-filter:none}
+.pt-modal.ath-modal .pt-card.ath-card{width:100vw!important;max-width:none!important;height:100vh!important;max-height:none!important;border-radius:0!important;border:0!important;box-sizing:border-box;padding:clamp(56px,7vh,72px) max(20px,calc((100vw - 960px)/2)) 56px!important;overflow-y:auto;overscroll-behavior:contain;animation:lll-prof-in .28s ease both}
+.pt-modal.ath-modal .pt-close{position:fixed;top:14px;right:max(14px,calc((100vw - 960px)/2 - 6px));z-index:3}
+/* boxer cards and birthday figure cards */
+.bx-modal:not([hidden]){padding:0!important;align-items:stretch;background:rgba(8,12,26,.997)!important;z-index:100000}
+.bx-modal .bx-card{width:100vw!important;max-width:none!important;height:100vh;max-height:none!important;border-radius:0!important;border:0!important;box-sizing:border-box;padding:clamp(56px,7vh,72px) max(20px,calc((100vw - 760px)/2)) 56px!important;overscroll-behavior:contain;animation:lll-prof-in .28s ease both}
+.lllx-modal:not([hidden]){position:fixed!important;inset:0!important;z-index:100000;display:block!important;overflow:auto;background:rgba(8,12,26,.997)!important;padding:clamp(56px,7vh,72px) max(20px,calc((100vw - 880px)/2)) 56px!important;box-sizing:border-box;animation:lll-prof-in .28s ease both}
+@media (prefers-reduced-motion:reduce){.lll-profile-open,dialog.fig-modal[open],.pt-modal.ath-modal .pt-card.ath-card,.bx-modal .bx-card,.lllx-modal:not([hidden]){animation:none}}
+.lll-profile-host{z-index:100001!important}
+
+/* Periodic Table element popup: same full-screen layer as the athlete cards */
+.pt-modal:not(.ath-modal):not([hidden]){padding:0!important;align-items:stretch;z-index:100000}
+.pt-modal:not(.ath-modal) .pt-backdrop{background:rgba(8,12,26,.997);backdrop-filter:none}
+.pt-modal:not(.ath-modal) .pt-card{width:100vw!important;max-width:none!important;height:100vh!important;max-height:none!important;border-radius:0!important;border-left:0;border-right:0;box-sizing:border-box;padding:clamp(56px,7vh,72px) max(20px,calc((100vw - 960px)/2)) 56px!important;overflow-y:auto;overscroll-behavior:contain;animation:lll-prof-in .28s ease both}
+.pt-modal:not(.ath-modal) .pt-close{position:fixed;top:14px;right:max(14px,calc((100vw - 960px)/2 - 6px));z-index:3}
+
+/* Uniform photo frame on every element popup: one fixed 4:3 box, the image is contained (never cropped, stretched or enlarged past its frame) */
+.pt-photos{align-items:start}
+.pt-photo-wrap,.pt-photo-wrap.missing{position:relative!important;display:block;width:100%!important;max-width:100%!important;aspect-ratio:4/3!important;height:auto;margin:0!important;overflow:hidden;background:#081824!important;border-radius:6px}
+.pt-photo-wrap img.pt-photo,.pt-photo-wrap .pt-photo{position:absolute!important;inset:0!important;display:block;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center;background:transparent}
+.pt-photo-wrap.pt-nodiscoverer{display:flex;align-items:center;justify-content:center;text-align:center;color:#d9e6ec;padding:12px}
+
+/* Close buttons: the × is drawn with two bars so it sits exactly centred, horizontally and vertically */
+.pt-close,.fig-close,.lll-pb-close,.bx-close,.archive-close,.lll-field-note-close,.tp-x{display:inline-flex!important;align-items:center;justify-content:center;width:40px!important;height:40px!important;min-width:40px;padding:0!important;margin:0;border-radius:50%!important;font-size:0!important;line-height:0!important;color:#f4f2eb!important;background:#141A2E!important;border:1px solid rgba(212,175,55,.6)!important;cursor:pointer;box-sizing:border-box;text-indent:0}
+.pt-close::before,.pt-close::after,.fig-close::before,.fig-close::after,.lll-pb-close::before,.lll-pb-close::after,.bx-close::before,.bx-close::after,.archive-close::before,.archive-close::after,.lll-field-note-close::before,.lll-field-note-close::after,.tp-x::before,.tp-x::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:2px;margin:-1px 0 0 -8px;background:currentColor;border-radius:2px}
+.pt-close::before,.fig-close::before,.lll-pb-close::before,.bx-close::before,.archive-close::before,.lll-field-note-close::before,.tp-x::before{transform:rotate(45deg)}
+.pt-close::after,.fig-close::after,.lll-pb-close::after,.bx-close::after,.archive-close::after,.lll-field-note-close::after,.tp-x::after{transform:rotate(-45deg)}
+.pt-close:hover,.fig-close:hover,.lll-pb-close:hover,.bx-close:hover,.archive-close:hover,.tp-x:hover,.pt-close:focus-visible,.fig-close:focus-visible,.lll-pb-close:focus-visible,.bx-close:focus-visible{color:#D4AF37;border-color:#D4AF37!important;outline:none}
+.lll-pb-close{position:relative}
+.pt-modal .pt-close,dialog.fig-modal .fig-close{position:fixed}
+
+/* A transformed or filtered ancestor turns position:fixed into position:absolute, which pushed profiles off-screen.
+   While a profile layer is open, neutralise every such ancestor so the layer always fills the viewport. */
+html.lll-profile-lock body{filter:none!important;transform:none!important;perspective:none!important;contain:none!important;will-change:auto!important}
+.lll-profile-host{transform:none!important;filter:none!important;perspective:none!important;contain:none!important;will-change:auto!important;backdrop-filter:none!important;transition:none!important}
+
+/* the Beam helper sits above every layer; tuck it away while a profile is open */
+html.lll-profile-lock .lab-assist{display:none!important}
+
+/* T8az: profile dossiers wear the building theme of the wing they were opened from (--wing-color/--wing-shade come from lll-wing-skin.js; gold elsewhere),
+   a centred × close, and portraits that are contained, never cropped or zoomed. */
+:root{--pf-acc:var(--wing-color,#D4AF37);--pf-shade:var(--wing-shade,#141A2E);--pf-roof:var(--wing-roof,#e9cf7a);--pf-side:var(--wing-side,#0B1021)}
+.lll-profile-open,dialog.fig-modal[open],.pt-modal.ath-modal .pt-card.ath-card,.bx-modal .bx-card,.lllx-modal:not([hidden]){border-top:8px solid var(--pf-acc)!important;background-image:linear-gradient(180deg,color-mix(in srgb,var(--pf-shade) 70%,transparent),transparent 220px)!important;box-shadow:inset 0 -6px 0 var(--pf-side)}
+.lll-profile-open h1,.lll-profile-open h2,.lll-profile-open h3,dialog.fig-modal h2,dialog.fig-modal h3,.ath-card h2,.ath-card h3,.bx-card h2,.bx-card h3,.lllx-modal h2{color:#f7f3e6;border-bottom:2px solid color-mix(in srgb,var(--pf-acc) 60%,transparent);padding-bottom:.2em}
+.lll-profile-open .eyebrow,.lll-profile-open .kicker,dialog.fig-modal .kicker,.ath-card .kicker,.bx-card .kicker{color:var(--pf-acc)}
+.lll-profile-open img,dialog.fig-modal img,.ath-card img,.bx-card img,.lllx-modal img{object-fit:contain!important;object-position:center!important;background:#0B1021;border:1px solid color-mix(in srgb,var(--pf-acc) 50%,transparent);border-radius:14px;padding:10px;box-sizing:border-box;max-width:100%;height:auto;max-height:min(60vh,520px)}
+.lll-profile-bar{justify-content:center;border-bottom:3px solid var(--pf-acc)}
+.lll-profile-bar .lll-pb-back{position:absolute;left:0}
+.lll-profile-bar .lll-pb-close{border-color:var(--pf-acc)!important;width:46px;height:46px;display:flex;align-items:center;justify-content:center;border-radius:50%!important;padding:0!important}
+dialog.fig-modal .fig-close,.pt-modal.ath-modal .pt-close,.bx-modal .bx-close{left:50%!important;right:auto!important;transform:translateX(-50%);top:12px!important;width:46px;height:46px;border-radius:50%!important;border:2px solid var(--pf-acc)!important;background:#0B1021!important;color:#fff!important;display:flex;align-items:center;justify-content:center;padding:0!important;line-height:1;font-size:1.4rem;box-shadow:none!important;outline-offset:3px}
+@media(max-width:560px){.lll-profile-bar .lll-pb-back{padding:6px 10px!important;font-size:.85rem}}
+/* T8cu: country flags inside profile dialogs are small flags, not framed photos (they were showing as dark squares) */
+.lll-profile-open img[src*="flags/"],dialog.fig-modal img[src*="flags/"],.ath-card img[src*="flags/"],.bx-card img[src*="flags/"],.lllx-modal img[src*="flags/"]{background:none!important;border:0!important;padding:0!important;border-radius:2px!important;height:14px!important;width:auto!important;max-height:none!important;max-width:none!important;object-fit:contain!important;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+.ath-more-wrap{margin:.5rem 0 0}.ath-more{color:#ffb86b;text-decoration:none;font-weight:600;text-shadow:0 0 10px rgba(255,150,40,.45)}.ath-more:hover,.ath-more:focus-visible{text-decoration:underline}

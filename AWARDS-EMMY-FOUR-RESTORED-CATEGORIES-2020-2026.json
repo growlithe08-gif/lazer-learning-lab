@@ -1,0 +1,318 @@
+{
+  "verified_as_of": "2026-10-28",
+  "official_source": "Television Academy original category/year winner pages",
+  "scope": "Four originally omitted categories, 2020–2026 only; NOT historical Emmy completeness",
+  "categories": [
+    {
+      "id": "emmy-narrator",
+      "label": "Outstanding Narrator",
+      "slug": "outstanding-narrator",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "emmy-commercial",
+      "label": "Outstanding Commercial",
+      "slug": "outstanding-commercial",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "emmy-scripted-choreography",
+      "label": "Outstanding Choreography for Scripted Programming",
+      "slug": "outstanding-choreography-for-scripted-programming",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "emmy-reality-casting",
+      "label": "Outstanding Casting for a Reality Program",
+      "slug": "outstanding-casting-for-a-reality-program",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "year": 2020,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "David Attenborough",
+      "production": "Seven Worlds, One Planet",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2020/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2021,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Sterling K. Brown",
+      "production": "Lincoln: Divided We Stand",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2021/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2022,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Barack Obama",
+      "production": "Our Great National Parks",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2022/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2023,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Barack Obama",
+      "production": "Working: What We Do All Day",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2023/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2024,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Angela Bassett",
+      "production": "Queens",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2024/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2025,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Barack Obama",
+      "production": "Our Oceans",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2026,
+      "categoryId": "emmy-narrator",
+      "category": "Outstanding Narrator",
+      "winner": "Octavia Spencer",
+      "production": "Lost Women Of Alaska",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2026/outstanding-narrator",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2020,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "Back-to-School Essentials - Sandy Hook Promise",
+      "production": "Commercial / Sandy Hook Promise",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2020/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2021,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "You Can't Stop Us - Nike",
+      "production": "Commercial / Nike",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2021/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2022,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "Teenage Dream - Sandy Hook Promise",
+      "production": "Commercial / Sandy Hook Promise",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2022/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2023,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "Apple - The Greatest - Accessibility",
+      "production": "Commercial / Apple",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2023/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2024,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "Fuzzy Feelings - Apple - iPhone + Mac",
+      "production": "Commercial / Apple",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2024/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2025,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "Brian Cox Goes To College - Uber One for Students",
+      "production": "Commercial / Uber",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2026,
+      "categoryId": "emmy-commercial",
+      "category": "Outstanding Commercial",
+      "winner": "I'm Not Remarkable - Apple",
+      "production": "Commercial / Apple",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2026/outstanding-commercial",
+      "creditScope": "Award-winner credit on organiser category page"
+    },
+    {
+      "year": 2020,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Mandy Moore",
+      "production": "Zoey's Extraordinary Playlist",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2020/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2021,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Debbie Allen",
+      "production": "Dolly Parton's Christmas On The Square",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2021/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2022,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Ryan Heffington",
+      "production": "Euphoria",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2022/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2023,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Jon Boogz",
+      "production": "Blindspotting",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2023/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2024,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Nina McNeely",
+      "production": "The Idol",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2024/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2025,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Marguerite Derricks",
+      "production": "Étoile",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2026,
+      "categoryId": "emmy-scripted-choreography",
+      "category": "Outstanding Choreography for Scripted Programming",
+      "winner": "Brooke Lipton",
+      "production": "Palm Royale",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2026/outstanding-choreography-for-scripted-programming",
+      "creditScope": "Individual credited choreographer from organiser year page"
+    },
+    {
+      "year": 2020,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Goloka Bolte and Ethan Petersen",
+      "production": "RuPaul's Drag Race",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2020/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2021,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Goloka Bolte and Ethan Petersen",
+      "production": "RuPaul's Drag Race",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2021/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2022,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Laura Ritchie, Kat Elmore and Jeffrey Marx",
+      "production": "Love On The Spectrum",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2022/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2023,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Erin Tomasello, Jazzy Collins, Moira Paris and Holly Osifat",
+      "production": "The Traitors",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2023/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2024,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Cian O'Clery, Sean Bowman, Marina Nieto Ritger and Emma Choate",
+      "production": "Love On The Spectrum",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2024/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2025,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Cian O'Clery, Sean Bowman and Emma Choate",
+      "production": "Love On The Spectrum",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2025/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    },
+    {
+      "year": 2026,
+      "categoryId": "emmy-reality-casting",
+      "category": "Outstanding Casting for a Reality Program",
+      "winner": "Cian O'Clery, Sean Bowman, Ashley Morgan and Emily Frisbie",
+      "production": "Love On The Spectrum",
+      "source": "https://www.televisionacademy.com/awards/nominees-winners/2026/outstanding-casting-for-a-reality-program",
+      "creditScope": "All specifically named casting recipients from organiser year page"
+    }
+  ],
+  "all_28_primary_sources_witnessed": true
+}

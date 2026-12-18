@@ -1,0 +1,8 @@
+/* Small-screen fit: canvases never exceed their container; wide tables scroll inside their own wrapper. */
+canvas{max-width:100%;height:auto}
+img,svg,video{max-width:100%}
+.lll-table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lll-table-wrap>table{min-width:100%}
+html,body{overflow-x:clip}
+select,input,textarea{max-width:100%}
+.lllx-bar label{max-width:100%;display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}

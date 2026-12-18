@@ -1,0 +1,10 @@
+/* T8co emblem strips (Mythology Pantheon Hall, Makers Hall of Remembrance) and card emblems */
+.emb-hall{max-width:1180px;margin:14px auto;padding:20px 24px 14px;border-radius:14px;border:1px solid #48536c;background:radial-gradient(ellipse at 50% 0,#2c3446,#0c0a1c 75%);color:#f4f2eb}
+.emb-hall h2{font:700 clamp(1.4rem,2.6vw,1.9rem)/1.15 Georgia,serif;margin:.2rem 0 .4rem;color:#fff}.emb-hall p{max-width:780px;color:#f1e8d5;margin:.2rem 0 .6rem}
+.emb-kick{font:600 .72rem/1.3 ui-monospace,monospace;letter-spacing:.14em;color:#e5bf4a;text-transform:uppercase}
+.emb-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:10px}
+.emb-item{display:grid;justify-items:center;gap:0;padding:2px 4px 10px;border-radius:14px;border:1px solid rgba(229,191,74,.3);background:rgba(10,8,24,.55);color:#f4f2eb;cursor:pointer;font:inherit;text-align:center;text-decoration:none}
+.emb-item:hover,.emb-item:focus-visible{outline:none;border-color:#e5bf4a;background:rgba(42,52,78,.55)}.emb-item svg{width:100%;max-width:150px;height:auto;display:block}.emb-item b{font:700 .9rem Georgia,serif;color:#fff}.emb-item small{color:#ecdfc6;font-size:.74rem}
+.emb-hall.emb-makers{border-color:#7a4a3a;background:radial-gradient(ellipse at 50% 0,#3a2018,#120a08 75%)}
+.mya-emb{display:block;width:78px;margin:-6px 0 -4px;float:right}.mya-emb svg{width:100%;height:auto;display:block}
+@media(max-width:700px){.emb-hall{margin:12px;padding:16px 14px 12px}.emb-row{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}.mya-emb{width:60px}}

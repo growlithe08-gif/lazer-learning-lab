@@ -1,0 +1,9 @@
+/* Reader enhancements for site-authored companions; complete books open at their source. */
+.library-reading-tools{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:18px 0;padding:14px;border:1px solid #41566b;border-radius:14px;background:#152538}
+.library-reading-tools button{border:1px solid #6995a7;background:#1b4051;color:#eefaf8;border-radius:8px;padding:8px 12px;cursor:pointer}
+.library-reading-tools button:focus-visible{outline:3px solid #45e8d6;outline-offset:3px}.library-reading-tools label{font-size:13px;display:flex;align-items:center;gap:8px}
+.library-reading-tools input[type=range]{width:100px;accent-color:#45e8d6}
+.library-reading-note{display:block;width:100%;min-height:90px;padding:12px;color:#edf6fb;background:#152538;border:1px solid #546a82;border-radius:10px;font:inherit;resize:vertical}
+.library-reader-status{font-size:13px;min-height:18px;color:#82ead6}.archive-reading.library-cream .archive-page{background:#fff6e2;color:#2b241d;border:1px solid #d5bea0}.archive-reading.library-cream .archive-page *{color:inherit}
+.library-figure-note{color:var(--muted,#aab8c7);font-size:12px;margin:6px 0 0}.library-reading-tools .library-annotation-title{font-weight:700;margin:0}.archive-page{--library-font-size:18px}.archive-page p{font-size:var(--library-font-size);line-height:1.8}
+@media(max-width:540px){.library-reading-tools{align-items:stretch}.library-reading-tools label{width:100%}}

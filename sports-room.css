@@ -1,0 +1,13 @@
+/* Championship rooms (sports-room.js): one championship per room. */
+body[data-sports-room] #sports-tabs{display:none!important}
+body[data-sports-room] #sports-panel .sport-head{margin-top:0}
+.sr-league-table{margin:0 0 28px}
+.sr-league-table h3{margin:0 0 6px}
+.sr-league-table .table-wrap{max-height:520px;overflow:auto;border:1px solid rgba(212,175,55,.25);border-radius:10px}
+.sr-league-table table{width:100%;border-collapse:collapse}
+.sr-league-table th,.sr-league-table td{padding:8px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.07)}
+.sr-league-table thead th{position:sticky;top:0;background:#141A2E;color:#D4AF37;z-index:1}
+.sr-note{font-size:.85rem;color:#9fabc6;margin:6px 0 0}
+.tennis-slams{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:10px 0 18px}
+.tennis-slam{background:#141A2E;border:1px solid #2b3a5c;border-top:3px solid #D4AF37;border-radius:10px;padding:14px 16px}
+.tennis-slam h4{margin:0 0 2px;color:#D4AF37}.tennis-slam dl{margin:8px 0 0}.tennis-slam dt{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-top:8px}.tennis-slam dd{margin:2px 0 0}.tennis-slam small{display:block;opacity:.75}

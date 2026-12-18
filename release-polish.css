@@ -1,0 +1,11 @@
+/* Phase 4: restrained global keyboard, motion and responsive support. */
+:where(a,button,input,select,textarea,[tabindex="0"]):focus-visible{outline:3px solid #f4d57e;outline-offset:3px}:where(button,input,select,textarea){max-width:100%}:where(img,video,canvas,svg){max-width:100%}:where(.wrap,.container,main,section){min-width:0}body{overflow-wrap:break-word}:where(.site-skip-link,.skip-link):focus{position:fixed!important;top:12px!important;left:12px!important;z-index:9999!important;padding:.65rem 1rem!important;background:#fff!important;color:#071521!important;clip:auto!important;width:auto!important;height:auto!important}:where(a[href^="http"]){overflow-wrap:anywhere}@media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}@media(max-width:550px){table{max-width:100%}.table-scroll,.table-wrap,[role="region"][tabindex="0"]{max-width:100%;overflow-x:auto}}
+
+.lll-trails-bridge{max-width:1160px;margin:1.4rem auto;padding:1rem 1.3rem;border:1px solid #42667b;border-radius:14px;background:#102a40;color:#d8f5f1}.lll-trails-bridge a{color:#a1ece4;font-weight:650}.lll-trails-bridge a:focus-visible{outline:3px solid #f3d27c;outline-offset:3px}
+
+/* Historic Hugo cross-institute wayfinding (Nov 2026) */
+.lll-crosswing-bridge{margin:2rem auto;padding:clamp(1rem,3vw,2rem);border:1px solid rgba(93,216,205,.44);border-radius:14px;background:linear-gradient(120deg,rgba(12,33,53,.93),rgba(37,40,70,.89));color:#eaf5ff;max-width:1100px}
+.lll-crosswing-bridge h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.4rem 0 .8rem}
+.lll-crosswing-bridge p{max-width:76ch}
+.lll-crosswing-bridge a{display:inline-block;color:#b8f7ff;text-underline-offset:.25em;margin:.35rem 1rem .3rem 0;padding:.45rem 0}
+.lll-crosswing-bridge a:focus-visible{outline:3px solid #ffcc72;outline-offset:5px;border-radius:5px}

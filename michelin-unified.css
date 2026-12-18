@@ -1,0 +1,36 @@
+/* T9a: Michelin leaderboards, directory and editions inside michelin.html. Uses the T8ds tokens (--r-card, --r-pill, --hair-gold). */
+.mlb-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 10px}
+.mlb-controls label{display:inline-flex;align-items:center;gap:8px;color:#cfd6e8;font-size:.9rem}
+.mlb-controls select{background:#0e1628;color:#f4efe2;border:1px solid var(--hair-gold,rgba(232,199,122,.35));border-radius:var(--r-inner,10px);padding:7px 10px;font:inherit;max-width:16rem}
+.mlb-view{appearance:none;font:600 .88rem/1 Inter,system-ui,sans-serif;letter-spacing:.01em;color:#dfe4f1;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-pill,999px);padding:9px 16px;cursor:pointer;transition:background-color .16s ease,border-color .16s ease,color .16s ease,transform .12s ease}
+.mlb-view:active{transform:scale(.97)}
+.mlb-view.on{color:#1b1406;background:#e8c77a;border-color:#e8c77a}
+@media (hover:hover) and (pointer:fine){.mlb-view:not(.on):hover{border-color:rgba(232,199,122,.6);color:#fff}}
+.mlb-view:focus-visible{outline:2px solid #e8c77a;outline-offset:2px}
+.mlb-note{color:#aeb7cc;font-size:.9rem;margin:4px 0 12px;max-width:72ch}
+.mlb-table td.rk{width:3.2rem;text-align:center;font-variant-numeric:tabular-nums}
+.mlb-table td.g,.mlb-table td.s,.mlb-table td.b,.mlb-table td.t{text-align:center;font-variant-numeric:tabular-nums}
+.mlb-table th.g,.mlb-table td.g{color:#f0cf7c}
+.mlb-table th.s,.mlb-table td.s{color:#d7dde8}
+.mlb-table th.b,.mlb-table td.b{color:#d99d6a}
+.mlb-table td.nm small{color:#98a2ba;margin-left:4px}
+.mlb-table tbody tr{transition:background-color .15s ease}
+@media (hover:hover) and (pointer:fine){.mlb-table tbody tr:hover{background:rgba(232,199,122,.05)}}
+.mlb-medal{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;font-weight:700;font-size:.82rem;color:#1b1406;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 2px rgba(0,0,0,.4)}
+.mlb-medal.m1{background:linear-gradient(160deg,#f6dc8e,#c99a35)}
+.mlb-medal.m2{background:linear-gradient(160deg,#eef1f6,#9ea7b6)}
+.mlb-medal.m3{background:linear-gradient(160deg,#eab388,#a5653a)}
+.mlb-green{display:inline-block;font-size:.72rem;font-weight:600;color:#9fe0a8;border:1px solid rgba(159,224,168,.4);border-radius:var(--r-pill,999px);padding:1px 7px;vertical-align:middle}
+.mlb-sub{color:#98a2ba;font-size:.8rem;margin-top:3px;line-height:1.45}
+.mlb-more{text-align:center;margin:14px 0 0}
+.mich-edition{margin-top:12px}
+.mich-edition .mich-edition-title{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2em 0 .4em}
+#mich-directory #mw-root{margin-top:8px}
+@media (max-width:640px){.mlb-controls{gap:6px}.mlb-view{padding:8px 12px;font-size:.84rem}.mlb-table td.nm small{display:block;margin:0}}
+@media (prefers-reduced-motion:reduce){.mlb-view,.mlb-table tbody tr{transition:none}}
+/* T23: guide editions view and territory spotlights */
+.mlb-sub-h{margin:1.2rem 0 .4rem;color:#d8b46a;font-size:1rem}
+.mlb-ns{color:#8d99ab}
+.mlb-spots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;margin-top:1.2rem}
+.mlb-spot{padding:.9rem 1rem;border-radius:12px;background:#0f1730;border:1px solid #d8b46a33}
+.mlb-spot h4{margin:0 0 .35rem;color:#f4e3b8}.mlb-spot p{margin:0 0 .5rem;line-height:1.5;font-size:.9rem}.mlb-spot small{color:#9fb0c6}

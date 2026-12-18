@@ -1,0 +1,55 @@
+/* HIGH 29 · NATURAL HISTORY + COUNTRY DOSSIERS
+   Content comes from the existing source. These styles are a progressive exhibit layer. */
+body:has(.legacy-page-main) .museum29-natural{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(290px,.9fr);gap:clamp(16px,3.4vw,50px);padding:clamp(21px,3vw,45px);border:1px solid #dabd8963;border-radius:27px;background:radial-gradient(ellipse at 68% 10%,#40636b30,transparent 45%),linear-gradient(145deg,#152e3c,#0b1c2b 75%);box-shadow:0 25px 52px #0006;margin:8px 0 40px;align-items:center;color:#f5efe4}
+.museum29-natural-content{min-width:0}.museum29-natural-kicker{font:800 10px 'Manrope',sans-serif;letter-spacing:.18em;color:#eccf9f;margin-bottom:16px}
+.museum29-natural-count{font:750 11px 'Manrope',sans-serif!important;letter-spacing:.13em;color:#a9d6d2!important;margin:0 0 12px!important}
+body:has(.legacy-page-main) .museum29-natural-title{font:600 clamp(32px,3vw,51px)/1.1 'Playfair Display',Georgia,serif!important;color:#fff4e5!important;margin:0 0 13px!important;text-wrap:balance;overflow-wrap:anywhere}
+.museum29-natural-meta{color:#dfc89e!important;font:600 12px/1.6 'Manrope',sans-serif!important;margin:0 0 13px!important}
+.museum29-natural-desc{font-size:clamp(15px,1.3vw,17px);line-height:1.75;color:#cfddde!important;max-width:58ch;margin:0 0 27px!important}
+.museum29-natural-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+body:has(.legacy-page-main) .museum29-action{background:#183642!important;border:1px solid #96b7b579!important;color:#f2f4e7!important;border-radius:999px!important;padding:11px 16px!important;min-height:43px;text-decoration:none!important;font:750 12px 'Manrope',sans-serif!important;cursor:pointer;line-height:1.3!important}
+body:has(.legacy-page-main) .museum29-action.museum29-primary{background:#e4c49a!important;color:#0d1f2c!important;border-color:#e4c49a!important}
+body:has(.legacy-page-main) .museum29-action:hover:not(:disabled){background:#335b65!important;border-color:#e1d9b4!important;color:#fff!important}
+body:has(.legacy-page-main) .museum29-action:disabled{opacity:.4;cursor:not-allowed}
+.museum29-natural-art{margin:0;min-height:310px;aspect-ratio:1.24;position:relative;overflow:hidden;border:1px solid #a4bbbe70;border-radius:14px;background:radial-gradient(circle at 22% 28%,#456479 0,transparent 45%),linear-gradient(143deg,#102334,#293848 70%,#14232e)}
+.museum29-natural-photo{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.museum29-natural-photo[hidden]{display:none!important}.museum29-natural-blank{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;color:#e2d0b3;background:radial-gradient(ellipse at 48% 18%,#536b6552,transparent 56%),repeating-linear-gradient(45deg,transparent 0,transparent 62px,#e9d7b10a 63px)}
+.museum29-natural-blank[hidden]{display:none!important}.museum29-glyph{font:400 clamp(140px,14vw,230px)/1 Georgia,serif;color:#ccb89c4b}.museum29-blank-label{font:800 11px 'Manrope',sans-serif;letter-spacing:.25em;color:#b9cfca}
+.museum29-natural-caption{position:absolute;bottom:0;left:0;right:0;padding:20px;background:linear-gradient(transparent,#061320df);font:650 12px 'Manrope',sans-serif;color:#f2eadb;letter-spacing:.06em;pointer-events:none}
+.museum29-collection-bar{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin:5px 0 17px}.museum29-collection-status{color:#cfdbd8;font:650 12px 'Manrope',sans-serif;flex:1}
+body:has(.legacy-page-main) .museum29-layout,body:has(.legacy-page-main) .museum29-reset{font:750 11px 'Manrope',sans-serif;color:#f0e6d5;background:#1c3442;border:1px solid #9abcbf83;border-radius:999px;padding:10px 14px;cursor:pointer;min-height:40px}
+body:has(.legacy-page-main) .museum29-layout:hover,body:has(.legacy-page-main) .museum29-reset:hover{background:#335362}
+body:has(.legacy-page-main) .museum29-reset[hidden]{display:none!important}
+.legacy-page-main #animals-grid .card,.legacy-page-main #fossils-grid .card{min-width:0}
+.legacy-page-main #animals-grid.museum29-compact,.legacy-page-main #fossils-grid.museum29-compact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.legacy-page-main #animals-grid.museum29-compact article,.legacy-page-main #fossils-grid.museum29-compact article{padding:18px!important;border-radius:14px!important;transform:none}
+.legacy-page-main #animals-grid.museum29-compact .animal-fig,.legacy-page-main #fossils-grid.museum29-compact .fossil-photo-wrap{display:none!important}
+.legacy-page-main #animals-grid.museum29-compact .teaser,.legacy-page-main #fossils-grid.museum29-compact .teaser{max-height:80px;overflow:hidden}
+.legacy-page-main #fossils-grid .fossil-placeholder{border:1px solid #b5c9c452;background:#102533;color:#dcebe3}
+.legacy-page-main #fossils-grid .fossil-placeholder .ph-text{color:#bfcbcb;font:700 11px 'Manrope',sans-serif;letter-spacing:.08em}
+.legacy-page-main #fossils-grid .fossil-meta{color:#c2d3d2!important;line-height:1.65!important}
+.legacy-page-main #fossils-grid .fossil-meta strong{color:#e5c692!important;font-family:'Manrope',sans-serif!important;font-size:12px!important}
+/* Country chapters: a reading route above the existing authored contents + text. */
+.legacy-page-main .museum29-country-route{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:16px 21px;border:1px solid #dbc4966e;border-radius:14px;background:linear-gradient(115deg,#183645,#0b2431);color:#f7f2e5;position:relative;z-index:3}
+.museum29-route-brand{display:flex;flex-direction:column;gap:2px}.museum29-route-brand span{font:750 10px 'Manrope',sans-serif;color:#e5c594;letter-spacing:.16em}.museum29-route-brand strong{font:600 22px 'Playfair Display',Georgia,serif}
+.museum29-route-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:100%}.museum29-route-button{font:750 11px 'Manrope',sans-serif;text-decoration:none!important;white-space:nowrap;min-height:43px;display:inline-flex;align-items:center;padding:10px 14px;border:1px solid #9cb5b36f;border-radius:99px;background:#162e3c;color:#fff3de!important}.museum29-route-button:not(.is-disabled):hover{background:#2b5361}.museum29-route-button.is-disabled{opacity:.4;cursor:not-allowed}
+body:has(.legacy-page-main) .museum29-route-select{appearance:auto;max-width:min(310px,54vw);min-width:145px;background:#102d3d!important;border:1px solid #a7c8c594!important;color:#f8f1e8!important;font:600 12px 'Manrope',sans-serif!important;border-radius:10px!important;padding:11px!important;min-height:44px!important}
+.museum29-route-progress{color:#eacfa5;font:750 11px 'Manrope',sans-serif;min-width:45px;text-align:center}
+.legacy-page-main .fn-body>.fn-sec{scroll-margin-top:30px}
+@media(max-width:860px){body:has(.legacy-page-main) .museum29-natural{grid-template-columns:1fr}.museum29-natural-art{aspect-ratio:1.75;min-height:230px}.legacy-page-main .museum29-country-route{gap:14px}}
+@media(max-width:560px){body:has(.legacy-page-main) .museum29-natural{padding:21px;margin:0 0 22px;border-radius:14px}.museum29-natural-art{min-height:185px;aspect-ratio:1.55}.museum29-natural-blank .museum29-glyph{font-size:115px}.museum29-natural-actions{gap:6px}body:has(.legacy-page-main) .museum29-action{padding:10px 12px!important}.museum29-route-brand strong{font-size:19px}.museum29-route-controls{width:100%}.museum29-route-select{flex:1;max-width:100%!important;min-width:120px!important}.museum29-route-progress{display:none}.museum29-route-button{padding:8px 9px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.museum29-natural *,.museum29-country-route *{animation:none!important;transition:none!important}}
+
+/* Clear, path-free imagery while actual country JPGs are collected. */
+.legacy-page-main .museum29-country-photo{position:relative;border:1px solid #9bc3bb69;border-radius:14px;overflow:hidden;min-height:170px;max-width:100%;background:#122c3a;margin:10px 0 19px}
+.legacy-page-main .museum29-country-photo img{width:100%;max-height:375px;object-fit:cover;display:block;margin:auto}
+.legacy-page-main .museum29-country-photo-fallback{display:none;min-height:176px;padding:21px;gap:10px;justify-content:center;align-items:center;flex-direction:column;text-align:center;background:radial-gradient(circle at 30% 20%,#476779,transparent 60%),linear-gradient(125deg,#203845,#102330);color:#f3ebde}
+.legacy-page-main .museum29-country-photo.empty .museum29-country-photo-fallback{display:flex}
+.legacy-page-main .museum29-country-photo-fallback span{color:#e2c3987f;font:600 77px/1 Georgia,serif}.legacy-page-main .museum29-country-photo-fallback strong{font:600 clamp(15px,2vw,20px) 'Playfair Display',serif}.legacy-page-main .museum29-country-photo-fallback small{font:750 10px 'Manrope',sans-serif;letter-spacing:.2em;color:#bed5d1}
+/* Replace legacy duplicate placeholder, not the supplied photograph. */
+.legacy-page-main .museum29-country-photo.empty{display:block!important;padding:0!important;border:1px solid #9bc3bb69!important}
+.legacy-page-main .museum29-country-photo.empty::after{content:none!important;display:none!important}
+
+/* Awaiting verified photo placeholder (country slots with no photo on disk): compact, theme-matched, no request to a missing .jpg */
+.fn-curator-image.awaiting,.fn-fig.awaiting{min-height:0}.fn-curator-image.awaiting img,.fn-fig.awaiting img{max-height:160px;width:100%;object-fit:contain;background:#0B1021}
+.fn-curator-image.awaiting figcaption.visually-hidden{position:static;clip:auto;width:auto;height:auto;margin:0;padding:.35rem .7rem;font-size:.8rem;opacity:.8}

@@ -1,0 +1,22 @@
+/* High 37: cohesive museum interior, no content removed. */
+:root{--high37-ink:#ecf2fa;--high37-teal:#76e5d3;--high37-gold:#edc58d;--high37-line:#7698b14d}
+.high37-wing-index{max-width:1320px;margin:1.3rem auto;padding:.3rem 1rem;border:1px solid var(--high37-line);border-radius:14px;background:#091b2ccf}
+.high37-wing-index summary{padding:1rem;cursor:pointer;color:var(--high37-teal);font-weight:700;list-style:revert}
+.high37-wing-index .explore{margin:0!important}
+.beam-atrium-host{max-width:1150px;position:relative;overflow:hidden;background:linear-gradient(130deg,#10283b,#183350 65%,#202842)!important;border:1px solid #e2ba855e;box-shadow:0 22px 65px #0209108c}
+.beam-atrium-host:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 12% 25%,#61dfcc19,transparent 50%);pointer-events:none}
+.beam-atrium-kicker{display:block;font-size:.66rem;letter-spacing:.17em;font-weight:800;color:#e4c291;margin-bottom:.35rem}
+.beam-atrium-host h3{font-size:clamp(1.4rem,2.5vw,2.05rem)}
+.beam-atrium-avatar{width:110px;height:110px;flex-basis:110px;border-radius:25px;background:linear-gradient(140deg,#143a57,#20294e);border:1px solid #76e5d355;box-shadow:inset 0 0 28px #0005,0 8px 22px #030d22}
+.beam-mascot-face{width:80%;height:80%;object-fit:contain;filter:drop-shadow(0 0 6px #68f3df55)}
+.hall-tools{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.high37-curator-button{padding:.6rem 1rem;color:#0b2230;background:#e8c998;border:1px solid #ffe3b8;border-radius:10px;cursor:pointer;font:600 .92rem inherit}
+.high37-curator-button:hover{background:#ffdfaf}
+.high37-curator-dialog{width:min(1100px,96vw);max-height:90dvh;overflow:auto;border-radius:14px;border:1px solid #97c5dd;background:#102238;color:#e9f3ff;box-shadow:0 45px 100px #0009;padding:clamp(1rem,3vw,1.6rem)}
+.high37-curator-dialog::backdrop{background:#020916c9;backdrop-filter:blur(5px)}
+.high37-curator-head{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}.high37-curator-head h2{margin:.25rem 0;color:#fff}.high37-curator-head p{max-width:65ch;color:#c7d9e8}
+#high37-curator-close{font:600 2rem system-ui;cursor:pointer;border-radius:10px;background:#223b51;color:white;border:1px solid #748ea9;padding:.05rem .55rem}
+.high37-curator-filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:.8rem;margin:1rem 0}.high37-curator-filters label{font-size:.85rem;color:#bed4e5}.high37-curator-filters input,.high37-curator-filters select{display:block;width:100%;margin:.3rem 0 0;padding:.7rem;border-radius:10px;border:1px solid #63869b;background:#081a2a;color:white}
+.high37-photo-list{display:grid;gap:.6rem}.high37-photo-card{padding:.7rem .85rem;border:1px solid #416781;border-radius:14px;background:#152d42;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem}.high37-photo-card strong{color:#fff}.high37-photo-card small{display:block;color:#c0d4e3}.high37-photo-card code{display:block;white-space:normal;overflow-wrap:anywhere;color:#e8c89c}.high37-photo-card button,.high37-curator-bottom button{padding:.45rem .75rem;border-radius:10px;border:1px solid #68b4bc;background:#184657;color:#e8f8fb;cursor:pointer}.high37-curator-bottom{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}.high37-curator-bottom a{color:#abf0e0}
+@media(max-width:720px){.beam-atrium-avatar{width:72px;height:72px;flex-basis:72px}.high37-curator-filters{grid-template-columns:1fr}.high37-photo-card{grid-template-columns:1fr}.hall-doors .door-row{gap:clamp(.55rem,1vw,1rem)}}
+@media(prefers-reduced-motion:reduce){.beam-mascot-face{animation:none}}

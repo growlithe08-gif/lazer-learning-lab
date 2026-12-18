@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "american-comedy",
+  "status": "PARTIAL_HISTORY_RESTORED_SIX_RECORDS_NOT_FULLY_CERTIFIED",
+  "newRecords": 6,
+  "priorWinnerRows": 261,
+  "currentWinnerRows": 267,
+  "sourceRecords": [
+    {
+      "year": 1992,
+      "category": "creative-achievement",
+      "name": "Penny Marshall",
+      "source": "https://www.imdb.com/name/nm0001508/awards",
+      "note": "Second reference: Encyclopedia.com women biographies confirms winner; separate encyclopedia profile calls it nomination; source conflict disclosed"
+    },
+    {
+      "year": 1994,
+      "category": "creative-achievement",
+      "name": "Mike Nichols",
+      "source": "https://www.latimes.com/archives/la-xpm-1994-03-09-vw-31939-story.html",
+      "note": "Contemporary on-site awards reporting says Nichols received Creative Achievement"
+    },
+    {
+      "year": 1994,
+      "category": "lifetime-achievement-male",
+      "name": "Dick Van Dyke",
+      "source": "https://www.latimes.com/archives/la-xpm-1994-04-26-ca-50428-story.html",
+      "note": "Contemporary winner round-up"
+    },
+    {
+      "year": 1994,
+      "category": "lifetime-achievement-female",
+      "name": "Elaine May",
+      "source": "https://www.latimes.com/archives/la-xpm-1994-04-26-ca-50428-story.html",
+      "note": "Contemporary winner round-up; secondary TV Guide"
+    },
+    {
+      "year": 1999,
+      "category": "creative-achievement",
+      "name": "Barry Levinson",
+      "source": "https://source.awards.wga.org/awards/awards-recipients/laurel-awards/screen-laurel-award/barry-levinson",
+      "note": "WGA organiser biography corroborates 1999 ACA honor; 1999 Washington Post names presenter"
+    },
+    {
+      "year": 1997,
+      "category": "tv-series",
+      "name": "3rd Rock from the Sun",
+      "source": "https://www.imdb.com/title/tt0115082/awards/",
+      "note": "Previously missing award for Funniest Television Series; separately marked winner in both the 1997 American Comedy Awards ceremony record and the film/show individual awards record."
+    }
+  ],
+  "warning": "1992 Penny Marshall: contemporary standalone winner list not yet located; IMDb and Women in World History encyclopedia say winner, arts/culture encyclopedia says nomination. Preserve source disagreement and do NOT claim independently resolved original archive. 1997 best TV series appears in IMDb event and show awards indexes; contemporary official ceremony document not yet retrieved."
+}

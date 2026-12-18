@@ -1,0 +1,49 @@
+/* High 30 — championship sports photographic atlas. Does not override existing dossier handlers. */
+.sports30-inline-nav{display:flex;justify-content:center;align-items:center;margin:0 auto;max-width:1180px;padding:1.15rem 1rem .1rem}
+.sports30-ribbon-link{display:inline-flex;gap:.4rem;align-items:center;text-decoration:none!important;border:1px solid rgba(111,207,228,.38);border-radius:999px;background:rgba(9,34,54,.88);color:#d8f8fe!important;font:700 .85rem/1.2 system-ui,sans-serif;padding:.68rem 1rem;box-shadow:0 8px 28px #0002}
+.sports30-ribbon-link:hover,.sports30-ribbon-link:focus-visible{border-color:#f0cc83;box-shadow:0 0 0 3px #e5c27640}
+.sports30-atlas{--s30-line:rgba(146,188,205,.26);--s30-mute:#b9cdd8;--s30-ink:#f6f8f8;color:var(--s30-ink);background:radial-gradient(circle at 80% -4%,#1f465c 0%,transparent 34%),linear-gradient(155deg,#102434,#121b2f 54%,#0c2533);padding:clamp(1.25rem,4vw,3.4rem);border-top:1px solid var(--s30-line);border-bottom:1px solid var(--s30-line);isolation:isolate}
+.sports30-atlas *{box-sizing:border-box}
+.sports30-atlas [hidden]{display:none!important}
+.sports30-intro{max-width:1300px;margin:0 auto 2rem;display:flex;gap:1.2rem;justify-content:space-between;align-items:end;flex-wrap:wrap}
+.sports30-intro h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(2.1rem,4.9vw,4.5rem);line-height:1.04;letter-spacing:-.035em;margin:.65rem 0 1rem;color:#fff}
+.sports30-intro h2 em{color:#e8cfa4;font-weight:400}
+.sports30-intro p{max-width:790px;font-size:clamp(.95rem,1.4vw,1.11rem);line-height:1.7;color:#d4e1e9;margin:0}
+.sports30-collection-link{color:#fee6bd!important;text-decoration:none;font:700 .91rem system-ui,sans-serif;border-bottom:1px solid #c8a97d;padding-bottom:.35rem}
+.sports30-collection-link:hover{text-decoration:underline}
+.sports30-controls{display:grid;grid-template-columns:minmax(180px,1fr) minmax(235px,1.8fr) minmax(180px,1fr);gap:.8rem;max-width:1300px;margin:0 auto}
+.sports30-controls label{font:.79rem/1.4 system-ui,sans-serif;letter-spacing:.02em;color:#d3e4ea;display:grid;gap:.45rem}
+.sports30-controls input,.sports30-controls select{min-width:0;width:100%;min-height:47px;padding:.7rem .8rem;background:#0d2232;color:#fff;border:1px solid #6d99ad;border-radius:8px;font:500 .96rem system-ui,sans-serif}
+.sports30-controls :is(input,select):focus-visible,.sports30-atlas :is(button,a):focus-visible{outline:3px solid #f5d08d;outline-offset:3px}
+.sports30-statline{max-width:1300px;display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:1.25rem auto .9rem;color:#d4e3e9}
+.sports30-statline p{margin:0;font-size:.94rem}
+.sports30-link-button{border:0;background:transparent;color:#f6cf92;text-decoration:underline;cursor:pointer;font:.9rem system-ui,sans-serif}
+.sports30-grid{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;min-height:150px}
+.sports30-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid #54788e;border-radius:14px;background:linear-gradient(160deg,#1d3547,#17283a 75%);box-shadow:0 10px 25px #02071150}
+.sports30-picture{width:100%;aspect-ratio:4 / 3;margin:0;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 0%,#32556e,#152c3d 60%,#132332);display:grid;place-items:center}
+.sports30-picture img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0}
+.sports30-picture img[data-loaded="true"]{opacity:1}
+.sports30-photo-fallback{display:grid;place-content:center;gap:1rem;text-align:center;padding:1.4rem;min-height:100%;width:100%;color:#dce8ed;font:500 .84rem/1.45 system-ui,sans-serif}
+.sports30-photo-fallback svg{margin:auto;opacity:.72}
+.sports30-preview{position:absolute;bottom:.75rem;right:.75rem;border:1px solid #effaff;background:#0b2038e8;color:#fff;border-radius:999px;padding:.4rem .8rem;font:700 .79rem system-ui,sans-serif;cursor:pointer;z-index:1}
+.sports30-card-copy{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem;flex:1;padding:1.1rem 1rem 1.2rem}
+.sports30-label{color:#8ed7de;text-transform:uppercase;font:700 .66rem/1.5 system-ui,sans-serif;letter-spacing:.12em}
+.sports30-card h3{font:600 1.04rem/1.35 system-ui,sans-serif;color:#fff;margin:0;overflow-wrap:anywhere}
+.sports30-status{font:500 .78rem/1.4 system-ui,sans-serif;color:#d4e2e9;margin:0}
+.sports30-card a{margin-top:auto;color:#f8ddb1!important;font:700 .84rem/1.4 system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px}
+.sports30-empty{grid-column:1/-1;padding:3rem 1rem;background:#11293b;border:1px dashed #54788e;border-radius:10px;color:#dce8f2;text-align:center}
+.sports30-pager{max-width:1300px;display:flex;gap:.75rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:1.6rem auto}
+.sports30-pager button{border:1px solid #b4d4dc;background:#1d3b4e;border-radius:999px;color:#f8fbfb;padding:.7rem 1.2rem;cursor:pointer;font:700 .88rem system-ui,sans-serif}
+.sports30-pager button:disabled{opacity:.43;cursor:default}
+.sports30-pager span{font:.84rem system-ui,sans-serif;color:#d3e4eb;min-width:140px;text-align:center}
+.sports30-curator-note{max-width:1000px;margin:1.3rem auto 0;font:400 .85rem/1.65 system-ui,sans-serif;color:#b9d3dc;text-align:center}
+.sports30-lightbox{border:1px solid #8ac2d0;background:#0c2131;border-radius:14px;color:#fff;width:min(940px,calc(100vw - 2rem));max-height:calc(100vh - 2rem);padding:1rem;box-shadow:0 20px 100px #000a}
+.sports30-lightbox::backdrop{background:#05121edb}
+.sports30-lightbox img{max-height:72vh;max-width:100%;display:block;object-fit:contain;margin:0 auto}
+.sports30-lightbox p{text-align:center;color:#d7e9f1;font:600 .94rem system-ui,sans-serif}
+.sports30-close{background:#294960;color:#fff;border:1px solid #a9d1db;border-radius:6px;padding:.5rem .8rem;margin:0 0 .75rem auto;display:block;cursor:pointer}
+@media(max-width:1100px){.sports30-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:810px){.sports30-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sports30-controls{grid-template-columns:1fr 1fr}.sports30-controls label:nth-child(2){grid-column:1/-1;grid-row:2}}
+@media(max-width:535px){.sports30-atlas{padding:1.25rem .9rem}.sports30-grid{grid-template-columns:1fr 1fr;gap:.65rem}.sports30-controls{grid-template-columns:1fr}.sports30-controls label:nth-child(2){grid-column:auto;grid-row:auto}.sports30-card-copy{padding:.85rem .68rem 1rem;gap:.6rem}.sports30-card h3{font-size:.91rem}.sports30-label{font-size:.62rem}.sports30-preview{font-size:.7rem;padding:.35rem .55rem}.sports30-picture{aspect-ratio:1}.sports30-photo-fallback{padding:.7rem;font-size:.73rem}}
+@media(max-width:370px){.sports30-grid{grid-template-columns:1fr}.sports30-picture{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:no-preference){.sports30-card{transition:transform .18s,border-color .18s}.sports30-card:hover{transform:translateY(-3px);border-color:#94d5e4}}

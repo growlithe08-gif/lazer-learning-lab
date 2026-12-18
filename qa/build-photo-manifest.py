@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Rebuild photo-checker-manifest.json (status from the files on disk) and MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv.
+Keeps every existing requirement row, adds Gallery and Musical-poster slots, and checks acceptedPaths against disk.
+Usage (site root): python3 qa/build-photo-manifest.py   (then python3 qa/build-image-index.py)"""
+import json,os,re,csv,subprocess,datetime,collections,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from flatten import flat, unprefixed   # every .jpg lives in the site root: nested legacy paths are flattened here
+root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(root)
+m=json.load(open('photo-checker-manifest.json'))
+rows=[r for r in m['rows'] if r['section'] not in('Gallery','Musical posters','Library covers') and not re.match(r'^(country-)?[a-z]{2}-cover\.jpg$',os.path.basename(r['path']))]   # country *-cover.jpg slots are not rendered on any page, so they are not tracked
+# Research Logs follow significant historical figures only: event photo slots are not tracked, figure slots are
+_fs=json.loads(subprocess.check_output(['node','qa/figure-slots.js']))
+_drop=set(_fs['drop'])
+rows=[r for r in rows if os.path.basename(r['path']) not in _drop and not re.match(r'^(country-)?[a-z]{2}-history\.jpg$',os.path.basename(r['path']))]
+_valid={a_[4] for a_ in _fs['add']}
+rows=[r for r in rows if not (os.path.basename(r['path']).startswith('notes-') and re.search(r'\((left|right)\)',r['subject'],re.I) and os.path.basename(r['path']) not in _valid)]   # split (left)/(right) slots from older builds
+rows=[r for r in rows if not (re.match(r'^country-[a-z]{2}-wildlife-',os.path.basename(r['path'])) and r['subject'].startswith('Wildlife:'))]   # one .jpg per species now (qa/build-animal-canon.py)
+_have={os.path.basename(r['path']) for r in rows}
+subprocess.check_call(['python3','qa/build-animal-canon.py'])
+_ANIM=json.load(open('qa/animal-slots.json',encoding='utf8'))
+for _sl,_e in _ANIM.items():
+    _f='animal-%s.jpg'%_sl
+    if _f in _have: continue
+    rows.append({'path':_f,'section':'Animals','subject':_e['name']+(' ('+_e['sci']+')' if _e['sci'] else ''),'exhibit':'Wildlife: shared by %d countr%s'%(len(_e['countries']),'y' if len(_e['countries'])==1 else 'ies'),'folder':'(site root)','filename':_f,'wiring':'wired','status':'missing','acceptedPaths':[_f,_sl+'.jpg']}); _have.add(_f)
+# Food & drinks: one .jpg per dish/drink site-wide (qa/t8cg_food_dedupe.py); the old per-country food/drinks slots are retired
+rows=[r for r in rows if not re.match(r'^country-[a-z]{2}-(food|drinks)-',os.path.basename(r['path']))]
+_have={os.path.basename(r['path']) for r in rows}
+_FS=json.load(open('qa/food-slots.json',encoding='utf8'))
+for _g,_pre,_lab in(('food','food-','Dish'),('drinks','drink-','Drink')):
+    for _sl,_e in _FS[_g].items():
+        _f=_pre+_sl+'.jpg'
+        if _f in _have: continue
+        _n=len(_e['countries'])
+        rows.append({'path':_f,'section':'Food & Drinks','subject':_lab+': '+_e['name'],'exhibit':('Shared by %d countries (%s)'%(_n,', '.join(_e['countries'][:6])+('…' if _n>6 else ''))) if _n>1 else 'Country dossier: '+_e['countries'][0].upper(),'folder':'(site root)','filename':_f,'wiring':'wired','status':'missing','acceptedPaths':[_f]})
+# MasterChef judges (Wing 09): one single-subject portrait each
+for _r in json.load(open('qa/masterchef-judges.json',encoding='utf8')):
+    _f='chef-%s.jpg'%_r[0]
+    if _f not in {os.path.basename(x['path']) for x in rows}:
+        rows.append({'path':_f,'section':'Michelin chefs','subject':_r[1]+' (MasterChef judge)','exhibit':'Wing 09 · MasterChef Judges & Culinary Icons','folder':'(site root)','filename':_f,'wiring':'wired','status':'missing','acceptedPaths':[_f],'context':'Single-subject portrait of '+_r[1]+' alone, head and shoulders, clear face. Landscape or portrait both accepted.'})
+# Fossil Atlas (T8ch): one slot per specimen in data.js FOSSILS
+import re as _re
+import subprocess as _sp
+_fd=_sp.run(['node','-e',"global.window=global;eval(require('fs').readFileSync('data.js','utf8')+';console.log(JSON.stringify(FOSSILS.map(f=>[f.photo,f.name])))')"],capture_output=True,text=True).stdout
+_FP=json.loads(_fd)
+for _f,_n in _FP:
+    if _f not in {os.path.basename(x['path']) for x in rows}:
+        rows.append({'path':_f,'section':'Fossils','subject':_n,'exhibit':'Fossil Files','folder':'(site root)','filename':_f,'wiring':'wired','status':'missing','acceptedPaths':[_f]})
+def add(path,section,subject,exhibit,context=None):
+    path=flat(path)
+    folder=os.path.dirname(path) or '(site root)'
+    rows.append({'path':path,'section':section,'subject':subject,'exhibit':exhibit,'folder':folder,'filename':os.path.basename(path),'wiring':'wired','status':'missing','acceptedPaths':[path]})
+    if context: rows[-1]['context']=context
+# T8cz: one tail-fin-logo slot per airline (aircraft-airlines.html)
+_al=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');const c={window:{}};vm.createContext(c);for(const f of ['aviation-data.js','airlines-directory-data.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);const D=c.window.LLL_AVIATION,X=c.window.LLL_AIR_X;console.log(JSON.stringify(D.airlines.map(a=>[a.id,a.name]).concat(X.fresh.map(a=>[a.id,a.name]))))"]))
+for _id,_nm in _al:
+    add('airline-tail-%s.jpg'%_id,'Airline tail logos',_nm+': aircraft tail fin logo (one photo, tail fin only)','Aircraft & Airlines')
+
+js="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);vm.runInContext(fs.readFileSync('gallery-collection-data.js','utf8'),c);console.log(JSON.stringify(c.LLL_GALLERY_COLLECTION.images.map(i=>[i.path,i.wikiTitle])))"
+for p,t in json.loads(subprocess.check_output(['node','-e',js])): add(p,'Gallery',t,'Gallery')
+_byfile={os.path.basename(r['path']):r for r in rows}
+for _c,_n,_p,_cap,_f,_leg in _fs['add']:
+    if _f not in _have: add(_f,'Country people & history',_cap,_n); _have.add(_f); _byfile[_f]=rows[-1]
+    else: _byfile[_f]['subject']=_cap     # one standalone photograph per slot: refresh the caption from the dossier
+    if _leg: _byfile[_f].setdefault('legacyPaths',[]).append(_leg)
+jsL="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);for(const f of ['archives-data.js','archives-expansion.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);console.log(JSON.stringify((c.LLL_ARCHIVES.library||[]).slice(0,16).map(b=>[b[0],b[1]])))"
+for t,a in json.loads(subprocess.check_output(['node','-e',jsL])):
+    add('images/library/%s.jpg'%re.sub(r'^-|-$','',re.sub(r'[^a-z0-9]+','-',t.lower())),'Library covers',t+' by '+a+': cover','Reading Hall')
+js2="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);for(const f of ['musicals-data.js','musicals-more.js','musicals-extra.js']){try{vm.runInContext(fs.readFileSync(f,'utf8'),c)}catch(e){}};console.log(JSON.stringify((c.LLL_MUSICALS||[]).map(m=>[m.id,m.title])))"
+_SC=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs');const c={window:{}};new Function('window',fs.readFileSync('musicals-scenes.js','utf8').replace('window.LLL_MUSICALS||[]','[]'))(c.window);console.log(JSON.stringify(c.window.LLL_MUSICAL_SCENES))"]))
+for mid,title in json.loads(subprocess.check_output(['node','-e',js2])):
+    add('musical-%s-poster.jpg'%mid,'Musical posters',title+': poster','Musicals')
+    for n in (1,2,3): add('musical-%s-scene-%d.jpg'%(mid,n),'Musical posters',title+': Scene %d'%n,'Musicals',(_SC.get(mid) or [None]*3)[n-1])
+# T8cf: every player in all 20 Premier League squads (pl-squads file), not only the starting-XI portraits
+import unicodedata as _ud
+_plsrc=open('pl-squads-2026-11-21.js',encoding='utf8').read()
+_PLD=json.loads(re.search(r'var D=(\{.*?\});\s*\n',_plsrc,re.S).group(1))
+_haveP={r['path'] for r in rows}
+for _cid,_v in _PLD.items():
+    for _no,_pn in _v['squad']:
+        _s=re.sub(r'[^a-z0-9]+','-',re.sub(r'[\u0300-\u036f]','',_ud.normalize('NFD',_pn.lower()))).strip('-')
+        _f='%s-%s.jpg'%(_cid,_s)
+        if _f not in _haveP: add(_f,'Athlete portraits — PL',_pn+' ('+_cid.replace('-',' ').title()+'): head-and-shoulders portrait, plain background if possible; shown uncropped (contain).','Premier League squads'); _haveP.add(_f)
+rows=[r for r in rows if not os.path.basename(r['path']).startswith(('myth-','memorial-'))]
+_jm="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);vm.runInContext(fs.readFileSync('in-memoriam-data.js','utf8'),c);console.log(JSON.stringify(c.LLL_MEMORIAM_2026.map(x=>[x.photo,x.name,x.role])))"
+for _ph,_nm,_ro in json.loads(subprocess.check_output(['node','-e',_jm])):   # In Memoriam: one portrait per person
+    if not _ph: continue   # T8dc: entries without a photo slot are not added to the manifest
+    add(_ph,'In Memoriam','Portrait of '+_nm+' ('+_ro+'): one standalone photograph','In Memoriam')
+    rows[-1]['acceptedPaths'].append(os.path.basename(_ph))
+rows=[r for r in rows if not os.path.basename(r['path']).startswith('myth-')]
+for _w in json.load(open('qa/wonders-data.json',encoding='utf8')):   # T8cn Wonders room: one standalone photograph per wonder
+    add('wonder-'+_w[0]+'.jpg','Wonders',_w[1]+': '+_w[12],'Wonders of the World')
+for _f,_n,_brief,_t in json.load(open('qa/myth-slots.json',encoding='utf8')):   # Mythology archive: one standalone photograph per figure
+    add(_f,'Mythology',_n+': '+_brief,'Mythology & Legends Archive')
+_jt="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);vm.runInContext(fs.readFileSync('tennis-data.js','utf8'),c);console.log(JSON.stringify(c.LLL_TENNIS.players))"
+rows=[r for r in rows if not os.path.basename(r['path']).startswith('tennis-')]
+for _p in json.loads(subprocess.check_output(['node','-e',_jt])):   # Tennis: one portrait per player row (T8ce)
+    _nm,_tour,_cty=_p[0],_p[1],_p[2]; _slug=re.sub(r'^-|-$','',re.sub(r'[^a-z0-9]+','-',__import__('unicodedata').normalize('NFKD',_nm).encode('ascii','ignore').decode().lower()))
+    _gs=sum(x for x in _p[3:7] if isinstance(x,int))
+    add('tennis-%s.jpg'%_slug,'Athlete portraits — Tennis',_nm+' ('+_cty+', '+('ATP' if str(_tour).lower().startswith(('m','a')) else 'WTA')+'): head-and-shoulders portrait, ideally with a transparent or plain background; shown uncropped (contain). %d Grand Slam singles titles on the profile card.'%_gs,'Wing 06 · Tennis athlete profile card')
+for r in rows:   # flatten rows carried over from an older manifest
+    r['path']=flat(r['path']); alt=unprefixed(r['path']); r['acceptedPaths']=[r['path']]+sorted(({flat(q) for q in (r.get('acceptedPaths') or [r['path']])+r.pop('legacyPaths',[])}|({alt} if alt else set()))-{r['path']})
+    r['folder']='(site root)'; r['filename']=r['path']
+def state(r):
+    for p in r['acceptedPaths']:
+        if os.path.isfile(p) and os.path.getsize(p)>2:
+            with open(p,'rb') as f: h=f.read(3)
+            return 'found' if h[:2]==b'\xff\xd8' else 'invalid'
+    return 'missing'
+by=collections.OrderedDict(); cnt=collections.Counter()
+for r in rows:
+    r['status']=state(r); cnt[r['status']]+=1
+    b=by.setdefault(r['section'],{'total':0,'found':0,'missing':0,'invalid':0,'planned':0}); b['total']+=1; b[r['status']]+=1
+m.update({'sourceRelease':'qa/build-photo-manifest.py','generatedAt':datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'),'method':'Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.',
+ 'counts':{'required':len(rows),'found':cnt['found'],'missing':cnt['missing'],'invalid':cnt['invalid'],'planned':0},'bySection':dict(sorted(by.items())),'rows':rows})
+json.dump(m,open('photo-checker-manifest.json','w'),ensure_ascii=False,indent=1)
+# the same manifest as a script, so photo-checker.html also works when double-clicked (file://), where fetch() of a local JSON file is blocked
+open('photo-checker-manifest.js','w',encoding='utf-8').write('/* GENERATED by qa/build-photo-manifest.py: same data as photo-checker-manifest.json, loadable over file:// */\nwindow.LLL_PHOTO_MANIFEST='+json.dumps(m,ensure_ascii=False,separators=(',',':'))+';\n')
+# country slot CSV (every country-<code>-*.jpg or notes-<code>-*.jpg slot in the site root)
+codes=set(); out=[]
+for r in rows:
+    mm=re.match(r'country-([a-z]{2})-(.+)\.jpg$',r['path']) or re.match(r'(?:)notes-([a-z]{2})-(.+)\.jpg$',r['path'])
+    if not mm: continue
+    code=mm.group(1); codes.add(code)
+    if r['status']!='found': out.append((r['path'],mm.group(2).split('-')[0] if r['path'].startswith('country-') else 'portrait (notes-*.jpg)',code,'research-log.html?c='+code))
+w=csv.writer(open('MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv','w',encoding='utf8',newline='')); w.writerow(['slot_path','kind','country_code','seen_on_page']); w.writerows(sorted(out))
+print('rows',len(rows),dict(cnt),'countries with slots',len(codes),'csv rows',len(out))
+# every tracked photo slot path (manifest + accepted alternates): the "Awaiting verified photo" crosshair is shown ONLY for these
+slots=sorted({q for r in rows for q in [r['path']]+list(r.get('acceptedPaths',[]))})
+open('lll-slot-paths.js','w').write('/* GENERATED by qa/build-photo-manifest.py: every .jpg slot tracked in photo-checker-manifest.json. The Awaiting verified photo placeholder is shown only for these paths. */\nwindow.LLL_SLOT_PATHS=new Set('+json.dumps(slots,ensure_ascii=False)+');\n')
+print('slot paths',len(slots))

@@ -1,0 +1,5 @@
+/* Unified championship hall, consistent with the Atrium and institute directory. */
+.champ-feature{max-width:1192px;margin:0 auto 20px;padding:clamp(20px,4vw,36px);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border:1px solid #5c8e99;border-radius:14px;background:linear-gradient(120deg,#173c4c,#10304a 63%,#192c43)}
+.champ-feature>div{flex:1 1 320px}.champ-feature h2{font:500 clamp(1.55rem,3.5vw,2.35rem) Georgia,serif;margin:.2rem 0}.champ-feature p{max-width:65ch;color:#c5dfe7;margin:.5rem 0}.champ-launch{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border:1px solid #95eee0;border-radius:10px;background:#193f4e;color:#fff;font-weight:800;text-decoration:none;min-height:48px}.champ-launch:hover,.champ-launch:focus-visible{background:#2e6671;outline:2px solid #fff2b5;outline-offset:2px}
+body:has(#sports-panel) .site-head{position:relative}body:has(#sports-panel) main{min-width:0}body:has(#sports-panel) .wrap{min-width:0}
+@media(max-width:640px){.champ-feature{margin:0 16px 16px}.champ-launch{width:100%}}

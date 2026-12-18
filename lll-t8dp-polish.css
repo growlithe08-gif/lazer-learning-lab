@@ -1,0 +1,447 @@
+/* T8dp polish layer: quieter chrome, compact floating widgets, one rhythm. Additive; loads last. */
+:root{--lll-gutter:clamp(14px,3vw,32px);--lll-radius:14px;--lll-measure:1120px}
+
+/* 1. Floating widgets: smaller, collapsed to icons so they stop covering page content */
+.lab-assist,.museum-compass{right:clamp(10px,1.6vw,20px)}
+.museum-compass{bottom:calc(clamp(10px,1.6vw,20px) + 52px)}
+.lab-assist{bottom:clamp(10px,1.6vw,20px)}
+.museum-compass .museum-compass-launch{min-height:40px;padding:8px 16px 8px 30px;font-size:.8rem;box-shadow:0 6px 18px #0006;transition:transform .16s var(--ease-out,ease-out),box-shadow .2s}
+.lab-assist-launch,.lab-assist>button{min-height:40px;font-size:.84rem}
+:root .cast-chip{padding:3px!important;gap:0!important;opacity:.92;transition:opacity .2s,transform .16s var(--ease-out,ease-out)}
+:root .cast-chip .cast-chip-t{display:none!important}
+.cast-chip .cast-sprite{height:44px;margin:-8px 0 -2px}
+:root .cast-chip:hover,:root .cast-chip:focus-visible{opacity:1;padding:3px 12px 3px 6px!important;gap:8px!important}
+:root .cast-chip:hover .cast-chip-t,:root .cast-chip:focus-visible .cast-chip-t{display:grid!important}
+.cast-chip-wing{bottom:70px}
+/* leave room so the last card is never trapped under a widget */
+main,.legacy-page-main{padding-bottom:max(96px,env(safe-area-inset-bottom))}
+
+/* 2. Calmer chrome above the page content */
+html.lll-wing-skin main::before{height:7px;margin-bottom:6px;box-shadow:0 3px 6px -3px rgba(0,0,0,.45)}
+html.lll-wing-skin.lll-wing-skin::before,html.lll-imm-on.lll-wing-skin::before{opacity:.28!important;pointer-events:none}
+.lab-wing-trail{margin-bottom:6px}
+.lll-wayrow{gap:8px}
+
+/* 3. One content width and card rhythm on inner pages */
+.az-wrap,.rg-wrap{max-width:var(--lll-measure);padding-inline:var(--lll-gutter)}
+:where(.card,.panel,.entry){border-radius:var(--lll-radius)}
+:where(p,li){text-wrap:pretty}
+:where(h1,h2,h3){text-wrap:balance}
+@media(max-width:640px){.museum-compass .museum-compass-launch{padding:8px 12px 8px 26px;font-size:.76rem}.cast-chip .cast-sprite{height:40px}main,.legacy-page-main{padding-bottom:108px}}
+
+/* one column: breadcrumb, wing/room row and roof line share the content measure */
+.lab-wing-trail,.lll-wayrow,html.lll-wing-skin main::before{max-width:var(--lll-measure)!important;margin-inline:auto!important}
+.lll-wayrow{padding-inline:var(--lll-gutter);box-sizing:border-box}
+@media(max-width:640px){.lab-assist>button,.lab-assist-launch{min-height:36px;font-size:.78rem;padding-inline:12px}.museum-compass{bottom:calc(10px + 46px)}}
+
+/* ===== T8dq: one architectural header strip ===== */
+:root{--lll-edge:min(var(--lll-measure),calc(100% - 2*var(--lll-gutter)))}
+/* quiet the giant wing numeral: small, low, behind everything; gone on phones */
+html[data-lab-wing]::before,body.lll-has-wing-bg::before{top:auto!important;bottom:-1.5vw!important;right:1.5%!important;font-size:clamp(90px,13vw,180px)!important;opacity:.45;z-index:0}
+@media(max-width:640px){html[data-lab-wing]::before,body.lll-has-wing-bg::before{display:none!important}}
+/* the strip */
+html.lll-t8dp-strip .lab-wing-trail{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 10px;width:var(--lll-edge);max-width:none!important;margin:10px auto 8px!important;padding:6px 12px!important;box-sizing:border-box;border-radius:12px;box-shadow:inset 0 -2px 0 var(--wing-color,#7fe0d6),0 6px 18px -10px #000a}
+html.lll-t8dp-strip .lll-wayrow{display:none!important}
+html.lll-t8dp-strip .lll-strip-dupe,html.lll-t8dp-strip .lll-strip-sep{display:none!important}
+html.lll-t8dp-strip.lll-wing-skin main::before{display:none!important}
+html.lll-t8dp-strip .lab-wing-trail .lll-wing-label{margin:0!important;padding:3px 10px 3px 6px!important;min-height:0!important;gap:8px!important;font-size:.72rem!important;border-radius:999px!important;box-shadow:none!important;transform:none!important;position:static!important}
+html.lll-t8dp-strip .lab-wing-trail .lll-wing-label svg{width:30px!important;height:24px!important;flex:none}
+html.lll-t8dp-strip .lab-wing-trail .lab-room-number-badge{margin:0!important;padding:3px 10px!important;min-height:0!important;font-size:.7rem!important;border-radius:999px!important;box-shadow:none!important;transform:none!important;position:static!important}
+html.lll-t8dp-strip .lab-wing-trail .lab-all-rooms{margin-left:auto}
+/* Room Brief: one slim toggle, no gold bars */
+.lll-room-description{width:var(--lll-edge);max-width:none!important;margin:0 auto 10px!important;padding:.3rem .9rem!important;box-sizing:border-box;border-radius:12px!important;box-shadow:none!important}
+.lll-room-description::before,.lll-room-description::after{display:none!important}
+.lll-room-description summary{min-height:36px}
+/* flush-left: page containers share the strip's edge */
+.az-wrap,.rg-wrap{width:var(--lll-edge);max-width:none;margin-inline:auto;padding-inline:0;box-sizing:border-box}
+
+/* ===== T8dq: mobile action dock ===== */
+@media(max-width:640px){
+ html::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(64px + env(safe-area-inset-bottom,0px));background:rgba(8,16,30,.74);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-top:1px solid #ffffff22;z-index:870;pointer-events:none}
+ .museum-compass{left:64px!important;right:auto!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important}
+ .lab-assist{right:10px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important}
+ .cast-chip-room,.cast-chip{left:8px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important}
+ .cast-chip-wing{display:none!important}
+ .lll-top{bottom:calc(76px + env(safe-area-inset-bottom,0px))!important;right:12px!important}
+ main,.legacy-page-main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ .museum-compass .museum-compass-launch,.lab-assist>button,.lab-assist-launch{min-height:42px}
+}
+.lll-room-description details,.lll-room-description summary{border:0!important;box-shadow:none!important;background:none!important;margin:0!important;padding-block:2px!important}
+.lll-room-description{border:1px solid color-mix(in srgb,var(--wing-color,#e8c56a) 40%,transparent)!important}
+@media(max-width:640px){html.lll-t8dp-strip .lab-wing-trail .lll-wing-label{font-size:.66rem!important}}
+
+/* ===== T8dq: motion, tactile press, type fallback ===== */
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Helvetica Neue"),local("Liberation Sans");size-adjust:107.4%;ascent-override:90.2%;descent-override:22.5%;line-gap-override:0%}
+:root{--ease-out:cubic-bezier(.22,1,.36,1);--lll-sans:Inter,"Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;--lll-serif:"Playfair Display",Georgia,"Times New Roman",serif;--lll-mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+@media(prefers-reduced-motion:no-preference){
+ html button:not(:disabled):active,html .btn:active,html [role=button]:active,html [role=tab]:active,html .az-tab:active{transform:scale(.985)}
+ html :where(.card,.panel,.mich-card,.entry,.wing-list a,.portal-attractions a){transition:transform .28s var(--ease-out),box-shadow .28s var(--ease-out),border-color .2s}
+ dialog[open]{animation:lllDlg .22s var(--ease-out)}
+ dialog[open]::backdrop{animation:lllBd .22s ease-out}
+ @keyframes lllDlg{from{opacity:0;transform:translateY(8px) scale(.98)}}
+ @keyframes lllBd{from{opacity:0}}
+ :where(a,button,input,select,summary,[tabindex]):focus-visible{transition:outline-offset .12s var(--ease-out)}
+}
+@media(hover:hover) and (pointer:fine){html :where(.card,.panel,.mich-card,.entry,.wing-list a,.portal-attractions a):hover{transform:translateY(-3px)}}
+:where(a,button,input,select,summary,[tabindex]):focus-visible{outline:2px solid #f4d57e;outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){dialog[open],dialog[open]::backdrop{animation:none}html button:active,html .btn:active{transform:none}}
+@media(max-width:640px){html.lll-t8dp-strip .lab-wing-trail>a[href="index.html"]{order:1}html.lll-t8dp-strip .lab-wing-trail>.lab-all-rooms{order:2;margin-left:auto}html.lll-t8dp-strip .lab-wing-trail>.lll-wing-label{order:3}html.lll-t8dp-strip .lab-wing-trail>.lab-room-number-badge{order:4}}
+
+/* T8dq (mobile): wing label and room badge share one compact second row, so the strip is two short lines. */
+@media(max-width:640px){
+  html.lll-t8dp-strip .lab-wing-trail{row-gap:6px!important;align-items:center!important}
+  html.lll-t8dp-strip .lab-wing-trail .lll-wing-label{flex:1 1 170px!important;min-width:0!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:6px!important;padding:3px 10px!important;line-height:1.2!important}
+  html.lll-t8dp-strip .lab-wing-trail .lll-wing-label svg{display:none!important}
+  html.lll-t8dp-strip .lab-wing-trail .lll-wing-label span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html.lll-t8dp-strip .lab-wing-trail .lab-room-number-badge{flex:none!important;display:inline-flex!important;flex-direction:row!important;align-items:baseline!important;gap:5px!important;padding:3px 10px!important}
+  html.lll-t8dp-strip .lab-wing-trail .lab-room-number-badge span:last-child{display:none!important}
+}
+/* T8dq: the wing number sits on a gold disc, so its text must be dark to read (it was pale on gold). */
+html.lll-t8dp-strip .lab-wing-trail .lll-wing-label b{color:#1b1405!important;font-weight:800;text-shadow:none!important;display:inline-grid;place-items:center;min-width:1.7em;height:1.7em;line-height:1;font-variant-numeric:tabular-nums}
+
+/* ===== T8dr: typography delivery, rhythm and small-text refinements ===================================
+   Before this, no page loaded Inter or JetBrains Mono at all: the CSS named them but nothing delivered them, so
+   visitors saw whatever their system had. Both are now self-hosted (Latin subsets, OFL), with swap and a
+   metric-matched fallback. Correction (T8ds): style.css, lll-theme.css and museum-rebrand-27.css already @import
+   Google Fonts (Inter, JetBrains Mono, Playfair Display), so the real Playfair keeps loading from there. The
+   Georgia alias that briefly shadowed it is removed; "Playfair Fallback" is a separate name used only in
+   --lll-serif. */
+@font-face{font-family:Inter;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/inter-Regular.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/inter-Medium.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/inter-SemiBold.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/inter-Bold.woff) format("woff")}
+@font-face{font-family:"JetBrains Mono";font-weight:400 500;font-style:normal;font-display:swap;src:url(fonts/jbmono-Regular.woff) format("woff")}
+@font-face{font-family:"JetBrains Mono";font-weight:600 800;font-style:normal;font-display:swap;src:url(fonts/jbmono-Bold.woff) format("woff")}
+@font-face{font-family:"JetBrains Fallback";src:local("Courier New"),local("Liberation Mono"),local("Menlo"),local("Consolas");size-adjust:100%;ascent-override:102%;descent-override:30%;line-gap-override:0%}
+@font-face{font-family:"Playfair Fallback";src:local("Georgia"),local("Times New Roman");ascent-override:108.2%;descent-override:25.1%;line-gap-override:0%}
+:root{--lll-serif:"Playfair Display","Playfair Fallback",Georgia,"Times New Roman",serif;--lll-mono:"JetBrains Mono","JetBrains Fallback",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+
+/* Rhythm: zero-specificity defaults, so any page's own rule still wins. */
+:where(main h1,main h2,main h3,main h4){text-wrap:balance}
+:where(main h2,main h3){line-height:1.2}
+:where(main small){line-height:1.4}
+:where(main p,main li){text-wrap:pretty}
+:root :is(.eyebrow,.kicker){font-size:max(12px,.75rem);letter-spacing:.14em}
+:root :is(.num,[data-count],time,.stat strong,td.num){font-variant-numeric:tabular-nums}
+#hall-of-doors .door-plaque span{font-size:.875rem;line-height:1.45;color:#c3d3dd}
+
+/* Floating greetings fade away after a few seconds instead of sitting on top of the content; hover or focus holds them. */
+@keyframes lllFadeAway{to{opacity:0;visibility:hidden;pointer-events:none}}
+.cast-hi,.lab-assist-bubble:not([hidden]){animation:lllFadeAway .4s var(--ease-out) 9s forwards}
+.cast-hi:hover,.cast-hi:focus-within,.lab-assist-bubble:hover{animation-play-state:paused}
+@media(max-width:640px){
+  html.lll-t8dp-strip .lab-wing-trail>:not(a[href="index.html"]):not(.lll-wing-label):not(.lab-room-number-badge):not(.lab-all-rooms):not(.lll-strip-sep):not(.lll-strip-dupe):not(.lll-wayrow){order:1}
+}
+
+/* T8dr: pages with no breadcrumb (such as Countries) keep their own way-row, compacted to the same look. */
+html.lll-t8dr-solo main::before{display:none!important}
+html.lll-t8dr-solo .lll-wayrow{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px 10px;width:var(--lll-edge);margin-inline:auto!important;padding:0!important}
+html.lll-t8dr-solo .lll-wayrow .lll-wing-label{margin:0!important;padding:3px 10px 3px 6px!important;min-height:0!important;font-size:.72rem!important;border-radius:999px!important;box-shadow:none!important}
+html.lll-t8dr-solo .lll-wayrow .lll-wing-label svg{width:30px!important;height:24px!important}
+html.lll-t8dr-solo .lll-wayrow .lab-room-number-badge{margin:0!important;padding:3px 10px!important;min-height:0!important;font-size:.7rem!important;border-radius:999px!important;box-shadow:none!important}
+@media(max-width:640px){
+  html.lll-t8dr-solo .lll-wayrow{flex-wrap:nowrap}
+  html.lll-t8dr-solo .lll-wayrow .lll-wing-label{flex:1 1 0;min-width:0;display:flex!important;align-items:center;gap:6px}
+  html.lll-t8dr-solo .lll-wayrow .lll-wing-label svg{display:none!important}
+  html.lll-t8dr-solo .lll-wayrow .lll-wing-label span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  html.lll-t8dr-solo .lll-wayrow .lab-room-number-badge{flex:none;display:inline-flex!important;flex-direction:row!important;align-items:baseline;gap:5px}
+  html.lll-t8dr-solo .lll-wayrow .lab-room-number-badge span:last-child{display:none!important}
+}
+
+/* ===== T8ds: one radius, hairline and hover hierarchy ===============================================
+   Radii: 14px exhibit and profile cards, 10px nested panels and inputs, 999px pills and badges.
+   The source stylesheets were normalised to that scale; the selectors below catch cards that sat at 12px.
+   Surfaces keep each wing's own colour: only the edge, the top highlight and the hover are unified. */
+:root{--r-card:14px;--r-inner:10px;--r-pill:999px;--hair:rgba(255,255,255,.08);--hair-gold:rgba(224,181,74,.5);--sp-1:8px;--sp-2:12px;--sp-3:16px;--sp-4:24px;--sp-5:32px;--sp-6:48px;--sp-7:64px}
+:root :is(.az-cardlink,.h42-restaurant-card,.memorial-card,.un-mon,.f1-team-tile,.reg-item,.lll-cmp-wrap,.lll-cmp-card,.circuit-card,.archive-card,.va-card,.iw-card,.wd-card,.team-card,.pl-team-card,.verified-card,.lab-card,.lls-card,.scr-card,.bc-card,.syl-card,article.card,article.plaque,article.wing){border-radius:var(--r-card)}
+:root :is(input,select,textarea,.st-chip,.pt-legend-item){border-radius:var(--r-inner)}
+:root :is(.az-cardlink,.h42-restaurant-card,.memorial-card,.un-mon,.f1-team-tile,.circuit-card,.archive-card,.va-card,.iw-card,.wd-card,.team-card,.pl-team-card,.verified-card,.lab-card,.lls-card,.scr-card,.bc-card,.syl-card,article.card,article.plaque,article.wing){
+  border-color:var(--hair);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 28px -16px rgba(0,0,0,.55);
+  transition:transform .22s var(--ease-out),border-color .22s var(--ease-out),box-shadow .22s var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+  :root :is(.az-cardlink,.h42-restaurant-card,.memorial-card,.un-mon,.f1-team-tile,.circuit-card,.archive-card,.va-card,.iw-card,.wd-card,.team-card,.pl-team-card,.verified-card,.lab-card,.lls-card,.scr-card,.bc-card,.syl-card,article.card,article.plaque,article.wing):hover{border-color:var(--hair-gold);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 16px 34px -16px rgba(0,0,0,.65),0 0 0 1px rgba(224,181,74,.12)}
+}
+/* Header-zone rhythm: room brief and wing way-row sit on the same 16px step. */
+html.lll-t8dp-strip .lll-room-description,html.lll-t8dr-solo .lll-room-description{margin-block:var(--sp-3) 0}
+
+/* Grand Atrium: the guide card, the hall of doors, the attractions, the concourse and the wing index shared four
+   different widths (1150, 1250, 1260, 1320). They now share one edge. */
+:root{--lll-atrium-edge:min(1240px,calc(100% - 2*clamp(14px,3vw,32px)))}
+:root main>:is(.atrium-guide,.hall-doors,.portal-attractions,.concourse,.high37-wing-index){width:var(--lll-atrium-edge)!important;max-width:none!important;margin-inline:auto!important;box-sizing:border-box}
+html main>.lll-edge-snap{width:var(--lll-edge)!important;max-width:none!important;margin-inline:auto!important;box-sizing:border-box}
+
+/* T8ds correction: these are panels, not pills (the radius pass first matched them by name). */
+:root :is(.srs-bar,.aws-bar,.efl-bar,.geo34-ledger,.trackside-stage,.trackside-console,.results,.spotlight,.compare-result,.nobel-year-card){border-radius:var(--r-card)}
+
+/* ============ T11 look (10 Dec 2026): one gilded surface system, quieter floating guides, a clear first step ============
+   Research notes: qa/research/T11-research.md. Identity unchanged: obsidian and navy with warm gold. */
+:root{--t11-ease:cubic-bezier(.23,1,.32,1);--t11-gold:#e0b54a;--t11-gold-ink:#1a1405;--t11-ring:#ffd98a}
+
+/* 1. Focus you can always see: a gold ring with a dark halo passes 3:1 on navy and on gold (WCAG 2.2 focus appearance). */
+:root :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--t11-ring)!important;outline-offset:3px!important;box-shadow:0 0 0 5px rgba(6,10,22,.85)!important;border-radius:inherit}
+::selection{background:rgba(224,181,74,.38);color:#fff}
+html{scrollbar-color:#3a4670 #0a0f1e}
+
+/* 2. Links read as links: steady underline, lifted off the descenders. */
+:root main p a:not([class]),:root main li a:not([class]){text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);transition:text-decoration-color .18s var(--t11-ease)}
+@media (hover:hover) and (pointer:fine){:root main p a:not([class]):hover,:root main li a:not([class]):hover{text-decoration-color:currentColor}}
+
+/* 3. Every pressable thing answers the finger: a small press, never a bounce. */
+:root :is(button,.welcome-actions a,.cast-tile,.door,.lll3d-toggle,.museum-compass-launch,.lab-assist-launch,.lab-assist>button,.cast-hi-a button){transition:transform .16s var(--t11-ease),background-color .18s var(--t11-ease),border-color .18s var(--t11-ease),box-shadow .18s var(--t11-ease)}
+:root :is(button,.welcome-actions a,.cast-tile,.museum-compass-launch,.lab-assist-launch,.lab-assist>button,.cast-hi-a button):active{transform:scale(.97)}
+
+/* 4. The Atrium's first step: one gold door in, the rest as quieter routes. */
+html body .intro .welcome-actions a:first-child{background:linear-gradient(180deg,#f0cb6a,var(--t11-gold));color:var(--t11-gold-ink);border-color:#f6dc92;box-shadow:0 10px 26px -10px rgba(224,181,74,.55),inset 0 1px 0 rgba(255,255,255,.45)}
+@media (hover:hover) and (pointer:fine){html body .intro .welcome-actions a:first-child:hover{background:linear-gradient(180deg,#f6d77e,#e8be55);border-color:#fae3a3}}
+html body .intro .welcome-actions a:not(:first-child){background:rgba(12,18,36,.55);border-color:rgba(224,181,74,.38)}
+
+/* 5. Panels share one gilded surface: a hairline of gold light along the top edge, a soft plinth shadow below. */
+:root :is(.pp-hero,.lll3d-on,.hall-doors,.portal-attractions,.atrium-guide,.cast-show .cast-wrap){position:relative}
+:root :is(.pp-hero,.hall-doors,.portal-attractions,.atrium-guide)::after{content:"";position:absolute;left:24px;right:24px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(240,203,106,.65),transparent);pointer-events:none}
+.lll3d-on{box-shadow:0 0 0 1px rgba(224,181,74,.35),0 28px 60px -28px rgba(0,0,0,.8),0 2px 0 rgba(240,203,106,.25) inset}
+
+/* 6. People Registry: the header panel lines up with the registry below it instead of running wider. */
+.pp-hero{max-width:1200px;margin:0 auto 1rem!important;box-sizing:border-box;width:calc(100% - 32px)}
+
+/* 7. Floating guides stay out of the reading column. */
+/* Beam's speech bubble opens to the left of Beam, so it never lands on the Explore button above. */
+@media (min-width:600px){.lab-assist .lab-assist-bubble{bottom:4px!important;right:calc(100% + 12px)!important;width:240px;max-width:240px}}
+/* The Room Master's greeting: a short hello by the guide's portrait, not a paragraph over the page. */
+.cast-hi{max-width:min(300px,calc(100vw - 96px))!important;font-size:.84rem!important;padding:10px 12px 9px!important;bottom:76px!important;border-color:rgba(224,181,74,.75)!important}
+.cast-hi p{margin:0 18px 8px 0!important}
+.cast-hi .cast-hi-a{display:flex;flex-wrap:wrap;gap:6px}
+.cast-hi-a button{min-height:32px;padding:4px 12px;border-radius:999px;font-size:.8rem}
+@media (max-width:600px){.cast-hi{left:10px!important;bottom:72px!important;max-width:min(250px,calc(100vw - 20px))!important;padding:8px 10px!important;font-size:.78rem!important}.cast-hi p{margin:0 16px 0 0!important}.cast-hi .cast-hi-a{display:none!important}.cast-hi:after{display:none!important}}
+/* Entrances: fade and lift a little, never from nothing. Exits are faster than entrances. */
+.cast-hi{animation:t11In .26s var(--t11-ease) both,lllFadeAway .2s var(--t11-ease) 8s forwards!important}
+@keyframes t11In{from{opacity:0;transform:translateY(6px) scale(.98)}}
+@media (prefers-reduced-motion:reduce){.cast-hi{animation:none!important}:root :is(button,.welcome-actions a,.cast-tile,.museum-compass-launch):active{transform:none}}
+
+/* 8. Hall of doors: each door carries its wing's colour in the wood and in the light spilling under it. */
+html #hall-of-doors .door-leaf{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,var(--leaf-hi,#1d2a4d)),color-mix(in srgb,var(--c) 9%,var(--leaf,#141d38)) 46%,var(--leaf-lo,#0a1022))}
+html #hall-of-doors .door-frame::after{content:"";position:absolute;left:12%;right:12%;bottom:-10px;height:18px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--c) 55%,transparent),transparent);filter:blur(4px);opacity:.55;pointer-events:none;transition:opacity .2s var(--t11-ease)}
+@media (hover:hover) and (pointer:fine){html #hall-of-doors .door:hover .door-frame::after{opacity:.95}}
+html #hall-of-doors .door-plaque small{box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 45%,transparent)}
+
+/* ============ T12 effects ============ */
+/* Atrium depth: the orb and the stars drift with the pointer (set by atrium-doors.js). `translate` stacks with the orb's float. */
+main>.intro .atrium-orb{translate:calc(var(--px,0) * -22px) calc(var(--py,0) * -14px)}
+main>.intro .starfield{translate:calc(var(--px,0) * 10px) calc(var(--py,0) * 6px)}
+/* the Cosmos tunnel canvas */
+.portal-tunnel{position:fixed;inset:0;width:100vw;height:100vh;z-index:99999;background:#04070f;pointer-events:all}
+/* T12: sections no longer fade up as you scroll (every section moving at once was noise, and it hid content from
+   anyone who jumped to an anchor). Only pictures unveil, once, through the clip-path reveal in lll-universal.js. */
+html.lll-imm-on .lll-reveal{opacity:1!important;transform:none!important;transition:none!important}
+
+/* ===== T12 redesign layer: calmer frame, one grid, one dock (Emil + Impeccable + Taste) ===== */
+:root{--t12-ease:cubic-bezier(.22,1,.36,1);--t12-hair:rgba(255,255,255,.085);--t12-gold:#e0b54a}
+/* Taste: no oversized background numerals */
+html[data-lab-wing]::before,body.lll-has-wing-bg::before{display:none!important}
+/* Header: plain two-line links with a drawn underline instead of six bordered pills */
+.museum27-topbar .museum27-nav2{border:0!important;background:none!important;box-shadow:none!important;border-radius:6px!important;position:relative;padding:6px 10px!important}
+.museum27-topbar .museum27-nav2::after{content:"";position:absolute;left:10px;right:10px;bottom:1px;height:1.5px;border-radius:2px;background:var(--t12-gold);transform:scaleX(0);transform-origin:left;transition:transform .32s var(--t12-ease)}
+.museum27-topbar .museum27-nav2[aria-current="page"]::after{transform:scaleX(1)}
+@media (hover:hover) and (pointer:fine){.museum27-topbar .museum27-nav2:hover::after{transform:scaleX(1)}}
+.museum27-topbar .museum27-nav2:active{transform:scale(.985)}
+.museum27-topbar{box-shadow:none!important;border-bottom:1px solid var(--t12-hair)!important}
+/* Impeccable: the wayfinding trail is a quiet line on the content edge, not a second header box */
+html.lll-t8dp-strip .lab-wing-trail{background:none!important;border:0!important;box-shadow:none!important;padding:4px 0!important;border-radius:0!important}
+/* Section headings: a short wing-coloured bar above, no full-width rule or skewed square */
+html.lll-wing-skin main h2{border-bottom:0!important;padding-bottom:0!important}
+html.lll-wing-skin main h2::before{display:block!important;width:32px!important;height:3px!important;margin:0 0 .55em!important;transform:none!important;border-radius:2px!important;background:linear-gradient(90deg,var(--wing-color,#e0b54a),color-mix(in srgb,var(--wing-color,#e0b54a) 30%,transparent))!important;vertical-align:initial!important}
+main h1,main h2,main h3{text-wrap:balance;letter-spacing:-.005em}
+main p,main li{text-wrap:pretty}
+/* Cards: hairline edges, no heavy drop shadows */
+main :is(.card,[class*="-card"]:not([class*="dict-card"]),article,.panel):not(.lll-lift:hover){box-shadow:none}
+/* Emil: one press response for every pressable thing */
+main :is(button,.btn,[role="tab"],a[class*="btn"],a[class*="button"]){transition:transform .16s var(--t12-ease),background-color .2s ease,border-color .2s ease,color .2s ease}
+main :is(button,.btn,[role="tab"],a[class*="btn"],a[class*="button"]):active{transform:scale(.985)}
+/* One dock on the right: Ask Beam at the corner, Explore above it, back-to-top beside it */
+@media (min-width:641px){
+ .lab-assist{right:20px!important;bottom:20px!important}
+ .museum-compass{right:20px!important;bottom:88px!important}
+ .lll-top{right:24px!important;bottom:148px!important}
+ .lll-top:hover{transform:none}
+}
+@media (prefers-reduced-motion:reduce){.museum27-topbar .museum27-nav2::after{transition:none}}
+/* T12 type: Instrument Sans (SIL OFL, fonts/InstrumentSans-OFL.txt) replaces Inter for running text; Playfair stays for display */
+@font-face{font-family:"Instrument Sans";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/instrument-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-style:normal;font-display:swap;src:url(fonts/instrument-sans-500.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/instrument-sans-600.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/instrument-sans-700.woff2) format("woff2")}
+:root{--lll-sans:"Instrument Sans",Inter,"Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif!important}
+html body :is(main,header,footer,nav,aside,dialog) :is(p,li,td,th,label,summary,figcaption,button,input,select,textarea):not([class*="mono"]):not([class*="eyebrow"]):not([class*="kicker"]){font-family:var(--lll-sans)}
+/* Eyebrow then heading: the eyebrow already leads, so the bar steps aside */
+html.lll-wing-skin main :is(.eyebrow,.lab-kicker,[class*="kicker"],[class*="eyebrow"])+h2::before{display:none!important}
+
+/* T12 legal pages and footer links */
+.lll-legal-foot{display:block;max-width:1180px;margin:28px auto 22px;padding:14px 20px 0;border-top:1px solid var(--t12-hair,rgba(255,255,255,.085));font-size:.84rem;color:#a9b3c7;text-align:center}
+.lll-legal-foot a{color:#d9cfb6;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(224,181,74,.45)}
+.legal-nav{margin:0 0 28px;font-size:.92rem;color:#a9b3c7}
+.legal-nav a{color:var(--t12-gold,#e0b54a)}
+.policy-table{width:100%;border-collapse:collapse;font-size:.94rem;margin:12px 0 16px}
+.policy-table th,.policy-table td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--t12-hair,rgba(255,255,255,.085))}
+.policy-table th{color:#d9cfb6;font-weight:600}
+.table-scroll{overflow-x:auto}
+
+/* ===== T13 professional layer (impeccable craft floor + taste) ===== */
+/* 1. T24: section eyebrows are back. The small label above a heading names the wing or collection; the heading's
+   own bar steps aside so the two never stack. */
+html body main :is(.eyebrow,.kicker,.lab-kicker,.ledger-eyebrow,[class*="-eyebrow"],[class*="-kicker"]):has(+ :is(h1,h2)){display:block;margin:0 0 .45em;font:600 .74rem/1.3 var(--lll-sans);letter-spacing:.14em;text-transform:uppercase;color:#d8b46a}
+/* 2. Decorative noise off: hazard stripes, scanlines, hero canvases' line art stays subtle. */
+.hazard,.scanline{display:none!important}
+/* 3. No bar down one side of a box: callouts get a full hairline border and a faint tint instead. */
+html body .lll-disc,html body aside.lll-disc{border:1px solid rgba(224,181,74,.22)!important;border-left-width:1px!important;background:rgba(224,181,74,.045)!important;box-shadow:none!important;border-radius:12px!important}
+html body .lll-disc::before{display:none!important}
+html body main :is(.notice,.note,.callout,[class*="-note"]):not(p):not(small){border-left-width:1px!important}
+/* 4. Editorial tables: left-aligned, hairline rules, aligned figures, quiet group rows. */
+html body main table{font-variant-numeric:tabular-nums lining-nums;border-collapse:collapse}
+html body main :is(td,th){text-align:left}
+html body main thead th{font-weight:600;color:#d9cfb6;border-bottom:1px solid rgba(224,181,74,.35)!important;background:transparent!important}
+html body main tbody tr:not(:last-child) :is(td,th){border-bottom:1px solid var(--t12-hair,rgba(255,255,255,.085))}
+html body main tr.grp :is(th,td),html body main .lll-cmp-table tr.grp :is(th,td){background:transparent!important;color:#e0b54a!important;letter-spacing:.06em;border-bottom:1px solid rgba(224,181,74,.25)!important;padding-top:18px}
+html body main .lll-cmp-table td:nth-child(1){text-align:right}
+html body main .lll-cmp-table td:nth-child(2){text-align:center;color:#a9b3c7}
+html body main .lll-cmp-table :is(td,th)[colspan]{text-align:left}
+/* 5. Browser surfaces carry the design: selection, caret, scrollbars, underline offset. */
+::selection{background:rgba(224,181,74,.32);color:#fffaf0}
+html{scrollbar-color:rgba(224,181,74,.35) #070b16}
+input,textarea{caret-color:#e0b54a}
+html body main a{text-underline-offset:.18em;text-decoration-thickness:from-font}
+/* 6. One accent family: pink/magenta highlights inside rooms fold into the gold. */
+html body main :is(.lll-cmp-vs,.vs,[class$="-vs"]){color:#e0b54a!important;background:none!important}
+/* 8. Atrium: no monospace coordinate caption under the orb (costume mono, reads as a label above the heading). */
+html body .atrium-orb::after{content:none!important;display:none!important}
+/* 9. One box style for the utility strip under a room's title: search, disclaimer and brief share a hairline frame. */
+html body main :is(.srs-bar,.aws-bar,#lll-room-description > details,.lll-room-description details){border:1px solid var(--t12-hair,rgba(255,255,255,.085))!important;box-shadow:none!important;background:rgba(255,255,255,.022)!important;border-radius:12px!important}
+html body main :is(.srs-bar,.aws-bar){padding:16px 18px!important}
+html body main :is(.srs-bar,.aws-bar) input{border:1px solid rgba(255,255,255,.12)!important;background:rgba(5,8,18,.55)!important;border-radius:10px!important}
+html body main :is(.srs-bar,.aws-bar) input:focus{border-color:rgba(224,181,74,.6)!important;outline:none}
+/* 10. Hero line-art canvases stay in the background: quieter, so the title leads. */
+html body main .hero .hero-canvas{opacity:.42}
+html body main .hero{border-top:0!important;box-shadow:none!important}
+/* 11. No gradient text: emphasis in headings comes from colour and the italic serif, not a rainbow fill. */
+html body :is(h1,h2,h3) .scan,html body .passport-celebration h3{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--t12-gold,#e0b54a)!important;font-style:italic}
+/* 12. The first hero no longer carries a thick wing-colour bar and inner glow; wing colour lives in the section-heading bars and the trail. */
+html.lll-wing-skin main :is(header:first-of-type,.hero:first-of-type,.lll-imm-hero:first-of-type),html.lll-wing-skin main .lll-imm-hero{border-top:0!important;box-shadow:none!important}
+html body main :is([class*="-kick"]):has(+ :is(h1,h2)){display:none!important}
+/* 13. What's New: dates set in the serif, gold markers, the archive note framed all round. */
+html body .patch-week{font-family:"Playfair Display",Georgia,serif!important;font-weight:600;letter-spacing:0!important;text-transform:none!important;font-size:1.2rem!important}
+html body .patch-latest{background:rgba(224,181,74,.16)!important;color:#f3d58a!important;border:1px solid rgba(224,181,74,.4);font-family:var(--lll-sans)!important;letter-spacing:.06em}
+html body .patch-entry::before{border-color:#e0b54a!important;background:#0b1020!important;box-shadow:none!important}
+html body .lll-archive-note{border:1px solid rgba(224,181,74,.24)!important;border-left-width:1px!important;box-shadow:none!important;background:rgba(224,181,74,.04)!important}
+html body .lll-archive-note::before{display:none!important}
+/* 14. Isometric emoji podiums in room heroes retired (emoji as icons, pastel plinths); the wing building drawings stay. */
+html body .lll-iso-stage-wrap{display:none!important}
+
+/* T13 15. Floating dock in the house palette: obsidian fill, gold hairline, one quiet size */
+.museum-compass .museum-compass-launch,.lab-assist-launch,.lab-assist>button{background:#0b1220f2!important;border:1px solid #d8b46a66!important;color:#f3ead7!important;box-shadow:0 8px 24px #0008!important;backdrop-filter:blur(8px)}
+.museum-compass .museum-compass-launch{background:radial-gradient(circle at 17px 50%,#d8b46a 0 3px,transparent 4px),#0b1220f2!important}
+@media (hover:hover) and (pointer:fine){.museum-compass .museum-compass-launch:hover,.lab-assist-launch:hover,.lab-assist>button:hover{border-color:#d8b46a!important}}
+/* 16. Wing portal header: one quiet strip under the exit bar, links in gold */
+.wing-head{background:transparent!important;border-bottom:1px solid #d8b46a26!important;padding-block:10px!important}
+.wing-head a,.wing-head .back{color:#d8b46a!important;letter-spacing:.06em}
+.wing-head button{background:transparent!important;border:1px solid #d8b46a40!important;color:#f3ead7!important}
+.wing-exit .we-walk{color:#d8b46a!important}
+a[href="immersive-questboard.html"][style*="7debdc"]{color:#d8b46a!important}
+/* 17. Room brief: one frame, not a box in a box */
+html body main .lll-room-description,html body #lll-room-description{border:0!important;background:none!important;box-shadow:none!important;padding:0!important}
+/* 18. One link look in running text: warm cream with a gold underline */
+html body main :is(p,li,dd,td,.lll-disc,.notice) a:not([class*="btn"]):not([role]){color:#f0dcae;text-decoration-color:#d8b46a99;text-decoration-thickness:1px;text-underline-offset:.22em}
+@media (hover:hover) and (pointer:fine){html body main :is(p,li,dd,td,.lll-disc,.notice) a:not([class*="btn"]):not([role]):hover{color:#ffe7b0;text-decoration-color:#d8b46a}}
+html body main .lll-room-description > details{padding:10px 18px!important}
+nav.tabs > a[href="index.html"]{color:#d8b46a!important}
+@media (max-width:640px){.wing-head{display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:space-between;gap:8px}.wing-head nav{display:flex;gap:6px}.wing-head nav a[href="wings.html"]{display:none}.wing-head button{padding:6px 10px!important;min-height:44px}.wing-head .back{font-size:.82rem}}
+/* 19. Dock on one row at the bottom right, so it covers one line of text instead of two */
+@media (min-width:621px){html body .museum-compass{bottom:clamp(10px,2.5vw,26px)!important;right:calc(clamp(10px,2.5vw,28px) + 150px)!important}
+html body .museum-compass .museum-compass-launch{min-height:48px}
+main,.legacy-page-main{padding-bottom:max(var(--lll-main-pb,0px),84px)}}
+/* 20. Wing washes kept out of violet: theatre rose for Arts, stadium navy for Sports, kitchen amber for Food */
+html[data-lab-wing="03"]{--imm-h:350}html[data-lab-wing="06"]{--imm-h:215}html[data-lab-wing="09"]{--imm-h:28}
+/* 21. Calmer ambient glow: a hint of the wing hue over navy, not a colour wash */
+html body .lll-imm-glow{background:radial-gradient(60vw 45vh at var(--imm-x,30%) var(--imm-y,12%),hsl(var(--imm-h) 45% 50% / .08),transparent 70%),radial-gradient(50vw 40vh at 85% 95%,hsl(38 60% 55% / .05),transparent 70%)!important}
+html body[data-mega-wing]{background-image:radial-gradient(ellipse 70vw 55vw at 100% -20%,color-mix(in srgb,var(--mega-accent) 5%,transparent),transparent 72%),radial-gradient(ellipse 70vw 45vw at -20% 60%,#28416d50,transparent 72%),linear-gradient(160deg,#07111e,#0a182a 50%,#0a1320)!important}
+html body main .lll-imm-hero{background-image:radial-gradient(600px 300px at 15% -10%,rgba(216,180,106,.07),transparent)!important}
+/* 22. Conservation-status pills: outlined, IUCN colour kept as the edge and text, not a solid block */
+html body :is(.az-CR,.z5-CR){--st:#ff7a6e}html body :is(.az-EN,.z5-EN){--st:#ffa760}html body :is(.az-VU,.z5-VU){--st:#f2cf5b}html body :is(.az-NT,.z5-NT){--st:#c9d97a}html body :is(.az-LC,.z5-LC){--st:#7fcf98}html body :is(.az-DD,.az-EW,.az-EX,.z5-DD,.z5-NE){--st:#a9b2c3}
+html body :is(.az-CR,.az-EN,.az-VU,.az-NT,.az-LC,.az-DD,.az-EW,.az-EX,.z5-CR,.z5-EN,.z5-VU,.z5-NT,.z5-LC,.z5-NE,.z5-DD){background:color-mix(in srgb,var(--st) 10%,#0b1220)!important;color:var(--st)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--st) 55%,transparent)!important}
+
+
+/* T13 photo fit: the same rules as style.css (T8dg), here too because many rooms do not load style.css */
+/* T8dg flush border-fit for every curator .jpg slot: edge to edge, no placeholder tint, padding or camera/glyph showing */
+html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded{width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:cover!important;object-position:center center!important;display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit;box-sizing:border-box}
+html img.is-loaded.is-loaded.is-loaded.is-loaded.lll-ph-person{object-position:center 20%!important}
+html .lll-photo-frame.lll-photo-frame.lll-photo-frame{padding:0!important;background:none!important;background-color:transparent!important;background-image:none!important;--m35-photo-surface:none}
+html img.is-loaded.is-loaded.is-loaded.lll-fill-abs{position:absolute!important;inset:0!important}
+.lll-photo-frame::before,.lll-photo-frame::after{content:none!important;display:none!important}
+.lll-ph-gone,.lll-photo-frame > .museum29-natural-blank{display:none!important}
+:is(figure,div,span,a,picture):has(> img.is-loaded:not([hidden])) > :is(.museum29-natural-blank,[class*="placeholder"],[class*="awaiting"]){display:none!important}
+/* T13: marks and logos (airline tail fins, crests, emblems, flags, badges) are never cropped: they sit whole in the frame */
+html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded:is([src*="airline-tail-"],[src*="logo"],[src*="emblem"],[src*="crest"],[src*="flag"],[src*="badge"],[src*="livery"],.brand-logo img,.brand-logo){object-fit:contain!important;object-position:center!important}
+/* T13: a photo that has just arrived settles in (opacity only, so nothing shifts) */
+@media (prefers-reduced-motion:no-preference){html img.is-loaded{animation:lll-photo-in .32s cubic-bezier(.22,1,.36,1) both}}
+@keyframes lll-photo-in{from{opacity:0}to{opacity:1}}
+
+/* T13: no faded hero watermarks. The legacy hero printed its wing number (or "0L" when the page had none) at 300px behind the title. */
+html body:has(.legacy-page-main) .hero::after{content:none!important;display:none!important}
+
+/* ===== T13: one docked rail at every width =====
+   The Room/Wing Master chips (left) and Explore the Lab + Ask Beam (right) sit inside a solid bar at the bottom,
+   so they never float over cards. Pages reserve the bar's height at their end. */
+:root{--lll-rail:64px}
+html::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(var(--lll-rail) + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,rgba(13,20,36,.96),rgba(8,13,24,.98));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid rgba(216,180,106,.34);box-shadow:0 -10px 30px rgba(0,0,0,.35);z-index:870;pointer-events:none}
+html body{padding-bottom:calc(var(--lll-rail) + env(safe-area-inset-bottom,0px))}
+html body .cast-chip-room{left:12px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;top:auto!important}
+html body .cast-chip-wing{display:flex!important;left:62px!important;bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;top:auto!important}
+html body .lab-assist{right:14px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;top:auto!important}
+html body .museum-compass{right:170px!important;left:auto!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;top:auto!important}
+html body .museum-compass .museum-compass-launch,html body .lab-assist>button,html body .lab-assist-launch{min-height:46px!important;box-shadow:none!important}
+html body .lll-top{bottom:calc(var(--lll-rail) + 14px + env(safe-area-inset-bottom,0px))!important}
+/* the greeting sits just above the rail, attached to the chip that spoke */
+html body .cast-hi{bottom:calc(var(--lll-rail) + 10px + env(safe-area-inset-bottom,0px))!important}
+@media (max-width:640px){
+ :root{--lll-rail:62px}
+ html body .cast-chip-wing{display:none!important}
+ html body .cast-chip-room{left:8px!important}
+ html body .museum-compass{left:62px!important;right:auto!important}
+ html body .lab-assist{right:8px!important}
+ /* mobile: the greeting docks as a full-width card resting on the rail, no tail, no overlap with the controls */
+ html body .cast-hi{left:0!important;right:0!important;max-width:none!important;width:auto!important;bottom:calc(var(--lll-rail) + env(safe-area-inset-bottom,0px))!important;border-radius:14px 14px 0 0!important;border-width:1px 0 0!important;padding:10px 14px 12px!important;box-shadow:0 -8px 24px rgba(0,0,0,.45)!important}
+ html body .cast-hi::after{display:none!important}
+ html body .lab-assist .lab-assist-bubble{left:8px!important;right:8px!important;width:auto!important;max-width:none!important;bottom:calc(100% + 8px)!important}
+}
+@media (prefers-reduced-motion:no-preference){html body .cast-hi{animation:lll-dock-in .28s cubic-bezier(.22,1,.36,1) both,lllFadeAway .2s ease 8s forwards!important}}
+@keyframes lll-dock-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* T13: person names that open a profile read as names, not grey browser buttons */
+html body button.fig-name-link{-webkit-appearance:none;appearance:none;background:none!important;border:0;border-bottom:1px solid rgba(216,180,106,.45);border-radius:0;padding:0 0 1px;margin:0;color:#f1e2bf;font:inherit;font-weight:600;letter-spacing:inherit;cursor:pointer;transition:border-color .18s ease,color .18s ease}
+@media (hover:hover) and (pointer:fine){html body button.fig-name-link:hover{color:#fff4da;border-bottom-color:#d8b46a}}
+html body button.fig-name-link:focus-visible{outline:2px solid #d8b46a;outline-offset:3px;border-radius:2px}
+
+/* ===== T13 motion: one spring curve, transform/opacity only ===== */
+:root{--ease-out:cubic-bezier(.22,1,.36,1);--t11-ease:cubic-bezier(.22,1,.36,1);--lll-spring:cubic-bezier(.22,1,.36,1)}
+:root :is(button,.welcome-actions a,.cast-tile,.museum-compass-launch,.lab-assist-launch,.lab-assist>button,.cast-hi-a button,a.btn,.btn):active{transform:scale(.985)}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html body a:is([class*="card"],[class*="tile"],.door):not(.door-3d){transition:transform .22s var(--lll-spring),box-shadow .22s var(--lll-spring),border-color .18s ease}
+ html body a:is([class*="card"],[class*="tile"],.door):not(.door-3d):hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.35),0 0 0 1px rgba(216,180,106,.32)}
+}
+@media (prefers-reduced-motion:reduce){:root :is(button,.btn,a.btn,.cast-tile,.museum-compass-launch,.lab-assist-launch,.lab-assist>button):active{transform:none}}
+
+/* T13: once a photo has loaded and fills its frame, the frame's placeholder tint is no longer needed */
+html body .mu-poster:has(> img.is-loaded),html body .hg-plate:has(> img.is-loaded),html body .lll-photo-frame.lll-ph-person:has(> img.is-loaded){background-image:none!important}
+
+/* ===== T14 motion: spring entrances for panels, overlays and drawers (transform/opacity only, via the individual translate/scale
+   properties so each element's own transform is kept). Exits stay instant. Nothing moves under prefers-reduced-motion. ===== */
+@media (prefers-reduced-motion:no-preference){
+ html body :is(.wd-m,.nh-m,.iw-m,.hg-m,.ag-m,.az-modal>*,.zoo-modal>*,.z5-modal>*,.vp-modal>*,.ss-modal>*,.mw-modal>*,.mh-modal>*,.fd-modal>*,.cat-card,.lll-cat-card){transition:opacity .32s var(--lll-spring),translate .32s var(--lll-spring),scale .32s var(--lll-spring)}
+ @starting-style{html body :is(.wd-m,.nh-m,.iw-m,.hg-m,.ag-m,.az-modal>*,.zoo-modal>*,.z5-modal>*,.vp-modal>*,.ss-modal>*,.mw-modal>*,.mh-modal>*,.fd-modal>*,.cat-card,.lll-cat-card){opacity:0;translate:0 12px;scale:.97}}
+ html body :is(.az-modal,.zoo-modal,.z5-modal,.vp-modal,.ss-modal,.mw-modal,.mh-modal,.fd-modal,.drive-overlay,.trackside-overlay,.geo33-overlay,.abbey-door-overlay){transition:opacity .24s ease-out}
+ @starting-style{html body :is(.az-modal,.zoo-modal,.z5-modal,.vp-modal,.ss-modal,.mw-modal,.mh-modal,.fd-modal,.drive-overlay,.trackside-overlay,.geo33-overlay,.abbey-door-overlay){opacity:0}}
+ html body :is(.source-drawer,.pd-drawer,.museum28-chapter-drawer){transition:opacity .36s var(--lll-spring),translate .36s var(--lll-spring)}
+ @starting-style{html body :is(.source-drawer,.pd-drawer,.museum28-chapter-drawer){opacity:0;translate:0 24px}}
+ html body :is(details)>:not(summary){animation:lll-t14-open .28s var(--lll-spring) both}
+ @keyframes lll-t14-open{from{opacity:0;translate:0 -4px}}
+}
+/* crisp press on canvas controls and chips that had none */
+@media (prefers-reduced-motion:no-preference){html body :is(:is(button,a):is(.chip,[class*="-chip"],.lllx-chip,.lllx-sw),[class*="zoom"]>button){transition:scale .14s var(--lll-spring)}html body :is(:is(button,a):is(.chip,[class*="-chip"],.lllx-chip,.lllx-sw),[class*="zoom"]>button):active{scale:.96}}

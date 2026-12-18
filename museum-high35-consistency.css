@@ -1,0 +1,114 @@
+/* LAZER LEARNING LAB / HIGH 35 — Museum-wide polish + curated image frames.
+   Presentation only. No image URL rewrites, no data replacement, no visitor uploads.
+   Applied last so previously independent Master styles share the Atlas palette. */
+:root{
+  --m35-ink:#f3f1e8;
+  --m35-muted:#c3d3d5;
+  --m35-panel:#142b39;
+  --m35-deep:#0c2130;
+  --m35-border:rgba(179,213,216,.39);
+  --m35-accent:var(--museum28-accent,#e6c497);
+  --m35-outline:#ffe2aa;
+}
+/* Global surface and focus consistency: preserve specialised driving and scene controls. */
+:where(body[data-museum-style="master-reimagined"],body[data-museum-style="institute"])
+  :where(main,.legacy-page-main) :where(a,button,select,input,textarea,[role="button"]){
+  -webkit-tap-highlight-color:transparent;
+}
+:where(body[data-museum-style="master-reimagined"],body[data-museum-style="institute"])
+  :where(main,.legacy-page-main) :where(button:not(.touch-control):not(.wheel),a.btn,a.button,.cta-link){
+  transition:background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease;
+}
+:where(main,.legacy-page-main) :where(button, a.btn,a.button,[role="button"]):focus-visible,
+:where(main,.legacy-page-main) :where(input,select,textarea):focus-visible,
+.museum27-topbar :where(a,summary,input):focus-visible{
+  outline:3px solid var(--m35-outline)!important;outline-offset:3px!important;
+}
+:where(body[data-museum-style="master-reimagined"],body[data-museum-style="institute"])
+ :where(main,.legacy-page-main) :where(button:not([class]),button.outline,button.secondary,button.subtle,a.btn,a.button){
+  border-radius:10px;
+}
+/* Common editorial buttons on the old Master-derived pages: one palette, retained actions. */
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(button:not([class]):not([aria-pressed="true"]):not([aria-selected="true"]),button.outline,button.secondary){
+  background:#1b3846!important;border:1px solid #aac9c380!important;color:#f2f2e9!important;
+  font-family:'Manrope',system-ui,sans-serif;font-weight:700;min-height:42px;
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(button:not([class]),button.outline,button.secondary):hover:not(:disabled){
+  background:#315361!important;border-color:var(--m35-accent)!important;color:#fff8e8!important;
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(.btn,.museum29-primary){
+  box-shadow:0 4px 16px rgba(0,0,0,.18);
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(input[type="search"],input[type="text"],select,textarea){
+  accent-color:#e6c497;max-width:100%;border-radius:10px;
+}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(input[type="search"],input[type="text"],select,textarea)::placeholder{color:#b8cad0;opacity:1}
+/* Cards and interactive destinations feel like one collection but retain click handlers. */
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(a.btn,a.quick-card,.card a,.museum27-about-gallery a){text-underline-offset:4px}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(.card,.quick-card,.faq-item){border-color:var(--m35-border)!important}
+body[data-museum-style="master-reimagined"] .legacy-page-main :where(.card,.quick-card,.faq-item):focus-within{border-color:var(--m35-accent)!important}
+:where(body[data-museum-style="institute"] main) :where(input[type="search"],select,textarea){accent-color:#e6c497;max-width:100%}
+:where(body[data-museum-style="institute"] main) :where(.panel,.filter-panel,.workspace,.explore){border-radius:clamp(12px,1.8vw,22px)}
+/* Shared museum photography system. Same exact filename always loads; the frame only styles failures. */
+:where(.archive-person-photo,.mich-world-image,.mich-portrait,.animal-fig,.fn-fig,
+ .fossil-photo-wrap,.museum29-country-photo,.fn-curator-image,.museum29-natural-art,
+ .tribute-photo-wrap,.sports30-picture){
+  --m35-photo-surface:radial-gradient(ellipse at 25% 19%,rgba(120,168,157,.27),transparent 50%),
+    linear-gradient(142deg,#233d49 0%,#152c3b 49%,#10202e 100%);
+  background:var(--m35-photo-surface);border-color:var(--m35-border);
+}
+/* Permanently visible, attractive frames for portraits still awaiting their JPGs. */
+.legacy-page-main .archive-person-photo.empty{
+ display:flex!important;align-items:center;justify-content:center;position:relative;
+ min-height:152px;aspect-ratio:4/3;padding:18px;
+ border:1px solid var(--m35-border)!important;border-radius:14px!important;
+ background:var(--m35-photo-surface)!important;
+}
+.legacy-page-main .archive-person-photo.empty::before,
+.mich-world-image.empty::before,
+.mich-portrait:has(.mich-ph:not([hidden]))::before{
+ content:"◇";display:block;font:500 clamp(65px,6vw,105px)/1 Georgia,serif;
+ color:rgba(223,198,158,.38);text-align:center;
+}
+.legacy-page-main .archive-person-photo.empty::after,
+.mich-world-image.empty::after{
+ content:"";position:absolute;left:12px;right:12px;bottom:20px;
+ font:700 10px/1.5 'Manrope',sans-serif;letter-spacing:.13em;text-transform:uppercase;
+ color:#d9e1dd;text-align:center;
+}
+/* Michelin restaurant images previously vanished when absent. Retain the exhibition space. */
+.mich-world-image.empty{display:flex!important;position:relative;align-items:center;justify-content:center;
+ min-height:185px;border:1px solid var(--m35-border);border-radius:14px;
+ background:var(--m35-photo-surface)!important}
+.mich-world-image.empty::after{content:"Restaurant photography in preparation"}
+.mich-portrait{position:relative;overflow:hidden;background:var(--m35-photo-surface)}
+.mich-portrait:has(.mich-ph:not([hidden])){min-height:170px;display:grid;place-items:center;border:1px solid var(--m35-border);border-radius:14px}
+.mich-portrait:has(.mich-ph:not([hidden]))::before{position:absolute;top:13px}
+.mich-portrait .mich-ph:not([hidden]){display:grid!important;place-content:end center;min-height:170px;
+ padding:85px 13px 18px;color:#dae5df;font:700 11px/1.5 'Manrope',sans-serif;text-align:center;letter-spacing:.05em}
+.mich-portrait .mich-ph:not([hidden])::before{content:"Curated portrait coming soon";font:700 11px/1.5 'Manrope',sans-serif!important;color:#dfebe5}
+/* Fossils and animals: the original filename-based image handling stays unchanged. */
+.legacy-page-main .fossil-photo-wrap.missing{border:1px solid var(--m35-border)!important;border-radius:14px!important;min-height:155px;overflow:hidden;background:var(--m35-photo-surface)!important}
+.legacy-page-main .fossil-photo-wrap.missing .fossil-placeholder{display:flex!important;align-items:center;justify-content:center;flex-direction:column;gap:9px;background:transparent!important;border:0!important}
+.legacy-page-main .fossil-photo-wrap.missing .ph-icon{opacity:.58;font-size:34px}
+.legacy-page-main .fossil-photo-wrap.missing .ph-text,.legacy-page-main .fn-fig.empty .fn-fig-empty{font:700 11px/1.55 'Manrope',sans-serif!important;letter-spacing:.09em!important;color:#d4ded9!important;text-align:center}
+.legacy-page-main .animal-fig.empty{min-height:150px;border:1px solid var(--m35-border)!important;border-radius:14px!important;background:var(--m35-photo-surface)!important}
+.legacy-page-main .animal-fig.empty .fn-fig-empty{border:0!important;background:transparent!important;padding:32px 18px!important}
+.legacy-page-main .museum29-natural-art,.legacy-page-main .museum29-country-photo{border-color:var(--m35-border)!important}
+.legacy-page-main .museum29-country-photo.empty .museum29-country-photo-fallback{background:var(--m35-photo-surface)!important}
+.legacy-page-main .fn-curator-image.empty{border:1px solid var(--m35-border)!important;border-radius:14px!important;background:var(--m35-photo-surface)!important}
+.legacy-page-main .fn-curator-image.empty::after{content:'CURATED PHOTOGRAPH IN PREPARATION';color:#d7e3df}
+/* Honor state and hidden attributes so present JPGs replace the frame cleanly. */
+:where(.archive-person-photo,.mich-world-image,.mich-portrait,.fn-curator-image,.animal-fig,.fossil-photo-wrap,.museum29-country-photo) img:not([hidden]){
+ max-width:100%;object-fit:cover;
+}
+/* Preserve mobile column widths; avoid photo cards overflowing narrow screens. */
+:where(.archive-person,.fossil-card,.card,.mich-world-image,.museum29-natural-art,.museum29-country-photo){min-width:0}
+@media(max-width:680px){
+ body[data-museum-style="master-reimagined"] .legacy-page-main :where(button:not(.touch-control),a.btn){max-width:100%;white-space:normal;text-wrap:pretty}
+ .legacy-page-main .archive-person-photo.empty{min-height:125px}
+ .mich-world-image.empty{min-height:150px}
+}
+@media(prefers-reduced-motion:reduce){
+ body[data-museum-style="master-reimagined"] .legacy-page-main :where(button,a,.card){transition:none!important}
+}

@@ -1,0 +1,15 @@
+/* T25 Scholar's Exam: lecture-hall diorama banner, chalkboard question card, wooden desk answers. */
+.ex-hall{margin:0 auto;max-width:1240px;padding:0 clamp(12px,3vw,28px);position:relative}
+.ex-hall img{display:block;width:100%;height:auto;aspect-ratio:1600/620;object-fit:cover;border-radius:18px;border:1px solid rgba(216,180,106,.45);box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.04);background:#101a26}
+.ex-hall figcaption{position:absolute;left:clamp(24px,5vw,52px);bottom:clamp(10px,2vw,22px);font:700 .78rem/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f6ecd6;background:rgba(7,19,33,.78);border:1px solid rgba(216,180,106,.5);border-radius:999px;padding:.45rem .85rem}
+#ex-play.ex-card{background:linear-gradient(180deg,#1f3a2e,#183026);border:10px solid #5a3a22;border-radius:12px;box-shadow:inset 0 0 40px rgba(0,0,0,.35),0 4px 0 #3a2616,0 14px 30px rgba(0,0,0,.4);color:#f1eee4}
+#ex-play .ex-q{font-family:"Chalkboard SE","Comic Neue","Segoe Print",Georgia,serif;color:#f6f2e6;text-shadow:0 0 1px rgba(255,255,255,.4)}
+#ex-play .ex-note{color:#d9e4d2}
+#ex-play .ex-prog{background:rgba(255,255,255,.12)}
+#ex-play .ex-opt{background:#7a5030;background:linear-gradient(180deg,#8a5a32,#6a4524);color:#fff8e8;border:1px solid #a87a4a;font-weight:600;transition:transform 160ms cubic-bezier(.23,1,.32,1),border-color 160ms ease}
+#ex-play .ex-opt:hover:not([disabled]){border-color:#d8b46a}
+#ex-play .ex-opt:active:not([disabled]){transform:scale(.98)}
+#ex-play .ex-opt.ok{background:#2f5a34;border-color:#8fe08f}
+#ex-play .ex-opt.bad{background:#5a2230;border-color:#ff8fa6}
+#ex-play .ex-fb{color:#f6f2e6}
+@media (max-width:600px){#ex-play.ex-card{border-width:6px;padding:14px}.ex-hall figcaption{font-size:.66rem;letter-spacing:.1em}}

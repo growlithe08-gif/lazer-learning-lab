@@ -1,0 +1,12 @@
+/* T25: era dioramas in the Chronicle Corridor window (navy + gold, no violet) */
+.window.cc-has-era{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:0;min-height:400px;background:radial-gradient(ellipse at 70% 30%,#1d2a44,#0c1220 70%)!important;border-color:#8a7246}
+.window.cc-has-era .window-landscape{display:none}
+.window.cc-has-era article{grid-column:1;grid-row:1;padding:clamp(1.25rem,4vw,3rem)}
+.window.cc-has-era article .year{background:#141c2ecc;border-color:#d8b46a;color:#f5e3b8}
+.cc-era{grid-column:2;grid-row:1;margin:0;padding:1rem 1rem 1rem 0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:.6rem}
+.cc-era img{display:block;width:100%;height:auto;aspect-ratio:1200/520;object-fit:contain;filter:drop-shadow(0 18px 24px #0009);opacity:0;transform:translateY(6px) scale(.985);transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1)}
+.cc-era.in img{opacity:1;transform:none}
+.cc-era figcaption{font-size:.92rem;line-height:1.45;color:#d9cfbb;padding:0 .25rem}
+.cc-era figcaption b{display:block;color:#d8b46a;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.15rem}
+@media (max-width:760px){.window.cc-has-era{grid-template-columns:1fr}.cc-era{grid-column:1;grid-row:1;padding:1rem 1rem 0}.window.cc-has-era article{grid-row:2;padding:1rem 1.1rem 1.4rem}}
+@media (prefers-reduced-motion:reduce){.cc-era img{transition:none;transform:none}}

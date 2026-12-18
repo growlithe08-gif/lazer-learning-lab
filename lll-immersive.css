@@ -1,0 +1,42 @@
+/* Shared immersive layer (20 Nov 2026): wing-tinted ambient light, drifting motes, scroll reveal, card depth.
+   Everything here is decoration; it is switched off for reduced-motion and never changes text colours. */
+:root{--imm-h:200;}
+html[data-lab-wing="01"]{--imm-h:200}html[data-lab-wing="02"]{--imm-h:32}html[data-lab-wing="03"]{--imm-h:300}
+html[data-lab-wing="04"]{--imm-h:140}html[data-lab-wing="05"]{--imm-h:12}html[data-lab-wing="06"]{--imm-h:260}
+html[data-lab-wing="07"]{--imm-h:170}html[data-lab-wing="08"]{--imm-h:48}html[data-lab-wing="09"]{--imm-h:340}
+.lll-imm-glow{position:fixed;inset:0;z-index:0;pointer-events:none;
+ background:radial-gradient(60vw 45vh at var(--imm-x,30%) var(--imm-y,12%),hsl(var(--imm-h) 80% 55% / .16),transparent 70%),
+            radial-gradient(50vw 40vh at 85% 95%,hsl(calc(var(--imm-h) + 40) 70% 50% / .10),transparent 70%);
+ transition:background-position .4s}
+.lll-imm-motes{position:fixed;inset:0;z-index:0;pointer-events:none;width:100%;height:100%;opacity:.7}
+body>main,body>header,body>footer,body>nav{position:relative;z-index:1}
+html.lll-imm-on .lll-reveal{opacity:1;transform:none}
+html.lll-imm-on .lll-reveal.in{opacity:1;transform:none}
+html.lll-imm-on .lll-lift{transition:translate .28s cubic-bezier(.22,1,.36,1),box-shadow .28s cubic-bezier(.22,1,.36,1)}
+@media (hover:hover) and (pointer:fine){html.lll-imm-on .lll-lift:hover{translate:0 -2px;box-shadow:0 10px 22px -14px #000a,0 0 0 1px hsl(var(--imm-h) 70% 62% / .28)}}
+html.lll-imm-on body{animation:lll-enter .6s ease backwards}
+@keyframes lll-enter{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:none}}
+.lll-imm-hero{will-change:transform;transition:transform .15s linear}
+@media (prefers-reduced-motion:reduce){
+ .lll-imm-motes{display:none}
+ html.lll-imm-on .lll-reveal{opacity:1;transform:none;transition:none}
+ html.lll-imm-on body{animation:none}.lll-imm-hero{transform:none!important}
+ html.lll-imm-on .lll-lift:hover{translate:none}
+}
+
+.dir-feature{max-width:1150px;margin:0 auto 18px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;border:1px solid #D4AF37;border-radius:14px;background:linear-gradient(135deg,#141A2E,#0B1021)}
+.dir-feature h2{margin:4px 0;color:#D4AF37}.dir-feature p{margin:0;color:#c9d2ea;max-width:46ch}
+.dir-feature-links{display:flex;flex-wrap:wrap;gap:10px}
+
+/* T8cd: wing building hero and isometric room stages */
+.lll-wing-stage{margin:0 auto 10px;text-align:center;max-width:360px}
+.lll-wing-stage .lll-wing-building{width:min(100%,320px);height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.lll-wing-stage figcaption{color:#f5ecd2;font-weight:600;margin-top:4px}.lll-wing-stage figcaption small{display:block;color:#aab4d0;font-weight:400;font-size:.78rem}
+.lll-iso-stage-wrap{max-width:420px;margin:6px 0 14px}.lll-iso-stage{width:100%;height:auto;display:block}
+
+/* T8cf: placeholders are clean, text-free frames until the .jpg is dropped into the root folder */
+.fn-fig-empty,.ph-text,.mich-ph,.museum29-blank-label,.gallery-card-photo-note,.hl-photo-slot figcaption,.mya-photo .ph,.mya-photo .ph small{font-size:0!important;line-height:0!important;color:transparent!important;border:0!important;padding:0!important;min-height:0!important}
+.fn-fig.awaiting,.fn-curator-image.awaiting,.fn-fig.empty{background:transparent!important}
+.fn-fig.awaiting img,.fn-curator-image.awaiting img,.hl-photo-slot img,.lll-awaiting{object-fit:contain!important;background:transparent!important}
+.hl-photo-slot{background:transparent!important;border:1px solid rgba(212,175,55,.22)!important;border-radius:10px}
+.mya-photo .ph{display:block;min-height:140px!important;border:1px solid rgba(212,175,55,.22)!important;border-radius:10px}

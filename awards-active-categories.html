@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-lab-wing="03" data-lab-page="awards-active-categories.html">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Active Award Categories · Lazer Learning Lab</title>
+<meta name="description" content="The 69 award programmes that are currently active.">
+<meta property="og:title" content="Active Award Categories · Lazer Learning Lab">
+<meta property="og:description" content="The 69 award programmes that are currently active.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/awards-active-categories.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css"/>
+<link rel="stylesheet" href="museum-readability-immersion.css"/>
+<link rel="stylesheet" href="beam-high19.css"/>
+<style>
+.aac-wrap{max-width:920px;margin:0 auto;padding:1rem 1.2rem 2.5rem}
+.aac-card{margin:1rem 0;padding:1.1rem 1.2rem;border-radius:14px;border:1px solid #5d8382;background:#1a333c}
+.aac-open{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left;text-decoration:underline dotted;text-underline-offset:4px}.aac-card h2{margin:0 0 .35rem;font-size:1.2rem;color:#fff8ee}
+.aac-card .org{font-size:.85rem;color:#e8c56a;margin-bottom:.6rem}
+.aac-cats{display:flex;flex-wrap:wrap;gap:.4rem}
+.aac-cats span{font-size:.8rem;padding:.3rem .55rem;border-radius:999px;background:#243f48;border:1px solid #4d7070;color:#d5e8e3}
+.aac-note{color:#a9c2bc;font-size:.9rem;line-height:1.5}
+</style>
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="awards-search.css"><link rel="stylesheet" href="awards-gala.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body>
+<main id="main" class="legacy-page-main">
+<a class="lll-wing-label" href="wing-experiences.html?wing=3" aria-label="Wing 03 · Arts &amp; Entertainment"><b>03</b><span>WING · Arts &amp; Entertainment</span></a>
+<div class="aac-wrap">
+  <p class="eyebrow">AWARDS WING · REFERENCE</p>
+  <h1>Active award categories</h1>
+  <p class="aac-note">A teaching index of <strong id="aac-count">the currently active</strong> programmes in the Lab's 64-programme guide and their headline categories (the American Comedy Awards ended in 2001, so it is left out). This is not a claim that every historical winner is already verified in the Lab archives. Use the coverage desk and programme rooms for certification status.</p>
+  <p><a href="awards.html">Awards home</a> · <a href="awards-categories.html">Historical category completeness audit</a> · <a href="musicals.html">Notable musicals</a></p>
+  <p><label for="aac-find"><strong>Find a programme or category</strong></label><br><input id="aac-find" type="search" placeholder="e.g. Best Director, Brit, boxing…" style="width:min(100%,380px);padding:.6rem .8rem;border-radius:10px;border:1px solid #5d8382;background:#10242c;color:#fff"></p><p class="aac-note" id="aac-status" aria-live="polite"></p><div id="aac-root"></div>
+</div>
+</main>
+<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="awards-active-categories.js"></script>
+<script>
+(()=>{const root=document.getElementById('aac-root');const data=window.LLL_ACTIVE_AWARD_CATEGORIES||[];const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const total=data.reduce((n,p)=>n+p.categories.length,0);document.getElementById('aac-count').textContent=data.length+' running programmes ('+total+' headline categories)';
+function paint(){const q=document.getElementById('aac-find').value.trim().toLowerCase();const rows=data.filter(p=>!q||(p.programme+' '+p.org+' '+p.categories.join(' ')).toLowerCase().includes(q));
+document.getElementById('aac-status').textContent='Showing '+rows.length+' of '+data.length+' programmes.';
+root.innerHTML=rows.map(p=>`<article class="aac-card"><h2><button type="button" class="aac-open" data-aac-q="${esc(p.programme.replace(/\s*\(.*?\)\s*/g,' ').trim())}" title="Search the winner ledgers for ${esc(p.programme)}">${esc(p.programme)}</button></h2><p class="org">${esc(p.org)} · Active programme</p>${p.categories.length?`<div class="aac-cats">${p.categories.map(c=>`<span>${esc(c)}</span>`).join('')}</div>`:'<p class="aac-note">Headline categories not yet itemised for this programme.</p>'}</article>`).join('')||'<p class="aac-note">No programme matches.</p>'}
+document.getElementById('aac-find').addEventListener('input',paint);paint();
+root.addEventListener('click',e=>{const b=e.target.closest('.aac-open');if(!b)return;const q=document.getElementById('aws-q');if(!q)return;q.value=b.dataset.aacQ;q.dispatchEvent(new Event('input',{bubbles:true}));q.scrollIntoView({block:'center'});q.focus({preventScroll:true})});
+})();
+</script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+
+<script defer src="lab-assistant.js"></script>
+
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-verified-polish.js"></script><script defer src="lll-tabs-core.js"></script><script defer src="lll-room-tabs.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="lll-sprites.js"></script><script defer src="awards-gala.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="awards-search.js"></script><script defer src="lll-winner-links.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body>
+</html>

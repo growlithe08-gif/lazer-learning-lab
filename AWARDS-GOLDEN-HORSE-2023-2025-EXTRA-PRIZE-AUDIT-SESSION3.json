@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "golden-horse",
+  "scope": "Only the six audience and critics award category-year winners 2023–2025 from original organiser annual archive. The separate Golden Horse 2025 main year check covers 26 additional 2025 prize credits. NOT full 1962–2025 programme certificate.",
+  "verified": 6,
+  "entries": [
+    {
+      "year": 2023,
+      "category": "audience-choice",
+      "expectedRecipient": "Time Still Turns the Pages",
+      "actualRecipient": "Time Still Turns the Pages",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?ins=52&r=en&sc=8&search_regist_year=2023&serach_type=award"
+    },
+    {
+      "year": 2023,
+      "category": "fipresci",
+      "expectedRecipient": "Fly Me to the Moon",
+      "actualRecipient": "Fly Me to the Moon",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?ins=52&r=en&sc=8&search_regist_year=2023&serach_type=award"
+    },
+    {
+      "year": 2024,
+      "category": "audience-choice",
+      "expectedRecipient": "Bel Ami",
+      "actualRecipient": "Bel Ami",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?ins=53&r=en&sc=8&search_regist_year=2024&serach_type=award"
+    },
+    {
+      "year": 2024,
+      "category": "fipresci",
+      "expectedRecipient": "Some Rain Must Fall",
+      "actualRecipient": "Some Rain Must Fall",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?ins=53&r=en&sc=8&search_regist_year=2024&serach_type=award"
+    },
+    {
+      "year": 2025,
+      "category": "audience-choice",
+      "expectedRecipient": "A Foggy Tale",
+      "actualRecipient": "A Foggy Tale",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?r=en&search_regist_year=2025"
+    },
+    {
+      "year": 2025,
+      "category": "fipresci",
+      "expectedRecipient": "Amoeba",
+      "actualRecipient": "Amoeba",
+      "firstPartyOriginalSource": "https://www.goldenhorse.org.tw/awards/nw/?r=en&search_regist_year=2025"
+    }
+  ],
+  "issues": [],
+  "passed": true,
+  "programmeCertified": false
+}

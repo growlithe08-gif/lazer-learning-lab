@@ -1,0 +1,90 @@
+/* The Gallery: original Louvre-inspired halls, not reproductions of the museum's collection. */
+.archive-main[data-archive="gallery"]{--museum-cream:#f5e8ce;--museum-gold:#c49a5b;--museum-ink:#473a30;--museum-stone:#d2c0a5}
+.museum-grand-entrance{position:relative;isolation:isolate;display:flex;align-items:flex-end;justify-content:center;min-height:clamp(580px,58vw,740px);padding:28px 22px 46px!important;background:#e4d3bd;overflow:hidden;color:#fbf2e1;border-bottom:14px solid #b99a65;box-shadow:inset 0 -12px #705136}
+.museum-entrance-image{position:absolute;inset:0;background:url('gallery-louvre-hall.svg') 50% 50%/cover no-repeat;z-index:-2;transition:transform 1s ease,filter .8s ease;transform:scale(1.01)}
+.museum-grand-entrance::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#19181500 10%,#241b1673 55%,#1d1614e8 100%);z-index:-1}
+.museum-entrance-panel{max-width:790px;padding:28px 40px 15px;text-align:center;color:#fff8ea;text-shadow:0 2px 11px #26191095;background:linear-gradient(180deg,#20181110,#1f191762);border-top:1px solid #fff4c872}
+.museum-monogram{font:400 52px Georgia,serif;margin:0 auto 6px!important;width:76px;height:76px;line-height:73px;border:3px double #e9d3aa;border-radius:50%;color:#f7ddb4;letter-spacing:-.1em}
+.museum-entrance-panel .eyebrow{color:#f4d6a6;font-size:.76rem;letter-spacing:.22em}
+.museum-entrance-panel h1{font:400 clamp(3rem,7vw,6.3rem)/1.05 Georgia,serif;color:#fff4df;margin:13px 0}
+.museum-entrance-panel>p:not(.museum-monogram){max-width:640px;margin:14px auto 23px;font:400 clamp(1rem,1.8vw,1.17rem)/1.65 system-ui,sans-serif;color:#f5ecdc}
+.museum-entrance-panel .institute-enter{padding:14px 30px;border-radius:3px;border:1px solid #feeac6;background:linear-gradient(#f8e8ca,#cea46e);color:#382b21;cursor:pointer;font:700 .95rem system-ui,sans-serif;text-shadow:none;box-shadow:0 6px 16px #26190e80;transition:transform .2s}
+.museum-entrance-panel .institute-enter:hover{transform:translateY(-3px)}
+.museum-entrance-panel>small{display:block;max-width:620px;margin:17px auto 0;color:#d9d0c0;font:11px/1.6 system-ui,sans-serif}
+.museum-grand-entrance.is-entered{min-height:155px!important;max-height:175px;padding:12px 15px!important}
+.museum-grand-entrance.is-entered .museum-entrance-image{filter:brightness(.55);transform:scale(1.1)}
+.museum-grand-entrance.is-entered .museum-entrance-panel{padding:5px;background:transparent}
+.museum-grand-entrance.is-entered .museum-monogram,.museum-grand-entrance.is-entered .museum-entrance-panel>p,.museum-grand-entrance.is-entered .museum-entrance-panel>small,.museum-grand-entrance.is-entered .museum-entrance-panel .institute-enter{display:none}
+.museum-grand-entrance.is-entered h1{font-size:clamp(2rem,4vw,3rem);margin:2px}
+.archive-main[data-archive="gallery"] .institute-lobby{max-width:1360px;background:linear-gradient(90deg,#e0cfb5 0%,#f8f0df 6%,#fbf6e9 92%,#e0c9a5 100%);color:#49382a;padding:36px clamp(12px,3vw,45px) 40px;border-left:10px ridge #a78354;border-right:10px ridge #a78354;box-shadow:0 16px 60px #0007}
+.archive-main[data-archive="gallery"] .institute-lobby-header{max-width:none;border-bottom:4px double #bc9e73;padding:0 0 22px;margin-bottom:20px}
+.archive-main[data-archive="gallery"] .institute-lobby-header .eyebrow{color:#8d6942}
+.archive-main[data-archive="gallery"] .institute-lobby-header h2{font:400 clamp(2rem,4vw,3.4rem) Georgia,serif;color:#4b3427}
+.archive-main[data-archive="gallery"] .institute-lobby-header p{color:#725e4b}
+.archive-main[data-archive="gallery"] .institute-exit{background:#544333;color:#fff5e3;border:1px solid #bc9e7a;padding:10px 15px;border-radius:3px}
+.museum-promenade{padding:16px 0 26px}
+.museum-promenade-heading{margin:0 8px 20px}
+.museum-promenade-heading h3{font:400 clamp(2rem,4.6vw,3.6rem)/1.05 Georgia,serif;margin:7px 0 9px;color:#513a2c}
+.museum-promenade-heading p{line-height:1.65;color:#79644f;max-width:690px}
+.museum-promenade-heading .eyebrow{color:#a37d49}
+.museum-ornament{font:90px Georgia,serif;color:#ac7b3b;opacity:.55}
+.museum-hall-select{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 19px;padding:9px;background:#e8dac2;border:1px solid #c8ac81}
+.museum-hall-select button{flex:1 1 135px;min-height:62px;padding:10px 11px;border:1px solid #c0a176;background:#fcf5e7;color:#513d30;text-align:left;cursor:pointer;border-radius:2px;font:600 .85rem system-ui,sans-serif}
+.museum-hall-select button small{display:block;color:#957448;letter-spacing:.1em;font-size:10px;margin-bottom:6px}
+.museum-hall-select button[aria-pressed="true"]{background:#563e2b;border-color:#977649;color:#ffedcb;box-shadow:inset 0 0 0 2px #eacb92}
+.museum-hall-stage{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(480px,51vw,630px);padding:18px clamp(12px,4vw,48px) 30px;border:13px ridge #c5a573;outline:2px solid #71543d;outline-offset:-16px;background:#ded1b8;box-shadow:0 14px 35px #48352255}
+.museum-hall-architecture{position:absolute;inset:-2%;background:url('gallery-louvre-hall.svg') 50% 48%/cover no-repeat;filter:saturate(.8);z-index:-2;transition:transform .6s ease,background-position .6s ease}
+.museum-hall-stage::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff6dc0c,#2c211674 49%,#20170cef 100%);z-index:-1;pointer-events:none}
+.museum-hall-stage[data-direction="1"] .museum-hall-architecture{transform:translateX(-2%) scale(1.06)}
+.museum-hall-stage[data-direction="-1"] .museum-hall-architecture{transform:translateX(2%) scale(1.06)}
+.museum-hall-caption{max-width:700px;padding:15px 22px;background:#231d18d9;color:#f7e8d3;box-shadow:0 8px 23px #17100d80;border-left:5px solid #dbb674;position:relative;z-index:2}
+.museum-hall-caption .eyebrow{color:#e8c490}
+.museum-hall-caption h4{font:400 clamp(1.7rem,3.5vw,2.9rem) Georgia,serif;color:#fff4dc;margin:8px 0}
+.museum-hall-caption p{margin:0;font-size:.9rem;line-height:1.6;color:#e9dece}
+.museum-frame-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2vw,20px);align-items:end;margin:clamp(60px,10vw,145px) auto 0;max-width:1000px}
+.museum-frame-row button{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;min-height:195px;padding:0;border:0;background:transparent;color:#fff8ec;text-align:center;cursor:pointer}
+.museum-frame-row button::before{content:"";position:absolute;inset:0 0 25px;background:linear-gradient(#efd7a3,#a37b43,#f8e1b1,#74522f);border:7px ridge #d9b87b;box-shadow:0 8px 23px #15100a98;pointer-events:none}
+.museum-frame-row .museum-abstract{position:absolute;top:13px;left:13px;right:13px;bottom:39px;display:block;overflow:hidden;border:2px solid #765436;background:radial-gradient(circle at 48% 32%,#ecd7ac 0 9%,transparent 10%),radial-gradient(ellipse at 60% 76%,var(--art-b,#8b6964) 0 33%,transparent 34%),linear-gradient(140deg,var(--art-a,#3c5b56),#272b39);}
+.museum-frame-row .museum-abstract::before{content:"";position:absolute;inset:0;background:conic-gradient(from 120deg at 65% 50%,transparent,#e5b77b75,transparent,#bfad9277,transparent);clip-path:polygon(0 100%,35% 21%,59% 66%,88% 3%,100% 100%)}
+.museum-frame-row strong{position:relative;display:block;margin:0 3px;min-height:31px;padding:8px 6px;background:#32251fec;font:500 clamp(.78rem,1.4vw,.98rem)/1.25 Georgia,serif;box-shadow:0 4px 8px #0005;z-index:1}
+.museum-frame-row button:focus-visible,.museum-frame-row button:hover{outline:3px solid #f7d28f;outline-offset:2px;transform:translateY(-4px)}
+.museum-promenade-controls{margin-top:16px;border-top:0;padding:0}
+.museum-promenade-controls button{background:#583f30;border:1px solid #aa8758;color:#fff0db;padding:11px 16px;cursor:pointer;border-radius:2px}
+.museum-promenade-controls span{font-size:12px;color:#846949}
+.museum-caption-note{color:#7b6752;font:12px/1.6 system-ui,sans-serif;margin:14px 2px 4px}
+.museum-study{padding:22px 24px;margin:12px 0 32px;border:8px double #c4a06e;background:linear-gradient(135deg,#fff8e9,#ead8b8);color:#4b3b2f}
+.museum-study .eyebrow{color:#89623a}
+.museum-study>p{color:#715b48}
+.museum-study .archive-detail{margin:15px 0 0;background:#fffaf0;color:#352b25;border:2px solid #b99870}
+.archive-main[data-archive="gallery"] .institute-exhibit{background:#fcf3e4;color:#443729;border:1px solid #cbaa78;padding:20px}
+.archive-main[data-archive="gallery"] .institute-exhibit :is(h2,h3,.institute-feature h3){color:#5d3b28}
+.archive-main[data-archive="gallery"] .institute-exhibit :is(p,small){color:#675341}
+.archive-main[data-archive="gallery"] .institute-exhibit :is(button,input){color:inherit}
+.archive-main[data-archive="gallery"] .institute-exhibit .institute-action{color:#533519}
+.archive-main[data-archive="gallery"] .gallery-curator{padding:50px clamp(18px,4vw,60px);background:linear-gradient(145deg,#3d302a,#211f28);border-top:8px ridge #b68d57;}
+.gallery-curator .gallery-route-detail{border-color:#b68d5777}
+.archive-main[data-archive="gallery"] :is(button,a):focus-visible{outline:3px solid #e0b36c;outline-offset:4px}
+@media(max-width:830px){.museum-frame-row{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px;max-width:560px}.museum-frame-row button{min-height:145px}.museum-hall-stage{min-height:650px}.museum-ornament{display:none}}
+@media(max-width:520px){.museum-grand-entrance{min-height:620px}.museum-entrance-panel{padding:20px 13px}.museum-frame-row button{min-height:132px}.museum-frame-row .museum-abstract{inset:11px 11px 34px}.museum-frame-row strong{font-size:.78rem}.museum-hall-stage{padding:12px;min-height:650px}.museum-hall-caption{padding:13px}.museum-promenade-controls{justify-content:center}.museum-hall-select button{flex-basis:115px}}
+@media(prefers-reduced-motion:reduce){.museum-entrance-image,.museum-grand-entrance .institute-enter,.museum-hall-architecture{transition:none}.museum-frame-row button:hover{transform:none}}
+body:has(.archive-main[data-archive="gallery"]){background:#171d26;color:#f2e7d5}
+body:has(.archive-main[data-archive="gallery"]) .site-head{background:#19212b;color:#fff6e3;border-bottom:1px solid #bb9866}
+body:has(.archive-main[data-archive="gallery"]) .site-head :is(.brand,.tabs a){color:#f1e6d0}
+body:has(.archive-main[data-archive="gallery"]) .site-skip-link:not(:focus){position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;}
+.archive-main[data-archive="gallery"]{background:radial-gradient(ellipse at 50% 10%,#3c322d,#1c242e 64%,#141a25);color:#f1e8d9;padding-bottom:70px}
+.archive-main[data-archive="gallery"] .archive-hero{padding-top:55px}
+.archive-main[data-archive="gallery"] .archive-hero h1{font:400 clamp(2.5rem,6vw,5rem) Georgia,serif;color:#ffe5b8}
+.archive-main[data-archive="gallery"] .archive-hero .eyebrow{color:#e4c28b}
+.archive-main[data-archive="gallery"] .archive-hero p{color:#e9d8c0}
+
+/* Release visual fix: true aspect-ratio frames, fully visible artwork JPGs, plain missing-photo notice. */
+.museum-frame-row{align-items:end;gap:clamp(12px,2.2vw,24px)}
+.museum-frame-row button{min-height:0;padding:9px 7px 0;align-items:stretch;justify-content:flex-end}
+.museum-frame-row button::before{inset:0 0 28px;border-width:7px}
+.museum-frame-row .museum-artwork-slot{position:relative;inset:auto;top:auto;right:auto;bottom:auto;left:auto;width:100%;height:auto;aspect-ratio:var(--art-aspect,1);max-height:285px;margin:6px auto 8px;display:grid;place-items:center;border:2px solid #352719;background:#141f2d;overflow:hidden;z-index:1}
+.museum-frame-row .museum-artwork-slot::before{display:none}
+.museum-frame-row .museum-artwork-slot img.high37-gallery-art{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain!important;background:#111923;box-shadow:none}
+.museum-frame-row .museum-photo-pending{padding:.7rem .3rem;max-width:160px;color:#fff1d4;font:600 clamp(.67rem,1vw,.78rem)/1.5 system-ui,sans-serif;letter-spacing:.025em;text-align:center}
+.museum-frame-row .museum-photo-pending[hidden]{display:none!important}
+.museum-frame-row button>strong{position:relative;margin:0;z-index:2}
+@media(max-width:520px){.museum-frame-row button{min-height:0}.museum-frame-row .museum-artwork-slot{inset:auto;max-height:190px}}

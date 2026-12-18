@@ -1,0 +1,13 @@
+/* Lazer Learning Lab: visual refurbishment without modifying click functionality. */
+#sports-panel, #sports-tabs { position:relative; z-index:1; isolation:isolate; pointer-events:auto; }
+#sports-panel a, #sports-panel button, #sports-tabs button { position:relative; pointer-events:auto; }
+#sports-panel .f1-team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; }
+#sports-panel .f1-team-tile { cursor:pointer; transition:transform .18s ease,border-color .18s ease; }
+#sports-panel .f1-team-tile:hover, #sports-panel .f1-team-tile:focus-visible { transform:translateY(-3px); border-color:#7ad8cb; }
+#sports-panel :is(.ath-link,.ath-name-link,.league-team-link):focus-visible, #sports-panel .f1-team-tile:focus-visible {outline:3px solid #ffd77a; outline-offset:3px;}
+#sports-panel .sport-history-profile { border-radius:14px; box-shadow:0 18px 42px rgba(0,0,0,.20); }
+#sports-panel :is(.sport-table-wrap,.sport-profile-gallery) {max-width:100%;}
+#sports-panel .sport-table-wrap { overflow-x:auto; }
+@media(prefers-reduced-motion:reduce){#sports-panel .f1-team-tile{transition:none;}}
+
+#sports-panel .f1-direct-drivers{display:flex;gap:.6rem;flex-wrap:wrap;max-width:100%;padding:13px 0 20px}#sports-panel .f1-direct-drivers .ath-link{border:1px solid #619aa5;background:#15374b;color:#e5f8f7;min-height:38px;cursor:pointer}#sports-panel .f1-direct-drivers .ath-link:hover{background:#2b5963;border-color:#f5d59a}

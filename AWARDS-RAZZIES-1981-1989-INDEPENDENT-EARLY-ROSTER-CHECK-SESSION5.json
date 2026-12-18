@@ -1,0 +1,143 @@
+{
+  "programme": "razzies",
+  "date": "2026-10-29",
+  "scope": "Independent secondary-archive 1981-1989 competitive winners checks, supplemented with period newspaper evidence; NOT a full 1981-2026 original-organiser certificate. Honors absent from archive separately flagged.",
+  "years": [
+    {
+      "year": 1981,
+      "yearCategoryWinnersChecked": 9,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1981",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [],
+      "sourceCaveat": "FilmAffinity secondary database; unusually large 1981 field; nominee details are not a primary-source original register."
+    },
+    {
+      "year": 1982,
+      "yearCategoryWinnersChecked": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1982",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [
+        {
+          "categoryId": "worst-career-achievement",
+          "winner": "Ronald Reagan",
+          "note": "Retired movie star"
+        }
+      ],
+      "sourceCaveat": "FilmAffinity secondary database excludes separately cited worst career achievement; the website retains Ronald Reagan from other historical sources."
+    },
+    {
+      "year": 1983,
+      "yearCategoryWinnersChecked": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1983",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [
+        {
+          "categoryId": "worst-career-achievement",
+          "winner": "Irwin Allen",
+          "note": ""
+        }
+      ],
+      "sourceCaveat": "FilmAffinity highlights incorrectly include nominee Matt Cimber as an additional Worst Director winner; period contemporary source and IMDb credit Ken Annakin/Terence Young only. Do NOT add Matt Cimber."
+    },
+    {
+      "year": 1984,
+      "yearCategoryWinnersChecked": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1984",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [],
+      "sourceCaveat": "FilmAffinity and IMDb credit Ellen Shepard (adaptation) alongside John Kershaw and Shawn Randall for The Lonely Lady screenplay; corrected existing row attribution."
+    },
+    {
+      "year": 1985,
+      "yearCategoryWinnersChecked": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1985",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [
+        {
+          "categoryId": "worst-career-achievement",
+          "winner": "Linda Blair",
+          "note": "Razzie scream queen"
+        }
+      ],
+      "sourceCaveat": "FilmAffinity excludes separate Worst Career Achievement honorary to Linda Blair, preserved from historical Razzie histories."
+    },
+    {
+      "year": 1986,
+      "yearCategoryWinnersChecked": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1986",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [
+        "https://www.latimes.com/archives/la-xpm-1986-03-25-ca-283-story.html"
+      ],
+      "uncoveredByRetrospectiveArchive": [],
+      "sourceCaveat": "FilmAffinity and Kinoafisha include Kevin Jarre in Rambo: First Blood Part II screenplay credit; corrected existing row attribution. Dated LA Times/AP covers win."
+    },
+    {
+      "year": 1987,
+      "yearCategoryWinnersChecked": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1987",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [],
+      "uncoveredByRetrospectiveArchive": [
+        {
+          "categoryId": "worst-career-achievement",
+          "winner": "Bruce the rubber shark",
+          "note": "Jaws; Jaws 2; Jaws 3-D"
+        }
+      ],
+      "sourceCaveat": "FilmAffinity competitive list excludes Worst Career Achievement Bruce the rubber shark; website retains separate category-year with 1987 edition according to detailed 7th awards histories."
+    },
+    {
+      "year": 1988,
+      "yearCategoryWinnersChecked": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1988",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [
+        "https://www.deseret.com/1988/4/11/18763112/raspberries-for-cosby-and-madonna/"
+      ],
+      "uncoveredByRetrospectiveArchive": [],
+      "sourceCaveat": "FilmAffinity + IMDb winner information includes Bill Cosby as co-writer on Leonard Part 6; corrected row attribution. Period Deseret News 1988 says Bruce shark Career Achievement award again; this conflicts with detailed histories placing it at 1987—unresolved, NOT added as second winner."
+    },
+    {
+      "year": 1989,
+      "yearCategoryWinnersChecked": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1989",
+      "sourceTier": "independent-retrospective",
+      "periodNews": [
+        "https://www.upi.com/Archives/1989/03/30/Group-gives-the-Raspberry-to-Cocktail/2143607237200/"
+      ],
+      "uncoveredByRetrospectiveArchive": [],
+      "sourceCaveat": "Filmaffinity identifies the Jack Fresh song author as B-Fine and other sources identify the group Full Force; retain historical composer-credit alias and song identity without forcing a false definitive name."
+    }
+  ],
+  "independentNamedWinnerCreditsChecked": 93,
+  "sourceCorrectionsVerified": 3,
+  "sourceDisputesPreserved": [
+    {
+      "year": 1983,
+      "item": "Matt Cimber 1983 director",
+      "issue": "FilmAffinity 1983 highlights show Matt Cimber as a winner, contradicted by independent winner lists (nominee only).",
+      "resolution": "Excluded; keep Ken Annakin and Terence Young."
+    },
+    {
+      "year": 1988,
+      "item": "Bruce the Shark career honour",
+      "issue": "Contemporary April 11 1988 report suggests 1988 career award; detailed prize histories place Bruce career award at 1987 ceremony.",
+      "resolution": "Do not duplicate or redate pending further evidence."
+    },
+    {
+      "year": 1989,
+      "item": "Jack Fresh writer billing",
+      "issue": "Full Force vs B-Fine credit styling between archives",
+      "resolution": "Prize/song confirmed, billing not silently overwritten."
+    }
+  ],
+  "fullHistoricalCertified": false,
+  "passed": true,
+  "errors": []
+}

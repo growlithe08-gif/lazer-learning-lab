@@ -1,0 +1,46 @@
+/* Country compare mode: offline fallback figures for all 195 catalogue countries.
+ * Layout: code:[capital, land+water area km², population (millions), GDP (US$ billions, current)].
+ * IMPORTANT: figures are rounded, approximate, c. 2023–2024 compiler estimates (World Bank / IMF style) and
+ * are NOT a live feed. null = no reliable figure was entered; nothing is invented to fill a gap.
+ * When the browser is online, the Atlas Comparison Lab's World Bank lookup remains the authoritative source. */
+window.LLL_COUNTRY_COMPARE={asOf:'c. 2023–2024, rounded',rows:{
+gt:['Guatemala City',108889,18.4,104],tr:['Ankara',783562,85.5,1113],de:['Berlin',357588,84.5,4660],fi:['Helsinki',338455,5.6,300],is:['Reykjavík',103000,0.39,31],
+ca:['Ottawa',9984670,41.0,2240],us:['Washington, D.C.',9833517,340,29200],pt:['Lisbon',92212,10.6,290],au:['Canberra',7692024,27.2,1800],ir:['Tehran',1648195,91.5,400],
+cn:['Beijing',9596961,1410,18700],gr:['Athens',131957,10.4,250],fr:['Paris',551695,68.4,3100],ie:['Dublin',70273,5.3,550],nl:['Amsterdam',41543,17.9,1150],
+jp:['Tokyo',377975,123.5,4030],mx:['Mexico City',1964375,130.9,1850],cv:['Praia',4033,0.52,2.5],pl:['Warsaw',312696,36.6,920],my:['Kuala Lumpur',330803,34.3,420],
+vn:['Hanoi',331212,100.3,460],sg:['Singapore',734,6.0,540],pe:['Lima',1285216,34.4,270],ar:['Buenos Aires',2780400,46.2,640],mz:['Maputo',801590,33.9,20],
+lv:['Riga',64589,1.88,45],mg:['Antananarivo',587041,31.2,16.8],mr:['Nouakchott',1030700,5.0,11],kh:['Phnom Penh',181035,17.0,47],er:['Asmara',117600,3.5,2.6],
+qa:['Doha',11586,2.7,220],dk:['Copenhagen',42924,5.95,410],bn:['Bandar Seri Begawan',5765,0.45,15.5],cy:['Nicosia',9251,1.34,33],jo:['Amman',89342,11.3,52],
+lk:['Sri Jayawardenepura Kotte',65610,22.0,84],mk:['Skopje',25713,1.83,15.5],ga:['Libreville',267668,2.5,21],lt:['Vilnius',65300,2.9,79],ug:['Kampala',241550,49.3,50],
+be:['Brussels',30528,11.8,630],ly:['Tripoli',1759540,7.3,50],nz:['Wellington',268021,5.3,250],kp:['Pyongyang',120538,26.2,null],rs:['Belgrade',88361,6.6,82],
+sz:['Mbabane',17364,1.2,4.7],uy:['Montevideo',176215,3.4,77],cz:['Prague',78871,10.9,340],br:['Brasília',8515767,212,2170],hr:['Zagreb',56594,3.86,85],
+fm:['Palikir',702,0.115,0.5],bf:['Ouagadougou',272967,23.5,20],tg:['Lomé',56785,9.1,9.0],ne:['Niamey',1267000,27,17],az:['Baku',86600,10.2,75],
+ee:['Tallinn',45339,1.37,42],kr:['Seoul',100364,51.7,1870],mm:['Naypyidaw',676578,54.6,66],ps:['Ramallah (administrative seat)',6020,5.5,17],jm:['Kingston',10991,2.8,20],
+bh:['Manama',786,1.5,48],mn:['Ulaanbaatar',1564116,3.5,23.5],ht:['Port-au-Prince',27750,11.7,21],ng:['Abuja',923768,223,363],sl:['Freetown',71740,8.6,3.8],
+rw:['Kigali',26338,14.1,14.1],se:['Stockholm',450295,10.5,600],cd:['Kinshasa',2344858,109,66],sd:['Khartoum',1861484,48.1,30],pk:['Islamabad',881913,240,338],
+cl:['Santiago',756102,19.6,335],cr:['San José',51100,5.2,86],ge:['Tbilisi',69700,3.7,31],mw:['Lilongwe',118484,21.1,12],dz:['Algiers',2381741,46.2,266],
+lu:['Luxembourg City',2586,0.67,86],ba:['Sarajevo',51209,3.2,28],it:['Rome',301340,58.9,2300],mh:['Majuro',181,0.04,0.3],hu:['Budapest',93028,9.6,212],
+ve:['Caracas',916445,28.4,100],ss:['Juba',619745,11.1,5],mc:['Monaco',2,0.039,8.5],sr:['Paramaribo',163820,0.62,3.5],ro:['Bucharest',238397,19.0,350],
+et:['Addis Ababa',1104300,126,156],lb:['Beirut',10452,5.8,18],al:['Tirana',28748,2.8,25],gn:['Conakry',245857,14.2,23],gb:['London',243610,68.3,3640],
+li:['Vaduz',160,0.04,7.5],ni:['Managua',130373,6.9,18],la:['Vientiane',236800,7.6,14],by:['Minsk',207600,9.1,72],cm:['Yaoundé',475442,28.6,48],
+bt:['Thimphu',38394,0.79,3.1],si:['Ljubljana',20273,2.1,69],bw:['Gaborone',581730,2.6,20],hn:['Tegucigalpa',112492,10.6,34],no:['Oslo',323802,5.55,485],
+dm:['Roseau',751,0.073,0.6],bz:['Belmopan',22966,0.41,3.3],bg:['Sofia',110879,6.4,103],bj:['Porto-Novo',114763,14.1,19.6],ma:['Rabat',446550,37.8,144],
+sa:['Riyadh',2149690,36.9,1070],np:['Kathmandu',147181,29.7,42],gy:['Georgetown',214969,0.83,16.8],sc:['Victoria',459,0.12,2.1],in:['New Delhi',3287263,1450,3900],
+ci:['Yamoussoukro',322463,31.5,86],bd:['Dhaka',147570,173,450],fj:['Suva',18272,0.93,5.5],sm:['San Marino',61,0.034,1.9],gm:['Banjul',11295,2.8,2.4],
+ua:['Kyiv',603550,38,180],pg:['Port Moresby',462840,10.3,31.5],ru:['Moscow',17098246,144,2170],sb:['Honiara',28896,0.74,1.6],ao:['Luanda',1246700,36.7,109],
+tz:['Dodoma',945087,68,79],ad:['Andorra la Vella',468,0.08,3.8],kn:['Basseterre',261,0.048,1.0],ec:['Quito',283561,18.1,120],na:['Windhoek',825615,3.0,12.4],
+vc:['Kingstown',389,0.11,1.0],af:['Kabul',652230,42.1,17],pw:['Ngerulmud',459,0.018,0.3],ye:["Sana'a (Aden is the interim seat)",527968,35,21],ae:['Abu Dhabi',83600,10.1,540],
+ke:['Nairobi',580367,55,108],py:['Asunción',406752,6.9,43],th:['Bangkok',513120,71.8,515],zm:['Lusaka',752612,20.6,28],ki:['Tarawa',811,0.13,0.25],
+td:["N'Djamena",1284000,18.3,13],sv:['San Salvador',21041,6.3,34],mt:['Valletta',316,0.54,20],gh:['Accra',238533,34.1,76],tt:['Port of Spain',5130,1.5,28],
+ag:["St. John's",442,0.094,2.0],gw:['Bissau',36125,2.2,2.0],am:['Yerevan',29743,3.0,24],tj:['Dushanbe',143100,10.1,12],om:['Muscat',309500,5.2,105],
+bo:['Sucre (constitutional) · La Paz (seat of government)',1098581,12.4,46],lr:['Monrovia',111369,5.5,4.3],es:['Madrid',505990,48.6,1580],md:['Chișinău',33846,2.4,16.5],kw:['Kuwait City',17818,4.9,160],
+st:['São Tomé',964,0.23,0.6],ch:['Bern',41285,9.0,885],to:['Nukuʻalofa',747,0.1,0.5],lc:['Castries',616,0.18,2.4],zw:['Harare',390757,16.6,35],
+ml:['Bamako',1240192,23.3,19],do:['Santo Domingo',48671,11.3,121],mu:['Port Louis',2040,1.27,14.8],cg:['Brazzaville',342000,6.2,15],mv:['Malé',298,0.53,6.6],
+tv:['Funafuti',26,0.011,0.06],bs:['Nassau',13943,0.4,14.5],co:['Bogotá',1141748,52.1,420],so:['Mogadishu',637657,18.1,12],cu:['Havana',109884,11.1,null],
+il:['Jerusalem (status disputed)',22072,9.8,510],bi:['Gitega',27834,13.2,2.6],me:['Podgorica',13812,0.62,7.2],va:['Vatican City',0.44,0.0008,null],pa:['Panama City',75417,4.5,87],
+tm:['Ashgabat',488100,7.5,60],bb:['Bridgetown',430,0.28,6.0],ws:['Apia',2842,0.22,0.9],nr:['Yaren (de facto)',21,0.012,0.15],eg:['Cairo',1002450,114,380],
+id:['Jakarta',1904569,281,1400],sn:['Dakar',196722,18.4,31],ls:['Maseru',30355,2.3,2.0],kz:['Astana',2724900,20.4,260],tl:['Dili',14919,1.4,2.0],
+km:['Moroni',1861,0.85,1.3],cf:['Bangui',622984,5.3,2.5],vu:['Port Vila',12189,0.33,1.1],za:['Pretoria · Cape Town · Bloemfontein',1219090,63,400],uz:['Tashkent',448978,36.9,115],
+at:['Vienna',83871,9.2,520],gq:['Malabo',28051,1.8,12],sk:['Bratislava',49035,5.4,140],iq:['Baghdad',438317,46,260],tn:['Tunis',163610,12.3,48],
+sy:['Damascus',185180,24,null],gd:["St. George's",344,0.12,1.3],kg:['Bishkek',199951,7.2,14.4],dj:['Djibouti',23200,1.2,3.9],ph:['Manila',300000,115,440]
+}};

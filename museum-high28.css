@@ -1,0 +1,31 @@
+/* High 28: the chapter system and restrained wing-specific museum palette. */
+body{--museum28-accent:#e6c497;--museum28-sheen:rgba(230,196,151,.17)}
+body[data-museum-wing="1"]{--museum28-accent:#b6d5ff;--museum28-sheen:rgba(84,144,220,.17)}
+body[data-museum-wing="2"]{--museum28-accent:#b4e3cb;--museum28-sheen:rgba(100,192,162,.19)}
+body[data-museum-wing="3"]{--museum28-accent:#f3cda5;--museum28-sheen:rgba(217,156,99,.20)}
+body[data-museum-wing="4"]{--museum28-accent:#e5c5fd;--museum28-sheen:rgba(163,116,208,.18)}
+body[data-museum-wing="5"]{--museum28-accent:#a6e4cd;--museum28-sheen:rgba(75,168,154,.20)}
+body[data-museum-wing="6"]{--museum28-accent:#f2c3bb;--museum28-sheen:rgba(207,100,112,.18)}
+body[data-museum-wing="7"]{--museum28-accent:#f2d8aa;--museum28-sheen:rgba(200,161,97,.18)}
+body[data-museum-wing="8"]{--museum28-accent:#bfd0f3;--museum28-sheen:rgba(111,145,214,.17)}
+body:has(.legacy-page-main) .hero{background:radial-gradient(ellipse at 80% 5%,var(--museum28-sheen),transparent 53%),linear-gradient(115deg,#0b2531,#111d2b 65%,#1b2130)!important}
+body:has(.legacy-page-main) .hero .eyebrow{color:var(--museum28-accent)!important}
+body:has(.legacy-page-main) .section .tag{color:var(--museum28-accent)!important}
+.museum28-chapters{position:relative;z-index:9;background:linear-gradient(90deg,#112631,#0d1b29);border-bottom:1px solid #e4cba74f;color:#f4ede1}
+.museum28-chapters-inner{max-width:1220px;margin:auto;padding:13px clamp(20px,4vw,65px);display:flex;gap:20px;align-items:center;justify-content:space-between}
+.museum28-chapter-label{font:750 10px/1.2 'Manrope',sans-serif;letter-spacing:.18em;color:var(--museum28-accent)}
+.museum28-chapter-total{font:650 10px 'Manrope',sans-serif;color:#a9bfbd;letter-spacing:.11em;white-space:nowrap}
+.museum28-chapter-drawer{position:relative;margin-left:auto;min-width:0}
+.museum28-chapter-toggle{border:1px solid #c4d6d35c;border-radius:50px;padding:10px 16px;color:#fff3e4;cursor:pointer;background:#ffffff0d;font:650 12px 'Manrope',sans-serif;list-style:none;display:flex;gap:10px;align-items:center}
+.museum28-chapter-toggle::after{content:'▾';color:var(--museum28-accent)}
+.museum28-chapter-toggle::-webkit-details-marker{display:none}
+.museum28-chapter-drawer[open] .museum28-chapter-toggle{background:#dbd2b42c}
+.museum28-chapter-links{position:absolute;right:0;top:calc(100% + 9px);width:min(440px,calc(100vw - 36px));max-height:60vh;overflow:auto;padding:10px;border:1px solid #9db9b3;background:#0d2130;box-shadow:0 18px 38px #0009;border-radius:14px;display:flex;flex-direction:column;gap:5px;z-index:30}
+.museum28-chapter-links a{display:block;padding:11px 13px;border-radius:8px;color:#f3eee2;text-decoration:none;font-size:13px;line-height:1.45}
+.museum28-chapter-links a:hover,.museum28-chapter-links a:focus-visible{background:#e9d6b723;color:#fff8e8}
+/* Source image paths are for the offline curator manifest, never for museum visitors. */
+.mega-photo-fallback small,body.mega-curator .mega-photo-fallback small{display:none!important}
+.legacy-page-main .fn-curator-image.empty{min-height:170px;overflow:hidden}
+.legacy-page-main .fn-fig.empty .fn-fig-empty{padding:18px!important;border-radius:10px;text-align:center}
+@media(max-width:680px){.museum28-chapters-inner{gap:9px}.museum28-chapter-label{font-size:9px}.museum28-chapter-total{display:none}.museum28-chapter-toggle{padding:10px 11px;font-size:11px}.museum28-chapter-links{right:-8px}}
+@media(prefers-reduced-motion:reduce){.museum28-chapters *{animation:none!important;transition:none!important}}

@@ -1,0 +1,40 @@
+/* Original architectural dioramas for the four archive institutes. Interactive buttons remain standard HTML. */
+.immersive-studio{max-width:1120px;margin:18px auto 33px;color:#f7f3e9}
+.studio-intro{text-align:center;max-width:770px;margin:0 auto 20px}
+.studio-intro .eyebrow{color:#e1c190;letter-spacing:.12em}
+.studio-intro h3{font:clamp(1.9rem,3.8vw,3.2rem)/1.12 Georgia,serif;color:#fff1d8;margin:7px 0 10px}
+.studio-intro p{color:#c5d5dc}
+.studio-landscape{position:relative;isolation:isolate;min-height:clamp(380px,43vw,520px);border:2px solid #b39a76;border-radius:22px 22px 9px 9px;overflow:hidden;background:linear-gradient(0deg,#101920eb,transparent 60%),url('innovation-workshop.svg') center/cover;box-shadow:inset 0 0 33px #080b14,0 15px 40px #09101b70;transition:background-color .3s}
+.immersive-studio[data-studio=architecture] .studio-landscape{background-image:linear-gradient(0deg,#1b1715e9,transparent 70%),url('architecture-atelier.svg')}
+.immersive-studio[data-studio=screen] .studio-landscape{background-image:linear-gradient(0deg,#140c19e9,transparent 70%),url('screen-theatre.svg');border-color:#9f6579}
+.immersive-studio[data-studio=lostworlds] .studio-landscape{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-cretaceous.svg')}
+.immersive-studio[data-studio=lostworlds] .studio-landscape[data-world=cambrian]{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-cambrian.svg')}
+.immersive-studio[data-studio=lostworlds] .studio-landscape[data-world=carboniferous]{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-carboniferous.svg')}
+.immersive-studio[data-studio=lostworlds] .studio-landscape[data-world=jurassic]{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-jurassic.svg')}
+.immersive-studio[data-studio=lostworlds] .studio-landscape[data-world=cretaceous]{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-cretaceous.svg')}
+.immersive-studio[data-studio=lostworlds] .studio-landscape[data-world=pleistocene]{background-image:linear-gradient(0deg,#0b1623d8,transparent 64%),url('lostworlds-pleistocene.svg')}
+.studio-arch-label{position:absolute;top:18px;left:50%;transform:translateX(-50%);max-width:90%;text-align:center;color:#f3dbac;letter-spacing:.24em;font-size:.69rem;white-space:nowrap;text-shadow:0 2px 6px #000}
+.studio-landscape-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 26%,#f2ddb21c,transparent 56%);pointer-events:none}
+.studio-stage-card{position:absolute;top:28%;left:50%;transform:translate(-50%,-35%);display:flex;flex-direction:column;align-items:center;gap:6px;width:min(85%,470px);text-align:center;border:1px solid #e5cfaa99;border-radius:14px;background:#102533d9;box-shadow:0 0 29px #040b14a1;padding:15px 19px;backdrop-filter:blur(4px)}
+.studio-stage-kicker{font-size:.67rem;letter-spacing:.18em;color:#f9db9a}
+.studio-stage-name{font:clamp(1.25rem,2.5vw,2.25rem)/1.17 Georgia,serif;color:#fff9e9;text-wrap:balance}
+.studio-stage-era{font-size:.8rem;color:#d3e3eb}
+.studio-stations{position:absolute;bottom:16px;left:13px;right:13px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.studio-station{cursor:pointer;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;min-height:81px;padding:8px 5px;text-align:center;color:#fff4df;background:linear-gradient(150deg,#23414ae8,#101d2aed);border:1px solid #bca57fa8;border-radius:12px 12px 6px 6px;font:inherit;transition:transform .2s,background .2s}
+.studio-station strong{font-size:clamp(.68rem,1.1vw,.86rem);line-height:1.3}
+.studio-station-number{font:700 .73rem/1 Georgia,serif;color:#f6dca7}
+.studio-station:hover,.studio-station[aria-pressed=true]{background:#375e68ed;border-color:#eed59c;transform:translateY(-4px)}
+.studio-record{padding:20px clamp(16px,3vw,28px);border-radius:0 0 17px 17px;border:1px solid #8b7963;border-top:0;background:linear-gradient(120deg,#263b41,#172632);display:grid;grid-template-columns:minmax(0,2fr) minmax(190px,.7fr);gap:18px}
+.studio-record-meta{color:#e4c48c;font-size:.73rem;letter-spacing:.05em}
+.studio-record h4{font:clamp(1.5rem,2.4vw,2.1rem)/1.2 Georgia,serif;margin:7px 0 9px;color:#fff4dc}
+.studio-record p{color:#dce8eb;line-height:1.6;margin:8px 0}
+.studio-record-context{font-size:.87rem;opacity:.83}
+.studio-record-actions{display:flex;flex-direction:column;gap:9px;align-items:stretch;justify-content:center}
+.studio-record-actions button,.studio-record-actions a{text-align:center;background:#365766;color:#fff1d9;border:1px solid #d4b58e;border-radius:10px;padding:11px 12px;font:inherit;cursor:pointer;font-size:.83rem;text-decoration:none}
+.studio-record-actions button:hover,.studio-record-actions a:hover{background:#47707d}
+.studio-record-actions .studio-collection{background:transparent;border-color:#7697a1}
+.studio-note{font-size:.75rem;color:#9caeba;line-height:1.55;margin:12px 0}
+.immersive-studio button:focus-visible,.immersive-studio a:focus-visible{outline:3px solid #fff2b5;outline-offset:3px}
+@media(max-width:720px){.studio-record{grid-template-columns:1fr}.studio-record-actions{flex-direction:row;flex-wrap:wrap}.studio-record-actions>*{flex:1 1 145px}}
+@media(max-width:560px){.studio-landscape{min-height:480px;background-position:center}.studio-stations{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;left:7px;right:7px;bottom:8px}.studio-station{min-height:61px}.studio-stage-card{top:30%;width:91%;padding:12px 10px}.studio-arch-label{font-size:.56rem;letter-spacing:.13em}.studio-intro h3{font-size:2rem}}
+@media(prefers-reduced-motion:reduce){.studio-station{transition:none}}

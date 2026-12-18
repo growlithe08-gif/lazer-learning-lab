@@ -1,0 +1,136 @@
+/* T9a · Hall of Doors: nine architectural entrances.
+   Each door is an obsidian stone architrave (arched head, keystone, pilasters), a recessed reveal lit from above,
+   panelled double doors with brass pulls, a wing-tinted lunette with a drawn emblem, and a stone threshold.
+   Light comes from above-left everywhere: highlights on top edges, offset soft shadows below.
+   Motion: on a fine pointer the doors part a little (not fully open) and the light warms; press settles the door. */
+#hall-of-doors{
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --stone-hi:#2a3146;--stone:#1a2031;--stone-lo:#10141f;
+  --brass-hi:#f3dca2;--brass:#c9a35a;--brass-lo:#8a6a32;
+  --leaf-hi:#27304a;--leaf:#182036;--leaf-lo:#0f1527;
+  background:radial-gradient(110% 70% at 50% 0%,#162340 0%,#0c1426 62%,#0a1020 100%);
+  border-color:rgba(232,199,122,.22);
+}
+#hall-of-doors h2{margin-top:0;text-wrap:balance}
+#hall-of-doors .swirl-toggle{border-color:rgba(232,199,122,.45);color:#f1e3bd;background:transparent;transition:background-color .16s ease,transform .12s var(--ease-out)}
+#hall-of-doors .swirl-toggle[aria-pressed="true"]{background:rgba(232,199,122,.12)}
+#hall-of-doors .swirl-toggle:active{transform:scale(.97)}
+#hall-of-doors .door-row{row-gap:clamp(26px,4vw,48px)}
+
+/* the entrance as a whole */
+#hall-of-doors .door{transition:transform .26s var(--ease-out);-webkit-tap-highlight-color:transparent;perspective:1100px}
+#hall-of-doors .door:hover,#hall-of-doors .door:focus-visible{transform:none}
+#hall-of-doors .door:active{transform:scale(.985);transition-duration:.12s}
+#hall-of-doors .door:focus-visible{outline:none}
+#hall-of-doors .door:focus-visible .door-frame{outline:2px solid var(--brass-hi);outline-offset:6px}
+
+/* architrave: arched stone surround with pilasters and a gold hairline on the inner edge */
+#hall-of-doors .door-frame{
+  max-width:clamp(104px,21vw,214px);aspect-ratio:3/4.15;padding:clamp(9px,1.35vw,15px);
+  border-radius:999px 999px 4px 4px / 44% 44% 4px 4px;
+  background:
+    linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px calc(100% - 2px),rgba(0,0,0,.35) calc(100% - 2px)),
+    linear-gradient(180deg,var(--stone-hi),var(--stone) 38%,var(--stone-lo));
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.12),
+    inset 0 0 0 1px rgba(255,255,255,.04),
+    0 2px 3px rgba(0,0,0,.45),
+    0 22px 34px -14px rgba(0,0,0,.75);
+  transition:box-shadow .26s var(--ease-out),transform .26s var(--ease-out);
+}
+/* keystone */
+#hall-of-doors .door-frame::before{
+  top:-3px;width:clamp(16px,2.2vw,24px);height:clamp(14px,2vw,22px);margin-left:calc(clamp(16px,2.2vw,24px) / -2);
+  background:linear-gradient(180deg,var(--brass-hi),var(--brass) 55%,var(--brass-lo));
+  clip-path:polygon(0 0,100% 0,82% 100%,18% 100%);filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))
+}
+/* stone threshold step, lit on its top edge */
+#hall-of-doors .door-frame::after{
+  left:-6%;right:-6%;bottom:-11px;height:11px;border-radius:2px;filter:none;opacity:1;z-index:0;
+  background:linear-gradient(180deg,#3a4259 0 1px,#232a3d 1px,#141927);
+  box-shadow:0 10px 18px -6px rgba(0,0,0,.7)
+}
+
+/* the reveal: a deep recess, warm light from inside, the wing colour only in the lunette glass */
+#hall-of-doors .door-light{
+  inset:clamp(9px,1.35vw,15px);opacity:1;
+  background:
+    radial-gradient(60% 26% at 50% 10%,color-mix(in srgb,var(--c) 38%,transparent),transparent 78%),
+    radial-gradient(48% 60% at 50% 70%,rgba(255,214,140,.34),transparent 72%),
+    linear-gradient(180deg,#0b1020,#05070e);
+  box-shadow:inset 0 10px 14px -6px rgba(0,0,0,.85),inset 0 0 0 1px rgba(232,199,122,.32);
+  transition:filter .26s var(--ease-out);
+}
+
+/* the emblem sits in the lunette above the doors, drawn in the wing colour */
+#hall-of-doors .door-sig{
+  top:clamp(14px,2.2vw,24px);font-size:0;line-height:0;text-shadow:none;z-index:3;
+  color:color-mix(in srgb,var(--c) 78%,#fff);
+  filter:drop-shadow(0 1px 1px rgba(0,0,0,.6))
+}
+#hall-of-doors .door-sig svg{width:clamp(20px,2.9vw,30px);height:auto;display:inline-block}
+
+/* panelled leaves: lacquered night-blue with a gilt moulding, a lock rail and brass pulls */
+#hall-of-doors .door-leaf{
+  top:clamp(9px,1.35vw,15px);bottom:clamp(9px,1.35vw,15px);width:calc(50% - clamp(9px,1.35vw,15px));
+  border:0;
+  background:linear-gradient(180deg,var(--leaf-hi),var(--leaf) 46%,var(--leaf-lo));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -1px 0 rgba(0,0,0,.5);
+  transition:transform .34s var(--ease-out),box-shadow .34s var(--ease-out);
+  backface-visibility:hidden
+}
+#hall-of-doors .door-leaf.l{left:clamp(9px,1.35vw,15px);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset -1px 0 0 rgba(0,0,0,.6)}
+#hall-of-doors .door-leaf.r{right:clamp(9px,1.35vw,15px);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 1px 0 0 rgba(255,255,255,.05)}
+#hall-of-doors .door-leaf::before{
+  content:"";position:absolute;left:17%;right:17%;top:30%;bottom:9%;border-radius:3px;
+  border:1px solid rgba(232,199,122,.30);
+  background:linear-gradient(180deg,transparent calc(56% - .5px),rgba(232,199,122,.30) calc(56% - .5px) calc(56% + .5px),transparent calc(56% + .5px));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 1px 0 rgba(0,0,0,.45)
+}
+#hall-of-doors .door-leaf::after{
+  top:57%;width:3px;height:clamp(14px,2.2vw,22px);border-radius:2px;
+  background:linear-gradient(90deg,var(--brass-hi),var(--brass) 60%,var(--brass-lo))!important;
+  box-shadow:0 1px 2px rgba(0,0,0,.6)
+}
+#hall-of-doors .door-leaf.l::after{right:7px}
+#hall-of-doors .door-leaf.r::after{left:7px}
+
+/* the plate below each entrance */
+#hall-of-doors .door-plaque{margin-top:clamp(20px,2.6vw,30px)}
+#hall-of-doors .door-plaque small{
+  border-radius:2px;padding:.24rem .62rem;font-variant-numeric:tabular-nums;
+  background:linear-gradient(180deg,var(--brass-hi),var(--brass) 62%,#a98443);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 2px rgba(0,0,0,.45)
+}
+#hall-of-doors .door-plaque b{color:#f4ecd8;margin-top:2px}
+#hall-of-doors .door-plaque span{color:#aab6cc}
+
+/* hover and focus: the doors part a little, the light warms, the entrance lifts towards you */
+@media (hover:hover) and (pointer:fine){
+  #hall-of-doors .door:hover .door-leaf.l{transform:rotateY(-28deg)}
+  #hall-of-doors .door:hover .door-leaf.r{transform:rotateY(28deg)}
+  #hall-of-doors .door:hover .door-light{filter:brightness(1.35) saturate(1.1)}
+  #hall-of-doors .door:hover .door-frame{transform:translateY(-3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(255,255,255,.05),0 3px 4px rgba(0,0,0,.45),0 30px 40px -14px rgba(0,0,0,.8)}
+  #hall-of-doors .door:hover .door-plaque b{color:#fff}
+}
+#hall-of-doors .door:focus-visible .door-leaf.l{transform:rotateY(-28deg)}
+#hall-of-doors .door:focus-visible .door-leaf.r{transform:rotateY(28deg)}
+#hall-of-doors .door:focus-visible .door-light{filter:brightness(1.35)}
+
+@media (max-width:560px){
+  #hall-of-doors .door-leaf::before{left:14%;right:14%}
+  #hall-of-doors .door-leaf.l::after{right:5px}#hall-of-doors .door-leaf.r::after{left:5px}
+}
+@media (prefers-reduced-motion:reduce){
+  #hall-of-doors .door,#hall-of-doors .door-frame,#hall-of-doors .door-leaf{transition:none}
+  #hall-of-doors .door:hover .door-leaf,#hall-of-doors .door:focus-visible .door-leaf{transform:none}
+  #hall-of-doors .door-light{transition:filter .2s ease}
+}
+
+/* the plate stays a plate on hover (an older theme rule boxed it in gold); 3D depth lives on the frame so the leaves visibly part */
+#hall-of-doors a.door:hover .door-plaque,#hall-of-doors a.door:focus-visible .door-plaque{outline:none;background:none}
+#hall-of-doors .door-frame{perspective:520px;transform-style:preserve-3d}
+@media (max-width:560px){
+  #hall-of-doors .door-plaque b{font-size:clamp(.78rem,3.4vw,.92rem);overflow-wrap:anywhere;hyphens:auto}
+  #hall-of-doors .door-plaque small{font-size:.58rem;padding:.18rem .45rem}
+}

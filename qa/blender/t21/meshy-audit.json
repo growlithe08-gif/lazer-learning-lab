@@ -1,0 +1,29 @@
+{
+ "zoo": {
+  "models": 500,
+  "tris_median": 4304,
+  "tris_max": 8480,
+  "over_15000": 0,
+  "base_offset_max": 0.306,
+  "base_off_over_0.05": 57,
+  "pbr_complete": 500
+ },
+ "fossil": {
+  "models": 269,
+  "tris_median": 7572,
+  "tris_max": 9088,
+  "over_15000": 0,
+  "base_offset_max": 0.213,
+  "base_off_over_0.05": 33,
+  "pbr_complete": 269
+ },
+ "machine": {
+  "models": 183,
+  "tris_median": 3904,
+  "tris_max": 7728,
+  "over_15000": 0,
+  "base_offset_max": 0,
+  "base_off_over_0.05": 0,
+  "pbr_complete": 183
+ }
+}

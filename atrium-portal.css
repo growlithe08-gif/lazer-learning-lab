@@ -1,0 +1,12 @@
+/* Main concourse: a visual lobby rather than a 28-item navigation list. */
+.portal-attractions{max-width:1250px;margin:-56px auto 80px;position:relative;padding:clamp(24px,4vw,46px);background:linear-gradient(130deg,#112b42,#101f37 68%,#253052);border:1px solid #6fb5c65a;box-shadow:0 22px 80px #0008;border-radius:28px;color:#f5f9ff}
+.portal-attractions h2{font-size:clamp(1.55rem,3.2vw,2.6rem);margin:.5rem 0 1.4rem}
+.portal-attractions-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.portal-attractions-grid a{border:1px solid #87c7d64d;border-radius:14px;background:linear-gradient(165deg,#193d56,#0e2038);padding:22px;display:flex;flex-direction:column;gap:10px;color:#ebf9ff;text-decoration:none;min-height:215px;transition:transform .2s,border-color .2s}
+.portal-attractions-grid a:hover,.portal-attractions-grid a:focus-visible{transform:translateY(-4px);border-color:#a9efed}
+.portal-attractions-grid strong{font-size:1.15rem}.portal-attractions-grid span:not(.portal-icon){font-size:.91rem;line-height:1.55;color:#bfd8e4;flex:1}
+.portal-attractions-grid small{color:#8bf1dd;font-weight:800}.portal-icon{font-size:2rem}
+.portal-reality{font-size:.8rem;color:#b1cbd5;margin:18px 0 0}
+@media(max-width:900px){.portal-attractions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-attractions{margin:0 16px 48px}}
+@media(max-width:560px){.portal-attractions-grid{grid-template-columns:1fr}.portal-attractions-grid a{min-height:135px}}
+@media(prefers-reduced-motion:reduce){.portal-attractions-grid a{transition:none!important}}

@@ -1,0 +1,1313 @@
+{
+  "snapshot": "2026-11-03",
+  "recognition": "Three Michelin Stars",
+  "reported_total": 162,
+  "verified_count": 162,
+  "scope": "Worldwide MICHELIN Guide directory, four paginated results pages",
+  "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+  "source_pages": [
+    "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/1",
+    "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+    "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+    "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4"
+  ],
+  "restaurants": [
+    {
+      "name": "Le Palais",
+      "city": "Taipei",
+      "country": "Taiwan Region",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "SingleThread",
+      "city": "Healdsburg",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Schwarzwaldstube",
+      "city": "Baiersbronn",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Amber",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Troisgros - Le Bois sans Feuilles",
+      "city": "Ouches",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Assiette Champenoise",
+      "city": "Reims",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Épicure",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Le Gabriel - La Réserve Paris",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Le Petit Nice",
+      "city": "Marseille",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Flocons de Sel",
+      "city": "Megève",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Maison Lameloise",
+      "city": "Chagny",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Les Prés d'Eugénie - Michel Guérard",
+      "city": "Eugénie-les-Bains",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Alain Ducasse at The Dorchester",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Hélène Darroze at The Connaught",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Atrio",
+      "city": "Cáceres",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "ABaC",
+      "city": "Barcelona",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Akelarre",
+      "city": "San Sebastián",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Lasarte",
+      "city": "Barcelona",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Odette",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Les Amis",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "JL STUDIO",
+      "city": "Taichung",
+      "country": "Taiwan Region",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Enclos",
+      "city": "Sonoma",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Somni",
+      "city": "West Hollywood",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Quince",
+      "city": "San Francisco",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Californios",
+      "city": "San Francisco",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Addison",
+      "city": "San Diego",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Providence",
+      "city": "Los Angeles",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Benu",
+      "city": "San Francisco",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Atelier Crenn",
+      "city": "San Francisco",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "The French Laundry",
+      "city": "Yountville",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Rutz",
+      "city": "Berlin",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Geranium",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Mizai",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Gion Sasaki",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Taian",
+      "city": "Osaka",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "HAJIME",
+      "city": "Osaka",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Hyotei",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Kashiwaya Osaka Senriyama",
+      "city": "Osaka",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Isshisoden Nakamura",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Forum",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Kei",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "AM par Alexandre Mazzia",
+      "city": "Marseille",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "La Villa Madie",
+      "city": "Cassis",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Waterside Inn",
+      "city": "Bray",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Sketch, The Lecture Room and Library",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "The Fat Duck",
+      "city": "Bray",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Sühring",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Cenador de Amós",
+      "city": "Villaverde de Pontones",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin",
+      "sourcePage": 1
+    },
+    {
+      "name": "Martín Berasategui",
+      "city": "Lasarte - Oria",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Aponiente",
+      "city": "El Puerto de Santa María",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Casa Marcial",
+      "city": "Arriondas",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Cocina Hermanos Torres",
+      "city": "Barcelona",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Casa Perbellini 12 Apostoli",
+      "city": "Verona",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Uliassi",
+      "city": "Senigallia",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "La Rei Natura by Michelangelo Mammoliti",
+      "city": "Serralunga d'Alba",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Enrico Bartolini al Mudec",
+      "city": "Milan",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Calandre",
+      "city": "Rubano",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Da Vittorio",
+      "city": "Brusaporto",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Atelier Moessmer Norbert Niederkofler",
+      "city": "Brunico",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Sushi Sho",
+      "city": "New York",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Bernardin",
+      "city": "New York",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Jungsik New York",
+      "city": "New York",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Per Se",
+      "city": "New York",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Eleven Madison Park",
+      "city": "New York",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Smyth",
+      "city": "Chicago",
+      "country": "United States",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Kanda",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Azabu Kadowaki",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Myojaku",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "L'OSIER",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "L'Effervescence",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "RyuGin",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Joël Robuchon",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Sazenka",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Quintessence",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Kagurazaka Ishikawa",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Cheval Blanc by Peter Knogl",
+      "city": "Basel",
+      "country": "Switzerland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Schloss Schauenstein",
+      "city": "Fürstenau",
+      "country": "Switzerland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "The Japanese Restaurant",
+      "city": "Andermatt",
+      "country": "Switzerland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "De Librije",
+      "city": "Zwolle",
+      "country": "Netherlands",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Restaurant Bareiss",
+      "city": "Baiersbronn",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Restaurant Haerlin",
+      "city": "Hamburg",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Victor's Fine Dining by christian bau",
+      "city": "Perl",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "RE-NAA",
+      "city": "Stavanger",
+      "country": "Norway",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "La Vague d'Or - Cheval Blanc St-Tropez",
+      "city": "Saint-Tropez",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Pic",
+      "city": "Valence",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Louis XV - Alain Ducasse à l'Hôtel de Paris",
+      "city": "Monaco",
+      "country": "Monaco",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Christopher Coutanceau",
+      "city": "La Rochelle",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Cinq",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Restaurant Marcon",
+      "city": "Saint-Bonnet-le-Froid",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le 1947 à Cheval Blanc",
+      "city": "Courchevel",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Les Morainières",
+      "city": "Jongieux",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Coquillage",
+      "city": "Saint-Méloir-des-Ondes",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Auberge du Vieux Puits",
+      "city": "Fontjoncouse",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "L'Oustau de Baumanière",
+      "city": "Les Baux-de-Provence",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "Le Clos des Sens",
+      "city": "Annecy",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "La Marine",
+      "city": "L'Herbaudière",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/2",
+      "sourcePage": 2
+    },
+    {
+      "name": "La Table du Castellet",
+      "city": "Le Castellet",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Plénitude - Cheval Blanc Paris",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Moor Hall",
+      "city": "Aughton",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "DiverXO",
+      "city": "Madrid",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Villa Crespi",
+      "city": "Orta San Giulio",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Sven Wassmer Memories",
+      "city": "Bad Ragaz",
+      "country": "Switzerland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Restaurant de l'Hôtel de Ville",
+      "city": "Crissier",
+      "country": "Switzerland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Chao Shang Chao (Chaoyang)",
+      "city": "Beijing",
+      "country": "Chinese Mainland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Xin Rong Ji (Xinyuan South Road)",
+      "city": "Beijing",
+      "country": "Chinese Mainland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Trèsind Studio",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "FZN by Björn Frantzén",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Xin Rong Ji",
+      "city": "Chengdu",
+      "country": "Chinese Mainland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Zén",
+      "city": "Singapore",
+      "country": "Singapore",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Taïrroir",
+      "city": "Taipei",
+      "country": "Taiwan Region",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "L.A. Jordan",
+      "city": "Deidesheim",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "JAN",
+      "city": "Munich",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "The Table Kevin Fehling",
+      "city": "Hamburg",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Waldhotel Sonnora",
+      "city": "Dreis",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Tohru in der Schreiberei",
+      "city": "Munich",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "es:senz",
+      "city": "Grassau",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "schanz. restaurant.",
+      "city": "Piesport",
+      "country": "Germany",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Hiša Franko",
+      "city": "Kobarid",
+      "country": "Slovenia",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Frantzén",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Kadeau Copenhagen",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Jordnær",
+      "city": "Gentofte",
+      "country": "Denmark",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Maaemo",
+      "city": "Oslo",
+      "country": "Norway",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Boury",
+      "city": "Roeselare",
+      "country": "Belgium",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Zilte",
+      "city": "Antwerpen",
+      "country": "Belgium",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Kikunoi Honten",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Miyamaso",
+      "city": "Kyoto",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Evvai",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Tuju",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Taian Table",
+      "city": "Shanghai",
+      "country": "Chinese Mainland",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Jade Dragon",
+      "city": "Macau",
+      "country": "Macau SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "8 1/2 Otto e Mezzo - Bombana",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Caprice",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Ta Vie",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Robuchon au Dôme",
+      "city": "Macau",
+      "country": "Macau SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "T'ang Court",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Sushi Shikon",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Amador",
+      "city": "Vienna",
+      "country": "Austria",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Steirereck im Stadtpark",
+      "city": "Vienna",
+      "country": "Austria",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Le Pré Catelan",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Pierre Gagnaire",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Arpège",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Alléno Paris au Pavillon Ledoyen",
+      "city": "Paris",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Mirazur",
+      "city": "Menton",
+      "country": "France",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "Mingles",
+      "city": "Seoul",
+      "country": "South Korea",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/3",
+      "sourcePage": 3
+    },
+    {
+      "name": "L'Enclume",
+      "city": "Cartmel",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "The Ledbury",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "CORE by Clare Smyth",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Restaurant Gordon Ramsay",
+      "city": "London",
+      "country": "United Kingdom",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Sorn",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Azurmendi",
+      "city": "Larrabetzu",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Quique Dacosta",
+      "city": "Dénia",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Noor",
+      "city": "Córdoba",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Arzak",
+      "city": "Donostia / San Sebastián",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Disfrutar",
+      "city": "Barcelona",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "El Celler de Can Roca",
+      "city": "Girona",
+      "country": "Spain",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Osteria Francescana",
+      "city": "Modena",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "La Pergola",
+      "city": "Rome",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Dal Pescatore Santini",
+      "city": "Runate",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Enoteca Pinchiorri",
+      "city": "Florence",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Reale",
+      "city": "Castel di Sangro",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Piazza Duomo",
+      "city": "Alba",
+      "country": "Italy",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    },
+    {
+      "name": "Harutaka",
+      "city": "Tokyo",
+      "country": "Japan",
+      "stars": 3,
+      "source": "https://guide.michelin.com/sg/en/restaurants/3-stars-michelin/page/4",
+      "sourcePage": 4
+    }
+  ],
+  "note": "This is a source-linked snapshot, not a guarantee of current status in future guide editions. Chef associations are not inferred from restaurant names."
+}

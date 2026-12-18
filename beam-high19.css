@@ -1,0 +1,131 @@
+/* Beam High 19: site-wide, responsive, keyboard-accessible guide; every rule namespaced. */
+.lab-assist{position:fixed;right:clamp(10px,2.5vw,28px);bottom:clamp(10px,2.5vw,26px);z-index:2147482000;font:400 14px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:#f0f7ff}
+.lab-assist *{box-sizing:border-box}
+.lab-assist button,.lab-assist input{font:inherit}
+.lab-assist [hidden]{display:none!important}
+.lab-assist-fab{min-height:54px;display:flex;align-items:center;gap:.55rem;padding:.4rem .9rem .4rem .35rem;border:1px solid #8be7e2;border-radius:999px;background:linear-gradient(135deg,#0a2a45,#173c61);color:#fff;box-shadow:0 9px 35px #020817bd;cursor:pointer;font-weight:750}
+.lab-assist-fab .mq{width:42px;height:42px}
+.lab-assist-fab:hover,.lab-assist-fab[aria-expanded=true]{background:linear-gradient(135deg,#174e67,#24587c)}
+.lab-assist-panel{position:absolute;right:0;bottom:66px;width:min(390px,calc(100vw - 22px));max-height:min(660px,calc(100dvh - 86px));display:flex;flex-direction:column;overflow:hidden;border:1px solid #6ed5e5;border-radius:18px;background:#0a1a30;color:#f0f7ff;box-shadow:0 18px 55px #000b}
+.lab-assist-panel>header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 1rem;background:linear-gradient(100deg,#141A2E,#1d2440);border-bottom:1px solid #5083aa80}
+.lab-assist-who{display:flex;gap:.6rem;align-items:center}
+.lab-assist-who .mq{width:35px;height:35px}
+.lab-assist-who strong{font-size:1.05rem}
+.lab-assist-who em{font-style:normal;font-size:.76rem;opacity:.8}
+.lab-assist-x{width:34px;height:34px;border-radius:9px;border:1px solid #a6c6dc80;color:#fff;background:#102c48;cursor:pointer;font-size:1.5rem}
+.lab-assist-mode{margin:0;padding:.45rem 1rem;color:#d5e7f8;background:#102840;font-size:.76rem}
+.lab-assist-log{padding:1rem;overflow:auto;min-height:130px;max-height:320px;flex:1;scrollbar-color:#588ca5 #101e32}
+.lab-assist-msg{padding:.65rem .75rem;margin:0 0 .8rem;border-radius:12px;background:#182e45;border:1px solid #426e8b74;overflow-wrap:anywhere}
+.lab-assist-msg.you{background:#28476b;border-color:#668ab8;margin-left:1.4rem}
+.lab-assist-msg.bot{margin-right:.8rem}
+.lab-assist-msg p{margin:0 0 .55rem}.lab-assist-msg p:last-child{margin-bottom:0}
+.lab-assist-av{float:left;margin-right:.35rem}.lab-assist-av .mq{height:24px;width:24px}
+.lab-assist-link{display:block;margin-top:.5rem;padding:.5rem .65rem;color:#e9fcff!important;text-decoration:none!important;background:#174558;border:1px solid #4b9fa9;border-radius:8px}
+.lab-assist-link strong,.lab-assist-link span{display:block}.lab-assist-link span{font-size:.79rem;opacity:.88;line-height:1.4}
+.lab-assist-link:hover{background:#265d68}
+.lab-assist-chips,.lab-assist-tours{display:flex;flex-wrap:wrap;gap:.35rem;padding:.55rem .75rem;border-top:1px solid #48708b4a}
+.lab-assist-tours{background:#11253d}.lab-assist-tours>span{flex-basis:100%;font-size:.77rem;color:#c5dceb}
+.lab-assist-chips button,.lab-assist-tours button{background:#1c3d58;border:1px solid #5783a0;border-radius:99px;color:#f6fdff;padding:.38rem .58rem;font-size:.79rem;cursor:pointer}
+.lab-assist-chips button:hover,.lab-assist-tours button:hover{background:#2d6378}
+.lab-assist-form{display:flex;gap:.45rem;padding:.75rem;border-top:1px solid #466c8f;background:#12253b}
+.lab-assist-in{flex:1;min-width:0;border:1px solid #6d92b0;border-radius:9px;padding:.65rem .7rem;background:#f7fbff;color:#10243a}
+.lab-assist-go{border:1px solid #95e7da;border-radius:9px;padding:0 .9rem;background:#1c757b;color:#fff;font-weight:700;cursor:pointer}
+.lab-assist-go:disabled{opacity:.55;cursor:wait}
+.lab-assist-bubble{position:absolute;bottom:66px;right:0;max-width:240px;background:#112e48;color:#fff;border:1px solid #81c8d6;border-radius:12px;padding:.6rem .8rem;box-shadow:0 8px 24px #0007}
+.lab-assist :is(button,input,a):focus-visible{outline:3px solid #ffd874!important;outline-offset:2px!important}
+@media(max-width:480px){.lab-assist{right:9px;bottom:9px}.lab-assist-panel{bottom:62px;max-height:calc(100dvh - 77px)}.lab-assist-log{min-height:75px}.lab-assist-who em{display:none}}
+@media(max-height:620px){.lab-assist-panel{max-height:calc(100dvh - 75px)}.lab-assist-log{min-height:65px}}
+@media(prefers-reduced-motion:reduce){.lab-assist .mq,.lab-assist :is(button,a){animation:none!important;transition:none!important}}
+
+/* Remaining four legacy pages: visible keyboard jump to their main landmark. */
+.beam19-skip{position:fixed;top:10px;left:12px;z-index:2147482500;transform:translateY(-170%);padding:.65rem 1rem;background:#f6e7af;color:#08223d!important;border:2px solid #112e4a;border-radius:10px;font:700 15px system-ui,sans-serif}
+.beam19-skip:focus,.beam19-skip:focus-visible{transform:translateY(0);outline:3px solid #f8d263;outline-offset:2px}
+
+.lab-assist-privacy{margin:0;padding:.32rem 1rem;font-size:.7rem;line-height:1.3;color:#c5d5e7;background:#102840;border-top:1px solid #31537155}
+
+/* High 20: accessible visitor controls inside Beam. All settings are opt-in. */
+.lab-assist-preferences{border-top:1px solid #446b90;background:#0e2940;padding:.42rem .8rem}
+.lab-assist-preferences-toggle{border:1px solid #769cb0;background:#173c54;color:#fff;padding:.36rem .66rem;border-radius:8px;cursor:pointer;font-weight:700;font-size:.82rem}
+.lab-assist-preferences-toggle[aria-expanded="true"]{border-color:#abf6e8}
+.lab-assist-preferences-content{margin-top:.48rem;padding:.55rem .65rem;background:#0b2135;border:1px solid #38657b;border-radius:9px}
+.lab-assist-preferences-content>p{margin:.1rem 0 .55rem;color:#dceaf1;font-size:.76rem;line-height:1.5}
+.lab-assist-preferences-content .lab-assist-pref-note{color:#bed1de;font-size:.7rem;margin:.55rem 0 0}
+.lab-assist-preference-row{display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding:.27rem 0;font-size:.81rem}
+.lab-assist-preference-row button{min-width:56px;border:1px solid #81acbd;border-radius:7px;padding:.25rem .65rem;background:#183e57;color:#fff;cursor:pointer;font-weight:750}
+.lab-assist-preference-row button[aria-pressed="true"]{background:#a0e6d5;color:#062b3b;border-color:#b2f4e4}
+@media (max-height:650px){.lab-assist-preferences-content{max-height:25dvh;overflow:auto}}
+/* Text scaling is deliberately scoped to reading content, not spatial canvases or racing controls. */
+:root[data-lll-reading="large"]{font-size:112.5%}
+:root[data-lll-reading="large"] :where(main,[role="main"],article) :is(p,li,dd,dt,figcaption,summary,blockquote){font-size:clamp(16px,1.1em,24px);line-height:1.7!important}
+:root[data-lll-links="emphasize"] :where(main,[role="main"],article) a[href]{text-decoration:underline solid currentColor 2px!important;text-underline-offset:.22em!important}
+:root[data-lll-motion="reduce"] *,
+:root[data-lll-motion="reduce"] *::before,
+:root[data-lll-motion="reduce"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:0ms!important;scroll-behavior:auto!important}
+
+/* High 20 mobile layout regression: keep Ask field and tours reachable even when
+   the reading preferences are expanded; scroll preferences and suggestions. */
+.lab-assist-panel>.lab-assist-preferences{flex:0 1 auto;max-height:min(34dvh,208px);min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.lab-assist-panel>.lab-assist-chips{flex:0 1 auto;max-height:80px;min-height:0;overflow-y:auto}
+.lab-assist-panel>.lab-assist-tours{flex:0 1 auto;max-height:83px;min-height:0;overflow-y:auto}
+.lab-assist-panel>.lab-assist-log{flex:1 1 70px;min-height:65px;max-height:none}
+.lab-assist-panel>.lab-assist-form{flex:0 0 auto}
+@media(max-height:640px){
+  .lab-assist-panel>.lab-assist-preferences{max-height:27dvh}
+  .lab-assist-panel>.lab-assist-chips{max-height:55px}
+  .lab-assist-panel>.lab-assist-tours{max-height:54px}
+  .lab-assist-panel>.lab-assist-log{min-height:35px}
+}
+
+/* Session 2: conversational Beam. Suggestions and duplicate tour UI removed in
+   lab-assistant.js. Keep most of the popup available for actual conversation. */
+.lab-assist-panel{
+ width:min(500px,calc(100vw - 18px));
+ height:min(740px,calc(100dvh - 95px));
+ max-height:calc(100dvh - 95px);
+}
+.lab-assist-panel>.lab-assist-log{
+ flex:1 1 auto;
+ min-height:145px;
+ max-height:none;
+ overscroll-behavior:contain;
+}
+.lab-assist-panel>.lab-assist-preferences{flex:0 1 auto}
+.lab-assist-panel>.lab-assist-form{flex:0 0 auto}
+@media(max-width:480px){
+ .lab-assist-panel{
+  width:calc(100vw - 18px);
+  height:calc(100dvh - 80px);
+  max-height:calc(100dvh - 80px);
+  bottom:61px;
+ }
+ .lab-assist-panel>.lab-assist-log{min-height:140px}
+ .lab-assist-panel>header{padding:.55rem .8rem}
+ .lab-assist-form{padding:.55rem}
+}
+@media(max-height:450px){
+ .lab-assist-panel{height:calc(100dvh - 70px);max-height:calc(100dvh - 70px);bottom:56px}
+ .lab-assist-panel>.lab-assist-log{min-height:50px}
+}
+
+/* Keep the conversation primary; destination suggestions expand on request. */
+.lab-assist-destinations{display:flex;flex-wrap:wrap;gap:.35rem;clear:both}
+.lab-assist-destinations .lab-assist-link{flex:1 1 160px;min-width:0;margin:.2rem 0 0;padding:.35rem .5rem;font-size:.8rem;line-height:1.3}
+.lab-assist-more{clear:both;margin-top:.4rem;max-height:min(160px,22dvh);overflow:auto;overscroll-behavior:contain}
+.lab-assist-more summary{cursor:pointer;color:#b9edf2;font-size:.8rem;padding:.3rem 0}
+.lab-assist-more .lab-assist-link{font-size:.8rem;padding:.35rem .5rem;margin:.3rem 0}
+.lab-assist-preferences-content .lab-assist-privacy{padding:.5rem 0 0;background:transparent}
+.lab-assist-panel>.lab-assist-log{min-height:0;flex:1 1 0}
+.lab-assist-panel>.lab-assist-mode{flex:0 0 auto}
+.lab-assist-panel>.lab-assist-preferences{flex:0 0 auto;max-height:26dvh}
+@media(max-height:450px){.lab-assist-panel>header{padding:.3rem .65rem}.lab-assist-panel>.lab-assist-preferences{max-height:25dvh;padding:.25rem .65rem}.lab-assist-mode{padding:.2rem .65rem;font-size:.7rem}.lab-assist-preferences-toggle{padding:.2rem .5rem;font-size:.74rem}.lab-assist-form{padding:.4rem}.lab-assist-log{padding:.55rem}}
+
+/* T8cd: Beam curator follow-up chips */
+.lab-assist-suggest{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px 2px}
+.lab-assist-chip{font:inherit;font-size:.82rem;padding:5px 11px;border-radius:999px;border:1px solid #D4AF37;background:transparent;color:#f4e3a0;cursor:pointer}
+.lab-assist-chip:hover,.lab-assist-chip:focus-visible{background:#D4AF37;color:#0B1021;outline:none}
+
+/* T8dj: Beam hands the visitor to the Room Master / Wing Master of the room it just pointed to */
+.lab-assist-master{display:flex;align-items:center;gap:8px;margin:8px 0 0 38px;padding:4px 12px 4px 6px;border-radius:12px;border:1px solid #D4AF37;background:#141A2E;color:#fff;cursor:pointer;text-align:left;font:inherit}
+.lab-assist-master:hover,.lab-assist-master:focus-visible{background:#1d2747;outline:2px solid #D4AF3788}
+.lab-assist-master svg{flex:none;height:42px;width:auto;margin:-8px 0 -2px}
+.lab-assist-master b{display:block;font-size:.82rem}.lab-assist-master small{display:block;color:#c9d6e6;font-size:.7rem}

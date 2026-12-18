@@ -1,0 +1,1659 @@
+{
+  "asOf": "2026-10-28",
+  "scope": "Golden Globes official annual archives 1944–2026 and separate DeMille/Burnett recipient lists; comparative research only. Additional indexed ties and group honourees are reconciled in the separate individual-profile and independent-exception reports.",
+  "officialArchive": "https://goldenglobes.com/nominations/YYYY",
+  "officialLifetimeArchives": [
+    "https://goldenglobes.com/cecil-b-demille-award/",
+    "https://goldenglobes.com/carol-burnett-award/"
+  ],
+  "lifetimeOfficialListYearCorrections": [
+    {
+      "id": "demille",
+      "recipient": "Laurence Olivier",
+      "listYear": 1981,
+      "ceremonyYear": 1983,
+      "source": "https://goldenglobes.com/articles/golden-globe-moment-laurence-olivier-dustin-hoffman-1983/",
+      "reason": "The organiser list mistakenly repeats 1981; its own original-event account places Olivier at the 40th ceremony, 29 January 1983."
+    },
+    {
+      "id": "demille",
+      "recipient": "Eddie Murphy",
+      "listYear": 2022,
+      "ceremonyYear": 2023,
+      "source": "https://goldenglobes.com/video/eddie-murphy-80th-golden-globes-best-moments/",
+      "reason": "The organiser list labels Murphy 2022, but its account confirms acceptance at the 80th ceremony in January 2023."
+    }
+  ],
+  "archivePages": 83,
+  "officialDistinctHeadings": 95,
+  "officialWinningEntries": 1843,
+  "officialMappedWinningEntries": 1843,
+  "officialYearCategoriesWithIndexedCounterpart": 1843,
+  "officialCreditsWithInitialDirectMatch": 1843,
+  "officialLifetimeRecipients": 77,
+  "lifetimeMatched": 77,
+  "indexedRows": 2086,
+  "indexedCategoryCollections": 48,
+  "indexedRowsNotYetSourceReconciled": 156,
+  "indexedRowsPendingByCategory": {
+    "picture": 1,
+    "actor": 1,
+    "actress": 4,
+    "non-english": 21,
+    "supporting-actress": 1,
+    "supporting-actor": 1,
+    "song": 1,
+    "tv-actor": 4,
+    "tv-actress": 5,
+    "tv-supporting-actor": 4,
+    "tv-comedy": 1,
+    "tv-supporting-actress": 2,
+    "tv-limited": 2,
+    "tv-limited-actor": 1,
+    "new-star": 52,
+    "henrietta": 34,
+    "television-achievement": 17,
+    "documentary": 1,
+    "television-series": 1,
+    "special-achievement": 1,
+    "trailblazer-honor": 1
+  },
+  "indexedRowsPendingSamples": [
+    {
+      "id": "picture",
+      "year": 1949,
+      "subcategory": "",
+      "name": "The Treasure of the Sierra Madre",
+      "detail": ""
+    },
+    {
+      "id": "actor",
+      "year": 1984,
+      "subcategory": "Drama",
+      "name": "Tom Courtenay",
+      "detail": "The Dresser"
+    },
+    {
+      "id": "actress",
+      "year": 1978,
+      "subcategory": "Musical or Comedy",
+      "name": "Marsha Mason",
+      "detail": "The Goodbye Girl"
+    },
+    {
+      "id": "actress",
+      "year": 1979,
+      "subcategory": "Musical or Comedy",
+      "name": "Maggie Smith",
+      "detail": "California Suite"
+    },
+    {
+      "id": "actress",
+      "year": 1989,
+      "subcategory": "Drama",
+      "name": "Shirley MacLaine",
+      "detail": "Madame Sousatzka"
+    },
+    {
+      "id": "actress",
+      "year": 1989,
+      "subcategory": "Drama",
+      "name": "Sigourney Weaver",
+      "detail": "Gorillas in the Mist: The Adventure of Dian Fossey"
+    },
+    {
+      "id": "non-english",
+      "year": 1955,
+      "subcategory": "",
+      "name": "No Way Back",
+      "detail": "West Germany, Victor Vicas"
+    },
+    {
+      "id": "non-english",
+      "year": 1955,
+      "subcategory": "",
+      "name": "The Lady of the Camelias",
+      "detail": "Argentina, Ernesto Arancibia"
+    },
+    {
+      "id": "non-english",
+      "year": 1955,
+      "subcategory": "",
+      "name": "Twenty-Four Eyes",
+      "detail": "Japan, Keisuke Kinoshita"
+    },
+    {
+      "id": "non-english",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Eyes of Children",
+      "detail": "Japan, Yoshirô Kawazu"
+    },
+    {
+      "id": "non-english",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Ordet",
+      "detail": "Denmark, Carl Theodor Dreyer"
+    },
+    {
+      "id": "non-english",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Sons, Mothers and a General",
+      "detail": "West Germany, Laslo Benedek"
+    },
+    {
+      "id": "non-english",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Stella",
+      "detail": "Greece, Michael Cacoyannis"
+    },
+    {
+      "id": "non-english",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Finland, Erik Blomberg",
+      "detail": "The White Reindeer"
+    },
+    {
+      "id": "non-english",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Italy, King Vidor",
+      "detail": "War and Peace"
+    },
+    {
+      "id": "non-english",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Japan, Keisuke Kinoshita",
+      "detail": "The Rose On His Arm"
+    },
+    {
+      "id": "non-english",
+      "year": 1957,
+      "subcategory": "",
+      "name": "West Germany, Gottfried Reinhardt",
+      "detail": "Before Sundown"
+    },
+    {
+      "id": "non-english",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Japan, Heinosuke Gosho",
+      "detail": "Kiiroi karasu (Yellow Crow)"
+    },
+    {
+      "id": "non-english",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Mexico, Ismael Rodríguez",
+      "detail": "Tizoc"
+    },
+    {
+      "id": "non-english",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Italy, Yugoslavia, Giuseppe De Santis",
+      "detail": "The Year Long Road"
+    },
+    {
+      "id": "non-english",
+      "year": 1959,
+      "subcategory": "",
+      "name": "West Germany, Rolf Thiele",
+      "detail": "Rosemary"
+    },
+    {
+      "id": "non-english",
+      "year": 1960,
+      "subcategory": "",
+      "name": "Japan, Kon Ichikawa",
+      "detail": "Odd Obsession"
+    },
+    {
+      "id": "non-english",
+      "year": 1960,
+      "subcategory": "",
+      "name": "Sweden, Ingmar Bergman",
+      "detail": "Wild Strawberries"
+    },
+    {
+      "id": "non-english",
+      "year": 1960,
+      "subcategory": "",
+      "name": "West Germany, Bernhard Wicki",
+      "detail": "The Bridge"
+    },
+    {
+      "id": "non-english",
+      "year": 1960,
+      "subcategory": "",
+      "name": "West Germany, Kurt Hoffmann",
+      "detail": "Wir Wunderkinder (Aren't We Wonderful!)"
+    },
+    {
+      "id": "non-english",
+      "year": 1961,
+      "subcategory": "",
+      "name": "Sweden, Ingmar Bergman",
+      "detail": "The Virgin Spring"
+    },
+    {
+      "id": "non-english",
+      "year": 1973,
+      "subcategory": "",
+      "name": "Sweden, Jan Troell",
+      "detail": "New Land, The"
+    },
+    {
+      "id": "supporting-actress",
+      "year": 1971,
+      "subcategory": "",
+      "name": "Maureen Stapleton",
+      "detail": "Airport"
+    },
+    {
+      "id": "supporting-actor",
+      "year": 1980,
+      "subcategory": "",
+      "name": "Robert Duvall",
+      "detail": "Apocalypse Now"
+    },
+    {
+      "id": "song",
+      "year": 1989,
+      "subcategory": "",
+      "name": "\"Two Hearts\"",
+      "detail": "Buster"
+    },
+    {
+      "id": "tv-actor",
+      "year": 1962,
+      "subcategory": "",
+      "name": "John Daly",
+      "detail": ""
+    },
+    {
+      "id": "tv-actor",
+      "year": 1976,
+      "subcategory": "Drama",
+      "name": "Telly Savalas",
+      "detail": "Kojak"
+    },
+    {
+      "id": "tv-actor",
+      "year": 1989,
+      "subcategory": "Musical or Comedy",
+      "name": "Michael J. Fox",
+      "detail": "Family Ties"
+    },
+    {
+      "id": "tv-actor",
+      "year": 1989,
+      "subcategory": "Musical or Comedy",
+      "name": "Richard Mulligan",
+      "detail": "Empty Nest"
+    },
+    {
+      "id": "tv-actress",
+      "year": 1970,
+      "subcategory": "Musical or Comedy",
+      "name": "Julie Sommars",
+      "detail": "The Governor and J. J."
+    },
+    {
+      "id": "tv-actress",
+      "year": 1974,
+      "subcategory": "Musical or Comedy",
+      "name": "Jean Stapleton",
+      "detail": "All in the Family"
+    },
+    {
+      "id": "tv-actress",
+      "year": 1986,
+      "subcategory": "Musical or Comedy",
+      "name": "Estelle Getty",
+      "detail": "The Golden Girls"
+    },
+    {
+      "id": "tv-actress",
+      "year": 1988,
+      "subcategory": "Drama",
+      "name": "Susan Dey",
+      "detail": "L.A. Law"
+    },
+    {
+      "id": "tv-actress",
+      "year": 1991,
+      "subcategory": "Drama",
+      "name": "Sharon Gless",
+      "detail": "The Trials of Rosie O'Neill"
+    },
+    {
+      "id": "tv-supporting-actor",
+      "year": 1976,
+      "subcategory": "",
+      "name": "Tim Conway",
+      "detail": "The Carol Burnett Show"
+    },
+    {
+      "id": "tv-supporting-actor",
+      "year": 1980,
+      "subcategory": "",
+      "name": "Vic Tayback",
+      "detail": "Alice"
+    },
+    {
+      "id": "tv-supporting-actor",
+      "year": 1981,
+      "subcategory": "",
+      "name": "Vic Tayback",
+      "detail": "Alice"
+    },
+    {
+      "id": "tv-supporting-actor",
+      "year": 1999,
+      "subcategory": "",
+      "name": "Gregory Peck",
+      "detail": "Moby Dick"
+    },
+    {
+      "id": "tv-comedy",
+      "year": 1980,
+      "subcategory": "",
+      "name": "Taxi",
+      "detail": ""
+    },
+    {
+      "id": "tv-supporting-actress",
+      "year": 1981,
+      "subcategory": "",
+      "name": "Valerie Bertinelli",
+      "detail": "One Day at a Time"
+    },
+    {
+      "id": "tv-supporting-actress",
+      "year": 1999,
+      "subcategory": "",
+      "name": "Faye Dunaway",
+      "detail": "Gia"
+    },
+    {
+      "id": "tv-limited",
+      "year": 1982,
+      "subcategory": "",
+      "name": "East of Eden",
+      "detail": ""
+    },
+    {
+      "id": "tv-limited",
+      "year": 1988,
+      "subcategory": "",
+      "name": "Poor Little Rich Girl: The Barbara Hutton Story",
+      "detail": ""
+    },
+    {
+      "id": "tv-limited-actor",
+      "year": 1989,
+      "subcategory": "",
+      "name": "Stacy Keach",
+      "detail": "Hemingway"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actor",
+      "name": "Richard Egan",
+      "detail": "The Glory Brigade"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actor",
+      "name": "Richard Egan",
+      "detail": "The Kid from Left Field"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actor",
+      "name": "Steve Forrest",
+      "detail": "So Big"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actress",
+      "name": "Bella Darvi",
+      "detail": "The Egyptian"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actress",
+      "name": "Bella Darvi",
+      "detail": "Hell and High Water"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actress",
+      "name": "Pat Crowley",
+      "detail": "Forever Female"
+    },
+    {
+      "id": "new-star",
+      "year": 1954,
+      "subcategory": "Actress",
+      "name": "Pat Crowley",
+      "detail": "Money from Home"
+    },
+    {
+      "id": "new-star",
+      "year": 1955,
+      "subcategory": "Actor",
+      "name": "Jeff Richards",
+      "detail": "Seven Brides for Seven Brothers"
+    },
+    {
+      "id": "new-star",
+      "year": 1955,
+      "subcategory": "Actor",
+      "name": "Joe Adams",
+      "detail": "Carmen Jones"
+    },
+    {
+      "id": "new-star",
+      "year": 1955,
+      "subcategory": "Actress",
+      "name": "Kim Novak",
+      "detail": "Phffft!"
+    },
+    {
+      "id": "new-star",
+      "year": 1955,
+      "subcategory": "Actress",
+      "name": "Shirley MacLaine",
+      "detail": "The Trouble with Harry"
+    },
+    {
+      "id": "new-star",
+      "year": 1956,
+      "subcategory": "Actor",
+      "name": "Russ Tamblyn",
+      "detail": "Hit the Deck"
+    },
+    {
+      "id": "new-star",
+      "year": 1956,
+      "subcategory": "Actress",
+      "name": "Dana Wynter",
+      "detail": "The View from Pompey's Head"
+    },
+    {
+      "id": "new-star",
+      "year": 1956,
+      "subcategory": "Actress",
+      "name": "Victoria Shaw",
+      "detail": "The Eddy Duchin Story"
+    },
+    {
+      "id": "new-star",
+      "year": 1957,
+      "subcategory": "Actor",
+      "name": "John Kerr",
+      "detail": "Tea and Sympathy"
+    },
+    {
+      "id": "new-star",
+      "year": 1957,
+      "subcategory": "Actor",
+      "name": "Paul Newman",
+      "detail": "The Silver Chalice"
+    },
+    {
+      "id": "new-star",
+      "year": 1957,
+      "subcategory": "Actress",
+      "name": "Jayne Mansfield",
+      "detail": "The Girl Can't Help It"
+    },
+    {
+      "id": "new-star",
+      "year": 1957,
+      "subcategory": "Actress",
+      "name": "Natalie Wood",
+      "detail": "Rebel Without a Cause"
+    },
+    {
+      "id": "new-star",
+      "year": 1958,
+      "subcategory": "Actor",
+      "name": "John Saxon",
+      "detail": "This Happy Feeling"
+    },
+    {
+      "id": "new-star",
+      "year": 1958,
+      "subcategory": "Actor",
+      "name": "Patrick Wayne",
+      "detail": "The Searchers"
+    },
+    {
+      "id": "new-star",
+      "year": 1958,
+      "subcategory": "Actress",
+      "name": "Diane Varsi",
+      "detail": "Peyton Place"
+    },
+    {
+      "id": "new-star",
+      "year": 1958,
+      "subcategory": "Actress",
+      "name": "Sandra Dee",
+      "detail": "Until They Sail"
+    },
+    {
+      "id": "new-star",
+      "year": 1959,
+      "subcategory": "Actor",
+      "name": "Efrem Zimbalist Jr.",
+      "detail": "Too Much, Too Soon"
+    },
+    {
+      "id": "new-star",
+      "year": 1959,
+      "subcategory": "Actor",
+      "name": "John Gavin",
+      "detail": "A Time to Love and a Time to Die"
+    },
+    {
+      "id": "new-star",
+      "year": 1959,
+      "subcategory": "Actress",
+      "name": "Susan Kohner",
+      "detail": "The Gene Krupa Story"
+    },
+    {
+      "id": "new-star",
+      "year": 1959,
+      "subcategory": "Actress",
+      "name": "Tina Louise",
+      "detail": "God's Little Acre"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actor",
+      "name": "George Hamilton",
+      "detail": "Crime & Punishment, USA"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actor",
+      "name": "James Shigeta",
+      "detail": "The Crimson Kimono"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actor",
+      "name": "Troy Donahue",
+      "detail": "A Summer Place"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actress",
+      "name": "Janet Munro",
+      "detail": "Darby O'Gill and the Little People"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actress",
+      "name": "Stella Stevens",
+      "detail": "Say One for Me"
+    },
+    {
+      "id": "new-star",
+      "year": 1960,
+      "subcategory": "Actress",
+      "name": "Tuesday Weld",
+      "detail": "The Five Pennies"
+    },
+    {
+      "id": "new-star",
+      "year": 1961,
+      "subcategory": "Actor",
+      "name": "Mark Damon",
+      "detail": "House of Usher"
+    },
+    {
+      "id": "new-star",
+      "year": 1961,
+      "subcategory": "Actor",
+      "name": "Michael Callan",
+      "detail": "Because They're Young"
+    },
+    {
+      "id": "new-star",
+      "year": 1961,
+      "subcategory": "Actress",
+      "name": "Ina Balin",
+      "detail": "From the Terrace"
+    },
+    {
+      "id": "new-star",
+      "year": 1961,
+      "subcategory": "Actress",
+      "name": "Nancy Kwan",
+      "detail": "The World of Suzie Wong"
+    },
+    {
+      "id": "new-star",
+      "year": 1962,
+      "subcategory": "Actor",
+      "name": "Warren Beatty",
+      "detail": "Splendor in the Grass"
+    },
+    {
+      "id": "new-star",
+      "year": 1962,
+      "subcategory": "Actress",
+      "name": "Christine Kaufmann",
+      "detail": "Town Without Pity"
+    },
+    {
+      "id": "new-star",
+      "year": 1962,
+      "subcategory": "Actress",
+      "name": "Jane Fonda",
+      "detail": "Tall Story"
+    },
+    {
+      "id": "new-star",
+      "year": 1963,
+      "subcategory": "Actor",
+      "name": "Omar Sharif",
+      "detail": "Lawrence of Arabia"
+    },
+    {
+      "id": "new-star",
+      "year": 1963,
+      "subcategory": "Actor",
+      "name": "Peter O'Toole",
+      "detail": "Lawrence of Arabia"
+    },
+    {
+      "id": "new-star",
+      "year": 1963,
+      "subcategory": "Actor",
+      "name": "Terence Stamp",
+      "detail": "Billy Budd"
+    },
+    {
+      "id": "new-star",
+      "year": 1963,
+      "subcategory": "Actress",
+      "name": "Rita Tushingham",
+      "detail": "A Taste of Honey"
+    },
+    {
+      "id": "new-star",
+      "year": 1963,
+      "subcategory": "Actress",
+      "name": "Sue Lyon",
+      "detail": "Lolita"
+    },
+    {
+      "id": "new-star",
+      "year": 1964,
+      "subcategory": "Actor",
+      "name": "Robert Walker Jr.",
+      "detail": "The Ceremony"
+    },
+    {
+      "id": "new-star",
+      "year": 1964,
+      "subcategory": "Actor",
+      "name": "Stathis Giallelis",
+      "detail": "America, America"
+    },
+    {
+      "id": "new-star",
+      "year": 1964,
+      "subcategory": "Actress",
+      "name": "Tippi Hedren",
+      "detail": "The Birds"
+    },
+    {
+      "id": "new-star",
+      "year": 1964,
+      "subcategory": "Actress",
+      "name": "Ursula Andress",
+      "detail": "Dr. No"
+    },
+    {
+      "id": "new-star",
+      "year": 1965,
+      "subcategory": "Actor",
+      "name": "George Segal",
+      "detail": "The New Interns"
+    },
+    {
+      "id": "new-star",
+      "year": 1965,
+      "subcategory": "Actor",
+      "name": "Harve Presnell",
+      "detail": "The Unsinkable Molly Brown"
+    },
+    {
+      "id": "new-star",
+      "year": 1965,
+      "subcategory": "Actress",
+      "name": "Mary Ann Mobley",
+      "detail": "Get Yourself a College Girl!"
+    },
+    {
+      "id": "new-star",
+      "year": 1965,
+      "subcategory": "Actress",
+      "name": "Mia Farrow",
+      "detail": "Guns at Batasi"
+    },
+    {
+      "id": "henrietta",
+      "year": 1951,
+      "subcategory": "",
+      "name": "Jane Wyman",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1952,
+      "subcategory": "",
+      "name": "Esther Williams",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1953,
+      "subcategory": "",
+      "name": "Susan Hayward",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1954,
+      "subcategory": "",
+      "name": "Marilyn Monroe",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1954,
+      "subcategory": "",
+      "name": "Robert Taylor",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1955,
+      "subcategory": "",
+      "name": "Gregory Peck",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Marlon Brando",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Kim Novak",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Tony Curtis",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Rock Hudson",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1960,
+      "subcategory": "",
+      "name": "Rock Hudson",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1961,
+      "subcategory": "",
+      "name": "Rock Hudson",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1961,
+      "subcategory": "",
+      "name": "Tony Curtis",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1962,
+      "subcategory": "",
+      "name": "Marilyn Monroe",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1963,
+      "subcategory": "",
+      "name": "Rock Hudson",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1964,
+      "subcategory": "",
+      "name": "Sophia Loren",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1965,
+      "subcategory": "",
+      "name": "Sophia Loren",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1966,
+      "subcategory": "",
+      "name": "Natalie Wood",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1966,
+      "subcategory": "",
+      "name": "Paul Newman",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1967,
+      "subcategory": "",
+      "name": "Steve McQueen",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1968,
+      "subcategory": "",
+      "name": "Paul Newman",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1969,
+      "subcategory": "",
+      "name": "Sidney Poitier",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1969,
+      "subcategory": "",
+      "name": "Sophia Loren",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1970,
+      "subcategory": "",
+      "name": "Steve McQueen",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1971,
+      "subcategory": "",
+      "name": "Clint Eastwood",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1972,
+      "subcategory": "",
+      "name": "Charles Bronson",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1972,
+      "subcategory": "",
+      "name": "Sean Connery",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1973,
+      "subcategory": "",
+      "name": "Marlon Brando",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1974,
+      "subcategory": "",
+      "name": "Marlon Brando",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1975,
+      "subcategory": "",
+      "name": "Robert Redford",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1977,
+      "subcategory": "",
+      "name": "Sophia Loren",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1978,
+      "subcategory": "",
+      "name": "Robert Redford",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1979,
+      "subcategory": "",
+      "name": "John Travolta",
+      "detail": ""
+    },
+    {
+      "id": "henrietta",
+      "year": 1980,
+      "subcategory": "",
+      "name": "Roger Moore",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1956,
+      "subcategory": "",
+      "name": "Dinah Shore",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Cheyenne",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Matinee Theatre",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1957,
+      "subcategory": "",
+      "name": "Playhouse 90",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1957,
+      "subcategory": "",
+      "name": "The Mickey Mouse Club",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1957,
+      "subcategory": "",
+      "name": "This Is Your Life",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Eddie Fisher",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Jack Benny",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1958,
+      "subcategory": "",
+      "name": "Mike Wallace",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Ed Sullivan",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Loretta Young",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Paul Coates",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1959,
+      "subcategory": "",
+      "name": "Red Skelton",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1959,
+      "subcategory": "",
+      "name": "William Orr",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1961,
+      "subcategory": "",
+      "name": "Hong Kong",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1961,
+      "subcategory": "",
+      "name": "Walter Cronkite",
+      "detail": ""
+    },
+    {
+      "id": "television-achievement",
+      "year": 1961,
+      "subcategory": "",
+      "name": "William Hanna",
+      "detail": ""
+    },
+    {
+      "id": "documentary",
+      "year": 1973,
+      "subcategory": "",
+      "name": "Walls of Fire",
+      "detail": ""
+    },
+    {
+      "id": "television-series",
+      "year": 1962,
+      "subcategory": "",
+      "name": "What's My Line?",
+      "detail": ""
+    },
+    {
+      "id": "special-achievement",
+      "year": 1956,
+      "subcategory": "",
+      "name": "James Dean",
+      "detail": "East of Eden"
+    },
+    {
+      "id": "trailblazer-honor",
+      "year": 1956,
+      "subcategory": "American storytelling",
+      "name": "Walt Disney",
+      "detail": ""
+    }
+  ],
+  "officialCategoriesAbsentFromSiteIndex": [],
+  "missingIndexedOfficialEntries": 0,
+  "unindexedOfficialEntries": [],
+  "unmappedOfficialCategoryHeadings": [],
+  "issuesByType": {
+    "winner-credit-missing": 3,
+    "no-winner-markup": 5
+  },
+  "issues": [
+    {
+      "type": "winner-credit-missing",
+      "year": 1956,
+      "heading": "Special Achievement Award",
+      "review": {
+        "status": "independently-corroborated-official-profile-winner",
+        "explanation": "The republished annual winner name is blank, but the organiser’s James Dean profile, East of Eden film profile and 1956 event retrospective independently identify his posthumous Special Achievement Award. This is separate from Walt Disney’s 1956 Trailblazer honour."
+      }
+    },
+    {
+      "type": "winner-credit-missing",
+      "year": 1957,
+      "heading": "Television Achievement",
+      "review": {
+        "status": "corroborated-separate-honouree-profiles",
+        "explanation": "Five additional independently listed award-year winners are cross-checked in the recipient-profile report."
+      }
+    },
+    {
+      "type": "winner-credit-missing",
+      "year": 1961,
+      "heading": "Television Achievement",
+      "review": {
+        "status": "corroborated-separate-honouree-profiles",
+        "explanation": "The annual card omits the credited recipient; other official person/TV-show profiles establish the multiple winners."
+      }
+    },
+    {
+      "type": "no-winner-markup",
+      "year": 1962,
+      "heading": "Best Motion Picture - Musical or Comedy",
+      "review": {
+        "status": "superseded-by-separate-awards",
+        "explanation": "The same official year page separately awards Picture – Comedy to A Majority of One and Picture – Musical to West Side Story; the Lab retains both historical subcategories."
+      }
+    },
+    {
+      "type": "no-winner-markup",
+      "year": 1963,
+      "heading": "Best Motion Picture - Musical or Comedy",
+      "review": {
+        "status": "superseded-by-separate-awards",
+        "explanation": "The organiser year and individual film entries distinguish Picture – Comedy (That Touch of Mink) from Picture – Musical (The Music Man); the Lab retains both."
+      }
+    },
+    {
+      "type": "no-winner-markup",
+      "year": 1964,
+      "heading": "Foreign Film - English Language",
+      "review": {
+        "status": "unresolved-no-winner-shown",
+        "explanation": "The organiser lists the retired heading without a winner block, and the official Tom Jones film page calls that film a Nominee for this category. No unverified award or no-award declaration is inserted."
+      }
+    },
+    {
+      "type": "no-winner-markup",
+      "year": 1980,
+      "heading": "New Star Of The Year",
+      "review": {
+        "status": "superseded-by-separate-awards",
+        "explanation": "The same annual page marks the separate New Star – Actor and New Star – Actress winners; the generic heading has no winner."
+      }
+    },
+    {
+      "type": "no-winner-markup",
+      "year": 1988,
+      "heading": "Best Performance by an Actress In A Television Series - Drama",
+      "review": {
+        "status": "source-database-conflict-original-1988-winner-established",
+        "explanation": "The organiser annual page has no winner card and its Susan Dey profile calls her a 1988 nominee; contemporaneous 25 January 1988 LA Times ceremony coverage and filmed acceptance verify Susan Dey as the Drama TV Actress winner. The Lab now indexes that award but records the first-party HTML conflict."
+      }
+    }
+  ],
+  "sourceAnomaliesRemainingUnresolved": 1,
+  "sourceFieldsContradictedByContemporaryWitness": 1,
+  "unmatchedCreditExamples": [],
+  "annualInventoryVerified": false,
+  "fullProgrammeCertified": false,
+  "pageStats": [
+    {
+      "year": 1944,
+      "archiveCategories": 6,
+      "officialWinnerItems": 6
+    },
+    {
+      "year": 1945,
+      "archiveCategories": 6,
+      "officialWinnerItems": 6
+    },
+    {
+      "year": 1946,
+      "archiveCategories": 7,
+      "officialWinnerItems": 7
+    },
+    {
+      "year": 1947,
+      "archiveCategories": 8,
+      "officialWinnerItems": 8
+    },
+    {
+      "year": 1948,
+      "archiveCategories": 13,
+      "officialWinnerItems": 13
+    },
+    {
+      "year": 1949,
+      "archiveCategories": 12,
+      "officialWinnerItems": 12
+    },
+    {
+      "year": 1950,
+      "archiveCategories": 14,
+      "officialWinnerItems": 14
+    },
+    {
+      "year": 1951,
+      "archiveCategories": 15,
+      "officialWinnerItems": 15
+    },
+    {
+      "year": 1952,
+      "archiveCategories": 18,
+      "officialWinnerItems": 18
+    },
+    {
+      "year": 1953,
+      "archiveCategories": 19,
+      "officialWinnerItems": 19
+    },
+    {
+      "year": 1954,
+      "archiveCategories": 15,
+      "officialWinnerItems": 15
+    },
+    {
+      "year": 1955,
+      "archiveCategories": 17,
+      "officialWinnerItems": 17
+    },
+    {
+      "year": 1956,
+      "archiveCategories": 18,
+      "officialWinnerItems": 17
+    },
+    {
+      "year": 1957,
+      "archiveCategories": 20,
+      "officialWinnerItems": 19
+    },
+    {
+      "year": 1958,
+      "archiveCategories": 17,
+      "officialWinnerItems": 17
+    },
+    {
+      "year": 1959,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1960,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1961,
+      "archiveCategories": 21,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1962,
+      "archiveCategories": 23,
+      "officialWinnerItems": 22
+    },
+    {
+      "year": 1963,
+      "archiveCategories": 28,
+      "officialWinnerItems": 27
+    },
+    {
+      "year": 1964,
+      "archiveCategories": 22,
+      "officialWinnerItems": 21
+    },
+    {
+      "year": 1965,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1966,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1967,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1968,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1969,
+      "archiveCategories": 20,
+      "officialWinnerItems": 20
+    },
+    {
+      "year": 1970,
+      "archiveCategories": 23,
+      "officialWinnerItems": 23
+    },
+    {
+      "year": 1971,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1972,
+      "archiveCategories": 26,
+      "officialWinnerItems": 26
+    },
+    {
+      "year": 1973,
+      "archiveCategories": 28,
+      "officialWinnerItems": 28
+    },
+    {
+      "year": 1974,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1975,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1976,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1977,
+      "archiveCategories": 26,
+      "officialWinnerItems": 26
+    },
+    {
+      "year": 1978,
+      "archiveCategories": 21,
+      "officialWinnerItems": 21
+    },
+    {
+      "year": 1979,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1980,
+      "archiveCategories": 26,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1981,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1982,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1983,
+      "archiveCategories": 26,
+      "officialWinnerItems": 26
+    },
+    {
+      "year": 1984,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1985,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1986,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1987,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1988,
+      "archiveCategories": 24,
+      "officialWinnerItems": 23
+    },
+    {
+      "year": 1989,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1990,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1991,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1992,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1993,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 1994,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1995,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1996,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1997,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1998,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 1999,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2000,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2001,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2002,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2003,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2004,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2005,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2006,
+      "archiveCategories": 24,
+      "officialWinnerItems": 24
+    },
+    {
+      "year": 2007,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2008,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2009,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2010,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2011,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2012,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2013,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2014,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2015,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2016,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2017,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2018,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2019,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2020,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2021,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2022,
+      "archiveCategories": 25,
+      "officialWinnerItems": 25
+    },
+    {
+      "year": 2023,
+      "archiveCategories": 27,
+      "officialWinnerItems": 27
+    },
+    {
+      "year": 2024,
+      "archiveCategories": 27,
+      "officialWinnerItems": 27
+    },
+    {
+      "year": 2025,
+      "archiveCategories": 27,
+      "officialWinnerItems": 27
+    },
+    {
+      "year": 2026,
+      "archiveCategories": 28,
+      "officialWinnerItems": 28
+    }
+  ]
+}

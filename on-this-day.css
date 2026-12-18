@@ -1,0 +1,28 @@
+.otd{margin:1rem 0;padding:1rem;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.04);color:inherit}
+.otd-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:.6rem 0}
+.otd-bar label{display:flex;flex-direction:column;font-size:.8rem;gap:.2rem}
+.otd-bar select,.otd-bar input{min-height:40px;padding:.3rem .5rem;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:inherit;font:inherit;max-width:100%}
+.otd-s{flex:1 1 220px}.otd-s input{width:100%;box-sizing:border-box}
+.otd-btn,.otd-go{min-height:40px;padding:.3rem .8rem;border-radius:8px;border:1px solid #d9b45a;background:rgba(217,180,90,.15);color:inherit;cursor:pointer;font:inherit}
+.otd-go{min-height:30px;padding:.1rem .5rem;font-size:.8rem}
+.otd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.otd-col h3{margin:.2rem 0 .4rem;font-size:1rem}.otd-col small{opacity:.7}
+.otd-col ul,.otd-res{margin:0;padding-left:1.1rem}.otd-res{list-style:none;padding:0}
+.otd li{margin:.3rem 0;line-height:1.4;overflow-wrap:anywhere}
+.otd-none,.otd-note{opacity:.75;font-size:.85rem}
+.otd-link{color:#d9b45a}
+@media(max-width:760px){.otd-grid{grid-template-columns:1fr}}
+.otd-un{margin-top:1rem;padding:.8rem 1rem;border:1px solid rgba(120,170,255,.4);border-radius:10px;background:rgba(60,110,200,.1)}.otd-un h3{margin:.1rem 0 .4rem;font-size:1rem}.otd-un ul{margin:0;padding-left:1.1rem}.otd-un li{margin:.3rem 0}.otd-un li span{display:block;opacity:.8;font-size:.9rem}.otd-unnote{font-size:.85rem;opacity:.8;margin:.5rem 0 0}
+.otd-unt{display:block;font-style:normal;font-size:.75rem;opacity:.75;margin-top:2px}
+
+/* T20: People Registry births and deaths */
+.otd-pp{margin-top:1.25rem;padding-top:1rem;border-top:1px solid rgba(216,180,106,.25)}
+.otd-pp h3{margin:0 0 .6rem}
+.otd-pp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem 2rem}
+.otd-pp h4{margin:0 0 .4rem;font-size:1rem;color:#d8b46a}
+.otd-pp h4 small{color:inherit;opacity:.7;font-weight:500}
+.otd-pp ul{list-style:none;margin:0;padding:0}
+.otd-pp li{padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,.06);line-height:1.4}
+.otd-pp li b{display:inline-block;min-width:3.2em;font-variant-numeric:tabular-nums}
+.otd-pp a{color:inherit;text-decoration-color:rgba(216,180,106,.6);text-underline-offset:3px}
+.otd-pp details summary{cursor:pointer;padding:.45rem 0;color:#d8b46a;min-height:44px;display:flex;align-items:center}

@@ -1,0 +1,809 @@
+{
+  "asOf": "2026-10-28",
+  "programme": "latin-grammys",
+  "status": "partial_source_verified_not_historically_certified",
+  "currentYear": 2026,
+  "currentYearCeremony": "2026-11-12",
+  "sourceCategories": "https://www.latingrammy.com/en/awards/categories/",
+  "original2025Winners": "https://www.latingrammy.com/en/awards/26th-annual-latin-grammy-awards-2025/",
+  "competitionCategories2026": 60,
+  "2026Categories": [
+    {
+      "number": 1,
+      "name": "Record Of The Year",
+      "field": "General",
+      "siteHistoricalCategoryId": "record",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 2,
+      "name": "Album Of The Year",
+      "field": "General",
+      "siteHistoricalCategoryId": "album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 3,
+      "name": "Song Of The Year",
+      "field": "General",
+      "siteHistoricalCategoryId": "song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 4,
+      "name": "Best New Artist",
+      "field": "General",
+      "siteHistoricalCategoryId": "new-artist",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 5,
+      "name": "Best Contemporary Pop Album",
+      "field": "Pop",
+      "siteHistoricalCategoryId": "pop-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 6,
+      "name": "Best Traditional Pop Album",
+      "field": "Pop",
+      "siteHistoricalCategoryId": "traditional-pop-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 7,
+      "name": "Best Pop Song",
+      "field": "Pop",
+      "siteHistoricalCategoryId": "pop-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 8,
+      "name": "Best Electronic Music Performance",
+      "field": "Electronic",
+      "siteHistoricalCategoryId": "electronic-performance",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 9,
+      "name": "Best Urban Performance",
+      "field": "Urban",
+      "siteHistoricalCategoryId": "urban-fusion",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 10,
+      "name": "Best Reggaeton Performance",
+      "field": "Urban",
+      "siteHistoricalCategoryId": "reggaeton",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 11,
+      "name": "Best Urban Music Album",
+      "field": "Urban",
+      "siteHistoricalCategoryId": "urban-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 12,
+      "name": "Best Rap/Hip Hop Song",
+      "field": "Urban",
+      "siteHistoricalCategoryId": "rap-hip-hop-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 13,
+      "name": "Best Urban Song",
+      "field": "Urban",
+      "siteHistoricalCategoryId": "urban-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 14,
+      "name": "Best Rock Album",
+      "field": "Rock",
+      "siteHistoricalCategoryId": "rock-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 15,
+      "name": "Best Rock Song",
+      "field": "Rock",
+      "siteHistoricalCategoryId": "rock-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 16,
+      "name": "Best Pop/Rock Album",
+      "field": "Rock",
+      "siteHistoricalCategoryId": "pop-rock-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 17,
+      "name": "Best Pop/Rock Song",
+      "field": "Rock",
+      "siteHistoricalCategoryId": "pop-rock-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 18,
+      "name": "Best Alternative Music Album",
+      "field": "Alternative",
+      "siteHistoricalCategoryId": "alternative-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 19,
+      "name": "Best Alternative Song",
+      "field": "Alternative",
+      "siteHistoricalCategoryId": "alternative-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 20,
+      "name": "Best Salsa Album",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "salsa-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 21,
+      "name": "Best Cumbia/Vallenato Album",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "cumbia-vallenato-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 22,
+      "name": "Best Merengue/Bachata Album",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "merengue-bachata-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 23,
+      "name": "Best Traditional Tropical Album",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "traditional-tropical-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 24,
+      "name": "Best Contemporary Tropical Album",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "contemporary-tropical-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 25,
+      "name": "Best Tropical Song",
+      "field": "Tropical",
+      "siteHistoricalCategoryId": "tropical-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 26,
+      "name": "Best Singer-Songwriter Album",
+      "field": "Singer-Songwriter",
+      "siteHistoricalCategoryId": "singer-songwriter-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 27,
+      "name": "Best Singer-Songwriter Song",
+      "field": "Singer-Songwriter",
+      "siteHistoricalCategoryId": "singer-songwriter-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 28,
+      "name": "Best Ranchero/Mariachi Album",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "ranchero-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 29,
+      "name": "Best Banda Album",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "banda-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 30,
+      "name": "Best Tejano Album",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "tejano-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 31,
+      "name": "Best Norteño Album",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "norteno-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 32,
+      "name": "Best Contemporary Mexican Music Album",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "contemporary-mexican-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 33,
+      "name": "Best Regional Song",
+      "field": "Regional Mexican",
+      "siteHistoricalCategoryId": "regional-mexican-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 34,
+      "name": "Best Instrumental Album",
+      "field": "Instrumental",
+      "siteHistoricalCategoryId": "instrumental-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 35,
+      "name": "Best Folk Album",
+      "field": "Traditional",
+      "siteHistoricalCategoryId": "folk-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 36,
+      "name": "Best Tango Album",
+      "field": "Traditional",
+      "siteHistoricalCategoryId": "tango-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 37,
+      "name": "Best Flamenco Album",
+      "field": "Traditional",
+      "siteHistoricalCategoryId": "flamenco-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 38,
+      "name": "Best Roots Song",
+      "field": "Traditional",
+      "siteHistoricalCategoryId": "roots-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 39,
+      "name": "Best Latin Jazz/Jazz Album",
+      "field": "Jazz",
+      "siteHistoricalCategoryId": "jazz-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 40,
+      "name": "Best Christian Album (Spanish Language)",
+      "field": "Christian",
+      "siteHistoricalCategoryId": "christian-spanish",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 41,
+      "name": "Best Portuguese Language Christian Album",
+      "field": "Christian",
+      "siteHistoricalCategoryId": "christian-portuguese",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 42,
+      "name": "Best Portuguese Language Contemporary Pop Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "portuguese-contemporary-pop",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 43,
+      "name": "Best Portuguese Language Rock or Alternative Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "portuguese-rock-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 44,
+      "name": "Best Portuguese Language Urban Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": null,
+      "siteHasPastWinnerCategory": false,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 45,
+      "name": "Best Samba/Pagode Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "samba-pagode-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 46,
+      "name": "Best MPB (Musica Popular Brasileira)/MAPB (Música Afro Portuguesa Brasileira) Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "mpb-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 47,
+      "name": "Best Sertaneja Music Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "sertaneja-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 48,
+      "name": "Best Portuguese Language Roots Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "portuguese-roots",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 49,
+      "name": "Best Portuguese Language Song",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": "portuguese-song",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 50,
+      "name": "Best Children’s Album",
+      "field": "Children’s",
+      "siteHistoricalCategoryId": "childrens-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 51,
+      "name": "Best Classical Album",
+      "field": "Classical",
+      "siteHistoricalCategoryId": "classical-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 52,
+      "name": "Best Classical Composition",
+      "field": "Classical",
+      "siteHistoricalCategoryId": "classical-contemporary-composition",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 53,
+      "name": "Best Music For Visual Media",
+      "field": "Visual Media",
+      "siteHistoricalCategoryId": "music-visual-media",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 54,
+      "name": "Best Arrangement",
+      "field": "Arranging",
+      "siteHistoricalCategoryId": "arrangement",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 55,
+      "name": "Best Recording Package",
+      "field": "Recording Package",
+      "siteHistoricalCategoryId": "recording-package",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 56,
+      "name": "Songwriter of the Year",
+      "field": "Songwriter",
+      "siteHistoricalCategoryId": "songwriter-of-year",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 57,
+      "name": "Best Engineered Album",
+      "field": "Production",
+      "siteHistoricalCategoryId": "engineered-album",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 58,
+      "name": "Producer of the Year",
+      "field": "Production",
+      "siteHistoricalCategoryId": "producer",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 59,
+      "name": "Best Short Form Music Video",
+      "field": "Music Video",
+      "siteHistoricalCategoryId": "short-video",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    },
+    {
+      "number": 60,
+      "name": "Best Long Form Music Video",
+      "field": "Music Video",
+      "siteHistoricalCategoryId": "long-video",
+      "siteHasPastWinnerCategory": true,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    }
+  ],
+  "2026CategoriesWithoutMatchingHistoricalWinnerCollection": [
+    {
+      "number": 44,
+      "name": "Best Portuguese Language Urban Album",
+      "field": "Portuguese Language",
+      "siteHistoricalCategoryId": null,
+      "siteHasPastWinnerCategory": false,
+      "source": "https://www.latingrammy.com/en/awards/categories/",
+      "status2026": "nominations_announced_not_yet_awarded"
+    }
+  ],
+  "restoredCategoryCount": 17,
+  "restoredWinnerRowCount": 65,
+  "sourceBackedRestorations": [
+    {
+      "id": "electronic-performance",
+      "label": "Best Latin Electronic Music Performance",
+      "years": [
+        2024,
+        2025
+      ],
+      "winnerRecords": 2,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-latin-electronic-music-performance/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-latin-electronic-music-performance/",
+      "note": "2026 organizer uses shortened Best Electronic Music Performance category label"
+    },
+    {
+      "id": "rap-hip-hop-song",
+      "label": "Best Rap/Hip Hop Song",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 6,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-rap-hip-hop-song/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-rap-hip-hop-song/",
+      "note": "Songwriting prize; recipient attribution may include credited songwriters"
+    },
+    {
+      "id": "pop-rock-song",
+      "label": "Best Pop/Rock Song",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 6,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-pop-rock-song/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-pop-rock-song/",
+      "note": "Historical title verified in original ceremony list"
+    },
+    {
+      "id": "traditional-tropical-album",
+      "label": "Best Traditional Tropical Album",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-traditional-tropical-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-traditional-tropical-album/",
+      "note": ""
+    },
+    {
+      "id": "contemporary-tropical-album",
+      "label": "Best Contemporary Tropical Album",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-contemporary-tropical-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-contemporary-tropical-album/",
+      "note": ""
+    },
+    {
+      "id": "singer-songwriter-song",
+      "label": "Best Singer-Songwriter Song",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-singer-songwriter-song/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-singer-songwriter-song/",
+      "note": ""
+    },
+    {
+      "id": "tejano-album",
+      "label": "Best Tejano Album",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-tejano-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-tejano-album/",
+      "note": ""
+    },
+    {
+      "id": "contemporary-mexican-album",
+      "label": "Best Contemporary Mexican Music Album",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-contemporary-mexican-music-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-contemporary-mexican-music-album/",
+      "note": ""
+    },
+    {
+      "id": "roots-song",
+      "label": "Best Roots Song",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-roots-song/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-roots-song/",
+      "note": "Songwriter award"
+    },
+    {
+      "id": "portuguese-contemporary-pop",
+      "label": "Best Portuguese Language Contemporary Pop Album",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 10,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-contemporary-pop-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-contemporary-pop-album/",
+      "note": "2016–2025 historical official category timeline"
+    },
+    {
+      "id": "portuguese-urban-performance",
+      "label": "Best Portuguese Language Urban Performance",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 3,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-urban-performance/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-urban-performance/",
+      "note": "2026 organizer now lists Urban Album, not this former performance category"
+    },
+    {
+      "id": "portuguese-roots",
+      "label": "Best Portuguese Language Roots Album",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 8,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-roots-album/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-portuguese-language-roots-album/",
+      "note": "2018–2025 historical official category timeline"
+    },
+    {
+      "id": "classical-contemporary-composition",
+      "label": "Best Classical Contemporary Composition",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 11,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-classical-contemporary-composition/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-classical-contemporary-composition/",
+      "note": "2026 category renamed Best Classical Composition; do not infer missing 2019 winner"
+    },
+    {
+      "id": "music-visual-media",
+      "label": "Best Music For Visual Media",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-music-for-visual-media/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-music-for-visual-media/",
+      "note": "Introduced in 2025"
+    },
+    {
+      "id": "recording-package",
+      "label": "Best Recording Package",
+      "years": [
+        2025
+      ],
+      "winnerRecords": 1,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-recording-package/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-recording-package/",
+      "note": "Artwork credited to art directors"
+    },
+    {
+      "id": "arrangement",
+      "label": "Best Arrangement",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 8,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/best-arrangement/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/best-arrangement/",
+      "note": "2018–2025 original-year history"
+    },
+    {
+      "id": "songwriter-of-year",
+      "label": "Songwriter of the Year",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "winnerRecords": 3,
+      "organizerSource": "https://www.latingrammy.com/en/awards/categories/songwriter-of-the-year/2025/",
+      "organizerHistory": "https://www.latingrammy.com/en/awards/categories/songwriter-of-the-year/",
+      "note": "2023–2025 original-year history"
+    }
+  ],
+  "caveats": [
+    "2026 nominees are not winners. No 2026 winner rows were created.",
+    "Individual restored winner rows were transcribed from the organiser 2025 ceremony and original year-by-year category tables. Earlier year coverage for each category still requires individual audit.",
+    "The 2026 renamed Portuguese Language Urban Album is distinct from the 2025 Urban Performance category; it is represented here as an announced category without fabricated winners.",
+    "2026 Best Classical Composition and Best Electronic Music Performance are recorded as current labels with historic predecessor associations, not presumed exact historical taxonomy.",
+    "Full programme certification remains withheld."
+  ]
+}

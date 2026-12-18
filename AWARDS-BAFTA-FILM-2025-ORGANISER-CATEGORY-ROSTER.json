@@ -1,0 +1,142 @@
+{
+  "year": 2025,
+  "scope": "All 2025 EE BAFTA Film prize categories including Fellowship, outstanding contribution and Rising Star, NOT BAFTA TV/Games/history.",
+  "officialSource": "https://www.bafta.org/awards/film/?award-year=2025",
+  "categoryCrosswalk": [
+    {
+      "sourceHeading": "Best Film",
+      "siteCategoryId": "film"
+    },
+    {
+      "sourceHeading": "Director",
+      "siteCategoryId": "director"
+    },
+    {
+      "sourceHeading": "Leading Actor",
+      "siteCategoryId": "actor"
+    },
+    {
+      "sourceHeading": "Leading Actress",
+      "siteCategoryId": "actress"
+    },
+    {
+      "sourceHeading": "Supporting Actor",
+      "siteCategoryId": "supporting-actor"
+    },
+    {
+      "sourceHeading": "Supporting Actress",
+      "siteCategoryId": "supporting-actress"
+    },
+    {
+      "sourceHeading": "EE Rising Star Award",
+      "siteCategoryId": "rising-star"
+    },
+    {
+      "sourceHeading": "Original Screenplay",
+      "siteCategoryId": "original-screenplay"
+    },
+    {
+      "sourceHeading": "Adapted Screenplay",
+      "siteCategoryId": "adapted-screenplay"
+    },
+    {
+      "sourceHeading": "British Short Film",
+      "siteCategoryId": "short-film"
+    },
+    {
+      "sourceHeading": "Outstanding British Film",
+      "siteCategoryId": "british-film"
+    },
+    {
+      "sourceHeading": "Documentary",
+      "siteCategoryId": "documentary"
+    },
+    {
+      "sourceHeading": "Film Not in the English Language",
+      "siteCategoryId": "not-english"
+    },
+    {
+      "sourceHeading": "British Short Animation",
+      "siteCategoryId": "short-animation"
+    },
+    {
+      "sourceHeading": "Animated Film",
+      "siteCategoryId": "animated"
+    },
+    {
+      "sourceHeading": "Outstanding Debut By A British Writer, Director or Producer",
+      "siteCategoryId": "debut"
+    },
+    {
+      "sourceHeading": "Children’s & Family Film",
+      "siteCategoryId": "children"
+    },
+    {
+      "sourceHeading": "Cinematography",
+      "siteCategoryId": "cinematography"
+    },
+    {
+      "sourceHeading": "Production Design",
+      "siteCategoryId": "production-design"
+    },
+    {
+      "sourceHeading": "Costume Design",
+      "siteCategoryId": "costume"
+    },
+    {
+      "sourceHeading": "Editing",
+      "siteCategoryId": "editing"
+    },
+    {
+      "sourceHeading": "Sound",
+      "siteCategoryId": "sound"
+    },
+    {
+      "sourceHeading": "Original Score",
+      "siteCategoryId": "music"
+    },
+    {
+      "sourceHeading": "Make Up & Hair",
+      "siteCategoryId": "makeup"
+    },
+    {
+      "sourceHeading": "Special Visual Effects",
+      "siteCategoryId": "vfx"
+    },
+    {
+      "sourceHeading": "Casting",
+      "siteCategoryId": "casting"
+    },
+    {
+      "sourceHeading": "Fellowship",
+      "siteCategoryId": "fellowship"
+    },
+    {
+      "sourceHeading": "Outstanding British Contribution To Cinema",
+      "siteCategoryId": "british-contribution"
+    }
+  ],
+  "originalSourceWinnerExamples": [
+    {
+      "id": "film",
+      "recipient": "Conclave"
+    },
+    {
+      "id": "director",
+      "recipient": "Brady Corbet"
+    },
+    {
+      "id": "fellowship",
+      "recipient": "Warwick Davis"
+    },
+    {
+      "id": "british-contribution",
+      "recipient": "MediCinema"
+    },
+    {
+      "id": "rising-star",
+      "recipient": "David Jonsson"
+    }
+  ],
+  "allHistoricalBAFTACategoryYearsVerified": false
+}

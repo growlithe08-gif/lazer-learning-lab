@@ -1,0 +1,14 @@
+/* Wing skin trim: matches the roof colour and slate walls of the wing's building on the Floating Island map */
+html.lll-wing-skin .lll-wing-label{display:inline-flex;align-items:center;gap:10px;border-color:var(--wing-color)!important;background:linear-gradient(90deg,var(--wing-shade),rgba(11,16,33,.85))!important;box-shadow:0 3px 0 var(--wing-color),0 8px 18px rgba(0,0,0,.35);border-radius:10px;padding:6px 14px 6px 8px}
+html.lll-wing-skin .lll-wing-label b{color:var(--wing-color)}
+html.lll-wing-skin .lll-wing-emblem{flex:none;display:block}
+html.lll-wing-skin main>header:first-of-type,html.lll-wing-skin main .hero:first-of-type,html.lll-wing-skin main .lll-imm-hero:first-of-type{border-top:4px solid var(--wing-color);box-shadow:inset 0 14px 28px -18px var(--wing-color)}
+html.lll-wing-skin .eyebrow{color:var(--wing-color)}
+
+/* T8az: the wing's Mini City building carried through the page: roof slab banner, wall-and-roof card edges, accented section heads */
+html.lll-wing-skin main::before{content:"";display:block;height:16px;margin:0 auto 10px;max-width:min(1180px,96vw);background:linear-gradient(180deg,var(--wing-roof,#fff) 0 58%,var(--wing-color) 58% 100%);clip-path:polygon(0 100%,2.2% 0,97.8% 0,100% 100%);border-radius:3px;box-shadow:0 6px 10px -4px rgba(0,0,0,.5)}
+html.lll-wing-skin main::after{content:"";display:block;height:6px;max-width:min(1180px,96vw);margin:26px auto 0;background:linear-gradient(90deg,var(--wing-side),var(--wing-color),var(--wing-side));border-radius:3px}
+html.lll-wing-skin .lllx-card,html.lll-wing-skin .card,html.lll-wing-skin details,html.lll-wing-skin .panel,html.lll-wing-skin .fn-card,html.lll-wing-skin .zoo-card,html.lll-wing-skin article{border-color:color-mix(in srgb,var(--wing-color) 45%,transparent);border-top:3px solid var(--wing-color);box-shadow:0 4px 0 var(--wing-side),0 10px 18px rgba(0,0,0,.28)}
+html.lll-wing-skin main h2{border-bottom:2px solid color-mix(in srgb,var(--wing-color) 55%,transparent);padding-bottom:.25em}
+html.lll-wing-skin main h2::before{content:"";display:inline-block;width:.55em;height:.55em;margin-right:.45em;background:var(--wing-color);transform:skewY(-20deg);border-radius:1px;vertical-align:baseline}
+html.lll-wing-skin .lllx-btn,html.lll-wing-skin button.on,html.lll-wing-skin a.btn{border-color:var(--wing-color)}

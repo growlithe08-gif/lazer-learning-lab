@@ -1,0 +1,77 @@
+/* T24 · Clay-diorama interior framing.
+   Loaded by lll-exhibit.js on Awards (Wing 03), Sports & leagues (Wing 06), World & travel (Wing 05),
+   Makers, Moments and People (Wing 07) and the ledger rooms. html.lx-clay is set by the same script, so pages
+   that never load the entrance band are untouched. Only frames change: text, tables and data are not restyled.
+   Look: chunky bevelled clay-slate plinth cards, a warm gold rim light along the top edge, and a round
+   themed wing medallion before each section heading. */
+html.lx-clay {
+  --cl-slate: #1c2536;
+  --cl-slate-2: #141b29;
+  --cl-rim: rgba(216, 180, 106, .55);
+  --cl-rim-soft: rgba(216, 180, 106, .18);
+  --cl-ease: cubic-bezier(.23, 1, .32, 1);
+}
+
+/* plinth cards */
+html.lx-clay main :is(
+  .award-card, .archive-person, .circuit-card, .venue-card, .lllx-card, .lll-cmp-card, .scr-card, .fm-card,
+  .reg-item, .ally-panel, .archive-month, .ag-hall, .emb-hall, .sports-recent-championship-profiles,
+  .sport-table-wrap, .table-wrap, .otd, .otd-un, .tm-col, .sfx-file, .card, .panel, .team-card, .ledger-card,
+  .champ-card, .league-card, .athlete-card, .person-card, .moment-card, .maker-card, .country-card
+) {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, 0) 38%),
+    linear-gradient(180deg, var(--cl-slate), var(--cl-slate-2));
+  border: 1px solid rgba(216, 180, 106, .22);
+  border-radius: 18px;
+  box-shadow:
+    inset 0 1px 0 var(--cl-rim),              /* gold rim light on the top bevel */
+    inset 0 -3px 0 rgba(0, 0, 0, .35),        /* the clay slab's thick lower lip */
+    inset 2px 0 0 rgba(255, 255, 255, .03),
+    0 10px 0 -4px #0c111c,                    /* plinth step under the card */
+    0 18px 28px -12px rgba(0, 0, 0, .65);
+  transition: transform 200ms var(--cl-ease), box-shadow 200ms var(--cl-ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  html.lx-clay main :is(.award-card, .archive-person, .circuit-card, .lllx-card, .lll-cmp-card, .scr-card, .team-card, .athlete-card, .person-card):hover {
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 rgba(216, 180, 106, .8),
+      inset 0 -3px 0 rgba(0, 0, 0, .35),
+      0 12px 0 -4px #0c111c,
+      0 22px 32px -12px rgba(0, 0, 0, .7);
+  }
+}
+/* tables keep their own rows; only the wrapper becomes a slab */
+html.lx-clay main :is(.sport-table-wrap, .table-wrap) { padding: 6px; overflow-x: auto; }
+
+/* themed wing medallion before section headings */
+html.lx-clay main section > h2:first-of-type,
+html.lx-clay main section > header > h2:first-of-type {
+  display: flex; align-items: center; gap: .55em;
+}
+html.lx-clay main section > h2:first-of-type::before,
+html.lx-clay main section > header > h2:first-of-type::before {
+  content: ""; flex: 0 0 auto;
+  width: 1.55em; height: 1.55em; border-radius: 50%;
+  background: var(--lx-crest, none) center / 72% no-repeat, radial-gradient(circle at 35% 30%, #2a3650, #121926 70%);
+  box-shadow: inset 0 1px 0 var(--cl-rim), inset 0 -2px 0 rgba(0, 0, 0, .45), 0 0 0 2px var(--cl-rim-soft), 0 4px 10px rgba(0, 0, 0, .45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.lx-clay main * { transition: none !important; }
+}
+@media (max-width: 600px) {
+  html.lx-clay main :is(.award-card, .archive-person, .circuit-card, .lllx-card, .card, .panel) { border-radius: 14px; }
+}
+/* T24 Wing 05 toy globe */
+.lx-globe{max-width:1180px;margin:18px auto 8px;padding:clamp(16px,3vw,28px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(14px,3vw,32px);align-items:center;border-radius:22px;background:linear-gradient(160deg,#16213f,#0c1328);box-shadow:inset 0 0 0 1px #d8b46a55,0 14px 0 -6px #0a1022,0 22px 40px -18px #000c}
+.lx-globe h2{margin:.2em 0 .35em;font-family:'Playfair Display',Georgia,serif;color:#f6ead0;font-size:clamp(1.4rem,3vw,2rem)}
+.lx-globe p{color:#c9d2e6;line-height:1.6;margin:0}
+.lx-globe .lx-kick{color:#d8b46a;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.lx-globe-stage{min-width:0}
+.tg-wrap{position:relative}
+.tg-canvas{display:block;width:100%;height:clamp(280px,40vw,420px);cursor:grab;touch-action:none;border-radius:16px}
+.tg-canvas:focus-visible{outline:2px solid #d8b46a;outline-offset:3px}
+.tg-tip{font-size:.8rem;color:#aab6cf;text-align:center;margin-top:6px!important}
+@media(max-width:760px){.lx-globe{grid-template-columns:1fr;margin-inline:12px}}

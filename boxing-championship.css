@@ -1,0 +1,45 @@
+.bx-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem;margin:1rem 0}.bx-controls input,.bx-controls select{width:100%;max-width:100%}
+.bx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:1rem}
+.bx-div{padding:1.15rem;background:#173349;border:1px solid #49667b;border-radius:14px;color:#eaf5fc;scroll-margin-top:90px}
+.bx-div.flash{outline:2px solid #ff8f8f}
+.bx-div header{display:grid;grid-template-columns:auto 1fr auto;gap:.8rem;align-items:start}
+.bx-no{font:800 1.6rem/1 Georgia,serif;color:#ff9c9c}
+.bx-div h3{margin:0;font-size:1.15rem;color:#fff}.bx-div small{display:block;color:#c8dfeb}
+.bx-limit{text-align:right}.bx-limit strong{display:block;font-size:1.05rem;color:#9ff1e0}.bx-limit span{display:block;font-size:.8rem;color:#c8dfeb}
+.bx-scale{height:7px;margin:.8rem 0;border-radius:8px;background:#2d4b5e;overflow:hidden}.bx-scale i{display:block;height:100%;background:linear-gradient(90deg,#83e3d1,#ff8f8f)}
+.bx-label{margin:.7rem 0 .15rem;font:700 .68rem/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#aec5d4}
+.bx-champ{margin:0;font-size:1.1rem}.bx-champ.vacant strong{color:#ffd27a}
+.bx-since{margin:.25rem 0 0;font-size:.82rem;color:#c8dfeb;line-height:1.45}.bx-nat{font-size:.82rem;color:#c8dfeb}
+.bx-warn{margin:.6rem 0 0;padding:.5rem .65rem;border:1px dashed #d9b36a;border-radius:8px;font-size:.8rem;color:#ffe3a6}
+.bx-name{font:inherit;color:#9ff1e0;background:none;border:0;border-bottom:1px dotted currentColor;padding:0;cursor:pointer;text-align:left}
+.bx-name:hover,.bx-name:focus-visible{color:#fff}.bx-name.plain{color:inherit;border:0;cursor:default}
+.bx-former{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:.8rem}.bx-former>div{padding:.9rem 1rem;border:1px solid #45667b;border-radius:10px;background:#10283a}.bx-former h3{margin:0 0 .3rem;font-size:1rem}.bx-former h3 small{font-weight:400;color:#aec5d4}.bx-former p{margin:0;color:#d8e8f1;font-size:.9rem}
+.bx-sources{padding-left:1.1rem;line-height:1.8}.bx-empty{color:#c8dfeb}
+/* athlete-card profile modal (same look as the Athlete Hall card) */
+body.bx-open{overflow:hidden}
+.bx-modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(2,9,16,.78)}.bx-modal[hidden]{display:none}
+.bx-card{position:relative;width:min(760px,100%);max-height:92vh;overflow:auto;padding:1.4rem 1.4rem 1.2rem;background:#0f2436;border:1px solid #ff6b6b;border-radius:14px;color:#eaf5fc;--cat:#ff6b6b;box-shadow:0 20px 70px rgba(0,0,0,.6)}
+.bx-close{position:sticky;top:0;float:right;width:36px;height:36px;border-radius:50%;border:1px solid #49667b;background:#173349;color:#fff;font-size:1.3rem;cursor:pointer;z-index:2}
+.bx-card .ath-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:18px;padding-right:40px}
+.bx-card .ath-portrait{position:relative;width:96px;height:120px;border-radius:14px;overflow:hidden;border:1px solid #49667b;background:#173349;flex:none}
+.bx-card .ath-portrait img{width:100%;height:100%;object-fit:cover;display:block}.bx-card .ath-ph{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:2.2rem}
+.bx-card .ath-portrait.missing .ath-ph{display:flex}
+.bx-card .ath-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:86px;padding:.7rem;border:1px solid var(--cat);border-radius:14px;background:#173349}
+.bx-card .ath-tile-big{font-size:1.75rem;line-height:1}.bx-card .ath-tile small{margin-top:.3rem;font:700 .55rem/1.2 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#c8dfeb;text-align:center}
+.bx-card .ath-title{flex:1;min-width:220px}.bx-card .ath-name{margin:0 0 4px;font-size:1.5rem;line-height:1.25;color:#fff}
+.bx-card .ath-tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px solid var(--cat);border-radius:999px;color:var(--cat);font-size:.62rem;vertical-align:middle}
+.bx-card .ath-sub{margin:0 0 6px;color:#c8dfeb}.bx-card .ath-nation{margin:0;color:#eaf5fc}
+.bx-card .ath-count{text-align:center}.bx-card .ath-count strong{display:block;font-size:2rem;color:var(--cat);line-height:1}.bx-card .ath-count span{font-size:.7rem;color:#c8dfeb}
+.bx-card .ath-h{margin:20px 0 10px;font-size:1rem;color:#fff}
+.bx-card .ath-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;margin:0}.bx-card .ath-facts>div{padding:.7rem .8rem;border:1px solid #45667b;border-radius:10px;background:#10283a}.bx-card .ath-facts dt{font:700 .65rem/1.2 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#aec5d4}.bx-card .ath-facts dd{margin:.25rem 0 0;color:#fff}.bx-card .ath-facts dd span{color:#c8dfeb;font-size:.8rem}
+.bx-card .ath-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}.bx-card .ath-stat{padding:12px 14px;border:1px solid #45667b;border-radius:10px;background:#10283a}.bx-card .ath-stat strong{display:block;font-size:1.4rem;color:var(--cat);line-height:1.1}.bx-card .ath-stat span{display:block;margin-top:4px;font-size:.7rem;color:#c8dfeb}
+.bx-card .ath-missing{margin:14px 0;padding:10px 12px;border:1px dashed #d9b36a;border-radius:8px;color:#ffe3a6;font-size:.85rem}
+.bx-card .ath-src{font-size:.78rem;color:#c8dfeb;line-height:1.6}.bx-card .btn{display:inline-block;padding:.5rem .9rem;border:1px solid var(--cat);border-radius:10px;color:#fff;text-decoration:none}
+@media(max-width:560px){.bx-div header{grid-template-columns:auto 1fr}.bx-limit{grid-column:1/-1;text-align:left}}
+/* champions by year */
+.bx-yeartable{display:grid;gap:.5rem}.bx-yearrow{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:1rem;padding:.8rem 1rem;border:1px solid #45667b;border-radius:10px;background:#10283a;color:#eaf5fc}
+.bx-yd{font-weight:700;color:#fff}.bx-yd small,.bx-yh small{display:block;color:#c8dfeb;font-weight:400}.bx-yh small{display:inline;margin-left:.3rem}
+.bx-yearcard{padding:1rem 1.1rem;margin:0 0 .8rem;border:1px solid #45667b;border-radius:14px;background:#10283a}.bx-yearcard h3{margin:0 0 .5rem;color:#fff}.bx-yearcard h3 small{color:#aec5d4;font-weight:400}
+.bx-reigns{margin:0;padding:0;list-style:none;columns:2 260px;column-gap:1.5rem}.bx-reigns li{break-inside:avoid;padding:.2rem 0;color:#eaf5fc}.bx-reigns small{color:#aec5d4}.bx-ry{display:inline-block;min-width:6.4em;color:#e8c56a;font-variant-numeric:tabular-nums}
+.ath-reigns{padding-left:1.1rem;line-height:1.7}
+@media(max-width:560px){.bx-yearrow{grid-template-columns:1fr}}

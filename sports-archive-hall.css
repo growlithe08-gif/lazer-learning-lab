@@ -1,0 +1,25 @@
+/* Session 4: one visual system for the historical Sports archive, without removing records */
+#site-primary{background:linear-gradient(180deg,#0B1021,#141A2E 55%,#0B1021);color:#e8f6fa;min-height:80vh}
+#site-primary .hero{background:linear-gradient(125deg,#141A2E,#182038 65%,#1d2440)!important}
+#site-primary .hero .wrap{max-width:1180px}
+#site-primary .hero h1{font:500 clamp(2.7rem,6vw,5.4rem)/1.04 Georgia,serif;letter-spacing:-.04em;color:#fbf6ed}
+#site-primary .hero .scan{color:#8ee7d9;text-shadow:none}
+#site-primary .hero .lede{max-width:80ch;color:#c1dae1}
+.sports-championship-switcher{max-width:1190px;margin:22px auto 22px;padding:0 12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sports-championship-switcher a{min-width:0;min-height:92px;padding:16px 17px;display:flex;flex-direction:column;justify-content:center;gap:6px;border:1px solid #47717f;border-radius:14px;text-decoration:none!important;background:linear-gradient(135deg,#123a4b,#143048);color:#f0ffff!important;transition:border .2s,transform .2s}
+.sports-championship-switcher a strong{font:500 clamp(1.07rem,1.7vw,1.35rem) Georgia,serif}.sports-championship-switcher a span{color:#c4e0e5;font-size:.76rem;line-height:1.4}
+.sports-championship-switcher a.sports-switch-primary{background:linear-gradient(125deg,#23675e,#15505a);border-color:#89daca}
+.sports-championship-switcher a:hover{border-color:#d7b77d;transform:translateY(-2px)}.sports-championship-switcher a:focus-visible{outline:3px solid #f6cf88;outline-offset:3px}
+.sports-archive-pathways{max-width:1190px;margin:36px auto 30px;padding:0 12px}.sports-archive-pathways-header h2{font:500 clamp(1.7rem,3vw,2.6rem) Georgia,serif;margin:8px 0;color:#f4f5ed}.sports-archive-pathways-header p{max-width:75ch;color:#c4dfe7;line-height:1.6;margin:0 0 19px}
+.sports-archive-rooms-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.sports-archive-rooms-grid>.sports-archive-tile{min-width:0;min-height:184px;padding:18px !important;margin:0!important;border:1px solid #557b86!important;border-radius:14px!important;background:linear-gradient(125deg,#17394d,#0e293b)!important;box-shadow:0 14px 28px #05121b40}
+.sports-archive-rooms-grid>.sports-archive-tile .wrap{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:space-between!important;gap:13px!important;max-width:none!important;width:100%;min-width:0!important;padding:0!important;height:100%}
+.sports-archive-rooms-grid>.sports-archive-tile .wrap>div{max-width:100%!important}.sports-archive-rooms-grid>.sports-archive-tile h2{font:500 clamp(1.25rem,2.2vw,1.75rem) Georgia,serif!important;margin:6px 0!important;color:#fff!important}.sports-archive-rooms-grid>.sports-archive-tile p:not(.eyebrow){line-height:1.53;color:#cfdee5!important;font-size:.91rem;margin:.3rem 0}
+.sports-archive-rooms-grid>.sports-archive-tile .btn{align-self:flex-start;min-width:0!important;padding:11px 15px;border-radius:10px;text-decoration:none;font-weight:800;background:#206f6b;color:#fff;border:1px solid #85d8c7;white-space:normal}
+#site-primary .sports-record-intro{max-width:1190px;margin:25px auto 12px;background:#0e2e41;border-color:#507685}
+#site-primary .wrap:has(> #sports-tabs){max-width:1190px}#sports-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}#sports-tabs button{min-height:43px}
+#sports-panel{min-width:0;overflow-wrap:break-word}.ally-panel:has(.sport-body){overflow-wrap:anywhere}
+@media(max-width:970px){.sports-championship-switcher{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.sports-championship-switcher{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 11px}.sports-championship-switcher a{min-height:78px;padding:13px 12px}.sports-archive-rooms-grid{grid-template-columns:1fr}.sports-archive-rooms-grid>.sports-archive-tile{min-height:0}}
+@media(max-width:365px){.sports-championship-switcher{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sports-championship-switcher a{transition:none}.sports-championship-switcher a:hover{transform:none}}

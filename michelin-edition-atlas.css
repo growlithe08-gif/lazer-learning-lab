@@ -1,0 +1,51 @@
+/* High 18: one usable 850-record edition atlas inside the existing Dining Institute. */
+#michelin-edition-atlas{--atlas-edge:rgba(164,216,210,.3);border-top:1px solid var(--atlas-edge);margin-top:24px;padding-top:25px;color:#eef7f5;scroll-margin-top:24px}
+#mich-atlas-title{font:600 clamp(1.4rem,3vw,2rem)/1.15 Georgia,serif!important;margin:.35rem 0 .6rem!important;color:#fff2d8!important}
+.mich-atlas-heading{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;align-items:center}
+.mich-atlas-heading p{max-width:75ch}
+.mich-atlas-metrics{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid #6c9e9d;background:linear-gradient(130deg,#214d54,#183542);border-radius:14px;padding:17px 12px}
+.mich-atlas-metrics strong{font:700 2.15rem Georgia,serif;color:#fcecc9}
+.mich-atlas-metrics span{font-weight:700;color:#e9f9f6;font-size:.82rem}
+.mich-atlas-metrics small{color:#a9d0ce}
+.mich-atlas-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px;align-items:end}
+.mich-atlas-controls label{display:grid;gap:5px;color:#cce8e5;font-size:.83rem;font-weight:720}
+.mich-atlas-controls input,.mich-atlas-controls select{background:#071e2a;border:1px solid #7ea5ad;color:#f4ffff;border-radius:10px;padding:10px 12px;min-height:43px;width:100%;min-width:0;font:inherit;font-weight:500}
+.mich-atlas-controls button,.mich-atlas-pages button,.mich-atlas-tile button,.mich-atlas-detail button{border:1px solid #7acabc;background:#1c5658;color:#ecfffa;border-radius:10px;padding:10px 12px;font:700 .88rem system-ui;cursor:pointer;min-height:42px}
+.mich-atlas-controls button:hover,.mich-atlas-pages button:hover:not(:disabled),.mich-atlas-tile button:hover,.mich-atlas-detail button:hover{background:#277975}
+.mich-atlas-status-row{display:flex;justify-content:space-between;gap:12px;margin:15px 0 9px;flex-wrap:wrap}
+.mich-atlas-status-row p{color:#c7e4e5!important;font-size:.83rem!important;margin:0!important}
+.mich-atlas-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;list-style:none;padding:0;margin:12px 0 18px}
+.mich-atlas-tile{padding:16px;background:linear-gradient(135deg,#173b48,#12303e);border:1px solid rgba(131,204,203,.3);border-radius:14px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:6px}
+.mich-atlas-tile-top{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;align-items:center;color:#accfce;font-size:.78rem}
+.mich-atlas-distinction{color:#f1dab1;font-size:.8rem;font-weight:730}
+.mich-atlas-tile h4{font:600 1.12rem/1.3 Georgia,serif;color:#fff3dc;margin:4px 0 0}
+.mich-atlas-tile p{font-size:.84rem;color:#c7dcdf!important;margin:0!important}
+.mich-atlas-tile .mich-atlas-chef{font-size:.78rem;color:#a3ead6}
+.mich-atlas-tile button{align-self:flex-start;margin-top:auto}
+.mich-atlas-noresults{grid-column:1/-1;background:#193643;padding:17px;border-radius:10px}
+.mich-atlas-pages{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:10px;font-size:.9rem}
+.mich-atlas-pages button:disabled{opacity:.43;cursor:not-allowed}
+.mich-atlas-detail{border:1px solid #77b9b0;border-radius:14px;background:#082632;padding:20px;margin:16px 0}
+.mich-atlas-detail[hidden]{display:none}
+.mich-atlas-detail h4{font:600 clamp(1.5rem,2.8vw,2.1rem)/1.2 Georgia,serif;color:#ffecd2;margin:.55rem 0 1rem}
+.mich-atlas-detail h5{color:#ffeace;font-size:1rem;margin:1rem 0 .45rem}
+.mich-atlas-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:15px}
+.mich-atlas-facts div{border:1px solid #315b62;background:#113542;padding:12px;border-radius:10px}
+.mich-atlas-facts dt{font-size:.74rem;color:#a5cfce}
+.mich-atlas-facts dd{font-weight:700;color:#fff7e9;margin:3px 0 0}
+.mich-atlas-comparison{border-left:3px solid #d8bb7a;padding:12px;background:#153d44}
+.mich-atlas-editorial{font-size:.88rem}
+.mich-atlas-detail-links{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.mich-atlas-detail-links a{display:inline-flex;align-items:center;border:1px solid #84c1bd;border-radius:8px;background:#1f5555;color:#f2fffb!important;text-decoration:none;padding:9px 12px;font-size:.85rem;font-weight:710}
+.mich-atlas-detail-links a:hover{background:#286f66}
+.mich-atlas-caution{color:#bdd3d5!important;font-size:.81rem!important}
+.mich-atlas-method{border:1px solid #447b81;border-radius:10px;background:#133340;padding:12px;margin:18px 0 0}
+.mich-atlas-method summary{cursor:pointer;font-weight:730;color:#e9fffc}
+.mich-atlas-method>div{margin-top:12px}
+.mich-atlas-method strong{color:#eaecc9}
+#michelin-edition-atlas :is(input,select,button,a,summary):focus-visible{outline:3px solid #ffe0a2;outline-offset:3px}
+@media(max-width:790px){.mich-atlas-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.mich-atlas-heading{grid-template-columns:1fr}.mich-atlas-metrics{align-items:flex-start}.mich-atlas-controls{grid-template-columns:1fr}.mich-atlas-results,.mich-atlas-facts{grid-template-columns:1fr}.mich-atlas-tile{padding:13px}.mich-atlas-pages{gap:9px}}
+@media(prefers-reduced-motion:reduce){#michelin-edition-atlas{scroll-behavior:auto}}
+
+.mich-curated-atlas-link{color:#a6f0db!important;font-size:.86rem;text-decoration:underline;text-underline-offset:3px}

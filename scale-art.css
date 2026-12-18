@@ -1,0 +1,6 @@
+.sa-cmp{margin:.8rem 0;padding:.8rem 1rem;border:1px solid #D4AF3755;border-radius:10px;background:#0B1021;max-width:520px}
+.sa-row{display:flex;gap:1.4rem;align-items:flex-end;justify-content:center;flex-wrap:wrap}
+.sa-slot{display:flex;flex-direction:column;align-items:center;gap:.35rem;text-align:center;max-width:180px}.sa-slot small{color:#9fb3c8}
+.sa-cmp figcaption{margin-top:.5rem;color:#cfe3f0;font-size:.88rem;text-align:center}
+.sa-art{display:block;max-width:100%}
+.sa-lead{margin:.4rem 0 0;color:#D4AF37;font-weight:600}.csu-compare .sa-cmp{margin:.4rem auto}

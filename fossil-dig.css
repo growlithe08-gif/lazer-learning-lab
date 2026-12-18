@@ -1,0 +1,133 @@
+/* T8cm: Fossil dig-site */
+.fd{max-width:1100px;margin:0 auto;padding:26px 16px 6px;color:#eef3ff}
+.fd-head h2{margin:.2em 0 .3em;font-size:clamp(1.5rem,4vw,2.1rem)}
+.fd-head p{max-width:820px;line-height:1.55;color:#c9d6f2}
+.fd-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.fd-tools .btn,.fd-nav .btn{padding:9px 14px;border-radius:10px;background:#2f6fd0;color:#fff;border:0;font:inherit;cursor:pointer}
+.fd-count{color:#9fb0d6;font-size:.88rem}
+.fd-site{position:relative;border:2px solid #3a2c1c;border-radius:10px;overflow:hidden;background:#6b8f4a;margin-top:6px;padding-left:0}
+.fd-sky{position:relative;min-height:64px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 90' preserveAspectRatio='xMidYMax slice'><path d='M0 90V58l90-6 40-22h120l30 20 160-4 60-26h150l40 24 180 4 50-18h110l60 16 110 4v46z' fill='%231b1e2b'/><path d='M0 90V72l220-6 300 8 260-10 420 6v20z' fill='%23382a1f'/><g transform='translate(940 50)'><path d='M0 30 26 0l26 30z' fill='%23c9a56a'/><path d='M26 0l8 30H18z' fill='%23705636'/><rect x='60' y='24' width='3' height='6' fill='%23705636'/><circle cx='61.5' cy='22' r='4' fill='%23ffd88a'/></g><g stroke='%23d8b46a' stroke-width='1.4'><path d='M120 70v-12M300 72v-12M480 70v-12M660 72v-12'/></g><path d='M120 60h180M300 60h180M480 60h180' stroke='%23d8b46a' stroke-width='.6' stroke-dasharray='3 4'/></svg>") bottom/100% 100% no-repeat,radial-gradient(60% 140% at 80% 100%,rgba(255,190,110,.42),transparent 70%),linear-gradient(#0e1424,#2a2a3a 55%,#6a4a34);padding:12px 16px 30px;color:#f1e2bf;font-weight:600;font-size:.9rem;border-bottom:6px solid #4a3524}.fd-sky span{position:relative;letter-spacing:.04em;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.fd-cols{display:grid;grid-template-columns:repeat(8,1fr);background:#2b2118;color:#e8d9c0;font:600 .72rem/1 system-ui;text-align:center;padding:6px 0;letter-spacing:.1em}
+.fd-layer{position:relative;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 9px),linear-gradient(var(--c1),var(--c2));border-top:3px solid rgba(0,0,0,.35);padding:8px 12px 12px;color:#fff;min-height:96px;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.09) 0 1px,transparent 1px calc(100%/8)),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 9px),linear-gradient(var(--c1),var(--c2))}
+.fd-layer header{font-size:.9rem;text-shadow:0 1px 2px rgba(0,0,0,.7);margin-bottom:8px}
+.fd-layer header small{opacity:1;margin-left:6px}
+.fd-row{display:flex;flex-wrap:wrap;gap:8px}
+.fd-spec{position:relative;width:46px;height:46px;border-radius:50%;background:#efe3c6;color:#4a3318;border:2px solid #8a6a3a;cursor:pointer;padding:5px;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,opacity .4s}
+.fd-spec:hover,.fd-spec:focus-visible{transform:scale(1.12);outline:3px solid #ffe066;z-index:3}
+.fd-ico svg{width:30px;height:30px;display:block}
+.fd-tag{position:absolute;left:50%;top:100%;transform:translateX(-50%) rotate(-3deg);margin-top:4px;background:#fff4c9;color:#3a2a10;border:1px solid #b09a5a;border-radius:3px;padding:2px 6px;font:600 .68rem/1.25 system-ui;white-space:nowrap;display:none;z-index:4;box-shadow:0 2px 6px rgba(0,0,0,.4);text-align:left}
+.fd-tag i{font-style:normal;color:#a33}.fd-tag u{text-decoration:none;display:block;color:#654}
+.fd-spec:hover .fd-tag,.fd-spec:focus-visible .fd-tag{display:block}
+.fd-soil{position:absolute;right:8px;top:6px;z-index:4;border:1px solid rgba(255,255,255,.4);border-radius:8px;cursor:pointer;color:#fff;font:600 .75rem system-ui;padding:4px 9px;background:rgba(40,26,14,.85)}
+.fd-soil:hover,.fd-soil:focus-visible{filter:brightness(1.15);outline:3px solid #ffe066;outline-offset:-3px}
+.fd-layer:not(.fd-covered) .fd-soil,.fd-layer:not(.fd-covered) .fd-dirt{display:none}
+.fd-layer.fd-covered header{position:relative;z-index:3}
+.fd-note{color:#9fb0d6;font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.fd-soil,.fd-spec{transition:none}}
+.fd-open{overflow:hidden}
+.fd-modal{position:fixed;inset:0;z-index:2100;background:rgba(5,9,20,.86);display:flex;align-items:center;justify-content:center;padding:14px}
+.fd-modal[hidden]{display:none}
+.fd-panel{position:relative;width:min(760px,100%);max-height:100%;overflow:auto;background:#17140f;color:#f4ead2;border:1px solid #6b5636;border-radius:14px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.fd-x{position:absolute;top:6px;right:8px;background:none;border:0;color:#f4ead2;font-size:28px;cursor:pointer;min-width:44px;min-height:44px}
+.fd-tagcard{display:inline-block;background:#fff4c9;color:#3a2a10;border:1px solid #b09a5a;border-radius:4px;padding:6px 10px;transform:rotate(-1.5deg);font:600 .8rem/1.35 system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.fd-tagcard b{display:block;color:#a33;letter-spacing:.06em}
+.fd-card h3{margin:.6em 0 .1em;font-size:1.5rem}
+.fd-sub{margin:0 0 10px;color:#d9c9a4}
+.fd-story{line-height:1.55}
+.fd-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:12px 0}
+.fd-facts div{background:#2a2216;border-radius:8px;padding:8px 10px}
+.fd-facts dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:#d6b56a}
+.fd-facts dd{margin:3px 0 0;line-height:1.4}
+.fd-facts a,.fd-links a{color:#ffd37a}
+.fd-links small{color:#bba980}
+.fd-nav{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:8px}
+.fd-nav span{color:#bba980;font-size:.82rem}
+
+.fd-dirt{position:absolute;left:0;top:0;width:100%;height:100%;z-index:2;touch-action:pan-y;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%96%8C%3C/text%3E%3C/svg%3E") 4 28,crosshair}
+.fd-layer header{position:relative;z-index:3;pointer-events:none}
+.fd-spec{position:relative;z-index:1}
+.fd-spec:not(.fd-found){filter:brightness(.2) saturate(0);opacity:.6}
+.fd-spec.fd-found{box-shadow:0 0 0 3px #ffe066,0 0 14px rgba(255,224,102,.7);animation:fdpop .4s ease-out}
+@keyframes fdpop{0%{transform:scale(.6)}70%{transform:scale(1.18)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.fd-spec.fd-found{animation:none}}
+.fd-coll{margin:10px 0;padding:10px 12px;border:1px solid #8a6a3a;border-radius:10px;background:rgba(138,106,58,.14)}
+.fd-coll-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.fd-coll-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;min-height:30px}
+.fd-chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px 3px 4px;border-radius:99px;border:1px solid #8a6a3a;background:#efe3c6;color:#3a2a10;font:600 .8rem system-ui;cursor:pointer}
+.fd-chip .fd-ico svg{width:20px;height:20px}.fd-coll-empty{opacity:.8;font-size:.9rem}
+.fd-toast{margin:6px 0 0;min-height:1.2em;font-size:.88rem;color:#ffe066}
+.fd-status{margin-top:10px;padding:8px 10px;border-left:3px solid #ffe066;background:rgba(255,224,102,.1);border-radius:0 8px 8px 0}
+
+.fd-row{gap:6px}
+.fd-spec{width:84px;height:66px;border-radius:10px;background:transparent;border:0;padding:0;box-shadow:none}
+.fd-spec .fd-ico{display:block;width:100%}.fd-spec .fs-svg{width:100%;height:auto;display:block;filter:drop-shadow(0 3px 2px rgba(0,0,0,.45))}
+.fd-spec.fd-found{box-shadow:none;background:radial-gradient(ellipse at 50% 70%,rgba(255,224,102,.35),transparent 70%)}
+.fd-spec.fd-found .fs-svg{filter:drop-shadow(0 0 5px rgba(255,224,102,.9))}
+.fd-spec:not(.fd-found){filter:brightness(.25) saturate(0);opacity:.7}
+.fd-art{display:flex;justify-content:center;margin:0 0 6px}.fd-art .fs-svg{width:min(260px,70%);height:auto;filter:drop-shadow(0 6px 6px rgba(0,0,0,.5))}
+.fd-chip .fd-ico{display:inline-block;width:44px}.fd-chip .fs-svg{width:44px;height:auto;display:block}
+@media(max-width:600px){.fd-spec{width:72px;height:56px}}
+
+/* T8cy: Fossil Profile Card matches the Wildlife modal: photograph in the main frame, isometric sprite tucked in the corner, text-free placeholder until a photo is saved */
+.fd-stage{position:relative;aspect-ratio:560/340;background:linear-gradient(160deg,#241d12,#15110a);border:1px solid #6b5636;border-radius:10px;overflow:hidden;margin:0 0 12px}
+.fd-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(214,181,106,.28)}
+.fd-ph svg{width:22%;max-width:96px;height:auto}
+.fd-stage.has-photo .fd-ph{display:none}
+.fd-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fd-photo[hidden]{display:none}
+.fd-stage .fd-corner{position:absolute;right:10px;bottom:10px;width:34%;max-width:200px;margin:0;z-index:2;border:2px solid rgba(255,255,255,.85);border-radius:14px;background:rgba(23,20,15,.9);box-shadow:0 6px 18px rgba(0,0,0,.55);padding:4px}
+.fd-stage .fd-corner .fs-svg{width:100%;height:auto}
+@media (max-width:600px){.fd-stage{aspect-ratio:4/3}.fd-stage .fd-corner{width:40%}}
+
+/* T8cz: two-column fossil profile (photo left with the sprite in its corner, details right) */
+.fd-panel{width:min(1000px,100%)}
+.fd-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:18px;align-items:start}
+.fd-left{position:sticky;top:0}
+.fd-left .fd-stage{aspect-ratio:5/4;margin:0}
+.fd-facts2{grid-template-columns:repeat(2,minmax(0,1fr))}.fd-facts2 .fd-wide{grid-column:1/-1;background:#2a2216;border-radius:8px;padding:8px 10px}
+.fd-right .fd-tagcard{margin-bottom:4px}
+@media (max-width:760px){.fd-split{grid-template-columns:1fr}.fd-left{position:static}.fd-facts2{grid-template-columns:1fr}}
+
+/* T15a 3D cast in the specimen stage */
+.fd-3d{display:none}
+.fd-stage.c3d-on .fd-3d{display:block;position:absolute;inset:0;z-index:3;background:#0b1021}
+.fd-stage.c3d-on .fd-corner,.fd-stage.c3d-on .fd-ph{display:none}
+.fd-stage.c3d-on.has-photo:not(.c3d-full) .fd-3d{inset:auto 10px 10px auto;width:38%;aspect-ratio:560/400;border:2px solid rgba(216,180,106,.85);border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.55);overflow:hidden}
+.fd-3d canvas.c3d-canvas{cursor:grab}.fd-3d canvas.c3d-canvas:focus-visible{outline:2px solid #d8b46a;outline-offset:-3px}
+.fd-3dbig{position:absolute;top:6px;left:6px;z-index:4;font-family:inherit;font-weight:600;font-size:12px;line-height:1;padding:7px 10px;min-height:30px;border-radius:999px;border:1px solid rgba(216,180,106,.6);background:rgba(11,16,33,.82);color:#f4ead2;cursor:pointer}
+.fd-stage:not(.has-photo) .fd-3dbig{display:none}
+@media (max-width:600px){.fd-stage.c3d-on.has-photo:not(.c3d-full) .fd-3d{width:46%}}
+/* T23: Blender clay casts in the dig, the tray and the record */
+.fd-bl{display:block;max-width:100%;background-repeat:no-repeat;background-position:0 0;filter:drop-shadow(0 4px 3px rgba(0,0,0,.45))}
+.fd-spec .fd-bl{width:100% !important;margin:0 auto}
+.fd-chip .fd-bl{width:44px !important}
+/* T24 Deep-Time Archive */
+.dt{padding:56px 0 24px}
+.dt h2{margin:.2em 0 .3em}
+.dt-lede{max-width:68ch;color:var(--text-dim,#b9c2cf)}
+.dt-strip{display:flex;gap:4px;margin:22px 0 14px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.dt-band{min-width:88px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 10px 12px;border-radius:12px;border:1px solid #d8b46a33;background:linear-gradient(180deg,#14233a,#0d1828);color:#efe6cf;font:inherit;text-align:left;cursor:pointer;box-shadow:inset 0 -6px 0 var(--dt-c,#3a4a63),0 6px 14px #0006;transition:transform .16s cubic-bezier(.23,1,.32,1),border-color .16s}
+.dt-band b{font-size:.86rem}.dt-band span{font-size:.7rem;opacity:.75}.dt-band i{font-style:normal;font-weight:700;color:#d8b46a;font-size:.95rem}
+.dt-paleozoic{--dt-c:#3f7a6a}.dt-mesozoic{--dt-c:#5f8a3a}.dt-cenozoic{--dt-c:#c9a24a}
+.dt-neoproterozoic{--dt-c:#6b6f8a}
+.dt-band[aria-pressed="true"]{border-color:#d8b46a;background:linear-gradient(180deg,#1d3150,#12203a)}
+.dt-band:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.dt-band:hover{transform:translateY(-2px);border-color:#d8b46a99}}
+.dt-drawer h3{margin:10px 0 14px;font-size:1.3rem}.dt-drawer h3 small{display:block;font-size:.8rem;font-weight:500;color:#c9b88f;margin-top:4px}
+.dt-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.dt-card a{display:flex;flex-direction:column;gap:6px;height:100%;padding:14px;border-radius:16px;background:radial-gradient(ellipse at 50% 30%,#22385a,#0f1b2d 75%);border:1px solid #d8b46a2e;color:#efe6cf;text-decoration:none;box-shadow:0 10px 22px -12px #000a;transition:transform .2s cubic-bezier(.23,1,.32,1),border-color .2s}
+@media (hover:hover) and (pointer:fine){.dt-card a:hover{transform:translateY(-2px);border-color:#d8b46a88}}
+.dt-cast{width:100%;margin:2px auto 4px}
+.dt-nocast{display:block;height:90px;border-radius:12px;background:#ffffff0d}
+.dt-card b{font-size:1rem}.dt-age{font-size:.78rem;color:#d8b46a}
+.dt-card dl{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;margin:4px 0 0;font-size:.78rem}.dt-card dt{opacity:.65}.dt-card dd{margin:0}
+.dt-empty{padding:18px;border:1px dashed #d8b46a55;border-radius:14px;color:#c9b88f}
+.dt-src{font-size:.78rem;opacity:.7;margin-top:18px}
+@media (max-width:600px){.dt-grid{grid-template-columns:1fr 1fr;gap:10px}.dt-card a{padding:10px}.dt-card dl{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.dt-band,.dt-card a{transition:none}}
+
+/* T25: stratum survey grid; finds scattered into random cells, every tile diggable */
+.fd-row.fd-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(var(--rows,2),minmax(78px,auto));gap:0;margin:0 -12px -12px;background-image:linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(0deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:calc(100%/8) 100%,100% calc(100%/var(--rows,2))}
+.fd-grid .fd-spec{justify-self:center;align-self:center;width:min(84px,100%);transform:translate(var(--jx,0),var(--jy,0)) rotate(var(--rot,0deg))}
+.fd-grid .fd-spec:hover,.fd-grid .fd-spec:focus-visible{transform:translate(var(--jx,0),var(--jy,0)) rotate(0deg) scale(1.12)}
+@media (max-width:600px){.fd-row.fd-grid{grid-template-rows:repeat(var(--rows,2),minmax(56px,auto))}.fd-grid .fd-spec{height:48px}}

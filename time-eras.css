@@ -1,0 +1,32 @@
+/* T8cn: Era Destinations for the unified Time Machine (Newton's Garden now lives here as the 1666 era) */
+.te{max-width:1180px;margin:28px auto;padding:0 clamp(14px,3vw,24px)}
+.te-kick{font:600 .74rem/1.3 ui-monospace,monospace;letter-spacing:.14em;color:#e0b36a;text-transform:uppercase}
+.te h2{font:700 clamp(1.6rem,3vw,2.3rem)/1.15 Georgia,serif;margin:.3rem 0 .5rem;color:#fff}
+.te-lede{max-width:780px;color:#dbe6f2}
+.te-rail{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 14px;scrollbar-color:#e0b36a #0b1021}
+.te-rail button{flex:0 0 auto;display:grid;gap:1px;text-align:left;min-width:150px;padding:9px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#10172b;color:#fff;cursor:pointer;font:inherit}
+.te-rail button b{font-size:.9rem}.te-rail button small{color:#c9d6e6;font-size:.72rem}
+.te-rail button[aria-selected=true]{border-color:#e0b36a;background:#2a2410;box-shadow:0 0 0 2px #e0b36a55}
+.te-stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start;border:1px solid rgba(224,179,106,.45);border-radius:14px;background:linear-gradient(160deg,#141A2E,#0B1021);padding:18px}
+@media(max-width:860px){.te-stage{grid-template-columns:1fr}}
+.te-scene{position:relative;border-radius:14px;overflow:hidden;border:2px solid #6b4220;background:#0b1021;aspect-ratio:16/10}
+.te-scene>svg{display:block;width:100%;height:100%}
+.te-hot{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;border:2px solid #fff6d0;background:rgba(224,179,106,.85);color:#1a1005;font:800 1rem system-ui;cursor:pointer;box-shadow:0 0 0 4px rgba(224,179,106,.3);animation:tePulse 2.2s infinite}
+.te-hot:hover,.te-hot:focus-visible{outline:3px solid #fff;background:#ffd27a}
+@media(prefers-reduced-motion:reduce){.te-hot{animation:none}}
+@keyframes tePulse{50%{box-shadow:0 0 0 9px rgba(224,179,106,.08)}}
+.te-fact{margin-top:10px;min-height:5.2em;padding:12px 14px;border-radius:10px;border:1px solid #e0b36a;background:#0e1730;color:#f4f2eb;font-size:.95rem}
+.te-fact b{color:#ffe9a8}
+.te-txt h3{font:700 1.5rem/1.15 Georgia,serif;margin:.1rem 0 .3rem;color:#fff}.te-yrs{font:600 .8rem ui-monospace,monospace;color:#e0b36a;letter-spacing:.08em}
+.te-txt h4{margin:14px 0 4px;color:#ffe9a8;font-size:.95rem}.te-txt ul{margin:.3rem 0;padding-left:1.15rem;color:#dbe6f2}.te-txt li{margin:.3rem 0}
+.te-txt p{color:#dbe6f2}
+.te-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.te-nav button,.te-nav a{padding:9px 14px;border-radius:10px;border:1px solid #e0b36a;background:#141A2E;color:#fff;text-decoration:none;font:600 .88rem system-ui;cursor:pointer}
+.te-lab{margin-top:16px;padding:14px;border-radius:14px;border:1px solid #568177;background:#10222a}
+.te-lab h4{margin:0 0 8px;color:#b4eba6}.te-lab label{display:block;margin:.5rem 0 .2rem;font-size:.88rem}.te-lab select,.te-lab input[type=range]{width:100%}
+.te-lab select{background:#0e1730;color:#fff;border:1px solid #658d9c;border-radius:8px;padding:8px}
+.te-lab .te-btns{display:flex;gap:8px;margin-top:10px}.te-lab button{padding:8px 14px;border-radius:8px;border:1px solid #b4eba6;background:#173326;color:#fff;cursor:pointer}
+.te-lab .te-res{margin-top:10px;font-size:.92rem}.te-lab .te-res strong{display:block;color:#fff;font-size:1.05rem}
+.te-apple{position:absolute;left:49%;top:30%;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7a,#c0392b);box-shadow:0 2px 6px rgba(0,0,0,.5);transition:none}
+.te-apple.fall{animation:teFall var(--duration,1s) cubic-bezier(.5,0,1,.6) forwards}
+@keyframes teFall{to{top:80%}}
+@media(prefers-reduced-motion:reduce){.te-apple.fall{animation-duration:.01s}}

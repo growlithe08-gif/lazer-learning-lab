@@ -1,0 +1,96 @@
+# -*- coding: utf-8 -*-
+# T8ci dossier content, batch 1. Written from established general knowledge; conservation statuses to be rechecked against the IUCN Red List.
+D={}
+D['dz']=dict(
+people=dict(
+ home=[("Albert Camus","Novelist and philosopher born in Mondovi (now Dréan) in French Algeria; author of The Stranger and The Plague, and winner of the 1957 Nobel Prize in Literature."),
+       ("Assia Djebar","Novelist, historian and filmmaker from Cherchell, one of the best-known voices of Algerian literature in French and a member of the Académie française."),
+       ("Rachid Taha","Singer from Sig who fused raï, rock and Arabic music, first with the band Carte de Séjour and then as a solo artist.")],
+ descent=[("Zinedine Zidane","French footballer of Algerian Kabyle descent, three-time FIFA World Player of the Year and the 1998 World Cup final match-winner.")],
+ leaders=[("Emir Abdelkader","Nineteenth-century leader of the resistance to the French conquest and founder of a state in western Algeria, honoured as a founder of modern Algeria."),
+          ("Ahmed Ben Bella","Leader of the independence movement and first President of independent Algeria, in office from 1963 to 1965."),
+          ("Houari Boumediene","Army chief and President from 1965 to 1978, who nationalised the hydrocarbons industry in 1971.")]),
+thanks=[("🏺","The Roman cities of Timgad and Djémila","Thamugadi (Timgad) was founded by Emperor Trajan in about 100 AD as a veteran colony laid out on a strict grid, and it survives in remarkable detail alongside Djémila.","Both are UNESCO World Heritage Sites that show how Roman town planning worked on the edge of the Sahara.","Roman engineers and settlers"),
+        ("🥘","Couscous","Steamed semolina served with vegetables and meat is the staple dish of the whole Maghreb, and Algeria is among the countries that share it.","Couscous was inscribed on UNESCO’s Intangible Cultural Heritage list in 2020 as a joint nomination by Algeria, Mauritania, Morocco and Tunisia.","Maghreb Berber (Amazigh) communities"),
+        ("🎵","Raï music","A popular music born in Oran from Bedouin songs and urban influences, with lyrics about everyday life and love that were once considered daring.","Raï was inscribed on UNESCO’s Intangible Cultural Heritage list in 2022, and it reached world audiences through singers such as Khaled.","Oran’s musicians and chikhat")],
+wild=[("Fennec Fox","Vulpes zerda","The smallest fox, with oversized ears that shed heat in the desert.","Sahara sand dunes and scrub","Not considered threatened globally; hunted for the pet trade in places."),
+      ("Barbary Macaque","Macaca sylvanus","The only wild monkey of North Africa, living in cedar and oak forests.","Atlas mountain forests, including the Chréa and Djurdjura ranges","Endangered; populations are small and fragmented."),
+      ("Barbary Sheep (Aoudad)","Ammotragus lervia","A shaggy mountain sheep that can go long periods without water.","Rocky Saharan massifs such as the Hoggar and Tassili","Vulnerable."),
+      ("Dorcas Gazelle","Gazella dorcas","A small, fleet gazelle adapted to dry steppe and desert.","Saharan plains and wadis","Vulnerable."),
+      ("Saharan Cheetah","Acinonyx jubatus hecki","A pale, rare cheetah subspecies of the central Sahara.","Ahaggar and Tassili n’Ajjer highlands","Critically endangered; only a handful survive."),
+      ("Cuvier’s Gazelle","Gazella cuvieri","A mountain gazelle with a dark face and slender horns.","Atlas Mountains","Endangered.")])
+D['et']=dict(
+people=dict(
+ home=[("Haile Gebrselassie","Long-distance runner from Asella who won two Olympic 10,000 m golds and set 27 world records."),
+       ("Abebe Bikila","Marathon runner who won the 1960 Rome Olympic marathon barefoot and became the first African Olympic champion in the event."),
+       ("Mulatu Astatke","Composer and vibraphonist who is regarded as the father of Ethio-jazz.")],
+ descent=[("Abraham Verghese","Physician and novelist born in Addis Ababa to Indian parents; author of Cutting for Stone, set in Ethiopia.")],
+ leaders=[("Menelik II","Emperor from 1889 to 1913 who defeated Italy at the Battle of Adwa in 1896 and founded Addis Ababa."),
+          ("Haile Selassie","Emperor from 1930 to 1974, who addressed the League of Nations in 1936 and was a leading figure in founding the Organisation of African Unity."),
+          ("Empress Taytu Betul","Wife of Menelik II and an influential strategist at Adwa and in the founding of the capital.")]),
+thanks=[("☕","Coffee","Ethiopia is widely regarded as the birthplace of Coffea arabica, which grows wild in its south-western highland forests.","Coffee became a global crop, and Ethiopia still keeps the traditional ceremony in which beans are roasted, ground and brewed in a clay jebena.","Highland farmers, in the Kaffa region and beyond"),
+        ("🦴","Lucy and the Afar fossils","The 3.2-million-year-old skeleton of Australopithecus afarensis called Lucy was found in Hadar in 1974, and Ardipithecus ramidus (“Ardi”) was later found in the Middle Awash.","The finds reshaped understanding of human evolution and walking upright.","Donald Johanson’s team (Lucy, 1974); Tim White’s team (Ardi, 1994)"),
+        ("📅","The Ethiopian calendar and Ge’ez script","Ethiopia keeps its own calendar, about seven to eight years behind the Gregorian one, and writes in the Ge’ez abugida used for Amharic and Tigrinya.","It is one of the few African scripts with a continuous written tradition of well over a thousand years.","Aksumite and later Ethiopian scribes")],
+wild=[("Gelada","Theropithecus gelada","A grass-eating monkey with a red chest patch, living in large troops.","Simien Mountains cliffs and grasslands","Least concern, but restricted to the Ethiopian highlands."),
+      ("Walia Ibex","Capra walie","A wild goat with large, curved horns found nowhere else.","Cliffs of the Simien Mountains","Critically endangered; fewer than a thousand remain."),
+      ("Ethiopian Wolf","Canis simensis","A slender, red-coated canid that hunts rodents in the highlands.","Afro-alpine meadows of the Bale and Simien mountains","Endangered; Africa’s rarest canid."),
+      ("Mountain Nyala","Tragelaphus buxtoni","A large spiral-horned antelope of the southern highlands.","Bale Mountains","Endangered."),
+      ("Grévy’s Zebra","Equus grevyi","The largest zebra, with narrow stripes and big round ears.","Semi-arid grasslands of the south","Endangered."),
+      ("Abyssinian Ground Hornbill","Bucorvus abyssinicus","A huge, mostly ground-dwelling black hornbill with a red throat pouch.","Savannas and open woodlands","Vulnerable.")])
+D['gb']=dict(
+people=dict(
+ home=[("William Shakespeare","Playwright and poet from Stratford-upon-Avon, author of Hamlet, Macbeth and the sonnets, often regarded as the greatest writer in English."),
+       ("Isaac Newton","Mathematician and physicist from Woolsthorpe, who formulated the laws of motion and universal gravitation."),
+       ("Ada Lovelace","Mathematician who wrote the first published algorithm intended for a machine, Babbage’s Analytical Engine."),
+       ("Alan Turing","Mathematician and codebreaker at Bletchley Park whose 1936 paper defined the theory of computation.")],
+ descent=[("Winston Churchill","Born at Blenheim Palace to a British father and an American mother, he was Prime Minister in the Second World War and won the 1953 Nobel Prize in Literature.")],
+ leaders=[("Elizabeth I","Queen of England from 1558 to 1603, under whom the Church of England settled and the Spanish Armada was defeated in 1588."),
+          ("Queen Victoria","Monarch from 1837 to 1901 during the industrial expansion of the British Empire."),
+          ("Clement Attlee","Prime Minister from 1945 to 1951 who founded the National Health Service."),
+          ("Margaret Thatcher","First woman Prime Minister of the United Kingdom, in office from 1979 to 1990.")]),
+thanks=[("⚙️","The steam engine and the Industrial Revolution","Thomas Newcomen’s atmospheric engine of 1712 and James Watt’s separate condenser of the 1760s made steam power practical for mines, mills and railways.","Mechanised industry began in Britain and spread across the world.","Thomas Newcomen; James Watt"),
+        ("⚽","Association football","The Football Association was founded in London in 1863, with the first standard rules, and the sport spread through British sailors, workers and schools.","It became the most widely played team sport on Earth.","The Football Association, 1863"),
+        ("🌐","The World Wide Web","Tim Berners-Lee proposed a system of linked pages at CERN in 1989 and built the first browser and server in 1990.","The web made the internet usable for the general public.","Tim Berners-Lee"),
+        ("🧬","Penicillin","Alexander Fleming noticed in 1928 that mould killed bacteria on a culture plate at St Mary’s Hospital in London, and Florey and Chain later turned it into a drug.","It started the antibiotic era.","Alexander Fleming, Howard Florey and Ernst Chain")],
+wild=[("Red Squirrel","Sciurus vulgaris","A small tree squirrel with ear tufts that has retreated to Scotland and pockets of England.","Coniferous woodland","Least concern globally, but threatened in Britain by the introduced grey squirrel."),
+      ("European Badger","Meles meles","A striped nocturnal digger that lives in family setts.","Woodland edges and farmland","Least concern; protected under UK law."),
+      ("Red Deer","Cervus elaphus","Britain’s largest land mammal; stags roar in the autumn rut.","Scottish Highlands and southern heaths","Least concern."),
+      ("Atlantic Puffin","Fratercula arctica","A colourful-billed seabird that nests in burrows on sea cliffs.","Island and cliff colonies from Skomer to St Kilda","Vulnerable."),
+      ("Golden Eagle","Aquila chrysaetos","A large raptor that hunts across open moorland.","Scottish Highlands and islands","Least concern; Scotland holds most of Britain’s pairs."),
+      ("Grey Seal","Halichoerus grypus","A large seal that hauls out on rocky coasts to pup in autumn.","Coasts of Scotland, Wales and eastern England","Least concern; Britain holds about a third of the world’s population.")])
+D['ge']=dict(
+people=dict(
+ home=[("Shota Rustaveli","Twelfth-century poet whose epic The Knight in the Panther’s Skin is the foundation of Georgian literature."),
+       ("Niko Pirosmani","Self-taught painter whose naive paintings of Tbilisi life became national icons."),
+       ("Katie Melua","Singer-songwriter born in Kutaisi who grew up in Batumi before moving to Britain.")],
+ descent=[("George Balanchine","Choreographer born in St Petersburg to a Georgian father, the composer Meliton Balanchivadze, and co-founder of the New York City Ballet.")],
+ leaders=[("Queen Tamar","Ruled from 1184 to 1213 during Georgia’s Golden Age, when the kingdom reached from the Black Sea to the Caspian."),
+          ("David IV the Builder","King from 1089 to 1125 who won the Battle of Didgori in 1121 and reunited the country."),
+          ("Ilia Chavchavadze","Writer and statesman of the nineteenth-century national revival, canonised by the Georgian Orthodox Church.")]),
+thanks=[("🍷","Qvevri winemaking","Wine fermented and aged in buried clay vessels called qvevri has been made in Georgia for some eight thousand years according to archaeological evidence.","The method was inscribed on UNESCO’s Intangible Cultural Heritage list in 2013 and gave rise to the modern ‘orange wine’ trend.","Georgian winemakers of Kakheti and beyond"),
+        ("🎶","Georgian polyphonic singing","Several unaccompanied voices sing independent lines in close harmony, with strong regional styles.","It was proclaimed a Masterpiece of the Oral and Intangible Heritage in 2001 and is among the oldest polyphonic traditions.","Village choirs across Georgia"),
+        ("🔤","The Georgian alphabets","Georgia has its own distinct script, used for the language since at least the fifth century, with three historical forms.","The modern Mkhedruli script was inscribed on UNESCO’s Intangible Cultural Heritage list in 2016.","Georgian scribes and monks")],
+wild=[("Caucasian Leopard","Panthera pardus tulliana","One of the largest leopard subspecies, found in the Caucasus.","Forests and mountains of the south","Endangered."),
+      ("Caucasian Tur","Capra caucasica","A wild goat with scimitar-shaped horns, living on steep crags.","Alpine zone of the Greater Caucasus","Near threatened."),
+      ("Brown Bear","Ursus arctos","A large omnivore that feeds on fruit, roots and carrion.","Forests across the Caucasus","Least concern."),
+      ("Eurasian Lynx","Lynx lynx","A tufted-eared, spotted cat that hunts deer and hares.","Mountain forests","Least concern."),
+      ("Bearded Vulture","Gypaetus barbatus","A huge vulture that drops bones to break them and eat the marrow.","High mountain cliffs","Near threatened."),
+      ("Caucasian Salamander","Mertensiella caucasica","A black and yellow salamander found only in streams of western Georgia and the Caucasus.","Mountain streams","Vulnerable.")])
+D['gn']=dict(
+people=dict(
+ home=[("Sékou Touré","Trade unionist and first President of independent Guinea, who said no to continued French rule in the 1958 referendum."),
+       ("Mory Kanté","Singer and kora player from Albadaria whose 1987 song Yéké Yéké was a hit across Europe and Africa."),
+       ("Camara Laye","Novelist from Kouroussa, author of the 1953 autobiographical novel The Dark Child.")],
+ descent=[],
+ leaders=[("Samori Touré","Nineteenth-century Mandinka state-builder who resisted the French advance for nearly two decades."),
+          ("Alpha Yaya Diallo","Leader of the Labé region who opposed the colonial administration and was exiled in 1912."),
+          ("Diallo Telli","First Secretary-General of the Organisation of African Unity, serving from 1964 to 1972.")]),
+thanks=[("🎶","Djembe drumming and the Mande jeli tradition","The goblet-shaped djembe drum comes from the Mande-speaking peoples of the Guinea–Mali region, whose jeli (griots) preserve history in song.","The djembe is now played worldwide, and Guinean ensembles such as Les Ballets Africains toured internationally.","Mande peoples, including the Malinké"),
+        ("⛰️","The sources of West Africa’s great rivers","The Fouta Djallon highlands give rise to the Niger, Gambia and Senegal rivers.","The plateau is often called the ‘water tower of West Africa’ because of how many rivers begin there.","Natural geography"),
+        ("🪘","Dununba and the balafon","The Mande xylophone, the balafon, and the dunun drums are central to Guinean music, with the balafon of Sosso-Bala among the best-known historic instruments.","Sosso-Bala, the balafon of the Sosso king Sumanguru, was inscribed by UNESCO in 2001.","Mande musicians")],
+wild=[("Western Chimpanzee","Pan troglodytes verus","The most endangered chimpanzee subspecies, including the tool-using troops of Bossou.","Forests of the south-east","Critically endangered."),
+      ("Pygmy Hippopotamus","Choeropsis liberiensis","A small, forest-dwelling hippo that is shy and nocturnal.","Swampy forests of the south-east","Endangered."),
+      ("West African Manatee","Trichechus senegalensis","A slow aquatic herbivore.","Coastal lagoons and rivers","Vulnerable."),
+      ("Forest Elephant","Loxodonta cyclotis","A smaller, straight-tusked elephant of dense forest.","Rainforests of the south","Critically endangered."),
+      ("Mona Monkey","Cercopithecus mona","A brightly patterned guenon that lives in troops.","Coastal and mangrove forests","Least concern."),
+      ("Black Crowned Crane","Balearica pavonina","A tall crane with a golden crown of feathers.","Floodplains and wetlands of the Niger basin","Vulnerable.")])

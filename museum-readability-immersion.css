@@ -1,0 +1,228 @@
+/* Global readability + immersion polish — 18 November 2026
+   Fixes dark-on-dark text, lifts contrast, soft motion for posh rooms. */
+
+:root {
+  --lll-ink: #f3f7f4;
+  --lll-ink-soft: #d5e4df;
+  --lll-muted: #a9c2bc;
+  --lll-panel: rgba(12, 32, 42, 0.88);
+  --lll-gold: #e8c56a;
+  --lll-line: rgba(232, 197, 106, 0.28);
+}
+
+/* Force readable body/main text on dark museum pages */
+body, main, .legacy-page-main, .archive-main {
+  color: var(--lll-ink);
+}
+main p, main li, main dd, main small, main .note, main .meta,
+.legacy-page-main p, .archive-main p,
+.institute-welcome p, .institute-lobby p,
+.verified-footer, footer {
+  color: var(--lll-ink-soft) !important;
+}
+main h1, main h2, main h3, main h4,
+.legacy-page-main h1, .legacy-page-main h2, .legacy-page-main h3 {
+  color: #fff8ee !important;
+}
+main a:not(.btn):not(.lll-wing-label),
+.legacy-page-main a:not(.btn):not(.lll-wing-label) {
+  color: #9fe4d8;
+}
+main a:not(.btn):hover {
+  color: var(--lll-gold);
+}
+
+/* Chronicle / history cards often too dark */
+.timeline-card, .chronicle-stop, .history-card, .era-card,
+.archive-card, .ledger-card, .verified-panel, .mich-card,
+.sport-history-profile, .country-card, .fn-card {
+  background: linear-gradient(155deg, #1a3a46, #12303a) !important;
+  border-color: var(--lll-line) !important;
+  color: var(--lll-ink) !important;
+}
+.timeline-card p, .chronicle-stop p, .history-card p, .era-card p {
+  color: var(--lll-ink-soft) !important;
+}
+
+/* Immersive wing atmospheres */
+html[data-lab-wing="01"] body {
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(80,140,255,.18), transparent 45%),
+    radial-gradient(ellipse at 80% 0%, rgba(216,180,106,.12), transparent 40%),
+    radial-gradient(ellipse at 50% 100%, rgba(20,60,120,.35), transparent 50%),
+    #070e18;
+}
+html[data-lab-wing="01"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(1.5px 1.5px at 10% 20%, #fff8, transparent),
+    radial-gradient(1.5px 1.5px at 30% 60%, #fff6, transparent),
+    radial-gradient(1px 1px at 70% 30%, #fff7, transparent),
+    radial-gradient(1.5px 1.5px at 85% 75%, #fff5, transparent),
+    radial-gradient(1px 1px at 50% 50%, #fff4, transparent),
+    radial-gradient(1px 1px at 15% 80%, #fff5, transparent),
+    radial-gradient(1.5px 1.5px at 92% 15%, #fff6, transparent);
+  animation: lll-star-drift 90s linear infinite;
+  opacity: .7;
+}
+@keyframes lll-star-drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-40px); }
+}
+
+html[data-lab-wing="02"] body {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(245,182,107,.12), transparent 40%),
+    radial-gradient(ellipse at 85% 20%, rgba(180,120,80,.1), transparent 45%),
+    linear-gradient(180deg, #101828 0%, #0f1628 40%, #0b1220 100%);
+}
+html[data-lab-wing="06"] body {
+  background:
+    radial-gradient(ellipse at 70% 0%, rgba(232,197,106,.14), transparent 42%),
+    linear-gradient(180deg, #0e1828, #101c32 55%, #0b1220);
+}
+html[data-lab-wing="09"] body {
+  background:
+    radial-gradient(ellipse at 30% 0%, rgba(232,184,154,.14), transparent 40%),
+    linear-gradient(180deg, #111a2e, #0f1628 50%, #0b1220);
+}
+
+/* Posh panels */
+.institute-foyer, .institute-lobby, .institute-welcome {
+  position: relative;
+  z-index: 1;
+}
+.institute-welcome {
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--lll-line);
+  border-radius: 14px;
+  padding: 1.4rem 1.5rem;
+  background: var(--lll-panel);
+}
+.institute-enter, .btn, button.btn {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.institute-enter:hover, .btn:hover, button.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.35);
+}
+
+/* Soft entrance for main sections */
+main > section {
+  animation: lll-rise .55s ease backwards;
+}
+main > section:nth-child(2) { animation-delay: .05s; }
+main > section:nth-child(3) { animation-delay: .1s; }
+main > section:nth-child(4) { animation-delay: .15s; }
+@keyframes lll-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-lab-wing="01"] body::after { animation: none; }
+  main > section { animation: none; }
+  .institute-enter, .btn { transition: none; }
+}
+
+
+/* Immersive visit + lost worlds heroes */
+.lll-immersive-hero, .lll-lost-intro {
+  max-width: 920px;
+  margin: 1.2rem auto 1.6rem;
+  padding: 1.4rem 1.5rem;
+  border-radius: 14px;
+  border: 1px solid rgba(232,197,106,.28);
+  background: linear-gradient(145deg, rgba(26,40,48,.92), rgba(18,28,36,.9));
+  box-shadow: 0 16px 40px rgba(0,0,0,.28);
+}
+.lll-immersive-hero h1, .lll-lost-intro h2 {
+  font: 600 clamp(1.5rem, 3vw, 2.2rem)/1.2 "Playfair Display", Georgia, serif;
+  margin: .35rem 0 .6rem;
+  color: #fff6e8 !important;
+}
+.lll-lede { font-size: 1.05rem; line-height: 1.55; color: #d8e8e3 !important; }
+.lll-hero-points { margin: .9rem 0 0; padding-left: 1.2rem; color: #c5d9d3; }
+.lll-hero-points li { margin: .35rem 0; }
+.lll-lost-links { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.1rem; }
+
+/* Detailed room description panel */
+.lll-room-description {
+  max-width: 920px;
+  margin: .9rem auto 1.4rem;
+  padding: 1.15rem 1.35rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 197, 106, 0.3);
+  background: linear-gradient(150deg, rgba(22, 42, 52, 0.95), rgba(14, 30, 40, 0.92));
+  box-shadow: 0 12px 36px rgba(0,0,0,.28);
+  color: #e8f2f0;
+  position: relative;
+  z-index: 1;
+}
+.lll-room-description .eyebrow {
+  letter-spacing: .14em;
+  font-size: 11px;
+  color: #e8c56a;
+  margin: 0 0 .35rem;
+  font-weight: 750;
+}
+.lll-room-desc-title {
+  margin: 0 0 .5rem !important;
+  font: 600 clamp(1.25rem, 2.4vw, 1.75rem)/1.25 "Playfair Display", Georgia, serif !important;
+  color: #fff8ee !important;
+}
+.lll-room-desc-summary {
+  margin: 0 0 .75rem !important;
+  line-height: 1.55;
+  color: #d5e6e1 !important;
+  font-size: 1.02rem;
+}
+.lll-room-desc-label {
+  margin: 0 0 .35rem !important;
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #9ec4c0 !important;
+  font-weight: 700;
+}
+.lll-room-desc-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: #cfe0db;
+}
+.lll-room-desc-list li {
+  margin: .3rem 0;
+  line-height: 1.45;
+}
+
+
+/* Niche room immersion — Architecture & Nobel */
+html[data-lab-page="architecture.html"] body {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(200,180,140,.1), transparent 50%),
+    linear-gradient(180deg, #101828, #0f1628 40%, #0b1220);
+}
+html[data-lab-page="nobel-peace-history.html"] body,
+html[data-lab-page="nobel-science-history.html"] body {
+  background:
+    radial-gradient(ellipse at 30% 0%, rgba(216,180,106,.07), transparent 45%),
+    linear-gradient(180deg, #111a2e, #0d1426 55%, #0b1220);
+}
+.lll-niche-intro {
+  max-width: 860px; margin: 1rem auto 1.4rem; padding: 1.25rem 1.4rem;
+  border-radius: 14px; border: 1px solid rgba(232,197,106,.28);
+  background: linear-gradient(145deg, rgba(28,36,44,.94), rgba(16,24,32,.92));
+}
+.lll-niche-intro h2 { color: #fff8ee !important; font-family: "Playfair Display", Georgia, serif; margin: .3rem 0 .5rem; }
+
+/* Compact room brief: one line until opened, so rooms start with content instead of scrolling */
+.lll-room-description{padding:.55rem 1rem !important;margin-top:.6rem !important}
+.lll-room-description summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.lll-room-description summary::-webkit-details-marker{display:none}
+.lll-room-description summary::after{content:"＋";margin-left:auto;opacity:.8}
+.lll-room-description details[open] summary::after{content:"−"}
+.lll-room-description .lll-room-desc-title{font-size:1rem;margin:0}

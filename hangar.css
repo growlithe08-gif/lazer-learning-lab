@@ -1,0 +1,42 @@
+/* T8co Hangar */
+.hg-hero{max-width:1180px;margin:0 auto;padding:36px 24px 8px}.hg-hero h1{font:700 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;margin:.3rem 0 .6rem;color:#fff}.hg-hero p{max-width:840px;color:#dbe6f2}
+.hg-kick{font:600 .74rem/1.3 ui-monospace,monospace;letter-spacing:.14em;color:#f6ad55;text-transform:uppercase}.hg-links a{color:#a6ead8}
+.hg-app{max-width:1180px;margin:0 auto;padding:6px 24px 20px}
+.hg-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.hg-bar button{padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:#10172b;color:#fff;cursor:pointer;font:600 .8rem system-ui}
+.hg-bar button[aria-pressed=true]{border-color:#f6ad55;background:#2b1d0c;color:#ffe0b8}.hg-count{color:#c9d6e6;font-size:.85rem;margin-left:auto}
+.hg-floor{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding:16px;border-radius:14px;background:repeating-linear-gradient(135deg,#0e1526 0 24px,#111a30 24px 48px);border:1px solid #2b3a60}
+.hg-card{display:grid;text-align:left;border-radius:14px;overflow:hidden;border:1px solid rgba(246,173,85,.4);background:linear-gradient(180deg,#141A2E,#0B1021);color:#f4f2eb;cursor:pointer;padding:0;font:inherit}
+.hg-card:hover,.hg-card:focus-visible{border-color:#f6ad55;outline:none;transform:translateY(-2px)}
+.hg-plate{display:block;background:radial-gradient(ellipse at 50% 80%,#24365e,#0e1730 70%);aspect-ratio:5/3}.hg-spr{width:100%;height:100%;display:block}
+.hg-body{padding:12px 14px 14px;display:grid;gap:4px}.hg-body b{font:700 1.02rem/1.2 Georgia,serif;color:#fff}.hg-body small{color:#c9d6e6}
+.hg-grp{font:600 .7rem ui-monospace,monospace;letter-spacing:.1em;color:#f6ad55;text-transform:uppercase}
+.hg-cmp{margin:26px 0 0;padding:18px;border:1px solid #2b3a60;border-radius:14px;background:#0b1021;color:#f4f2eb}.hg-cmp h2{margin:0 0 .3rem;font:700 1.4rem Georgia,serif;color:#fff}
+.hg-sel{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0}.hg-sel label{display:grid;gap:4px;font:600 .8rem system-ui;color:#f6ad55;flex:1 1 220px}.hg-sel select{padding:9px;border-radius:10px;background:#10172b;color:#fff;border:1px solid #f6ad55;font:inherit;max-width:100%}
+.hg-t{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.9rem}.hg-t th,.hg-t td{padding:8px 8px;border-bottom:1px solid #26345a;text-align:left;vertical-align:top;overflow-wrap:anywhere}.hg-t thead th{color:#fff;background:#141A2E}.hg-t tbody th{color:#f6ad55;font:600 .76rem ui-monospace,monospace;text-transform:uppercase;width:24%}
+.hg-bar-i{display:block;height:6px;margin-top:5px;border-radius:3px;background:linear-gradient(90deg,#f6ad55,#ff7a59)}
+.hg-modal{position:fixed;inset:0;z-index:2000;background:rgba(4,8,20,.84);display:flex;align-items:center;justify-content:center;padding:14px}.hg-modal[hidden]{display:none}
+.hg-m{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px;max-width:1000px;width:100%;max-height:92vh;overflow:auto;background:linear-gradient(180deg,#141A2E,#0B1021);border:2px solid #f6ad55;border-radius:14px;padding:22px;color:#f4f2eb}
+.hg-big{background:radial-gradient(ellipse at 50% 80%,#24365e,#0e1730 70%);border-radius:10px;border:1px solid #2b3a60;align-self:start}
+@media(max-width:760px){.hg-m{grid-template-columns:1fr;padding:16px}.hg-hero,.hg-app{padding-left:16px;padding-right:16px}.hg-t{font-size:.8rem}}
+.hg-m h2{font:700 1.5rem/1.15 Georgia,serif;margin:.2rem 0 .5rem;color:#fff}.hg-m dl{margin:10px 0;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:6px 14px}.hg-m dt{color:#f6ad55;font:600 .74rem ui-monospace,monospace;text-transform:uppercase}.hg-m dd{margin:0;overflow-wrap:anywhere}
+.hg-x{position:absolute;top:8px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid #f6ad55;background:#0B1021;color:#fff;font-size:1.3rem;cursor:pointer;z-index:2}
+.hg-btn{display:inline-block;margin:4px 6px 0 0;padding:9px 14px;border:1px solid #f6ad55;border-radius:10px;color:#fff;text-decoration:none;font:700 .85rem system-ui;background:#141A2E;cursor:pointer}
+.hg-note{max-width:1180px;margin:0 auto 30px;padding:0 24px;color:#c9d6e6;font-size:.88rem}
+
+/* T8dh: photo slots, operators, search */
+.hg-plate,.hg-big{position:relative;overflow:hidden}.hg-big{aspect-ratio:5/3;width:100%}.hg-ph{display:block;width:100%;height:100%;aspect-ratio:5/3;object-fit:cover}
+.hg-find input{min-width:min(100%,260px);padding:8px 10px;border:1px solid #2b3a60;border-radius:8px;background:transparent;color:inherit;font:inherit}
+.hg-ops{margin:14px 0 4px}.hg-ops h3{margin:0 0 6px;font-size:1rem}.hg-chips{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.hg-chips a{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid #2b3a60;border-radius:999px;text-decoration:none;font-size:.88rem}
+.hg-chips a:hover,.hg-chips a:focus-visible{border-color:currentColor}.hg-flags img{border-radius:2px;object-fit:cover}
+.hg-bar{flex-wrap:wrap}.hg-optxt{font-size:.9rem;margin:4px 0}
+html .hg-plate .hg-ph,html .hg-big .hg-ph{width:100%!important;max-width:none!important;height:100%!important;min-height:0!important;margin:0!important;padding:0!important;object-fit:cover!important;border:0!important;border-radius:0!important}
+
+/* T15a turntable model */
+.hg-3d{position:absolute;inset:0;z-index:2;background:#0b1021}.hg-3d canvas{cursor:grab}.hg-3d canvas:focus-visible{outline:2px solid #d8b46a;outline-offset:-3px}
+.hg-3dbtn{position:absolute;left:8px;bottom:8px;z-index:3;font-family:inherit;font-weight:600;font-size:12px;line-height:1;padding:8px 12px;min-height:32px;border-radius:999px;border:1px solid rgba(216,180,106,.65);background:rgba(11,16,33,.85);color:#f4ead2;cursor:pointer}
+.hg-3dbtn:hover{border-color:#d8b46a}
+/* T23: Blender clay model on every hangar-floor plate; a real photograph, once added, covers it */
+.hg-bl{position:absolute;inset:6% 4% 2%;background-repeat:no-repeat;background-position:0 55%;filter:drop-shadow(0 8px 8px rgba(0,0,0,.4))}
+.hg-plate .hg-ph{position:relative;z-index:1}.hg-plate .hg-ph.lll-awaiting,.hg-plate .hg-ph.lll-noslot,.hg-plate .hg-ph[hidden]{display:none!important}
+.hg-plate::after{content:"";position:absolute;left:12%;right:12%;bottom:7%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(216,180,106,.22),rgba(216,180,106,0));pointer-events:none}

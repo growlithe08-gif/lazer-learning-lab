@@ -1,0 +1,19 @@
+/* Hall of Doors polish (20 Nov 2026): always a 3 × 3 formation, stone arches, brass plates. */
+#hall-of-doors .door-row,.door-row{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(18px,3vw,38px) clamp(10px,2.4vw,30px);max-width:980px;margin:0 auto;counter-reset:wing}
+.door{counter-increment:wing;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.door:hover,.door:focus-visible{transform:translateY(-6px)}
+.door-frame{max-width:clamp(96px,22vw,230px);margin:0 auto;border-radius:999px 999px 6px 6px / 46% 46% 6px 6px;padding:clamp(5px,1vw,10px);
+ background:linear-gradient(165deg,color-mix(in srgb,var(--c) 55%,#e9e3d3),color-mix(in srgb,var(--c) 25%,#2a2f45) 60%,#1a1f33);
+ box-shadow:0 18px 40px #000a,0 0 38px color-mix(in srgb,var(--c) 22%,transparent),0 0 0 1px #ffffff2e inset,0 -2px 0 #ffffff18 inset}
+.door-frame::before{content:"";position:absolute;top:-9px;left:50%;width:22px;height:18px;margin-left:-11px;background:linear-gradient(#f4dda9,#b8914f);clip-path:polygon(0 100%,14% 0,86% 0,100% 100%);z-index:3;filter:drop-shadow(0 2px 3px #0008)}
+.door-frame::after{content:"";position:absolute;left:8%;right:8%;bottom:-16px;height:16px;border-radius:50%;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--c) 55%,transparent),transparent 70%);filter:blur(5px);opacity:.75;z-index:-1}
+.door-leaf{background:linear-gradient(180deg,#223056,#0d1530),repeating-linear-gradient(90deg,transparent 0 11px,#ffffff08 11px 12px);box-shadow:inset 0 0 0 5px #00000033,inset 0 0 0 6px #ffffff12}
+.door-leaf::after{background:linear-gradient(#f4dda9,#b8914f)!important;box-shadow:0 0 10px color-mix(in srgb,var(--c) 70%,transparent)}
+.door-light{opacity:.7}
+.door-sig{font-size:clamp(1.3rem,3.2vw,2.4rem)}
+.door-plaque{margin-top:clamp(14px,2vw,24px)}
+.door-plaque small{display:inline-block;padding:.22rem .6rem;border-radius:4px;background:linear-gradient(#f4dda9,#b8914f);color:#2a1d0c!important;font-weight:800;letter-spacing:.16em;margin-bottom:6px}
+.door-plaque b{font:600 clamp(.9rem,1.7vw,1.15rem)/1.2 var(--lll-serif,Georgia,serif)}
+.door-plaque span{font-size:clamp(.68rem,1.2vw,.82rem)}
+html.lll-imm-on .door:nth-child(3n+2){transition-delay:.05s}
+@media(max-width:560px){.door-plaque span{display:none}.door-plaque small{letter-spacing:.08em;font-size:.6rem}}

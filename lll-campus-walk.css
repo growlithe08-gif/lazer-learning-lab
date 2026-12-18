@@ -1,0 +1,16 @@
+/* T21 campus walk and campus map: a framed night diorama in the Lab's navy and warm gold. */
+.cw-stage{position:relative;width:min(100%,1180px);margin:0 auto 12px;height:min(72vh,700px);min-height:420px;border-radius:22px;overflow:hidden;
+  background:#07111f;border:1px solid rgba(216,180,106,.42);box-shadow:0 24px 50px -26px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.05)}
+.cw-canvas{display:block;width:100%;height:100%;touch-action:manipulation;outline:none}
+.cw-canvas:focus-visible{box-shadow:inset 0 0 0 3px #d8b46a}
+.cw-hud{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.cw-fail:after{content:"The campus picture could not load. Every place is listed below.";position:absolute;inset:0;display:grid;place-items:center;color:#cdd6ea;padding:20px;text-align:center}
+.cw-bar{width:min(100%,1180px);margin:0 auto 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#cdd6ea;font-size:.92rem}
+.cw-bar select{min-height:44px;padding:0 12px;border-radius:12px;border:1px solid rgba(216,180,106,.45);background:#0b1326;color:#f6f1e6;font:inherit}
+.cw-keys{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0;padding:0;list-style:none}
+.cw-keys kbd{display:inline-block;min-width:1.6em;padding:1px 6px;border-radius:6px;border:1px solid rgba(216,180,106,.5);background:#0b1326;color:#f6f1e6;font:600 .78rem/1.5 ui-monospace,Menlo,monospace;text-align:center}
+.cw-places{width:min(100%,1180px);margin:6px auto 28px;padding:18px 20px;border-radius:18px;background:rgba(11,19,38,.72);border:1px solid rgba(216,180,106,.22)}
+.cw-places h2{margin:0 0 10px;font:600 1.2rem/1.2 "Playfair Display",Georgia,serif;color:#f6f1e6}
+.cw-places ul{columns:2 260px;margin:0;padding-left:1.2rem;line-height:1.9}
+.cw-places a{color:#f0d9a6}
+@media (max-width:640px){.cw-stage{height:62vh;min-height:380px;border-radius:16px}.cw-places ul{columns:1}}

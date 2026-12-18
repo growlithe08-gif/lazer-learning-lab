@@ -1,0 +1,7 @@
+/* High 37: photographs supplied by curators display in full. Never crop the artwork or specimen. */
+.archive-person-photo img,.mich-world-image img,.mich-portrait img,.fn-curator-image img,.museum29-country-photo img,.archive-portrait img,.pt-photo-wrap img.pt-photo,.museum-frame img,.gallery-art img,.animal-photo img,.fossil-photo img,.sport-photo img,.sports-photo img,.high37-invention-photo img,.high37-laureate img{object-fit:contain!important;object-position:center!important;max-width:100%;}
+.archive-person-photo,.mich-world-image,.mich-portrait,.fn-curator-image,.museum29-country-photo,.pt-photo-wrap{overflow:hidden}
+.archive-person-photo img,.mich-world-image img,.mich-portrait img,.fn-curator-image img,.museum29-country-photo img{background:transparent}
+/* Unified focus and interaction states, retaining specialised page controls. */
+:where(.archive-main,.section,.museum-room,.cw) :is(a,button,input,select,textarea):focus-visible{outline:3px solid #f3d39b!important;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

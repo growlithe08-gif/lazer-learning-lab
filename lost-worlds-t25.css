@@ -1,0 +1,10 @@
+/* T25 Lost Worlds: atmospheric prehistoric diorama hall (navy + gold) */
+main.lw-hall-on{background:radial-gradient(1200px 520px at 50% 0,rgba(216,180,106,.10),transparent 70%),radial-gradient(900px 600px at 10% 60%,rgba(70,110,80,.10),transparent 70%)}
+.lw-hall{margin:0 0 1.6rem;border:1px solid #8a7246;border-radius:16px;overflow:hidden;background:#101828;box-shadow:0 24px 60px -24px #000c}
+.lw-hall img{display:block;width:100%;height:auto;aspect-ratio:1600/560}
+.lw-hall figcaption{padding:.7rem 1rem;font-size:.9rem;color:#d9cfbb;border-top:1px solid #2a3550}
+.archive-card .lw-thumb{display:block;width:calc(100% + 2px);max-width:none;margin:-1px -1px .7rem;height:auto;aspect-ratio:480/300;object-fit:cover;border-radius:12px 12px 0 0;background:#141c2e;transition:transform .3s cubic-bezier(.23,1,.32,1)}
+@media (hover:hover) and (pointer:fine){.archive-card:hover .lw-thumb{transform:scale(1.025)}}
+.archive-card{overflow:hidden}
+.lw-detail{display:block;width:min(100%,560px);height:auto;aspect-ratio:480/300;margin:0 0 1rem;border-radius:14px;border:1px solid #8a7246;background:#141c2e}
+@media (prefers-reduced-motion:reduce){.archive-card .lw-thumb{transition:none}}

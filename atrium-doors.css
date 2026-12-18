@@ -1,0 +1,34 @@
+/* Hall of Doors: one themed door per wing, with a portal swirl on entry. */
+.hall-doors{max-width:1250px;margin:0 auto 70px;padding:clamp(24px,4vw,46px) clamp(16px,3vw,34px);position:relative;border-radius:28px;background:radial-gradient(120% 90% at 50% 0%,#17294a,#0a1428 70%);border:1px solid #6fb5c65a;box-shadow:0 22px 80px #0008;color:#f5f9ff}
+.hall-doors h2{font-size:clamp(1.55rem,3.2vw,2.6rem);margin:.4rem 0 .6rem}
+.hall-doors .hall-lede{max-width:62ch;color:#bfd8e4;margin:0 0 1.2rem}
+.hall-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 1.6rem}
+.swirl-toggle{font:700 .85rem system-ui,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid #7fe0d6;background:transparent;color:#bff7ef;cursor:pointer}
+.swirl-toggle[aria-pressed="true"]{background:#7fe0d633}
+.swirl-note{font-size:.8rem;color:#9db8c6}
+.door-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}
+.door{--c:#67d7f0;position:relative;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#eaf6ff;perspective:900px}
+.door-frame{position:relative;width:100%;max-width:210px;aspect-ratio:3/4.1;border-radius:999px 999px 10px 10px / 52% 52% 10px 10px;padding:9px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 70%,#fff),color-mix(in srgb,var(--c) 40%,#1a1f33));box-shadow:0 10px 28px #0007,0 0 0 1px #ffffff22 inset}
+.door-light{position:absolute;inset:9px;border-radius:inherit;background:radial-gradient(circle at 50% 62%,#fff 0,var(--c) 34%,#0b1226 78%);opacity:.55;transition:opacity .35s}
+.door-leaf{position:absolute;top:9px;bottom:9px;width:calc(50% - 9px);background:linear-gradient(180deg,#1d2744,#0e162c);border:1px solid #ffffff1f;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.door-leaf.l{left:9px;transform-origin:left center;border-radius:999px 0 0 8px / 52% 0 0 8px}
+.door-leaf.r{right:9px;transform-origin:right center;border-radius:0 999px 8px 0 / 0 52% 8px 0}
+.door-leaf::after{content:"";position:absolute;top:56%;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.door-leaf.l::after{right:8px}.door-leaf.r::after{left:8px}
+.door-sig{position:absolute;top:26%;left:0;right:0;text-align:center;font-size:2.1rem;color:var(--c);text-shadow:0 0 14px var(--c);z-index:2;pointer-events:none}
+.door:hover .door-leaf.l,.door:focus-visible .door-leaf.l{transform:rotateY(-62deg)}
+.door:hover .door-leaf.r,.door:focus-visible .door-leaf.r{transform:rotateY(62deg)}
+.door:hover .door-light,.door:focus-visible .door-light{opacity:1}
+.door:focus-visible{outline:3px solid #f4d57e;outline-offset:6px;border-radius:14px}
+.door-plaque{margin-top:12px;text-align:center}.door-plaque b{display:block;font-size:1.02rem}.door-plaque span{font-size:.8rem;color:#a9c3d1;display:block;max-width:22ch;margin:2px auto 0}.door-plaque small{display:block;font-size:.7rem;letter-spacing:.12em;color:var(--c);margin-bottom:2px}
+/* the swirl that carries you through */
+.portal-swirl{position:fixed;inset:0;z-index:99999;pointer-events:all;overflow:hidden;background:#04070f;opacity:0;animation:swirlFade 1.15s ease-in forwards}
+.portal-swirl i{position:absolute;left:var(--x,50%);top:var(--y,50%);width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax;border-radius:50%;background:conic-gradient(from 0deg,var(--c),#050912,var(--c2),#050912,var(--c),#050912,var(--c2),#050912,var(--c));animation:swirlSpin 1.15s cubic-bezier(.5,0,.3,1) forwards;-webkit-mask:radial-gradient(circle,#000 0,#000 8%,transparent 62%);mask:radial-gradient(circle,#000 0,#000 8%,transparent 62%)}
+@keyframes swirlSpin{from{transform:rotate(0) scale(.05)}to{transform:rotate(620deg) scale(1.15)}}
+@keyframes swirlFade{0%{opacity:0}25%{opacity:1}100%{opacity:1}}
+@media(max-width:980px){.door-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.door-frame{max-width:160px}}
+@media(prefers-reduced-motion:reduce){.door-leaf,.door-light{transition:none}.portal-swirl,.portal-swirl i{animation:none!important;opacity:1}}
+
+/* High 43 · three by three wing entrances on wide screens. */
+@media(min-width:981px){#hall-of-doors .door-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 26px}}

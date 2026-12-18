@@ -1,0 +1,31 @@
+/* T8cl: Venue Atlas and Venue Profile Card */
+.vp-open{overflow:hidden}
+.vp-modal{position:fixed;inset:0;z-index:2000;background:rgba(5,9,20,.82);display:flex;align-items:center;justify-content:center;padding:16px}
+.vp-modal[hidden]{display:none}
+.vp-panel{position:relative;width:min(760px,100%);max-height:100%;overflow:auto;background:#101a33;color:#eef3ff;border:1px solid #2e4170;border-radius:14px;padding:26px 24px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.vp-x{position:absolute;top:8px;right:10px;background:none;border:0;color:#eef3ff;font-size:28px;line-height:1;cursor:pointer;min-width:44px;min-height:44px}
+.vp-eyebrow{font:600 12px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8fb4ff}
+.vp-panel h2{margin:.35em 0 .1em;font-size:1.6rem}
+.vp-sub{margin:0 0 14px;color:#b9c7e6}
+.vp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 16px}
+.vp-facts div{background:#17244a;border-radius:10px;padding:10px 12px}
+.vp-facts dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:#8fb4ff}
+.vp-facts dd{margin:4px 0 0;line-height:1.45}
+.vp-facts a,.vp-src a,.vp-dim a{color:#ffd37a}
+.vp-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.vp-actions .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#2a63c4;color:#fff;text-decoration:none;border:0;font:inherit;cursor:pointer}
+.vp-dim{color:#9fb0d6;font-size:.9rem}
+.vp-src{font-size:.78rem;color:#9fb0d6;margin:0}
+.va-bar{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.va-find{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.va-find input{padding:10px 12px;border-radius:8px;border:1px solid #3b4f80;background:#0f1830;color:#eef3ff;font:inherit;max-width:420px}
+.va-chips{display:flex;flex-wrap:wrap;gap:8px}
+.va-chip{padding:8px 12px;border-radius:999px;border:1px solid #3b4f80;background:#142041;color:#eef3ff;cursor:pointer;font:inherit;min-height:40px}
+.va-chip[aria-pressed=true]{color:#fff;background:#2a63c4;border-color:#2a63c4}
+.va-chip small{opacity:.75}
+.va-count{margin:0;color:#b9c7e6}
+.va-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.va-card{display:flex;flex-direction:column;gap:3px;text-align:left;padding:12px;border-radius:10px;border:1px solid #2e4170;background:#122046;color:#eef3ff;cursor:pointer;font:inherit}
+.va-card:hover,.va-card:focus-visible{border-color:#8fb4ff;background:#18295a}
+.va-card span{color:#b9c7e6;font-size:.9rem}.va-card small{color:#8fb4ff}
+@media(max-width:600px){.vp-panel{padding:20px 14px}.vp-panel h2{font-size:1.3rem}}

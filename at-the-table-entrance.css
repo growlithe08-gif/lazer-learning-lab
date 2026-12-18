@@ -1,0 +1,41 @@
+
+/* Finest-establishment entrance for At the Table — 18 Nov 2026 */
+.lll-table-entrance{
+  position:relative;overflow:hidden;margin:0 0 1.6rem;padding:2.4rem 1.6rem 2.2rem;
+  border-radius:0 0 22px 22px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255,220,170,.16), transparent 55%),
+    linear-gradient(165deg, #1a100c 0%, #2a1812 40%, #120e0c 100%);
+  border-bottom:1px solid rgba(232,197,106,.35);
+  box-shadow:inset 0 1px 0 rgba(255,240,210,.08);
+  color:#f6efe6;
+  text-align:center;
+}
+.lll-table-entrance-veil{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg, transparent 0%, rgba(255,220,180,.04) 50%, transparent 100%),
+    repeating-linear-gradient(0deg, transparent 0 11px, rgba(255,255,255,.015) 11px 12px);
+  opacity:.9;
+}
+.lll-table-entrance-copy{position:relative;z-index:1;max-width:640px;margin:0 auto}
+.lll-table-welcome{
+  font:500 12px/1 Manrope,system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;
+  color:#e8c56a;margin:0 0 .6rem;
+}
+.lll-table-entrance h1{
+  font:600 clamp(1.8rem,4vw,2.8rem)/1.15 "Playfair Display",Georgia,serif !important;
+  color:#fff8ee !important;margin:0 0 .8rem !important;
+  text-shadow:0 2px 24px rgba(0,0,0,.35);
+}
+.lll-table-entrance .lll-lede{color:#e5d9cc !important;font-size:1.08rem;line-height:1.6}
+.lll-table-promises{
+  list-style:none;padding:0;margin:1.2rem auto 0;display:grid;gap:.45rem;max-width:420px;text-align:left;
+}
+.lll-table-promises li{
+  padding:.55rem .85rem;border-radius:10px;border:1px solid rgba(232,197,106,.22);
+  background:rgba(20,12,10,.45);color:#e8dfd4;font-size:.95rem;
+}
+.lll-table-soft{
+  margin:1.3rem 0 0;font-style:italic;color:#cbbba8 !important;letter-spacing:.04em;
+}

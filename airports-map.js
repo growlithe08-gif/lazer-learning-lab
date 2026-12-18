@@ -1,0 +1,51 @@
+/* T8ce: interactive airport map. Equirectangular canvas with simplified continent outlines, grid-clustered pins (so it never lags, whatever the dataset size),
+   continent chips, drag to pan, wheel and +/- to zoom. Clicking a cluster zooms in; clicking a pin opens its airport card. Data: airports-atlas-data.js. */
+(function () {
+  'use strict';
+  var host = document.getElementById('cat-map'), D = window.LLL_AIRPORT_ATLAS; if (!host || !D) return;
+  var COL = { 'Africa': '#f1b978', 'Asia': '#ff9b8a', 'Europe': '#79dcf7', 'North America': '#96ecb9', 'South America': '#d0baff', 'Oceania': '#ffd48a', 'Antarctica': '#e8f1ff' };
+  var LAND = {
+    'North America': [[-168, 66], [-141, 70], [-125, 70], [-95, 72], [-80, 73], [-62, 60], [-56, 52], [-67, 45], [-70, 42], [-76, 35], [-81, 30], [-80, 25], [-84, 30], [-90, 29], [-97, 26], [-97, 20], [-90, 21], [-87, 16], [-83, 10], [-79, 9], [-86, 13], [-92, 15], [-105, 20], [-110, 24], [-114, 31], [-117, 32], [-124, 40], [-124, 48], [-135, 57], [-150, 60], [-165, 62]],
+    'South America': [[-80, 9], [-72, 12], [-62, 10], [-52, 5], [-50, 0], [-35, -6], [-39, -14], [-48, -26], [-58, -38], [-65, -42], [-68, -52], [-74, -50], [-73, -38], [-71, -20], [-76, -14], [-81, -5], [-79, 2]],
+    'Europe': [[-10, 36], [-9, 43], [-1, 46], [-4, 48], [2, 51], [8, 54], [10, 57], [5, 62], [15, 69], [28, 71], [40, 67], [50, 68], [60, 66], [60, 50], [48, 45], [40, 42], [28, 41], [26, 38], [22, 36], [15, 38], [10, 44], [3, 43], [-5, 36]],
+    'Asia': [[28, 41], [36, 37], [35, 32], [43, 13], [52, 16], [59, 22], [57, 26], [66, 25], [73, 20], [77, 8], [80, 15], [87, 22], [92, 22], [100, 13], [104, 9], [109, 12], [108, 21], [122, 30], [121, 40], [130, 43], [140, 50], [160, 60], [180, 66], [170, 70], [130, 72], [100, 78], [70, 73], [60, 67], [60, 50], [48, 45], [40, 42]],
+    'Africa': [[-17, 21], [-10, 30], [-5, 36], [10, 37], [20, 31], [32, 31], [35, 28], [43, 12], [51, 12], [40, -3], [40, -15], [35, -24], [30, -31], [20, -35], [17, -30], [12, -17], [9, -1], [9, 4], [-8, 4], [-17, 14]],
+    'Oceania': [[113, -22], [122, -18], [130, -12], [137, -12], [142, -11], [146, -19], [153, -28], [150, -37], [140, -38], [130, -32], [115, -34]],
+    'Greenland': [[-55, 60], [-40, 64], [-20, 70], [-20, 82], [-60, 82], [-70, 76], [-55, 68]],
+    'Japan': [[130, 31], [135, 34], [140, 36], [142, 42], [140, 41], [133, 35]],
+    'Antarctica': [[-180, -90], [-180, -72], [-100, -74], [-60, -66], [0, -70], [60, -67], [120, -66], [180, -72], [180, -90]]
+  };
+  var CONTS = ['All'].concat(Object.keys(COL).filter(function (c) { return c !== 'Antarctica' || D.some(function (a) { return a.cat === 'Antarctica'; }); })), cont = 'All';
+  host.innerHTML = '<div class="am-bar" role="group" aria-label="Show continent">' + CONTS.map(function (c) { return '<button type="button" class="am-chip' + (c === 'All' ? ' on' : '') + '" data-c="' + c + '" aria-pressed="' + (c === 'All') + '">' + c + '</button>'; }).join('') + '<span class="am-zoom"><button type="button" data-z="1.6" aria-label="Zoom in">+</button><button type="button" data-z="0.625" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="Reset map">⟲</button></span></div>' +
+    '<canvas class="am-canvas" role="img" aria-label="World map of airports. Use the list below for the same airports as text."></canvas><p class="am-note" id="am-note" role="status" aria-live="polite"></p><p class="am-note">Simplified continent outlines. Pins cluster as you zoom out so the map stays fast. The full list below holds the same airports.</p>';
+  var cv = host.querySelector('canvas'), ctx = cv.getContext('2d'), note = host.querySelector('#am-note'), W = 0, H = 0, dpr = 1, view = { cx: 10, cy: 20, s: 3 }, hot = [];
+  function reset() { view = { cx: 10, cy: 15, s: W / 360 }; }
+  function size() { var w = host.clientWidth || 320; dpr = Math.min(window.devicePixelRatio || 1, 2); W = w; H = Math.round(Math.max(240, Math.min(560, w * 0.52))); cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  function px(lon, lat) { return [W / 2 + (lon - view.cx) * view.s, H / 2 - (lat - view.cy) * view.s]; }
+  function draw() {
+    ctx.clearRect(0, 0, W, H); ctx.fillStyle = '#0b1530'; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.lineWidth = 1; ctx.beginPath(); for (var lo = -180; lo <= 180; lo += 30) { var a = px(lo, 90), b = px(lo, -90); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); } for (var la = -60; la <= 60; la += 30) { var c = px(-180, la), d = px(180, la); ctx.moveTo(c[0], c[1]); ctx.lineTo(d[0], d[1]); } ctx.stroke();
+    Object.keys(LAND).forEach(function (k) { var poly = LAND[k]; ctx.beginPath(); poly.forEach(function (p, i) { var q = px(p[0], p[1]); i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }); ctx.closePath(); var on = cont === 'All' || cont === k; ctx.fillStyle = on ? 'rgba(120,150,200,.22)' : 'rgba(120,150,200,.08)'; ctx.fill(); ctx.strokeStyle = on && COL[k] ? COL[k] : 'rgba(255,255,255,.18)'; ctx.globalAlpha = .55; ctx.stroke(); ctx.globalAlpha = 1; });
+    var cell = 30, grid = {}; hot = [];
+    D.forEach(function (a) { if (cont !== 'All' && a.cat !== cont) return; var q = px(a.lon, a.lat); if (q[0] < -20 || q[0] > W + 20 || q[1] < -20 || q[1] > H + 20) return; var k = Math.floor(q[0] / cell) + ',' + Math.floor(q[1] / cell), g = grid[k]; if (!g) g = grid[k] = { n: 0, x: 0, y: 0, a: a, lon: 0, lat: 0 }; g.n++; g.x += q[0]; g.y += q[1]; g.lon += a.lon; g.lat += a.lat; });
+    ctx.font = '600 11px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    Object.keys(grid).forEach(function (k) { var g = grid[k], x = g.x / g.n, y = g.y / g.n;
+      if (g.n === 1) { ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 6.283); ctx.fillStyle = COL[g.a.cat]; ctx.fill(); ctx.strokeStyle = '#0b1021'; ctx.lineWidth = 1.5; ctx.stroke(); if (view.s > 6) { ctx.fillStyle = '#f5ecd2'; ctx.fillText(g.a.iata, x, y - 11); } hot.push({ x: x, y: y, r: 9, a: g.a }); }
+      else { var r = Math.min(20, 8 + Math.log2(g.n) * 3.2); ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fillStyle = 'rgba(255,212,138,.88)'; ctx.fill(); ctx.strokeStyle = '#0b1021'; ctx.lineWidth = 1.5; ctx.stroke(); ctx.fillStyle = '#10182e'; ctx.fillText(g.n, x, y); hot.push({ x: x, y: y, r: r + 2, lon: g.lon / g.n, lat: g.lat / g.n, n: g.n }); } });
+    var n = D.filter(function (a) { return cont === 'All' || a.cat === cont; }).length; note.textContent = n + ' airports' + (cont === 'All' ? '' : ' in ' + cont) + ' · ' + Object.keys(grid).length + ' pins at this zoom';
+  }
+  function zoomBy(k, x, y) { var lon0 = view.cx + ((x == null ? W / 2 : x) - W / 2) / view.s, lat0 = view.cy - ((y == null ? H / 2 : y) - H / 2) / view.s; view.s = Math.max(W / 380, Math.min(80, view.s * k)); view.cx = lon0 - ((x == null ? W / 2 : x) - W / 2) / view.s; view.cy = lat0 + ((y == null ? H / 2 : y) - H / 2) / view.s; clamp(); draw(); }
+  function clamp() { view.cx = Math.max(-180, Math.min(180, view.cx)); view.cy = Math.max(-85, Math.min(85, view.cy)); }
+  var drag = null, moved = 0, coast = 0, RMM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* T14: a flick keeps the map gliding briefly, friction .92 per frame; off under reduced motion */
+  function glide(vx, vy) { cancelAnimationFrame(coast); if (RMM || Math.abs(vx) + Math.abs(vy) < 1.2) return; (function step() { vx *= .92; vy *= .92; view.cx -= vx / view.s; view.cy += vy / view.s; clamp(); draw(); if (Math.abs(vx) + Math.abs(vy) > .15) coast = requestAnimationFrame(step); })(); }
+  cv.addEventListener('pointerdown', function (e) { cancelAnimationFrame(coast); drag = { x: e.clientX, y: e.clientY, cx: view.cx, cy: view.cy, lx: e.clientX, ly: e.clientY, vx: 0, vy: 0, t: 0 }; moved = 0; try { cv.setPointerCapture(e.pointerId); } catch (x) {} });
+  cv.addEventListener('pointermove', function (e) { if (!drag) return; var dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy)); drag.vx = drag.vx * .6 + (e.clientX - drag.lx) * .4; drag.vy = drag.vy * .6 + (e.clientY - drag.ly) * .4; drag.lx = e.clientX; drag.ly = e.clientY; drag.t = performance.now(); view.cx = drag.cx - dx / view.s; view.cy = drag.cy + dy / view.s; clamp(); draw(); });
+  cv.addEventListener('pointerup', function (e) { var was = drag; drag = null; if (was && moved > 5 && performance.now() - was.t < 80) glide(was.vx, was.vy); if (!was || moved > 5) return; var r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, best = null, bd = 1e9; hot.forEach(function (h) { var d = Math.hypot(h.x - x, h.y - y); if (d < h.r + 4 && d < bd) { bd = d; best = h; } });
+    if (!best) return; if (best.a) { if (window.LLL_CAT && LLL_CAT.open) LLL_CAT.open('airports', best.a.id, cv); } else { view.cx = best.lon; view.cy = best.lat; zoomBy(2.2); } });
+  cv.addEventListener('wheel', function (e) { e.preventDefault(); var r = cv.getBoundingClientRect(); zoomBy(e.deltaY < 0 ? 1.25 : 0.8, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+  host.addEventListener('click', function (e) {
+    var c = e.target.closest('[data-c]'); if (c) { cont = c.dataset.c; [].forEach.call(host.querySelectorAll('.am-chip'), function (b) { var on = b === c; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); var f = document.getElementById('cat-f'); if (f) { f.value = cont === 'All' ? '' : cont; f.dispatchEvent(new Event('change')); } reset(); if (cont !== 'All') { var l = D.filter(function (a) { return a.cat === cont; }), lo = l.map(function (a) { return a.lon; }), la = l.map(function (a) { return a.lat; }); view.cx = (Math.min.apply(0, lo) + Math.max.apply(0, lo)) / 2; view.cy = (Math.min.apply(0, la) + Math.max.apply(0, la)) / 2; view.s = Math.max(W / 380, Math.min(W / ((Math.max.apply(0, lo) - Math.min.apply(0, lo)) + 14), H / ((Math.max.apply(0, la) - Math.min.apply(0, la)) + 10))); } draw(); return; }
+    var z = e.target.closest('[data-z]'); if (z) { var k = +z.dataset.z; if (!k) { reset(); draw(); } else zoomBy(k); } });
+  window.addEventListener('resize', function () { size(); draw(); }); size(); reset(); draw();
+})();

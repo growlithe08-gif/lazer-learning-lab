@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-lab-page="photo-checker.html" data-lab-wing="00">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+  <meta charset="utf-8"><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#09182b">
+  <title>Curator Photo Checker · Lazer Learning Lab</title>
+<meta name="description" content="See which photos are still missing and which are filled.">
+<meta property="og:title" content="Curator Photo Checker · Lazer Learning Lab">
+<meta property="og:description" content="See which photos are still missing and which are filled.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/photo-checker.html">
+  <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="photo-checker.css">
+<link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
+<link rel="stylesheet" href="museum-readability-immersion.css">
+<link rel="stylesheet" href="beam-high19.css">
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to Photo Checker</a>
+  <header class="site-head"><a class="brand" href="index.html">← Lazer Learning Lab</a><span>CURATOR WORKSPACE · READ ONLY</span><a href="index.html#hall-of-doors">Grand Atrium</a></header>
+  <main id="main">
+<section class="unlinked-box" id="unlinked-jpgs" role="alert" hidden style="max-width:920px;margin:1rem auto;padding:16px 20px;border:2px solid #D4AF37;border-radius:14px;background:#141A2E;color:#f4f2eb"></section>
+<section id="folder-scan" style="max-width:920px;margin:1rem auto;padding:16px 20px;border:2px solid #7fd6c8;border-radius:14px;background:#0f1b2b;color:#f4f2eb"><h2 style="margin:0 0 6px;color:#7fd6c8">Scan my photo folder for unneeded .jpg files</h2><p style="margin:0 0 10px">Choose the folder that holds your photos (nothing is uploaded; the check runs in your browser). Every .jpg / .jpeg that matches no placeholder slot is listed with its closest slot name, so you can delete or rename it. Files whose name differs only by capitals or by a missing wing prefix are treated as linked.</p><input type="file" id="folder-pick" webkitdirectory multiple accept=".jpg,.jpeg,image/jpeg" aria-label="Choose photo folder"><div id="folder-out" aria-live="polite" style="margin-top:12px"></div></section>
+<script src="lll-slot-paths.js"></script><script>(function(){var S=window.LLL_SLOT_PATHS||new Set(),inp=document.getElementById('folder-pick'),out=document.getElementById('folder-out');function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var low=new Set();S.forEach(function(p){low.add(p.toLowerCase())});var stems=[];low.forEach(function(p){if(p.indexOf('/')<0)stems.push(p.replace(/\.jpe?g$/,''))});
+function lev(a,b){var m=a.length,n=b.length,d=[],i,j;for(i=0;i<=m;i++){d[i]=[i]}for(j=1;j<=n;j++)d[0][j]=j;for(i=1;i<=m;i++)for(j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
+function near(st){var tok=st.split('-'),sc=[];for(var i=0;i<stems.length;i++){var s=stems[i];if(Math.abs(s.length-st.length)>12)continue;var ov=0;tok.forEach(function(t){if(t.length>2&&s.indexOf(t)>=0)ov++});if(ov)sc.push([ov*10-Math.abs(s.length-st.length),s])}sc.sort(function(a,b){return b[0]-a[0]});return sc.slice(0,3).map(function(x){return x[1]+'.jpg'})}
+inp&&inp.addEventListener('change',function(){var files=[].slice.call(inp.files).filter(function(f){return /\.jpe?g$/i.test(f.name)}),un=[],linked=0;files.forEach(function(f){var n=f.name.toLowerCase(),st=n.replace(/\.jpe?g$/,'');if(low.has(n)||low.has(st+'.jpg'))linked++;else un.push({n:f.name,k:Math.round(f.size/1024),s:near(st)})});
+var txt=un.map(function(o){return o.n+'\t'+(o.s.join(', ')||'(no close slot)')}).join('\n');
+out.innerHTML='<p><b>'+files.length+'</b> .jpg files read · <b>'+linked+'</b> linked to a placeholder · <b style="color:#ffd27a">'+un.length+'</b> not linked to any placeholder</p>'+(un.length?'<ul style="margin:0;padding-left:1.2rem;max-height:340px;overflow:auto">'+un.map(function(o){return'<li><code>'+e(o.n)+'</code> ('+o.k+' KB) '+(o.s.length?'→ closest slot: <code>'+o.s.map(e).join('</code>, <code>')+'</code>':'→ no close slot, safe to delete')+'</li>'}).join('')+'</ul><p><button type="button" id="folder-dl" style="padding:8px 14px;border-radius:8px;border:1px solid #D4AF37;background:#141A2E;color:#fff;cursor:pointer">Download this list (.txt)</button></p>':'<p>Every .jpg in that folder is linked to a placeholder.</p>');
+var bt=document.getElementById('folder-dl');bt&&bt.addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='unlinked-jpgs.txt';a.click()})})})();</script>
+<script src="photo-unlinked-data.js"></script><script>(function(){var L=window.LLL_UNLINKED_JPGS||[],b=document.getElementById('unlinked-jpgs');if(!b||!L.length)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}b.hidden=false;b.innerHTML='<h2 style="margin:0 0 6px;color:#D4AF37">Unlinked .jpg Files Detected ('+L.length+')</h2><p style="margin:0 0 10px">These files sit in the archive root but match no active Photo Checker slot, so no page will show them. Rename each one to the suggested filename.</p><ul style="margin:0;padding-left:1.2rem">'+L.map(function(o){return'<li><code>'+e(o.file)+'</code> '+(o.suggestions.length?'→ did you mean '+o.suggestions.map(function(x){return'<code>'+e(x)+'</code>'}).join(', ')+'?':'(no close slot name found)')+'</li>'}).join('')+'</ul>'})();</script>
+
+<section class="lll-niche-intro" style="max-width:920px;margin:1rem auto">
+  <p class="eyebrow">CURATOR TOOL · PLACEHOLDER INVENTORY</p>
+  <h2>Photo Checker</h2>
+  <p class="lll-lede">Every <strong>JPG filename</strong> the website expects is listed here. While the file is missing, pages show a dashed placeholder with that name. When you add a real <code>.jpg</code> with the <strong>exact</strong> filename, the placeholder text/box is removed automatically (same logic as <code>mega-photo-slots</code>) and this row becomes <strong>found</strong>.</p>
+  <ul style="color:#c5d8e0;line-height:1.5">
+    <li><strong>Missing</strong> — no image file yet; visitors still see the placeholder.</li>
+    <li><strong>Found</strong> — file present in the deploy; real photo shows, placeholder gone.</li>
+    <li>Choose <strong>Missing placeholders only</strong> to see every empty slot grouped by wing; the Lab re-checks the listed files on this page and flips a slot to Found once the matching <code>.jpg</code> is in its folder.</li>
+  </ul>
+</section>
+
+
+    <div class="heading"><p class="eyebrow">COLLECTION CARE / IMAGE INVENTORY</p><h1>Photo Checker</h1>
+      <p>The checklist is generated from the photographs included in the last website deployment. It is not an upload tool or a manual completion tracker.</p>
+    </div>
+    <div id="load-error" class="notice error" role="alert" hidden></div>
+    <div id="waiting" class="notice" role="status">Reading the deployed image inventory…</div>
+    <section class="metrics" aria-label="Image availability">
+      <article><span>Required photographs</span><strong id="required-count">—</strong></article>
+      <article><span>Found on the deployed site</span><strong id="found-count">—</strong></article>
+      <article><span>Still missing or invalid</span><strong id="missing-count">—</strong></article>
+    </section>
+    <div class="progress" role="progressbar" aria-label="Photograph availability" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="photo-progress"><span id="progress-bar"></span></div>
+    <p class="build-info" id="build-info" aria-live="polite"></p>
+    <section aria-labelledby="how-heading" class="instructions">
+      <h2 id="how-heading">How to add a photograph</h2>
+      <p>Save a real <strong>JPG or JPEG</strong> using the exact filename and letter case below, <strong>directly in the top folder of the website, in the same place as <code>index.html</code></strong>. There are no photo subfolders: every photograph is a flat file such as <code>animal-anglerfish.jpg</code>, <code>country-sg-cover.jpg</code>, <code>gallery-mona-lisa.jpg</code> or <code>maker-isaac-newton.jpg</code>. Drop the folder onto Netlify, reload any exhibit page and the photo is there. This page re-checks the rows on screen as you work (on focus, on every page change and every ten seconds), so a saved photo leaves the Missing list on its own. Use <strong>Scan every slot</strong> to check all of them at once. Do not rename or delete the master entry.</p>
+      <p class="subtle">Photos are served as public website assets. This checker uses the file paths included in the deployed build, not your computer's un-deployed files. Some historical "planned" entries still need an exhibit to be wired; a file being found does not prove that a particular exhibit is connected.</p>
+    </section>
+    <section class="sections" aria-labelledby="sections-heading"><h2 id="sections-heading">Sections</h2><div id="section-cards" class="section-cards" aria-live="polite"></div></section>
+    <section class="naming" aria-labelledby="naming-h"><h2 id="naming-h">Naming convention guide</h2><p>Save a real JPG with the <strong>exact filename and letter case</strong> shown, into the folder shown (a blank folder means the site root). Names are lowercase with hyphens, and end in <code>.jpg</code>. The table below is built from the live checklist, so each row shows a real example for that section and folder.</p><div class="table-wrap"><table><thead><tr><th scope="col">Section</th><th scope="col">Folder</th><th scope="col">Example filename</th><th scope="col">Slots</th></tr></thead><tbody id="naming-rows"></tbody></table></div></section>
+    <section class="checklist" aria-labelledby="checklist-heading">
+      <div class="list-head"><div><p class="eyebrow">EXACT FILES &amp; FOLDERS</p><h2 id="checklist-heading">Photograph checklist</h2></div>
+        <div class="downloads"><button type="button" id="dl-master" class="copy-btn">Download full list (.csv)</button><button type="button" id="dl-missing" class="copy-btn">Download missing list (.csv)</button></div></div>
+      <div class="pc-quick"><button type="button" id="photo-missing-only" class="copy-btn" aria-pressed="false">Missing placeholders only</button><button type="button" id="photo-recheck" class="copy-btn">Re-check files on this page</button><button type="button" id="photo-scan-all" class="copy-btn">Scan every slot</button><button type="button" id="dl-index" class="copy-btn">Download updated image index (.js)</button><span id="recheck-msg" role="status" aria-live="polite"></span></div>
+      <p class="pc-note">Saving a photograph at its exact root-level filename retires its placeholder. <strong>No build script is needed</strong> for any photograph slot: exhibits request the real <code>.jpg</code> directly and show “Awaiting verified photo” until it exists. The Found and Missing counts above update live in your browser. Rebuilding with <code>python3 qa/build-photo-manifest.py</code> and <code>python3 qa/build-image-index.py</code> (see README) only refreshes the saved counts and the rule that hides this checker once every slot is filled.</p>
+      <div class="filters"><label>Find filename, subject or exhibit<input id="photo-search" type="search" placeholder="e.g. circuit-monaco.jpg, Ghana, Newton" autocomplete="off"></label>
+        <label>Section<select id="photo-section"><option value="">All sections</option></select></label>
+        <label>Status<select id="photo-status"><option value="missing">Missing / invalid</option><option value="invalid">Invalid JPEG only</option></select></label>
+        <button id="photo-clear" type="button">Clear filters</button></div>
+      <div class="results-head"><p id="result-count" role="status" aria-live="polite">—</p><p>Statuses come from the last deployment and are re-checked live on this page; there are no manual completion checkboxes.</p></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Image / exhibit</th><th scope="col">Exact filename</th><th scope="col">Folder</th><th scope="col">Status</th><th scope="col">Actions</th></tr></thead><tbody id="photo-rows"></tbody></table></div>
+      <div class="pager"><button id="prev-page" type="button">← Previous</button><span id="page-indicator">Page —</span><button id="next-page" type="button">Next →</button></div>
+    </section>
+  </main>
+  
+    <script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="lll-image-index.js"></script><script src="photo-checker-data.js"></script><script src="photo-checker-manifest.js"></script>
+  <script src="photo-checker-status.js"></script>
+  <script src="lll-photo-brief.js"></script><script defer src="photo-checker.js"></script>
+
+<script defer src="museum-release.js"></script><script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+
+<script defer src="lab-assistant.js"></script>
+
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script><script defer src="museum-cast.js"></script></body></html>

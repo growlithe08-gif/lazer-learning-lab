@@ -1,0 +1,493 @@
+{
+  "version": "2026-11-03",
+  "purpose": "Documented ceremony-level interruptions and category non-presentations. Never insert placeholder winners.",
+  "exceptions": [
+    {
+      "programme": "oscars",
+      "years": [
+        1933
+      ],
+      "reason": "No Academy Awards ceremony was held in calendar year 1933. The 6th ceremony took place on March 16, 1934, recognizing films from August 1932–December 1933.",
+      "source": "https://www.oscars.org/oscars/ceremonies/1934/memorable-moments",
+      "scope": "all"
+    },
+    {
+      "programme": "logies",
+      "years": [
+        2020,
+        2021
+      ],
+      "reason": "TV Week Logie Awards were cancelled in both 2020 and 2021 owing to the COVID-19 pandemic.",
+      "source": "https://au.variety.com/2022/awards/news/logie-awards-2022-1025/",
+      "scope": "all"
+    },
+    {
+      "programme": "critics-choice",
+      "years": [
+        2017
+      ],
+      "reason": "The 21st and 22nd Critics Choice ceremonies both took place in 2016; the 23rd took place in January 2018, with no 2017 ceremony. Film prize histories may be indexed by eligibility year, so this exception is restricted to TV category collections explicitly using ceremony-year indexing.",
+      "source": "https://www.criticschoice.com/critics-choice-awards-archives/",
+      "scope": "ids",
+      "ids": [
+        "tv-drama-series",
+        "tv-comedy-series",
+        "tv-limited-series",
+        "tv-tv-movie",
+        "tv-talk-show",
+        "tv-animated-series",
+        "tv-drama-actor",
+        "tv-drama-actress",
+        "tv-drama-supp-actor",
+        "tv-drama-supp-actress",
+        "tv-comedy-actor",
+        "tv-comedy-actress",
+        "tv-comedy-supp-actor",
+        "tv-comedy-supp-actress",
+        "tv-limited-actor",
+        "tv-limited-actress",
+        "tv-limited-supp-actor",
+        "tv-limited-supp-actress",
+        "tv-reality-competition",
+        "tv-reality-host",
+        "tv-reality-structured",
+        "tv-reality-unstructured"
+      ]
+    },
+    {
+      "programme": "critics-choice",
+      "years": [
+        2021
+      ],
+      "reason": "Best Animated Feature was absent from the official 26th Critics Choice ceremony category list; do not misattribute the separate Super Awards animated-film honour to the main ceremony.",
+      "source": "https://www.criticschoice.com/26th-annual-critics-choice-awards-list-of-nominees-and-winners-2021/",
+      "scope": "ids",
+      "ids": [
+        "animated"
+      ]
+    },
+    {
+      "programme": "oliviers",
+      "years": [
+        2021
+      ],
+      "reason": "The 2021 Olivier Awards were cancelled during the COVID-19 theatre shutdown. A 2020 honours ceremony took place in October 2020, and the annual Olivier Awards returned in 2022.",
+      "source": "https://www.londontheatre.co.uk/theatre-news/news/a-guide-to-some-of-the-biggest-moments-in-olivier-awards-history",
+      "scope": "all"
+    },
+    {
+      "programme": "polar",
+      "years": [
+        2021
+      ],
+      "reason": "The 2020 Polar Music Prize ceremony was postponed and eventually cancelled during the pandemic; the prize resumed presenting new laureates in 2022. No separate 2021 laureates were awarded.",
+      "source": "https://www.polarmusicprize.org/laureates/diane-warren/",
+      "scope": "all"
+    },
+    {
+      "programme": "pulitzer-music",
+      "years": [
+        1953,
+        1964,
+        1965,
+        1981
+      ],
+      "reason": "The Pulitzer Prize Board officially lists these four years as years when no Music prize was awarded.",
+      "source": "https://www.pulitzer.org/sites/default/files/content/yrnoawrd2021.pdf",
+      "scope": "all"
+    },
+    {
+      "programme": "international-booker",
+      "years": [
+        2006,
+        2008,
+        2010,
+        2012,
+        2014
+      ],
+      "reason": "The International Booker was awarded biennially for a body of work in 2005–2015, before becoming an annual award for translated fiction in 2016.",
+      "source": "https://thebookerprizes.com/the-origins-of-our-prizes",
+      "scope": "all"
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1954
+      ],
+      "reason": "No Hugo Awards were presented in 1954; awards were first presented in 1953, then annually from 1955.",
+      "source": "https://www.thehugoawards.org/about/",
+      "scope": "all"
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1957
+      ],
+      "reason": "The 1957 Hugo categories were professional magazine awards and Best Fanzine; no novel, novelette, short story, or professional artist Hugo was presented.",
+      "source": "https://www.thehugoawards.org/hugo-history/1957-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novel",
+        "best-novelette",
+        "best-short-story",
+        "best-professional-artist"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        2015
+      ],
+      "reason": "The 2015 Hugo voters selected No Award for these five categories.",
+      "source": "https://www.thehugoawards.org/hugo-history/2015-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novella",
+        "best-short-story",
+        "best-related-work",
+        "best-editor-long-form",
+        "best-editor-short-form"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        2016
+      ],
+      "reason": "The Hugo members selected No Award for Best Related Work in 2016.",
+      "source": "https://www.thehugoawards.org/hugo-history/2016-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-related-work"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1958
+      ],
+      "reason": "1958 used the combined Novel or Novelette award rather than a separate Best Novelette prize.",
+      "source": "https://www.thehugoawards.org/hugo-history/1958-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1960
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1960-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1961
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1961-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1962
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1962-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1963
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1964
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1964-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1965
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1965-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1966
+      ],
+      "reason": "This Hugo edition listed a combined Short Fiction prize, not a separate Best Novelette award.",
+      "source": "https://www.thehugoawards.org/hugo-history/1966-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1970
+      ],
+      "reason": "This Hugo edition listed Best Novella and Best Short Story, but no separate Best Novelette category.",
+      "source": "https://www.thehugoawards.org/hugo-history/1970-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1971
+      ],
+      "reason": "This Hugo edition listed Best Novella and Best Short Story, but no separate Best Novelette category.",
+      "source": "https://www.thehugoawards.org/hugo-history/1971-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "hugo",
+      "years": [
+        1972
+      ],
+      "reason": "This Hugo edition listed Best Novella and Best Short Story, but no separate Best Novelette category.",
+      "source": "https://www.thehugoawards.org/hugo-history/1972-hugo-awards/",
+      "scope": "ids",
+      "ids": [
+        "best-novelette"
+      ]
+    },
+    {
+      "programme": "nebula",
+      "years": [
+        1971
+      ],
+      "reason": "The Best Short Story ballot for the 1970 Nebula eligibility year (presented in 1971) resulted in No Award. The official archive records no winner, despite an erroneous on-stage announcement.",
+      "source": "https://nebulas.sfwa.org/award-year/1970/",
+      "scope": "ids",
+      "ids": [
+        "best-short-story"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "reason": "Separate Scenic Design (Play) and Scenic Design (Musical) awards were not presented in 1962–2004. The Tony Awards used a combined Scenic Design category during these years; its winners remain in that historical collection.",
+      "source": "https://www.tonyawards.com/news/the-tony-awards-category-by-category/",
+      "scope": "ids",
+      "ids": [
+        "scenic-design-play",
+        "scenic-design-musical"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "reason": "Separate Costume Design (Play) and Costume Design (Musical) awards were not presented in 1962–2004. After an early split in 1960–1961, Costume Design reverted to one category until the 2005 division.",
+      "source": "https://www.tonyawards.com/news/the-tony-awards-category-by-category/",
+      "scope": "ids",
+      "ids": [
+        "costume-design-play",
+        "costume-design-musical"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        2015,
+        2016,
+        2017
+      ],
+      "reason": "The Tony Awards suspended both Sound Design categories after 2014, reinstating the categories beginning with the 2017–2018 theatre season and 2018 awards.",
+      "source": "https://www.tonyawards.com/news/best-sound-design-categories-to-return-to-the-tony-awards/",
+      "scope": "ids",
+      "ids": [
+        "sound-design-play",
+        "sound-design-musical"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        1960,
+        1961
+      ],
+      "reason": "The combined Scenic Design category was split into Play and Musical awards for 1960–1961, before reverting to a combined category until 2004.",
+      "source": "https://www.tonyawards.com/winners/year/any/category/scenic-design-play-or-musical/show/any/",
+      "scope": "ids",
+      "ids": [
+        "scenic-design"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        1989
+      ],
+      "reason": "The official Tony award-category winner archive explicitly labels the Book of a Musical and Original Musical Score categories as Category Eliminated in 1989.",
+      "source": "https://www.tonyawards.com/winners/year/any/category/book-of-a-musical/show/any/",
+      "scope": "ids",
+      "ids": [
+        "book",
+        "score"
+      ]
+    },
+    {
+      "programme": "tonys",
+      "years": [
+        2021
+      ],
+      "reason": "There was no separately indexed 2021 Tony Awards edition. The delayed 74th ceremony was held in September 2021 but officially indexed by the organisers as 2020 for the 2019–2020 Broadway season.",
+      "source": "https://www.tonyawards.com/history/year-by-year/2020/",
+      "scope": "all"
+    },
+    {
+      "programme": "oscars",
+      "years": [
+        1949
+      ],
+      "reason": "1949 ceremony presented Writing (Motion Picture Story) and Writing (Screenplay), but no Writing (Original Screenplay) category.",
+      "source": "https://www.oscars.org/oscars/ceremonies/1949",
+      "scope": "ids",
+      "ids": [
+        "original-screenplay"
+      ]
+    },
+    {
+      "programme": "oscars",
+      "years": [
+        1954
+      ],
+      "reason": "1954 did not present a competitive International/Foreign Language Film award; honorary foreign-language awards are distinct.",
+      "source": "https://awardsdatabase.oscars.org/Search/GetResults?query=%7B%22AwardCategory%22%3A%5B%2227%22%5D%2C%22Sort%22%3A%223-Award+Category-Chron%22%2C%22Search%22%3A%22Basic%22%7D",
+      "scope": "ids",
+      "ids": [
+        "international"
+      ]
+    }
+  ]
+}

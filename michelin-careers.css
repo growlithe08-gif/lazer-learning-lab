@@ -1,0 +1,11 @@
+.mich-career{margin:1.35rem 0;padding:1rem 1.3rem;border:1px solid #587481;border-radius:14px;background:rgba(11,29,39,.55)}.mich-career-timeline{list-style:none;counter-reset:milestone;margin:1rem 0;padding:0}.mich-career-timeline li{counter-increment:milestone;position:relative;margin:.6rem 0;padding:.8rem 1rem .8rem 3.2rem;background:rgba(255,255,255,.035);border-left:2px solid #e6bb69;border-radius:7px}.mich-career-timeline li::before{content:counter(milestone);position:absolute;left:.8rem;top:.72rem;font-weight:800;color:#ffe7a6}.mich-career-timeline strong{display:block}.mich-career-timeline span{display:block;margin-top:.3rem}.mich-research-note{font-size:.88rem;opacity:.84}
+
+.mich-world-open{display:inline-block;border:0;padding:0;color:inherit;background:transparent;font:inherit;font-weight:800;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.mich-world-open:hover,.mich-world-open:focus-visible{color:#ffd37d}
+.mich-world-detail{margin:1.25rem 0 2rem;padding:1.5rem;background:#102839;border:1px solid #5f8d91;border-radius:14px}
+.mich-world-detail[hidden]{display:none}
+.mich-world-detail h3{font-size:clamp(1.5rem,3vw,2.3rem)}
+.mich-world-dossier-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.8rem;margin:1rem 0}
+.mich-world-dossier-facts>div{padding:.85rem;border:1px solid #4b707b;border-radius:14px}
+.mich-world-dossier-facts span{display:block;font-size:.8rem;opacity:.77}
+.mich-world-dossier-facts strong{display:block;margin-top:.3rem}

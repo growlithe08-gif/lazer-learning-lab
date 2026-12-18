@@ -1,0 +1,24 @@
+/* Astral Earth and Solar System rooms: Floating Island look (flat colour blocks, lit faces, navy backdrop) */
+.cr{max-width:1100px;margin:0 auto;padding:0 18px 30px;color:#e8ecf8}
+.cr h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);margin:.2em 0}
+.cr .lede{max-width:760px;color:#c9d0e6}
+.cr-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.cr-tabs button,.cr-chips button{background:#141A2E;color:#e8ecf8;border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:8px 14px;font:600 .9rem system-ui;cursor:pointer}
+.cr-tabs button[aria-selected=true],.cr-chips button[aria-pressed=true]{background:#D4AF37;color:#0B1021}
+.cr-stage{background:#0B1021;border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:14px;margin:10px 0}
+.cr canvas{display:block;width:100%;height:auto;border-radius:10px;background:#0B1021}
+.cr-row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;margin-top:12px}
+.cr-row>*{flex:1 1 280px}
+.cr-info{background:#141A2E;border-radius:10px;padding:14px 16px;line-height:1.5}
+.cr-info h3{margin:.1em 0 .3em;color:#D4AF37}
+.cr dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:.5em 0}
+.cr dt{color:#9aa6c8}.cr dd{margin:0}
+.cr label{display:block;margin:.6em 0 .2em;font-weight:600}
+.cr input[type=range]{width:100%}
+.cr input[type=number]{background:#0B1021;color:#fff;border:1px solid rgba(212,175,55,.4);border-radius:8px;padding:6px 8px;width:7em}
+.cr-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.cr table{width:100%;border-collapse:collapse;font-size:.92rem}
+.cr th,.cr td{padding:6px 8px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}
+.cr .bar{height:10px;border-radius:5px;background:#D4AF37}
+.cr .note{font-size:.85rem;color:#9aa6c8;margin-top:10px}
+.cr [hidden]{display:none!important}

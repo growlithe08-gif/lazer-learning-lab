@@ -1,0 +1,286 @@
+{
+  "program": "amas",
+  "year": 2026,
+  "verifiedAsOf": "2026-10-29",
+  "scope": "2026 52nd American Music Awards: 50 competitive category titles and 3 separate honorary/special awards, source-matched by category/recipient. No historical programme certificate.",
+  "firstPartySources": [
+    "https://www.theamas.com/2026/05/winners-announced-for-the-52nd-american-music-awards/",
+    "https://www.theamas.com/winners/2026-winners/",
+    "https://www.theamas.com/2026/05/how-to-watch-the-52nd-american-music-awards/"
+  ],
+  "entries": [
+    {
+      "categoryId": "artist",
+      "originalCategory": "Artist of the Year",
+      "originalWinner": "BTS"
+    },
+    {
+      "categoryId": "new-artist-of-the-year",
+      "originalCategory": "New Artist of the Year",
+      "originalWinner": "KATSEYE"
+    },
+    {
+      "categoryId": "album-of-the-year",
+      "originalCategory": "Album of the Year",
+      "originalWinner": "Sabrina Carpenter"
+    },
+    {
+      "categoryId": "song-of-the-year",
+      "originalCategory": "Song of the Year",
+      "originalWinner": "The Singing Voices of HUNTR/X: EJAE, Audrey Nuna, Rei Ami",
+      "siteNameAlias": "EJAE, Audrey Nuna & Rei Ami (HUNTR/X)",
+      "reason": "First-party press credits the trio as The Singing Voices of HUNTR/X; the site uses the three credited singers and HUNTR/X in parentheses."
+    },
+    {
+      "categoryId": "collaboration-of-the-year",
+      "originalCategory": "Collaboration of the Year",
+      "originalWinner": "PinkPantheress, Zara Larsson",
+      "siteNameAlias": "PinkPantheress & Zara Larsson",
+      "reason": "The collaborator separator is written as & rather than comma; both recipients preserved."
+    },
+    {
+      "categoryId": "social-song-of-the-year",
+      "originalCategory": "Social Song of the Year",
+      "originalWinner": "Tyla"
+    },
+    {
+      "categoryId": "favorite-music-video",
+      "originalCategory": "Best Music Video",
+      "originalWinner": "KATSEYE"
+    },
+    {
+      "categoryId": "favorite-soundtrack",
+      "originalCategory": "Best Soundtrack",
+      "originalWinner": "KPop Demon Hunters"
+    },
+    {
+      "categoryId": "tour-of-the-year",
+      "originalCategory": "Tour of the Year",
+      "originalWinner": "Shakira"
+    },
+    {
+      "categoryId": "breakout-tour",
+      "originalCategory": "Breakout Tour",
+      "originalWinner": "Benson Boone"
+    },
+    {
+      "categoryId": "breakthrough-album-of-the-year",
+      "originalCategory": "Breakthrough Album of the Year",
+      "originalWinner": "Zara Larsson"
+    },
+    {
+      "categoryId": "best-throwback-song",
+      "originalCategory": "Best Throwback Song",
+      "originalWinner": "Black Eyed Peas"
+    },
+    {
+      "categoryId": "best-vocal-performance",
+      "originalCategory": "Best Vocal Performance",
+      "originalWinner": "The Singing Voices of HUNTR/X: EJAE, Audrey Nuna, Rei Ami",
+      "siteNameAlias": "EJAE, Audrey Nuna & Rei Ami (HUNTR/X)",
+      "reason": "First-party press credits the trio as The Singing Voices of HUNTR/X; the site uses the three credited singers and HUNTR/X in parentheses."
+    },
+    {
+      "categoryId": "song-of-the-summer",
+      "originalCategory": "Song of the Summer",
+      "originalWinner": "BTS"
+    },
+    {
+      "categoryId": "favorite-male-pop-artist",
+      "originalCategory": "Best Male Pop Artist",
+      "originalWinner": "Justin Bieber"
+    },
+    {
+      "categoryId": "favorite-female-pop-artist",
+      "originalCategory": "Best Female Pop Artist",
+      "originalWinner": "Sabrina Carpenter"
+    },
+    {
+      "categoryId": "breakthrough-pop-artist",
+      "originalCategory": "Breakthrough Pop Artist",
+      "originalWinner": "KATSEYE"
+    },
+    {
+      "categoryId": "favorite-pop-song",
+      "originalCategory": "Best Pop Song",
+      "originalWinner": "The Singing Voices of HUNTR/X: EJAE, Audrey Nuna, Rei Ami",
+      "siteNameAlias": "EJAE, Audrey Nuna & Rei Ami (HUNTR/X)",
+      "reason": "First-party press credits the trio as The Singing Voices of HUNTR/X; the site uses the three credited singers and HUNTR/X in parentheses."
+    },
+    {
+      "categoryId": "favorite-pop-album",
+      "originalCategory": "Best Pop Album",
+      "originalWinner": "Sabrina Carpenter"
+    },
+    {
+      "categoryId": "favorite-male-country-artist",
+      "originalCategory": "Best Male Country Artist",
+      "originalWinner": "Morgan Wallen"
+    },
+    {
+      "categoryId": "favorite-female-country-artist",
+      "originalCategory": "Best Female Country Artist",
+      "originalWinner": "Ella Langley"
+    },
+    {
+      "categoryId": "favorite-country-duo-or-group",
+      "originalCategory": "Best Country Duo or Group",
+      "originalWinner": "Zac Brown Band"
+    },
+    {
+      "categoryId": "breakthrough-country-artist",
+      "originalCategory": "Breakthrough Country Artist",
+      "originalWinner": "Sam Barber"
+    },
+    {
+      "categoryId": "favorite-country-song",
+      "originalCategory": "Best Country Song",
+      "originalWinner": "Ella Langley"
+    },
+    {
+      "categoryId": "favorite-country-album",
+      "originalCategory": "Best Country Album",
+      "originalWinner": "Megan Moroney"
+    },
+    {
+      "categoryId": "favorite-male-hip-hop-artist",
+      "originalCategory": "Best Male Hip-Hop Artist",
+      "originalWinner": "Kendrick Lamar"
+    },
+    {
+      "categoryId": "favorite-female-hip-hop-artist",
+      "originalCategory": "Best Female Hip-Hop Artist",
+      "originalWinner": "Cardi B"
+    },
+    {
+      "categoryId": "breakthrough-hip-hop-artist",
+      "originalCategory": "Breakthrough Hip-Hop Artist",
+      "originalWinner": "Monaleo"
+    },
+    {
+      "categoryId": "favorite-hip-hop-song",
+      "originalCategory": "Best Hip-Hop Song",
+      "originalWinner": "Cardi B"
+    },
+    {
+      "categoryId": "favorite-hip-hop-album",
+      "originalCategory": "Best Hip-Hop Album",
+      "originalWinner": "Cardi B"
+    },
+    {
+      "categoryId": "favorite-male-r-b-artist",
+      "originalCategory": "Best Male R&B Artist",
+      "originalWinner": "Bruno Mars"
+    },
+    {
+      "categoryId": "favorite-female-r-b-artist",
+      "originalCategory": "Best Female R&B Artist",
+      "originalWinner": "SZA"
+    },
+    {
+      "categoryId": "breakthrough-r-b-artist",
+      "originalCategory": "Breakthrough R&B Artist",
+      "originalWinner": "Leon Thomas"
+    },
+    {
+      "categoryId": "favorite-r-b-song",
+      "originalCategory": "Best R&B Song",
+      "originalWinner": "Bruno Mars"
+    },
+    {
+      "categoryId": "favorite-r-b-album",
+      "originalCategory": "Best R&B Album",
+      "originalWinner": "Bruno Mars"
+    },
+    {
+      "categoryId": "favorite-male-latin-artist",
+      "originalCategory": "Best Male Latin Artist",
+      "originalWinner": "Bad Bunny"
+    },
+    {
+      "categoryId": "favorite-female-latin-artist",
+      "originalCategory": "Best Female Latin Artist",
+      "originalWinner": "Shakira"
+    },
+    {
+      "categoryId": "favorite-latin-duo-or-group",
+      "originalCategory": "Best Latin Duo or Group",
+      "originalWinner": "Fuerza Regida"
+    },
+    {
+      "categoryId": "breakthrough-latin-artist",
+      "originalCategory": "Breakthrough Latin Artist",
+      "originalWinner": "Kapo"
+    },
+    {
+      "categoryId": "favorite-latin-song",
+      "originalCategory": "Best Latin Song",
+      "originalWinner": "Bad Bunny"
+    },
+    {
+      "categoryId": "favorite-latin-album",
+      "originalCategory": "Best Latin Album",
+      "originalWinner": "KAROL G"
+    },
+    {
+      "categoryId": "favorite-rock-artist",
+      "originalCategory": "Best Rock/Alternative Artist",
+      "originalWinner": "Twenty One Pilots"
+    },
+    {
+      "categoryId": "breakthrough-rock-alternative-artist",
+      "originalCategory": "Breakthrough Rock/Alternative Artist",
+      "originalWinner": "SOMBR"
+    },
+    {
+      "categoryId": "favorite-rock-song",
+      "originalCategory": "Best Rock/Alternative Song",
+      "originalWinner": "SOMBR"
+    },
+    {
+      "categoryId": "favorite-rock-album",
+      "originalCategory": "Best Rock/Alternative Album",
+      "originalWinner": "SOMBR"
+    },
+    {
+      "categoryId": "favorite-dance-electronic-artist",
+      "originalCategory": "Best Dance/Electronic Artist",
+      "originalWinner": "David Guetta"
+    },
+    {
+      "categoryId": "best-male-k-pop-artist",
+      "originalCategory": "Best Male K-Pop Artist",
+      "originalWinner": "BTS"
+    },
+    {
+      "categoryId": "best-female-k-pop-artist",
+      "originalCategory": "Best Female K-Pop Artist",
+      "originalWinner": "TWICE"
+    },
+    {
+      "categoryId": "favorite-afrobeats-artist",
+      "originalCategory": "Best Afrobeats Artist",
+      "originalWinner": "Tyla"
+    },
+    {
+      "categoryId": "best-americana-folk-artist",
+      "originalCategory": "Best Americana/Folk Artist",
+      "originalWinner": "Noah Kahan"
+    },
+    {
+      "categoryId": "lifetime-achievement-award",
+      "originalCategory": "Lifetime Achievement Award",
+      "originalWinner": "Billy Idol"
+    },
+    {
+      "categoryId": "international-artist-award-of-excellence",
+      "originalCategory": "International Artist Award of Excellence",
+      "originalWinner": "KAROL G"
+    },
+    {
+      "categoryId": "veterans-voice-award",
+      "originalCategory": "Veterans Voice Award",
+      "originalWinner": "Darius Rucker"
+    }
+  ]
+}

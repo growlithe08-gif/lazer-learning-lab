@@ -1,0 +1,15 @@
+/* Chef Field Note modal — athlete-style, own Michelin data. 18 Nov 2026 */
+.chef-field-note{position:fixed;inset:0;z-index:9999;background:rgba(6,18,24,.72);display:flex;align-items:center;justify-content:center;padding:1.2rem}
+.chef-field-note[hidden]{display:none!important}
+.lll-field-note-panel{max-width:560px;width:100%;max-height:min(86vh,720px);overflow:auto;padding:1.4rem 1.5rem;border-radius:14px;border:1px solid #5d8382;background:linear-gradient(155deg,#1b3e46,#14343c);color:#e8f2f0;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.lll-field-note-panel h2{margin:.2rem 0 .4rem;font:600 clamp(1.35rem,2.5vw,1.85rem)/1.2 'Playfair Display',Georgia,serif}
+.lll-field-note-panel .meta{opacity:.85;font-size:.9rem;margin-bottom:.8rem}
+.lll-field-note-panel .bio{line-height:1.55;margin-bottom:1rem}
+.lll-field-note-panel h3{font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;color:#c9e0d8;margin:1rem 0 .4rem}
+.lll-field-note-panel ul{margin:0;padding-left:1.1rem}
+.lll-field-note-panel li{margin:.25rem 0}
+.lll-field-note-close{float:right;border:0;background:transparent;color:#e8c56a;font-size:1.6rem;cursor:pointer;line-height:1}
+.chef-chip-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0}
+.chef-chip{border:1px solid #5d8382;border-radius:999px;padding:.45rem .9rem;background:#1b424a;color:#e8f2f0;cursor:pointer;font:650 13px/1.3 Manrope,system-ui,sans-serif}
+.chef-chip:hover{border-color:#e8c56a;background:#244f58}
+.mega-chef-heading .eyebrow{letter-spacing:.12em;font-size:11px;color:#b3cccb}

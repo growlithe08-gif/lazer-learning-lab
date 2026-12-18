@@ -1,0 +1,12 @@
+/* T10: 3D rooms (lll3d.js). The canvas keeps the 2D stage size; a short hint fades after the first move. */
+.lll3d-on canvas{cursor:grab;background:#0b1430}
+.lll3d-on canvas:active{cursor:grabbing}
+.lll3d-hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);padding:8px 14px;border-radius:999px;background:rgba(7,10,20,.78);color:#f5f2eb;border:1px solid rgba(212,175,55,.55);font:500 .8rem/1.2 Inter,system-ui,sans-serif;pointer-events:none;white-space:nowrap;transition:opacity .4s ease,transform .4s cubic-bezier(.23,1,.32,1);z-index:3}
+.lll3d-hint.gone{opacity:0;transform:translate(-50%,6px)}
+.lll3d-on:not(.lll3d-ready)::after{content:"Building the room…";position:absolute;inset:0;display:grid;place-items:center;color:#d4af37;font:600 .95rem Inter,system-ui,sans-serif;letter-spacing:.06em;pointer-events:none}
+@media (max-width:640px){.lll3d-hint{font-size:.72rem;white-space:normal;text-align:center;max-width:86%}}
+@media (prefers-reduced-motion:reduce){.lll3d-hint{transition:none}}
+.lll3d-toggle{position:absolute;top:10px;right:10px;z-index:4;padding:7px 12px;border-radius:999px;border:1px solid rgba(212,175,55,.6);background:rgba(7,10,20,.8);color:#f5f2eb;font:600 .78rem Inter,system-ui,sans-serif;cursor:pointer;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .2s ease}
+.lll3d-toggle:hover{background:rgba(212,175,55,.22)}
+.lll3d-toggle:active{transform:scale(.97)}
+.lll3d-toggle:focus-visible{outline:2px solid #d4af37;outline-offset:2px}

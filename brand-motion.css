@@ -1,0 +1,11 @@
+/* Lazer Learning Lab motion system: sections glide in as you scroll; cards lift on hover. Off for reduced motion. */
+.lll-motion .lll-pre{opacity:0;transform:translateY(20px)}
+.lll-motion .lll-pre.lll-in{opacity:1;transform:none;transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+@media(prefers-reduced-motion:no-preference){
+ :where(.card,.panel,.mich-card,.wing-list a,.portal-attractions a,.entry,.door-frame,.wing){transition:transform .28s cubic-bezier(.23,1,.32,1),box-shadow .28s,border-color .28s}
+ @media(hover:hover) and (pointer:fine){:where(.card,.panel,.mich-card,.wing-list a,.portal-attractions a,.entry):hover{transform:translateY(-4px);box-shadow:0 14px 34px #0007}}
+ :where(button,.btn,a.mega-city-nav):active{transform:scale(.97)}
+ h1 em,h1 .accent{background-size:200% 100%;animation:lllSheen 7s linear infinite}
+ @keyframes lllSheen{0%{background-position:0 0}100%{background-position:200% 0}}
+ body::after{content:"";position:fixed;left:0;top:0;height:3px;width:var(--lll-scroll,0%);background:linear-gradient(90deg,#7fe0d6,#ffd27a,#ff7a59);z-index:99998;pointer-events:none;transition:width .1s linear}
+}

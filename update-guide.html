@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html data-lab-page="update-guide.html" lang="en" data-lab-wing="00"><head><script src="lll-security.js"></script><script src="lll-universal.js"></script><meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Update Guide · Lazer Learning Lab</title>
+<meta name="description" content="How the Lab keeper updates results in two minutes: one overrides file, one rebuild command, and the refresh commands for each open dataset.">
+<meta property="og:title" content="Update Guide · Lazer Learning Lab">
+<meta property="og:description" content="How the Lab keeper updates results in two minutes: one overrides file, one rebuild command, and the refresh commands for each open dataset.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/update-guide.html"><script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link href="favicon.svg" rel="icon"/><link href="institute-directory.css" rel="stylesheet"/><link href="museum-cast.css" rel="stylesheet"/><link href="update-guide.css" rel="stylesheet"/><link href="lab-wing-wayfinding.css" rel="stylesheet"/><script defer="" src="lab-wing-routes.js"></script><script defer="" src="lab-wing-wayfinding.js"></script><link href="beam-high19.css" rel="stylesheet"/><link href="museum-rebrand-27.css" rel="stylesheet"/><script defer="" src="museum-rebrand-27.js"></script><link href="museum-high28.css" rel="stylesheet"/><script defer="" src="museum-high28.js"></script><link href="museum-high35-consistency.css" rel="stylesheet"/><link href="museum-high36-interactions.css" rel="stylesheet"/><script defer="" src="museum-high36-interactions.js"></script>
+<link href="museum-high37-global-fit.css" rel="stylesheet"/><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
+<link rel="stylesheet" href="museum-readability-immersion.css">
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head><body><a class="skip" href="#main">Skip to exhibits</a><main id="main"><section class="ug-hero"><span class="ug-kick">GRAND ATRIUM · KEEPER'S DESK</span><h1>How to update results in two minutes</h1><p>When a race has been run, a champion crowned or a dataset has a new edition, this is the whole routine. It needs no guesswork: one file to edit, one command to rebuild, one folder to drop on Netlify.</p></section><div id="ug-root">
+<h2>The two-minute routine (a new race result or champion)</h2><ol class="ug-steps">
+<li><strong>Edit one file.</strong> Open <code>data-refresh-overrides.js</code> and switch on the example line for the race (remove the two slashes). Fill in the winner, team, pole, fastest lap, second, third, laps and time. Names are F1DB ids, the text after the # in a profile link, for example <code>lando-norris</code> and <code>mclaren</code>.</li>
+<li><strong>Check it.</strong><code class="ug-code">python3 qa/check-overrides.py</code>It lists any id it does not know and says which entries are still needed.</li>
+<li><strong>Rebuild everything.</strong><code class="ug-code">python3 scripts/rebuild_all.py --checks</code>This rebuilds the photo manifest, image index, Syllabus and Beam indexes, museum cast, sitemap and integrity manifest, then runs the three fast gates.</li>
+<li><strong>Zip and drop.</strong> Zip the project folder so that <code>index.html</code> is at the root of the archive, then drop it on Netlify Drop. For a release, run the full browser suite first: <code>bash qa/run-all.sh</code> (about 35 minutes).</li></ol>
+<h2>What the overrides change</h2><p>On the F1 Databank: the calendar and race pages, circuit pages (winners), driver and team career totals, the champion lines and, if you supply them, the standings tables. When the next dataset refresh already contains the race, the override is ignored automatically. The season and Grand Prix tables inside a driver profile, the record book and the leaderboards change at the next dataset refresh, not from an override.</p>
+<h2>Refreshing from the open datasets</h2><table class="ug-t"><thead><tr><th>What</th><th>Command</th><th>Source</th></tr></thead><tbody>
+<tr><td>F1 (Databank, profiles, calendar, circuits)</td><td><code>python3 scripts/refresh_results.py f1 --download</code></td><td>F1DB release, CC BY 4.0</td></tr>
+<tr><td>Oscars ledger and People Registry</td><td><code>python3 scripts/refresh_results.py oscars oscars.csv</code></td><td>DLu/oscar_data, BSD 2-Clause</td></tr>
+<tr><td>MICHELIN World Atlas</td><td><code>python3 scripts/refresh_results.py michelin michelin_my_maps.csv</code></td><td>michelin-my-maps, MIT</td></tr>
+<tr><td>Airports World Atlas</td><td><code>python3 scripts/refresh_results.py airports airports.csv</code></td><td>OurAirports, public domain</td></tr>
+<tr><td>People Registry only</td><td><code>python3 scripts/refresh_results.py people</code></td><td>The Lab's own lists</td></tr>
+<tr><td>An award winner (any other award)</td><td>Add one row to the matching <code>winners-*.js</code> file, then <code>python3 scripts/rebuild_all.py --checks</code></td><td>The award's own site</td></tr>
+</tbody></table>
+<div class="ug-note"><strong>Honest limits.</strong> The F1 override covers the Databank, not the older Formula 1 room tables or the other sports rooms, whose standings live in their own data files. Those are edited in their files and rebuilt with the same command. The download commands need internet access to GitHub; if a download is blocked, download the file by hand and pass its path.</div>
+<p><a href="site-directory.html">All rooms</a> · <a href="f1.html#db">F1 Databank</a> · <a href="people.html">People Registry</a></p></div></main><script defer src="museum-cast.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+<script defer="" src="lab-assistant.js"></script>
+<script defer="" src="museum-high35-photo-frames.js"></script>
+<script defer src="museum-release.js"></script><script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body></html>

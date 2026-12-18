@@ -1,0 +1,7 @@
+name = "beam"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-SITE.example"
+SITE_ORIGIN = "https://YOUR-SITE.example"
+MODEL = "claude-sonnet-4-5"

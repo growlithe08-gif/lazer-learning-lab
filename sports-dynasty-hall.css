@@ -1,0 +1,30 @@
+/* Sports Dynasty Hall — self-contained, responsive institute style */
+.dynasty-hall{max-width:1240px;margin:2.4rem auto;padding:clamp(1.1rem,3vw,2.6rem);border:1px solid #55778e;border-radius:14px;color:#eef6fc;background:radial-gradient(ellipse at 100% 0%,#244052 0%,transparent 54%),linear-gradient(145deg,#0d273c,#101a30 80%);box-shadow:0 19px 49px #0004}
+.dh-eyebrow{display:block;font-size:.76rem;color:#eed09a;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.dynasty-hall h2{font-size:clamp(1.9rem,3.9vw,3rem);line-height:1.15;letter-spacing:-.025em;margin:.45rem 0 .7rem;color:#f6f8ff}
+.dynasty-hall h2 em{font-style:normal;color:#70efda}.dynasty-hall h3{color:#fff;line-height:1.18;margin:.5rem 0}
+.dh-description{max-width:85ch;line-height:1.65;color:#bdd0e0}.dh-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 17px}
+.dh-tab{background:#102e45;border:1px solid #52758d;color:#f6f8ff;padding:10px 17px;border-radius:999px;cursor:pointer;font-weight:800}
+.dh-tab[aria-pressed="true"]{border-color:#6cf0dc;background:#1c4e58;box-shadow:inset 0 0 0 1px #60dfcf}
+.dh-tab:hover,.dh-tab:focus-visible{outline:2px solid #f5cc8a;outline-offset:2px}
+.dh-subtitle{font-size:.88rem;color:#c9d7e5;margin-bottom:10px}.dh-stat{font-size:.82rem;color:#b6cedb;margin-bottom:20px}.dh-stat strong{color:#f3dcaa}.dh-stat span{margin:0 8px;color:#75a3ad}
+.dh-controls{display:flex;gap:15px;align-items:end;flex-wrap:wrap;margin:1rem 0 19px}.dh-controls label:first-child{display:flex;flex:1;min-width:220px;flex-direction:column;gap:5px;font-weight:650;color:#d7e5ee}
+.dh-controls input[type=search]{width:100%;border:1px solid #7294a4;background:#071f30;color:#f6faff;border-radius:10px;padding:12px;font:inherit}
+.dh-champions{display:flex;gap:9px;align-items:center;font-size:.88rem;color:#dbe6e7;min-height:45px}.dh-champions input{accent-color:#56e0cc;width:17px;height:17px}
+.dh-reset,.dh-more{background:#21394b;border:1px solid #728d9c;border-radius:10px;padding:10px 14px;color:#e1f7f5;cursor:pointer;font-weight:750}
+.dh-layout{display:grid;grid-template-columns:minmax(240px,.87fr) minmax(0,1.9fr);gap:16px;align-items:start}
+.dh-index,.dh-profile{border:1px solid #55748a;border-radius:14px;background:linear-gradient(145deg,#12283b,#0d2032);min-width:0;padding:17px}
+.dh-index>h3{font-size:1rem}.dh-list{display:grid;gap:8px;max-height:600px;overflow:auto;padding:2px 5px 2px 2px}
+.dh-team{width:100%;display:flex;text-align:left;gap:10px;justify-content:space-between;align-items:center;background:#173247;border:1px solid #486f7e;border-radius:10px;padding:12px;color:#eff9ff;cursor:pointer;font:inherit}
+.dh-team[aria-pressed="true"]{background:#25585b;border-color:#70ecd6}.dh-team:focus-visible{outline:3px solid #f6c979;outline-offset:2px}
+.dh-team strong{font-size:.9rem}.dh-team small{display:block;color:#bed0da;font-size:.73rem;margin-top:5px}.dh-titles{white-space:nowrap;color:#ffe1a2;font-size:.72rem;font-weight:750}
+.dh-count{color:#bfd0db;font-size:.8rem;margin:12px 2px}.dh-profile{min-height:240px;scroll-margin-top:85px}.dh-empty{padding:26px 14px;color:#c5d6e5}
+.dh-profile-top>h3{font-size:clamp(1.5rem,2.8vw,2.2rem)}.dh-profile-top>p{color:#c5d8e0}
+.dh-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:19px 0}.dh-metrics>div{background:#1b3747;border:1px solid #41687b;border-radius:10px;padding:12px}.dh-metrics strong{display:block;font-size:1.8rem;color:#f1d198}.dh-metrics span{display:block;color:#c2d7e4;font-size:.78rem}
+.dh-alias{border-left:3px solid #f2c883;padding-left:12px;color:#d4e1e8;line-height:1.55}.dh-subtle,.dh-footnote{font-size:.84rem;color:#bccfdc;line-height:1.6}
+.dh-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.dh-action{display:inline-flex;align-items:center;padding:11px 15px;border-radius:10px;background:#1b615b;border:1px solid #6bdfc5;color:white;text-decoration:none;font-weight:750;font-size:.82rem}.dh-action:hover{background:#27756c}.dh-secondary{background:#18374d;border-color:#7595a8}.dh-historical{font-size:.85rem;color:#bbd0da}
+.dh-table-shell{max-height:420px;overflow:auto;margin:14px 0;border:1px solid #436579;border-radius:10px}.dh-table{border-collapse:collapse;width:100%;min-width:540px;font-size:.83rem}.dh-table th,.dh-table td{padding:11px 9px;border-bottom:1px solid #304e61;text-align:left;vertical-align:top;color:#dceaf2}.dh-table thead th{position:sticky;top:0;background:#244258;color:#f5daab;z-index:1}.dh-table td small{display:block;font-size:.73rem;color:#b4cddd;margin-top:3px}.dh-won{color:#93f5ce;font-weight:800}.dh-lost{color:#e6c4ab}
+.dh-players{display:flex;gap:8px;flex-wrap:wrap}.dh-players a{border:1px solid #527f8c;padding:7px 10px;color:#a8f2e5;border-radius:10px;text-decoration:none;font-size:.82rem}
+.dh-footnote a{color:#93f5e4}.dh-index button:hover{filter:brightness(1.11)}
+@media(max-width:850px){.dh-layout{grid-template-columns:minmax(0,1fr)}.dh-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:320px}.dh-controls label:first-child{min-width:160px}}
+@media(max-width:490px){.dynasty-hall{border-radius:10px;margin:18px 12px;padding:16px}.dh-list{grid-template-columns:minmax(0,1fr)}.dh-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.dh-metrics>div{padding:9px}.dh-metrics strong{font-size:1.35rem}.dh-tabs{gap:6px}.dh-tab{padding:9px 12px;font-size:.82rem}.dh-index,.dh-profile{padding:12px}}

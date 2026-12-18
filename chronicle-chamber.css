@@ -1,0 +1,38 @@
+/* Chronological observatory: enhanced visual room, original content retained underneath. */
+.institute-history + .institute-lobby .institute-timeface[hidden]{display:none!important}
+.chronicle-chamber{margin:24px auto 30px;max-width:1120px;color:#f9f3e8;font-family:inherit}
+.chronicle-topline{text-align:center;margin-bottom:18px}
+.chronicle-topline .eyebrow{color:#deb984}
+.chronicle-topline h3{font:clamp(2rem,4vw,3.5rem)/1.1 Georgia,serif;margin:8px 0;color:#f7ebce}
+.chronicle-topline p{color:#b6cad2;max-width:760px;margin:0 auto}
+.chronicle-hall{height:clamp(380px,53vw,560px);position:relative;border:2px solid #a98a57;border-radius:26px 26px 10px 10px;background:linear-gradient(180deg,#0b1722c0 0%,#111b2670 63%,#0a111edc 100%),url('chronicle-hall.svg') center 45%/cover;box-shadow:inset 0 0 45px #030b14,0 22px 44px #070d18a0;overflow:hidden}
+.chronicle-hall-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 41%,#f5daa526 0%,transparent 35%)}
+.chronicle-era-doors{position:absolute;bottom:14px;inset-inline:18px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.chronicle-era-doors button{appearance:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:87px;padding:8px 5px;border:1px solid #ceb88a9c;border-radius:12px 12px 6px 6px;background:linear-gradient(#173041e3,#0c1b2bf0);color:#fff2d7;font:inherit;transition:transform .18s,background .18s}
+.chronicle-era-doors button span{color:#ecd2a4;font-size:22px;line-height:1}
+.chronicle-era-doors button strong{font-size:clamp(.65rem,1.2vw,.83rem)}
+.chronicle-era-doors button small{font-size:.64rem;color:#bbd5db}
+.chronicle-era-doors button:hover,.chronicle-era-doors button[aria-pressed=true]{border-color:#ffe0a8;background:linear-gradient(#315264f5,#223a4ceb);transform:translateY(-3px)}
+.chronicle-year-seal{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);max-width:70%;padding:11px 18px 14px;border-radius:999px;display:flex;flex-direction:column;align-items:center;background:#0a1927d6;border:1px solid #dcc2939c;box-shadow:0 0 34px #f2d08b22;backdrop-filter:blur(5px);text-align:center}
+.chronicle-year-small{font-size:.66rem;letter-spacing:.2em;color:#dbc49b}
+.chronicle-year-seal strong{font:clamp(1.8rem,4vw,3.7rem)/1.12 Georgia,serif;color:#fff0c2;white-space:nowrap}
+.chronicle-year-seal span:last-child{color:#d8e4e2;font-size:.78rem;max-width:100%}
+.chronicle-console{border:1px solid #947a50;border-top:0;border-radius:0 0 20px 20px;padding:18px;background:linear-gradient(160deg,#182b37,#0e1b29)}
+.chronicle-console-head{display:flex;justify-content:space-between;gap:10px;color:#e5c99a;letter-spacing:.09em;font-size:.73rem}
+.chronicle-event-rail{display:flex;gap:7px;overflow-x:auto;overscroll-behavior-x:contain;padding:14px 3px;scrollbar-color:#d0ac75 #1e3140}
+.chronicle-event-rail button{min-width:145px;max-width:145px;display:flex;flex-direction:column;gap:5px;text-align:left;padding:9px 11px;background:#1b303b;border:1px solid #55717b;border-radius:10px;color:#edf3ef;cursor:pointer;min-height:70px}
+.chronicle-event-rail button span{color:#f2d5a2;font-weight:700;font-size:.9rem}
+.chronicle-event-rail button small{color:#bfcbd4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chronicle-event-rail button[aria-pressed=true]{background:#315362;border-color:#f2d5a2;box-shadow:0 0 0 2px #d4ba8561}
+.chronicle-current{border-top:1px solid #5d6c70;padding:18px 3px 0}
+#chronicle-era-name{color:#e8ca8f;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}
+.chronicle-current h4{font:clamp(1.35rem,2.3vw,2rem)/1.2 Georgia,serif;margin:7px 0 8px;color:#fff5e1}
+.chronicle-current p{color:#dbe5e9;max-width:850px;line-height:1.65}
+.chronicle-current-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px;align-items:center}
+.chronicle-current-actions button,.chronicle-current-actions a{padding:10px 13px;border-radius:10px;border:1px solid #c7a86f;color:#f4ebd8;background:#254253;cursor:pointer;font:inherit;text-decoration:none;font-size:.84rem}
+.chronicle-current-actions a{background:#4a382c}
+.chronicle-current-actions button:hover,.chronicle-current-actions a:hover{background:#426374}
+.chronicle-caution{color:#a9b6c0;font-size:.75rem;line-height:1.5;margin:12px 0}
+.chronicle-chamber button:focus-visible,.chronicle-chamber a:focus-visible{outline:3px solid #fff5ca;outline-offset:3px}
+@media(max-width:620px){.chronicle-hall{height:430px;background-position:50% 42%}.chronicle-era-doors{grid-template-columns:repeat(3,1fr);gap:5px;bottom:9px;inset-inline:7px}.chronicle-era-doors button{min-height:66px}.chronicle-era-doors button span,.chronicle-era-doors button small{display:none}.chronicle-year-seal{top:30%;padding:10px 8px}.chronicle-year-seal strong{font-size:clamp(1.6rem,7vw,2.5rem)}.chronicle-event-rail button{min-width:125px}.chronicle-console-head{letter-spacing:0}.chronicle-current-actions>*{flex:1 1 44%}}
+@media(prefers-reduced-motion:reduce){.chronicle-era-doors button{transition:none}}

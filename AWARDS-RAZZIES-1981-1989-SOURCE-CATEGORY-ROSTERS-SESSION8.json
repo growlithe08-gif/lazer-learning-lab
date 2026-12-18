@@ -1,0 +1,32 @@
+{
+  "scope": "Early Golden Raspberry Awards source-to-index CATEGORY INVENTORY check, 1981–1989, using FilmAffinity's annual highlighted competition categories (NOT complete original-organiser certification)",
+  "sourceTier": "independent retrospective award archive",
+  "standardCategories": ["worst-picture", "worst-director", "worst-actor", "worst-actress", "worst-supporting-actor", "worst-supporting-actress", "worst-screenplay", "worst-original-song"],
+  "annualExtraCategoryIds": {
+    "1981": [],
+    "1982": ["worst-new-star", "worst-musical-score"],
+    "1983": ["worst-new-star", "worst-musical-score"],
+    "1984": ["worst-new-star", "worst-musical-score"],
+    "1985": ["worst-new-star", "worst-musical-score"],
+    "1986": ["worst-new-star", "worst-musical-score"],
+    "1987": ["worst-new-star", "worst-visual-effects"],
+    "1988": ["worst-new-star", "worst-visual-effects"],
+    "1989": ["worst-new-star"]
+  },
+  "annualExternalArchiveUrls": {
+    "1981": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1981",
+    "1982": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1982",
+    "1983": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1983",
+    "1984": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1984",
+    "1985": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1985",
+    "1986": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1986",
+    "1987": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1987",
+    "1988": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1988",
+    "1989": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_1989"
+  },
+  "notPartOfArchiveCompetitionHeadings": [
+    {"categoryId":"worst-career-achievement", "years":[1982,1983,1985,1987], "reason":"Career/special distinctions: some missing from retrospective archive highlights; independently witnessed in AWARDS-RAZZIES-LEGACY-HONOURS-PRIMARY-VS-RETROSPECTIVE-SESSION6.json"}
+  ],
+  "knownIndependentArchiveIssue":"1983 FilmAffinity labels Matt Cimber as an additional Worst Director winner, whereas other historical rosters treat him as nominee; retain site two tied winners Ken Annakin and Terence Young until organiser original evidence resolves it.",
+  "certification": "OPEN"
+}

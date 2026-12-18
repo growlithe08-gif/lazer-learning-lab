@@ -1,0 +1,113 @@
+/* T18 presentation layer — Week of 16 December 2026.
+   One calm surface per exhibit: readable type, one level of framing, gold as light and the single
+   main action, and motion that answers the hand. Presentation only: no text or fact is changed here.
+   Tokens match the Figma board "T18 · Presentation system". */
+:root{
+  --t18-ink:#0B1021;--t18-surface:#131B34;--t18-raised:#1A2444;--t18-line:#2A3558;
+  --t18-text:#F3EEE2;--t18-sec:#C9D1E2;--t18-muted:#A5B0C8;--t18-gold:#D8B46A;
+  --t18-spring:cubic-bezier(0.22,1,0.36,1);
+  --t18-fast:120ms;--t18-mid:220ms;--t18-slow:260ms;
+}
+
+/* ---------- Browser surfaces ---------- */
+::selection{background:rgba(216,180,106,.32);color:#fffaf0}
+html{scrollbar-color:#3a4670 var(--t18-ink);accent-color:var(--t18-gold)}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:var(--t18-ink)}
+::-webkit-scrollbar-thumb{background:#34406a;border-radius:999px;border:3px solid var(--t18-ink)}
+::-webkit-scrollbar-thumb:hover{background:#4a5788}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--t18-gold)!important;outline-offset:3px!important;border-radius:6px}
+main :where(p,li,dd,td) a{text-underline-offset:.22em;text-decoration-thickness:1px}
+input,textarea{caret-color:var(--t18-gold)}
+:where(table,td,th,.num,[class*="stat"],[class*="count"],[class*="score"],[class*="rank"],time){font-variant-numeric:tabular-nums}
+
+/* ---------- Reading type ---------- */
+main :where(p,li,dd){line-height:1.65}
+main :where(p){max-width:72ch}
+main :where(.lx-band p, td p, th p, figure p, [class*="card"] p, [class*="grid"] p, [class*="stat"] p){max-width:none}
+main small{font-size:max(.8125rem,.86em)}
+main :where(h1,h2,h3){text-wrap:balance}
+main :where(p,li){text-wrap:pretty}
+/* Headings get more space above than below. */
+main :where(section > h2, .wrap > h2){margin-top:clamp(8px,1.5vw,16px)}
+
+/* Measured T18 audit: these labels rendered at 10–12px. Lift them to a readable floor. */
+.museum27-room-list a span{font-size:.875rem!important}
+.museum27-room-list a small{font-size:.78rem!important;color:var(--t18-muted)!important}
+.museum27-nav2 small{font-size:.66rem!important;letter-spacing:.06em}
+.anat-item{font-size:.875rem!important}
+.anat-group,.anat-chip{font-size:.8rem!important}
+.week-tab{font-size:.84rem!important}
+.case-tag{font-size:.75rem!important}
+.z5-door-n{font-size:.78rem!important}
+.h42-tier{font-size:.8125rem!important}
+.door-master{font-size:.82rem!important}
+main table th{font-size:.8125rem;letter-spacing:.04em}
+main table td{font-size:max(.875rem,1em)}
+
+/* Muted text: never below 4.5:1 on the obsidian ground. */
+main :where(.muted,.dim,.note,.caption,figcaption,.disclaimer,[class*="disclaimer"],[class*="-note"],[class*="-meta"]){color:var(--t18-muted)}
+
+/* A heading is not a panel: the hero glow belongs to sections, not to h1/h2 boxes. */
+html body main :is(h1,h2).lll-imm-hero{background-image:none!important}
+
+/* ---------- One level of framing ---------- */
+/* A panel that holds cards loses its own frame (class set by lll-t18.js after measuring). */
+.t18-flat{background:none!important;border-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.t18-flat::before,.t18-flat::after{display:none!important}
+/* Promise lists inside a hero read as quiet text, not boxed cards. */
+.lll-table-promises > li{background:none!important;border:0!important;border-top:1px solid rgba(216,180,106,.45)!important;border-radius:0!important;box-shadow:none!important;padding:14px 4px 0!important}
+/* Decorative specimen numbers carry no information. */
+.case-tag{display:none!important}
+
+/* ---------- Wayfinding: say where you are once ---------- */
+/* The exhibit band already names the wing and room; the trail keeps only its links. */
+html.t18-has-band .lab-wing-trail > span:not(.lab-current),
+html.t18-has-band .lab-wing-trail > a:not(:first-child):not(.lab-all-rooms),
+html.t18-has-band .lab-wing-trail .lab-room-number-badge,
+html.t18-has-band .lab-room-number-badge,
+html.t18-has-band .lll-wing-label{display:none!important}
+.t18-quiet-label{display:none!important}
+
+/* ---------- Guides step back ---------- */
+.cast-hi{max-width:min(360px,calc(100vw - 24px))!important;padding:10px 12px!important;font-size:.84rem!important;border-color:rgba(216,180,106,.4)!important;background:var(--t18-surface)!important}
+.cast-hi .cast-hi-a{display:flex;flex-wrap:wrap;gap:6px}
+.cast-hi .cast-hi-a button{font-size:.78rem!important;padding:5px 10px!important;min-height:32px}
+/* Only one guide speaks at a time: Beam's tip waits while a Room Master says hello. */
+body:has(.cast-hi) .lab-assist-bubble{display:none!important}
+.lab-assist-bubble{max-width:min(260px,calc(100vw - 120px))}
+
+/* ---------- Motion: tactile, springy, quiet ---------- */
+:where(button,.btn,[class*="-btn"],[role="button"],summary,a[class*="button"],a[class*="cta"]){
+  transition:transform var(--t18-fast) var(--t18-spring),background-color var(--t18-mid) ease,border-color var(--t18-mid) ease,color var(--t18-mid) ease,box-shadow var(--t18-mid) var(--t18-spring)}
+:where(button,.btn,[class*="-btn"],[role="button"],a[class*="button"],a[class*="cta"]):not(:disabled):active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){
+  main :where(a[class*="card"],button[class*="card"],[class*="card"]:has(> a:only-child),.cast-tile,.lll-lift){
+    transition:transform var(--t18-mid) var(--t18-spring),box-shadow var(--t18-mid) var(--t18-spring),border-color var(--t18-mid) ease}
+  main :where(a[class*="card"],button[class*="card"],.cast-tile,.lll-lift):hover{transform:translateY(-3px);box-shadow:0 14px 32px -14px rgba(0,0,0,.6)}
+}
+/* Dialogs rise into place and leave faster than they arrive. */
+:where(dialog[open],.cast-modal:not([hidden]),[role="dialog"]:not([hidden])) > :first-child{animation:t18-rise var(--t18-slow) var(--t18-spring) both}
+@keyframes t18-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  :where(button,.btn,[class*="-btn"],[role="button"],a,[class*="card"],.cast-tile,.lll-lift){transition:opacity 160ms ease,color 160ms ease,background-color 160ms ease!important}
+  :where(button,.btn,[class*="-btn"],[role="button"]):active,
+  main :where(a[class*="card"],button[class*="card"],.cast-tile,.lll-lift):hover{transform:none!important}
+  :where(dialog[open],.cast-modal:not([hidden]),[role="dialog"]:not([hidden])) > :first-child{animation:t18-fade 160ms ease both}
+  @keyframes t18-fade{from{opacity:0}to{opacity:1}}
+}
+
+/* ---------- Phones ---------- */
+@media (max-width:640px){
+  .cast-hi{bottom:96px!important}
+}
+
+/* ---------- Time Machine chronology: a quiet year list, not a wall of chips ---------- */
+#timeline-buttons:not(.lll-at-off):not(.lll-at-gone){display:grid!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 32px;max-height:min(72vh,680px);overflow:auto;overscroll-behavior:contain;padding:4px 8px 4px 0;align-items:stretch}
+#timeline-buttons > button{display:block;width:100%;text-align:left;margin:0!important;border:0!important;border-bottom:1px solid rgba(42,53,88,.9)!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:var(--t18-sec)!important;padding:11px 6px!important;font-size:.9rem!important;line-height:1.4;font-variant-numeric:tabular-nums}
+#timeline-buttons > button:hover{color:var(--t18-text)!important;background:rgba(216,180,106,.06)!important}
+#timeline-buttons > button[aria-pressed="true"]{color:var(--t18-gold)!important;background:rgba(216,180,106,.12)!important;border-bottom-color:rgba(216,180,106,.5)!important}
+#timeline-buttons > button:active{transform:none}
+
+/* City map: the exhibit band and the jump bar share the page's side margins on phones. */
+@media (max-width:640px){#city > .lx-band{margin-inline:12px}#city3d-help.lllx-bar{padding-inline:12px;flex-wrap:wrap;gap:8px}}

@@ -1,0 +1,17 @@
+/* Only roster panels; existing F1, club and championship aesthetics remain intact. */
+.verified-roster,.roster-verified-empty{margin:1.2rem 0;padding:1.1rem;border:1px solid rgba(121,213,213,.25);border-radius:14px;background:linear-gradient(135deg,rgba(15,52,75,.86),rgba(9,25,47,.84));color:#e9f5ff}
+.verified-roster-heading{display:flex;align-items:flex-start;gap:1rem;justify-content:space-between;flex-wrap:wrap;margin-bottom:1rem}
+.verified-roster-heading h4,.roster-verified-empty h4{color:#fff;margin:.1rem 0 .45rem;font-size:1.13rem}
+.verified-roster-heading p,.roster-verified-empty p{color:#bcd3e0;line-height:1.55;margin:.25rem 0}
+.verified-roster-eyebrow{text-transform:uppercase;letter-spacing:.15em;font-weight:800;font-size:.7rem;color:#82e6dc!important}
+.verified-roster-heading>a,.roster-verified-empty a{color:#a8f9ed;text-decoration:underline;text-underline-offset:3px}
+.verified-roster-group{border-top:1px solid rgba(165,212,232,.18);padding:.7rem 0}
+.verified-roster-group>summary{font-weight:800;color:#fff;cursor:pointer;padding:.35rem .1rem}
+.verified-roster-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.65rem;padding:.7rem 0}
+.verified-roster-player{min-width:0;display:flex;align-items:center;gap:.7rem;padding:.75rem;border:1px solid rgba(165,212,232,.21);border-radius:10px;color:#ecfaff!important;background:rgba(8,27,45,.7);text-decoration:none!important;transition:border-color .15s,background .15s}
+.verified-roster-player:hover,.verified-roster-player:focus-visible{border-color:#79e6dc;background:rgba(24,74,86,.9);outline-offset:3px}
+.verified-roster-player strong{display:block;overflow-wrap:anywhere;font-size:.92rem}
+.verified-roster-player small{display:block;color:#b8d4dd;margin-top:.15rem}
+.verified-roster-number{display:grid;place-items:center;flex:0 0 2.65rem;min-height:2.65rem;font-weight:800;border:1px solid rgba(121,230,220,.4);border-radius:10px;color:#a4f5e9}
+.roster-arrow{margin-left:auto;color:#a4f5e9}
+@media(max-width:600px){.verified-roster{padding:.8rem}.verified-roster-grid{grid-template-columns:1fr}}

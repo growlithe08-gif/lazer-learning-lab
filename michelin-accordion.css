@@ -1,0 +1,17 @@
+/* T12 accordion: six panels in a row; the open one widens. Each panel keeps its text, so nothing is hidden from readers. */
+@media (min-width:860px){
+  .mich-guide-grid.mich-acc{display:flex!important;gap:10px;height:300px;grid-template-columns:none!important}
+  .mich-acc>article{position:relative;flex:1 1 0;min-width:0;overflow:hidden;cursor:pointer;padding:18px!important;border-radius:16px;border:1px solid rgba(224,181,74,.3);
+    background:radial-gradient(130% 90% at 50% 0%,hsl(calc(var(--i) * 28 + 8) 55% 30% / .55),transparent 62%),linear-gradient(180deg,#141b33,#0a0f20);
+    transition:flex-grow .42s cubic-bezier(.22,1,.36,1),border-color .2s ease;display:flex;flex-direction:column;justify-content:flex-end}
+  .mich-acc>article.is-open{flex-grow:3.4;border-color:rgba(240,203,106,.8)}
+  .mich-acc-mark{position:absolute;top:16px;left:18px;font:400 2.4rem/1 Georgia,serif;color:#f0cb6a;text-shadow:0 0 22px rgba(240,203,106,.45);white-space:nowrap;transition:transform .42s cubic-bezier(.22,1,.36,1)}
+  .mich-acc>article.is-open .mich-acc-mark{transform:scale(1.35);transform-origin:left top}
+  .mich-acc>article strong{font-size:.95rem;line-height:1.3}
+  .mich-acc>article:not(.is-open) strong{font-size:.82rem;color:#d9cfb6}
+  .mich-acc>article p{opacity:0;transform:translateY(6px);transition:opacity .2s ease,transform .3s cubic-bezier(.22,1,.36,1);max-width:34ch}
+  .mich-acc>article.is-open p{opacity:1;transform:none;transition-delay:.12s}
+  .mich-acc>article:not(.is-open) p{position:absolute;visibility:hidden}
+}
+@media (max-width:859px){.mich-acc-mark{display:block;font:400 1.6rem/1 Georgia,serif;color:#f0cb6a;margin-bottom:6px}}
+@media (prefers-reduced-motion:reduce){.mich-acc>article,.mich-acc>article p,.mich-acc-mark{transition:none!important}}

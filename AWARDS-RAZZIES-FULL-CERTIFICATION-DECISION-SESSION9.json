@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-29",
+  "programme": "razzies",
+  "indexedWitnessCoverage": 495,
+  "sourceMatchedYears": 46,
+  "completedRecentCeremonyYears": 9,
+  "firstPartyRosterYears": 8,
+  "contemporaryFullRosterYears": 1,
+  "officialPlusIndependentRecentRecords": 94,
+  "checks": {
+    "indexedWinnerYears": true,
+    "primaryNineCeremonies": true,
+    "awardIsStillUncertified": true
+  },
+  "blocked": true,
+  "fullHistoricallyCertified": false,
+  "unresolvedRequirements": [
+    "1981–2017: full first-party original competition and special-prize category/recipient inventories are not yet independently established for all 37 historic ceremony years.",
+    "2019: complete contemporary winning roster cross-matches, but accessible original organiser page does not publish its complete official winners roster.",
+    "Early historical career-award year indexing discrepancies (ceremony date vs film eligibility cycle) remain separately documented.",
+    "Independent retrospective winner matching for all 495 indexed records does not prove no unindexed one-off award or special honour is missing."
+  ],
+  "scope": "This gate is a safety check preserving the correct blocked status; a successful command is NOT a full award certificate."
+}

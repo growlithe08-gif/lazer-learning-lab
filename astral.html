@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-lab-wing="01" data-lab-page="astral.html">
+<head><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Astral Earth · Lazer Learning Lab</title>
+<meta name="description" content="Planet Earth and near-Earth space: interior, atmosphere, tilt and seasons, Moon phases and orbits.">
+<meta property="og:title" content="Astral Earth · Lazer Learning Lab">
+<meta property="og:description" content="Planet Earth and near-Earth space: interior, atmosphere, tilt and seasons, Moon phases and orbits.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/astral.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css"/>
+<link rel="stylesheet" href="museum-readability-immersion.css"/>
+<link rel="stylesheet" href="cosmos-rooms.css"/>
+<link rel="stylesheet" href="beam-high19.css"/>
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<link rel="stylesheet" href="astral-earth-3d.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body>
+<a class="site-skip-link" href="#main">Skip to content</a>
+<main id="main" class="legacy-page-main"><a class="lll-wing-label" href="wing-experiences.html?wing=1" aria-label="Wing 01 · Cosmos"><b>01</b><span>WING · Cosmos</span></a><div class="cr"><p class="eyebrow">COSMOS · PLANET EARTH AND NEAR-EARTH SPACE</p><p class="lede"><a href="map.html?view=astral#view-switch">Open the interactive 3D globe →</a> · <a href="solar-system.html">The Solar System</a> · <a href="milky-way.html">The Milky Way</a> · <a href="observatory.html">The Observatory</a></p><h1>Astral Earth</h1><p class="lede">Only our home planet and the space right around it: what Earth is made of, how its air is layered, why tilt makes the seasons, how the Moon&rsquo;s phases work, and how fast things orbit at different heights.</p>
+<div class="cr-tabs" role="tablist"><button type="button" role="tab">Inside Earth</button><button type="button" role="tab">Atmosphere</button><button type="button" role="tab">Tilt &amp; seasons</button><button type="button" role="tab">Moon phases</button><button type="button" role="tab">Orbits</button></div>
+<section class="cr-panel cr-stage" id="interior"><h2>Earth&rsquo;s interior</h2><canvas id="ea-int" width="900" height="360" role="img" aria-label="Cutaway of Earth showing inner core, outer core, mantle and crust"></canvas><div class="cr-chips" id="ea-int-chips"></div><div class="cr-info" id="ea-int-info" aria-live="polite"></div></section>
+<section class="cr-panel cr-stage" id="atmosphere"><h2>Layers of the atmosphere</h2><canvas id="ea-atm" width="900" height="420" role="img" aria-label="Stacked atmosphere layers from troposphere to exosphere"></canvas><div class="cr-info" id="ea-atm-info"></div></section>
+<section class="cr-panel cr-stage" id="seasons"><h2>Axial tilt, seasons and the day&ndash;night line</h2><canvas id="ea-sea" width="900" height="360" role="img" aria-label="Earth tilted relative to sunlight with the day and night sides"></canvas><div class="cr-row"><div><label for="ea-day">Date in the year</label><input id="ea-day" type="range" min="1" max="365" value="172"><label for="ea-lat">Latitude <output id="ea-lat-out">45°</output></label><input id="ea-lat" type="range" min="-90" max="90" value="45"></div><div class="cr-info" id="ea-sea-out" aria-live="polite"></div></div></section>
+<section class="cr-panel cr-stage" id="moon"><h2>Phases of the Moon</h2><canvas id="ea-moon-cv" width="900" height="260" role="img" aria-label="The Moon showing its lit fraction"></canvas><div class="cr-row"><div><label for="ea-moon">Day of the lunar month</label><input id="ea-moon" type="range" min="0" max="29.5" step="0.1" value="7.4"></div><div class="cr-info" id="ea-moon-out" aria-live="polite"></div></div></section>
+<section class="cr-panel cr-stage" id="orbits"><h2>Orbit explorer</h2><canvas id="ea-orb" width="900" height="380" role="img" aria-label="Satellite orbiting Earth at the chosen altitude"></canvas><div class="cr-chips" id="ea-alt-chips"></div><label for="ea-alt">Altitude above the surface (logarithmic)</label><input id="ea-alt" type="range" min="2.3" max="5.6" step="0.01" value="2.6"><div class="cr-info" id="ea-alt-out" aria-live="polite"></div></section><p class="note">More in the Cosmos wing: <a href="astral.html">Astral Earth</a> · <a href="solar-system.html">The Solar System</a> · <a href="milky-way.html">The Milky Way</a> · <a href="observatory.html">The Observatory</a> · <a href="solar-system.html">The Solar System</a> · <a href="cosmic-scale-universe.html">Scale of the Universe</a></p></div></main>
+
+<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="scale-art.js"></script>
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+
+<script defer src="lab-assistant.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>Nine Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script src="lll-iso.js"></script><script defer src="astral-earth.js"></script><script defer src="astral-earth-3d.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script></body>
+</html>

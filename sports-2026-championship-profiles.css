@@ -1,0 +1,9 @@
+/* Reuses existing museum/Sports typography, with a compact responsive update. */
+.sports-recent-championship-profiles{margin:clamp(1.4rem,4vw,3rem) auto;padding:clamp(1rem,2vw,2rem);border:1px solid rgba(165,204,222,.25);border-radius:14px;background:linear-gradient(135deg,rgba(12,32,48,.92),rgba(18,40,53,.88));color:#eaf4fb;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.scr-heading{margin-bottom:1.5rem}.scr-heading>span,.scr-kicker{color:#b2dfec;font-size:.74rem;font-weight:750;letter-spacing:.11em;text-transform:uppercase}.scr-heading h2{color:#fff;margin:.4rem 0;font-size:clamp(1.4rem,2.5vw,2.2rem)}.scr-heading p{color:#cadde8;margin:.2rem 0;max-width:70ch}
+.scr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}
+.scr-card{padding:1.25rem;border:1px solid rgba(163,203,219,.22);border-radius:14px;background:rgba(9,25,39,.68);display:flex;flex-direction:column;gap:.65rem;min-width:0}
+.scr-podium{display:flex;flex-direction:column;gap:.35rem}.scr-podium strong{font-size:1.35rem;color:#fff}.scr-podium span,.scr-card p,.scr-mvp small{color:#d0e3ed;line-height:1.5}
+.scr-mvp small{display:block}.scr-person{background:transparent;border:0;padding:0;margin:0;color:#a9e5fa;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.scr-actions{display:flex;flex-wrap:wrap;gap:.6rem 1rem;margin-top:auto;padding-top:.8rem}.scr-actions a{color:#a9e5fa;overflow-wrap:anywhere;font-size:.91rem}.scr-card a:focus-visible,.scr-person:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:560px){.scr-card{padding:1rem}.sports-recent-championship-profiles{border-radius:14px}}

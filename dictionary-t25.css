@@ -1,0 +1,10 @@
+/* T25 dictionary: "show more" and the labelled Wikipedia fallback. */
+.dict-more,.dict-wiki{grid-column:1/-1;margin:1.2rem 0 0;text-align:center}
+.dict-more button,#dict-wiki-go{font:inherit;font-weight:700;color:#f6ecd6;background:#10233a;border:1px solid rgba(216,180,106,.55);border-radius:999px;padding:.6rem 1.15rem;min-height:44px;cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),border-color 160ms ease}
+.dict-more button:hover,#dict-wiki-go:hover{border-color:#d8b46a}
+.dict-more button:active,#dict-wiki-go:active{transform:scale(.97)}
+#dict-wiki-go[disabled]{opacity:.6;cursor:progress}
+.dict-wiki p{color:#e9dfc8;overflow-wrap:anywhere}
+#dict-wiki-out{max-width:46rem;margin:1rem auto 0;text-align:left}
+.dict-wiki-entry{border-color:rgba(216,180,106,.6)!important}
+.dict-wiki-src{font-size:.85rem;color:#b9ae99!important;font-style:italic}

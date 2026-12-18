@@ -1,0 +1,8 @@
+/* High 40: readable science exhibit cards and curator photo placeholders. */
+.nobel-year-card li,.nobel-year-card .high37-laureate span{color:#edf5fa;line-height:1.65}
+.nobel-year-card li.high37-laureate{list-style:none}
+.nobel-year-card .high37-laureate.photo-unavailable::before{color:#f4d7a8;border-color:#9c8c6c}
+.nobel-tools .nobel-source-legend{color:#384f60;opacity:1}
+.nobel-year-card .high37-nobel-reason{background:#0f3040;color:#e3f3f8;border-radius:.85rem}
+.nobel-year-card .high37-nobel-reason summary{color:#f8d59a}
+.nobel-year-card .high37-nobel-reason a{color:#b7f3f0}

@@ -1,0 +1,73 @@
+/* Distinct illustrative historical stages. Diagrammatic, not photographic reconstructions. */
+.portal-art{position:absolute;inset:0;transition:transform .7s ease;filter:drop-shadow(0 12px 18px #05152577)}
+.phase-1 .portal-art{transform:scale(1.055) translateY(-5px)}
+.phase-2 .portal-art{transform:scale(.96) translateY(4px)}
+.portal-art>div{position:absolute}
+
+/* 1610: a refracting telescope, Jupiter and its Galilean moons. */
+.portal-jupiter{width:147px;height:147px;border-radius:50%;top:52px;right:55px;background:repeating-linear-gradient(164deg,#af7749 0 15px,#e4bb80 16px 25px,#9c6352 26px 31px,#d6a878 32px 44px);box-shadow:inset -22px -10px 22px #262a3caa,0 0 48px #f6bf7b3d;transform:rotate(-10deg)}
+.portal-jupiter i{position:absolute;top:77px;left:42px;width:52px;height:19px;border-radius:60%;background:#ae5045bb;transform:rotate(-9deg)}
+.portal-moon{width:9px;height:9px;border-radius:50%;background:#ebd4b1;box-shadow:0 0 16px #ffecc1}
+.portal-moon.m1{right:233px;top:112px}.portal-moon.m2{right:32px;top:170px}.portal-moon.m3{right:209px;top:255px}.portal-moon.m4{right:40px;top:260px}
+.portal-scope{bottom:128px;left:13%;width:216px;height:28px;border-radius:8px;background:linear-gradient(#d6b77a,#584f4a 46%,#111e33);border:3px solid #c49b5b;transform:rotate(-28deg);box-shadow:inset 0 0 0 5px #233748}
+.portal-scope:before{content:'';position:absolute;right:15px;top:-9px;width:31px;height:43px;border:5px solid #dbb46e;border-radius:30%}
+.portal-scope:after{content:'';position:absolute;left:98px;top:26px;width:6px;height:170px;background:#a08e72;transform:rotate(-5deg);transform-origin:top}
+.portal-scope span{position:absolute;left:20px;top:23px;width:7px;height:150px;background:#a08e72;transform:rotate(26deg);transform-origin:top}
+
+/* c.1450: hand press with forme, screw, paper and movable-type case. */
+.portal-press{width:225px;height:260px;left:50%;top:60px;transform:translateX(-50%);border:14px solid #34291e;border-bottom:0;box-shadow:inset 0 0 0 5px #c29b67,0 0 0 4px #a67f4e}
+.portal-press-beam{position:absolute;top:35px;left:-28px;right:-28px;height:21px;border:5px solid #513923;background:#c79962}
+.portal-press-screw{position:absolute;top:-48px;left:93px;width:18px;height:118px;background:repeating-linear-gradient(160deg,#5a3b25 0 6px,#b38957 8px 14px);border-radius:6px}
+.portal-press-page{position:absolute;top:78px;left:44px;width:110px;height:123px;background:#f0dcab;color:#46372d;border:6px solid #b59359;display:grid;place-items:center;font:29px Georgia,serif;box-shadow:8px 8px 0 #281e17}
+.portal-press-page small{display:block;font-size:11px;letter-spacing:2px;margin-top:-40px}
+.portal-press-bed{position:absolute;bottom:24px;left:-35px;right:-35px;height:19px;background:#b88c54;border:5px solid #362719}
+.portal-press-legs{position:absolute;bottom:-74px;left:26px;width:20px;height:80px;background:#4c331f;box-shadow:130px 0 #4c331f}
+.portal-type{bottom:56px;right:7%;letter-spacing:4px;color:#e4c18b;font:12px Georgia,serif}
+
+/* Angkor: stylised towers with a simplified canal, not an engineering plan. */
+.portal-angkor-structure{width:100%;height:260px;left:0;top:45px}
+.portal-tower{position:absolute;bottom:0;width:86px;height:204px;background:linear-gradient(90deg,#384343,#6a6754,#333d3d);clip-path:polygon(47% 0,53% 0,59% 16%,71% 24%,68% 38%,83% 47%,80% 100%,20% 100%,17% 47%,32% 38%,29% 24%,41% 16%)}
+.portal-tower.a{left:23%;height:183px}.portal-tower.b{left:43%;height:248px;width:95px}.portal-tower.c{left:63%;height:178px}
+.portal-temple-wall{position:absolute;bottom:0;left:9%;right:9%;height:78px;border-top:12px solid #a49777;background:repeating-linear-gradient(90deg,#3c514d 0 36px,#7b7b62 36px 40px)}
+.portal-canal{left:0;right:0;bottom:70px;height:66px;background:repeating-linear-gradient(165deg,#8ebfc455 0 4px,#213f5366 5px 17px);transform:skewY(5deg);border-top:5px solid #a4b7b8}
+
+/* Great Zimbabwe: local dry-stone wall and trade-bead artefacts. */
+.portal-stone-wall{left:13%;right:13%;top:104px;height:215px;border-radius:39% 37% 0 0/13% 16% 0 0;background:repeating-linear-gradient(0deg,transparent 0 18px,#342a2066 19px 22px),repeating-linear-gradient(90deg,#9b8062 0 35px,#6e5e4e 35px 39px,#c0a181 39px 70px);border:9px solid #655141;box-shadow:inset 0 25px 25px #3b302d66,0 8px 40px #301b1288}
+.portal-stone-gate{position:absolute;left:40%;bottom:-7px;width:75px;height:135px;background:linear-gradient(#312c2b,#1f2328);border-radius:42px 42px 0 0;box-shadow:0 0 0 8px #64564b}
+.portal-trade-beads{bottom:100px;right:6%;display:flex;gap:9px;transform:rotate(-15deg)}
+.portal-trade-beads i{width:15px;height:15px;border:4px solid #eee0c0;background:#467c80;border-radius:50%}.portal-trade-beads i:nth-child(2n){background:#9e573f}
+
+/* 1903: stylised wing framework and two deck surfaces. */
+.portal-flyer{width:290px;height:165px;left:50%;top:108px;transform:translateX(-50%) rotate(-5deg)}
+.portal-wing{position:absolute;left:12px;right:12px;height:24px;border:3px solid #71543e;border-radius:50% 50% 12% 12%;background:repeating-linear-gradient(90deg,#e8ddbf 0 28px,#b0a185 29px 32px);box-shadow:0 5px 12px #18345166}
+.portal-wing.upper{top:20px}.portal-wing.lower{top:104px}
+.portal-bridge{position:absolute;left:65px;top:42px;width:10px;height:70px;background:#6e5840;box-shadow:74px 0 #6e5840,150px 0 #6e5840}
+.portal-propeller{position:absolute;right:-30px;top:54px;width:75px;height:8px;background:#51392b;transform:rotate(35deg);border-radius:10px}
+.portal-skids{position:absolute;left:70px;bottom:0;width:180px;height:6px;background:#413c35;transform:rotate(3deg)}
+.portal-wind{height:3px;background:#fff6;right:8%;width:140px;border-radius:10px}.portal-wind.a{top:74px}.portal-wind.b{top:310px;right:21%;width:100px}
+
+/* 1969: a lunar module symbol, foreground flag, crater and distant Earth. */
+.portal-earth{right:45px;top:52px;width:89px;height:89px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5bc8e1,#25539f 65%,#0c224d);box-shadow:inset -18px -8px 14px #0b1b38,0 0 34px #86d5e578}
+.portal-earth:before{content:'';position:absolute;inset:15px 20px 15px 10px;border-radius:48%;background:#6fbd8b;clip-path:polygon(10% 0,64% 10%,54% 40%,98% 42%,66% 62%,47% 100%,30% 81%,0 45%)}
+.portal-lander{top:133px;left:50%;width:152px;height:184px;transform:translateX(-50%)}
+.portal-lander-top{margin:auto;width:70px;height:46px;background:#dadce1;clip-path:polygon(50% 0,89% 92%,11% 92%)}
+.portal-lander-cabin{position:relative;margin:auto;width:116px;height:99px;background:linear-gradient(110deg,#f2d798,#a58a54 48%,#dfcc91);clip-path:polygon(20% 0,80% 0,100% 22%,94% 92%,5% 92%,0 22%)}
+.portal-lander-cabin span{position:absolute;top:35px;left:53px;color:#283244;font:bold 24px system-ui}
+.portal-lander-base{margin:-7px auto 0;width:142px;height:31px;background:repeating-linear-gradient(90deg,#b4a47b 0 19px,#d9c99b 20px 27px);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+.portal-lander-legs{position:absolute;bottom:6px;left:0;width:100%;height:3px;background:#c7b48e;transform:scaleX(1.7)}
+.portal-lander-legs:before,.portal-lander-legs:after{content:'';position:absolute;bottom:0;height:54px;width:4px;background:#cec9b0}.portal-lander-legs:before{left:17%;transform:rotate(29deg)}.portal-lander-legs:after{right:17%;transform:rotate(-29deg)}
+.portal-flag{left:16%;bottom:112px;height:69px;width:2px;background:#e8e4df}.portal-flag:after{content:'✦';position:absolute;left:2px;top:4px;width:47px;height:29px;background:repeating-linear-gradient(180deg,#b75156 0 4px,#f4e7d3 4px 8px);color:#254473;padding-left:8px;font-size:11px}
+.portal-crater{bottom:100px;right:6%;width:135px;height:20px;border:3px solid #b3bdcc;border-radius:50%;transform:rotate(-7deg)}
+
+@media(max-width:500px){.portal-jupiter{right:18px;top:30px;transform:rotate(-10deg) scale(.8);transform-origin:top right}.portal-scope{left:8%;bottom:90px;transform:rotate(-28deg) scale(.8);transform-origin:left bottom}.portal-press{transform:translateX(-50%) scale(.85);transform-origin:top center}.portal-flyer{transform:translateX(-50%) rotate(-5deg) scale(.85);transform-origin:top center}}
+@media(prefers-reduced-motion:reduce){.portal-art{transition:none}}
+
+/* Timbuktu: manuscript table and desert-market horizon, interpretive, not a facsimile. */
+.portal-manuscript{position:absolute;top:89px;left:50%;width:210px;height:244px;transform:translateX(-50%) rotate(-5deg);background:linear-gradient(130deg,#e9c99b,#ba9666);border:11px solid #5c3f2b;border-radius:4px 20px 18px 5px;box-shadow:11px 11px 0 #40342b,0 15px 45px #0f1826}
+.portal-manuscript:before{content:'';position:absolute;inset:34px 15px 28px;background:repeating-linear-gradient(180deg,#9a774c99 0 2px,transparent 2px 19px)}
+.portal-manuscript i,.portal-manuscript b,.portal-manuscript span{position:absolute;left:16px;z-index:1;color:#654632}.portal-manuscript i{top:3px;font-size:27px}.portal-manuscript b{right:5px;left:auto;top:2px;font-size:32px}.portal-manuscript span{bottom:9px;font:italic 16px Georgia,serif;background:#e0c094;padding:2px}
+.portal-sahara{bottom:57px;left:0;right:0;height:95px;background:linear-gradient(155deg,#b18c63aa 30%,#8a6a4c66 65%,transparent 65%);clip-path:polygon(0 54%,31% 18%,62% 59%,82% 20%,100% 57%,100% 100%,0 100%)}
+/* Machu Picchu: symbolic Andean ridge, hilltop stone buildings and terraces. */
+.portal-machu-mountain{position:absolute;inset:16px 0 90px;background:linear-gradient(145deg,#7b8889,#324755 80%);clip-path:polygon(0 66%,22% 17%,36% 43%,59% 4%,81% 48%,100% 21%,100% 100%,0 100%)}
+.portal-machu-terraces{position:absolute;left:7%;right:7%;bottom:58px;height:142px;transform:skewY(-9deg);background:repeating-linear-gradient(0deg,#66876f 0 13px,#455c4f 14px 21px,#b2a58b 22px 25px);border-top:8px solid #a3a08e;clip-path:polygon(0 45%,100% 0,100% 100%,0 100%)}
+.portal-machu-temple{position:absolute;width:116px;height:82px;right:23%;top:154px;background:repeating-linear-gradient(90deg,#8b8a76 0 27px,#686e68 28px 32px);border:5px solid #b0b09a;clip-path:polygon(12% 25%,50% 0,88% 25%,100% 100%,0 100%);box-shadow:0 8px 15px #172737}

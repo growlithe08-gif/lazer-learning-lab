@@ -1,0 +1,5 @@
+/* Subtle exhibit identity; separate from the wing number. */
+.lab-room-number-badge{display:inline-flex;align-items:center;gap:.45rem;margin:.6rem 1rem .6rem 2%;padding:.35rem .65rem;color:#f6e3b5;border:1px solid rgba(236,202,139,.45);border-radius:10px;background:linear-gradient(110deg,rgba(12,37,55,.94),rgba(21,49,64,.9));font:600 .72rem/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.11em;vertical-align:middle}
+.lab-room-number-badge strong{font-size:1.35rem;line-height:1;color:#fff2c7;font-variant-numeric:tabular-nums}
+.lab-room-number-badge span:last-child{font-size:.66rem;color:#c8dbdf;letter-spacing:.045em;border-left:1px solid rgba(236,202,139,.4);padding-left:.5rem}
+@media(max-width:620px){.lab-room-number-badge{margin:.35rem .8rem;padding:.4rem .6rem}}

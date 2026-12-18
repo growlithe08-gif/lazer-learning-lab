@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-10-28",
+  "programme": "razzies",
+  "scope": "Complete prize-category and recipient reconciliation limited to 2025 and 2026 official Razzie ceremonies, NOT the 1981–2024 archive.",
+  "ceremonies": [
+    {
+      "year": 2025,
+      "categoryRecordsVerified": 10,
+      "organiserSources": [
+        "https://www.razzies.com/razzie-rewind/",
+        "https://www.razzies.com/razz-blogz/category/all"
+      ],
+      "issues": [],
+      "passed": true
+    },
+    {
+      "year": 2026,
+      "categoryRecordsVerified": 10,
+      "organiserSources": [
+        "https://www.razzies.com/razzie-rewind/",
+        "https://www.razzies.com/razz-blogz/category/all"
+      ],
+      "issues": [],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "fullHistoricalCertification": false
+}

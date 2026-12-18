@@ -1,0 +1,26 @@
+
+/* High 21: evergreen chronological memorial and birthday galleries */
+.archive-intro{max-width:1080px;margin:2rem auto;padding:0 1.2rem}.archive-intro h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1}.archive-note{border-left:4px solid #e7c27b;background:#182739;padding:1rem 1.2rem;border-radius:8px;color:#e8e8e8;max-width:850px}.archive-controls{display:flex;flex-wrap:wrap;align-items:end;gap:1rem;margin:1.5rem 0}.archive-controls label{display:flex;flex-direction:column;gap:.3rem;font-weight:700}.archive-controls input,.archive-controls select{background:#152b3c;color:#fff;border:1px solid #91b1c1;border-radius:10px;padding:.75rem;min-width:170px}.archive-controls input{min-width:min(300px,90vw)}.archive-stats{color:#c4d9e4}.archive-month{margin:2.2rem 0 3.5rem;scroll-margin-top:80px}.archive-month h2{font-size:1.8rem;border-bottom:1px solid #567;padding-bottom:.6rem}.archive-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(215px,100%),1fr));gap:1.4rem;margin-top:1.5rem}.archive-person{position:relative;min-height:250px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:2.1rem 1rem 1rem;background:linear-gradient(135deg,#354350,#1b2936);border:2px solid #7e8c94;border-radius:105px 105px 12px 12px;box-shadow:0 10px 0 #101b24,0 15px 28px #0005;color:#f2f4f4}.archive-person::before{content:'✦';color:#d6c29c;font-size:1.4rem;margin-bottom:.3rem}.archive-person h3{font-size:1.15rem;line-height:1.3;margin:.2rem 0 .5rem}.archive-person time{color:#f4d9a4;font-weight:750}.archive-person p{font-size:.9rem;line-height:1.4;color:#d3e0e8;flex:1}.archive-person a{color:#a9eced;font-weight:700}.archive-person a:focus-visible,.archive-controls :focus-visible{outline:3px solid #ffd878;outline-offset:4px}.archive-person.birthday{border-radius:14px;background:linear-gradient(155deg,#183b4b,#25374b);border-color:#4caaa6}.archive-person.birthday::before{content:'★';color:#f6ce87}.archive-shortcuts{display:flex;flex-wrap:wrap;gap:.45rem}.archive-shortcuts a{padding:.35rem .6rem;border:1px solid #627a89;border-radius:8px}.archive-empty{padding:1.5rem}.archive-links{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0 2rem}@media(max-width:540px){.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.archive-person{min-height:230px;padding:1.5rem .5rem .7rem}.archive-person h3{font-size:1rem}.archive-person p{font-size:.8rem}.archive-person a{font-size:.85rem}}@media(prefers-reduced-motion:reduce){.archive-person{scroll-behavior:auto}}
+
+/* High 22: local profiles, better legibility and contextual controls */
+.archive-controls button,.archive-empty button{border:1px solid #91b1c1;background:#24465b;color:#fff;padding:.75rem 1rem;border-radius:10px;cursor:pointer;font-weight:700}
+.archive-shortcuts:empty{display:none}.archive-date-label{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:#cad9e3}
+.archive-person .archive-role{flex:initial;margin:.5rem 0}.archive-person-actions{display:flex;flex-direction:column;gap:.4rem;margin-top:auto;padding-top:.75rem;width:100%;border-top:1px solid #72808a77}
+.archive-biography{width:100%;text-align:left;margin:.5rem 0;font-size:.85rem}.archive-biography summary{cursor:pointer;color:#f4deb5;font-weight:700;text-align:center;list-style:revert}
+.archive-biography[open]{background:#12243188;border:1px solid #7b9bad;padding:.7rem;border-radius:10px}
+.archive-biography p{font-size:.85rem;color:#e2eaf0;margin:.45rem 0;line-height:1.55}
+.archive-person a{overflow-wrap:anywhere}.archive-person{min-height:280px}
+.archive-person.birthday{box-shadow:0 10px 24px #0004}
+.archive-person :focus-visible,.archive-empty button:focus-visible,.archive-controls button:focus-visible{outline:3px solid #ffd878;outline-offset:3px}
+.archive-source-note{color:#b9cdd8;font-size:.88rem;max-width:75ch}
+@media(max-width:540px){.archive-person{min-height:250px}.archive-person-actions{font-size:.76rem}}
+/* High 22 visual regression: readable dark-slate collection surface across desktop/mobile. */
+body[data-archive-kind]{background:#0a1625;color:#eaf1f6}
+body[data-archive-kind] .legacy-page-main{background:radial-gradient(ellipse at 40% 0%,#1c3448,#0a1726 65%);color:#eaf1f6;min-height:75vh}
+body[data-archive-kind] .archive-intro,body[data-archive-kind] .archive-intro p{color:#d7e6ee}
+body[data-archive-kind] .archive-intro h1,body[data-archive-kind] .archive-month h2{color:#fff6e8}
+body[data-archive-kind] .archive-links a,body[data-archive-kind] .archive-shortcuts a{color:#aef2ef}
+body[data-archive-kind] .archive-controls label{color:#eaf3f7}
+body[data-archive-kind] .archive-note{color:#e9eaf3}
+body[data-archive-kind] .archive-stats{color:#e2f0f9}
+body[data-archive-kind] .archive-person h3{color:#f5f8fb}

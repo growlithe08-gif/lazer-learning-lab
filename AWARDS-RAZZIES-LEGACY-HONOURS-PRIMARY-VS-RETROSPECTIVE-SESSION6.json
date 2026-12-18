@@ -1,0 +1,38 @@
+{
+  "programme": "razzies",
+  "session": 6,
+  "researchDate": "2026-10-29",
+  "historicalYearConvention": "The published retro databases often index film eligibility year; original reporting explicitly dates the ceremony. These can differ by one year and need expert reconciliation, not automated year switches.",
+  "issues": [
+    {
+      "winner": "Irwin Allen",
+      "siteIndexedYear": 1983,
+      "originalNewsCeremonyDate": "1984-04-08",
+      "originalNewsSource": "https://www.upi.com/amp/Archives/1984/04/09/Worst-films-stars-of-the-year-honored-by-Oscar-spoof/5869450334800/",
+      "retrospectiveArchiveSource": "https://www.imdb.com/event/ev0000558/1983/1/",
+      "judgment": "Maintain current site historical index year pending explicit award-year convention reconciliation; original report supports actual April 1984 ceremony."
+    },
+    {
+      "winner": "Linda Blair",
+      "siteIndexedYear": 1985,
+      "originalAttendeeCeremonyDate": "1986-03-23",
+      "originalAttendeeSource": "https://fanac.org/fanzines/Lans_Lantern/Lans_Lantern20.pdf",
+      "retrospectiveArchiveSource": "https://www.kinoafisha.info/en/awards/razzies/events/razzies-1985/",
+      "judgment": "Maintain source-consistent eligible-film/index year pending uniform calendar-year policy."
+    },
+    {
+      "winner": "Bruce the rubber shark",
+      "siteIndexedYear": 1987,
+      "periodSource": "https://embed.letterboxd.com/razzies/reviews/films/for/1987/",
+      "retrospectiveArchiveSource": "https://www.imdb.com/event/ev0000558/1987/1/",
+      "judgment": "Source title/career accolade is corroborated; exact year convention should be checked alongside other specials."
+    },
+    {
+      "winner": "Ronald Reagan",
+      "siteIndexedYear": 1982,
+      "retrospectiveArchiveSource": "https://www.kinoafisha.info/en/awards/razzies/nominations/worst-career-achievement-award/worst-career-achievement-award/",
+      "judgment": "Special honor 1982 in some award-year indexes; exact original date not independently checked here."
+    }
+  ],
+  "evidenceDistinction": "No historical whole-program certification issued; 46/46 and 495/495 only refer to already indexed winners matched to external lists."
+}

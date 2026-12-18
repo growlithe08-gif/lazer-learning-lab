@@ -1,0 +1,52 @@
+{
+  "verifiedAsOf": "2026-10-30",
+  "programme": "bbmas",
+  "basis": "Independent human transcription of seven complete first-party winner announcements, checked against live website data",
+  "certifiesEntireProgramme": false,
+  "years": {
+    "2018": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2018/05/winners-announced-for-the-2018-bbmas/",
+      "expectedCategories": 57,
+      "indexedCategories": 57,
+      "issues": []
+    },
+    "2019": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2019/05/winners-announced-for-the-2019-bbmas/",
+      "expectedCategories": 57,
+      "indexedCategories": 57,
+      "issues": []
+    },
+    "2020": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2020/10/winners-announced-for-the-2020-bbmas/",
+      "expectedCategories": 57,
+      "indexedCategories": 57,
+      "issues": []
+    },
+    "2021": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2021/05/winners-announced-for-the-2021-bbmas/",
+      "expectedCategories": 54,
+      "indexedCategories": 54,
+      "issues": []
+    },
+    "2022": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2022/05/winners-announced-for-the-2022-bbmas/",
+      "expectedCategories": 64,
+      "indexedCategories": 64,
+      "issues": []
+    },
+    "2023": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2023/11/2023-billboard-music-awards-winners-announced/",
+      "expectedCategories": 70,
+      "indexedCategories": 70,
+      "issues": []
+    },
+    "2024": {
+      "originalOrganiserSource": "https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/",
+      "expectedCategories": 72,
+      "indexedCategories": 72,
+      "issues": []
+    }
+  },
+  "passed": true,
+  "allIssues": []
+}

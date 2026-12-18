@@ -1,0 +1,34 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "american-comedy",
+  "year": 1999,
+  "categoryId": "tv-special-female",
+  "possibleMissingHonouree": "Rosie O’Donnell",
+  "work": "The 52nd Annual Tony Awards",
+  "indexedWinner": "Carol Burnett",
+  "indexedWork": "The Marriage Fool",
+  "status": "UNRESOLVED_DO_NOT_AUTO_INSERT_WINNER",
+  "differingSourceReadings": [
+    {
+      "url": "https://www.imdb.com/name/nm0005280/awards/",
+      "label": "IMDb Rosie O’Donnell recipient record",
+      "claim": "Lists Rosie O’Donnell 1999 Winner, tied with Carol Burnett"
+    },
+    {
+      "url": "https://www.imdb.com/name/nm0000993/awards/",
+      "label": "IMDb Carol Burnett recipient record",
+      "claim": "Lists Carol Burnett 1999 Winner, tied with Rosie O’Donnell"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Comedy_Awards",
+      "label": "Historical compilation winner / nominee grid",
+      "claim": "Lists Carol Burnett winner and Rosie O’Donnell among nominees"
+    },
+    {
+      "url": "https://www.washingtonpost.com/archive/lifestyle/tv/1999/03/14/american-comedy-awards/59773e94-36c6-4921-bc68-0d2a367c399a/",
+      "label": "Contemporary nomination notice",
+      "claim": "Names both as nominees; cannot establish winner or tie"
+    }
+  ],
+  "decision": "Keep 1999 catalogued Burnett recipient; do not add an unverified co-winner. Seek original ceremony recording or original results notice confirming whether the tie was awarded."
+}

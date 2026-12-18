@@ -1,0 +1,60 @@
+/* T8cn: Griffith-style observatory hall for milky-way.html (original art-deco illustration; not the real building's plans or branding) */
+.gr{position:relative;margin:0 auto;padding:0 0 28px;background:linear-gradient(180deg,#02030a 0%,#070c1c 55%,#0b1021 100%);border-bottom:6px solid #8a5a2b;overflow:hidden}
+.gr-hero{position:relative;max-width:1240px;margin:0 auto;padding:22px clamp(14px,4vw,30px) 0}
+.gr-kick{font:600 .74rem/1.3 ui-monospace,monospace;letter-spacing:.16em;color:#e0b36a;text-transform:uppercase}
+.gr h1{font:800 clamp(1.9rem,4.4vw,3.1rem)/1.08 Georgia,serif;margin:.3rem 0 .5rem;color:#fff6e0;text-shadow:0 2px 0 #5a3a1a}
+.gr-lede{max-width:760px;color:#d8e4f2;margin:0 0 6px}
+.gr-svg{display:block;width:100%;height:auto;max-height:250px}
+.gr-frieze{height:18px;margin:0 clamp(0px,2vw,24px);background:repeating-linear-gradient(90deg,#e0b36a 0 14px,#6b4220 14px 18px,#e0b36a 18px 26px,#2a1a0c 26px 30px);border-top:3px solid #e0b36a;border-bottom:3px solid #6b4220}
+.gr-arch{position:relative;max-width:1240px;margin:14px auto 0;padding:14px;border-radius:46% 46% 0 0 / 150px 150px 0 0;background:linear-gradient(135deg,#8a5a2b,#f0c984 30%,#6b4220 55%,#d9a35a 80%,#7a4a22);box-shadow:0 18px 60px rgba(0,0,0,.7),inset 0 0 0 3px #3a2410}
+.gr-arch::after{content:"";position:absolute;inset:7px;border-radius:inherit;border:2px solid #f6dca0;pointer-events:none;opacity:.7}
+.gr-win{position:relative;border-radius:46% 46% 0 0 / 138px 138px 0 0;background:radial-gradient(ellipse 80% 50% at 50% 100%,#1b2a55 0%,#0a1230 55%,#03050f 100%);overflow:hidden}
+.gr-tools{position:relative;z-index:6;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:56px 14px 8px}
+.gr-tools input{flex:1 1 220px;max-width:340px;background:#0e1730;border:1px solid #c9a15a;border-radius:10px;padding:9px 12px;color:#fff;font:inherit}
+.gr-tools button{padding:7px 12px;border-radius:999px;border:1px solid #c9a15a;background:#14203f;color:#fff;font:600 .8rem system-ui;cursor:pointer}
+.gr-tools button[aria-pressed=true]{background:#e0b36a;color:#1a1005}
+.gr-count{color:#c9d6e6;font-size:.82rem;min-width:96px;text-align:center}
+.gr-pan{position:relative;overflow-x:auto;overflow-y:hidden;height:560px;cursor:grab;scrollbar-color:#e0b36a #0a1230;touch-action:pan-x pan-y}
+.gr-pan.drag{cursor:grabbing}
+.gr-in{position:relative;height:100%}
+.gr-bg{position:absolute;inset:0;pointer-events:none;background:
+ radial-gradient(1.2px 1.2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 140px,#cfe,transparent),radial-gradient(1.4px 1.4px at 160px 60px,#fff8d6,transparent),radial-gradient(1px 1px at 230px 210px,#fff,transparent),radial-gradient(1.2px 1.2px at 310px 120px,#dfe9ff,transparent);background-size:340px 260px}
+.gr-band{position:absolute;left:0;right:0;top:20%;height:46%;pointer-events:none;background:linear-gradient(100deg,transparent 0%,rgba(150,170,230,.10) 25%,rgba(220,200,255,.22) 50%,rgba(150,170,230,.10) 75%,transparent 100%);filter:blur(24px);transform:skewY(-6deg)}
+.gr-eq{position:absolute;left:0;right:0;height:0;border-top:1px dashed rgba(224,179,106,.35);pointer-events:none}
+.gr-eq b{position:sticky;left:10px;display:inline-block;font:600 .66rem ui-monospace,monospace;color:#e0b36a;opacity:.8;transform:translateY(-100%)}
+.gr-c{position:absolute;display:grid;justify-items:center;gap:0;width:92px;margin:0;padding:2px;border:1px solid transparent;border-radius:10px;background:transparent;color:#fff;cursor:pointer;font:inherit;transform:translate(-50%,-50%)}
+.gr-c svg{display:block;width:60px;height:60px;filter:drop-shadow(0 0 6px rgba(255,246,208,.45))}
+.gr-c span{font:700 .72rem/1.15 system-ui;color:#fff6e0;text-shadow:0 1px 3px #000,0 0 6px #000;text-align:center}
+.gr-c:hover,.gr-c:focus-visible{border-color:#e0b36a;background:rgba(224,179,106,.16);outline:none;z-index:3}
+.gr-c[hidden]{display:none}
+.gr-note{max-width:1100px;margin:14px auto 0;padding:0 clamp(14px,4vw,30px);color:#c9d6e6;font-size:.88rem;text-align:center}
+.gr-foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.gr-foot a,.gr-foot button{padding:8px 14px;border-radius:10px;border:1px solid #c9a15a;background:#14203f;color:#fff;text-decoration:none;font:600 .85rem system-ui;cursor:pointer}
+@media(max-width:640px){.gr-pan{height:520px}.gr-arch{border-radius:40% 40% 0 0 / 90px 90px 0 0;padding:9px}.gr-win{border-radius:40% 40% 0 0 / 82px 82px 0 0}.gr-tools{padding-top:36px}.gr-c svg{width:52px;height:52px}.gr-c{width:80px}}
+
+/* T8dg: overhead planetarium dome (replaces the old side-scrolling panorama) */
+.gr-domewrap{position:relative;padding:54px 14px 18px}
+.pd-tools{position:relative;z-index:6;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-bottom:12px}
+.pd-tools input{flex:1 1 200px;max-width:300px;background:#0e1730;border:1px solid #c9a15a;border-radius:10px;padding:9px 12px;color:#fff;font:inherit}
+.pd-seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:3px;border:1px solid #c9a15a55;border-radius:999px;background:#0b1430}
+.pd-tools button,.pd-ctl button,.pd-chip button,.pd-dh button{padding:7px 12px;border-radius:999px;border:1px solid #c9a15a;background:#14203f;color:#fff;font:600 .8rem system-ui;cursor:pointer}
+.pd-tools button[aria-pressed=true],.pd-ctl button[aria-pressed=true]{background:#e0b36a;color:#1a1005}
+.pd-stage{position:relative;max-width:min(100%,78vh,820px);margin:0 auto}
+#pd-cv{display:block;width:100%;aspect-ratio:1;border-radius:50%;background:#040816;cursor:grab;touch-action:none;box-shadow:0 0 0 6px #6b4220,0 0 0 8px #e0b36a,0 18px 50px rgba(0,0,0,.6),inset 0 0 60px rgba(0,0,0,.5);outline-offset:10px}
+#pd-cv:active{cursor:grabbing}
+.pd-ctl{position:absolute;right:0;bottom:0;display:flex;flex-direction:column;gap:6px;align-items:flex-end;z-index:4}
+.pd-ctl button{min-width:38px;min-height:38px;padding:6px 10px;background:#0e1730ee}
+.pd-chip{position:absolute;right:0;top:0;z-index:8;max-width:min(300px,58%);display:grid;gap:5px;padding:12px 14px;border:1px solid #e0b36a;border-radius:14px;background:#0a1230f2;color:#fff6e0;font:.84rem/1.35 system-ui;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.pd-chip strong{font:700 1.05rem Georgia,serif;color:#ffe9b0}.pd-chip small{color:#c9d6e6}.pd-chip span{color:#d8e4f2}
+.pd-chip .pd-cx{position:absolute;top:6px;right:6px;padding:2px 8px;min-width:0}
+.pd-row{display:flex;flex-wrap:wrap;gap:6px}
+.pd-chip[hidden],.pd-drawer[hidden]{display:none!important}
+.pd-drawer{position:absolute;top:0;left:0;bottom:0;z-index:7;width:min(280px,88%);display:flex;flex-direction:column;border:1px solid #e0b36a;border-radius:14px;background:#08102aF5;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.pd-dh{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid #e0b36a55}
+.pd-dl{overflow-y:auto;overflow-x:hidden;padding:6px 8px 10px;flex:1}
+.pd-dl h4{margin:10px 4px 4px;color:#e0b36a;font:700 .85rem Georgia,serif;border-bottom:1px solid #e0b36a33}
+.pd-dl button{display:flex;justify-content:space-between;align-items:center;width:100%;margin:1px 0;padding:6px 8px;border:0;border-radius:8px;background:transparent;color:#fff;font:600 .85rem system-ui;text-align:left;cursor:pointer}
+.pd-dl button small{color:#c9a15a;font-weight:700}.pd-dl button:hover,.pd-dl button:focus-visible,.pd-dl button[aria-current]{background:#e0b36a2e;outline:none}
+.pd-none{color:#c9d6e6;padding:8px}
+.pd-read{max-width:900px;margin:12px auto 0;padding:0 14px;text-align:center;color:#c9d6e6;font-size:.84rem}
+@media(max-width:700px){.gr-domewrap{padding:34px 10px 14px}.pd-drawer{width:100%}.pd-chip{position:static;max-width:none;margin-top:10px;font-size:.8rem}.pd-ctl{position:static;flex-direction:row;flex-wrap:wrap;justify-content:center;margin-top:10px}}

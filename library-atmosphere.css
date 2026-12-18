@@ -1,0 +1,16 @@
+/* Reading-room atmosphere for the Great Library: warm lamplight, dust in the air, wood panelling, a lamp that follows you. */
+.reading-room-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 auto 16px;max-width:1100px;padding:0 4px}
+.reading-room-bar button{font:700 .85rem system-ui,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid #c9a15b;background:#2a1a0f;color:#f5deb3;cursor:pointer}
+.reading-room-bar button[aria-pressed="true"]{background:#e8c27a;color:#2a1a0f}
+.reading-room-bar button:focus-visible{outline:3px solid #fff3c4;outline-offset:3px}
+.reading-room-bar small{color:#cdb48a}
+.library-hall{position:relative}
+.reading-room-on .library-hall{background:
+ repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 2px,transparent 2px 46px),
+ linear-gradient(180deg,#2b1a0e,#3a2412 45%,#24150b);border-radius:14px;box-shadow:inset 0 0 120px #000c,0 20px 60px #0008;border:1px solid #7a5a2e}
+.reading-room-on .library-hall::before{content:"SILENCE, PLEASE";position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:2;font:700 .7rem Georgia,serif;letter-spacing:.3em;color:#e8c27a;background:#1a0f07;border:1px solid #b08a45;padding:4px 14px;border-radius:3px}
+.reading-room-on .library-hall::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:1;background:radial-gradient(circle 240px at var(--lx,50%) var(--ly,40%),rgba(255,214,130,.22),rgba(255,214,130,0) 70%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 100%)}
+.reading-room-on .library-hall>*:not(canvas){position:relative;z-index:0}
+.library-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;border-radius:inherit}
+.reading-room-on .library-hall a,.reading-room-on .library-hall button{position:relative}
+@media(prefers-reduced-motion:reduce){.library-dust{display:none}}

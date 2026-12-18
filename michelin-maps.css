@@ -1,0 +1,6 @@
+.mich-map-link{display:inline-block;margin-top:.5rem;padding:.35rem .75rem;border:1px solid #D4AF37;border-radius:999px;color:#D4AF37;background:transparent;font-size:.82rem;font-weight:600;text-decoration:none;line-height:1.2}
+.mich-map-link:hover,.mich-map-link:focus-visible{background:#D4AF37;color:#0B1021;outline:none}
+.mich-cell{display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.mich-cell>.mich-card{flex:1}
+.mich-cell>.mich-map-link{align-self:flex-start;margin-top:0}
+.mich-world-actions .mich-map-link{margin-top:0}

@@ -1,0 +1,75 @@
+.musicals-hero{max-width:860px;margin:1rem auto 1.2rem;padding:0 1.2rem}
+.musicals-hero h1{font:600 clamp(1.8rem,3.5vw,2.6rem)/1.15 "Playfair Display",Georgia,serif;color:#fff8ee}
+.musicals-nav a{color:#9fe4d8;margin-right:.4rem}
+.musicals-toolbar{max-width:860px;margin:0 auto 1rem;padding:0 1.2rem}
+.musicals-toolbar input{width:min(100%,360px);padding:.55rem .75rem;border-radius:10px;border:1px solid #5d8382;background:#14323c;color:#e8f2f0}
+.musicals-grid{max-width:1100px;margin:0 auto;padding:0 1.2rem 2rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.musical-card{text-align:left;padding:1.1rem;border-radius:14px;border:1px solid #5d8382;background:linear-gradient(150deg,#1b3e46,#14343c);color:#e8f2f0;cursor:pointer;display:flex;flex-direction:column;gap:.35rem;min-height:180px}
+.musical-card:hover{border-color:#e8c56a}
+.musical-card .year{font-size:.8rem;color:#e8c56a;font-weight:750}
+.musical-card .comp{font-size:.85rem;opacity:.85}
+.musical-card .snip{font-size:.88rem;color:#b9d0ca;margin-top:auto}
+.musical-detail{max-width:760px;margin:0 auto 2.5rem;padding:1.4rem 1.5rem;border-radius:14px;border:1px solid #e8c56a55;background:#122a34;color:#e8f2f0}
+.musical-detail h2{margin:.2rem 0 .6rem;font-family:"Playfair Display",Georgia,serif}
+.musical-detail h3{margin:1.1rem 0 .4rem;color:#e8c56a;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
+.musical-close{float:right;border:0;background:transparent;color:#e8c56a;font-size:1rem;cursor:pointer}
+
+/* poster grid + seat-back screen (20 Nov 2026) */
+.musicals-grid{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:1.1rem;max-width:1180px}
+.mu-count{font-size:.85rem;color:#b9d0ca;margin:.5rem 0 0}
+.mu-poster{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;border:1px solid #ffffff30;cursor:pointer;color:#fff;text-align:left;padding:.8rem;display:flex;flex-direction:column;justify-content:flex-end;gap:.15rem;background:linear-gradient(160deg,hsl(var(--h) 55% 30%),hsl(calc(var(--h) + 40) 60% 14%));box-shadow:0 6px 18px #0006;transition:transform .2s,box-shadow .2s}
+.mu-poster:hover,.mu-poster:focus-visible{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 28px #000a;outline:2px solid #e8c56a}
+.mu-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mu-poster::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#000c)}
+.mu-poster>span{position:relative;z-index:1}
+.mu-year{font-size:.75rem;font-weight:750;color:#e8c56a}
+.mu-title{font:600 1.05rem/1.2 "Playfair Display",Georgia,serif}
+.mu-comp{font-size:.75rem;opacity:.85}
+.mu-none{grid-column:1/-1}
+body.mu-open{overflow:hidden}
+.mu-screen-wrap{position:fixed;inset:0;z-index:9999;background:#000d;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;transition:opacity .3s}
+.mu-screen-wrap.on{opacity:1}
+.mu-seatback{width:min(1000px,100%);max-height:94vh;background:#1b1d22;border-radius:26px;padding:16px;box-shadow:0 20px 60px #000;transform:scale(.92) perspective(900px) rotateX(6deg);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.mu-screen-wrap.on .mu-seatback{transform:none}
+.mu-bezel{background:#000;border-radius:14px;padding:8px}
+.mu-screen{border-radius:10px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0,#173a52,#0a1620);color:#eaf4f8;display:flex;flex-direction:column;max-height:calc(94vh - 60px);box-shadow:inset 0 0 40px #0008}
+.mu-statusbar{display:flex;gap:1rem;align-items:center;padding:.5rem .9rem;font:700 .75rem/1 system-ui;letter-spacing:.14em;color:#7fd6ff;background:#00000055}
+.mu-statusbar .mu-x{margin-left:auto;background:#ffffff18;border:1px solid #ffffff44;color:#fff;border-radius:6px;padding:.35rem .7rem;cursor:pointer;letter-spacing:0}
+.mu-body{display:grid;grid-template-columns:240px 1fr;gap:1.2rem;padding:1rem 1.2rem;overflow:auto}
+.mu-right h2{margin:0;font:600 1.8rem/1.15 "Playfair Display",Georgia,serif}
+.mu-by{margin:.2rem 0;color:#e8c56a}
+.mu-src{font-size:.88rem;opacity:.85}
+.mu-right h3{margin:1rem 0 .3rem;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#7fd6ff}
+.mu-right p,.mu-right li{font-size:.95rem;line-height:1.55}
+.mu-cast,.mu-songs{margin:0;padding-left:1.1rem}
+.mu-cast li span{opacity:.8;font-size:.88rem}
+.mu-scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.mu-ph{position:relative;margin:0;border-radius:8px;overflow:hidden;background:linear-gradient(150deg,hsl(var(--h) 50% 32%),hsl(calc(var(--h) + 50) 50% 14%));border:1px dashed #ffffff55}
+.mu-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mu-ph figcaption{position:relative;display:flex;flex-direction:column;height:100%;justify-content:flex-end;padding:.5rem;font-size:.72rem;background:linear-gradient(transparent,#000a)}
+.mu-ph figcaption b{font-size:.8rem}
+.mu-poster-ph,.mu-ph.mu-poster{aspect-ratio:2/3}
+.mu-ph.mu-scene{aspect-ratio:16/10}
+.mu-controls{display:flex;justify-content:space-between;align-items:center;padding:.5rem .9rem;background:#00000066;font-size:.85rem}
+.mu-controls button{background:transparent;border:1px solid #7fd6ff88;color:#cfeeff;border-radius:6px;padding:.35rem .8rem;cursor:pointer}
+@media(max-width:700px){.mu-body{grid-template-columns:1fr}.mu-left{max-width:180px}}
+@media(prefers-reduced-motion:reduce){.mu-seatback,.mu-screen-wrap,.mu-poster{transition:none}}
+.musicals-grid{margin:1.2rem auto 3rem;padding:0 1.2rem}
+.mu-count,.musicals-search,#musical-search{max-width:1180px}
+.mu-count{margin:.6rem auto 0;padding:0 1.2rem}
+.mu-pb{position:fixed;inset:0;z-index:10000;background:#000d;display:flex;align-items:center;justify-content:center;padding:1rem}
+.mu-pb-box{width:min(1040px,100%);max-height:96vh;overflow:auto;background:#141A2E;border:1px solid #D4AF37;border-radius:14px;padding:.8rem;color:#eaf4f8}
+.mu-pb-head{display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:.5rem;color:#D4AF37}
+.mu-pb-x{background:#0B1021;color:#D4AF37;border:1px solid #D4AF37;border-radius:8px;padding:.3rem .7rem;cursor:pointer}
+.mu-pb .lllx-stage{position:relative;aspect-ratio:1000/560;width:100%;background:#0B1021;border-radius:8px;overflow:hidden}
+.mu-pb canvas{width:100%;height:100%;display:block}
+.mu-pb-help{font-size:.85rem;color:#b9d0ca;margin:.5rem 0 0}
+.mu-pb-out{min-height:2.5rem;margin-top:.5rem;line-height:1.5}
+.mu-pb-out a{color:#D4AF37}
+.mu-team{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .8rem;margin:.3rem 0 .8rem}
+.mu-team dt{color:#D4AF37;font-weight:600}.mu-team dd{margin:0}
+.mu-awards{margin:.3rem 0 .4rem;padding-left:1.1rem}.mu-note{font-size:.8rem;opacity:.8}
+.mu-playbill{background:#D4AF37;color:#0B1021;border:0;border-radius:8px;padding:.55rem .9rem;font-weight:700;cursor:pointer}
+
+.mu-scene{display:flex;flex-direction:column;gap:.4rem}.mu-scene-ctx{margin:0;font-size:.78rem;line-height:1.45;opacity:.92}.mu-ph figcaption{font-size:.72rem}
+@media(max-width:700px){.mu-scenes{grid-template-columns:1fr}}

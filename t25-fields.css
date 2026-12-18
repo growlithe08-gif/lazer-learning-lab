@@ -1,0 +1,4 @@
+/* T25: form fields on dark museum panels — bold, high-contrast text (was dark ink on dark field) */
+main input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),main select,main textarea{color:#f6ecd6!important;font-weight:700!important;caret-color:#d8b46a;-webkit-text-fill-color:#f6ecd6}
+main input::placeholder,main textarea::placeholder{color:#b9ae99!important;-webkit-text-fill-color:#b9ae99;font-weight:500;opacity:1}
+main select option{background:#10243a;color:#f6ecd6}

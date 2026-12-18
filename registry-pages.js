@@ -1,0 +1,60 @@
+/* Hangar Registry page logic (T8dl): every tank, fighter, battleship, jet airliner and early airline on the lists the brief named.
+   Data: registry-data.js (window.LLL_REG, transcribed from Wikipedia lists), plus the airlines already in the Lab's directory.
+   Only the fields those lists state are shown; every other field says "Not yet sourced". Entries that also have a deep Hangar entry link to it. */
+(function () {
+  'use strict';
+  var R = window.LLL_REG, root = document.getElementById('reg-root'); if (!R || !root) return;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ''); }
+  var NYS = '<span class="az-nys">Not yet sourced</span>';
+  var HG = (window.LLL_HANGAR || []).map(function (h) { return { id: h.id, n: norm(h.n), cls: h.cls }; });
+  function deep(name, clsRe) { var k = norm(name.replace(/\(.*?\)/g, '')); if (k.length < 5) return ''; for (var i = 0; i < HG.length; i++) { var h = HG[i]; if (!clsRe.test(h.cls)) continue; if (h.n.indexOf(k) >= 0 || (h.n.length >= 5 && k.indexOf(h.n) >= 0)) return h.id; } return ''; }
+  /* airlines: this registry's early airlines plus the Lab directory */
+  var AV = window.LLL_AVIATION || { airlines: [] }, AX = window.LLL_AIR_X || { fresh: [] }, have = {}, airl = [];
+  R.airlines.forEach(function (a) { have[norm(a[1])] = 1; airl.push({ id: a[0], n: a[1], c: a[2], y: a[3], s: a[4], src: 'Wikipedia: List of airlines by foundation date' }); });
+  AV.airlines.concat(AX.fresh).forEach(function (a) { var k = norm(a.name); if (have[k]) return; have[k] = 1; airl.push({ id: 'dir-' + a.id, n: a.name, c: a.country || '', y: a.founded || '', s: 'active', iata: a.iata, icao: a.icao, fleet: a.fleet, src: 'Lab airline directory', dir: 1 }); });
+  airl.sort(function (a, b) { return (a.n < b.n) ? -1 : 1; });
+  var Y = function (v) { return v === '' || v == null ? NYS : esc(v); };
+  var TABS = {
+    tanks: { label: 'Main battle tanks', src: 'Wikipedia: List of main battle tanks by generation', rows: R.tanks, filter: { label: 'Generation', f: function (r) { return r[4]; } }, cols: ['Tank', 'Country', 'Introduced', 'Generation', 'Mass', 'Main gun', 'Crew'], cell: function (r) { return [esc(r[1]) + (r[11] ? ' <small class="reg-src" title="Figures transcribed from the specifications section of the Wikipedia article ' + esc(r[11]) + ', read 14 December 2026">Wikipedia: ' + esc(r[11]) + '</small>' : ''), esc(r[2]), Y(r[3]), esc(r[4]), Y(r[6]), Y(r[7]), Y(r[8])]; }, name: function (r) { return r[1]; }, hay: function (r) { return r[1] + ' ' + r[2]; }, cls: /^Tank$/ },
+    fighters: { label: 'Fighter aircraft', src: 'Wikipedia: List of fighter aircraft', rows: R.fighters, filter: { label: 'Era', f: function (r) { return r[5]; } }, cols: ['Aircraft', 'Country', 'Date', 'Role or note', 'Era', 'Powerplant', 'Top speed', 'Range', 'Service ceiling', 'Primary armament'], cell: function (r) { return [esc(r[1]), esc(r[2]), Y(r[3]), r[4] ? esc(r[4]) : '—', esc(r[5]), Y(r[6]), Y(r[7]), Y(r[8]), Y(r[9]), Y(r[10])]; }, name: function (r) { return r[1]; }, hay: function (r) { return r[1] + ' ' + r[2] + ' ' + r[4]; }, cls: /Fighter|Bomber|Retired|Transport/ },
+    ships: { label: 'Battleships', src: 'Wikipedia: List of battleships', rows: R.ships, filter: { label: 'Type', f: function (r) { return r[5]; } }, cols: ['Ship', 'Class', 'Navy', 'Launched', 'Type', 'Fate', 'Class displacement', 'Main battery'], cell: function (r) { return [esc(r[1]), r[2] ? esc(r[2]) : '—', esc(r[3]), Y(r[4]), esc(r[5]), r[6] ? esc(r[6]) : '—', r[2] ? Y(r[7]) : '—', r[2] ? Y(r[8]) : '—']; }, name: function (r) { return r[1]; }, hay: function (r) { return r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + r[6]; }, cls: /Naval/ },
+    jets: { label: 'Jet airliners', src: 'Wikipedia: List of jet airliners (the Fandom “List of Airliners” page could not be fetched)', rows: R.jets, filter: { label: 'Status', f: function (r) { return /^retired|^cancel/.test(r[5]) ? (r[5].indexOf('cancel') === 0 ? 'Cancelled' : 'Retired') : /out of production/.test(r[5]) ? 'Out of production' : /in production/.test(r[5]) ? 'In production' : 'Planned'; } }, cols: ['Type', 'Country', 'Engines', 'First flight', 'Status', 'Typical seats'], cell: function (r) { return [esc(r[1]), esc(r[2]), esc(r[3]), esc(r[4]), esc(r[5]), Y(r[6])]; }, name: function (r) { return r[1]; }, hay: function (r) { return r[1] + ' ' + r[2]; }, cls: /Airliner|Retired icon/ },
+    carriers: { label: 'Aircraft carriers', src: 'Wikidata (CC0), every ship recorded as an aircraft carrier, escort, light, helicopter or seaplane carrier, read 10 December 2026', rows: (window.LLL_REG_WD || {}).carriers || [], filter: { label: 'Type', f: function (r) { return r[2] ? r[2].charAt(0).toUpperCase() + r[2].slice(1) : 'Not yet sourced'; } }, cols: ['Ship', 'Type', 'Operator', 'Country', 'Class', 'Built', 'Commissioned', 'Decommissioned', 'Length (m)', 'Record'], cell: function (r) { return [esc(r[1]), Y(r[2]), Y(r[3]), Y(r[4]), Y(r[5]), Y(r[6]), Y(r[7]), r[8] ? esc(r[8]) : (r[7] ? 'In service or not recorded' : NYS), Y(r[9]), '<a href="https://www.wikidata.org/wiki/' + esc(r[0]) + '" target="_blank" rel="noopener noreferrer">' + esc(r[0]) + ' ↗</a>']; }, name: function (r) { return r[1]; }, hay: function (r) { return r.slice(1, 6).join(' '); }, cls: /Naval/ },
+    airliners: { label: 'Airliner models and variants', src: 'Wikidata (CC0), every aircraft model recorded as an airliner (jet, turboprop and piston), read 10 December 2026', rows: (window.LLL_REG_WD || {}).airliners || [], filter: { label: 'Status', f: function (r) { return r[6] ? 'Retired' : r[5] || r[4] ? 'Flown, no retirement recorded' : 'Dates not yet sourced'; } }, cols: ['Type', 'Manufacturer', 'Country', 'First flight', 'Entered service', 'Retired', 'Number built', 'Seats', 'Length (m)', 'Wingspan (m)', 'Engine', 'Record'], cell: function (r) { return [esc(r[1]), Y(r[2]), Y(r[3]), Y(r[4]), Y(r[5]), Y(r[6]), Y(r[7]), Y(r[8]), Y(r[9]), Y(r[10]), Y(r[11]), '<a href="https://www.wikidata.org/wiki/' + esc(r[0]) + '" target="_blank" rel="noopener noreferrer">' + esc(r[0]) + ' ↗</a>']; }, name: function (r) { return r[1]; }, hay: function (r) { return r.slice(1, 4).join(' ') + ' ' + r[11]; }, cls: /Airliner|Retire/ },
+    airlines: { label: 'Airlines', src: 'Wikipedia: List of airlines by foundation date (1909–1930), plus the Lab airline directory', rows: airl, filter: { label: 'Status', f: function (r) { return r.s === 'active' ? 'Active' : r.s === 'merged' ? 'Merged' : 'Defunct'; } }, cols: ['Airline', 'Country', 'Founded', 'Status', 'Source'], cell: function (r) { return [esc(r.n) + (r.iata ? ' <small>(' + esc(r.iata) + (r.icao ? ' / ' + esc(r.icao) : '') + ')</small>' : ''), esc(r.c), Y(r.y), esc(r.s.charAt(0).toUpperCase() + r.s.slice(1)), esc(r.src)]; }, name: function (r) { return r.n; }, hay: function (r) { return r.n + ' ' + r.c; }, cls: null }
+  };
+  var KEYS = Object.keys(TABS), st = { k: (location.hash || '').replace('#', ''), q: '', f: '', shown: 80 };
+  if (!TABS[st.k]) st.k = 'tanks';
+  var total = KEYS.reduce(function (n, k) { return n + TABS[k].rows.length; }, 0);
+  root.innerHTML = '<div class="az-tabs" role="group" aria-label="Choose a list">' + KEYS.map(function (k) { return '<button type="button" class="az-tab" data-k="' + k + '">' + esc(TABS[k].label) + '<small>' + TABS[k].rows.length + '</small></button>'; }).join('') + '</div>' +
+    '<div class="az-bar"><label>Search<input id="rg-q" type="search" placeholder="Search this list…" autocomplete="off"></label><label><span id="rg-fl">Filter</span><select id="rg-f"></select></label></div>' +
+    '<h2 id="rg-title" tabindex="-1"></h2><p id="rg-count" class="az-muted" aria-live="polite"></p><p id="rg-src" class="az-muted"></p><div class="rg-scroll"><table class="rg-table"><caption class="st-sr" id="rg-cap"></caption><thead></thead><tbody></tbody></table></div><p><button type="button" id="rg-more" class="btn">Show more</button></p>' +
+    '<p class="az-muted">Each list gives only what its source page states: name, country, date, role and fate. Where a table has a Mass, Gun, Seats, Displacement, Battery, Powerplant, Speed, Range, Ceiling or Armament column, those figures are Lab-curated from general reference knowledge and are not individually cited; battleship figures are for the whole class, not each ship, and 25 ships that the source list gives no class for are shown as single-ship classes. Fighter figures marked &ldquo;about&rdquo; are Lab-curated for the well-documented types. Fighters marked <b>Wikipedia</b> carry the figures stated in the specifications section of that aircraft&rsquo;s own Wikipedia article (named beside it, read 14 December 2026), converted to metric only from the article&rsquo;s own numbers; where the article covers a family of types, the figures are for the type it describes. Anything else is <span class="az-nys">Not yet sourced</span>. Entries marked <b>Deep entry</b> also have a full specification page in the Hangar.</p>';
+  var $ = function (id) { return document.getElementById(id); };
+  function match(t, r) { var q = st.q.trim().toLowerCase(); return (!st.f || t.filter.f(r) === st.f) && (!q || t.hay(r).toLowerCase().indexOf(q) >= 0); }
+  function draw() {
+    var t = TABS[st.k], all = t.rows, l = all.filter(function (r) { return match(t, r); }), n = l.length;
+    document.querySelectorAll('.az-tab').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k === st.k ? 'true' : 'false'); });
+    $('rg-title').textContent = t.label; $('rg-cap').textContent = t.label + ' table';
+    $('rg-count').textContent = n === all.length ? all.length + ' entries' : n + ' of ' + all.length + ' entries match';
+    $('rg-src').innerHTML = 'Source: ' + esc(t.src) + '.';
+    $('rg-fl').textContent = t.filter.label;
+    $('rg-q').setAttribute('aria-label', 'Search ' + t.label.toLowerCase());
+    $('rg-f').setAttribute('aria-label', 'Filter ' + t.label.toLowerCase() + ' by ' + t.filter.label.toLowerCase());
+    var th = '<tr>' + t.cols.map(function (c) { return '<th scope="col">' + esc(c) + '</th>'; }).join('') + '<th scope="col">Full specification page</th></tr>';
+    root.querySelector('thead').innerHTML = th;
+    root.querySelector('tbody').innerHTML = l.slice(0, st.shown).map(function (r) {
+      var cells = t.cell(r), id = t.cls ? deep(t.name(r), t.cls) : (r.dir ? 'dir' : '');
+      var link = r.dir ? '<a href="aircraft-airlines.html">Airline directory</a>' : id ? '<a href="hangar.html#' + esc(id) + '"><b>Deep entry</b> in the Hangar</a>' : NYS;
+      return '<tr>' + cells.map(function (c, i) { return i === 0 ? '<th scope="row">' + c + '</th>' : '<td>' + c + '</td>'; }).join('') + '<td>' + link + '</td></tr>';
+    }).join('') || '<tr><td colspan="' + (t.cols.length + 1) + '">Nothing matches that search.</td></tr>';
+    $('rg-more').hidden = n <= st.shown;
+  }
+  function setTab(k) { st.k = k; st.q = ''; st.f = ''; st.shown = 80; $('rg-q').value = ''; var t = TABS[k], seen = {}, opts = ['<option value="">All</option>']; t.rows.forEach(function (r) { var v = t.filter.f(r); if (v && !seen[v]) { seen[v] = 1; opts.push('<option>' + esc(v) + '</option>'); } }); $('rg-f').innerHTML = opts.join(''); draw(); }
+  root.addEventListener('click', function (e) { var b = e.target.closest('.az-tab'); if (b) { setTab(b.dataset.k); try { history.replaceState(null, '', '#' + b.dataset.k); } catch (x) { } } if (e.target.id === 'rg-more') { st.shown += 120; draw(); } });
+  $('rg-q').addEventListener('input', function () { st.q = this.value; st.shown = 80; draw(); });
+  $('rg-f').addEventListener('change', function () { st.f = this.value; st.shown = 80; draw(); });
+  setTab(st.k);
+  window.LLL_REG_UI = { counts: KEYS.reduce(function (o, k) { o[k] = TABS[k].rows.length; return o; }, {}), total: total, setTab: setTab };
+})();

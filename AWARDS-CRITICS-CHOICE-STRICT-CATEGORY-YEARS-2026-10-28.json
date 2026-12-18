@@ -1,0 +1,2470 @@
+{
+  "asOf": "2026-10-28",
+  "scope": "31 republished original organiser archive pages, plus individually cited historical recipient witnesses. A witnessed row is not proof of complete annual category inventory. This is not a full award certification.",
+  "sourceMarkedWinnerLines": 942,
+  "quarantinedLines": 18,
+  "mappedOfficialLines": 924,
+  "unmappedOfficialLines": 0,
+  "strictCategoryYearTextMatches": 924,
+  "strictCategoryYearTextMismatches": 0,
+  "unmappedHeadings": [],
+  "unmappedSourceEvents": [],
+  "missing": [],
+  "siteWinnerRows": 1063,
+  "siteRowsWithNoMatchingSourceCategoryYear": 145,
+  "unrepresentedLocalRows": [
+    {
+      "category": "screenplay",
+      "year": 2015,
+      "note": "Adapted",
+      "name": "Gillian Flynn",
+      "detail": "Gone Girl"
+    },
+    {
+      "category": "screenplay",
+      "year": 2015,
+      "note": "Original",
+      "name": "Alejandro G. Iñárritu, Nicolás Giacobone, Alexander Dinelaris Jr. and Armando Bó",
+      "detail": "Birdman"
+    },
+    {
+      "category": "supporting-actor",
+      "year": 2009,
+      "note": "Posthumous",
+      "name": "Heath Ledger",
+      "detail": "The Dark Knight"
+    },
+    {
+      "category": "animated",
+      "year": 2002,
+      "note": "",
+      "name": "Shrek",
+      "detail": "Andrew Adamson and Vicky Jenson"
+    },
+    {
+      "category": "animated",
+      "year": 2003,
+      "note": "",
+      "name": "Spirited Away",
+      "detail": "Hayao Miyazaki"
+    },
+    {
+      "category": "animated",
+      "year": 2004,
+      "note": "",
+      "name": "Finding Nemo",
+      "detail": "Andrew Stanton and Lee Unkrich"
+    },
+    {
+      "category": "animated",
+      "year": 2005,
+      "note": "",
+      "name": "The Incredibles",
+      "detail": "Brad Bird"
+    },
+    {
+      "category": "animated",
+      "year": 2006,
+      "note": "",
+      "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "detail": "Nick Park and Steve Box"
+    },
+    {
+      "category": "animated",
+      "year": 2007,
+      "note": "",
+      "name": "Cars",
+      "detail": "John Lasseter and Joe Ranft"
+    },
+    {
+      "category": "animated",
+      "year": 2008,
+      "note": "",
+      "name": "Ratatouille",
+      "detail": "Brad Bird and Jan Pinkava"
+    },
+    {
+      "category": "animated",
+      "year": 2009,
+      "note": "",
+      "name": "WALL-E",
+      "detail": "Andrew Stanton"
+    },
+    {
+      "category": "animated",
+      "year": 2010,
+      "note": "",
+      "name": "Up",
+      "detail": "Pete Docter and Bob Peterson"
+    },
+    {
+      "category": "animated",
+      "year": 2014,
+      "note": "",
+      "name": "Frozen",
+      "detail": "Chris Buck and Jennifer Lee"
+    },
+    {
+      "category": "foreign",
+      "year": 2002,
+      "note": "",
+      "name": "Amélie",
+      "detail": "Jean-Pierre Jeunet (France)"
+    },
+    {
+      "category": "foreign",
+      "year": 2003,
+      "note": "",
+      "name": "Y Tu Mamá También",
+      "detail": "Alfonso Cuarón (Mexico)"
+    },
+    {
+      "category": "foreign",
+      "year": 2004,
+      "note": "",
+      "name": "The Barbarian Invasions",
+      "detail": "Denys Arcand (Canada)"
+    },
+    {
+      "category": "foreign",
+      "year": 2005,
+      "note": "",
+      "name": "The Sea Inside",
+      "detail": "Alejandro Amenábar (Spain)"
+    },
+    {
+      "category": "foreign",
+      "year": 2006,
+      "note": "",
+      "name": "Kung Fu Hustle",
+      "detail": "Stephen Chow (Hong Kong)"
+    },
+    {
+      "category": "foreign",
+      "year": 2007,
+      "note": "",
+      "name": "Letters from Iwo Jima",
+      "detail": "Clint Eastwood (USA)"
+    },
+    {
+      "category": "foreign",
+      "year": 2008,
+      "note": "",
+      "name": "The Diving Bell and the Butterfly",
+      "detail": "Julian Schnabel (France)"
+    },
+    {
+      "category": "foreign",
+      "year": 2009,
+      "note": "",
+      "name": "Waltz with Bashir",
+      "detail": "Ari Folman (Israel)"
+    },
+    {
+      "category": "foreign",
+      "year": 2010,
+      "note": "",
+      "name": "Broken Embraces",
+      "detail": "Pedro Almodóvar (Spain)"
+    },
+    {
+      "category": "foreign",
+      "year": 2014,
+      "note": "",
+      "name": "Blue Is the Warmest Colour",
+      "detail": "Abdellatif Kechiche (France)"
+    },
+    {
+      "category": "documentary",
+      "year": 2003,
+      "note": "",
+      "name": "Bowling for Columbine",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2004,
+      "note": "",
+      "name": "Capturing the Friedmans",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2005,
+      "note": "",
+      "name": "Fahrenheit 9/11",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2006,
+      "note": "",
+      "name": "March of the Penguins",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2007,
+      "note": "",
+      "name": "An Inconvenient Truth",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2008,
+      "note": "",
+      "name": "Sicko",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2009,
+      "note": "Tie",
+      "name": "Man on Wire",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2009,
+      "note": "Tie",
+      "name": "Stealing America: Vote by Vote",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2010,
+      "note": "",
+      "name": "The Cove",
+      "detail": ""
+    },
+    {
+      "category": "documentary",
+      "year": 2014,
+      "note": "",
+      "name": "20 Feet from Stardom",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2006,
+      "note": "",
+      "name": "The 40-Year-Old Virgin",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2007,
+      "note": "",
+      "name": "Borat",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2008,
+      "note": "",
+      "name": "Juno",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2009,
+      "note": "",
+      "name": "Tropic Thunder",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2010,
+      "note": "",
+      "name": "The Hangover",
+      "detail": ""
+    },
+    {
+      "category": "comedy",
+      "year": 2014,
+      "note": "",
+      "name": "American Hustle",
+      "detail": ""
+    },
+    {
+      "category": "action",
+      "year": 2009,
+      "note": "",
+      "name": "The Dark Knight",
+      "detail": ""
+    },
+    {
+      "category": "action",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": ""
+    },
+    {
+      "category": "action",
+      "year": 2014,
+      "note": "",
+      "name": "Lone Survivor",
+      "detail": ""
+    },
+    {
+      "category": "sci-fi-horror",
+      "year": 2014,
+      "note": "",
+      "name": "Gravity",
+      "detail": ""
+    },
+    {
+      "category": "cinematography",
+      "year": 2010,
+      "note": "",
+      "name": "Mauro Fiore",
+      "detail": "Avatar"
+    },
+    {
+      "category": "cinematography",
+      "year": 2013,
+      "note": "",
+      "name": "Claudio Miranda",
+      "detail": "Life of Pi"
+    },
+    {
+      "category": "cinematography",
+      "year": 2014,
+      "note": "",
+      "name": "Emmanuel Lubezki",
+      "detail": "Gravity"
+    },
+    {
+      "category": "editing",
+      "year": 2010,
+      "note": "",
+      "name": "James Cameron, John Refoua, and Stephen E. Rivkin",
+      "detail": "Avatar"
+    },
+    {
+      "category": "editing",
+      "year": 2014,
+      "note": "",
+      "name": "Alfonso Cuarón and Mark Sanger",
+      "detail": "Gravity"
+    },
+    {
+      "category": "editing",
+      "year": 2015,
+      "note": "",
+      "name": "Douglas Crise and Stephen Mirrione",
+      "detail": "Birdman"
+    },
+    {
+      "category": "production-design",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": ""
+    },
+    {
+      "category": "production-design",
+      "year": 2013,
+      "note": "",
+      "name": "Anna Karenina",
+      "detail": ""
+    },
+    {
+      "category": "production-design",
+      "year": 2014,
+      "note": "",
+      "name": "The Great Gatsby",
+      "detail": ""
+    },
+    {
+      "category": "production-design",
+      "year": 2024,
+      "note": "",
+      "name": "Barbie",
+      "detail": ""
+    },
+    {
+      "category": "costume",
+      "year": 2010,
+      "note": "",
+      "name": "The Young Victoria",
+      "detail": ""
+    },
+    {
+      "category": "costume",
+      "year": 2014,
+      "note": "",
+      "name": "The Great Gatsby",
+      "detail": ""
+    },
+    {
+      "category": "costume",
+      "year": 2024,
+      "note": "",
+      "name": "Barbie",
+      "detail": ""
+    },
+    {
+      "category": "makeup",
+      "year": 2010,
+      "note": "",
+      "name": "District 9",
+      "detail": ""
+    },
+    {
+      "category": "makeup",
+      "year": 2014,
+      "note": "",
+      "name": "American Hustle",
+      "detail": ""
+    },
+    {
+      "category": "vfx",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": ""
+    },
+    {
+      "category": "vfx",
+      "year": 2014,
+      "note": "",
+      "name": "Gravity",
+      "detail": ""
+    },
+    {
+      "category": "score",
+      "year": 2002,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Lord of the Rings: The Fellowship of the Ring"
+    },
+    {
+      "category": "score",
+      "year": 2003,
+      "note": "",
+      "name": "John Williams",
+      "detail": "Catch Me If You Can / Harry Potter and the Chamber of Secrets / Minority Report"
+    },
+    {
+      "category": "score",
+      "year": 2004,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Lord of the Rings: The Return of the King"
+    },
+    {
+      "category": "score",
+      "year": 2005,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Aviator"
+    },
+    {
+      "category": "score",
+      "year": 2006,
+      "note": "",
+      "name": "John Williams",
+      "detail": "Memoirs of a Geisha"
+    },
+    {
+      "category": "score",
+      "year": 2007,
+      "note": "",
+      "name": "Philip Glass",
+      "detail": "The Illusionist"
+    },
+    {
+      "category": "score",
+      "year": 2008,
+      "note": "",
+      "name": "Jonny Greenwood",
+      "detail": "There Will Be Blood"
+    },
+    {
+      "category": "score",
+      "year": 2009,
+      "note": "",
+      "name": "A. R. Rahman",
+      "detail": "Slumdog Millionaire"
+    },
+    {
+      "category": "score",
+      "year": 2010,
+      "note": "",
+      "name": "Michael Giacchino",
+      "detail": "Up"
+    },
+    {
+      "category": "score",
+      "year": 2014,
+      "note": "",
+      "name": "Steven Price",
+      "detail": "Gravity"
+    },
+    {
+      "category": "song",
+      "year": 2000,
+      "note": "",
+      "name": "Music of My Heart",
+      "detail": "Diane Warren"
+    },
+    {
+      "category": "song",
+      "year": 2002,
+      "note": "Tie",
+      "name": "May It Be",
+      "detail": "Enya, Nicky & Roma Ryan"
+    },
+    {
+      "category": "song",
+      "year": 2002,
+      "note": "Tie",
+      "name": "Vanilla Sky",
+      "detail": "Paul McCartney"
+    },
+    {
+      "category": "song",
+      "year": 2003,
+      "note": "",
+      "name": "Lose Yourself",
+      "detail": "Jeff Bass, Eminem & Luis Resto"
+    },
+    {
+      "category": "song",
+      "year": 2004,
+      "note": "",
+      "name": "A Mighty Wind",
+      "detail": "Christopher Guest, Eugene Levy & Michael McKean"
+    },
+    {
+      "category": "song",
+      "year": 2005,
+      "note": "",
+      "name": "Old Habits Die Hard",
+      "detail": "Mick Jagger & Dave Stewart"
+    },
+    {
+      "category": "song",
+      "year": 2006,
+      "note": "",
+      "name": "Hustle & Flow",
+      "detail": "Terrence Howard"
+    },
+    {
+      "category": "song",
+      "year": 2007,
+      "note": "",
+      "name": "Listen",
+      "detail": "Scott Cutler, Henry Krieger & Anne Preven"
+    },
+    {
+      "category": "song",
+      "year": 2008,
+      "note": "",
+      "name": "Falling Slowly",
+      "detail": "Glen Hansard & Markéta Irglová"
+    },
+    {
+      "category": "song",
+      "year": 2009,
+      "note": "",
+      "name": "The Wrestler",
+      "detail": "Bruce Springsteen"
+    },
+    {
+      "category": "song",
+      "year": 2010,
+      "note": "",
+      "name": "The Weary Kind",
+      "detail": "Ryan Bingham & T Bone Burnett"
+    },
+    {
+      "category": "song",
+      "year": 2014,
+      "note": "",
+      "name": "Let It Go",
+      "detail": "Kristen Anderson-Lopez & Robert Lopez"
+    },
+    {
+      "category": "tv-drama-series",
+      "year": 2024,
+      "note": "",
+      "name": "Succession",
+      "detail": "HBO / Max"
+    },
+    {
+      "category": "tv-comedy-series",
+      "year": 2024,
+      "note": "",
+      "name": "The Bear",
+      "detail": "FX"
+    },
+    {
+      "category": "tv-limited-series",
+      "year": 2024,
+      "note": "",
+      "name": "Beef",
+      "detail": "Netflix"
+    },
+    {
+      "category": "tv-tv-movie",
+      "year": 2024,
+      "note": "",
+      "name": "Quiz Lady",
+      "detail": "Hulu"
+    },
+    {
+      "category": "tv-talk-show",
+      "year": 2019,
+      "note": "",
+      "name": "The Late Late Show with James Corden",
+      "detail": "CBS"
+    },
+    {
+      "category": "tv-talk-show",
+      "year": 2024,
+      "note": "",
+      "name": "Last Week Tonight with John Oliver",
+      "detail": "HBO / Max"
+    },
+    {
+      "category": "tv-comedy-special",
+      "year": 2024,
+      "note": "",
+      "name": "John Mulaney: Baby J",
+      "detail": "Netflix"
+    },
+    {
+      "category": "tv-foreign-series",
+      "year": 2024,
+      "note": "",
+      "name": "Lupin",
+      "detail": "Netflix"
+    },
+    {
+      "category": "tv-animated-series",
+      "year": 2024,
+      "note": "",
+      "name": "Scott Pilgrim Takes Off",
+      "detail": "Netflix"
+    },
+    {
+      "category": "tv-drama-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Kieran Culkin",
+      "detail": "Succession"
+    },
+    {
+      "category": "tv-drama-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Sarah Snook",
+      "detail": "Succession"
+    },
+    {
+      "category": "tv-drama-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Billy Crudup",
+      "detail": "The Morning Show"
+    },
+    {
+      "category": "tv-drama-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Elizabeth Debicki",
+      "detail": "The Crown"
+    },
+    {
+      "category": "tv-comedy-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Jeremy Allen White",
+      "detail": "The Bear"
+    },
+    {
+      "category": "tv-comedy-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Ayo Edebiri",
+      "detail": "The Bear"
+    },
+    {
+      "category": "tv-comedy-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Ebon Moss-Bachrach",
+      "detail": "The Bear"
+    },
+    {
+      "category": "tv-comedy-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Meryl Streep",
+      "detail": "Only Murders in the Building"
+    },
+    {
+      "category": "tv-limited-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Steven Yeun",
+      "detail": "Beef"
+    },
+    {
+      "category": "tv-limited-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Ali Wong",
+      "detail": "Beef"
+    },
+    {
+      "category": "tv-limited-supp-actor",
+      "year": 2015,
+      "note": "",
+      "name": "Bill Murray",
+      "detail": "Olive Kitteridge"
+    },
+    {
+      "category": "tv-limited-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Jonathan Bailey",
+      "detail": "Fellow Travelers"
+    },
+    {
+      "category": "tv-limited-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Maria Bello",
+      "detail": "Beef"
+    },
+    {
+      "category": "sound",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": ""
+    },
+    {
+      "category": "sound",
+      "year": 2012,
+      "note": "",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2002,
+      "note": "",
+      "name": "Harry Potter and the Sorcerer’s Stone",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2003,
+      "note": "",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2004,
+      "note": "",
+      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2005,
+      "note": "",
+      "name": "Finding Neverland",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2006,
+      "note": "",
+      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2007,
+      "note": "",
+      "name": "Charlotte’s Web",
+      "detail": ""
+    },
+    {
+      "category": "family-film",
+      "year": 2008,
+      "note": "",
+      "name": "Enchanted",
+      "detail": ""
+    },
+    {
+      "category": "lifetime-achievement",
+      "year": 2015,
+      "note": "",
+      "name": "Kevin Costner",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2002,
+      "note": "",
+      "name": "Life with Judy Garland: Me and My Shadows",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2003,
+      "note": "",
+      "name": "Door to Door",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2004,
+      "note": "",
+      "name": "Angels in America",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2005,
+      "note": "",
+      "name": "The Life and Death of Peter Sellers",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2006,
+      "note": "",
+      "name": "Into the West",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2007,
+      "note": "",
+      "name": "Elizabeth I",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2008,
+      "note": "",
+      "name": "Bury My Heart at Wounded Knee",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2009,
+      "note": "",
+      "name": "John Adams",
+      "detail": ""
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2010,
+      "note": "",
+      "name": "Grey Gardens",
+      "detail": ""
+    },
+    {
+      "category": "critics-choice-mvp",
+      "year": 2015,
+      "note": "",
+      "name": "Jessica Chastain",
+      "detail": ""
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2013,
+      "note": "",
+      "name": "Judd Apatow",
+      "detail": ""
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2014,
+      "note": "Joint recipients",
+      "name": "Ethan Hawke, Julie Delpy, Richard Linklater",
+      "detail": "Before trilogy"
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2015,
+      "note": "",
+      "name": "Ron Howard",
+      "detail": ""
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2016,
+      "note": "January ceremony",
+      "name": "Industrial Light & Magic",
+      "detail": ""
+    },
+    {
+      "category": "tv-louis-xiii-genius",
+      "year": 2014,
+      "note": "",
+      "name": "Ryan Murphy",
+      "detail": ""
+    },
+    {
+      "category": "tv-louis-xiii-genius",
+      "year": 2015,
+      "note": "",
+      "name": "Seth MacFarlane",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2008,
+      "note": "",
+      "name": "Don Cheadle",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2009,
+      "note": "",
+      "name": "Richard Gere",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2010,
+      "note": "",
+      "name": "Kevin Bacon",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2011,
+      "note": "",
+      "name": "Matt Damon",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2012,
+      "note": "",
+      "name": "Sean Penn",
+      "detail": ""
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2014,
+      "note": "",
+      "name": "Forest Whitaker",
+      "detail": ""
+    },
+    {
+      "category": "music-film",
+      "year": 2011,
+      "note": "",
+      "name": "Quentin Tarantino",
+      "detail": ""
+    },
+    {
+      "category": "music-film",
+      "year": 2012,
+      "note": "",
+      "name": "Martin Scorsese",
+      "detail": ""
+    },
+    {
+      "category": "freedom-award",
+      "year": 2006,
+      "note": "",
+      "name": "George Clooney",
+      "detail": "Good Night, and Good Luck."
+    },
+    {
+      "category": "tv-icon-award",
+      "year": 2013,
+      "note": "",
+      "name": "Bob Newhart",
+      "detail": ""
+    },
+    {
+      "category": "tv-inspiration-award",
+      "year": 2013,
+      "note": "",
+      "name": "Bunheads",
+      "detail": ""
+    },
+    {
+      "category": "tv-real-late-night",
+      "year": 2019,
+      "note": "Tie",
+      "name": "Last Week Tonight with John Oliver",
+      "detail": "HBO"
+    },
+    {
+      "category": "tv-real-late-night",
+      "year": 2019,
+      "note": "Tie",
+      "name": "The Late Late Show with James Corden",
+      "detail": "CBS"
+    },
+    {
+      "category": "super-animated",
+      "year": 2021,
+      "note": "Inaugural Super Awards",
+      "name": "Soul",
+      "detail": ""
+    },
+    {
+      "category": "career-achievement",
+      "year": 2024,
+      "note": "",
+      "name": "Harrison Ford",
+      "detail": ""
+    }
+  ],
+  "supplementalHistoricalWitnessFile": "AWARDS-CRITICS-CHOICE-SUPPLEMENTAL-WITNESSES-2026-10-28.json",
+  "supplementalWitnesses": 147,
+  "badSupplementalWitnesses": [],
+  "witnessedSiteOnlyRows": [
+    {
+      "category": "cinematography",
+      "year": 2012,
+      "note": "Tie",
+      "name": "Janusz Kamiński",
+      "detail": "War Horse",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": false
+    },
+    {
+      "category": "tv-talk-show",
+      "year": 2016,
+      "note": "January ceremony",
+      "name": "Last Week Tonight with John Oliver",
+      "detail": "HBO",
+      "source": "https://members.criticschoice.com/movie-awards/21st-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": false
+    },
+    {
+      "category": "screenplay",
+      "year": 2015,
+      "note": "Adapted",
+      "name": "Gillian Flynn",
+      "detail": "Gone Girl",
+      "source": "https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "screenplay",
+      "year": 2015,
+      "note": "Original",
+      "name": "Alejandro G. Iñárritu, Nicolás Giacobone, Alexander Dinelaris Jr. and Armando Bó",
+      "detail": "Birdman",
+      "source": "https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "supporting-actor",
+      "year": 2009,
+      "note": "Posthumous",
+      "name": "Heath Ledger",
+      "detail": "The Dark Knight",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2002,
+      "note": "",
+      "name": "Shrek",
+      "detail": "Andrew Adamson and Vicky Jenson",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2003,
+      "note": "",
+      "name": "Spirited Away",
+      "detail": "Hayao Miyazaki",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2004,
+      "note": "",
+      "name": "Finding Nemo",
+      "detail": "Andrew Stanton and Lee Unkrich",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2004/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2005,
+      "note": "",
+      "name": "The Incredibles",
+      "detail": "Brad Bird",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2006,
+      "note": "",
+      "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "detail": "Nick Park and Steve Box",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2007,
+      "note": "",
+      "name": "Cars",
+      "detail": "John Lasseter and Joe Ranft",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2008,
+      "note": "",
+      "name": "Ratatouille",
+      "detail": "Brad Bird and Jan Pinkava",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2009,
+      "note": "",
+      "name": "WALL-E",
+      "detail": "Andrew Stanton",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2010,
+      "note": "",
+      "name": "Up",
+      "detail": "Pete Docter and Bob Peterson",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "animated",
+      "year": 2014,
+      "note": "",
+      "name": "Frozen",
+      "detail": "Chris Buck and Jennifer Lee",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2002,
+      "note": "",
+      "name": "Amélie",
+      "detail": "Jean-Pierre Jeunet (France)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2003,
+      "note": "",
+      "name": "Y Tu Mamá También",
+      "detail": "Alfonso Cuarón (Mexico)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2004,
+      "note": "",
+      "name": "The Barbarian Invasions",
+      "detail": "Denys Arcand (Canada)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2004/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2005,
+      "note": "",
+      "name": "The Sea Inside",
+      "detail": "Alejandro Amenábar (Spain)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2006,
+      "note": "",
+      "name": "Kung Fu Hustle",
+      "detail": "Stephen Chow (Hong Kong)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2007,
+      "note": "",
+      "name": "Letters from Iwo Jima",
+      "detail": "Clint Eastwood (USA)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2008,
+      "note": "",
+      "name": "The Diving Bell and the Butterfly",
+      "detail": "Julian Schnabel (France)",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2009,
+      "note": "",
+      "name": "Waltz with Bashir",
+      "detail": "Ari Folman (Israel)",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2010,
+      "note": "",
+      "name": "Broken Embraces",
+      "detail": "Pedro Almodóvar (Spain)",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "foreign",
+      "year": 2014,
+      "note": "",
+      "name": "Blue Is the Warmest Colour",
+      "detail": "Abdellatif Kechiche (France)",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2003,
+      "note": "",
+      "name": "Bowling for Columbine",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2004,
+      "note": "",
+      "name": "Capturing the Friedmans",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2004/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2005,
+      "note": "",
+      "name": "Fahrenheit 9/11",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2006,
+      "note": "",
+      "name": "March of the Penguins",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2007,
+      "note": "",
+      "name": "An Inconvenient Truth",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2008,
+      "note": "",
+      "name": "Sicko",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2009,
+      "note": "Tie",
+      "name": "Man on Wire",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2009,
+      "note": "Tie",
+      "name": "Stealing America: Vote by Vote",
+      "detail": "",
+      "source": "https://www.electionsatrisk.org/index.shtml",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2010,
+      "note": "",
+      "name": "The Cove",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "documentary",
+      "year": 2014,
+      "note": "",
+      "name": "20 Feet from Stardom",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2006,
+      "note": "",
+      "name": "The 40-Year-Old Virgin",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2007,
+      "note": "",
+      "name": "Borat",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2008,
+      "note": "",
+      "name": "Juno",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2009,
+      "note": "",
+      "name": "Tropic Thunder",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2010,
+      "note": "",
+      "name": "The Hangover",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "comedy",
+      "year": 2014,
+      "note": "",
+      "name": "American Hustle",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "action",
+      "year": 2009,
+      "note": "",
+      "name": "The Dark Knight",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "action",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "action",
+      "year": 2014,
+      "note": "",
+      "name": "Lone Survivor",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "sci-fi-horror",
+      "year": 2014,
+      "note": "",
+      "name": "Gravity",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "cinematography",
+      "year": 2010,
+      "note": "",
+      "name": "Mauro Fiore",
+      "detail": "Avatar",
+      "source": "https://www.prnewswire.com/news-releases/the-critics-choice-movie-awards-select-kathryn-bigelow-as-best-director-for-the-hurt-locker-making-her-the-first-female-to-win-the-award-81865197.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "cinematography",
+      "year": 2013,
+      "note": "",
+      "name": "Claudio Miranda",
+      "detail": "Life of Pi",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "cinematography",
+      "year": 2014,
+      "note": "",
+      "name": "Emmanuel Lubezki",
+      "detail": "Gravity",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "editing",
+      "year": 2010,
+      "note": "",
+      "name": "James Cameron, John Refoua, and Stephen E. Rivkin",
+      "detail": "Avatar",
+      "source": "https://www.prnewswire.com/news-releases/the-critics-choice-movie-awards-select-kathryn-bigelow-as-best-director-for-the-hurt-locker-making-her-the-first-female-to-win-the-award-81865197.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "editing",
+      "year": 2014,
+      "note": "",
+      "name": "Alfonso Cuarón and Mark Sanger",
+      "detail": "Gravity",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "editing",
+      "year": 2015,
+      "note": "",
+      "name": "Douglas Crise and Stephen Mirrione",
+      "detail": "Birdman",
+      "source": "https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "production-design",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "production-design",
+      "year": 2013,
+      "note": "",
+      "name": "Anna Karenina",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "production-design",
+      "year": 2014,
+      "note": "",
+      "name": "The Great Gatsby",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "costume",
+      "year": 2010,
+      "note": "",
+      "name": "The Young Victoria",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "costume",
+      "year": 2014,
+      "note": "",
+      "name": "The Great Gatsby",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "makeup",
+      "year": 2010,
+      "note": "",
+      "name": "District 9",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "makeup",
+      "year": 2014,
+      "note": "",
+      "name": "American Hustle",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "vfx",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "vfx",
+      "year": 2014,
+      "note": "",
+      "name": "Gravity",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2002,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Lord of the Rings: The Fellowship of the Ring",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2003,
+      "note": "",
+      "name": "John Williams",
+      "detail": "Catch Me If You Can / Harry Potter and the Chamber of Secrets / Minority Report",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2004,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Lord of the Rings: The Return of the King",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2004/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2005,
+      "note": "",
+      "name": "Howard Shore",
+      "detail": "The Aviator",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2006,
+      "note": "",
+      "name": "John Williams",
+      "detail": "Memoirs of a Geisha",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2007,
+      "note": "",
+      "name": "Philip Glass",
+      "detail": "The Illusionist",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2008,
+      "note": "",
+      "name": "Jonny Greenwood",
+      "detail": "There Will Be Blood",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2009,
+      "note": "",
+      "name": "A. R. Rahman",
+      "detail": "Slumdog Millionaire",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2010,
+      "note": "",
+      "name": "Michael Giacchino",
+      "detail": "Up",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "score",
+      "year": 2014,
+      "note": "",
+      "name": "Steven Price",
+      "detail": "Gravity",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2000,
+      "note": "",
+      "name": "Music of My Heart",
+      "detail": "Diane Warren",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2000/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2002,
+      "note": "Tie",
+      "name": "May It Be",
+      "detail": "Enya, Nicky & Roma Ryan",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2002,
+      "note": "Tie",
+      "name": "Vanilla Sky",
+      "detail": "Paul McCartney",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2003,
+      "note": "",
+      "name": "Lose Yourself",
+      "detail": "Jeff Bass, Eminem & Luis Resto",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2004,
+      "note": "",
+      "name": "A Mighty Wind",
+      "detail": "Christopher Guest, Eugene Levy & Michael McKean",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2004/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2005,
+      "note": "",
+      "name": "Old Habits Die Hard",
+      "detail": "Mick Jagger & Dave Stewart",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2006,
+      "note": "",
+      "name": "Hustle & Flow",
+      "detail": "Terrence Howard",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2006/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2007,
+      "note": "",
+      "name": "Listen",
+      "detail": "Scott Cutler, Henry Krieger & Anne Preven",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2007/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2008,
+      "note": "",
+      "name": "Falling Slowly",
+      "detail": "Glen Hansard & Markéta Irglová",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2008/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2009,
+      "note": "",
+      "name": "The Wrestler",
+      "detail": "Bruce Springsteen",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2010,
+      "note": "",
+      "name": "The Weary Kind",
+      "detail": "Ryan Bingham & T Bone Burnett",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "song",
+      "year": 2014,
+      "note": "",
+      "name": "Let It Go",
+      "detail": "Kristen Anderson-Lopez & Robert Lopez",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-supp-actor",
+      "year": 2015,
+      "note": "",
+      "name": "Bill Murray",
+      "detail": "Olive Kitteridge",
+      "source": "https://members.criticschoice.com/television-awards/2015-the-critics-choice-television-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "sound",
+      "year": 2010,
+      "note": "",
+      "name": "Avatar",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "sound",
+      "year": 2012,
+      "note": "",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "lifetime-achievement",
+      "year": 2015,
+      "note": "",
+      "name": "Kevin Costner",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2009,
+      "note": "",
+      "name": "John Adams",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2010,
+      "note": "",
+      "name": "Grey Gardens",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/critics%E2%80%99-choice-movie-awards-winners-archive/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "critics-choice-mvp",
+      "year": 2015,
+      "note": "",
+      "name": "Jessica Chastain",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/20th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "super-animated",
+      "year": 2021,
+      "note": "Inaugural Super Awards",
+      "name": "Soul",
+      "detail": "",
+      "source": "https://www.cwtvpr.com/the-cw/shows/specials/releases/?view=56706-winners-announced-for-the-inaugural-critics-choice-super-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2015,
+      "note": "",
+      "name": "Ron Howard",
+      "detail": "",
+      "source": "https://en.prnasia.com/releases/global/Chris_Hemsworth_Presents_Prestigious_Critics_Choice_LOUIS_XIII_Genius_Award_to_Film_Icon_Ron_Howard_at_20th_Annual_Critics_Choice_Movie_Awards-113458.shtml",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2016,
+      "note": "January ceremony",
+      "name": "Industrial Light & Magic",
+      "detail": "",
+      "source": "https://abcnews.com/Entertainment/critics-choice-awards-2016-complete-recap-winners-list/story?id=36355505",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-talk-show",
+      "year": 2019,
+      "note": "",
+      "name": "The Late Late Show with James Corden",
+      "detail": "CBS",
+      "source": "https://members.criticschoice.com/movie-awards/24th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-real-late-night",
+      "year": 2019,
+      "note": "Tie",
+      "name": "Last Week Tonight with John Oliver",
+      "detail": "HBO",
+      "source": "https://members.criticschoice.com/2019-critics-choice-real-tv-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-real-late-night",
+      "year": 2019,
+      "note": "Tie",
+      "name": "The Late Late Show with James Corden",
+      "detail": "CBS",
+      "source": "https://members.criticschoice.com/2019-critics-choice-real-tv-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2002,
+      "note": "",
+      "name": "Harry Potter and the Sorcerer’s Stone",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "production-design",
+      "year": 2024,
+      "note": "",
+      "name": "Barbie",
+      "detail": "",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "costume",
+      "year": 2024,
+      "note": "",
+      "name": "Barbie",
+      "detail": "",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-drama-series",
+      "year": 2024,
+      "note": "",
+      "name": "Succession",
+      "detail": "HBO / Max",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-series",
+      "year": 2024,
+      "note": "",
+      "name": "The Bear",
+      "detail": "FX",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-series",
+      "year": 2024,
+      "note": "",
+      "name": "Beef",
+      "detail": "Netflix",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-tv-movie",
+      "year": 2024,
+      "note": "",
+      "name": "Quiz Lady",
+      "detail": "Hulu",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-talk-show",
+      "year": 2024,
+      "note": "",
+      "name": "Last Week Tonight with John Oliver",
+      "detail": "HBO / Max",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-special",
+      "year": 2024,
+      "note": "",
+      "name": "John Mulaney: Baby J",
+      "detail": "Netflix",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-foreign-series",
+      "year": 2024,
+      "note": "",
+      "name": "Lupin",
+      "detail": "Netflix",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-animated-series",
+      "year": 2024,
+      "note": "",
+      "name": "Scott Pilgrim Takes Off",
+      "detail": "Netflix",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-drama-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Kieran Culkin",
+      "detail": "Succession",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-drama-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Sarah Snook",
+      "detail": "Succession",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-drama-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Billy Crudup",
+      "detail": "The Morning Show",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-drama-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Elizabeth Debicki",
+      "detail": "The Crown",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Jeremy Allen White",
+      "detail": "The Bear",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Ayo Edebiri",
+      "detail": "The Bear",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Ebon Moss-Bachrach",
+      "detail": "The Bear",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-comedy-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Meryl Streep",
+      "detail": "Only Murders in the Building",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Steven Yeun",
+      "detail": "Beef",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Ali Wong",
+      "detail": "Beef",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-supp-actor",
+      "year": 2024,
+      "note": "",
+      "name": "Jonathan Bailey",
+      "detail": "Fellow Travelers",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-limited-supp-actress",
+      "year": 2024,
+      "note": "",
+      "name": "Maria Bello",
+      "detail": "Beef",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "career-achievement",
+      "year": 2024,
+      "note": "",
+      "name": "Harrison Ford",
+      "detail": "",
+      "source": "https://www.cwtvpr.com/the-cw/releases/?view=102041-oppenheimer-wins-best-picture-at-the-29th-annual-critics-choice-awards",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2003,
+      "note": "",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2004,
+      "note": "",
+      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "detail": "",
+      "source": "https://www.whowonwhen.com/critics-choice-awards/2003",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2005,
+      "note": "",
+      "name": "Finding Neverland",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2006,
+      "note": "",
+      "name": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/brokeback-is-critics-choice/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2007,
+      "note": "",
+      "name": "Charlotte’s Web",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/sunshine-wins-big-at-critics-awards/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "family-film",
+      "year": 2008,
+      "note": "",
+      "name": "Enchanted",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/critics-choice-winners-list/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2002,
+      "note": "",
+      "name": "Life with Judy Garland: Me and My Shadows",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2002/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2003,
+      "note": "",
+      "name": "Door to Door",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2003/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2004,
+      "note": "",
+      "name": "Angels in America",
+      "detail": "",
+      "source": "https://www.whowonwhen.com/critics-choice-awards/2003",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2005,
+      "note": "",
+      "name": "The Life and Death of Peter Sellers",
+      "detail": "",
+      "source": "https://www.digitalhit.com/critics-choice-awards/2005/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2006,
+      "note": "",
+      "name": "Into the West",
+      "detail": "",
+      "source": "https://www.whowonwhen.com/critics-choice-awards/2005",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2007,
+      "note": "",
+      "name": "Elizabeth I",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/sunshine-wins-big-at-critics-awards/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-picture-historic",
+      "year": 2008,
+      "note": "",
+      "name": "Bury My Heart at Wounded Knee",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/critics-choice-winners-list/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2008,
+      "note": "",
+      "name": "Don Cheadle",
+      "detail": "",
+      "source": "https://www.cbsnews.com/news/critics-choice-winners-list/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2009,
+      "note": "",
+      "name": "Richard Gere",
+      "detail": "",
+      "source": "https://ir.paramount.com/news-releases/news-release-details/richard-gere-receive-joel-siegel-award-presented-diane-lane-vh1s",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2010,
+      "note": "",
+      "name": "Kevin Bacon",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/15th-annual-critics-choice-movie-awards-2010-best-picture-the-hurt-locker/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2011,
+      "note": "",
+      "name": "Matt Damon",
+      "detail": "",
+      "source": "https://members.criticschoice.com/2011_ccma/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2012,
+      "note": "",
+      "name": "Sean Penn",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/17th-annual-critics-choice-movie-awards-2012/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "joel-siegel",
+      "year": 2014,
+      "note": "",
+      "name": "Forest Whitaker",
+      "detail": "",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "music-film",
+      "year": 2011,
+      "note": "",
+      "name": "Quentin Tarantino",
+      "detail": "",
+      "source": "https://www.prnewswire.com/news-releases/the-16th-annual-critics-choice-movie-awards-select-the-social-network-as-best-picture-and-david-fincher-as-best-director-113704429.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "music-film",
+      "year": 2012,
+      "note": "",
+      "name": "Martin Scorsese",
+      "detail": "",
+      "source": "https://www.prnewswire.com/news-releases/the-17th-annual-critics-choice-movie-awards-select-the-artist-as-best-picture-and-michel-hazanavicius-as-best-director-137230968.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2013,
+      "note": "",
+      "name": "Judd Apatow",
+      "detail": "",
+      "source": "https://www.prnewswire.com/news-releases/louis-xiii-partners-with-the-broadcast-film-critics-association-to-honor-judd-apatow-186462461.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "louis-xiii-genius",
+      "year": 2014,
+      "note": "Joint recipients",
+      "name": "Ethan Hawke, Julie Delpy, Richard Linklater",
+      "detail": "Before trilogy",
+      "source": "https://members.criticschoice.com/movie-awards/19th-annual-critics-choice-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-louis-xiii-genius",
+      "year": 2014,
+      "note": "",
+      "name": "Ryan Murphy",
+      "detail": "",
+      "source": "https://www.prnewswire.com/in/news-releases/ryan-murphy-honored-with-distinguished-critics-choice-louis-xiii-genius-award-263965221.html",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-louis-xiii-genius",
+      "year": 2015,
+      "note": "",
+      "name": "Seth MacFarlane",
+      "detail": "",
+      "source": "https://members.criticschoice.com/television-awards/2015-the-critics-choice-television-awards-winners/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "freedom-award",
+      "year": 2006,
+      "note": "",
+      "name": "George Clooney",
+      "detail": "Good Night, and Good Luck.",
+      "source": "https://www.cbsnews.com/news/brokeback-is-critics-choice/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-icon-award",
+      "year": 2013,
+      "note": "",
+      "name": "Bob Newhart",
+      "detail": "",
+      "source": "https://members.criticschoice.com/television-awards/broadcast-television-journalists-association-announces-winners-of-the-3rd-annual-critics-choice-television-awards/",
+      "withoutModernCategoryYear": true
+    },
+    {
+      "category": "tv-inspiration-award",
+      "year": 2013,
+      "note": "",
+      "name": "Bunheads",
+      "detail": "",
+      "source": "https://members.criticschoice.com/television-awards/broadcast-television-journalists-association-announces-winners-of-the-3rd-annual-critics-choice-television-awards/",
+      "withoutModernCategoryYear": true
+    }
+  ],
+  "siteRowsStillWithoutModernCategoryYearOrSupplementalWitness": 0,
+  "unrepresentedAfterWitnesses": [],
+  "siteRowsLackingAnExactWinnerLineOrSupplementalWitness": 0,
+  "rowsWithoutExactNamedWitness": [],
+  "categoryMappings": {
+    "BEST PICTURE": "picture",
+    "BEST DIRECTOR": "director",
+    "BEST ACTOR": "actor",
+    "BEST ACTRESS": "actress",
+    "BEST SUPPORTING ACTOR": "supporting-actor",
+    "BEST SUPPORTING ACTRESS": "supporting-actress",
+    "BEST ACTING ENSEMBLE": "ensemble",
+    "BEST CASTING AND ENSEMBLE": "ensemble",
+    "BEST YOUNG ACTOR": "young-performer",
+    "BEST YOUNG ACTRESS": "young-performer",
+    "BEST CHILD PERFORMANCE": "young-performer",
+    "BEST YOUNG ACTOR / ACTRESS": "young-performer",
+    "BEST YOUNG ACTOR/ACTRESS": "young-performer",
+    "BEST WRITER": "screenplay",
+    "BEST SCREENPLAY": "screenplay",
+    "BEST ORIGINAL SCREENPLAY": "screenplay",
+    "BEST ADAPTED SCREENPLAY": "screenplay",
+    "BEST ANIMATED FEATURE": "animated",
+    "BEST FOREIGN FILM": "foreign",
+    "BEST FOREIGN LANGUAGE FILM": "foreign",
+    "BEST DOCUMENTARY": "documentary",
+    "BEST DOCUMENTARY FEATURE": "documentary",
+    "BEST COMEDY": "comedy",
+    "BEST ACTION MOVIE": "action",
+    "BEST SCI-FI OR HORROR MOVIE": "sci-fi-horror",
+    "BEST SCI-FI/HORROR MOVIE": "sci-fi-horror",
+    "BEST CINEMATOGRAPHY": "cinematography",
+    "BEST ART DIRECTION": "production-design",
+    "BEST PRODUCTION DESIGN": "production-design",
+    "BEST EDITING": "editing",
+    "BEST COSTUME DESIGN": "costume",
+    "BEST MAKEUP": "makeup",
+    "BEST HAIR AND MAKEUP": "makeup",
+    "BEST VISUAL EFFECTS": "vfx",
+    "BEST SCORE": "score",
+    "BEST COMPOSER": "score",
+    "BEST SONG": "song",
+    "BEST SOUND": "sound",
+    "BEST STUNT DESIGN": "stunt-design",
+    "BEST FAMILY FILM": "family-film",
+    "LIFETIME ACHIEVEMENT AWARD": "lifetime-achievement",
+    "BEST PICTURE MADE FOR TELEVISION": "tv-picture-historic",
+    "BEST INANIMATE OBJECT": "inanimate-object",
+    "BEST ACTOR IN A PICTURE MADE FOR TELEVISION": "tv-picture-actor-historic",
+    "BEST ACTRESS IN A PICTURE MADE FOR TELEVISION": "tv-picture-actress-historic",
+    "BEST ACTOR IN AN ACTION MOVIE": "action-actor-historic",
+    "BEST ACTRESS IN AN ACTION MOVIE": "action-actress-historic",
+    "BEST ACTOR IN A COMEDY": "comedy-actor-historic",
+    "BEST ACTRESS IN A COMEDY": "comedy-actress-historic",
+    "BEST DRAMA SERIES": "tv-drama-series",
+    "BEST COMEDY SERIES": "tv-comedy-series",
+    "BEST LIMITED SERIES": "tv-limited-series",
+    "BEST MOVIE/MINISERIES": "tv-limited-series",
+    "BEST MOVIE MADE FOR TELEVISION OR LIMITED SERIES": "tv-limited-series",
+    "BEST MOVIE MADE FOR TELEVISION": "tv-tv-movie",
+    "BEST TALK SHOW": "tv-talk-show",
+    "BEST COMEDY SPECIAL": "tv-comedy-special",
+    "BEST FOREIGN LANGUAGE SERIES": "tv-foreign-series",
+    "BEST ANIMATED SERIES": "tv-animated-series",
+    "BEST ACTOR IN A DRAMA SERIES": "tv-drama-actor",
+    "BEST ACTRESS IN A DRAMA SERIES": "tv-drama-actress",
+    "BEST SUPPORTING ACTOR IN A DRAMA SERIES": "tv-drama-supp-actor",
+    "BEST SUPPORTING ACTRESS IN A DRAMA SERIES": "tv-drama-supp-actress",
+    "BEST ACTOR IN A COMEDY SERIES": "tv-comedy-actor",
+    "BEST ACTRESS IN A COMEDY SERIES": "tv-comedy-actress",
+    "BEST SUPPORTING ACTOR IN A COMEDY SERIES": "tv-comedy-supp-actor",
+    "BEST SUPPORTING ACTRESS IN A COMEDY SERIES": "tv-comedy-supp-actress",
+    "BEST ACTOR IN A MOVIE OR MINISERIES": "tv-limited-actor",
+    "BEST ACTOR IN A MOVIE OR LIMITED SERIES": "tv-limited-actor",
+    "BEST ACTOR IN A MOVIE MADE FOR TELEVISION OR LIMITED SERIES": "tv-limited-actor",
+    "BEST ACTOR IN A LIMITED SERIES OR MOVIE MADE FOR TELEVISION": "tv-limited-actor",
+    "BEST ACTRESS IN A MOVIE OR MINISERIES": "tv-limited-actress",
+    "BEST ACTRESS IN A MOVIE OR LIMITED SERIES": "tv-limited-actress",
+    "BEST ACTRESS IN A MOVIE MADE FOR TELEVISION OR LIMITED SERIES": "tv-limited-actress",
+    "BEST ACTRESS IN A LIMITED SERIES OR MOVIE MADE FOR TELEVISION": "tv-limited-actress",
+    "BEST SUPPORTING ACTOR IN A MOVIE OR MINISERIES": "tv-limited-supp-actor",
+    "BEST SUPPORTING ACTOR IN A MOVIE OR LIMITED SERIES": "tv-limited-supp-actor",
+    "BEST SUPPORTING ACTOR IN A MOVIE MADE FOR TELEVISION OR LIMITED SERIES": "tv-limited-supp-actor",
+    "BEST SUPPORTING ACTOR IN A LIMITED SERIES OR MOVIE MADE FOR TELEVISION": "tv-limited-supp-actor",
+    "BEST SUPPORTING ACTRESS IN A MOVIE OR MINISERIES": "tv-limited-supp-actress",
+    "BEST SUPPORTING ACTRESS IN A MOVIE OR LIMITED SERIES": "tv-limited-supp-actress",
+    "BEST SUPPORTING ACTRESS IN A MOVIE MADE FOR TELEVISION OR LIMITED SERIES": "tv-limited-supp-actress",
+    "BEST SUPPORTING ACTRESS IN A LIMITED SERIES OR MOVIE MADE FOR TELEVISION": "tv-limited-supp-actress",
+    "BEST REALITY SERIES – COMPETITION": "tv-reality-competition",
+    "BEST REALITY SHOW – COMPETITION": "tv-reality-competition",
+    "BEST REALITY SHOW COMPETITION": "tv-reality-competition",
+    "BEST REALITY COMPETITION SERIES": "tv-reality-competition",
+    "BEST REALITY SERIES – NON-COMPETITION": "tv-reality-noncompetition",
+    "BEST REALITY SHOW HOST": "tv-reality-host",
+    "MOST EXCITING NEW SERIES": "tv-exciting-new-series",
+    "BEST GUEST PERFORMER IN A DRAMA SERIES": "tv-guest-drama-historic",
+    "BEST GUEST ACTOR/ACTRESS IN A DRAMA SERIES": "tv-guest-drama-historic",
+    "BEST GUEST PERFORMER IN A COMEDY SERIES": "tv-guest-comedy-historic",
+    "BEST GUEST ACTOR/ACTRESS IN A COMEDY SERIES": "tv-guest-comedy-historic",
+    "MOST BINGEWORTHY SERIES": "tv-bingeworthy",
+    "BEST STRUCTURED REALITY SHOW": "tv-reality-structured",
+    "BEST UNSTRUCTURED REALITY SHOW": "tv-reality-unstructured",
+    "SEEHER AWARD": "seeher",
+    "BEST SHORT FORM SERIES": "tv-short-form-historic",
+    "BEST VARIETY SERIES": "tv-variety-series",
+    "CRITICS CHOICE MVP AWARD": "critics-choice-mvp"
+  },
+  "sourceSideStrictlyReconciled": true,
+  "siteSideHistoricalCoverageIndependentlyVerified": false,
+  "notYetCertified": true
+}

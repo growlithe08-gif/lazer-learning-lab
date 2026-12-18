@@ -1,0 +1,20 @@
+.lll-un-obs{margin:2.5rem auto;max-width:1100px;padding:0 16px}
+.un-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:.8rem 0}.un-bar label{display:flex;flex-direction:column;gap:4px;font-size:.85rem}.un-bar input,.un-bar select{min-width:0;padding:.55rem .7rem;border-radius:8px;border:1px solid rgba(150,170,220,.4);background:rgba(10,18,40,.6);color:inherit;font:inherit}
+.un-bar #un-n{margin:0;opacity:.8;font-size:.9rem}
+#un-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.un-mon{padding:12px 14px;border:1px solid rgba(120,170,255,.3);border-radius:10px;background:rgba(60,110,200,.07)}.un-mon h3{margin:0 0 6px}.un-mon small{opacity:.7}
+.un-mon ul{list-style:none;margin:0;padding:0}.un-mon li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;padding:6px 0;border-top:1px solid rgba(150,170,220,.15)}.un-mon li b{font-size:.82rem;color:#f5b942}.un-mon li span{font-size:.9rem;overflow-wrap:anywhere}
+.un-wk b{color:#7ad6c0!important}.un-src{font-size:.85rem;opacity:.85;margin-top:1rem}
+/* T20 themes */
+.un-chips{display:flex;flex-wrap:wrap;gap:8px;margin:.6rem 0}
+.un-chip{min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid rgba(150,170,220,.35);background:rgba(10,18,40,.6);color:inherit;font-family:inherit;font-size:.88rem;cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),border-color 160ms ease,background-color 160ms ease}
+.un-chip small{opacity:.7;margin-left:4px}
+.un-chip[aria-pressed="true"]{background:#d8b46a;border-color:#d8b46a;color:#14130f}
+.un-chip:active{transform:scale(.97)}
+.un-today{align-self:end;min-height:40px;padding:6px 14px;border-radius:8px;border:1px solid #d8b46a;background:transparent;color:#f0d9a6;font-family:inherit;cursor:pointer}
+.un-mon li a.un-day{font-size:.82rem;font-weight:700;color:#f5b942;text-decoration:underline;text-underline-offset:2px}
+.un-mon li.un-w a.un-day{color:#7ad6c0}
+.un-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.un-tags i{font-style:normal;font-size:.72rem;padding:1px 7px;border-radius:999px;border:1px solid rgba(150,170,220,.3);opacity:.85}
+.un-tags .un-t-a{border-color:#d8b46a;color:#f0d9a6}.un-tags .un-t-r{border-color:#c98b6a}.un-tags .un-t-h{border-color:#6ab8a0}.un-tags .un-t-e{border-color:#7fae5a}.un-tags .un-t-p{border-color:#7a9ad8}
+.un-note{display:block;font-size:.78rem;opacity:.8}
+@media (prefers-reduced-motion:reduce){.un-chip{transition:none}}

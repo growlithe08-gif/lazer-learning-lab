@@ -1,0 +1,9 @@
+.lls-wrap{max-width:1100px;margin:2rem auto;padding:0 16px}
+.lls-card{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:1rem 1rem .6rem;margin:0 0 1.2rem;background:rgba(128,128,128,.07)}
+.lls-card h3{margin:0 0 .2rem}
+.lls-asof{margin:0 0 .6rem;font-weight:600}
+.lls-scroll{overflow-x:auto;max-width:100%}
+.lls-table{border-collapse:collapse;width:100%;min-width:320px}
+.lls-table th,.lls-table td{padding:.3rem .5rem;border-bottom:1px solid rgba(128,128,128,.25);text-align:left;white-space:nowrap}
+.lls-table .n{text-align:right}
+.lls-note,.lls-src{font-size:.88em;opacity:.85}

@@ -1,0 +1,57 @@
+.st-sec{max-width:1100px;margin:2rem auto;padding:1rem 16px;color:#eaf4f8;background:#141A2E;border:1px solid #D4AF3766;border-radius:14px}
+.st-sec h2{font-family:"Playfair Display",Georgia,serif;color:#D4AF37;margin:.2rem 0 .4rem}.st-sec h3{color:#D4AF37}
+.st-lede,.st-note{color:#b9d0ca}.st-note{font-size:.85rem}
+.st-sec a{color:#9cc9ff}
+.st-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.6rem 0}
+.st-btn{background:#0B1021;color:#D4AF37;border:1px solid #D4AF37;border-radius:8px;padding:.45rem .85rem;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
+.st-btn:hover,.st-btn:focus-visible,.st-btn.on{background:#D4AF37;color:#0B1021}
+.st-sec select,.st-sec input[type=number],.st-sec input[type=search]{background:#0B1021;color:#eaf4f8;border:1px solid #D4AF3788;border-radius:8px;padding:.4rem .6rem}
+.st-stage{position:relative;width:100%;aspect-ratio:16/8;background:#0B1021;border-radius:10px;overflow:hidden;margin:.6rem 0}
+.st-stage canvas{width:100%;height:100%;display:block}
+.st-out{min-height:3rem;line-height:1.55;margin:.6rem 0}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.4rem}
+.st-chip{background:#0B1021;border:1px solid #ffffff2a;border-radius:8px;color:#eaf4f8;padding:.35rem .5rem;cursor:pointer;font-size:.85rem;text-align:left}
+.st-chip.seen{border-color:#D4AF37;color:#D4AF37}.st-chip:focus-visible,.st-chip:hover{outline:2px solid #D4AF37}
+.st-meter{height:8px;background:#0B1021;border-radius:99px;overflow:hidden}.st-meter>i{display:block;height:100%;background:#D4AF37}
+@media(max-width:640px){.st-stage{aspect-ratio:4/3}}
+.lg-samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:.6rem 0}
+.lg-big{font-size:1.9rem;margin:.2rem 0;color:#D4AF37;line-height:1.3}
+.lg-types,.snd-grid,.my-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.my-wrap{overflow-x:auto;margin:.6rem 0}.my-table{border-collapse:collapse;min-width:720px;width:100%}
+.my-table th,.my-table td{border:1px solid #ffffff22;padding:.5rem .6rem;text-align:left;vertical-align:top;font-size:.9rem}.my-table thead th{background:#141A2E;color:#D4AF37}
+.my-card summary,.snd-card summary{cursor:pointer}.snd-card h4{color:#D4AF37;margin:.8rem 0 .2rem}
+.snd-links{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* Cohesion: table headers use the page font, and the first column never breaks a word. */
+.my-table th,.my-table td,.snd-card table th,.snd-card table td,.lg-types th{font-family:inherit}
+.my-table tbody th[scope=row]{min-width:8.5rem;white-space:nowrap;font-weight:700;color:#f4f2eb}
+.my-table thead th:first-child{white-space:nowrap}
+#hl-card{padding:20px 0 40px;color:#eaf4f8}#hl-card h3{font:700 1.8rem "Playfair Display",Georgia,serif;color:#D4AF37;margin:.3rem 0}#hl-card h4{color:#D4AF37;margin:1.1rem 0 .3rem}
+#hl-card:not(.lll-profile-open){margin-top:1rem;border-top:1px solid #D4AF3755;padding-top:1rem}
+.hl-grid{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:1.2rem;align-items:start}@media(max-width:640px){.hl-grid{grid-template-columns:1fr}}
+.hl-photo{width:100%;height:auto;border-radius:10px;border:1px solid #D4AF3766}
+.hl-photo-slot{margin:0;padding:1rem;border:1px dashed #D4AF3799;border-radius:10px;background:#0B1021;text-align:center;color:#cfe3f0}.hl-photo-slot img{max-width:100%;height:auto}
+.hl-fine{font-size:.82rem;color:#9fb3c8}
+.cs-dl{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:.35rem 1rem;margin:.6rem 0}.cs-dl dt{color:#9fb3c8}.cs-dl dd{margin:0}
+.cs-dl dd{background:none!important;color:#eaf4f8!important;padding:0!important;border:0!important;font:inherit}
+.zo-sprite{vertical-align:middle;margin-right:.35rem;filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+.hl-photocol{display:grid;gap:.6rem;align-content:start}.hl-mini{margin:0;display:flex;gap:.6rem;align-items:center;font-size:.78rem;color:#b9c6d4}.hl-mini img{border-radius:6px;border:1px solid #D4AF3766;flex:none}
+#hl-card .fig-name-link{background:none;border:0;padding:0;color:#7fe3d6;font:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}#hl-card .fig-name-link:hover{color:#D4AF37}
+/* Exhibit / book popups: the photograph leads, large and uncropped */
+#hl-card .hl-grid{grid-template-columns:minmax(260px,1.15fr) 1fr}
+@media(max-width:760px){#hl-card .hl-grid{grid-template-columns:1fr}}
+#hl-card .hl-photo{display:block;width:100%;height:auto;max-height:calc(100vh - 190px);object-fit:contain;background:#081824;padding:6px;box-sizing:border-box}
+#hl-card .hl-photo-slot{min-height:260px;display:grid;place-content:center}
+
+/* T8dk: the walkable zoo */
+.zw-stage{aspect-ratio:16/9}.zw-stage #zw-mini{position:absolute;right:8px;bottom:8px;width:150px;height:auto;border:1px solid #D4AF37;border-radius:8px;pointer-events:none;opacity:.92}
+.zw-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:relative;margin:.4rem 0}
+.zw-search{flex:1 1 280px}.zw-search input{width:100%;padding:9px 12px;font-size:1rem}
+.zw-count{display:flex;gap:10px;align-items:center;flex:1 1 220px}
+.zw-res{position:absolute;left:0;top:46px;z-index:30;list-style:none;margin:0;padding:4px;background:#0B1021;border:1px solid #D4AF37;border-radius:10px;min-width:min(420px,100%);max-height:300px;overflow:auto;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+.zw-res button{display:block;width:100%;text-align:left;padding:8px 10px;background:none;border:0;color:#eaf4f8;font:inherit;cursor:pointer;border-radius:6px}.zw-res button:hover,.zw-res button:focus-visible{background:#1d2747}
+.zw-res small{color:#9fb6c8;margin-left:6px}.zw-none{padding:8px 10px;color:#c9d6e6}
+.zw-zones{display:flex;flex-wrap:wrap;gap:6px;margin:.4rem 0}.zw-zones button{padding:6px 10px;border-radius:999px;border:1px solid #D4AF3788;background:#0B1021;color:#eaf4f8;font:600 .8rem system-ui;cursor:pointer}.zw-zones button:hover,.zw-zones button:focus-visible{background:#1d2747;border-color:#D4AF37}
+.zw-zl{align-self:center;color:#D4AF37;font-weight:700;font-size:.8rem}.zw-ride{background:none;border:0;color:#9cc9ff;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.st-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:640px){.zw-stage{aspect-ratio:4/3}.zw-stage #zw-mini{width:58px;opacity:.85}}

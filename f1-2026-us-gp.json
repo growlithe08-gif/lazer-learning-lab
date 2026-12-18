@@ -1,0 +1,214 @@
+{
+  "race": "2026 United States Grand Prix",
+  "date": "2026-10-25",
+  "circuit": "Circuit of the Americas",
+  "laps": 56,
+  "source": "https://www.formula1.com/en/results/2026/races/1297/united-states/race-result",
+  "classification": [
+    {
+      "position": 1,
+      "driver": "Kimi Antonelli",
+      "team": "Mercedes",
+      "gap": "1:35:16.650",
+      "points": 25,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 2,
+      "driver": "Charles Leclerc",
+      "team": "Ferrari",
+      "gap": "+13.078s",
+      "points": 18,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 3,
+      "driver": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "gap": "+17.485s",
+      "points": 15,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 4,
+      "driver": "Lewis Hamilton",
+      "team": "Ferrari",
+      "gap": "+18.515s",
+      "points": 12,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 5,
+      "driver": "Lando Norris",
+      "team": "McLaren",
+      "gap": "+30.521s",
+      "points": 10,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 6,
+      "driver": "Isack Hadjar",
+      "team": "Red Bull Racing",
+      "gap": "+34.373s",
+      "points": 8,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 7,
+      "driver": "Oscar Piastri",
+      "team": "McLaren",
+      "gap": "+52.674s",
+      "points": 6,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 8,
+      "driver": "George Russell",
+      "team": "Mercedes",
+      "gap": "+54.303s",
+      "points": 4,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 9,
+      "driver": "Liam Lawson",
+      "team": "Racing Bulls",
+      "gap": "+79.183s",
+      "points": 2,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 10,
+      "driver": "Pierre Gasly",
+      "team": "Alpine",
+      "gap": "+87.516s",
+      "points": 1,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 11,
+      "driver": "Nico Hülkenberg",
+      "team": "Audi",
+      "gap": "+94.945s",
+      "points": 0,
+      "laps": 56,
+      "status": "classified"
+    },
+    {
+      "position": 12,
+      "driver": "Arvid Lindblad",
+      "team": "Racing Bulls",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 13,
+      "driver": "Gabriel Bortoleto",
+      "team": "Audi",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 14,
+      "driver": "Esteban Ocon",
+      "team": "Haas F1 Team",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 15,
+      "driver": "Lance Stroll",
+      "team": "Aston Martin",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 16,
+      "driver": "Fernando Alonso",
+      "team": "Aston Martin",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 17,
+      "driver": "Alexander Albon",
+      "team": "Williams",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 18,
+      "driver": "Carlos Sainz",
+      "team": "Williams",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": 19,
+      "driver": "Sergio Pérez",
+      "team": "Cadillac",
+      "gap": "+1 lap",
+      "points": 0,
+      "laps": 55,
+      "status": "classified"
+    },
+    {
+      "position": null,
+      "driver": "Valtteri Bottas",
+      "team": "Cadillac",
+      "gap": "DNF",
+      "points": 0,
+      "laps": 48,
+      "status": "DNF"
+    },
+    {
+      "position": null,
+      "driver": "Franco Colapinto",
+      "team": "Alpine",
+      "gap": "DNF",
+      "points": 0,
+      "laps": 35,
+      "status": "DNF"
+    },
+    {
+      "position": null,
+      "driver": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "gap": "DNF",
+      "points": 0,
+      "laps": 24,
+      "status": "DNF"
+    }
+  ],
+  "qualifyingPole": "Kimi Antonelli",
+  "fastestRaceLap": "Charles Leclerc",
+  "sources": {
+    "race": "https://www.formula1.com/en/results/2026/races/1297/united-states/race-result",
+    "qualifying": "https://www.formula1.com/en/results/2026/races/1297/united-states/qualifying",
+    "fastestLaps": "https://www.formula1.com/en/results/2026/races/1297/united-states/fastest-laps"
+  }
+}

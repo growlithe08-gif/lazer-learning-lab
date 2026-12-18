@@ -1,0 +1,37 @@
+/* T8cl: pitch-side Stadium Simulator */
+.ss-open{overflow:hidden}
+.ss-modal{position:fixed;inset:0;z-index:2100;background:rgba(3,6,16,.9);display:flex;align-items:flex-start;justify-content:center;padding:10px;overflow:auto}
+.ss-modal[hidden]{display:none}
+.ss-panel{width:min(1000px,100%);background:#0e1730;color:#eef3ff;border:1px solid #2e4170;border-radius:14px;padding:14px 16px 18px}
+.ss-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.ss-head h2{margin:2px 0 0;font-size:1.25rem}
+.ss-eyebrow{font:600 11px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#8fb4ff}
+.ss-head-btns{display:flex;gap:8px;flex-wrap:wrap}
+.ss-btn,.ss-go{min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid #3b4f80;background:#17244a;color:#eef3ff;font:inherit;cursor:pointer}
+.ss-go{background:#2f6fd0;border-color:#2f6fd0;align-self:flex-start;margin-top:6px}
+.ss-setup{display:flex;flex-direction:column;gap:12px;margin-top:12px;max-width:520px}
+.ss-setup fieldset{border:1px solid #2e4170;border-radius:10px;padding:8px 12px;display:flex;flex-direction:column;gap:6px}
+.ss-setup label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.ss-setup fieldset label{flex-direction:row;gap:8px;font-weight:500}
+.ss-setup select{padding:9px 10px;border-radius:8px;border:1px solid #3b4f80;background:#0f1830;color:#eef3ff;font:inherit}
+.ss-dim,.ss-note,.ss-hint{color:#9fb0d6;font-size:.82rem;margin:6px 0 0}
+.ss-stage{position:relative;margin-top:10px}
+.ss-board{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;padding:8px 10px;background:#08101f;border:1px solid #2e4170;border-radius:10px 10px 0 0;font-size:.95rem}
+.ss-sc{font:800 1.3rem/1 system-ui;background:#111;color:#ffe066;padding:3px 10px;border-radius:6px}
+.ss-time{color:#8fb4ff;font-weight:700}.ss-you{color:#ffe066}
+.ss-hp{display:inline-block;width:90px;height:10px;background:#2a3350;border-radius:5px;overflow:hidden}.ss-hp i{display:block;height:100%;background:#6fb4ff}.ss-hp.b i{background:#ff7a6e}
+.ss-canvas{display:block;width:100%;height:auto;background:#000;border:1px solid #2e4170;border-top:0;outline:none}
+.ss-canvas:focus-visible{box-shadow:0 0 0 3px #ffe066}
+.ss-banner{position:absolute;left:10px;right:10px;top:56px;background:#7a1f1f;color:#fff;padding:8px 12px;border-radius:8px;text-align:center}
+.ss-ticker{min-height:74px;background:#08101f;border:1px solid #2e4170;border-radius:0 0 10px 10px;padding:8px 12px;font-size:.95rem}
+.ss-ticker .old{opacity:.6}
+.ss-pad{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;touch-action:none;user-select:none}
+.ss-pad[hidden]{display:none}
+.ss-dpad{display:grid;grid-template-columns:repeat(3,48px);grid-template-rows:repeat(2,48px);gap:4px}
+.ss-dpad button{background:#17244a;color:#fff;border:1px solid #3b4f80;border-radius:10px;font-size:1.1rem}
+.ss-dpad [data-k=w]{grid-column:2;grid-row:1}.ss-dpad [data-k=a]{grid-column:1;grid-row:2}.ss-dpad [data-k=s]{grid-column:2;grid-row:2}.ss-dpad [data-k=d]{grid-column:3;grid-row:2}
+.ss-acts{display:flex;gap:8px}.ss-acts button{min-width:62px;min-height:52px;border-radius:10px;background:#2f6fd0;color:#fff;border:0;font-weight:700}
+@media(max-width:600px){.ss-panel{padding:10px}.ss-board{font-size:.82rem}}
+.ss-setup[hidden],.ss-stage[hidden]{display:none}
+.ss-setup input[type=radio]{width:auto;height:auto;appearance:auto;-webkit-appearance:radio;margin:0}
+.ss-setup fieldset legend{padding:0 6px}

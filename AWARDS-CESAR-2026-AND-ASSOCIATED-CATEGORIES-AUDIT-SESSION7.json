@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-29",
+  "source": "https://www.academie-cinema.org/mediatheque/2026-2/51e-ceremonie/paroles-de-laureats/",
+  "sourceContext": "2026 main awards: Academy 24 competitive plus one honorary; associated prizes distinct",
+  "associatedCategoryCollections": 5,
+  "associatedSourceWitnessRows": 56,
+  "associatedYearCoverage": {
+    "cesar-des-lyceens": {
+      "start": 2019,
+      "end": 2026,
+      "rows": 8
+    },
+    "daniel-toscan-du-plantier": {
+      "start": 2008,
+      "end": 2026,
+      "rows": 20
+    },
+    "cesar-techniques-trophy": {
+      "start": 2011,
+      "end": 2026,
+      "rows": 16
+    },
+    "cesar-techniques-innovation": {
+      "start": 2018,
+      "end": 2026,
+      "rows": 9
+    },
+    "cesar-techniques-special": {
+      "start": 2015,
+      "end": 2017,
+      "rows": 3
+    }
+  },
+  "mainCeremony2026SourceMatchedRecords": 25,
+  "mainCeremony2026IndexedRows": 25,
+  "allChecksPassed": true,
+  "errors": [],
+  "limits": [
+    "2026 main-ceremony roster and five associated prize histories are not full 1976–2026 main-ceremony certification",
+    "Retrospective Academy 2008–2024 producers index requires period-specific rechecking where archive source wording varies",
+    "Technical honours are in separate events; do not count them as main ceremony award categories."
+  ]
+}

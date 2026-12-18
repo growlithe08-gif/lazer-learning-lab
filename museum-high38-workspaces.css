@@ -1,0 +1,5 @@
+.high38-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}
+.high38-actions button{border:1px solid rgba(135,207,208,.55);border-radius:10px;background:#173744;color:#f2faf9;padding:.75rem 1.1rem;font:inherit;cursor:pointer}
+.high38-actions button:hover{background:#225263}
+.high38-actions button:focus-visible,.mich-tab:focus-visible{outline:3px solid #f2c47b;outline-offset:3px}
+@media(max-width:520px){.high38-actions button{flex:1 1 100%}}

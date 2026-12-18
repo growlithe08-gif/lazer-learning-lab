@@ -1,0 +1,961 @@
+{
+  "asOf": "2026-10-29",
+  "programme": "razzies",
+  "audit": "Eight first-party WINNER+category rosters 2018,2020–2026 plus full contemporary 2019 winners and separately corroborated three 2018 specials; NOT full 1981–2026 source inventory",
+  "years": 9,
+  "originalSourceCategoryWinners": 94,
+  "matched": 94,
+  "firstPartyCompleteCeremonyYears": 8,
+  "contemporaryFullWinnerCeremonyYears": 1,
+  "original2019SourceUnavailable": true,
+  "documented2018Specials": 3,
+  "independentSpecialsChecked": 3,
+  "full2018To2026YearScopes": 9,
+  "allMatched": true,
+  "errors": [],
+  "rows": [
+    {
+      "year": 2018,
+      "category": "worst-picture",
+      "sourceRecipient": "The Emoji Movie",
+      "siteRecipient": [
+        "The Emoji Movie"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-actor",
+      "sourceRecipient": "Tom Cruise",
+      "siteRecipient": [
+        "Tom Cruise"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-actress",
+      "sourceRecipient": "Tyler Perry",
+      "siteRecipient": [
+        "Tyler Perry"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Mel Gibson",
+      "siteRecipient": [
+        "Mel Gibson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Kim Basinger",
+      "siteRecipient": [
+        "Kim Basinger"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Any two obnoxious Emojis",
+      "siteRecipient": [
+        "Any two obnoxious Emojis"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Fifty Shades Darker",
+      "siteRecipient": [
+        "Fifty Shades Darker"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-director",
+      "sourceRecipient": "Tony Leondis",
+      "siteRecipient": [
+        "Tony Leondis"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "worst-screenplay",
+      "sourceRecipient": "The Emoji Movie",
+      "siteRecipient": [
+        "The Emoji Movie"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-newz.html"
+    },
+    {
+      "year": 2018,
+      "category": "redeemer",
+      "sourceRecipient": "A Safe Hollywood-Haven",
+      "siteRecipient": [
+        "A Safe Hollywood-Haven"
+      ],
+      "pass": true,
+      "source": "https://www.imdb.com/event/ev0000558/2018",
+      "sourceTier": "independent secondary/partner special honour"
+    },
+    {
+      "year": 2018,
+      "category": "barry-bumstead",
+      "sourceRecipient": "CHiPs",
+      "siteRecipient": [
+        "CHiPs"
+      ],
+      "pass": true,
+      "source": "https://www.imdb.com/event/ev0000558/2018",
+      "sourceTier": "independent secondary/partner special honour"
+    },
+    {
+      "year": 2018,
+      "category": "special-the-razzie-nominee-so-rotten-you-loved-it",
+      "sourceRecipient": "Baywatch",
+      "siteRecipient": [
+        "Baywatch"
+      ],
+      "pass": true,
+      "source": "https://editorial.rottentomatoes.com/article/rt-readers-vote-baywatch-the-razzie-nominee-so-rotten-they-loved-it/",
+      "sourceTier": "independent secondary/partner special honour"
+    },
+    {
+      "year": 2019,
+      "category": "worst-picture",
+      "sourceRecipient": "Holmes & Watson",
+      "siteRecipient": [
+        "Holmes & Watson"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-director",
+      "sourceRecipient": "Etan Cohen",
+      "siteRecipient": [
+        "Etan Cohen"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-actor",
+      "sourceRecipient": "Donald Trump",
+      "siteRecipient": [
+        "Donald Trump"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-actress",
+      "sourceRecipient": "Melissa McCarthy",
+      "siteRecipient": [
+        "Melissa McCarthy"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "John C. Reilly",
+      "siteRecipient": [
+        "John C. Reilly"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Kellyanne Conway",
+      "siteRecipient": [
+        "Kellyanne Conway"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Donald Trump",
+      "siteRecipient": [
+        "Donald Trump and his self perpetuating pettiness"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Holmes & Watson",
+      "siteRecipient": [
+        "Holmes & Watson"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Fifty Shades Freed",
+      "siteRecipient": [
+        "Fifty Shades Freed"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "redeemer",
+      "sourceRecipient": "Melissa McCarthy",
+      "siteRecipient": [
+        "Melissa McCarthy"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2019,
+      "category": "barry-bumstead",
+      "sourceRecipient": "Billionaire Boys Club",
+      "siteRecipient": [
+        "Billionaire Boys Club"
+      ],
+      "pass": true,
+      "source": "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+    },
+    {
+      "year": 2020,
+      "category": "worst-picture",
+      "sourceRecipient": "Cats",
+      "siteRecipient": [
+        "Cats"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-actor",
+      "sourceRecipient": "John Travolta",
+      "siteRecipient": [
+        "John Travolta"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-actress",
+      "sourceRecipient": "Hilary Duff",
+      "siteRecipient": [
+        "Hilary Duff"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Rebel Wilson",
+      "siteRecipient": [
+        "Rebel Wilson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "James Corden",
+      "siteRecipient": [
+        "James Corden"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Any two half-feline/half-human hairballs",
+      "siteRecipient": [
+        "Any two half-feline/half-human hairballs"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Cats",
+      "siteRecipient": [
+        "Cats"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-director",
+      "sourceRecipient": "Tom Hooper",
+      "siteRecipient": [
+        "Tom Hooper"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Rambo: Last Blood",
+      "siteRecipient": [
+        "Rambo: Last Blood"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "special-worst-reckless-disregard-for-human-life-and-public-property",
+      "sourceRecipient": "Rambo: Last Blood",
+      "siteRecipient": [
+        "Rambo: Last Blood"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2020,
+      "category": "redeemer",
+      "sourceRecipient": "Eddie Murphy",
+      "siteRecipient": [
+        "Eddie Murphy"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-picture",
+      "sourceRecipient": "Absolute Proof",
+      "siteRecipient": [
+        "Absolute Proof"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-actor",
+      "sourceRecipient": "Mike Lindell",
+      "siteRecipient": [
+        "Mike Lindell"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-actress",
+      "sourceRecipient": "Kate Hudson",
+      "siteRecipient": [
+        "Kate Hudson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Maddie Ziegler",
+      "siteRecipient": [
+        "Maddie Ziegler"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Rudy Giuliani",
+      "siteRecipient": [
+        "Rudy Giuliani"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Rudy Giuliani",
+      "siteRecipient": [
+        "Rudy Giuliani and his pants zipper"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-director",
+      "sourceRecipient": "Sia",
+      "siteRecipient": [
+        "Sia"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Dolittle",
+      "siteRecipient": [
+        "Dolittle"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "worst-screenplay",
+      "sourceRecipient": "365 Days",
+      "siteRecipient": [
+        "365 Days"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2021,
+      "category": "special-special-governors-award",
+      "sourceRecipient": "The Worst Calendar Year",
+      "siteRecipient": [
+        "The Worst Calendar Year EVER! (2020)"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-picture",
+      "sourceRecipient": "Diana the Musical",
+      "siteRecipient": [
+        "Diana the Musical"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-actor",
+      "sourceRecipient": "LeBron James",
+      "siteRecipient": [
+        "LeBron James"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-actress",
+      "sourceRecipient": "Jeanna de Waal",
+      "siteRecipient": [
+        "Jeanna de Waal"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Judy Kaye",
+      "siteRecipient": [
+        "Judy Kaye"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Jared Leto",
+      "siteRecipient": [
+        "Jared Leto"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "redeemer",
+      "sourceRecipient": "Will Smith",
+      "siteRecipient": [
+        "Will Smith"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "LeBron James",
+      "siteRecipient": [
+        "LeBron James and any Warner cartoon character (or Time Warner product) he dribbles on"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Space Jam: A New Legacy",
+      "siteRecipient": [
+        "Space Jam: A New Legacy"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-director",
+      "sourceRecipient": "Christopher Ashley",
+      "siteRecipient": [
+        "Christopher Ashley"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2022,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Diana the Musical",
+      "siteRecipient": [
+        "Diana the Musical"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-picture",
+      "sourceRecipient": "Blonde",
+      "siteRecipient": [
+        "Blonde"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-actor",
+      "sourceRecipient": "Jared Leto",
+      "siteRecipient": [
+        "Jared Leto"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-actress",
+      "sourceRecipient": "The Razzies",
+      "siteRecipient": [
+        "The Razzies"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "redeemer",
+      "sourceRecipient": "Colin Farrell",
+      "siteRecipient": [
+        "Colin Farrell"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Tom Hanks",
+      "siteRecipient": [
+        "Tom Hanks"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Adria Arjona",
+      "siteRecipient": [
+        "Adria Arjona"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Tom Hanks",
+      "siteRecipient": [
+        "Tom Hanks and his latex-laden face (and ludicrous accent)"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Pinocchio",
+      "siteRecipient": [
+        "Disney's Pinocchio"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-director",
+      "sourceRecipient": "Colson Baker",
+      "siteRecipient": [
+        "Colson Baker (aka Machine Gun Kelly) and Mod Sun"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2023,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Blonde",
+      "siteRecipient": [
+        "Blonde"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2024,
+      "category": "worst-picture",
+      "sourceRecipient": "Winnie-the-Pooh: Blood and Honey",
+      "siteRecipient": [
+        "Winnie-the-Pooh: Blood and Honey"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-actor",
+      "sourceRecipient": "Jon Voight",
+      "siteRecipient": [
+        "Jon Voight"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-actress",
+      "sourceRecipient": "Megan Fox",
+      "siteRecipient": [
+        "Megan Fox"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "redeemer",
+      "sourceRecipient": "Fran Drescher",
+      "siteRecipient": [
+        "Fran Drescher"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Megan Fox",
+      "siteRecipient": [
+        "Megan Fox"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Sylvester Stallone",
+      "siteRecipient": [
+        "Sylvester Stallone"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Pooh",
+      "siteRecipient": [
+        "Pooh and Piglet as Blood-Thirsty Slasher/Killers"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Winnie-the-Pooh: Blood and Honey",
+      "siteRecipient": [
+        "Winnie-the-Pooh: Blood and Honey"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-director",
+      "sourceRecipient": "Rhys Frake-Waterfield",
+      "siteRecipient": [
+        "Rhys Frake-Waterfield"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2024,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Winnie-the-Pooh: Blood and Honey",
+      "siteRecipient": [
+        "Winnie-the-Pooh: Blood and Honey"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razz-blogz/category/all"
+    },
+    {
+      "year": 2025,
+      "category": "worst-picture",
+      "sourceRecipient": "Madame Web",
+      "siteRecipient": [
+        "Madame Web"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-actor",
+      "sourceRecipient": "Jerry Seinfeld",
+      "siteRecipient": [
+        "Jerry Seinfeld"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-actress",
+      "sourceRecipient": "Dakota Johnson",
+      "siteRecipient": [
+        "Dakota Johnson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "redeemer",
+      "sourceRecipient": "Pamela Anderson",
+      "siteRecipient": [
+        "Pamela Anderson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "Jon Voight",
+      "siteRecipient": [
+        "Jon Voight"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Amy Schumer",
+      "siteRecipient": [
+        "Amy Schumer"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-director",
+      "sourceRecipient": "Francis Ford Coppola",
+      "siteRecipient": [
+        "Francis Ford Coppola"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "Joaquin Phoenix",
+      "siteRecipient": [
+        "Joaquin Phoenix & Lady Gaga"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "Joker: Folie",
+      "siteRecipient": [
+        "Joker: Folie à Deux"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2025,
+      "category": "worst-screenplay",
+      "sourceRecipient": "Madame Web",
+      "siteRecipient": [
+        "Madame Web"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-picture",
+      "sourceRecipient": "War of the Worlds",
+      "siteRecipient": [
+        "War of the Worlds"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-actor",
+      "sourceRecipient": "Ice Cube",
+      "siteRecipient": [
+        "Ice Cube"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-actress",
+      "sourceRecipient": "Rebel Wilson",
+      "siteRecipient": [
+        "Rebel Wilson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-supporting-actress",
+      "sourceRecipient": "Scarlet Rose Stallone",
+      "siteRecipient": [
+        "Scarlet Rose Stallone"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-supporting-actor",
+      "sourceRecipient": "All seven artificial dwarfs",
+      "siteRecipient": [
+        "All seven artificial dwarfs"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "redeemer",
+      "sourceRecipient": "Kate Hudson",
+      "siteRecipient": [
+        "Kate Hudson"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-screen-combo",
+      "sourceRecipient": "All Seven Artificial Dwarfs",
+      "siteRecipient": [
+        "All Seven Artificial Dwarfs"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-prequel-sequel",
+      "sourceRecipient": "War of the Worlds",
+      "siteRecipient": [
+        "War of the Worlds"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-director",
+      "sourceRecipient": "Rich Lee",
+      "siteRecipient": [
+        "Rich Lee"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    },
+    {
+      "year": 2026,
+      "category": "worst-screenplay",
+      "sourceRecipient": "War of the Worlds",
+      "siteRecipient": [
+        "War of the Worlds"
+      ],
+      "pass": true,
+      "source": "https://www.razzies.com/razzie-rewind/"
+    }
+  ]
+}

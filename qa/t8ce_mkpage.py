@@ -1,0 +1,17 @@
+import re,sys
+def mk(out,wing,wname,title,h1,lede,desc,datajs,cfgjs,eyebrow,extra_scripts=''):
+    t=open('efl.html',encoding='utf8').read()
+    t=t.replace('data-lab-wing="06"','data-lab-wing="%s"'%wing).replace('data-lab-page="efl.html"','data-lab-page="%s"'%out)
+    t=t.replace('efl.html',out)
+    t=re.sub(r'<title>.*?</title>','<title>%s · Lazer Learning Lab</title>'%title,t)
+    t=re.sub(r'(<meta name="description" content=")[^"]*','\\g<1>'+desc,t)
+    t=re.sub(r'(<meta property="og:title" content=")[^"]*','\\g<1>%s · Lazer Learning Lab'%title,t)
+    t=re.sub(r'(<meta property="og:description" content=")[^"]*','\\g<1>'+desc,t)
+    t=t.replace('efl-room.css','lll-catalogue.css')
+    t=t.replace('wing-experiences.html?wing=6','wing-experiences.html?wing=%s'%wing).replace('aria-label="Wing 06 · Sports &amp; Champions"','aria-label="Wing %s · %s"'%(wing,wname)).replace('<b>06</b><span>WING · Sports &amp; Champions</span>','<b>%s</b><span>WING · %s</span>'%(wing,wname))
+    t=re.sub(r'<span class="eyebrow">.*?</span><h1>.*?</h1><p class="lede">.*?</p>','<span class="eyebrow">%s</span><h1>%s</h1><p class="lede">%s</p>'%(eyebrow,h1,lede),t,1,flags=re.S)
+    t=t.replace('<div id="efl-root"></div>','<div id="cat-root"></div>')
+    t=re.sub(r'<script src="efl-data.js"></script>\s*<script src="efl-room.js"></script>','',t)
+    t=t.replace('</body>',datajs+'<script src="%s"></script><script src="lll-catalogue.js"></script>'%cfgjs+'</body>')
+    t=re.sub(r'<section class="lll-league-venues".*?</section>','',t,flags=re.S)
+    open(out,'w',encoding='utf8').write(t)

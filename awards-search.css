@@ -1,0 +1,18 @@
+.aws-bar{max-width:1100px;margin:18px auto;padding:16px 18px;border:1px solid var(--wing-accent,#D4AF37);border-radius:999px;background:#141A2E;color:#e8ecf7;position:relative;z-index:2}
+.aws-bar label{display:block;margin-bottom:8px}.aws-bar label span{color:#aab4d0;font-size:.9rem}
+.aws-bar input[type=search]{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:10px;border:1px solid #2a3558;background:#0B1021;color:#fff;font:inherit;font-size:1rem}
+.aws-bar input[type=search]:focus-visible{outline:2px solid #D4AF37;outline-offset:2px}
+.aws-status{margin:8px 0 0;color:#aab4d0;font-size:.9rem}
+.aws-tw{overflow-x:auto;margin-top:10px;border-radius:10px;border:1px solid #2a3558}
+.aws-t{width:100%;border-collapse:collapse;font-size:.92rem}.aws-t th,.aws-t td{padding:8px 10px;text-align:left;border-bottom:1px solid #222b49;vertical-align:top}
+.aws-t th{color:#D4AF37;font-weight:600;white-space:nowrap}.aws-t tr:hover td{background:#1b2340}
+.aws-name,.aws-more{text-decoration:none;font:inherit;cursor:pointer;color:#e8ecf7;background:none;border:0;padding:0;text-align:left;border-bottom:1px dotted #D4AF37}
+.aws-name:hover,.aws-name:focus-visible{color:#D4AF37;outline:none}
+.aws-more{border:1px solid #D4AF37;border-radius:999px;padding:7px 16px}
+dialog.aws-card-modal .aws-card{color:#e8ecf7}
+.aws-kicker{letter-spacing:.14em;font-size:.75rem;color:var(--wing-accent,#efa5d1);margin:0}
+.aws-card h3{font-size:clamp(1.6rem,4vw,2.4rem);margin:.2em 0}.aws-card h4{color:#D4AF37;margin:1.4em 0 .2em}
+.aws-sub{color:#c9d2ea;margin:0 0 .8em}.aws-facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:.4em 0}.aws-facts div{display:flex;gap:8px}.aws-facts dt{color:#aab4d0}.aws-facts dd{margin:0}
+.aws-foot{margin-top:1.6em;color:#aab4d0;font-size:.88rem}
+dialog.aws-card-modal .fig-close{background:#141A2E;color:#f4f2eb;border:1px solid rgba(212,175,55,.6);border-radius:50%;width:40px;height:40px;font-size:1.4rem;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.aws-name-btn{background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}.aws-name-btn:hover,.aws-name-btn:focus-visible{color:#e8b44f}

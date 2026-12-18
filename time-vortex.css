@@ -1,0 +1,57 @@
+/* T13 Time Machine vortex and arrival dispatch. Transform and opacity only; one spring curve. */
+.tv-overlay{position:fixed;inset:0;z-index:2147483000;overflow:hidden;cursor:pointer;
+  background:radial-gradient(circle at 50% 50%,#1a2640 0,#0b1220 46%,#05080f 100%);opacity:0;transition:opacity .22s cubic-bezier(.22,1,.36,1)}
+.tv-overlay.tv-go{opacity:1}
+.tv-overlay.tv-leave{opacity:0;transition-duration:.24s}
+.tv-overlay>*{position:absolute;left:50%;top:50%;translate:-50% -50%;pointer-events:none}
+.tv-overlay>.tv-flash{left:0;top:0;translate:none}
+/* a slow spiral of gold light, turning and drawing inward */
+.tv-spiral{width:180vmax;height:180vmax;border-radius:50%;opacity:.55;
+  background:repeating-conic-gradient(from 0deg,rgba(216,180,106,.0) 0deg,rgba(216,180,106,.22) 8deg,rgba(216,180,106,0) 18deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 6%,#000 22%,transparent 70%);mask:radial-gradient(circle,transparent 0 6%,#000 22%,transparent 70%);
+  transform:rotate(0) scale(1.15)}
+.tv-go .tv-spiral{animation:tv-spin 1.65s cubic-bezier(.55,0,.35,1) forwards}
+@keyframes tv-spin{to{transform:rotate(-540deg) scale(.35)}}
+/* hairline rings collapsing toward the centre, one after another */
+.tv-rings{width:1px;height:1px}
+.tv-ring{position:absolute;left:50%;top:50%;width:min(92vmin,820px);aspect-ratio:1;margin:calc(min(92vmin,820px) / -2) 0 0 calc(min(92vmin,820px) / -2);
+  border-radius:50%;border:1px solid rgba(232,206,150,.5);box-shadow:0 0 18px rgba(216,180,106,.18),inset 0 0 18px rgba(216,180,106,.12);
+  opacity:0;transform:scale(1.25) rotate(calc(var(--i) * 26deg))}
+.tv-go .tv-ring{animation:tv-ring 1.25s cubic-bezier(.6,0,.4,1) forwards;animation-delay:calc(var(--i) * 70ms)}
+@keyframes tv-ring{0%{opacity:0;transform:scale(1.25) rotate(calc(var(--i) * 26deg))}25%{opacity:.9}100%{opacity:0;transform:scale(.04) rotate(calc(var(--i) * 26deg + 220deg))}}
+.tv-core{width:22vmin;height:22vmin;border-radius:50%;background:radial-gradient(circle,#fff3d6 0,#e8c27a 22%,rgba(216,180,106,.25) 48%,transparent 70%);opacity:0;transform:scale(.4)}
+.tv-go .tv-core{animation:tv-core 1.65s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes tv-core{0%{opacity:0;transform:scale(.4)}55%{opacity:.85;transform:scale(1)}100%{opacity:1;transform:scale(1.6)}}
+/* the visitor's own explorer, pulled from the foreground into the core */
+.tv-avatar{width:120px;height:150px;transform:translate(0,34vh) scale(1.15);opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+.tv-go .tv-avatar{animation:tv-pull 1.35s cubic-bezier(.65,0,.35,1) .08s forwards}
+@keyframes tv-pull{0%{opacity:0;transform:translate(0,34vh) scale(1.15) rotate(0)}14%{opacity:1;transform:translate(0,26vh) scale(1.05) rotate(-6deg)}
+  60%{opacity:1;transform:translate(0,6vh) scale(.6) rotate(-220deg)}100%{opacity:0;transform:translate(0,0) scale(.04) rotate(-620deg)}}
+.tv-year{font:600 clamp(38px,8vw,96px)/1 'Playfair Display',Georgia,serif;color:#fff6e2;letter-spacing:-.02em;text-shadow:0 0 30px rgba(216,180,106,.6);opacity:0;transform:scale(.86)}
+.tv-go .tv-year{animation:tv-year .5s cubic-bezier(.22,1,.36,1) 1.05s forwards}
+@keyframes tv-year{to{opacity:1;transform:scale(1)}}
+.tv-flash{width:100%;height:100%;background:radial-gradient(circle,rgba(255,244,214,.95),rgba(255,244,214,0) 65%);opacity:0}
+.tv-go .tv-flash{animation:tv-flash .5s ease-out 1.25s forwards}
+@keyframes tv-flash{0%{opacity:0}45%{opacity:.85}100%{opacity:0}}
+.tv-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* arrival dispatch: a field card pinned at the top of the era */
+.tv-dispatch{position:relative;grid-column:1/-1;margin:0 0 16px;padding:18px 20px 16px;border-radius:16px;border:1px solid rgba(216,180,106,.55);
+  background:linear-gradient(180deg,rgba(23,32,54,.96),rgba(12,18,32,.97));box-shadow:0 1px 0 rgba(255,238,200,.12) inset,0 18px 40px rgba(0,0,0,.4);color:#f3ead7}
+.tv-dispatch::before{content:"";position:absolute;inset:6px;border-radius:11px;border:1px dashed rgba(216,180,106,.22);pointer-events:none}
+.tv-d-kicker{margin:0 0 4px;font:700 .7rem/1.2 'Manrope',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a}
+.tv-d-title{margin:0 0 12px;font:600 clamp(1.2rem,2.4vw,1.6rem)/1.2 'Playfair Display',Georgia,serif;color:#fff6e2}
+.tv-d-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px 18px;margin:0 0 14px}
+.tv-d-grid div{min-width:0}
+.tv-d-grid dt{font:700 .68rem/1.3 'Manrope',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#bfae8c;margin:0 0 3px}
+.tv-d-grid dd{margin:0;font-size:.95rem;line-height:1.45;color:#efe6d2}
+.tv-d-close{position:relative;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #d8b46a;background:#d8b46a;color:#1a1408;font:700 .85rem 'Manrope',system-ui,sans-serif;cursor:pointer;transition:transform .16s cubic-bezier(.22,1,.36,1),background-color .18s ease}
+.tv-d-close:active{transform:scale(.985)}
+.tv-d-close:focus-visible{outline:2px solid #fff3d6;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+  .tv-dispatch{animation:tv-d-in .42s cubic-bezier(.22,1,.36,1) both;clip-path:inset(0 0 0 0)}
+  .tv-dispatch.tv-out{animation:tv-d-out .2s cubic-bezier(.22,1,.36,1) forwards}
+}
+@keyframes tv-d-in{from{opacity:0;transform:translateY(10px);clip-path:inset(0 0 100% 0 round 16px)}to{opacity:1;transform:none;clip-path:inset(0 0 0 0 round 16px)}}
+@keyframes tv-d-out{to{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.tv-overlay{display:none}}

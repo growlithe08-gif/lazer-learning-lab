@@ -1,0 +1,73 @@
+{
+  "programme": "razzies",
+  "date": "2026-10-29",
+  "scope": "Five year-specific complete indexed rosters, 2018–2022; organiser-only whole ceremony award lists in 2020–2022, mixed source provenance in 2018–2019; no whole-program certificate",
+  "ceremonies": [
+    {
+      "year": 2018,
+      "yearIndexedRecords": 12,
+      "winnerMatches": 12,
+      "originalOrganiserWinnerMatches": 9,
+      "otherTierWinnerMatches": 3,
+      "sourceUrls": [
+        "https://www.razzies.com/razzie-rewind/",
+        "https://editorial.rottentomatoes.com/article/rt-readers-vote-baywatch-the-razzie-nominee-so-rotten-they-loved-it/",
+        "https://www.whowonwhen.cheneyweb.com/razzie-awards/2018"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "year": 2019,
+      "yearIndexedRecords": 11,
+      "winnerMatches": 11,
+      "originalOrganiserWinnerMatches": 10,
+      "otherTierWinnerMatches": 1,
+      "sourceUrls": [
+        "https://www.youtube.com/watch?v=2tIZPEXuY7g",
+        "https://www.comingsoon.net/movies/news/1043193-holmes-watson-named-worst-picture-at-2019-razzies"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "year": 2020,
+      "yearIndexedRecords": 11,
+      "winnerMatches": 11,
+      "originalOrganiserWinnerMatches": 11,
+      "otherTierWinnerMatches": 0,
+      "sourceUrls": [
+        "https://www.razzies.com/razzie-rewind/"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "year": 2021,
+      "yearIndexedRecords": 10,
+      "winnerMatches": 10,
+      "originalOrganiserWinnerMatches": 10,
+      "otherTierWinnerMatches": 0,
+      "sourceUrls": [
+        "https://www.razzies.com/razzie-rewind/"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "year": 2022,
+      "yearIndexedRecords": 10,
+      "winnerMatches": 10,
+      "originalOrganiserWinnerMatches": 10,
+      "otherTierWinnerMatches": 0,
+      "sourceUrls": [
+        "https://www.razzies.com/razzie-rewind/"
+      ],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "awardWinnerMatches": 54,
+  "fullHistoricalCertified": false,
+  "passed": true
+}

@@ -1,0 +1,4774 @@
+{
+  "asOf": "2026-10-28",
+  "officialSource": "https://www.brits.co.uk/history",
+  "sourceScope": "Official historical ceremony pages (1982–2025) plus distinct 1977 inaugural ceremony; separate 2026 winners page.",
+  "expectedCeremonies": 46,
+  "unavailableSourceYears": [
+    1977
+  ],
+  "officialArchiveWinnerPairs": 667,
+  "indexedCategories": 34,
+  "indexedWinnerRows": 659,
+  "officialEntriesWithSameYearIndexedRecipient": 643,
+  "officialEntriesWithoutSameYearIndexedRecipient": 24,
+  "sourceEntriesToInvestigate": [
+    {
+      "year": 1983,
+      "winner": "Barbara Streisand",
+      "category": "Best Selling Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Pete Townsend",
+      "category": "Life Acheivement",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1986,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Vernon Handley",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Bob Geldof",
+      "category": "Special Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1987,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1988,
+      "winner": "Aitkin & Waterman",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Tracy Chapman",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1990,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1991,
+      "winner": "Sir George Solti",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1995,
+      "winner": "Eddie Reader",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Lisa Lobe",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Pulp Ficton",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1996,
+      "winner": "Alanis Morrisette",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1999,
+      "winner": "Natalie Inbruglia",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 2003,
+      "winner": "Nora Jones",
+      "category": "International Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2005,
+      "winner": "Mike Skinner",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2009,
+      "winner": "Florence + The Machine",
+      "category": "Critic's Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2010,
+      "winner": "Florence + The Machine",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2014,
+      "winner": "Flood & Alan Moulder",
+      "category": "Best Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2015,
+      "winner": "Mark Ronson ft Bruno Mars - 'Uptown Funk'",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2017,
+      "winner": "Davie Bowie - Blackstar",
+      "category": "Mastercard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2019,
+      "winner": "Little Mix feat. Nicki Minaj - 'Woman Like Me'",
+      "category": "BRITISH ARTIST VIDEO OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2026,
+      "category": "Dance Act",
+      "winner": "Fred again.., Skepta, PlaqueBoyMax",
+      "source": "https://www.brits.co.uk/winners"
+    }
+  ],
+  "indexedRowsWithoutExactSameYearHistoricalRecipient": [
+    {
+      "year": 1983,
+      "categoryId": "album",
+      "categoryLabel": "British Album of the Year",
+      "winner": "Barbra Streisand",
+      "work": "Memories",
+      "qualifier": "Best-selling album (non-competitive)"
+    },
+    {
+      "year": 2010,
+      "categoryId": "album",
+      "categoryLabel": "British Album of the Year",
+      "winner": "Florence and the Machine",
+      "work": "Lungs",
+      "qualifier": ""
+    },
+    {
+      "year": 2020,
+      "categoryId": "album",
+      "categoryLabel": "British Album of the Year",
+      "winner": "Dave",
+      "work": "Psychodrama",
+      "qualifier": ""
+    },
+    {
+      "year": 2011,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Tinie Tempah featuring Labrinth",
+      "work": "Pass Out",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2014,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Rudimental featuring Ella Eyre",
+      "work": "Waiting All Night",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2015,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Mark Ronson featuring Bruno Mars",
+      "work": "Uptown Funk",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2017,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Little Mix",
+      "work": "Shout Out to My Ex",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2018,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Rag'n'Bone Man",
+      "work": "Human",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2019,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Calvin Harris & Dua Lipa",
+      "work": "One Kiss",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2021,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Harry Styles",
+      "work": "Watermelon Sugar",
+      "qualifier": "British Single"
+    },
+    {
+      "year": 2024,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Raye featuring 070 Shake",
+      "work": "Escapism",
+      "qualifier": ""
+    },
+    {
+      "year": 2025,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Charli XCX featuring Billie Eilish",
+      "work": "Guess",
+      "qualifier": ""
+    },
+    {
+      "year": 2026,
+      "categoryId": "song",
+      "categoryLabel": "Song of the Year (British Single)",
+      "winner": "Sam Fender and Olivia Dean",
+      "work": "Rein Me In",
+      "qualifier": ""
+    },
+    {
+      "year": 2022,
+      "categoryId": "international-song",
+      "categoryLabel": "International Song of the Year (2022–)",
+      "winner": "Olivia Rodrigo",
+      "work": "Good 4 U",
+      "qualifier": ""
+    },
+    {
+      "year": 2024,
+      "categoryId": "international-song",
+      "categoryLabel": "International Song of the Year (2022–)",
+      "winner": "Miley Cyrus",
+      "work": "Flowers",
+      "qualifier": ""
+    },
+    {
+      "year": 2026,
+      "categoryId": "international-song",
+      "categoryLabel": "International Song of the Year (2022–)",
+      "winner": "Rosé & Bruno Mars",
+      "work": "APT.",
+      "qualifier": ""
+    },
+    {
+      "year": 2026,
+      "categoryId": "dance",
+      "categoryLabel": "British Dance Act (1994–2004, 2022–)",
+      "winner": "Fred Again, Skepta & PlaqueBoyMax",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1986,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "David A. Stewart",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1987,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "David A. Stewart",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2009,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Bernard Butler",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2014,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Alan Moulder & Flood",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2020,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Fred Again",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2022,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Inflo",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2025,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "A. G. Cook",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2022,
+      "categoryId": "songwriter",
+      "categoryLabel": "Songwriter of the Year (2022–)",
+      "winner": "Ed Sheeran",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2023,
+      "categoryId": "songwriter",
+      "categoryLabel": "Songwriter of the Year (2022–)",
+      "winner": "Kid Harpoon",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2009,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Florence and the Machine",
+      "work": "",
+      "qualifier": "Critics' Choice"
+    },
+    {
+      "year": 2020,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Celeste",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2022,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Holly Humberstone",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2023,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "FLO",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2025,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Myles Smith",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 1986,
+      "categoryId": "outstanding-contribution",
+      "categoryLabel": "Outstanding Contribution to Music",
+      "winner": "Wham!",
+      "work": "",
+      "qualifier": "Joint"
+    },
+    {
+      "year": 2013,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "Elton John",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2016,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "David Bowie",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2016,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "Robbie Williams",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2025,
+      "categoryId": "global-success",
+      "categoryLabel": "Global Success Award",
+      "winner": "Sabrina Carpenter",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2013,
+      "categoryId": "special-other",
+      "categoryLabel": "Other one-off and special awards",
+      "winner": "War Child",
+      "work": "",
+      "qualifier": "Special Recognition"
+    },
+    {
+      "year": 1995,
+      "categoryId": "british-female",
+      "categoryLabel": "British Female Solo Artist (1977–2021)",
+      "winner": "Eddi Reader",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1995,
+      "categoryId": "international-breakthrough",
+      "categoryLabel": "International Breakthrough Act (1988–2012)",
+      "winner": "Lisa Loeb",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2016,
+      "categoryId": "video",
+      "categoryLabel": "British Video of the Year (1985–2002, 2014–2019)",
+      "winner": "One Direction",
+      "work": "Drag Me Down",
+      "qualifier": ""
+    },
+    {
+      "year": 2017,
+      "categoryId": "video",
+      "categoryLabel": "British Video of the Year (1985–2002, 2014–2019)",
+      "winner": "One Direction",
+      "work": "History",
+      "qualifier": ""
+    },
+    {
+      "year": 2018,
+      "categoryId": "video",
+      "categoryLabel": "British Video of the Year (1985–2002, 2014–2019)",
+      "winner": "Harry Styles",
+      "work": "Sign of the Times",
+      "qualifier": ""
+    },
+    {
+      "year": 2019,
+      "categoryId": "video",
+      "categoryLabel": "British Video of the Year (1985–2002, 2014–2019)",
+      "winner": "Little Mix featuring Nicki Minaj",
+      "work": "Woman Like Me",
+      "qualifier": "British Artist Video of the Year"
+    },
+    {
+      "year": 1986,
+      "categoryId": "classical",
+      "categoryLabel": "Classical Recording (1977–1993)",
+      "winner": "Nigel Kennedy",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1991,
+      "categoryId": "classical",
+      "categoryLabel": "Classical Recording (1977–1993)",
+      "winner": "Zubin Mehta",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1995,
+      "categoryId": "soundtrack",
+      "categoryLabel": "Soundtrack/Cast Recording (1985–2001)",
+      "winner": "Pulp Fiction",
+      "work": "",
+      "qualifier": ""
+    }
+  ],
+  "heuristicCategoryNameMapNotAProof": true,
+  "officialCategoryLabelsWithoutHeuristicMapping": [],
+  "sourceCategoryYearsWithoutMatchingIndexedCategory": [
+    {
+      "year": 1986,
+      "winner": "Bob Geldof",
+      "category": "Special Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1988,
+      "winner": "Tracy Chapman",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    }
+  ],
+  "indexedRowsWithoutSourceCategoryYear": [
+    {
+      "year": 1983,
+      "categoryId": "group",
+      "categoryLabel": "British Group (Group of the Year)",
+      "winner": "Dire Straits",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2006,
+      "categoryId": "breakthrough",
+      "categoryLabel": "British Breakthrough Act / Best New Artist",
+      "winner": "Arctic Monkeys",
+      "work": "",
+      "qualifier": "British Breakthrough Act"
+    },
+    {
+      "year": 1998,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Chris Potter, The Verve & Youth",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2009,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Bernard Butler",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2012,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Ethan Johns",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2020,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Fred Again",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2022,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "Inflo",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2025,
+      "categoryId": "producer",
+      "categoryLabel": "British Producer of the Year",
+      "winner": "A. G. Cook",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2022,
+      "categoryId": "songwriter",
+      "categoryLabel": "Songwriter of the Year (2022–)",
+      "winner": "Ed Sheeran",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2023,
+      "categoryId": "songwriter",
+      "categoryLabel": "Songwriter of the Year (2022–)",
+      "winner": "Kid Harpoon",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2025,
+      "categoryId": "songwriter",
+      "categoryLabel": "Songwriter of the Year (2022–)",
+      "winner": "Charli XCX",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2017,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Rag'n'Bone Man",
+      "work": "",
+      "qualifier": "Critics' Choice"
+    },
+    {
+      "year": 2020,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Celeste",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2022,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Holly Humberstone",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2023,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "FLO",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2025,
+      "categoryId": "critics-choice",
+      "categoryLabel": "Rising Star / Critics' Choice (2008–)",
+      "winner": "Myles Smith",
+      "work": "",
+      "qualifier": "Rising Star"
+    },
+    {
+      "year": 2013,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "Elton John",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2016,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "David Bowie",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2016,
+      "categoryId": "icon",
+      "categoryLabel": "Brits Icon / Global Icon",
+      "winner": "Robbie Williams",
+      "work": "",
+      "qualifier": "Brits Icon"
+    },
+    {
+      "year": 2014,
+      "categoryId": "global-success",
+      "categoryLabel": "Global Success Award",
+      "winner": "One Direction",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 2025,
+      "categoryId": "global-success",
+      "categoryLabel": "Global Success Award",
+      "winner": "Sabrina Carpenter",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1994,
+      "categoryId": "special-other",
+      "categoryLabel": "Other one-off and special awards",
+      "winner": "Meat Loaf",
+      "work": "",
+      "qualifier": "Best Selling Album & Single Act"
+    },
+    {
+      "year": 2013,
+      "categoryId": "special-other",
+      "categoryLabel": "Other one-off and special awards",
+      "winner": "War Child",
+      "work": "",
+      "qualifier": "Special Recognition"
+    },
+    {
+      "year": 1983,
+      "categoryId": "british-male",
+      "categoryLabel": "British Male Solo Artist (1977–2021)",
+      "winner": "Paul McCartney",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1983,
+      "categoryId": "british-female",
+      "categoryLabel": "British Female Solo Artist (1977–2021)",
+      "winner": "Kim Wilde",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1989,
+      "categoryId": "international-female",
+      "categoryLabel": "International Female Solo Artist (1989–2021)",
+      "winner": "Tracy Chapman",
+      "work": "",
+      "qualifier": ""
+    },
+    {
+      "year": 1992,
+      "categoryId": "classical",
+      "categoryLabel": "Classical Recording (1977–1993)",
+      "winner": "Georg Solti",
+      "work": "",
+      "qualifier": ""
+    }
+  ],
+  "officialEntries": [
+    {
+      "year": 1982,
+      "winner": "Adam & The Ants",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "Randy Crawford",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "The Police",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "Cliff Richard",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "The Human League",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "Martin Rushent",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "Soft Cell",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "Simon Rattle",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1982,
+      "winner": "John Lennon",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1982/"
+    },
+    {
+      "year": 1983,
+      "winner": "Yazoo",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Trevor Horn",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Dexys Midnight Runners",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "John Williams",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "",
+      "category": "Best International Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Kid Creole",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Barbara Streisand",
+      "category": "Best Selling Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Pete Townsend",
+      "category": "Life Acheivement",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "The Beatles",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Paul McCartney",
+      "category": "Sony Trophy for Technical Excellence",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1983,
+      "winner": "Chris Wright",
+      "category": "Special Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1983/"
+    },
+    {
+      "year": 1984,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Culture Club",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "David Bowie",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Paul Young",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Steve Levine",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Culture Club",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Kiri Te Kanawa",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Michael Jackson",
+      "category": "Best International Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Michael Jackson",
+      "category": "Best Selling Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "",
+      "category": "Best Selling Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "George Martin",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1984,
+      "winner": "Spandau Ballet",
+      "category": "Sony Trophy for Technical Excellence",
+      "source": "https://www.brits.co.uk/history/the-brits-1984/"
+    },
+    {
+      "year": 1985,
+      "winner": "Sade",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "",
+      "category": "Best British Comedy Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Alison Moyet",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Wham",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Paul Young",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Frankie Goes To Hollywood",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Trevor Horn",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Frankie Goes To Hollywood",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Duran Duran",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Christopher Hogwood",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Neil",
+      "category": "Best Comedy Record",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "",
+      "category": "Best International Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Prince",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Purple Rain",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "The Police",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1985,
+      "winner": "Bob Geldof",
+      "category": "Special Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1985/"
+    },
+    {
+      "year": 1986,
+      "winner": "Phil Collins",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Dire Straits",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Phil Collins",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Go West",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Tears For Fears",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Paul Young",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Vernon Handley",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Huey Lewis & The News",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Bruce Springsteen",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Elton John",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1986,
+      "winner": "Bob Geldof",
+      "category": "Special Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1986/"
+    },
+    {
+      "year": 1987,
+      "winner": "Dire Straits",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Kate Bush",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Five Star",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Peter Gabriel",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "The Housemartins",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Pet Shop Boys",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Peter Gabriel",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Julian Lloyd Webber",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "The Bangles",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Paul Simon",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Top Gun",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1987,
+      "winner": "Eric Clapton",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1987/"
+    },
+    {
+      "year": 1988,
+      "winner": "Sting",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Alison Moyet",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Pet Shop Boys",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "George Michael",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Wet Wet Wet",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Aitkin & Waterman",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Rick Astley",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "New Order",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Vernon Handley",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Tracy Chapman",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "U2",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Terence Trent D'Arby",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Michael Jackson",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "",
+      "category": "Best Music Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "Phantom Of The Opera",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1988,
+      "winner": "The Who",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1988/"
+    },
+    {
+      "year": 1989,
+      "winner": "Fairground Attraction",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Erasure",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Phil Collins",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Bros",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Fairground Attraction",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Trevor Pinnock",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "U2",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Michael Jackson",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Tracy Chapman",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Michael Jackson",
+      "category": "Best Music Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Buster",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1989,
+      "winner": "Cliff Richard",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1989/"
+    },
+    {
+      "year": 1990,
+      "winner": "Fine Young Cannibals",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Fine Young Cannibals",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Phil Collins",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Lisa Stansfield",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Dave Stewart",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Phil Collins",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "The Cure",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Simon Rattle",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "",
+      "category": "Best International Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "U2",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Neneh Cherry",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Neneh Cherry",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "",
+      "category": "Best Music Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Batman",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1990,
+      "winner": "Queen",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1990/"
+    },
+    {
+      "year": 1991,
+      "winner": "George Michael",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Lisa Stansfield",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "The Cure",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Elton John",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Betty Boo",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Chris Thomas",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Depeche Mode",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "The Beautiful South",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Sir George Solti",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Sinead O'Connor",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "INXS",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Michael Hutchence",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "MC Hammer",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Twin Peaks",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1991,
+      "winner": "Status Quo",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1991/"
+    },
+    {
+      "year": 1992,
+      "winner": "Seal",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Lisa Stansfield",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Simply Red",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Seal",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Beverley Craven",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Trevor Horn",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Queen",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Seal",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "REM",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "PM Dawn",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Prince",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "The Commitments",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1992,
+      "winner": "Freddie Mercury",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1992/"
+    },
+    {
+      "year": 1993,
+      "winner": "Annie Lennox",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Simply Red",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Mick Hucknall",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Tasmin Archer",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Peter Gabriel",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Take That",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Shakespears Sister",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Nigel Kennedy",
+      "category": "Best Classical Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "REM",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Nirvana",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Prince",
+      "category": "Best International Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "U2",
+      "category": "Best Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Wayne's World",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "",
+      "category": "Most Successful Live",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1993,
+      "winner": "Rod Stewart",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1993/"
+    },
+    {
+      "year": 1994,
+      "winner": "Stereo MCs",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "M People",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Dina Carroll",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Stereo MCs",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Sting",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Gabrielle",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Brian Eno",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Take That",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Take That",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Bjork",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Crowded House",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Lenny Kravitz",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Bjork",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "",
+      "category": "Best Selling Single of",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "The Bodyguard",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1994,
+      "winner": "Van Morrison",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1994/"
+    },
+    {
+      "year": 1995,
+      "winner": "Blur",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "M People",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Eddie Reader",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Blur",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Paul Weller",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Oasis",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Nellee Hooper",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Blur",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Blur",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "k.d. lang",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "REM",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Prince",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Lisa Lobe",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Pulp Ficton",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1995,
+      "winner": "Elton John",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1995/"
+    },
+    {
+      "year": 1996,
+      "winner": "Michael Jackson",
+      "category": "Artist Of A Generation",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Oasis",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Massive Attack",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Annie Lennox",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Oasis",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Paul Weller",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Supergrass",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Brian Eno",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Take That",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Oasis",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Bjork",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Bon Jovi",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Prince",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Alanis Morrisette",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "Batman Forever",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "",
+      "category": "Freddie Mercury",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "David Bowie",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1996,
+      "winner": "The Help Album For The Charity War Child",
+      "category": "The Freddie Mercury Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1996/"
+    },
+    {
+      "year": 1997,
+      "winner": "Manic Street Preachers",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Prodigy",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Gabrielle",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Manic Street Preachers",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "George Michael",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Kula Shaker",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "John Leckie",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Spice Girls",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Spice Girls",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Sheryl Crow",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Fugees",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Beck",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Robert Miles",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Trainspotting",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1997,
+      "winner": "Bee Gees",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1997/"
+    },
+    {
+      "year": 1998,
+      "winner": "The Verve",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Prodigy",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Shola Ama",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "The Verve",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Finley Quaye",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Stereophonics",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "",
+      "category": "Best British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "All Saints",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "All Saints",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Bjork",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "U2",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Jon Bon Jovi",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "eels",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "",
+      "category": "Best Selling British",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Spice Girls",
+      "category": "Best Selling British Album Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "The Full Monty",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "",
+      "category": "Freddie Mercury",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Fleetwood Mac",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1998,
+      "winner": "Elton John",
+      "category": "The Freddie Mercury Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1998/"
+    },
+    {
+      "year": 1999,
+      "winner": "Manic Street Preachers",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Fatboy Slim",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Des'ree",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Manic Street Preachers",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Robbie Williams",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Belle & Sebastian",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Robbie Williams",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Robbie Williams",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Natalie Imbruglia",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Corrs",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Beck",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Natalie Inbruglia",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Titanic",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "",
+      "category": "Freddie Mercury",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Eurythmics",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 1999,
+      "winner": "Jubilee 2000",
+      "category": "The Freddie Mercury Award",
+      "source": "https://www.brits.co.uk/history/the-brits-1999/"
+    },
+    {
+      "year": 2000,
+      "winner": "Travis",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Chemical Brothers",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Beth Orton",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Travis",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Tom Jones",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "S Club 7",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Five",
+      "category": "Best British Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Robbie Williams",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Robbie Williams",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Macy Gray",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "TLC",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Beck",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Macy Gray",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Steps",
+      "category": "Best Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "",
+      "category": "Best Selling British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Notting Hill",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "Spice Girls",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2000,
+      "winner": "",
+      "category": "Pre Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2000/"
+    },
+    {
+      "year": 2001,
+      "winner": "Coldplay",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Fatboy Slim",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Sonique",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Coldplay",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Robbie Williams",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "A1",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Robbie Williams",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Robbie Williams",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Madonna",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "U2",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Eminem",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Kelis",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "Westlife",
+      "category": "Best Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "American Beauty",
+      "category": "Best Soundtrack/Cast Recording",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "U2",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2001,
+      "winner": "",
+      "category": "Pre Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2001/"
+    },
+    {
+      "year": 2002,
+      "winner": "Dido",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Basement Jaxx",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Dido",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Travis",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Robbie Williams",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Blue",
+      "category": "Best British Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "S Club 7",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "So Solid Crew",
+      "category": "Best British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Kylie Minogue",
+      "category": "Best International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Kylie Minogue",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Destiny's Child",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Shaggy",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "The Strokes",
+      "category": "Best International Newcomer",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Westlife",
+      "category": "Best Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "Sting",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2002,
+      "winner": "",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2002/"
+    },
+    {
+      "year": 2003,
+      "winner": "Coldplay",
+      "category": "Best British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "",
+      "category": "Best British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Sugababes",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Ms Dynamite",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Coldplay",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Robbie Williams",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Liberty X",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "",
+      "category": "Best British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Eminem",
+      "category": "Best International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Norah Jones",
+      "category": "Best International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Pink",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Red Hot Chili Peppers",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Eminem",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Blue",
+      "category": "Best Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Will Young",
+      "category": "British Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Ms Dynamite",
+      "category": "British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Nora Jones",
+      "category": "International Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "Tom Jones",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2003,
+      "winner": "",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2003/"
+    },
+    {
+      "year": 2004,
+      "winner": "",
+      "category": "Best British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Basement Jaxx",
+      "category": "Best British Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Dido",
+      "category": "Best British Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "The Darkness",
+      "category": "Best British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Daniel Bedingfield",
+      "category": "Best British Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "",
+      "category": "Best British Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Dido",
+      "category": "Best British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "",
+      "category": "Best British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Justin Timberlake",
+      "category": "Best International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "",
+      "category": "Best International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Beyonce",
+      "category": "Best International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "The White Stripes",
+      "category": "Best International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Justin Timberlake",
+      "category": "Best International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Busted",
+      "category": "Best Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Busted",
+      "category": "British Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "The Darkness",
+      "category": "British Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Lemar",
+      "category": "British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "50 Cent",
+      "category": "International Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "The Darkness",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "Duran Duran",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2004,
+      "winner": "",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2004/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Keane",
+      "category": "British Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Joss Stone",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Franz Ferdinand",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Muse",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Mike Skinner",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "McFly",
+      "category": "British Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Franz Ferdinand",
+      "category": "British Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Will Young",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Joss Stone",
+      "category": "British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "BRITs 25 - Best Song Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Robbie Williams",
+      "category": "BRITs 25 Best Song Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Scissor Sisters",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Scissor Sisters",
+      "category": "International Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Gwen Stefani",
+      "category": "International Female",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Scissor Sisters",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Eminem",
+      "category": "International Male",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Keane",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "Bob Geldof",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2005,
+      "winner": "",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2005/"
+    },
+    {
+      "year": 2006,
+      "winner": "",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "KT Tunstall",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Kaiser Chiefs",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Kaiser Chiefs",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "James Blunt",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Kaiser Chiefs",
+      "category": "British Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Coldplay",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Lemar",
+      "category": "British Urban Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Green Day",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Jack Johnson",
+      "category": "International Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Madonna",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Green Day",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Kanye West",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Coldplay",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "Paul Weller",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "",
+      "category": "Outstanding Contribution To Music",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2006,
+      "winner": "James Blunt",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2006/"
+    },
+    {
+      "year": 2007,
+      "winner": "The Fratellis",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Amy Winehouse",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Arctic Monkeys",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Muse",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "James Morrison",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Take That",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "The Killers",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Orson",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Nelly Furtado",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "The Killers",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Justin Timberlake",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Arctic Monkeys",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "Oasis",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2007,
+      "winner": "",
+      "category": "Outstanding Contribution To Music",
+      "source": "https://www.brits.co.uk/history/the-brits-2007/"
+    },
+    {
+      "year": 2008,
+      "winner": "Mika",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Kate Nash",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Arctic Monkeys",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Take That",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Mark Ronson",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Take That",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Adele",
+      "category": "Critic's Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Foo Fighters",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Kylie Minogue",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Foo Fighters",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Kanye West",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Arctic Monkeys",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "Paul McCartney",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2008,
+      "winner": "",
+      "category": "Outstanding Contribution To Music",
+      "source": "https://www.brits.co.uk/history/the-brits-2008/"
+    },
+    {
+      "year": 2009,
+      "winner": "Duffy",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Duffy",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Elbow",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Iron Maiden",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Paul Weller",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Girls Aloud",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Florence + The Machine",
+      "category": "Critic's Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Kings Of Leon",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Katy Perry",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Kings Of Leon",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Kanye West",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Duffy",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2009,
+      "winner": "Pet Shop Boys",
+      "category": "Outstanding Contribution",
+      "source": "https://www.brits.co.uk/history/the-brits-2009/"
+    },
+    {
+      "year": 2010,
+      "winner": "JLS",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Lily Allen",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Kasabian",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Dizzee Rascal",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Paul Epworth",
+      "category": "British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "JLS",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Oasis",
+      "category": "BRITs Album of 30 Years",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Ellie Goulding",
+      "category": "Critics' Choice",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Lady Gaga",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Lady Gaga",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Lady Gaga",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Jay-Z",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Florence + The Machine",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Robbie Williams",
+      "category": "Outstanding Contribution Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2010,
+      "winner": "Spice Girls",
+      "category": "The BRITs Hits 30",
+      "source": "https://www.brits.co.uk/history/the-brits-2010/"
+    },
+    {
+      "year": 2011,
+      "winner": "Tinie Tempah",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Laura Marling",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Take That",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Plan B",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Markus Dravs",
+      "category": "British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Tinie Tempah",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Jessie J",
+      "category": "Critics’ Choice",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Arcade Fire",
+      "category": "International Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Justin Bieber",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Rihanna",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Arcade Fire",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Cee Lo Green",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2011,
+      "winner": "Mumford & Sons",
+      "category": "MasterCard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2011/"
+    },
+    {
+      "year": 2012,
+      "winner": "Ed Sheeran",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Adele",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Coldplay",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Ed Sheeran",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "",
+      "category": "British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "One Direction",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Emeli Sandé",
+      "category": "Critics Choice",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Lana Del Rey",
+      "category": "International Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Rihanna",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Foo Fighters",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Bruno Mars",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Adele",
+      "category": "MasterCard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "Blur",
+      "category": "Outstanding Contribution to Music",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2012,
+      "winner": "",
+      "category": "Ryan Adams",
+      "source": "https://www.brits.co.uk/history/the-brits-2012/"
+    },
+    {
+      "year": 2013,
+      "winner": "Ben Howard",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Emeli Sandé",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Mumford & Sons",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Coldplay",
+      "category": "British Live Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Ben Howard",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Paul Epworth",
+      "category": "British Producer of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Adele",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "One Direction",
+      "category": "BRITs Global Success Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Tom Odell",
+      "category": "Critics' Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Lana Del Rey",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "The Black Keys",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Frank Ocean",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2013,
+      "winner": "Emeli Sandé",
+      "category": "Mastercard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2013/"
+    },
+    {
+      "year": 2014,
+      "winner": "Flood & Alan Moulder",
+      "category": "Best Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Bastille",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Ellie Goulding",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Arctic Monkeys",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "David Bowie",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Rudimental",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "One Direction",
+      "category": "British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Sam Smith",
+      "category": "Critics' Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Lorde",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Daft Punk",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Bruno Mars",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2014,
+      "winner": "Arctic Monkeys",
+      "category": "MasterCard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2014/"
+    },
+    {
+      "year": 2015,
+      "winner": "Sam Smith",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Paloma Faith",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Royal Blood",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Ed Sheeran",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Paul Epworth",
+      "category": "British Producer",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Mark Ronson ft Bruno Mars - 'Uptown Funk'",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "One Direction",
+      "category": "British Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Sam Smith",
+      "category": "BRITs Global Success Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "James Bay",
+      "category": "Critics' Choice Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Taylor Swift",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Foo Fighters",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Pharrell Williams",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2015,
+      "winner": "Ed Sheeran - 'X'",
+      "category": "MasterCard British Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2015/"
+    },
+    {
+      "year": 2016,
+      "winner": "One Direction - 'Drag Me Down'",
+      "category": "British Artist Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Catfish and the Bottlemen",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Adele",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Coldplay",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "James Bay",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Charlie Andrew",
+      "category": "British Producer of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Adele - 'Hello'",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Jack Garratt",
+      "category": "Critics' Choice",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Adele",
+      "category": "Global Success",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Björk",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Tame Impala",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Justin Bieber",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2016,
+      "winner": "Adele - 25",
+      "category": "MasterCard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2016/"
+    },
+    {
+      "year": 2017,
+      "winner": "One Direction - 'History'",
+      "category": "British Artist Video",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Rag'N'Bone Man",
+      "category": "British Breakthrough Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Emeli Sandé",
+      "category": "British Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "The 1975",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "David Bowie",
+      "category": "British Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Little Mix - 'Shout Out To My Ex'",
+      "category": "British Single",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Adele",
+      "category": "BRITs Global Success Award",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Beyoncé",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "A Tribe Called Quest",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Drake",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2017,
+      "winner": "Davie Bowie - Blackstar",
+      "category": "Mastercard British Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2017/"
+    },
+    {
+      "year": 2018,
+      "winner": "Harry Styles - 'Sign Of The Times'",
+      "category": "BRITISH ARTIST VIDEO OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Dua Lipa",
+      "category": "BRITISH BREAKTHROUGH ACT",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Dua Lipa",
+      "category": "BRITISH FEMALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Gorillaz",
+      "category": "BRITISH GROUP",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Stormzy",
+      "category": "BRITISH MALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Steve Mac",
+      "category": "BRITISH PRODUCER OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Rag'n'Bone Man - 'Human'",
+      "category": "BRITISH SINGLE",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Ed Sheeran",
+      "category": "BRITs GLOBAL SUCCESS AWARD",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Jorja Smith",
+      "category": "CRITICS’ CHOICE",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Lorde",
+      "category": "INTERNATIONAL FEMALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Foo Fighters",
+      "category": "INTERNATIONAL GROUP",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Kendrick Lamar",
+      "category": "INTERNATIONAL MALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2018,
+      "winner": "Stormzy - 'Gang Signs & Prayer'",
+      "category": "MASTERCARD BRITISH ALBUM OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2018/"
+    },
+    {
+      "year": 2019,
+      "winner": "Little Mix feat. Nicki Minaj - 'Woman Like Me'",
+      "category": "BRITISH ARTIST VIDEO OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Tom Walker",
+      "category": "BRITISH BREAKTHROUGH ACT",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Jorja Smith",
+      "category": "BRITISH FEMALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "The 1975",
+      "category": "BRITISH GROUP",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "George Ezra",
+      "category": "BRITISH MALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Calvin Harris",
+      "category": "BRITISH PRODUCER OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Calvin Harris & Dua Lipa - 'One Kiss'",
+      "category": "BRITISH SINGLE",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Sam Fender",
+      "category": "CRITICS' CHOICE",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Ed Sheeran",
+      "category": "GLOBAL SUCCESS AWARD",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Ariana Grande",
+      "category": "INTERNATIONAL FEMALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "The Carters",
+      "category": "INTERNATIONAL GROUP",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Drake",
+      "category": "INTERNATIONAL MALE SOLO ARTIST",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "The 1975 - 'A Brief Inquiry into Online Relationships'",
+      "category": "MASTERCARD BRITISH ALBUM OF THE YEAR",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2019,
+      "winner": "Pink",
+      "category": "OUTSTANDING CONTRIBUTION TO MUSIC AWARD",
+      "source": "https://www.brits.co.uk/history/the-brits-2019/"
+    },
+    {
+      "year": 2020,
+      "winner": "Foals",
+      "category": "Best Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Lewis Capaldi",
+      "category": "Best New Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Mabel",
+      "category": "Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Billie Eilish",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Tyler, the Creator",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Stormzy",
+      "category": "Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Dave - 'Psychodrama'",
+      "category": "Mastercard Album Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2020,
+      "winner": "Lewis Capaldi - 'Someone You Loved'",
+      "category": "Song of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2020/"
+    },
+    {
+      "year": 2021,
+      "winner": "Arlo Parks",
+      "category": "Breakthrough Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Little Mix",
+      "category": "British Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Harry Styles - Watermelon Sugar",
+      "category": "British Single with Mastercard",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Taylor Swift",
+      "category": "BRITs Global Icon",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Griff",
+      "category": "BRITs Rising Star",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Dua Lipa",
+      "category": "Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Billie Eilish",
+      "category": "International Female Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "HAIM",
+      "category": "International Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "The Weeknd",
+      "category": "International Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "J Hus",
+      "category": "Male Solo Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2021,
+      "winner": "Dua Lipa - Future Nostalgia",
+      "category": "Mastercard Album",
+      "source": "https://www.brits.co.uk/history/the-brits-2021/"
+    },
+    {
+      "year": 2022,
+      "winner": "Adele",
+      "category": "Artist of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Becky Hill",
+      "category": "Best Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Wolf Alice",
+      "category": "Best Group",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Dave",
+      "category": "Best Hip Hop/Grime/Rap Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Little Simz",
+      "category": "Best New Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Dua Lipa",
+      "category": "Best Pop/R&B Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Sam Fender",
+      "category": "Best Rock/Alternative Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Billie Eilish",
+      "category": "International Artist of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Silk Sonic",
+      "category": "International Group of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Olivia Rodrigo - good 4 u",
+      "category": "International Song of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Adele - 30",
+      "category": "Mastercard Album of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2022,
+      "winner": "Adele - Easy On Me",
+      "category": "Song of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2022/"
+    },
+    {
+      "year": 2023,
+      "winner": "Harry Styles",
+      "category": "Artist of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Becky Hill",
+      "category": "Best Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Aitch",
+      "category": "Best Hip Hop/Grime/Rap Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Wet Leg",
+      "category": "Best New Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Harry Styles",
+      "category": "Best Pop/R&B Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "The 1975",
+      "category": "Best Rock/Alternative Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Wet Leg",
+      "category": "Group of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Beyoncé",
+      "category": "International Artist of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Fontaines D.C.",
+      "category": "International Group of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Beyoncé - Break My Soul",
+      "category": "International Song of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Harry Styles - Harry's House",
+      "category": "Mastercard Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "David Guetta",
+      "category": "Producer of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2023,
+      "winner": "Harry Styles - As It Was",
+      "category": "Song of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2023/"
+    },
+    {
+      "year": 2024,
+      "winner": "Bring Me The Horizon",
+      "category": "Alternative/Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE",
+      "category": "Artist of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE",
+      "category": "Best New Artist in association with TRESemme",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Calvin Harris",
+      "category": "Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Kylie Minogue",
+      "category": "Global Icon",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Jungle",
+      "category": "Group of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "CASISDEAD",
+      "category": "Hip Hop/Grime/Rap Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "SZA",
+      "category": "International Artist of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "boygenius",
+      "category": "International Group of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Miley Cyrus - Flowers",
+      "category": "International Song of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE - My 21st Century Blues",
+      "category": "Mastercard Album of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Dua Lipa",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "Chase & Status",
+      "category": "Producer of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE",
+      "category": "R&B Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "The Last Dinner Party",
+      "category": "Rising Star",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE ft. 070 Shake - Escapism.",
+      "category": "Song of the Year with Mastercard",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2024,
+      "winner": "RAYE",
+      "category": "Songwriter of the Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2024/"
+    },
+    {
+      "year": 2025,
+      "winner": "Sam Fender",
+      "category": "Alternative/Rock Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Charli xcx",
+      "category": "Artist Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "The Last Dinner Party",
+      "category": "Best New Artist",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Charli xcx",
+      "category": "Dance Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Ezra Collective",
+      "category": "Group Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Stormzy",
+      "category": "Hip Hop/Grime/Rap Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Chappell Roan",
+      "category": "International Artist Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Fontaines D.C.",
+      "category": "International Group Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Chappell Roan - Good Luck, Babe!",
+      "category": "International Song Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Charli xcx - BRAT",
+      "category": "Mastercard Album Of The Year",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "JADE",
+      "category": "Pop Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "RAYE",
+      "category": "R&B Act",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2025,
+      "winner": "Charli xcx - Guess, Feat. Billie Eilish",
+      "category": "Song Of The Year With Mastercard",
+      "source": "https://www.brits.co.uk/history/the-brits-2025/"
+    },
+    {
+      "year": 2026,
+      "category": "Mastercard Album of the Year",
+      "winner": "Olivia Dean - The Art of Loving",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Artist of the Year",
+      "winner": "Olivia Dean",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Song of the Year",
+      "winner": "Sam Fender (with Olivia Dean) - Rein Me In",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Group of the Year",
+      "winner": "Wolf Alice",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Breakthrough Artist",
+      "winner": "Lola Young",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "International Artist of the Year",
+      "winner": "ROSALÍA",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "International Song of the Year",
+      "winner": "ROSÉ & Bruno Mars - APT.",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "International Group of the Year",
+      "winner": "Geese",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Alternative/Rock Act",
+      "winner": "Sam Fender",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Hip Hop/Grime/Rap Act",
+      "winner": "Dave",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Dance Act",
+      "winner": "Fred again.., Skepta, PlaqueBoyMax",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Pop Act",
+      "winner": "Olivia Dean",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "R&B Act",
+      "winner": "SAULT",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Critics' Choice",
+      "winner": "Jacob Alon",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Outstanding Contribution To Music",
+      "winner": "Mark Ronson",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Songwriter of the Year",
+      "winner": "Noel Gallagher",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Producer of the Year",
+      "winner": "PinkPantheress",
+      "source": "https://www.brits.co.uk/winners"
+    },
+    {
+      "year": 2026,
+      "category": "Lifetime Achievement",
+      "winner": "Ozzy Osbourne",
+      "source": "https://www.brits.co.uk/winners"
+    }
+  ],
+  "certification": {
+    "historyComplete": false,
+    "yearCategoryMappingVerified": false,
+    "winnersVerified": false,
+    "reason": "Raw official archive inventory only; must independently verify each category-year, aliases, 1977 separately, 2026 ceremony, absent awards, mixed recipient/work credits, and potential source/archive omissions."
+  }
+}

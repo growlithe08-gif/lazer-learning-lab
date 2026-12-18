@@ -1,0 +1,36 @@
+/* T25: carved memorial plaques (makers, date of passing) and biographical slates (moments, date of birth) */
+body[data-archive-kind] .archive-grid{gap:1.25rem}
+/* ---- carved limestone plaque ---- */
+body[data-archive-kind="makers"] .archive-person{border-radius:10px!important;border:0!important;padding:1.6rem 1.1rem 1.1rem;color:#2b2620!important;
+ background:radial-gradient(120% 80% at 30% 0,rgba(255,255,255,.35),transparent 60%),repeating-linear-gradient(115deg,rgba(0,0,0,.025) 0 2px,transparent 2px 7px),linear-gradient(160deg,#d9d2c3,#b9b0a0 70%,#a89f8f)!important;
+ box-shadow:inset 0 0 0 6px #c9c0ae,inset 0 0 0 7px rgba(60,50,40,.35),inset 0 2px 0 7px rgba(255,255,255,.35),0 14px 0 -4px #3b352d,0 22px 34px -12px #000b!important}
+body[data-archive-kind="makers"] .archive-person::before{content:'';width:46px;height:8px;margin:0 0 .5rem;background:radial-gradient(circle at 4px 4px,#8a6d3a 3px,transparent 3.5px) 0 0/19px 8px repeat-x!important;opacity:.8}
+body[data-archive-kind="makers"] .archive-person h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:1.02rem;color:#3a332a!important;text-shadow:0 1px 0 rgba(255,255,255,.55),0 -1px 0 rgba(0,0,0,.25)!important;border:0!important}
+body[data-archive-kind="makers"] .archive-date-label{color:#5a5044!important;letter-spacing:.14em}
+body[data-archive-kind="makers"] .archive-person time{font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;color:#7a5a1e!important;background:linear-gradient(180deg,#c9a24e,#8a6420)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important}
+body[data-archive-kind="makers"] .archive-person p{color:#3a332a!important}
+body[data-archive-kind="makers"] .archive-person .archive-excerpt{font-style:italic;font-size:.88rem;line-height:1.45;border-top:1px solid rgba(60,50,40,.28);border-bottom:1px solid rgba(255,255,255,.4);padding:.55rem 0;margin:.4rem 0}
+body[data-archive-kind="makers"] .archive-person a{color:#2c4a6a!important}
+body[data-archive-kind="makers"] .archive-biography summary{color:#2b2620!important;background:rgba(255,255,255,.28)!important;border:1px solid rgba(60,50,40,.3)!important;border-radius:6px!important}
+body[data-archive-kind="makers"] .archive-biography p{color:#2b2620!important;text-align:left}
+body[data-archive-kind="makers"] .archive-person-photo{border-radius:50% 50% 8px 8px!important;box-shadow:inset 0 3px 8px rgba(0,0,0,.45),0 1px 0 rgba(255,255,255,.5)!important;background:#9d9483!important;border:0!important}
+body[data-archive-kind="makers"] .archive-person-photo.empty{background:radial-gradient(circle at 50% 42%,#f6d68a 0 7%,rgba(246,214,138,.35) 8%,transparent 30%),linear-gradient(180deg,#a9a090,#8f8676)!important}
+body[data-archive-kind="makers"] .archive-person-photo.empty::after{content:'';position:absolute;left:50%;top:52%;width:10px;height:34px;transform:translateX(-50%);background:#efe6d2!important;border-radius:2px!important;box-shadow:0 -8px 0 -3px #ffb54a!important}
+body[data-archive-kind="makers"] .archive-person-photo.empty::before{display:none}
+/* ---- biographical slate ---- */
+body[data-archive-kind="moments"] .archive-person{border-radius:8px!important;border:0!important;padding:1.5rem 1.1rem 1.1rem;color:#eef1ef!important;
+ background:radial-gradient(90% 60% at 30% 10%,rgba(255,255,255,.06),transparent 60%),linear-gradient(170deg,#2f3a3f,#232c31 60%,#1c2428)!important;
+ box-shadow:inset 0 0 0 8px #6b4b2c,inset 0 0 0 10px #4a3320,inset 0 0 0 11px rgba(255,255,255,.08),0 14px 30px -12px #000c!important}
+body[data-archive-kind="moments"] .archive-person::before{content:'';width:40px;height:3px;border-radius:2px!important;background:rgba(240,240,230,.6)!important;margin:.2rem 0 .6rem}
+body[data-archive-kind="moments"] .archive-person h3{font-family:'Playfair Display',Georgia,serif;color:#f6f4ec!important;letter-spacing:.02em;border:0!important;text-shadow:0 0 1px rgba(255,255,255,.4)!important}
+body[data-archive-kind="moments"] .archive-person time{color:#f2d48a!important}
+body[data-archive-kind="moments"] .archive-person .archive-excerpt{font-size:.88rem;line-height:1.45;color:#dfe6e2!important;border-top:1px dashed rgba(240,240,230,.28);padding-top:.55rem;margin:.4rem 0}
+body[data-archive-kind="moments"] .archive-person-photo{border:2px solid rgba(240,240,230,.25)!important}
+.archive-excerpt{flex:0 0 auto!important}
+@media (max-width:520px){body[data-archive-kind] .archive-person{padding:1.3rem .9rem 1rem}}
+body[data-archive-kind="makers"] .archive-person-photo{position:relative}
+html body[data-archive-kind="makers"] main .archive-grid .archive-person h3{color:#3a332a!important;-webkit-text-fill-color:#3a332a!important}
+html body[data-archive-kind="makers"] main .archive-grid .archive-person .archive-role,html body[data-archive-kind="makers"] main .archive-grid .archive-person .archive-date-label{color:#463d33!important;-webkit-text-fill-color:#463d33!important}
+html body[data-archive-kind="moments"] main .archive-person-photo.empty{position:relative;background:linear-gradient(170deg,#2c363b,#20292d)!important}
+html body[data-archive-kind="moments"] main .archive-person-photo.empty::before{display:none!important}
+html body[data-archive-kind="moments"] main .archive-person-photo.empty::after{content:attr(data-initials)!important;position:absolute;inset:0;display:grid;place-items:center;font:700 2.6rem/1 'Playfair Display',Georgia,serif;color:rgba(244,242,234,.82);letter-spacing:.06em;text-shadow:0 0 2px rgba(255,255,255,.35);background:none!important;border:0!important;transform:none!important;width:auto!important;height:auto!important}

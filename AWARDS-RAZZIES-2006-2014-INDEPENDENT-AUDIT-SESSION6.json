@@ -1,0 +1,69 @@
+{
+  "programme": "razzies",
+  "years": [
+    {
+      "year": 2006,
+      "winners": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2006",
+      "periodSpecialSources": [
+        {
+          "categoryId": "special-most-tiresome-tabloid-targets",
+          "sourceTier": "period original news",
+          "url": "https://www.abc.net.au/news/2006-03-05/cruise-holmes-kidman-awarded-hollywood-raspberries/811620"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "winners": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2007",
+      "periodSpecialSources": []
+    },
+    {
+      "year": 2008,
+      "winners": 11,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2008",
+      "periodSpecialSources": []
+    },
+    {
+      "year": 2009,
+      "winners": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2009",
+      "periodSpecialSources": [
+        {
+          "categoryId": "worst-career-achievement",
+          "sourceTier": "period original journalism",
+          "url": "https://www.latimes.com/archives/la-xpm-2009-feb-22-et-razzies22-story.html"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "winners": 12,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2010",
+      "periodSpecialSources": []
+    },
+    {
+      "year": 2011,
+      "winners": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2011",
+      "periodSpecialSources": []
+    },
+    {
+      "year": 2013,
+      "winners": 10,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2013",
+      "periodSpecialSources": []
+    },
+    {
+      "year": 2014,
+      "winners": 9,
+      "source": "https://www.filmaffinity.com/en/award-edition.php?edition-id=razzie_2014",
+      "periodSpecialSources": []
+    }
+  ],
+  "rowsReconciled": 83,
+  "errors": [],
+  "passed": true,
+  "fullHistoricalCertified": false
+}
