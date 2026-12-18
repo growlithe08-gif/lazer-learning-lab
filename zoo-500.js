@@ -8,7 +8,7 @@
   var NYS = '<a href="policy.html#editorial-standard">Not yet sourced</a>';
   function dietNote(id) { /* T23: name where each diet line comes from */
     var P = window.LLL_ZOO_PROFILE || {};
-    if (P.dietSrc && P.dietSrc[id]) return ' <small class="z5-dsrc">Source: <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(P.dietSrc[id].replace(/ /g, '_')) + '" target="_blank" rel="noopener noreferrer">Wikipedia, “' + esc(P.dietSrc[id]) + '”</a> (read 16 December 2026)</small>';
+    if (P.dietSrc && P.dietSrc[id]) return ' <small class="z5-dsrc">Source: <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(P.dietSrc[id].replace(/ /g, '_')) + '" target="_blank" rel="noopener noreferrer">Wikipedia, “' + esc(P.dietSrc[id]) + '”</a> (read ' + ((P.dietRead && P.dietRead[id]) || '16 December 2026') + ')</small>';
     if (typeof DGEN !== 'undefined' && DGEN[id]) return ' <small class="z5-dsrc">General summary by the Lab’s editors; not individually sourced</small>';
     return '';
   }
