@@ -19,6 +19,7 @@ def run_node(script):
 run_node('build-people-dates')   # born and died dates for the People Registry
 run_node('build-element-discoverers-data')   # T20: element discoverers with life dates for the Periodic Table
 run_node('build-otd-people')   # T20: registry births and deaths by calendar day for On This Day
+run_node('build-beam-crosswing')   # T26: Beam's cross-wing records (bite, elements, bench, conditions, UN days, Michelin, F1, MotoGP, fossils, Hangar)
 for s in STEPS: run(s)
 if '--checks' in sys.argv:
     for c in CHECKS: run(c)

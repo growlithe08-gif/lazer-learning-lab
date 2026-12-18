@@ -1,4 +1,4 @@
-cd /home/claude/pol
+cd "$(dirname "$0")/.."
 for t in check-integrity check-rooms check-modals check-tabs check-figures check-labs audit-names check-rosters check-quests check-exam check-photo-gate check-syllabus check-dropin check-flat check-live-photos check-zoo-plaques check-team-profiles check-links check-sweep check-no-public-slots; do
   timeout 3300 python3 -u qa/$t.py > /tmp/qq-$t.txt 2>&1; echo "$t exit $?" >> /tmp/qa-summary.txt
 done

@@ -408,33 +408,25 @@
     let brain = false;
     let guided = false;
     let facted = false;
-    try { res = await factAnswer(q); facted = !!res; } catch (e) { res = null; }
+    let conversed = false;
+    let usedLive = false;
+    const ask0 = q;
+    /* T26: the conversation layer goes first: banter, follow-ups resolved from this visit's memory ("tell me more",
+       "when was he born?", "take me there") and cross-wing records. A follow-up it cannot answer itself comes back
+       rewritten ("when was Denny Hulme born?") so every engine below sees the full question. */
+    await guideReady();
+    try { if (window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.converse) { const cv = await window.LLL_BEAM_GUIDE.converse(q); if (cv) { if (cv.q) q = cv.q; if (cv.res) { res = cv.res; conversed = true; } } } } catch (e) { res = null; }
+    /* T26: with beam-server connected, open-ended conversational turns go to the live AI first (museum-safe system
+       prompt on the server, this visit's context attached); any failure falls straight back to the local engine. */
+    if (!res && CONFIG.endpoint && !serverUnavailable && window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.openEnded && window.LLL_BEAM_GUIDE.openEnded(q)) { const lv = await live(q, 9000); if (lv) { res = lv; usedLive = true; } }
+    try { if (!res) { res = await factAnswer(q); facted = !!res; } } catch (e) { res = null; }
     try { if (!res && window.LLL_BEAM_GUIDE) { res = await window.LLL_BEAM_GUIDE.answer(q, history); guided = !!res; } } catch (e) { res = null; }
     try { if (!res && window.LLL_BEAM_BRAIN) { res = await window.LLL_BEAM_BRAIN.answer(q, history); brain = !!res; curated = brain; } } catch (e) { res = null; }
     try { if (!res && window.LLL_BEAM_CURATOR) { res = await window.LLL_BEAM_CURATOR.answer(q, history); curated = !!res; } } catch (e) { res = null; }
     if (!res) res = releaseAnswer(q) || beamHigh43Answer(q); // navigation works without a server key
-    let usedLive = false;
-    if(res)mode.textContent=facted?'Beam records · Read from the Lab’s own data, no live model':guided?'Beam guide · This website only, no live model':brain?'Beam reasoning · Local data, no live model':curated?'Beam curator · Local museum knowledge':'Website guide · Local museum knowledge';
-    let typing = null;
-    if (!res && CONFIG.endpoint && !serverUnavailable) { typing = document.createElement('div'); typing.className = 'lab-assist-msg bot lab-assist-typing'; typing.innerHTML = '<p>Beam is thinking…</p>'; log.appendChild(typing); log.scrollTop = log.scrollHeight; }
-    if (!res && CONFIG.endpoint && !serverUnavailable) {
-      try {
-        const controller = new AbortController();
-        const timeout = setTimeout(() => controller.abort(), 15000);
-        try {
-          // Send prior conversation only: the current question is the separate `question` field.
-          const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal, body: JSON.stringify({ question: q, page: here, history: history.slice(0, -1).slice(-(CONFIG.maxHistory || 8)), memory: window.LLL_BEAM_CURATOR ? window.LLL_BEAM_CURATOR.memory() : null, systemPrompt: CONFIG.systemPrompt || undefined }) });
-          if (r.ok) {
-            const data = await r.json();
-            if (data && typeof data.answer === 'string' && data.answer.trim()) {res = data;usedLive = true;}
-          } else if ([404, 405, 503].includes(r.status)) {
-            serverUnavailable = true;
-          }
-        } finally { clearTimeout(timeout); }
-      } catch (e) { /* fall back to the built-in index */ }
-    }
-    if (typing) typing.remove();
-    if (res && res.answer && usedLive) mode.textContent = 'Live AI · Website source retrieval';
+    if(res)mode.textContent=usedLive?'Live AI · Museum-safe, with this visit’s context':conversed?'Beam · Conversation memory and the Lab’s own records, no live model':facted?'Beam records · Read from the Lab’s own data, no live model':guided?'Beam guide · This website only, no live model':brain?'Beam reasoning · Local data, no live model':curated?'Beam curator · Local museum knowledge':'Website guide · Local museum knowledge';
+    if (!res && CONFIG.endpoint && !serverUnavailable) { const lv = await live(q, 15000); if (lv) { res = lv; usedLive = true; } }
+    if (res && res.answer && usedLive && !/^Live AI/.test(mode.textContent)) mode.textContent = 'Live AI · Website source retrieval';
     if (!res || !res.answer) {
       mode.textContent = CONFIG.endpoint ? 'Website guide · Live AI unavailable; using local index' : 'Website guide · Local index';
       res = beamHigh43Answer(q) || localAnswer(q);
@@ -450,10 +442,33 @@
     if (!guided && !facted && window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.weak(res)) { try { const rec = await window.LLL_BEAM_GUIDE.records(q); if (rec) { res = rec; mode.textContent = 'Beam guide · Read from the Lab’s own records'; } } catch (e) {} }
     let master = null; try { if (window.LLL_BEAM_BRAIN) master = await window.LLL_BEAM_BRAIN.master(res); } catch (e) {}
     history.push({ role: 'assistant', text: res.answer });
+    try { if (window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.remember) window.LLL_BEAM_GUIDE.remember(q, res); } catch (e) { /* storage off */ }
     root.classList.remove('thinking');
     asking = false; go.disabled = false;
     say('bot', res.answer, res.links, master);
     suggest(res);
+    /* T26: "take me there" opens the room after a moment, so the visitor sees where they are going */
+    const dest = res.go && safeLink(res.go);
+    if (dest && ask0) setTimeout(() => { location.href = dest; }, 1100);
+  }
+  /* T26: wait briefly for beam-guide.js, which this script adds with defer */
+  function guideReady() {
+    if (window.LLL_BEAM_GUIDE) return Promise.resolve();
+    return new Promise(ok => { let n = 0; const iv = setInterval(() => { if (window.LLL_BEAM_GUIDE || ++n > 30) { clearInterval(iv); ok(); } }, 50); });
+  }
+  /* T26: one call to the connected beam-server; null on any failure so the local engine answers at once */
+  async function live(qq, ms) {
+    let typing = document.createElement('div'); typing.className = 'lab-assist-msg bot lab-assist-typing'; typing.innerHTML = '<p>Beam is thinking…</p>'; log.appendChild(typing); log.scrollTop = log.scrollHeight;
+    const controller = new AbortController(), timer = setTimeout(() => controller.abort(), ms || 12000);
+    try {
+      const ctx = window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.context ? window.LLL_BEAM_GUIDE.context() : null;
+      const past = ctx && ctx.turns.length ? ctx.turns.reduce((a, x) => a.concat([{ role: 'user', text: x.q }, { role: 'assistant', text: x.a }]), []).filter(x => x.text) : history.slice(0, -1);
+      const r = await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal, body: JSON.stringify({ question: qq, page: here, history: past.slice(-(CONFIG.maxHistory || 8)), context: ctx ? { room: ctx.room, subject: ctx.subject } : null, memory: window.LLL_BEAM_CURATOR ? window.LLL_BEAM_CURATOR.memory() : null, systemPrompt: CONFIG.systemPrompt || undefined }) });
+      if (r.ok) { const data = await r.json(); if (data && typeof data.answer === 'string' && data.answer.trim()) return data; }
+      else if ([404, 405, 503].includes(r.status)) serverUnavailable = true;
+    } catch (e) { /* offline, blocked or timed out: the local engine answers */ }
+    finally { clearTimeout(timer); typing.remove(); }
+    return null;
   }
   /* follow-up chips under the last answer: each one asks the question when pressed */
   function suggest(res) {
@@ -470,7 +485,12 @@
       if (!log.children.length) {
         const cur = PAGES.find(p => p.url === here);
         const tip = TIPS[here];
-        say('bot', 'Hi, I’m Beam, the lab’s guide. I can point you to the right page, explain how things work, or show you around.' + (cur ? ' You’re on ' + cur.title + '.' : '') + (tip ? ' ' + tip[0] : ''));
+        const ctx = window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.context ? window.LLL_BEAM_GUIDE.context() : null;
+        const lastTurn = ctx && ctx.turns.length ? ctx.turns[ctx.turns.length - 1] : null;
+        if (lastTurn) {
+          say('bot', 'Welcome back! Last time you asked “' + lastTurn.q + '”' + (ctx.subject ? ', and we were talking about ' + ctx.subject.name : '') + '. Carry on, or ask me something new.' + (cur ? ' You’re on ' + cur.title + ' now.' : ''));
+          if (ctx.subject) suggest({ sugg: ['Tell me more', 'Take me there', 'Forget that'] });
+        } else say('bot', 'Hi, I’m Beam, the lab’s guide. I can point you to the right page, compare records across the wings, remember what we were just talking about, or tell you a joke.' + (cur ? ' You’re on ' + cur.title + '.' : '') + (tip ? ' ' + tip[0] : ''));
       }
       input.focus();
     } else {
@@ -489,6 +509,8 @@
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
   fab.addEventListener('click', () => open(panel.hidden));
+  /* T26: other scripts (the Lab Induction) can open Beam with a question */
+  window.LLL_BEAM_ASK = (qq) => { open(true); if (qq) ask(String(qq)); };
   root.querySelector('.lab-assist-x').addEventListener('click', () => { open(false); fab.focus(); });
   root.querySelector('.lab-assist-go').addEventListener('click', () => ask(input.value));
   input.addEventListener('keydown', e => { if (e.key === 'Enter') ask(input.value); });

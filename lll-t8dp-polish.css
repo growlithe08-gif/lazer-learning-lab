@@ -370,8 +370,8 @@ html body :is(.az-CR,.az-EN,.az-VU,.az-NT,.az-LC,.az-DD,.az-EW,.az-EX,.z5-CR,.z5
 
 /* T13 photo fit: the same rules as style.css (T8dg), here too because many rooms do not load style.css */
 /* T8dg flush border-fit for every curator .jpg slot: edge to edge, no placeholder tint, padding or camera/glyph showing */
-html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded{width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:cover!important;object-position:center center!important;display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit;box-sizing:border-box}
-html img.is-loaded.is-loaded.is-loaded.is-loaded.lll-ph-person{object-position:center 20%!important}
+html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded{width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center center!important;display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit;box-sizing:border-box}
+html img.is-loaded.is-loaded.is-loaded.is-loaded.lll-ph-person{object-position:center center!important}
 html .lll-photo-frame.lll-photo-frame.lll-photo-frame{padding:0!important;background:none!important;background-color:transparent!important;background-image:none!important;--m35-photo-surface:none}
 html img.is-loaded.is-loaded.is-loaded.lll-fill-abs{position:absolute!important;inset:0!important}
 .lll-photo-frame::before,.lll-photo-frame::after{content:none!important;display:none!important}
@@ -445,3 +445,10 @@ html body .mu-poster:has(> img.is-loaded),html body .hg-plate:has(> img.is-loade
 }
 /* crisp press on canvas controls and chips that had none */
 @media (prefers-reduced-motion:no-preference){html body :is(:is(button,a):is(.chip,[class*="-chip"],.lllx-chip,.lllx-sw),[class*="zoom"]>button){transition:scale .14s var(--lll-spring)}html body :is(:is(button,a):is(.chip,[class*="-chip"],.lllx-chip,.lllx-sw),[class*="zoom"]>button):active{scale:.96}}
+
+/* T26 one box per room: every .jpg slot in a room shares the same frame (width and 4:3 shape set by lll-smart-fit.js),
+   and the photo is scaled down or up to sit whole inside it: object-fit contain, never cropped, never stretched. */
+html .lll-room-box.lll-room-box{aspect-ratio:4/3;width:min(100%,var(--lll-room-w,360px));height:auto;max-width:100%;margin-inline:auto;overflow:hidden;background:var(--lll-sf-ground,#0b1626);padding:0;box-sizing:border-box}
+html .lll-room-box.lll-room-thumb{aspect-ratio:1/1;width:min(100%,var(--lll-thumb-w,120px))}
+html .lll-room-box img.lll-sf,html .lll-room-box img.is-loaded,html .lll-room-box img.lll-awaiting{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;display:block!important;position:static;transform:none}
+html img.lll-sf{object-fit:contain!important}

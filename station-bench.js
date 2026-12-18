@@ -373,5 +373,13 @@
     if (reacting.length) { S.award('bench-first', '⚗️', 'First compound', 'Element Mixing Bench', 'Mixed your first reaction.'); if (S.list('bench', 'built').length >= 25) S.award('bench-all', '🧪', 'Bench master', '25 different products', 'Found 25 different products at the bench.'); }
     done();
   });
-  window.LLLBench = { pair: function (a, b) { loadEls(); return pair(a, b); }, ings: INGS, el: function (s) { loadEls(); return ingElement(s); }, balance: balance, parse: parse };
+  /* T26: the same result as the card, as plain data (used to build Beam's bench answers, qa/build-beam-crosswing.js) */
+  function brief(A, B) {
+    loadEls(); var R = pair(A, B), ings = [A, B].filter(function (x, i, a) { return a.indexOf(x) === i; }).map(spOfIng);
+    var prodSp = (R.prods || []).filter(function (p) { return p.cls !== 'alloy'; }).map(function (p) { return sp(p.f.replace('(s)', ''), { n: p.n }); });
+    var hz = hazard(ings.concat(prodSp), R.flags || {}); if (R.mild && hz.i < 1) hz = { i: 1, label: LEVELS[1], why: hz.why };
+    var pl = PL[R.pl] || PL.none;
+    return { eq: R.eq ? side(R.eq.lhs) + ' ' + R.eq.arrow + ' ' + side(R.eq.rhs) : R.alloy ? 'alloy or mixture' : '', prods: (R.prods || []).map(function (p) { return p.n; }), pl: pl[0], why: R.plWhy || pl[1], hz: hz.label, hzi: hz.i, hzWhy: hz.why.join(' '), doc: R.doc || '', predicted: !!R.predicted, reacts: !!R.eq && !R.none };
+  }
+  window.LLLBench = { pair: function (a, b) { loadEls(); return pair(a, b); }, brief: brief, ings: INGS, el: function (s) { loadEls(); return ingElement(s); }, balance: balance, parse: parse };
 })();

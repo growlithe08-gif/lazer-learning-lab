@@ -7,6 +7,9 @@
   /* T18: Beam answers from the Lab's own data first (beam-facts.js and the local guide), with no key and no server.
      When the beam-server worker (beam-server/README.md) has been deployed with its API key configured as a secret,
      put its public /ask URL below; questions the local engine cannot answer then go to that server.
+     T26: open-ended conversational turns ("why…", "explain…", long questions) go to the server first, with the room and
+     the subject of the conversation attached; its museum-safe rules live in beam-server/worker.js, not in this file.
+     If the server is slow (9 s), refuses or is offline, Beam answers from the local engine at once.
      Left empty (as on Netlify Drop), Beam stays fully local. The key never appears in this file or the browser. */
   const BEAM_SERVER_URL = '';
   const automaticEndpoint = hosted && /^https:\/\//.test(BEAM_SERVER_URL) ? BEAM_SERVER_URL : '';

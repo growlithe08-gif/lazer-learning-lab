@@ -3399,8 +3399,8 @@ article.card[data-code] a.btn,article.card[data-code] .ally-tag,article.card[dat
 @media (prefers-reduced-motion:no-preference){.lll-spr,.hg-spr,.fs-svg{transition:transform .25s ease,filter .25s ease}*:hover>.lll-spr{transform:translateY(-2px)}}
 
 /* T8dg flush border-fit for every curator .jpg slot: edge to edge, no placeholder tint, padding or camera/glyph showing */
-html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded{width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:cover!important;object-position:center center!important;display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit;box-sizing:border-box}
-html img.is-loaded.is-loaded.is-loaded.is-loaded.lll-ph-person{object-position:center 20%!important}
+html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded{width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center center!important;display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit;box-sizing:border-box}
+html img.is-loaded.is-loaded.is-loaded.is-loaded.lll-ph-person{object-position:center center!important}
 html .lll-photo-frame.lll-photo-frame.lll-photo-frame{padding:0!important;background:none!important;background-color:transparent!important;background-image:none!important;--m35-photo-surface:none}
 html img.is-loaded.is-loaded.is-loaded.lll-fill-abs{position:absolute!important;inset:0!important}
 .lll-photo-frame::before,.lll-photo-frame::after{content:none!important;display:none!important}

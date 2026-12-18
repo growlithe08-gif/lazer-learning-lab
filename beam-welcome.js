@@ -1,4 +1,4 @@
-/* T19 · Lab Induction: Beam's first-visit welcome. Shown once in the Grand Atrium (remembered in localStorage),
+/* T19 · Lab Induction (T26: tells visitors Beam remembers follow-ups and compares across wings; adds Ask Beam): Beam's first-visit welcome. Shown once in the Grand Atrium (remembered in localStorage),
    replayable from any [data-beam-welcome] button (Atrium and Passport). Native <dialog>, keyboard and reduced-motion safe. */
 (function () {
   'use strict';
@@ -45,9 +45,11 @@
       '<div class="bw-beam"><img src="assets/t16/cast/beam-portrait.webp" alt="Beam, the Lab’s guide robot, stepping forward to greet you" width="132" height="260"><span class="bw-seal" aria-hidden="true">LAB<br>ENROLLED</span></div>' +
       '<div><p class="bw-eye">Lab Induction</p><h2 id="bw-title">Welcome, new student. You’re enrolled.</h2>' +
       '<p>I’m Beam, the guide at the information desk. Your enrolment is complete: there is nothing to sign and nothing to pay.</p>' +
-      '<p>All nine wings are 100% free and open to visitors of every age, from the planets in Wing 01 to the kitchens of Wing 09.</p></div>' +
+      '<p>All nine wings are 100% free and open to visitors of every age, from the planets in Wing 01 to the kitchens of Wing 09.</p>' +
+      '<p>Ask me anything as you go. I remember what we were just talking about, so “tell me more” or “when was he born?” works, and I can compare records across wings: a lion’s bite against a tiger’s, two F1 champions, or what happens when two elements meet on the Mixing Bench.</p></div>' +
       '<div class="bw-acts"><a class="bw-go" href="' + (atrium ? '#hall-of-doors' : 'index.html#hall-of-doors') + '" data-bw-close>Enter the Grand Atrium</a>' +
       '<a class="bw-ghost" href="index.html#plan-visit" data-bw-close>Take the guided tour</a>' +
+      '<button class="bw-ghost" type="button" data-bw-ask>Ask Beam a question</button>' +
       '<form class="bw-jump" method="dialog"><label for="bw-wing">Jump to a wing</label><select id="bw-wing">' + opts + '</select><button class="bw-ghost" type="button" data-bw-jump>Go</button></form></div>' +
       '<p class="bw-note">You can replay this welcome from the Atrium or your Passport.</p></div>';
     d.body.appendChild(dlg);
@@ -55,6 +57,7 @@
       var t = e.target;
       if (t === dlg || t.closest('.bw-x')) { dlg.close(); return; }
       if (t.closest('[data-bw-close]')) { dlg.close(); return; }
+      if (t.closest('[data-bw-ask]')) { dlg.close(); if (window.LLL_BEAM_ASK) window.LLL_BEAM_ASK(); else { var f = d.querySelector('.lab-assist-fab'); if (f) f.click(); } return; }
       if (t.closest('[data-bw-jump]')) { location.href = 'wing-experiences.html?wing=' + d.getElementById('bw-wing').value; }
     });
     dlg.addEventListener('close', mark);
