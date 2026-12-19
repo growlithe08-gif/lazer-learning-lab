@@ -22,7 +22,7 @@ for cc,c in D.items():
     j['thanks']={'intro':'Selected developments and contributions associated with people or places in this country. Origins are often shared across borders and eras.','items':[{'emoji':e,'title':ti,'what':w,'why':y,'by':by} for e,ti,w,y,by in c['thanks']]}
     j['wildlife']={'intro':'A selection of wildlife associated with %s. Conservation statuses are summarised from general knowledge and should be rechecked against the IUCN Red List.'%name,'animals':[_w(x) for x in c['wild']]}
     j['pending']=[x for x in j.get('pending',[]) if x.get('id') not in ('people','thanks','wildlife')]
-    j['checked']=re.sub(r'people, inventions, wildlife Not yet sourced','people, inventions and wildlife added from established general knowledge in T8ci (conservation statuses to be rechecked against the IUCN Red List)',j.get('checked',''))
+    j['checked']=re.sub(r'people, inventions, wildlife Not on record','people, inventions and wildlife added from established general knowledge in T8ci (conservation statuses to be rechecked against the IUCN Red List)',j.get('checked',''))
     if 'T8ci' not in j['checked']: j['checked']+='; people, inventions and wildlife added from established general knowledge in T8ci'
     if not pe['descent']: del j['people']['descent']
     t=t[:a]+json.dumps(j,ensure_ascii=False,indent=0)+t[b:]

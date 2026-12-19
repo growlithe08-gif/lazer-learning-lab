@@ -26,11 +26,14 @@
     const m = data[i];
     close(); lastFocus = document.activeElement;
     const dz = D[m.id] || {}, team = dz.team || [], aw = AW[m.id] || [];
-    const teamHTML = team.length ? `<dl class="mu-team"><dt>Composer</dt><dd>${esc(team[0])}</dd><dt>Lyricist</dt><dd>${esc(team[1])}</dd><dt>Book</dt><dd>${esc(team[2])}</dd><dt>Original director</dt><dd>${esc(team[3])}</dd></dl>` : '<p>Creative team not yet sourced.</p>';
-    const awHTML = aw.length ? `<ul class="mu-awards">${aw.map(r => `<li><strong>${esc(r[1])}</strong> · ${esc(r[0])} ${esc(r[2])}${r[3] ? ' · ' + esc(r[3]) : ''}</li>`).join('')}</ul>` : '<p>Major awards for this title: Not yet sourced in our Awards wing.</p>';
+    const T = (window.LLL_MUSICAL_TEAMS || {})[m.id];
+    const tRows = T ? [['Music', T.music], ['Lyrics', T.lyrics], ['Book', T.book], ['Based on', T.basis], ['Original director', T.director], ['Choreographer', T.choreographer], ['Premiere', T.premiere], ['First production', T.first]]
+      : (team.length ? [['Composer', team[0]], ['Lyricist', team[1]], ['Book', team[2]], ['Original director', team[3]]] : []);
+    const teamHTML = `<dl class="mu-team">${tRows.filter(r => r[1]).map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>` + (T ? `<p class="mu-note">Source: ${T.url ? `<a href="${esc(T.url)}" target="_blank" rel="noopener noreferrer">${esc(T.src)}</a>` : esc(T.src)}.</p>` : '');
+    const awHTML = aw.length ? `<ul class="mu-awards">${aw.map(r => `<li><strong>${esc(r[1])}</strong> · ${esc(r[0])} ${esc(r[2])}${r[3] ? ' · ' + esc(r[3]) : ''}</li>`).join('')}</ul>` : '<p>No Tony or Olivier win for this title is in our Awards wing.</p>';
     const cast0 = dz.cast || [];
     const notable = cast0.length ? cast0.map(n => `<li><strong>${esc(n[0])}</strong> · ${esc(n[1])}<br><span>${esc(n[2])}</span></li>`).join('') : (m.notable || []).map(n => `<li><strong>${esc(n.performer)}</strong> · ${esc(n.role)}<br><span>${esc(n.note)}</span></li>`).join('')
-      || '<li><span>Notable cast not yet sourced for this show.</span></li>';
+      || '<li><span>No original cast highlights are filed for this title.</span></li>';
     const songs = (m.songs || []).map(s => `<li>${esc(s)}</li>`).join('');
     overlay = document.createElement('div');
     overlay.className = 'mu-screen-wrap'; overlay.setAttribute('role', 'dialog'); overlay.setAttribute('aria-modal', 'true'); overlay.setAttribute('aria-label', m.title + ' synopsis');
@@ -47,7 +50,7 @@
               <p class="mu-src"><b>Based on:</b> ${esc(m.source)}</p>
               <h3>Synopsis</h3><p>${esc(m.synopsis)}</p>
               <h3>About the show</h3><p>${esc(m.history)}</p>
-              <h3>Major award wins in our records</h3>${awHTML}<p class="mu-note">Wins only, from our <a href="awards.html">Awards wing</a>. Nominations: Not yet sourced.</p>
+              <h3>Major award wins in our records</h3>${awHTML}<p class="mu-note">Wins only, from our <a href="awards.html">Awards wing</a>. Nominations are not listed in this room.</p>
               <h3>Notable original / iconic cast</h3><ul class="mu-cast">${notable}</ul>
               ${songs ? `<h3>Songs often associated</h3><ul class="mu-songs">${songs}</ul>` : ''}
               <p><button type="button" class="mu-playbill" data-playbill="${esc(m.id)}">🎟 Open the Playbill · Red Carpet Screening Room</button></p>

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """T9b: build registry-wd-data.js (Hangar Registry: aircraft carriers and every airliner model and variant)
 from qa/sources/wikidata-carriers.json and qa/sources/wikidata-airliners.json, SPARQL results read from Wikidata
-(CC0) on 10 December 2026. Only values Wikidata states are kept; the page shows Not yet sourced for the rest."""
+(CC0) on 10 December 2026. Only values Wikidata states are kept; the page shows Not on record for the rest."""
 import json, re
 def v(b, k):
     return b[k]['value'] if k in b else ''

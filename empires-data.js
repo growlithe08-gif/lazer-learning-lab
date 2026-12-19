@@ -1,11 +1,11 @@
 /* T8dj: Empires & Conquerors Territorial Explorer: data.
    Areas and peak years follow Wikipedia's "List of largest empires" (which draws on Taagepera and other estimates); percentages are of Earth's land
    excluding Antarctica (134.74 million km²), the same denominator that list uses. Areas for ancient and nomadic empires are rough scholarly estimates.
-   Casualty text gives scholarly ranges only where they exist; otherwise it reads "Not yet sourced" (nothing is invented).
+   Casualty text gives scholarly ranges only where they exist; otherwise it reads "Not on record" (nothing is invented).
    Polygons are SCHEMATIC lon/lat outlines of each empire at its peak (drawn clipped to present-day land); they are not surveyed borders. */
 (function () {
   'use strict';
-  var NS = 'Not yet sourced';
+  var NS = 'Not on record';
   var E = [
     { id: 'achaemenid', name: 'Achaemenid Empire', short: 'Achaemenid', color: '#c9a227', s0: -550, s1: -330, span: 'c. 550–330 BCE', peak: 'c. 500 BCE', peakY: -500, area: 5.5,
       rulers: ['Cyrus II “the Great” (r. 559–530 BCE)', 'Darius I (r. 522–486 BCE)'],

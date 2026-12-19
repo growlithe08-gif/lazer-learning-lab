@@ -2,7 +2,7 @@
    Pick a season and a club to see the exact order in which that club met every opponent, with venue side, score and result,
    or read the whole season round by round. Fixtures: openfootball football.json (CC0), lazy-loaded per league (fixtures-<code>.js).
    Club file: grounds, sponsors and best-documented players from Wikidata (CC0), lazy-loaded (club-facts.js).
-   Matches dated before 10 December 2026 with no score in the source read "Not yet sourced"; nothing is guessed. */
+   Matches dated before 10 December 2026 with no score in the source read "Not on record"; nothing is guessed. */
 (function () {
   'use strict';
   var ROOM = (document.body && document.body.dataset.sportsRoom) || (/efl\.html$/.test(location.pathname) ? 'efl' : '');
@@ -66,7 +66,7 @@
   function render() {
     var F = fx(), S = F.seasons[state.season], T = S.teams, out = box.querySelector('.sfx-out');
     var note = S.note ? '<p class="sfx-season-note">' + esc(S.note) + '</p>' : '';
-    var foot = '<p class="sfx-src">Fixtures and scores: <a href="https://github.com/openfootball/football.json" target="_blank" rel="noopener noreferrer">openfootball football.json ↗</a> (public domain), read 10 December 2026. Past matches with no score in that source read Not yet sourced.</p>';
+    var foot = '<p class="sfx-src">Fixtures and scores: <a href="https://github.com/openfootball/football.json" target="_blank" rel="noopener noreferrer">openfootball football.json ↗</a> (public domain), read 10 December 2026. Past matches with no score in that source read Not on record.</p>';
     if (state.view === 'rounds') {
       var byR = {}, order = [];
       S.m.forEach(function (m) { var k = m[0] || 0; if (!byR[k]) { byR[k] = []; order.push(k); } byR[k].push(m); });
@@ -74,7 +74,7 @@
       out.innerHTML = note + '<div class="sfx-rounds">' + order.map(function (r) {
         return '<section class="sfx-round"><h3>' + (r ? 'Round ' + r : 'Play-offs and extra matches') + '</h3><ol>' + byR[r].map(function (m) {
           var sc = score(m);
-          return '<li><time>' + day(m[1]) + '</time><button type="button" class="sfx-t" data-team="' + esc(T[m[2]]) + '">' + esc(T[m[2]]) + '</button><b class="sfx-sc' + (sc ? '' : ' is-open') + '">' + (sc || (m[4] === 'f' ? 'v' : 'Not yet sourced')) + '</b><button type="button" class="sfx-t" data-team="' + esc(T[m[3]]) + '">' + esc(T[m[3]]) + '</button></li>';
+          return '<li><time>' + day(m[1]) + '</time><button type="button" class="sfx-t" data-team="' + esc(T[m[2]]) + '">' + esc(T[m[2]]) + '</button><b class="sfx-sc' + (sc ? '' : ' is-open') + '">' + (sc || (m[4] === 'f' ? 'v' : 'Not on record')) + '</b><button type="button" class="sfx-t" data-team="' + esc(T[m[3]]) + '">' + esc(T[m[3]]) + '</button></li>';
         }).join('') + '</ol></section>';
       }).join('') + '</div>' + foot;
       return;
@@ -88,7 +88,7 @@
         if (f > a) { w++; res = 'W'; cls = 'w'; } else if (f < a) { l++; res = 'L'; cls = 'l'; } else { d++; res = 'D'; cls = 'd'; }
         sc = f + '–' + a;
       } else if (m[4] === 'f') future++; else open++;
-      return '<tr><td class="num">' + (i + 1) + '</td><td>' + day(m[1]) + '</td><td class="num">' + (m[0] || '–') + '</td><td><span class="sfx-long">' + (home ? 'Home' : 'Away') + '</span><span class="sfx-short" aria-hidden="true">' + (home ? 'H' : 'A') + '</span></td><td><button type="button" class="sfx-t" data-team="' + esc(opp) + '">' + esc(opp) + '</button></td><td class="num">' + (sc || (m[4] === 'f' ? 'To be played' : 'Not yet sourced')) + '</td><td>' + (res ? '<span class="sfx-r sfx-r-' + cls + '">' + res + '</span>' : '') + '</td></tr>';
+      return '<tr><td class="num">' + (i + 1) + '</td><td>' + day(m[1]) + '</td><td class="num">' + (m[0] || '–') + '</td><td><span class="sfx-long">' + (home ? 'Home' : 'Away') + '</span><span class="sfx-short" aria-hidden="true">' + (home ? 'H' : 'A') + '</span></td><td><button type="button" class="sfx-t" data-team="' + esc(opp) + '">' + esc(opp) + '</button></td><td class="num">' + (sc || (m[4] === 'f' ? 'To be played' : 'Not on record')) + '</td><td>' + (res ? '<span class="sfx-r sfx-r-' + cls + '">' + res + '</span>' : '') + '</td></tr>';
     }).join('');
     var sum = '<dl class="sfx-sum"><div><dt>Matches</dt><dd>' + rows.length + '</dd></div><div><dt>Won · drawn · lost</dt><dd>' + w + ' · ' + d + ' · ' + l + '</dd></div><div><dt>Goals for · against</dt><dd>' + gf + ' · ' + ga + '</dd></div><div><dt>Points from scored matches</dt><dd>' + (w * 3 + d) + '</dd></div></dl>' +
       ((open || future) ? '<p class="sfx-note">' + (open ? open + ' past match' + (open > 1 ? 'es have' : ' has') + ' no score in the source. ' : '') + (future ? future + ' still to be played.' : '') + '</p>' : '');
@@ -96,17 +96,17 @@
       '<div class="table-wrap"><table class="sfx-tbl"><caption class="sfx-vh">' + esc(state.team) + ' matches in order</caption><thead><tr><th scope="col">#</th><th scope="col">Date</th><th scope="col">Round</th><th scope="col">Venue</th><th scope="col">Opponent</th><th scope="col">Score</th><th scope="col">Result</th></tr></thead><tbody>' + body + '</tbody></table></div></div><aside class="sfx-file" aria-label="Club file"><p class="sfx-note">Loading club file…</p></aside></div>' + foot;
     clubFile(state.team);
   }
-  function yrs(s, e) { return s && e ? (s === e ? '' + s : s + '–' + e) : s ? 'from ' + s : e ? 'until ' + e : 'years not yet sourced'; }
+  function yrs(s, e) { return s && e ? (s === e ? '' + s : s + '–' + e) : s ? 'from ' + s : e ? 'until ' + e : 'years not on record'; }
   function clubFile(name) {
     load('club-facts.js', function () { return !!window.LLL_CLUB_FACTS; }).then(function () {
       var el = box.querySelector('.sfx-file'); if (!el || state.team !== name) return;
       var C = window.LLL_CLUB_FACTS, q = C.names[name], r = q && C.clubs[q];
-      if (!r) { el.innerHTML = '<h3>Club file</h3><p class="sfx-note">Not yet sourced: this club could not be matched to an open record.</p>'; return; }
+      if (!r) { el.innerHTML = '<h3>Club file</h3><p class="sfx-note">Not on record: this club could not be matched to an open record.</p>'; return; }
       var li = function (a) { return '<li>' + esc(a[0]) + ' <span>' + yrs(a[1], a[2]) + '</span></li>'; };
-      var h = '<h3>Club file</h3><dl class="sfx-facts"><div><dt>Founded</dt><dd>' + (r.f || 'Not yet sourced') + '</dd></div>' + (r.w ? '<div><dt>Website</dt><dd><a href="' + esc(r.w) + '" target="_blank" rel="noopener noreferrer">' + esc(r.w.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) + ' ↗</a></dd></div>' : '') + '</dl>';
-      h += '<h4>Grounds</h4>' + (r.v.length ? '<ul class="sfx-list">' + r.v.map(li).join('') + '</ul>' : '<p class="sfx-note">Not yet sourced.</p>');
-      h += '<h4>Sponsors on record</h4>' + (r.s.length ? '<ul class="sfx-list">' + r.s.map(li).join('') + '</ul>' : '<p class="sfx-note">Not yet sourced.</p>');
-      h += '<h4>Best-documented players, past and present</h4>' + (r.p.length ? '<ul class="sfx-list sfx-players">' + r.p.map(function (p) { return '<li><a href="people.html#q/' + encodeURIComponent(p[0]) + '">' + esc(p[0]) + '</a> <span>' + (p[1].length ? p[1].map(function (s) { return yrs(s[0], s[1]); }).join(', ') : 'years not yet sourced') + '</span></li>'; }).join('') + '</ul>' : '<p class="sfx-note">Not yet sourced.</p>');
+      var h = '<h3>Club file</h3><dl class="sfx-facts"><div><dt>Founded</dt><dd>' + (r.f || 'Not on record') + '</dd></div>' + (r.w ? '<div><dt>Website</dt><dd><a href="' + esc(r.w) + '" target="_blank" rel="noopener noreferrer">' + esc(r.w.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) + ' ↗</a></dd></div>' : '') + '</dl>';
+      h += '<h4>Grounds</h4>' + (r.v.length ? '<ul class="sfx-list">' + r.v.map(li).join('') + '</ul>' : '<p class="sfx-note">Not on record.</p>');
+      h += '<h4>Sponsors on record</h4>' + (r.s.length ? '<ul class="sfx-list">' + r.s.map(li).join('') + '</ul>' : '<p class="sfx-note">Not on record.</p>');
+      h += '<h4>Best-documented players, past and present</h4>' + (r.p.length ? '<ul class="sfx-list sfx-players">' + r.p.map(function (p) { return '<li><a href="people.html#q/' + encodeURIComponent(p[0]) + '">' + esc(p[0]) + '</a> <span>' + (p[1].length ? p[1].map(function (s) { return yrs(s[0], s[1]); }).join(', ') : 'years not on record') + '</span></li>'; }).join('') + '</ul>' : '<p class="sfx-note">Not on record.</p>');
       h += '<p class="sfx-src">Club file: <a href="https://www.wikidata.org/wiki/' + esc(q) + '" target="_blank" rel="noopener noreferrer">Wikidata ' + esc(q) + ' ↗</a> (CC0), read 10 December 2026. Players are ranked by how many Wikipedia editions write about them.</p>';
       el.innerHTML = h;
     }, function () { var el = box.querySelector('.sfx-file'); if (el) el.innerHTML = '<p class="sfx-note">The club file could not be loaded.</p>'; });

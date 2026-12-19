@@ -3,7 +3,7 @@
   'use strict';
   var D = window.LLL_NHL, root = document.getElementById('nhl-root'); if (!D || !root) return;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
   var fmt = function (n) { return n == null ? NS : Number(n).toLocaleString('en-US'); };
   var T = D.teams.map(function (t) { return { id: t[0], name: t[1], code: t[2], st: t[3], conf: t[4], div: t[5], joined: t[6], city: t[7], arena: t[8], cap: t[9], icons: t[10], lineage: t[11], cups: t[12] }; });
   var byId = {}, bySt = {}; T.forEach(function (t) { byId[t.id] = t; bySt[t.st] = t; });
@@ -34,7 +34,7 @@
   h += '<section id="nhl-ledger" class="nhl-sec"><h2>Stanley Cup champions, 1893–2026</h2><p class="nhl-asof">Winners from the NHL.com complete list, read 7 December 2026. For 1906, 1907 and 1910 two clubs held the Cup in the same year; the list shows the club the source gave first. Runner-up and series score: 2016 to 2026 from this site’s bracket data; 1915 to 2015 from Wikipedia’s List of Stanley Cup champions, read 11 December 2026. Before 1915 the Cup was a challenge trophy with no single final.</p><div class="nhl-bar"><label>Search <input id="nhl-lq" type="search" placeholder="Year or club"></label><span id="nhl-lcount" role="status"></span></div><div id="nhl-ledgerbox"></div></section>';
   /* records */
   h += '<section id="nhl-records" class="nhl-sec"><h2>Career record holders</h2><p class="nhl-asof">Regular-season NHL totals. Skater totals are through 2025–26 unless the note says otherwise; goalie win totals are ' + NS + '.</p>' +
-    table(['Player', 'Pos', 'GP', 'Goals', 'Assists', 'Points', 'SO', 'Wins'], D.records.map(function (r) { return '<tr><td><b>' + esc(r.n) + '</b><br><small>' + esc(r.team) + '</small></td><td>' + esc(r.pos) + '</td><td class="n">' + fmt(r.gp) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.g)) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.a)) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.pts)) + '</td><td class="n">' + (r.so == null ? '–' : r.so) + '</td><td class="n">' + (r.pos === 'G' ? (r.wins == null ? 'Not yet sourced' : r.wins) : '–') + '</td></tr>'; })) +
+    table(['Player', 'Pos', 'GP', 'Goals', 'Assists', 'Points', 'SO', 'Wins'], D.records.map(function (r) { return '<tr><td><b>' + esc(r.n) + '</b><br><small>' + esc(r.team) + '</small></td><td>' + esc(r.pos) + '</td><td class="n">' + fmt(r.gp) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.g)) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.a)) + '</td><td class="n">' + (r.pos === 'G' ? '–' : fmt(r.pts)) + '</td><td class="n">' + (r.so == null ? '–' : r.so) + '</td><td class="n">' + (r.pos === 'G' ? (r.wins == null ? 'Not on record' : r.wins) : '–') + '</td></tr>'; })) +
     '<ul class="nhl-notes">' + D.records.filter(function (r) { return r.note; }).map(function (r) { return '<li><b>' + esc(r.n) + ':</b> ' + esc(r.note) + (r.pos === 'G' ? ' Wins: ' + NS + '.' : '') + '</li>'; }).join('') + '</ul></section>';
   /* compare */
   var opt = function (sel) { return T.slice().sort(function (a, b) { return a.name < b.name ? -1 : 1; }).map(function (t) { return '<option value="' + t.id + '"' + (t.id === sel ? ' selected' : '') + '>' + esc(t.name) + '</option>'; }).join(''); };

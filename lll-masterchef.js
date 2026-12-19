@@ -11,9 +11,9 @@
     if(window.LLL_IMAGE_INDEX&&window.LLL_IMAGE_INDEX.has&&window.LLL_IMAGE_INDEX.has(f))return '<figure class="mc-photo '+cls+'"><img src="'+esc(f)+'" alt="'+esc(d.name)+'" loading="lazy"></figure>';
     return window.lllAwaitingFigure?window.lllAwaitingFigure(f).replace('class="hl-photo-slot"','class="hl-photo-slot mc-photo '+cls+'"'):'<figure class="mc-photo '+cls+'"><img src="'+esc(AWAIT)+'" alt=""></figure>';
   }
-  var NYS=/Not yet sourced/;
-  function nys(t){return esc(t).replace(/Not yet sourced/g,'<a href="policy.html#editorial-standard">Not yet sourced</a>')}
-  host.innerHTML='<div class="mc-head"><span class="eyebrow">WING 09 · AT THE TABLE</span><h2 id="mc-title">MasterChef Judges &amp; Culinary Icons</h2><p>'+D.length+' judges and mentors from MasterChef Canada, US, UK, Australia, Italia and Singapore. Select a card for nationality, editions judged, signature restaurants and a short biography.</p><label class="mc-search"><span class="sr-only">Search judges</span><input type="search" id="mc-q" placeholder="Search judges, countries, restaurants" autocomplete="off"></label></div><div class="mc-grid" id="mc-grid"></div><p class="mc-note">Editions come from published judge lists; anything not confirmed is marked <a href="policy.html#editorial-standard">Not yet sourced</a>.</p>';
+  var NYS=/Not on record/;
+  function nys(t){return esc(t).replace(/Not on record/g,'<a href="policy.html#editorial-standard">Not on record</a>')}
+  host.innerHTML='<div class="mc-head"><span class="eyebrow">WING 09 · AT THE TABLE</span><h2 id="mc-title">MasterChef Judges &amp; Culinary Icons</h2><p>'+D.length+' judges and mentors from MasterChef Canada, US, UK, Australia, Italia and Singapore. Select a card for nationality, editions judged, signature restaurants and a short biography.</p><label class="mc-search"><span class="sr-only">Search judges</span><input type="search" id="mc-q" placeholder="Search judges, countries, restaurants" autocomplete="off"></label></div><div class="mc-grid" id="mc-grid"></div><p class="mc-note">Editions come from published judge lists; anything not confirmed is marked <a href="policy.html#editorial-standard">Not on record</a>.</p>';
   var grid=host.querySelector('#mc-grid'),q=host.querySelector('#mc-q');
   function render(filter){
     var f=(filter||'').toLowerCase().trim();

@@ -51,7 +51,7 @@
         var c = q('#h42-country'), d = q('#h42-distinction');
         var cl = c && c.selectedIndex > 0 ? c.options[c.selectedIndex].text : 'this selection', dl = d && d.selectedIndex > 0 ? d.options[d.selectedIndex].text.replace(/\s*·.*$/, '') : '';
         var p = document.createElement('p'); p.className = 'lll-ns';
-        p.innerHTML = '<strong>Not yet sourced.</strong> Our archive has no indexed ' + (dl ? dl + ' ' : '') + 'records for ' + cl + ' yet. That is a gap in what we have collected, not a statement that none exist — check the official Michelin Guide.';
+        p.innerHTML = '<strong>Not on record.</strong> Our archive has no indexed ' + (dl ? dl + ' ' : '') + 'records for ' + cl + ' yet. That is a gap in what we have collected, not a statement that none exist — check the official Michelin Guide.';
         grid.innerHTML = ''; grid.appendChild(p);
       };
       new MutationObserver(function () { setTimeout(fix, 0); }).observe(grid, { childList: true });
@@ -61,10 +61,10 @@
     if (cs && ed && !q('#lll-coverage')) {
       var EDI = { 'Singapore': 'Singapore 2026', 'United Arab Emirates': 'Dubai 2026', 'Hong Kong SAR': 'Hong Kong & Macau 2026', 'Macau SAR': 'Hong Kong & Macau 2026', 'Malaysia': 'Kuala Lumpur & Penang 2026 and 2027' };
       function tally(d, c) { var n = 0; ((d && d.restaurants) || []).forEach(function (r) { if (r.country === c) n++; }); return n; }
-      function cell(n, c, t) { var g = (window.MICHELIN_GLOBAL_PASS || []).filter(function (x) { return x.country === c && x.tier === t; })[0]; return n ? '<b>' + n + '</b>' + (g ? ' <small>of ' + g.reported + ' listed' + (n < g.reported ? ' · rest not yet sourced' : '') + '</small>' : ' <small>first listing pages only</small>') : '<span class="lll-ns-tag">Not yet sourced</span>'; }
-      var rows = Array.prototype.slice.call(cs.options).slice(1).map(function (o) { var e = EDI[o.text]; return '<tr><td>' + o.text + '</td><td>' + (e ? 'Dated regional edition · ' + e : '<span class="lll-ns-tag">Edition not yet sourced</span>') + '</td><td>' + (e ? 'Edition + worldwide snapshot' : 'Worldwide listing snapshot only') + '</td><td>' + cell(tally(window.MICHELIN_ONE_STAR, o.text), o.text, 'one') + '</td><td>' + cell(tally(window.MICHELIN_BIB_GOURMAND, o.text), o.text, 'bib') + '</td></tr>'; }).join('');
+      function cell(n, c, t) { var g = (window.MICHELIN_GLOBAL_PASS || []).filter(function (x) { return x.country === c && x.tier === t; })[0]; return n ? '<b>' + n + '</b>' + (g ? ' <small>of ' + g.reported + ' listed' + (n < g.reported ? ' · rest not on record' : '') + '</small>' : ' <small>first listing pages only</small>') : '<span class="lll-ns-tag">Not on record</span>'; }
+      var rows = Array.prototype.slice.call(cs.options).slice(1).map(function (o) { var e = EDI[o.text]; return '<tr><td>' + o.text + '</td><td>' + (e ? 'Dated regional edition · ' + e : '<span class="lll-ns-tag">Edition not on record</span>') + '</td><td>' + (e ? 'Edition + worldwide snapshot' : 'Worldwide listing snapshot only') + '</td><td>' + cell(tally(window.MICHELIN_ONE_STAR, o.text), o.text, 'one') + '</td><td>' + cell(tally(window.MICHELIN_BIB_GOURMAND, o.text), o.text, 'bib') + '</td></tr>'; }).join('');
       var f = document.createElement('details'); f.className = 'lll-fold'; f.id = 'lll-coverage';
-      f.innerHTML = '<summary>Coverage by country · which destinations have a dated edition</summary><div class="lll-cov"><p>The directory covers ' + (cs.options.length - 1) + ' countries and territories from the Michelin Guide’s worldwide listings. Only some also have a dated regional edition page here; the rest are marked as not yet sourced rather than filled in.</p><table><thead><tr><th>Country / territory</th><th>Regional edition</th><th>What we hold</th><th>One Star indexed</th><th>Bib Gourmand indexed</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+      f.innerHTML = '<summary>Coverage by country · which destinations have a dated edition</summary><div class="lll-cov"><p>The directory covers ' + (cs.options.length - 1) + ' countries and territories from the Michelin Guide’s worldwide listings. Only some also have a dated regional edition page here; the rest are marked as not on record rather than filled in.</p><table><thead><tr><th>Country / territory</th><th>Regional edition</th><th>What we hold</th><th>One Star indexed</th><th>Bib Gourmand indexed</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
       ed.insertBefore(f, ed.firstChild.nextSibling);
     }
 

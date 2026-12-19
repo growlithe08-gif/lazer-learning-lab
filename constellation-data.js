@@ -1,8 +1,8 @@
 /* 88 IAU constellations. Centre RA (hours) / Dec (degrees) are approximate centres of each figure, used only to aim the telescope.
    brightest = brightest star in the constellation. origin: P = Ptolemy's 48, A = split from Ptolemy's Argo Navis, L = Lacaille (1750s),
-   K = Keyser & de Houtman / Plancius (1590s), H = Hevelius (1680s), E = other early modern. Myth text only where the traditional story is standard; otherwise Not yet sourced. */
+   K = Keyser & de Houtman / Plancius (1590s), H = Hevelius (1680s), E = other early modern. Myth text only where the traditional story is standard; otherwise Not on record. */
 window.LLL_CONST = (function () {
-  var O = { P: 'One of Ptolemy’s 48 classical constellations (2nd century).', A: 'Carved out of Ptolemy’s great ship Argo Navis by Nicolas-Louis de Lacaille in the 1750s.', L: 'A modern constellation introduced by Nicolas-Louis de Lacaille in the 1750s; it has no classical myth.', K: 'A southern constellation from the 1590s charted by Pieter Dirkszoon Keyser and Frederick de Houtman and published by Petrus Plancius; it has no classical myth.', H: 'A modern constellation introduced by Johannes Hevelius in the 1680s; it has no classical myth.', E: 'An early modern constellation (late 16th to early 17th century); exact author Not yet sourced.' };
+  var O = { P: 'One of Ptolemy’s 48 classical constellations (2nd century).', A: 'Carved out of Ptolemy’s great ship Argo Navis by Nicolas-Louis de Lacaille in the 1750s.', L: 'A modern constellation introduced by Nicolas-Louis de Lacaille in the 1750s; it has no classical myth.', K: 'A southern constellation from the 1590s charted by Pieter Dirkszoon Keyser and Frederick de Houtman and published by Petrus Plancius; it has no classical myth.', H: 'A modern constellation introduced by Johannes Hevelius in the 1680s; it has no classical myth.', E: 'An early modern constellation (late 16th to early 17th century); exact author Not on record.' };
   var R = [
 ['Andromeda','And',1.0,38,'Mirach (Alpheratz is almost as bright)','P','The princess chained to a rock as an offering to a sea monster and rescued by Perseus.'],
 ['Antlia','Ant',10.3,-32,'Alpha Antliae','L'],['Apus','Aps',16.0,-75,'Alpha Apodis','K'],
@@ -26,7 +26,7 @@ window.LLL_CONST = (function () {
 ['Chamaeleon','Cha',10.7,-80,'Alpha Chamaeleontis','K'],['Circinus','Cir',14.6,-63,'Alpha Circini','L'],
 ['Columba','Col',5.9,-35,'Phact','E'],
 ['Coma Berenices','Com',12.8,23,'Beta Comae Berenices','E','Named for the hair of Queen Berenice II of Egypt, offered to the gods for her husband’s safe return.'],
-['Corona Australis','CrA',18.6,-41,'Not yet sourced','P','The southern crown or wreath, set beside Sagittarius.'],
+['Corona Australis','CrA',18.6,-41,'Not on record','P','The southern crown or wreath, set beside Sagittarius.'],
 ['Corona Borealis','CrB',15.8,32,'Alphecca','P','The crown of Ariadne, in the Greek tale set in the sky by Dionysus.'],
 ['Corvus','Crv',12.4,-18,'Gienah','P','The crow sent by Apollo to fetch water; it appears with Crater and Hydra.'],
 ['Crater','Crt',11.4,-15,'Delta Crateris','P','The cup of Apollo.'],
@@ -80,6 +80,6 @@ window.LLL_CONST = (function () {
   return R.map(function (r) {
     var ra = r[2], dec = r[3], hemi = dec >= 25 ? 'Northern' : dec <= -25 ? 'Southern' : 'Equatorial';
     var season = Math.abs(dec) >= 70 ? 'Circumpolar' : (ra >= 9 && ra < 14) ? 'Spring' : (ra >= 14 && ra < 20) ? 'Summer' : (ra >= 20 || ra < 2) ? 'Autumn' : 'Winter';
-    return { n: r[0], a: r[1], ra: ra, dec: dec, hemi: hemi, season: season, star: r[4], origin: O[r[5]], myth: r[6] || (r[5] === 'P' ? 'Not yet sourced.' : r[5] === 'A' ? 'Once part of the ship Argo, which carried Jason and the Argonauts.' : 'A modern constellation: no classical myth.') };
+    return { n: r[0], a: r[1], ra: ra, dec: dec, hemi: hemi, season: season, star: r[4], origin: O[r[5]], myth: r[6] || (r[5] === 'P' ? 'Not on record.' : r[5] === 'A' ? 'Once part of the ship Argo, which carried Jason and the Argonauts.' : 'A modern constellation: no classical myth.') };
   });
 })();

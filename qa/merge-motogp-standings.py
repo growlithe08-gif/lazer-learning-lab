@@ -32,7 +32,7 @@ for y,yd in D['years'].items():
         for e in mine:
             e['res']=dict(assign[id(e)],pts=float(r['pts']) if r['pts'] and '.' in r['pts'] else int(r['pts'] or 0),pos=int(r['pos']) if r['pos'] else None,shared=len(mine)>1)
         done+=1
-D['note']=re.sub(r' Results per rider \(wins, points\) are Not yet sourced\.','',D['note'])+' Results per rider (wins, podiums and starts with each team; championship position and season points) are counted by the Lab from the Riders\' standings table of each Wikipedia season article, read 15 December 2026. Points are season totals: Wikipedia does not split them by team.'
+D['note']=re.sub(r' Results per rider \(wins, points\) are not on record\.','',D['note'])+' Results per rider (wins, podiums and starts with each team; championship position and season points) are counted by the Lab from the Riders\' standings table of each Wikipedia season article, read 15 December 2026. Points are season totals: Wikipedia does not split them by team.'
 D['resultsRead']='2026-12-15'
 head='/* MotoGP premier-class team seasons and rider line-ups 2002-2025 (entry lists from Wikipedia by qa/parse-motogp-entries.py; per-rider results added 15 Dec 2026 by qa/merge-motogp-standings.py). */\n'
 open(P,'w').write(head+'window.LLL_MOTOGP_SEASONS='+json.dumps(D,ensure_ascii=False,separators=(',',':'))+';\n')

@@ -76,5 +76,5 @@ N=[
 ]
 nat=[dict(id=n[0],name=n[1],cat=n[8]+' nuclear' if n[8] in('Yes','No') else n[8],active=n[2],reserve=n[3],budget=n[4],aircraft=n[5],tanks=n[6],navy=n[7],nuclear=n[8]) for n in N]
 for n in nat: n['cat']={'Yes':'Nuclear-armed','No':'Non-nuclear','Reported':'Nuclear-armed (reported)','Undeclared':'Undeclared'}[n['nuclear']]
-js="/* T8ce: military vehicle and national force data compiled from public references (manufacturer and government fact sheets, SIPRI 2023 budgets, IISS-style manpower tallies). Figures are rounded and approximate; classified or unverified values are left null and shown as Not yet sourced. */\nwindow.LLL_MILITARY="+json.dumps(dict(vehicles=mv,nations=nat,cats=cats),ensure_ascii=False,separators=(',',':'))+";\n"
+js="/* T8ce: military vehicle and national force data compiled from public references (manufacturer and government fact sheets, SIPRI 2023 budgets, IISS-style manpower tallies). Figures are rounded and approximate; classified or unverified values are left null and shown as Not on record. */\nwindow.LLL_MILITARY="+json.dumps(dict(vehicles=mv,nations=nat,cats=cats),ensure_ascii=False,separators=(',',':'))+";\n"
 open('military-data.js','w',encoding='utf8').write(js);print(len(mv),len(nat),cats)

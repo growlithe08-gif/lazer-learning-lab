@@ -13,7 +13,7 @@
   function close() { if (roam && roam.stop) roam.stop(); roam = null; if (wrap) wrap.remove(); wrap = null; document.body.classList.remove('mu-open'); }
   function open(m, dz, aw) {
     close(); dz = dz || {}; aw = aw || [];
-    var team = dz.team || [], cast = dz.cast || [];
+    var team = dz.team || [], cast = dz.cast || [], TT = (window.LLL_MUSICAL_TEAMS || {})[m.id];
     wrap = document.createElement('div'); wrap.className = 'lllx-modal mu-pb'; wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-label', m.title + ' Red Carpet Screening Room');
     wrap.innerHTML = '<div class="mu-pb-box"><div class="mu-pb-head"><strong>🎭 ' + esc(m.title) + ' · Red Carpet Screening Room</strong><span class="mu-pb-count"></span><button type="button" class="mu-pb-x" aria-label="Close">✕</button></div>' +
       '<div class="lllx-stage" id="mu-stage"><canvas id="mu-canvas" aria-label="Red carpet foyer. Walk with arrow keys or tap, press E to use."></canvas></div>' +
@@ -40,13 +40,13 @@
     }
     var tree = { start: 'a', nodes: {
       a: { text: 'Welcome to ' + m.title + '! First seen ' + m.year + '. ' + (m.composers ? 'Music by ' + m.composers + '. ' : '') + 'What would you like to know?', choices: [{ t: 'Who made it?', next: 'team' }, { t: 'Who starred?', next: 'cast' }, { t: 'Any awards?', next: 'aw' }, { t: 'Goodbye', end: true }] },
-      team: { text: team.length ? 'Composer: ' + team[0] + '. Lyricist: ' + team[1] + '. Book: ' + team[2] + '. Original director: ' + team[3] + '.' : 'Creative team: Not yet sourced.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] },
+      team: { text: TT ? ['Music: ' + TT.music, 'Lyrics: ' + TT.lyrics, TT.book && 'Book: ' + TT.book, TT.director && 'Original director: ' + TT.director, TT.choreographer && 'Choreography: ' + TT.choreographer, TT.premiere && 'Premiere: ' + TT.premiere].filter(Boolean).join('. ') + '.' : (team.length ? 'Composer: ' + team[0] + '. Lyricist: ' + team[1] + '. Book: ' + team[2] + '. Original director: ' + team[3] + '.' : 'Music by ' + (m.composers || 'the writers named on the poster') + '.'), choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] },
       cast: { text: cast.length ? cast.map(function (n) { return n[0] + ' as ' + n[1]; }).join('; ') + '.' : 'No original cast highlights are filed for this title.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] },
-      aw: { text: aw.length ? 'Our records list ' + aw.length + ' Tony or Olivier win' + (aw.length > 1 ? 's' : '') + ' for this title. Nominations: Not yet sourced.' : 'No Tony or Olivier win for this title is in our records. Nominations: Not yet sourced.', choices: [{ t: 'Open the Awards wing', href: 'awards.html' }, { t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } };
+      aw: { text: aw.length ? 'Our records list ' + aw.length + ' Tony or Olivier win' + (aw.length > 1 ? 's' : '') + ' for this title. Nominations are not listed here.' : 'No Tony or Olivier win for this title is in our records. Nominations are not listed here.', choices: [{ t: 'Open the Awards wing', href: 'awards.html' }, { t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } };
     var npcs = [{ id: 'usher', name: 'Usher', role: 'Front of house', x: 500, y: 300, look: { skin: 2, hair: 'short', hairColor: 0, hat: 'none', outfit: 'jacket', color: 4, badge: 'none' }, tree: tree }];
     var spots = [
       { id: 'stand', x: 895, y: 380, r: 70, label: 'Take a playbill', use: function () { var had = X.hasTrophy('playbill-' + m.id); award(m); refresh(); out.innerHTML = had ? 'You already hold the <strong>' + esc(m.title) + '</strong> playbill. See it on your <a href="study-room.html">Study Room shelf</a>.' : '🎭 <strong>Playbill collected:</strong> ' + esc(m.title) + '. It is on your <a href="study-room.html">Study Room shelf</a>.'; } },
-      { id: 'screen', x: 130, y: 330, r: 80, label: 'Watch the screening-room notes', use: function () { out.innerHTML = '<strong>Synopsis.</strong> ' + esc(m.synopsis || 'Not yet sourced.') + (m.songs && m.songs.length ? '<br><strong>Songs to know:</strong> ' + m.songs.map(esc).join(', ') + '.' : ''); } },
+      { id: 'screen', x: 130, y: 330, r: 80, label: 'Watch the screening-room notes', use: function () { out.innerHTML = '<strong>Synopsis.</strong> ' + esc(m.synopsis || '') + (m.songs && m.songs.length ? '<br><strong>Songs to know:</strong> ' + m.songs.map(esc).join(', ') + '.' : ''); } },
       { id: 'exit', x: 500, y: 520, r: 60, label: 'Leave the foyer', use: close }
     ];
     roam = X.Roam.create({ canvas: wrap.querySelector('#mu-canvas'), host: wrap.querySelector('#mu-stage'), world: { w: W, h: H }, start: { x: 500, y: 480 }, bounds: function (x, y) { return x > 340 && x < 660 && y > 215 && y < H - 20 || (x > 20 && x < W - 20 && y > 330 && y < H - 20); }, solids: [], npcs: npcs, spots: spots, drawBack: drawBack });

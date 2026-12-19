@@ -31,7 +31,7 @@ function line(title,text){return `<div class="book-stat"><span>${esc(title)}</sp
 function names(rows,limit){return `<ul>${(rows||[]).slice(0,limit).map(x=>`<li><strong>${esc(Array.isArray(x)?x[0]:x.title||x.name||'Item')}</strong>${Array.isArray(x)&&x[1]?` · ${esc(x[1])}`:''}</li>`).join('')||'<li>No entries recorded in this section.</li>'}</ul>`}
 function continent(f){return f?.continent||'Not recorded'}
 const LOCAL=(window.LLL_COUNTRY_COMPARE||{}).rows||{},LOCAL_AS=(window.LLL_COUNTRY_COMPARE||{}).asOf||'';
-const NYS='Not yet sourced';
+const NYS='Not on record';
 function fmtPop(m){return m==null?NYS:(m<1?Math.round(m*1e6).toLocaleString('en-US'):(m<10?m.toFixed(2):m<100?m.toFixed(1):Math.round(m))+' million')+' ('+LOCAL_AS+')'}
 function fmtGdp(b){return b==null?'No official estimate published (not reported by the World Bank or IMF)':'US$'+(b>=1000?(b/1000).toFixed(2)+' trillion':b+' billion')+' ('+LOCAL_AS+')'}
 function languagesOf(d){const f=d.land?.facts||{};for(const k of Object.keys(f))if(/official.?language|^languages?$/i.test(k))return f[k];return (archived[d.code]&&archived[d.code].languages)||NYS}

@@ -46,7 +46,7 @@ FIELD_NOTES_LOAD({
 "ISO 3166 alpha-3 code": "PRK",
 "Land and water area": "120,538 km² (rounded, c. 2023–2024)",
 "Population": "About 26.2 million (rounded, c. 2023–2024)",
-"GDP (current US$)": "Not yet sourced"
+"GDP (current US$)": "No World Bank figure published"
 },
 "geography": "North Korea occupies the northern half of the Korean Peninsula, which is largely mountainous. Mount Paektu, a volcano on the Chinese border, is the highest point at about 2,744 m, and winters are cold."
 },

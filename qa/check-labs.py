@@ -16,7 +16,7 @@ with sync_playwright() as p:
     t = pg.inner_text('#comparison-books')
     for w in ('Capital', 'Population', 'Official languages', 'Currency', 'Notable landmarks', 'Issuing institution'):
         if w not in t: bad.append('atlas: missing ' + w)
-    if 'Not yet sourced' in t: bad.append('atlas: core country fact still reads Not yet sourced')
+    if 'Not on record' in t: bad.append('atlas: core country fact still reads Not on record')
     if pg.locator('[data-lll-compare="countries"]').count(): bad.append('atlas: duplicate quick-compare box present')
     if pg.query_selector('#compare-c') is None: bad.append('atlas: no third selector')
     bad += ['atlas: ' + e for e in errs if 'worldbank' not in e.lower()]; pg.close()

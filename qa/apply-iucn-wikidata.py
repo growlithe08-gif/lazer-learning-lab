@@ -1,15 +1,15 @@
 """Apply IUCN Red List categories sourced through Wikidata (qa/iucn-wikidata.json, built by
 qa/resolve-iucn-wikidata.py) to the A-Z data (az-data-*.js, field st, source code src.st='w', edition in 'ie')
 and the Field Guide Zoo (zoo-500-data.js, row[6] code, edition map 'iucnEd').
-Rules: only records that carry an IUCN category (or Not yet sourced) are touched; domestic breeds and
+Rules: only records that carry an IUCN category (or not on record) are touched; domestic breeds and
 'Varies by species' keep their non-IUCN labels; prehistoric 'Extinct' with no Wikidata match stays.
-An IUCN category with no Wikidata IUCN-referenced match becomes 'Not yet sourced'. Idempotent."""
+An IUCN category with no Wikidata IUCN-referenced match becomes 'Not on record'. Idempotent."""
 import json,glob,re,collections
 W=json.load(open('qa/iucn-wikidata.json'))
 # T18: where Wikidata has no IUCN-referenced statement, the species' Wikipedia taxobox citing the Red List (qa/parse-iucn-wikipedia.py, read 14 December 2026).
 import os
 WP=json.load(open('qa/iucn-wikipedia.json')) if os.path.exists('qa/iucn-wikipedia.json') else {}
-IU={'Least Concern','Near Threatened','Vulnerable','Endangered','Critically Endangered','Data Deficient','Extinct in the Wild','Not Evaluated','Not yet sourced'}
+IU={'Least Concern','Near Threatened','Vulnerable','Endangered','Critically Endangered','Data Deficient','Extinct in the Wild','Not Evaluated','Not on record'}
 WILD_MISLABELLED={'Bighorn Sheep','Aoudad Sheep'}  # wild species wrongly labelled Domesticated
 c=collections.Counter()
 for f in sorted(glob.glob('az-data-*.js')):
@@ -25,8 +25,8 @@ for f in sorted(glob.glob('az-data-*.js')):
                 c['wikipedia']+=1
                 r['st']=p[0]; src['st']='p'; r['ie']=p[1]+' (cited in the Wikipedia article '+p[2]+')'
             elif st!='Extinct':
-                c['to NYS' if st!='Not yet sourced' else 'still NYS']+=1
-                r['st']='Not yet sourced'; src['st']='n'; r.pop('ie',None)
+                c['to NYS' if st!='Not on record' else 'still NYS']+=1
+                r['st']='Not on record'; src['st']='n'; r.pop('ie',None)
     open(f,'w').write(t[:i]+json.dumps(j,ensure_ascii=False,separators=(',',':'))+';\n')
 print('A-Z',dict(c))
 CO={'Least Concern':'LC','Near Threatened':'NT','Vulnerable':'VU','Endangered':'EN','Critically Endangered':'CR','Data Deficient':'DD','Extinct in the Wild':'EW','Extinct':'EX'}

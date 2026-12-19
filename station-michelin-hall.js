@@ -1,10 +1,10 @@
 /* Michelin Restaurant Walk: a roamable hall with one tasting counter per region. Walk your avatar to a table and press E (or tap it)
    to open the restaurant's dossier. Restaurants are drawn from the Lab's own sourced Michelin datasets (Singapore, Malaysia, Dubai, Hong Kong and Macau, worldwide).
-   Chef profiles exist only for restaurants in the curated list; the rest read Not yet sourced. */
+   Chef profiles exist only for restaurants in the curated list; the rest read Not on record. */
 (function () {
   'use strict';
   var S = window.LLLS, X = window.LLLX; if (!S || !X || !X.Roam) return;
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
   var CUR = window.MICHELIN_RESTAURANTS || [], CH = window.MICHELIN_CHEFS || [];
   var curByName = {}; CUR.forEach(function (r) { curByName[String(r.name).toLowerCase()] = r; });
   function pick(list, n) {

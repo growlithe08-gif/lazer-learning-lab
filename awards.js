@@ -3,9 +3,9 @@
   if (!document.getElementById('awards-panel')) return;
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');
   const ctry = code => (typeof COUNTRIES !== 'undefined' ? COUNTRIES.find(c => c.code === code) : null);
-  const NYS = 'Not yet sourced';
+  const NYS = 'Not on record';
   const isPh = a => !a.since;   /* placeholder record: origin, founding year and description were never sourced */
-  const whoTxt = a => (!a.who || /^Explore the programme/.test(a.who)) ? NYS : a.who;   /* decision body not yet sourced for these programmes */
+  const whoTxt = a => (!a.who || /^Explore the programme/.test(a.who)) ? NYS : a.who;   /* decision body not on record for these programmes */
   const hasTrophy = a => a.trophy && a.trophy !== 'Award programme' && !isPh(a);
   const subLine = a => isPh(a) ? 'Origin and founding year: ' + NYS : ctryLabel(a.country) + ' · since ' + a.since;
   const TERRITORY = { hk: '🇭🇰 Hong Kong SAR', tw: '🇹🇼 Taiwan' };   /* not in the 195-country list */
@@ -156,7 +156,7 @@
     aria: 'Headline award: Album of the Year, every year since the first ARIA Awards in 1987, via Wikipedia (which cites ARIA\'s own records). Now 52 categories and 1,180 winners, 1987–2026; retired categories end when they were dropped, and categories that began later start later.',
     junos: 'Headline award: Album of the Year, every year since 1974, via Wikipedia (which cites the Junos\' own records). It was Best Selling Album until 1979; there was no ceremony in 1988. Now 76 categories and 1,973 winners, 1970–2026; retired categories end when they were dropped, and categories that began later start later.',
     'latin-grammys': "The Latin Grammy Awards currently index 67 category collections and 1,262 winners/honourees, 2000–2025. The organiser announced the 2026 category roster for its November ceremony, but the 2026 winners are not yet available. Some annual category inventories and older winner credits remain unverified; this is not a complete-history certificate.",
-    razzies: "The Golden Raspberry Awards currently index 47 distinct award categories and 495 winner/honouree records, 1981–2026. Individual recent ceremonies and historic competition category headings have been checked against organiser or independently published sources. Complete original first-party ceremony inventories, especially early one-off and special prizes, are not yet verified for 1981–2017; the full programme remains uncertified.",
+    razzies: "The Golden Raspberry Awards currently index 47 distinct award categories and 495 winner/honouree records, 1981–2026. Individual recent ceremonies and historic competition category headings have been checked against organiser or independently published sources. Complete original first-party ceremony inventories, especially early one-off and special prizes, are not confirmed for 1981–2017; the full programme remains uncertified.",
     brits: "The British Record Industry awards began with a special 1977 ceremony and resumed annually in 1982. The official 1982–2025 year-by-year history and 2026 winner page have been inventoried, revealing retired honours including the Freddie Mercury Award, a 1985 comedy record, a 1998 best-selling album act award and the 1999 Titanic soundtrack win. The modern official pages contain some incomplete names or conflicting historical credits, and the 1977 organiser year page is unavailable; therefore the BRIT Awards are still under historical review, not certified complete. Now 34 category collections and 659 indexed winner records, 1977–2026.",
     'rock-hall': 'Performer, Musical Influence / Early Influence, Musical Excellence and Ahmet Ertegun / Non-Performer classes reconciled with the Hall’s official class archive, 1986–2025, plus the announced 2026 class. The 2026 ceremony has not yet taken place.' };
 

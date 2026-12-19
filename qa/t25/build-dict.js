@@ -18,7 +18,7 @@ for (const L of 'abcdefghijklmnopqrstuvwxyz') {
 const AZ = Object.values(win.LLL_AZ_D || {}).flat();
 AZ.forEach(a => { if (!a || !a.n) return; const parts = [];
   if (a.lb) parts.push(a.lb.replace(/\.$/, '') + '.'); if (a.t) parts.push('Classification: ' + a.t + '.'); if (a.h) parts.push(cut(a.h, 160));
-  if (a.st && !/Not yet sourced/.test(a.st)) parts.push('IUCN status: ' + a.st + '.');
+  if (a.st && !/Not on record/.test(a.st)) parts.push('IUCN status: ' + a.st + '.');
   add(a.n, 'Animals', parts.join(' '), 'animal.html?a=' + a.s, 'az'); });
 // elements and countries (data.js uses top-level const)
 vm.runInContext(read('data.js') + '\n;window.__EL=typeof ELEMENTS!=="undefined"?ELEMENTS:[];window.__CN=typeof COUNTRIES!=="undefined"?COUNTRIES:[];', ctx);

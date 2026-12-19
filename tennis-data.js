@@ -1,10 +1,10 @@
 /* Tennis room data: the four Grand Slam tournaments and Grand Slam singles titles by player, through the 2026 US Open.
    Sources checked in the T8ay pass: the tournaments' own histories as summarised on Wikipedia (Australian Open, French Open, Wimbledon Championships, US Open),
    and the 2022-2026 champion tables on landoftennis.com. Player totals are Grand Slam singles titles; ranking weeks, match records and
-   head-to-head match results are not held here and show "Not yet sourced". */
+   head-to-head match results are not held here and show "Not on record". */
 window.LLL_TENNIS = {
   asOf: '2026 US Open',
-  /* Checked 1 Dec 2026: atptour.com (ATP Finals result, year-end No. 1), wtatennis.com (year-end top 10), Times Live/AP (WTA Finals). ATP year-end ranks below No. 1 are Not yet sourced. */
+  /* Checked 1 Dec 2026: atptour.com (ATP Finals result, year-end No. 1), wtatennis.com (year-end top 10), Times Live/AP (WTA Finals). ATP year-end ranks below No. 1 are not on record. */
   yearEnd2026: { atpFinals: ['Carlos Alcaraz', 'Alexander Zverev', '6-2, 7-6(7)', 'Turin'], wtaFinals: ['Mirra Andreeva', 'Elina Svitolina', '7-5, 6-3', 'Riyadh'], atpNo1: 'Alexander Zverev', wtaTop10: ['Elena Rybakina','Mirra Andreeva','Aryna Sabalenka','Coco Gauff','Jessica Pegula','Elina Svitolina','Linda Nosková','Karolína Muchová','Iga Świątek','Marta Kostyuk'] },
   slams: [
     { id: 'ao', name: 'Australian Open', city: 'Melbourne, Australia', founded: 1905, foundedNote: 'Began as the Australasian Championships (renamed Australian Championships in 1927 and Australian Open in 1969).',

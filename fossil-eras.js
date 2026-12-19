@@ -29,7 +29,7 @@
   var bins = P.map(function () { return []; }), loose = [];
   FOSSILS.forEach(function (f) { var i = periodOf(f.period); (i < 0 ? loose : bins[i]).push(f); });
   bins.forEach(function (b) { b.sort(function (a, c) { return a.name.localeCompare(c.name); }); });
-  var DIET = function (f) { var d = window.LLL_ZOO_PROFILE && window.LLL_ZOO_PROFILE.fossilDiet && window.LLL_ZOO_PROFILE.fossilDiet[f.id]; return d && d !== 'Not yet sourced' ? d : ''; };
+  var DIET = function (f) { var d = window.LLL_ZOO_PROFILE && window.LLL_ZOO_PROFILE.fossilDiet && window.LLL_ZOO_PROFILE.fossilDiet[f.id]; return d && d !== 'Not on record' ? d : ''; };
   function cast(f) {
     var B = window.LLL_BLENDER, k = f.id || f.name, m = B && B.fossil && B.fossil[k];
     if (!m) return '<span class="dt-nocast" aria-hidden="true"></span>';
@@ -38,7 +38,7 @@
   function card(f) {
     var d = DIET(f);
     return '<li class="dt-card"><a href="#fossil-' + esc(f.id) + '">' + cast(f) + '<b>' + esc(f.name) + '</b><span class="dt-age">' + esc(f.period) + (f.mya ? ' · ' + esc(f.mya) : '') + '</span>' +
-      '<dl><dt>Found at</dt><dd>' + esc(f.site || 'Not yet sourced') + '</dd><dt>Group</dt><dd>' + esc(f.group) + '</dd><dt>Diet</dt><dd>' + (d ? esc(d) : 'Not yet sourced') + '</dd></dl></a></li>';
+      '<dl><dt>Found at</dt><dd>' + esc(f.site || 'Not on record') + '</dd><dt>Group</dt><dd>' + esc(f.group) + '</dd><dt>Diet</dt><dd>' + (d ? esc(d) : 'Not on record') + '</dd></dl></a></li>';
   }
   function mount() {
     var dig = document.getElementById('fossil-dig'); if (!dig || document.getElementById('deep-time')) return;

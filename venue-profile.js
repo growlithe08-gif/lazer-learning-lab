@@ -1,8 +1,8 @@
 /* T8cl: Venue Atlas + full-screen Venue Profile Card.
-   Merges the map's stadium/arena directory, the atlas rows (venue-atlas-data.js) and every Formula 1 circuit. Anything unsourced reads "Not yet sourced". */
+   Merges the map's stadium/arena directory, the atlas rows (venue-atlas-data.js) and every Formula 1 circuit. Anything without a named source says Not on record. */
 (() => {
  'use strict';
- const NYS='<a href="policy.html#editorial-standard">Not yet sourced</a>';
+ const NYS='<a href="policy.html#editorial-standard">Not on record</a>';
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'');
  const CATS=window.LLL_ATLAS_CATS||{};
@@ -46,7 +46,7 @@
   const chips=el.querySelector('.va-chips'),grid=el.querySelector('.va-grid'),count=el.querySelector('.va-count'),inp=el.querySelector('input');
   chips.innerHTML=['all'].concat(usedCats).map(c=>'<button type="button" class="va-chip" data-cat="'+c+'" aria-pressed="'+(c===cat)+'">'+esc(c==='all'?'All venues':ALLCATS[c])+' <small>'+(c==='all'?list.length:list.filter(v=>v.cat===c).length)+'</small></button>').join('');
   function draw(){const t=norm(q);const out=list.filter(v=>(cat==='all'||v.cat===cat)&&(!t||norm([v.name,v.city,v.country,v.teams].join(' ')).includes(t)));count.textContent=out.length+' of '+list.length+' venues';
-   grid.innerHTML=out.slice(0,opts.limit||400).map(v=>'<button type="button" class="va-card" data-vp="'+esc(v.id)+'"><strong>'+esc(v.name)+'</strong><span>'+esc([v.city,v.country].filter(Boolean).join(', '))+'</span><small>'+esc(ALLCATS[v.cat]||'')+' · '+(v.capacity?fmt(v.capacity)+' capacity':'capacity not yet sourced')+'</small></button>').join('')||'<p>No venues match.</p>'}
+   grid.innerHTML=out.slice(0,opts.limit||400).map(v=>'<button type="button" class="va-card" data-vp="'+esc(v.id)+'"><strong>'+esc(v.name)+'</strong><span>'+esc([v.city,v.country].filter(Boolean).join(', '))+'</span><small>'+esc(ALLCATS[v.cat]||'')+' · '+(v.capacity?fmt(v.capacity)+' capacity':'capacity not on record')+'</small></button>').join('')||'<p>No venues match.</p>'}
   chips.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;chips.querySelectorAll('.va-chip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
   inp.addEventListener('input',()=>{q=inp.value;draw()});draw()}
  window.LLL_VENUE_PROFILE={open,close,mountAtlas,all:()=>list,get:id=>byId.get(id)||byId.get(norm(id)),simOf,mapsUrl};

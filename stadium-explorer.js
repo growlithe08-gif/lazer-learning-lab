@@ -15,8 +15,8 @@
  const GROUPS={football:['premier-league','la-liga','bundesliga','seriea','ligue-1','worldcup']};
  const roomOf=id=>Object.keys(ROOMS).filter(r=>ROOMS[r].indexOf(id)>0);
  let room=LOCK||'all';
- const facts=v=>{const parts=String(v.where||'').split(',').map(s=>s.trim());const country=parts.length>1?parts[parts.length-1]:'Not yet sourced';const city=parts.length>1?parts.slice(0,-1).join(', '):parts[0];const rooms=roomOf(v.id).map(r=>ROOMS[r][0]);
-  return [['Host city',v.id?'<a href="map.html?venue='+encodeURIComponent((v.layer||'stadiums')+':'+v.id)+'#world-map">'+esc(city)+' ↗</a>':esc(city)],['Country',country],['Capacity',v.capacity?Number(v.capacity).toLocaleString('en-US'):'Not yet sourced'],['Opened / founded',v.opened||v.founded||'Not yet sourced'],['Sport rooms',rooms.length?rooms.join(', '):'Not yet sourced for a sport room'],['Landmark events and tenants',v.note||'Not yet sourced']].map(r=>'<div><dt>'+esc(r[0])+'</dt><dd>'+(r[0]==='Host city'?r[1]:esc(r[1]))+'</dd></div>').join('')};
+ const facts=v=>{const parts=String(v.where||'').split(',').map(s=>s.trim());const country=parts.length>1?parts[parts.length-1]:'Not on record';const city=parts.length>1?parts.slice(0,-1).join(', '):parts[0];const rooms=roomOf(v.id).map(r=>ROOMS[r][0]);
+  return [['Host city',v.id?'<a href="map.html?venue='+encodeURIComponent((v.layer||'stadiums')+':'+v.id)+'#world-map">'+esc(city)+' ↗</a>':esc(city)],['Country',country],['Capacity',v.capacity?Number(v.capacity).toLocaleString('en-US'):'Not on record'],['Opened / founded',v.opened||v.founded||'Not on record'],['Sport rooms',rooms.length?rooms.join(', '):'Not on record for a sport room'],['Landmark events and tenants',v.note||'Not on record']].map(r=>'<div><dt>'+esc(r[0])+'</dt><dd>'+(r[0]==='Host city'?r[1]:esc(r[1]))+'</dd></div>').join('')};
 
  /* T8cj: layered, shaded isometric venue drawing (cast shadow, two stand tiers with lit rim and dark side face, striped pitch or hardwood court, floodlight masts) in the Floating Island finish */
  let _sid=0;

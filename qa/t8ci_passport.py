@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Replace the "Not yet sourced: passport design and ranking notes" intros with the Henley Passport Index (9 Jan 2026) rank and score.
+# Replace the "Not on record: passport design and ranking notes" intros with the Henley Passport Index (9 Jan 2026) rank and score.
 import re,json,glob
 RAW="""1|Singapore:192
 2|Japan,South Korea:188
@@ -110,7 +110,7 @@ ALIAS={'czech republic':'czechia','czechia (czech republic)':'czechia','türkiye
 miss=[];n=0
 for p in sorted(glob.glob('notes-*.js')):
     t=open(p,encoding='utf8').read()
-    m=re.search(r'"intro": "Not yet sourced: passport design and ranking notes for ([^.]*)\. (The explorer below[^"]*)"',t)
+    m=re.search(r'"intro": "Not on record: passport design and ranking notes for ([^.]*)\. (The explorer below[^"]*)"',t)
     if not m: continue
     name=m.group(1); k=name.lower(); k=ALIAS.get(k,k)
     if k not in R: miss.append((p,name)); continue

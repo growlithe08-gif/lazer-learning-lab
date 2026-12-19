@@ -2,17 +2,17 @@
    Overview, Distribution, Size compared with a person, At a glance, Scientific classification, Distinguishing features,
    Physical measurements, Conservation, Life cycle, Behaviour, People and this animal, Relationships, Questions.
    All prose is assembled by the Lab from the fields it holds. Classification comes from Wikidata (CC0,
-   read 10 December 2026, az-taxa.js); the IUCN category only where Wikidata cites a named Red List edition (az-data-*.js, read 11 December 2026); every other value keeps its own source label. Anything unknown reads Not yet sourced. */
+   read 10 December 2026, az-taxa.js); the IUCN category only where Wikidata cites a named Red List edition (az-data-*.js, read 11 December 2026); every other value keeps its own source label. Anything not on record says so in plain words. */
 (function () {
   'use strict';
   var U = window.LLL_AZ_UI, A = window.LLL_AZ; if (!U || !A) return;
   var esc = U.esc, badge = U.badge, W = window.LLL_WORLD, T = window.LLL_AZ_TAXA || { by: {}, rows: [] };
-  var NYS = '<a class="az-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
+  var NYS = '<span class="az-nys">Not on record</span>';
   var IUCN = { 'least concern': 'Least Concern', 'near threatened': 'Near Threatened', 'vulnerable': 'Vulnerable', 'endangered': 'Endangered', 'critically endangered': 'Critically Endangered', 'extinct': 'Extinct', 'extinct in the wild': 'Extinct in the Wild', 'data deficient': 'Data Deficient' };
   var MEANING = { 'Least Concern': 'not currently at risk of extinction', 'Near Threatened': 'close to qualifying for a threatened category', 'Vulnerable': 'at high risk of extinction in the wild', 'Endangered': 'at very high risk of extinction in the wild', 'Critically Endangered': 'at extremely high risk of extinction in the wild', 'Extinct in the Wild': 'surviving only in captivity or outside its natural range', 'Extinct': 'no longer living anywhere', 'Data Deficient': 'too poorly known to assess' };
   var DOMESTIC = { dog: 1, dogx: 1, catb: 1, chick: 1, cattle: 1, goat: 1, sheep: 1, horse: 1, pet: 1 };
   var RANKS = [['kingdom', 'Kingdom'], ['phylum', 'Phylum'], ['class', 'Class'], ['order', 'Order'], ['family', 'Family'], ['genus', 'Genus'], ['species', 'Species']];
-  function known(v) { return v && v !== 'Not yet sourced'; }
+  function known(v) { return !!v; }
   function cname(c) { return W && W.c && W.c[c] ? W.c[c].n : c; }
   function an(w) { return /^[aeiou]/i.test(w) ? 'an ' : 'a '; }
   function short(n) { return n.replace(/\s*\(.*/, ''); }
@@ -40,7 +40,7 @@
     return '<p class="az-ov">' + s + '</p><p class="az-muted">' + esc(r.h) + '</p>';
   }
   function distribution(r) {
-    if (!r.c || !r.c.length) return '<p>Range: ' + NYS + '. The Lab has not yet mapped where this animal lives.</p>';
+    if (!r.c || !r.c.length) return '<p>Range: not mapped. The Lab holds no country list for this animal.</p>';
     var n = r.c.length, wide = n > 90, h = '<p class="az9-lede">' + (wide ? 'Found worldwide' : 'Found in ' + n + ' ' + (n === 1 ? 'country' : 'countries')) + ' ' + badge(r.src.c) + '</p>';
     if (!wide) h += '<ul class="az-chips">' + r.c.map(function (c) { return '<li><span class="az-fl" aria-hidden="true">' + U.flag(c) + '</span> ' + esc(cname(c)) + '</li>'; }).join('') + '</ul>';
     h += U.mapSVG(r.c) + '<p class="az-muted az-note">' + (r.src.c === 'g' ? 'An approximate range worked out from the animal’s group or breed origin, not a survey or range map.' : 'Countries listed by the Lab from general reference knowledge; not individually cited yet.') + '</p>';
@@ -48,7 +48,7 @@
   }
   function sizeVsHuman(r) {
     var m = kg(r.w), H = 70;
-    if (m == null || r.src.w === 'n') return '<p>' + NYS + '. The Lab does not hold a weight for this animal yet, so it cannot be drawn beside a person.</p>';
+    if (m == null || r.src.w === 'n') return '<p>The Lab holds no weight for this animal, so it is not drawn beside a person.</p>';
     var big = Math.max(m, H), ra = Math.sqrt(m / big), rh = Math.sqrt(H / big), R = 64;
     var ratio = m >= H ? (m / H >= 1.95 ? 'about ' + Math.round(m / H) + ' times' : 'about as heavy as') : (H / m >= 1.95 ? 'about 1/' + Math.round(H / m) + ' of' : 'a little lighter than');
     var txt = m >= H ? (/times/.test(ratio) ? 'At around ' + fmtKg(m) + ', it weighs ' + ratio + ' as much as a 70 kg adult.' : 'At around ' + fmtKg(m) + ', it is ' + ratio + ' a 70 kg adult.') : 'At around ' + fmtKg(m) + ', it weighs ' + ratio + ' the weight of a 70 kg adult.';
@@ -72,14 +72,14 @@
       '<p class="az-muted az-note">Source: <a href="https://www.wikidata.org/wiki/' + esc(t.q) + '" target="_blank" rel="noopener noreferrer">Wikidata ' + esc(t.q) + ' ↗</a> (CC0), read 10 December 2026. Classification follows the parent taxa recorded there.</p>';
   }
   function features(r) {
-    return known(r.y) && r.src.y !== 'g' && r.src.y !== 'n' ? '<p>' + esc(r.y) + ' ' + badge(r.src.y) + '</p>' : '<p>' + NYS + '. Field marks for this animal have not been checked yet.</p>' + (known(r.y) ? '<p class="az-muted">About the wider group: ' + esc(r.y) + ' ' + badge('g') + '</p>' : '');
+    return known(r.y) && r.src.y !== 'g' && r.src.y !== 'n' ? '<p>' + esc(r.y) + ' ' + badge(r.src.y) + '</p>' : '<p>No species-specific field marks are on record for this animal.</p>' + (known(r.y) ? '<p class="az-muted">About the wider group: ' + esc(r.y) + ' ' + badge('g') + '</p>' : '');
   }
   function measurements(r) {
     return '<dl class="az-facts">' + row('Weight', r.w, r.src.w) + row('Length', '') + row('Height', '') + row('Lifespan', r.l, r.src.l) + '</dl>';
   }
   function conservation(r, st) {
     var sc = known(r.sc) ? r.sc : short(r.n);
-    var h = st ? '<p><span class="az-st az-st-' + (U.STC[st.v] || 'ne') + '">' + esc(st.v) + '</span> ' + srcTag(st.src) + (MEANING[st.v] ? ' The category means the animal is ' + MEANING[st.v] + '.' : '') + '</p>' : '<p>Status: ' + NYS + '.</p>';
+    var h = st ? '<p><span class="az-st az-st-' + (U.STC[st.v] || 'ne') + '">' + esc(st.v) + '</span> ' + srcTag(st.src) + (MEANING[st.v] ? ' The category means the animal is ' + MEANING[st.v] + '.' : '') + '</p>' : '<p>Status: not on record.</p>';
     if (DOMESTIC[r.k]) h += '<p class="az-muted">Domestic breeds are not assessed on the IUCN Red List.</p>';
     h += '<ul class="az9-links"><li><a href="https://www.iucnredlist.org/search?query=' + encodeURIComponent(sc) + '&searchType=species" target="_blank" rel="noopener noreferrer">Search the IUCN Red List for <i>' + esc(sc) + '</i> ↗</a></li><li><a href="https://www.worldwildlife.org/species/directory" target="_blank" rel="noopener noreferrer">WWF species directory ↗</a></li></ul>';
     return h;
@@ -91,7 +91,7 @@
   }
   function people(r) {
     if (DOMESTIC[r.k]) return '<p>This animal is kept by people as ' + (r.k === 'dog' || r.k === 'dogx' ? 'a dog breed' : r.k === 'catb' ? 'a cat breed' : r.k === 'pet' ? 'a pet' : 'livestock or a working animal') + ', so its range follows where people keep it.</p>';
-    var z = U.zones[r.z]; return '<p>' + (z ? 'In the Lab it lives in the ' + esc(z) + ' area of the walkable zoo. ' : '') + 'Its history with people, including hunting, farming and protection, is ' + NYS + '.</p>';
+    var z = U.zones[r.z]; return '<p>' + (z ? 'In the Lab it lives in the ' + esc(z) + ' area of the walkable zoo. ' : '') + 'Its history with people (hunting, farming, protection) is not on record in the Lab.</p>';
   }
   function relationships(r, t) {
     if (!t) return '<p>' + NYS + '.</p>';
@@ -106,7 +106,7 @@
   }
   function faqs(r, st, t) {
     var n = short(r.n), q = [];
-    if (t && t.species) q.push(['What is the scientific name of the ' + n + '?', '<i>' + esc(t.species) + '</i>, in the family ' + esc(t.family || 'Not yet sourced') + '.']);
+    if (t && t.species) q.push(['What is the scientific name of the ' + n + '?', '<i>' + esc(t.species) + '</i>, in the family ' + esc(t.family || 'not recorded') + '.']);
     if (known(r.d)) q.push(['What does the ' + n + ' eat?', 'It is ' + an(r.d) + esc(r.d.toLowerCase()) + (r.src.d === 'g' ? ' (typical of its group)' : '') + '.']);
     if (r.c && r.c.length) q.push(['Where does the ' + n + ' live?', r.c.length > 90 ? 'Almost everywhere: the range covers most of the world.' : 'It is recorded in ' + r.c.slice(0, 8).map(function (c) { return esc(cname(c)); }).join(', ') + (r.c.length > 8 ? ' and ' + (r.c.length - 8) + ' more countries' : '') + '.']);
     if (st) q.push(['Is the ' + n + ' endangered?', st.v === 'Least Concern' ? 'No. It is listed as Least Concern.' : (/Endangered|Vulnerable|Extinct/.test(st.v) ? 'Yes. ' : '') + 'It is listed as ' + esc(st.v) + (MEANING[st.v] ? ', ' + MEANING[st.v] : '') + '.']);

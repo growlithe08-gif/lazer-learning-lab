@@ -1,10 +1,10 @@
 /* T18 Hangar variant catalogue. Renders window.LLL_HANGAR_VARIANTS (hangar-variants-data.js, built by
    qa/build-hangar-variants.py from the named Wikipedia articles, read 14 December 2026). Empty fields read
-   "Not yet sourced"; nothing is estimated here. */
+   "Not on record"; nothing is estimated here. */
 (function () {
   'use strict';
   var D = window.LLL_HANGAR_VARIANTS; if (!D) return;
-  var NYS = '<span class="az-nys">Not yet sourced</span>';
+  var NYS = '<span class="az-nys">Not on record</span>';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function v(x) { return x ? esc(x) : NYS; }
   function wp(a) { return '<a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(a.replace(/ /g, '_')) + '" target="_blank" rel="noopener noreferrer">' + esc(a) + ' ↗</a>'; }
@@ -42,7 +42,7 @@
     var host = document.getElementById('hangar-app'); if (!host || document.getElementById('hangar-variants')) return;
     var sec = document.createElement('section'); sec.id = 'hangar-variants'; sec.className = 'hv'; sec.setAttribute('aria-labelledby', 'hv-h');
     var tabs = D.groups.map(function (g, i) { return '<button type="button" class="hv-tab" role="tab" aria-selected="' + (i === 0) + '" data-g="' + g.id + '">' + esc(g.label) + '</button>'; }).join('');
-    sec.innerHTML = '<h2 id="hv-h">Variant catalogue</h2><p class="hv-lede">Every variant on this list, airliner by airliner, aircraft by aircraft, tank by tank and ship by ship. A variant’s figures come only from the part of its Wikipedia article that names that variant; family facts come from the article’s infobox; each battleship has its own article. Anything an article does not state reads Not yet sourced.</p>' +
+    sec.innerHTML = '<h2 id="hv-h">Variant catalogue</h2><p class="hv-lede">Every variant on this list, airliner by airliner, aircraft by aircraft, tank by tank and ship by ship. A variant’s figures come only from the part of its Wikipedia article that names that variant; family facts come from the article’s infobox; each battleship has its own article. Anything an article does not state reads Not on record.</p>' +
       '<div class="hv-bar"><div class="hv-tabs" role="tablist" aria-label="Catalogue groups">' + tabs + '</div><label class="hv-find"><span class="sr-only">Find a variant</span><input type="search" placeholder="Find a variant, e.g. A321neo, F-35B, Tirpitz" autocomplete="off"></label></div><div class="hv-list" role="tabpanel" aria-live="polite"></div>';
     host.parentNode.insertBefore(sec, host.nextSibling);
     var list = sec.querySelector('.hv-list'), find = sec.querySelector('input'), cur = D.groups[0].id;

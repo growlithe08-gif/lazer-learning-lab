@@ -1,6 +1,6 @@
 /* Historic Penalty Shootout Case Log: three iconic tournament finals decided on penalties.
    Only the official outcome of each kick is recorded (scored, saved or missed). No shot-by-shot telemetry.
-   Kick order and outcomes cross-checked against UEFA and FIFA match reports and press match reports; anything unconfirmed says "Not yet sourced". */
+   Kick order and outcomes cross-checked against UEFA and FIFA match reports and press match reports; anything unconfirmed says "Not on record". */
 (function () {
   'use strict';
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -32,7 +32,7 @@
   }
   function html() {
     return '<section class="pen-log" id="penalty-log"><h3 class="ally-sub">Historic Penalty Shootout Case Log</h3>' +
-      '<p class="sport-note">Three tournament finals that went all the way to a shootout: the two most recent World Cup finals decided on penalties, and the Euro 2020 final. Each log lists every kick in order with the official outcome only. It does not carry shot-by-shot statistics. Shootouts in earlier tournament rounds: <span class="pen-nys">Not yet sourced</span>.</p>' +
+      '<p class="sport-note">Three tournament finals that went all the way to a shootout: the two most recent World Cup finals decided on penalties, and the Euro 2020 final. Each log lists every kick in order with the official outcome only. It does not carry shot-by-shot statistics. Shootouts in earlier tournament rounds: <span class="pen-nys">Not on record</span>.</p>' +
       CASES.map(caseHTML).join('') + '</section>';
   }
   var css = document.createElement('style'); css.textContent =

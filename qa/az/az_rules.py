@@ -77,13 +77,13 @@ cat('spider','Spider','bug','Arachnida · Araneae','Carnivore','Nocturnal',(1,25
 cat('arach','Scorpion, tick, mite or relative','bug','Arachnida','Carnivore','Nocturnal',(1,10,'typical for the group'),(0.00001,0.05,'kg'),'Deserts, forests and animal hosts.',['Arachnids have eight legs; ticks and mites are among the smallest.'])
 cat('myria','Centipede or millipede','bug','Myriapoda','Omnivore','Nocturnal',(1,10,'typical for the group'),None,'Leaf litter and soil.',['Centipedes are predators; millipedes mostly eat decaying plants.'])
 cat('insect','Insect','bug','Insecta','Omnivore','Diurnal',(0.1,5,'typical for insects'),(0.000001,0.1,'kg'),'Almost every land habitat.',['Insects have six legs and three body sections.','Insects are the most numerous animals on Earth.'])
-cat('dino','Dinosaur','croc','Extinct · Archosauria · Dinosauria','Not yet sourced','Not yet sourced',None,None,'Known only from fossils.',['Birds are living dinosaurs.','Dinosaurs are known only from fossils, so details such as colour and sound are mostly inferred.'])
-cat('pterosaur','Flying reptile','bird','Extinct · Pterosauria','Carnivore','Not yet sourced',None,None,'Known only from fossils.',['Pterosaurs were not dinosaurs but close relatives, and they were the first vertebrates to fly.'])
-cat('marinerep','Extinct marine reptile or sea giant','shark','Extinct','Carnivore','Not yet sourced',None,None,'Known only from fossils.',['Marine reptiles were not dinosaurs; they lived at the same time in the seas.'])
-cat('prehis','Extinct mammal or ancient animal','pachy','Extinct','Not yet sourced','Not yet sourced',None,None,'Known only from fossils and remains.',['Many large Ice Age mammals disappeared after the last glacial period.'])
-cat('prehisl','Early life or ancient arthropod','bug','Extinct','Not yet sourced','Not yet sourced',None,None,'Known only from fossils.',['Fossils of early sea animals are among the oldest records of complex life.'])
+cat('dino','Dinosaur','croc','Extinct · Archosauria · Dinosauria','Not on record','Not on record',None,None,'Known only from fossils.',['Birds are living dinosaurs.','Dinosaurs are known only from fossils, so details such as colour and sound are mostly inferred.'])
+cat('pterosaur','Flying reptile','bird','Extinct · Pterosauria','Carnivore','Not on record',None,None,'Known only from fossils.',['Pterosaurs were not dinosaurs but close relatives, and they were the first vertebrates to fly.'])
+cat('marinerep','Extinct marine reptile or sea giant','shark','Extinct','Carnivore','Not on record',None,None,'Known only from fossils.',['Marine reptiles were not dinosaurs; they lived at the same time in the seas.'])
+cat('prehis','Extinct mammal or ancient animal','pachy','Extinct','Not on record','Not on record',None,None,'Known only from fossils and remains.',['Many large Ice Age mammals disappeared after the last glacial period.'])
+cat('prehisl','Early life or ancient arthropod','bug','Extinct','Not on record','Not on record',None,None,'Known only from fossils.',['Fossils of early sea animals are among the oldest records of complex life.'])
 cat('hominin','Human or early human','primate','Mammalia · Primates · Hominidae','Omnivore','Diurnal',None,None,'Worldwide (modern humans); early humans are known from fossils.',['Humans are great apes.'])
-cat('other','Other organism','bug','Not yet sourced','Not yet sourced','Not yet sourced',None,None,'Not yet sourced',['Not yet sourced'])
+cat('other','Other organism','bug','Not on record','Not on record','Not on record',None,None,'Not on record',['Not on record'])
 
 # ----- ordered classification rules (first match wins); matched against the lowercase name -----
 R = []
@@ -194,7 +194,7 @@ OVR.update({
 })
 
 
-cat('prebird','Extinct bird','bird','Extinct · Aves','Not yet sourced','Not yet sourced',None,None,'Known only from fossils and historical records.',['Several giant flightless birds were driven extinct by people or by changes in climate.'])
+cat('prebird','Extinct bird','bird','Extinct · Aves','Not on record','Not on record',None,None,'Known only from fossils and historical records.',['Several giant flightless birds were driven extinct by people or by changes in climate.'])
 cat('othermam','Other mammal','small','Mammalia','Omnivore','Nocturnal',(5,20,'typical for small carnivorans and relatives'),(0.5,50,'kg'),'Forest, savanna and scrub.',['Many of these animals are secretive and active mostly at night.'])
 OVR.update({
  'Carpenter Ant':'bee','Carpet Beetle':'beetle','Groundhog Tick':'arach','Mouse Spider':'spider','Mouse-Deer (Chevrotain)':'hoof','Porcupinefish':'fish','Squirrelfish':'fish',

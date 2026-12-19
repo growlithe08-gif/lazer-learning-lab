@@ -63,7 +63,7 @@ const PL_VERIFIED_LINEUPS = {
 };
 function plFormationCard(c){
  const l=PL_VERIFIED_LINEUPS[c.id];
- if(!l)return typeof window.plPositionGuide==='function' ? window.plPositionGuide() : '<section class="pl-formation"><h4>Formation</h4><p>Match-specific lineup not yet verified.</p></section>';
+ if(!l)return typeof window.plPositionGuide==='function' ? window.plPositionGuide() : '<section class="pl-formation"><h4>Formation</h4><p>No match-specific lineup is on record.</p></section>';
  return `<section class="pl-formation"><h4>Match starting XI · ${plEscape(l.formation)}</h4><p>${plEscape(l.fixture)} · ${plEscape(l.date)} · ${l.source ? `<a href="${plEscape(l.source)}" target="_blank" rel="noopener noreferrer">Match lineup source</a>` : 'Source for the pictured XI needs independent verification'}</p><div class="pl-pitch" aria-label="${plEscape(c.name)} ${plEscape(l.formation)} formation">${l.rows.map((row,i)=>`<div class="pl-pitch-row">${row.map(player=>`<button type="button" class="pl-pitch-player" data-player-club="${plEscape(c.id)}" data-player-name="${plEscape(player)}">${plEscape(player)}</button>`).join('')}</div>`).join('')}</div><p class="fossil-note">Match-specific roster notes are archival snapshots and may require further verification; they are not a prediction of a new fixture. Where a source does not explicitly give a tactical formation, pitch arrangement is illustrative. Select a player to view their profile.</p></section>`;
 }
 function renderPremierLeague(root){

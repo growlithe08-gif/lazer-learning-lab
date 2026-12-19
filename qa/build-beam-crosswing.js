@@ -17,7 +17,7 @@ const clip = (s, n) => { s = String(s == null ? '' : s).replace(/\s+/g, ' ').tri
 const out = { built: '2026-12-16', note: 'Copied from the Lab\u2019s own data files by qa/build-beam-crosswing.js. Each section names its room and source.' };
 
 /* Bite-Force Lab: only measured rows (a newton value and a cited source that is not marked unverified) */
-out.bite = { room: 'animals.html#bite-lab', read: W.LLL_BITE.read, rows: W.LLL_BITE.rows.filter(r => r.n > 0 && !/^Not yet verified/i.test(r.src || '')).map(r => [r.name, r.n, r.psi || null, r.src, (r.zoo && r.zoo[0]) || r.id]) };
+out.bite = { room: 'animals.html#bite-lab', read: W.LLL_BITE.read, rows: W.LLL_BITE.rows.filter(r => r.n > 0 && !/^Unconfirmed/i.test(r.src || '')).map(r => [r.name, r.n, r.psi || null, r.src, (r.zoo && r.zoo[0]) || r.id]) };
 
 /* Elements: number, symbol, name, category, mass, discovered by / year */
 out.el = W.__EL.map(e => [e.z, e.symbol, e.name, e.category, e.mass, e.discoveredBy || '', e.year || '']);

@@ -392,9 +392,10 @@
     const hits = F.az.filter(r => t.includes(' ' + r[0].toLowerCase() + ' ') || (r[1] && t.includes(' ' + r[1].toLowerCase() + ' '))).sort((a, b) => b[0].length - a[0].length);
     const r = hits[0]; if (!r) return null;
     const nm = r[0].charAt(0) + r[0].slice(1).toLowerCase();
-    const src = r[3] === 'w' ? r[4] : r[3] === 'p' ? r[4] : '';
-    const ans = (r[2] === 'Not yet sourced' || !r[2])
-      ? 'The Lab has not yet sourced an IUCN Red List category for the ' + nm + (r[1] ? ' (' + r[1] + ')' : '') + ', so I will not guess one.'
+    const src = (r[3] === 'w' || r[3] === 'p' || r[3] === 'sp') ? r[4] : '';
+    const ans = (!r[2] || r[3] === 'q')
+      ? (r[2] && r[2] !== 'No Red List category on record' ? 'The ' + nm + (r[1] ? ' (' + r[1] + ')' : '') + ' is filed as “' + r[2] + '”.' : 'Neither Wikidata nor the English Wikipedia taxobox gives an IUCN Red List category for the ' + nm + (r[1] ? ' (' + r[1] + ')' : '') + ', so I will not guess one.')
+      : r[3] === 'sp' ? 'The ' + nm + ' has no separate Red List entry; its parent species is listed as ' + r[2] + '. Source: ' + src + '.'
       : src ? 'The ' + nm + (r[1] ? ' (' + r[1] + ')' : '') + ' is listed as ' + r[2] + ' on the IUCN Red List. Source: ' + src + '.'
       : 'The Lab records the ' + nm + ' as “' + r[2] + '”. That label is not an individually cited IUCN Red List category.';
     return { answer: ans, links: [{ title: r[0] + ' profile', url: 'animal.html?a=' + encodeURIComponent(r[5]) }, { title: 'Animals', url: 'animals.html' }] };

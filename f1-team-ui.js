@@ -35,7 +35,7 @@
         const ptsFor = d => { const r = yr(d); return r.length ? r.reduce((n, x) => n + x[2], 0) : d[7]; };
         const yearRows = d => {
           const rows = yr(d);
-          if (!rows.length) return '<span class="sport-dim">Not yet sourced</span>';
+          if (!rows.length) return '<span class="sport-dim">Not on record</span>';
           return `<details class="f1-th-years"><summary>${rows.length} season${rows.length > 1 ? 's' : ''}</summary><table class="sport-table mini"><thead><tr><th>Year</th><th>Championship position</th><th>Points</th><th>Wins</th><th>Podiums</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r[0]}</td><td>${r[1] ? ord(r[1]) + (r[1] === 1 ? ' 🏆' : '') : '—'}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')}</tbody></table></details>`;
         };
         const row = d => `<tr><td>${athLink('f1', d[0], '')}</td><td>${d[1] === d[2] ? d[1] : `${d[1]}–${d[2]}`}</td><td>${d[3]}</td><td>${d[4]}</td><td>${d[5]}</td><td>${d[6]}</td><td>${ptsFor(d)}</td><td>${yearRows(d)}</td></tr>`;

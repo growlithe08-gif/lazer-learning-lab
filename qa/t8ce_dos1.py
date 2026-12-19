@@ -1,5 +1,5 @@
 # Dossier depth, part 1. Format per country: home people, descent people, leaders, "thanks" items, wildlife.
-# Items are established public facts; anything not confidently known is left out so the section keeps its Not yet sourced note.
+# Items are established public facts; anything not confidently known is left out so the section keeps its Not on record note.
 P=lambda *a:list(a)
 DATA={
 'al':dict(home=[("Ismail Kadare","Novelist and poet from Gjirokastër, winner of the first Man Booker International Prize (2005)."),("Inva Mula","Soprano born in Tirana who sang at leading opera houses."),("Ibrahim Rugova","Not listed: see Kosovo.")][:2],descent=[("Mother Teresa","Born in Skopje to an Albanian family; founded the Missionaries of Charity in Kolkata."),("Dua Lipa","British-Albanian pop singer born in London to Kosovo-Albanian parents.")],leaders=[("Skanderbeg","Fifteenth-century commander who led a long resistance to Ottoman expansion and is Albania’s national hero."),("Ismail Qemali","Declared Albanian independence in Vlorë on 28 November 1912.")],

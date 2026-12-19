@@ -1,7 +1,7 @@
 /* English Football League data, 2026-27 season.
    Clubs, stadiums, locations and capacities: Wikipedia's 2026-27 EFL Championship, League One and League Two pages (stadium tables), read in the T8cd pass.
    Founding years and major honours are from the clubs' established histories. "Major honours" counts only top-flight league titles, the FA Cup, the League Cup and European trophies;
-   lower-division titles and the EFL Trophy are not listed unless stated. Standings and results are not held here and show Not yet sourced. */
+   lower-division titles and the EFL Trophy are not listed unless stated. Standings and results are not held here and show Not on record. */
 window.LLL_EFL={asOf:'2026-27 season',source:'https://en.wikipedia.org/wiki/2026%E2%80%9327_EFL_Championship',
 divisions:[{id:'ch',name:'Championship',tier:2},{id:'l1',name:'League One',tier:3},{id:'l2',name:'League Two',tier:4}],
 /* id,name,div,founded,stadium,location,capacity,honours */

@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var COL = /^(winners?|recipients?|laureates?|awardees?|honou?rees?|champions?|winner\(s\)|recipient\(s\))$/i;
-  var SKIP = /^(—|–|-|n\/a|none|not yet sourced|no award|not awarded|vacant|tbd|unknown|\d+)$/i;
+  var SKIP = /^(—|–|-|n\/a|none|not on record|no award|not awarded|vacant|tbd|unknown|\d+)$/i;
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
   function scan(root) {
     [].forEach.call((root || document).querySelectorAll('table'), function (t) {

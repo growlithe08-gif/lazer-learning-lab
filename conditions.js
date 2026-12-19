@@ -4,7 +4,7 @@
   'use strict';
   var D = window.LLL_CONDITIONS; if (!D) return;
   var root = document.getElementById('cond-app'); if (!root) return;
-  var SYS = {}, SYM = {}, NS = 'Not yet sourced';
+  var SYS = {}, SYM = {}, NS = 'Not on record';
   D.sys.forEach(function (s) { SYS[s[0]] = { n: s[1], a: s[2] }; });
   D.sym.forEach(function (s) { SYM[s[0]] = s[1]; });
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

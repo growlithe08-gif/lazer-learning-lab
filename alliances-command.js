@@ -1,10 +1,10 @@
 /* Alliances Command Room: Bloc Spotlight map, Overlap Checker, accession-log dossiers and the Bloc Party game.
    Reads ALLIANCES (data.js) and LLL_ALLIANCE_DOSSIER (alliances-accession-data.js). Nothing here is invented:
-   anything the data does not state is shown as "Not yet sourced". */
+   anything the data does not state is shown as "Not on record". */
 (function () {
   'use strict';
   if (typeof ALLIANCES === 'undefined' || typeof COUNTRIES === 'undefined') return;
-  var DOS = window.LLL_ALLIANCE_DOSSIER || {}, NYS = 'Not yet sourced';
+  var DOS = window.LLL_ALLIANCE_DOSSIER || {}, NYS = 'Not on record';
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var $ = function (id) { return document.getElementById(id); };
   var byCode = {}; COUNTRIES.forEach(function (c) { byCode[c.code] = c; });

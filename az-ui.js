@@ -3,7 +3,7 @@
    "Found in N countries" with flag chips, and a world map with those countries highlighted.
    The animal NAMES follow the index at a-z-animals.com (read 9 December 2026). All text, facts and numbers are the Lab's own.
    Every field carries a source label: Field Guide (from the Field Guide Zoo), Lab-curated (written from general reference knowledge, not individually cited),
-   Group estimate (typical for the animal's group, not a measurement of this species) or Not yet sourced.
+   Group estimate (typical for the animal's group, not a measurement of this species), or a plain statement of what is not on record.
    Public API: window.LLL_AZ_UI = { ready(cb), load(letter,cb), find(slug,cb), profile(rec), mapSVG(codes), openModal(slug), letters, rows }. */
 (function () {
   'use strict';
@@ -12,9 +12,9 @@
   var ROWS = A.rows, BYSLUG = {}, LETTERS = {}, LOADED = {}, CB = {};
   ROWS.forEach(function (r) { BYSLUG[r[0]] = r; var L = r[1].charAt(0).toLowerCase(); (LETTERS[L] = LETTERS[L] || []).push(r); });
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NYS = '<a class="az-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
-  var SRC = { c: ['Lab-curated', 'Written by the Lab from general reference knowledge. Not individually cited yet.'], f: ['Field Guide', 'Taken from the Field Guide Zoo row for this species.'], g: ['Group estimate', 'Typical for the animal’s group, not a measurement of this species.'], n: ['Not yet sourced', 'The Lab has not found a citation for this.'], w: ['IUCN via Wikidata', 'IUCN Red List category as recorded on Wikidata with an IUCN Red List reference; read 11 December 2026.'], p: ['IUCN via Wikipedia', 'IUCN Red List category as given in the species\u2019 Wikipedia article, whose taxobox cites the named Red List assessment; read 14 December 2026.'], x: ['IUCN via Wikidata', 'IUCN Red List category recorded on Wikidata for this exact scientific name, with an IUCN Red List reference; read 16 December 2026.'], y: ['IUCN via Wikipedia', 'IUCN Red List category in the taxobox of the Wikipedia article for this exact scientific name, which cites the Red List; read 16 December 2026.'], q: ['Not yet sourced', 'Checked on 16 December 2026: neither Wikidata nor the English Wikipedia taxobox gives a Red List category for this exact name. Many insects, spiders, domestic forms, hybrids and subspecies have never been assessed; the Lab does not borrow a parent species\u2019 category.'], gt: ['Group-level taxon', 'This entry is a genus, family or larger group. Its species carry different Red List categories, so no single category applies.'] };
-  var STC = { 'Least Concern': 'lc', 'Near Threatened': 'nt', 'Vulnerable': 'vu', 'Endangered': 'en', 'Critically Endangered': 'cr', 'Extinct': 'ex', 'Extinct in the Wild': 'ew', 'Data Deficient': 'dd', 'Not Evaluated': 'ne', 'Domesticated (not assessed)': 'dom', 'Varies by species': 'ne' };
+  var NYS = '<span class="az-nys">Not on record</span>';
+  var SRC = { c: ['Lab-curated', 'Written by the Lab from general reference knowledge. Not individually cited yet.'], f: ['Field Guide', 'Taken from the Field Guide Zoo row for this species.'], g: ['Group estimate', 'Typical for the animal’s group, not a measurement of this species.'], n: ['No record', 'The Lab has not found a published figure for this animal.'], sp: ['Species-level IUCN', 'IUCN Red List category of the parent species, as recorded on Wikidata with an IUCN Red List reference; read 18 December 2026. Wikidata gives no separate category for this subspecies.'], z: ['Wikidata, unreferenced', 'Category recorded on Wikidata for this exact name without an IUCN Red List reference; read 18 December 2026.'], w: ['IUCN via Wikidata', 'IUCN Red List category as recorded on Wikidata with an IUCN Red List reference; read 11 December 2026.'], p: ['IUCN via Wikipedia', 'IUCN Red List category as given in the species\u2019 Wikipedia article, whose taxobox cites the named Red List assessment; read 14 December 2026.'], x: ['IUCN via Wikidata', 'IUCN Red List category recorded on Wikidata for this exact scientific name, with an IUCN Red List reference; read 16 December 2026.'], y: ['IUCN via Wikipedia', 'IUCN Red List category in the taxobox of the Wikipedia article for this exact scientific name, which cites the Red List; read 16 December 2026.'], q: ['Checked: none on record', 'Checked on 16 and 18 December 2026: neither Wikidata nor the English Wikipedia taxobox gives a Red List category for this exact name. Many insects, spiders, domestic forms, hybrids and subspecies have never been assessed; the Lab does not borrow a parent species\u2019 category.'], gt: ['Group-level taxon', 'This entry is a genus, family or larger group. Its species carry different Red List categories, so no single category applies.'] };
+  var STC = { 'Least Concern': 'lc', 'Near Threatened': 'nt', 'Vulnerable': 'vu', 'Endangered': 'en', 'Critically Endangered': 'cr', 'Extinct': 'ex', 'Extinct in the Wild': 'ew', 'Data Deficient': 'dd', 'Not Evaluated': 'ne', 'Domesticated (not assessed)': 'dom', 'Varies by species': 'ne', 'No Red List category on record': 'ne', 'Hybrid (not assessed)': 'dom', 'Not applicable (not a species)': 'ne', 'Not applicable (single-celled organism)': 'ne' };
   var ZONES = ['Tropical Rainforest', 'African Savanna & Grassland', 'Polar Tundra', 'Coral Reef & Deep Ocean Aquarium', 'Temperate Woodland', 'Arid Desert & Scrubland', 'Alpine & Cloud Forest', 'Mangroves & Freshwater Wetlands', 'Nocturnal Cavern', 'Temperate Grasslands & Steppe', 'Boreal Forest & Taiga', 'Mediterranean Scrub', 'Freshwater Rivers & Lakes', 'Dog Lane', 'Cat & Pet Corner', 'Farmyard', 'Prehistoric Valley', 'Insect & Arachnid House', 'Reptile House', 'Freshwater Aquarium Hall'];
   function flag(c) { if (!c || c.length !== 2) return '🏳️'; return String.fromCodePoint(0x1F1E6 + c.charCodeAt(0) - 65, 0x1F1E6 + c.charCodeAt(1) - 65); }
   function cname(c) { return W && W.c[c] ? W.c[c].n : c; }
@@ -55,23 +55,23 @@
 
   /* ---------- profile ---------- */
   function badge(k) { var s = SRC[k] || SRC.n; return '<span class="az-src az-src-' + k + '" title="' + esc(s[1]) + '">' + s[0] + '</span>'; }
-  function val(v, src) { return (!v || v === 'Not yet sourced') ? NYS : esc(v); }
-  function row(label, v, k) { return '<div class="az-r"><dt>' + label + '</dt><dd>' + val(v, k) + ' ' + (v && v !== 'Not yet sourced' ? badge(k) : '') + '</dd></div>'; }
+  function val(v, src) { return !v ? NYS : esc(v); }
+  function row(label, v, k) { return '<div class="az-r"><dt>' + label + '</dt><dd>' + val(v, k) + ' ' + (v ? badge(k) : '') + '</dd></div>'; }
   function statusChip(r) {
-    var st = r.st, k = STC[st] || 'ne'; if (!st || st === 'Not yet sourced') return NYS;
+    var st = r.st, k = STC[st] || 'ne'; if (!st) return NYS;
     return '<span class="az-st az-st-' + k + '">' + esc(st) + '</span>';
   }
   function overview(r) {
     var bits = [];
     var lb = r.lb.toLowerCase();
     var s = 'The ' + esc(r.n.replace(/\s*\(.*/, '')) + ' is listed here as a ' + esc(lb) + '. ';
-    if (r.d && r.d !== 'Not yet sourced' && r.src.d !== 'n') s += 'It is classed as ' + (/^[aeiou]/i.test(r.d) ? 'an ' : 'a ') + esc(r.d.toLowerCase()) + (r.src.d === 'g' ? ' (as a group)' : '') + '. ';
-    if (r.ac && r.ac !== 'Not yet sourced') s += 'Its activity pattern is typically ' + esc(r.ac.toLowerCase()) + '. ';
+    if (r.d && r.src.d !== 'n') s += 'It is classed as ' + (/^[aeiou]/i.test(r.d) ? 'an ' : 'a ') + esc(r.d.toLowerCase()) + (r.src.d === 'g' ? ' (as a group)' : '') + '. ';
+    if (r.ac) s += 'Its activity pattern is typically ' + esc(r.ac.toLowerCase()) + '. ';
     s += esc(r.h) + ' ';
     return s;
   }
   function countriesBlock(r) {
-    if (!r.c || !r.c.length) return '<p class="az-muted">Range: ' + NYS + '. The Lab has not yet mapped where this animal lives, so there is no highlighted map.</p>';
+    if (!r.c || !r.c.length) return '<p class="az-muted">Range: not mapped. The Lab holds no country list for this animal, so there is no highlighted map.</p>';
     var n = r.c.length, wide = n > 90;
     var h = '<h3>' + (wide ? 'Found worldwide' : 'Found in ' + n + ' ' + (n === 1 ? 'country' : 'countries')) + ' ' + badge(r.src.c) + '</h3>';
     if (!wide) h += '<ul class="az-chips">' + r.c.map(function (c) { return '<li><span class="az-fl" aria-hidden="true">' + flag(c) + '</span> ' + esc(cname(c)) + '</li>'; }).join('') + '</ul>';
@@ -93,7 +93,7 @@
     h += row('Activity', r.ac, r.src.ac);
     h += row('Lifespan', r.l, r.src.l);
     h += row('Weight', r.w, r.src.w);
-    h += '<div class="az-r"><dt>Status</dt><dd>' + statusChip(r) + ' ' + (r.st && r.st !== 'Not yet sourced' ? badge(r.src.st) + (r.ie ? ' <small class="az-muted">' + esc(r.ie) + '</small>' : '') : '') + '</dd></div>';
+    h += '<div class="az-r"><dt>Status</dt><dd>' + statusChip(r) + ' ' + (r.st ? badge(r.src.st) + (r.ie ? ' <small class="az-muted">' + esc(r.ie) + '</small>' : '') : '') + '</dd></div>';
     h += row('Scientific name', r.sc, r.src.sc);
     if (z) h += '<div class="az-r"><dt>Zoo enclosure</dt><dd>' + esc(z) + ' <a class="az-zoo" href="animals.html#station-zoo" data-zoo="' + esc(r.s) + '">Find it in the walkable zoo</a></dd></div>';
     h += '</dl></section>';

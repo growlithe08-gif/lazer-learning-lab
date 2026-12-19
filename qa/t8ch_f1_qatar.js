@@ -1,5 +1,5 @@
 // Roll the F1 career/team/year/pole tables forward from round 21 (Las Vegas) to round 22 (Qatar, 29 Nov 2026).
-// Source: the verified classification supplied in the brief (Formula1.com, 29 Nov 2026). Fastest lap: Not yet sourced.
+// Source: the verified classification supplied in the brief (Formula1.com, 29 Nov 2026). Fastest lap: Not on record.
 const fs=require('fs');
 const R=[['Kimi Antonelli',1,25],['George Russell',2,18],['Oscar Piastri',3,15],['Max Verstappen',4,12],['Lando Norris',5,10],['Lewis Hamilton',6,8],['Charles Leclerc',7,6],['Isack Hadjar',8,4],['Liam Lawson',9,2],['Gabriel Bortoleto',10,1],['Oliver Bearman',11,0],['Nico Hülkenberg',12,0],['Franco Colapinto',13,0],['Pierre Gasly',14,0],['Carlos Sainz Jr.',15,0],['Rafael Câmara',16,0],['Alexander Albon',17,0],['Sergio Pérez',18,0],['Valtteri Bottas',19,0],['Fernando Alonso',null,0],['Lance Stroll',null,0],['Arvid Lindblad',null,0]];
 // --- drivers

@@ -1,12 +1,12 @@
 /* Figure cards (23 Nov 2026) — clickable names for non-sports rooms.
    Each room links only the names found in ITS OWN dataset and opens a card built only from that dataset,
-   so a name never pulls records from another room. Missing facts are shown as "Not yet sourced".
+   so a name never pulls records from another room. Missing facts are shown as "Not on record".
    Rooms covered (also Countries, Updates, Continental hall, History periods, Architecture, Moments via figure-registry.js): Nobel science, Nobel peace, Economic ideas, In Memoriam, Quotes, Makers, Makers & Moments, Michelin chefs, Library, Gallery, Innovation, Screen archive, Periodic table, Fossil Files. */
 (function () {
   'use strict';
   var page = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NS = 'Not yet sourced';
+  var NS = 'Not on record';
 
   /* ---------- scope builders: return {label, map: name -> record[] , render(name, recs) -> {sub, rows[[k,v]], html}} ---------- */
   function addTo(map, name, rec) { if (!name || !/\s/.test(name) || name.length < 6) return; (map[name] = map[name] || []).push(rec); }

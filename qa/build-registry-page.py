@@ -10,7 +10,7 @@ tail = re.sub(r'<script src="data\.js"></script>\s*<script src="script\.js"></sc
 tail = re.sub(r'<script src="explorer-core\.js"></script>.*?<script defer src="zoo-walk\.js"></script>', '', tail, flags=re.S)
 assert 'zoo-walk' not in tail and 'explorer-core' not in tail
 fn = 'hangar-registry.html'; title = 'Hangar Registry — Lazer Learning Lab'
-desc = 'Every tank, fighter aircraft, battleship, jet airliner and early airline on the lists the Lab follows, with country, date and fate. Specifications the lists do not give say Not yet sourced.'
+desc = 'Every tank, fighter aircraft, battleship, jet airliner and early airline on the lists the Lab follows, with country, date and fate. Specifications the lists do not give say Not on record.'
 h = head.replace('data-lab-page="animals.html"', 'data-lab-page="%s"' % fn).replace('data-lab-wing="05"', 'data-lab-wing="04"')
 h = re.sub(r'<title>.*?</title>', '<title>%s</title>' % title, h)
 h = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + desc, h)

@@ -1,11 +1,11 @@
 /* Premier League 2026/27 standings snapshot, Matchweek 14, 7 December 2026.
-   Goals for and against are Not yet sourced (null): the source table gives goal difference only. */
+   Goals for and against are not on record (null): the source table gives goal difference only. */
 window.LLL_PL_STANDINGS_2026_27 = {
   season: "2026/27",
   asOf: "2026-12-07",
   matchday: 14,
   lastResult: "Tottenham Hotspur 1–1 Arsenal (Tottenham Hotspur Stadium, 6 December 2026)",
-  sourceNote: "Table read from the Sport News Africa Premier League table, stamped 7 December 2026 03:00 GMT, after Matchweek 14; the Tottenham 1–1 Arsenal draw is confirmed by a second report (112.ua) but the table has not been checked against premierleague.com. Wins, draws and points reconcile for every club. Goals for and against are Not yet sourced.",
+  sourceNote: "Table read from the Sport News Africa Premier League table, stamped 7 December 2026 03:00 GMT, after Matchweek 14; the Tottenham 1–1 Arsenal draw is confirmed by a second report (112.ua) but the table has not been checked against premierleague.com. Wins, draws and points reconcile for every club. Goals for and against are not on record.",
   table: [
     { pos:1, team:"Arsenal", id:"arsenal", p:14, w:9, d:4, l:1, gf:null, ga:null, gd:10, pts:31 },
     { pos:2, team:"Manchester City", id:"manchester-city", p:14, w:8, d:3, l:3, gf:null, ga:null, gd:10, pts:27 },

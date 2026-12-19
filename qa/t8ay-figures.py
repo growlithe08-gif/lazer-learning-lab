@@ -1,4 +1,4 @@
-"""T8ay: replaces the "Not yet sourced" history block of the baseline country dossiers with significant historical figures.
+"""T8ay: replaces the "Not on record" history block of the baseline country dossiers with significant historical figures.
 Each entry: (name, one sentence about the person). Only widely documented facts (roles, reigns, well-known dates) are used.
 Run from the site root: python3 qa/t8ay-figures.py   (re-run after qa/build-missing-notes.js, which regenerates the baseline files)."""
 import json, re, io

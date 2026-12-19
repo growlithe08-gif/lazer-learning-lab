@@ -19,7 +19,7 @@ for k in ['golden-melody','mama','melon','seoul-drama','obie']:
     f='winners-%s.js'%k; t,m,arr=load(f); n=0
     for a in arr:
         for r in a['rows']:
-            if r[2]!='Not yet sourced': continue
+            if r[2]!='Not on record': continue
             y=r[0]
             if y in G.get(k,{}):
                 w,al=G[k][y]; r[2]=w; r[3]=al+('  (per Wikipedia reference table; the Obie category was called Playwriting in earlier years and the entry reflects Wikipedia’s listing)' if k=='obie' else '  (per Wikipedia reference table, 1 Dec 2026)'); n+=1

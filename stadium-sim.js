@@ -47,7 +47,7 @@
   let teams=null,list=null,grid=null;
   if(sport==='football')teams=await footballTeams();else if(sport==='basketball')teams=await nbaTeams();else if(sport==='boxing')list=await boxers();else if(sport==='racing')grid=await f1Grid();else if(sport==='baseball')teams=await mlbTeams();else if(sport==='nfl')teams=await nflTeams();else if(sport==='tennis')list=await tennisList();else if(sport==='nhl')teams=await nhlTeams();else if(sport==='cricket')teams=Object.fromEntries(CRK_TEAMS.map(n=>[n,{name:n,players:[]}]));
   const names=teams?Object.keys(teams).sort():[];if(sport==='cricket'&&teams)teams=teams;
-  if((teams&&names.length<2)||(grid&&grid.length<4)||(list&&list.length<2)){setup.innerHTML='<p>The athlete data for this simulator did not load. Not yet sourced.</p>';return}
+  if((teams&&names.length<2)||(grid&&grid.length<4)||(list&&list.length<2)){setup.innerHTML='<p>The athlete data for this simulator did not load. Not on record.</p>';return}
   let h='<fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="1" checked> Mode 1 · Automated Broadcast (live commentary)</label><label><input type="radio" name="mode" value="2"> Mode 2 · User Control</label></fieldset>';
   if(sport==='racing'){h+='<label>Your driver (Mode 2)<select name="a">'+o(grid.map(g=>g.n),'Kimi Antonelli')+'</select></label>'}
   else if(sport==='boxing'){h+='<label>Fighter A (you in Mode 2)<select name="a">'+o(list,'Muhammad Ali')+'</select></label><label>Fighter B<select name="b">'+o(list,'George Foreman')+'</select></label>'}

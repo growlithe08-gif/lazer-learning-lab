@@ -20,9 +20,9 @@
     var groups = {}; ps.forEach(function (p, i) { var g = p.w.split(' · ')[0]; (groups[g] = groups[g] || []).push([p, i]); });
     var html = Object.keys(groups).map(function (g) { return '<h3>' + esc(g) + '</h3><ul class="bd-list">' + groups[g].map(function (x) { return personCard(x[0], x[1]); }).join('') + '</ul>'; }).join('');
     ['Nobel laureates', 'Innovators'].forEach(function () { });
-    $('bd-twins').innerHTML = (html || '<p>Not yet sourced. No verified birth is filed for this date.</p>') + '<p class="lllx-note">Nobel laureates: birth dates are Not yet sourced in our prize records, so none are matched here.</p>';
-    $('bd-events').innerHTML = (es.length ? '<ul class="bd-list">' + es.map(function (e) { return '<li class="bd-p"><div><strong>' + e.y + '</strong> · ' + esc(e.t) + '<br><small>' + esc(e.r) + ' · <a href="' + esc(e.h) + '">' + esc(e.w) + '</a></small></div></li>'; }).join('') + '</ul>' : '<p>Historical events: Not yet sourced for this date.</p>') +
-      '<p><strong>Fossil discoveries:</strong> Not yet sourced (our fossil room gives years, not exact dates).</p><p><strong>Element milestones:</strong> Not yet sourced (our periodic table gives discovery years, not exact dates).</p>';
+    $('bd-twins').innerHTML = (html || '<p>Not on record. No verified birth is filed for this date.</p>') + '<p class="lllx-note">Nobel laureates: birth dates are not on record in our prize records, so none are matched here.</p>';
+    $('bd-events').innerHTML = (es.length ? '<ul class="bd-list">' + es.map(function (e) { return '<li class="bd-p"><div><strong>' + e.y + '</strong> · ' + esc(e.t) + '<br><small>' + esc(e.r) + ' · <a href="' + esc(e.h) + '">' + esc(e.w) + '</a></small></div></li>'; }).join('') + '</ul>' : '<p>Historical events: Not on record for this date.</p>') +
+      '<p><strong>Fossil discoveries:</strong> Not on record (our fossil room gives years, not exact dates).</p><p><strong>Element milestones:</strong> Not on record (our periodic table gives discovery years, not exact dates).</p>';
     if (ps.length && !X.hasTrophy('birthday-twin')) X.addTrophy({ id: 'birthday-twin', kind: 'discovery', icon: '🎂', title: 'Birthday twin', sub: 'On Your Birthday', note: 'Found a verified twin for a date.' });
   }
   $('bd-cov').textContent = 'Our records hold ' + B.people.length + ' verified birth dates (champions in Formula 1, MotoGP, rally, Tour de France and four leagues, plus Makers & Moments and In Memoriam 2026) and ' + B.events.length + ' dated events. That is a small slice of history, so many dates will show only a few entries. The On This Day calendar above adds broad coverage of all 366 days, compiled from general knowledge and not individually source-checked; each date links to Wikipedia for checking.';
@@ -30,7 +30,7 @@
   $('bd-today').addEventListener('click', function () { var n = new Date(); setDate(n.getMonth() + 1, n.getDate()); });
   $('bd-twins').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-i]'); if (!b) return; var p = shown[+b.dataset.i], c = $('bd-card');
-    c.innerHTML = '<div class="bd-box"><button type="button" class="bd-x" aria-label="Close">✕</button><h3>' + esc(p.n) + '</h3><dl><dt>Born</dt><dd>' + p.d + ' ' + MON[p.m - 1] + ' ' + p.y + '</dd><dt>Birthplace</dt><dd>' + esc(p.x || 'Not yet sourced') + '</dd><dt>Known for</dt><dd>' + esc(p.r || 'Not yet sourced') + '</dd><dt>Filed in</dt><dd>' + esc(p.w) + '</dd></dl><p><a class="lllx-btn gold" href="' + esc(p.h) + '">Open the ' + esc(p.w.split(' · ')[0]) + ' room</a></p></div>';
+    c.innerHTML = '<div class="bd-box"><button type="button" class="bd-x" aria-label="Close">✕</button><h3>' + esc(p.n) + '</h3><dl><dt>Born</dt><dd>' + p.d + ' ' + MON[p.m - 1] + ' ' + p.y + '</dd><dt>Birthplace</dt><dd>' + esc(p.x || 'Not on record') + '</dd><dt>Known for</dt><dd>' + esc(p.r || 'Not on record') + '</dd><dt>Filed in</dt><dd>' + esc(p.w) + '</dd></dl><p><a class="lllx-btn gold" href="' + esc(p.h) + '">Open the ' + esc(p.w.split(' · ')[0]) + ' room</a></p></div>';
     c.hidden = false; c.querySelector('.bd-x').focus();
   });
   $('bd-card').addEventListener('click', function (e) { if (e.target.classList.contains('bd-x') || e.target.id === 'bd-card') $('bd-card').hidden = true; });

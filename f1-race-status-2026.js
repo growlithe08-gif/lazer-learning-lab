@@ -56,7 +56,8 @@ window.LLL_F1_RACE_STATUS = {
         {"driver": "Lance Stroll", "team": "Aston Martin", "laps": 25},
         {"driver": "Arvid Lindblad", "team": "Racing Bulls", "laps": 12}
       ],
-      "fastestLap": "Not yet sourced",
+      "fastestLap": "Kimi Antonelli",
+      "fastestLapSource": "formula1.com fastest laps: 1:25.407 on lap 37, read 19 December 2026",
       "pole": "George Russell"
     }
   ],

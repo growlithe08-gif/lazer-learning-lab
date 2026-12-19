@@ -2,13 +2,13 @@
  * Mount: <section data-lll-compare="countries|sports|f1|moto|football|basketball|baseball|nfl|wrc|tdf|tennis">.
  *  - A sport room (e.g. data-lll-compare="f1") is LOCKED to that sport: only its own drivers/teams can be compared.
  *  - data-lll-compare="sports" shows a sport picker, but a comparison never crosses sports.
- * Rules: no invented statistics. Anything the archive does not hold shows "Not yet sourced"; values can be supplied
+ * Rules: no invented statistics. Anything the archive does not hold shows "Not on record"; values can be supplied
  * later through window.LLL_SPORT_EXTRAS (see sports-stat-extras-2026.js). */
 (()=>{'use strict';
 const E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const N=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
 const fmt=(v,d=0)=>v==null?null:Number(v).toLocaleString('en-US',{maximumFractionDigits:d});
-const NS='Not yet sourced';
+const NS='Not on record';
 const G=n=>{try{const s=document.createElement('script');window.__lllG=undefined;s.textContent='try{window.__lllG=('+n+')}catch(e){}';document.head.appendChild(s);s.remove();const v=window.__lllG;window.__lllG=undefined;return v}catch(e){return undefined}};           // read a global const/let/var by name
 const have=n=>typeof G('typeof '+n)==='string'&&G('typeof '+n)!=='undefined';
 const loading=new Map();
@@ -123,7 +123,7 @@ SP.moto={label:'MotoGP',icon:'🏍️',scope:'MotoGP / motorcycle Grand Prix onl
       M('Premier-class results','Premier-class wins',N(ex.wins),{b:'high',missing:ex.wins==null}),M('Premier-class results','Premier-class podiums',N(ex.podiums),{b:'high',missing:ex.podiums==null}),
       M('Premier-class results','Premier-class poles',N(ex.poles),{b:'high',missing:ex.poles==null}),M('Premier-class results','Premier-class fastest laps',N(ex.fl),{b:'high',missing:ex.fl==null}),
       M('Reliability','Did not finish (DNF)',N(ex.dnf),{b:'low',missing:ex.dnf==null}),M('Reliability','Crashes',N(ex.crashes),{b:'low',missing:ex.crashes==null})
-     ],scope:'Titles come from the premier-class champions list. Premier-class wins, podiums, poles and fastest laps come from the top-ten tables of Wikipedia’s List of 500cc/MotoGP rider records (read 11 December 2026); riders outside a top ten show Not yet sourced.'}}},
+     ],scope:'Titles come from the premier-class champions list. Premier-class wins, podiums, poles and fastest laps come from the top-ten tables of Wikipedia’s List of 500cc/MotoGP rider records (read 11 December 2026); riders outside a top ten show Not on record.'}}},
   teams:{label:'2026 race teams',
    list(){return ((window.LLL_MOTOGP_TEAMS_2026)||[]).map(t=>({id:t.id,name:t.name,sub:t.manufacturer||''}))},
    defaults:['ducati-lenovo-team','aprilia-racing'],
@@ -183,7 +183,7 @@ SP.nfl=league('nfl','NFL','🏈','nfl',(()=>{const t=champTeam(()=>G('typeof SUP
 /* ───── Single-championship rooms added 25 Nov 2026: each stays inside its own championship; nothing is invented ───── */
 const cnt=(a,f)=>(a||[]).filter(f).length;
 const yrs=a=>a.map(r=>r.year).join(', ')||'None indexed';
-SP.worldcup={label:'FIFA World Cup',icon:'⚽',scope:'FIFA World Cup only — national teams in the men’s and women’s tournaments held in the site’s archive (names as recorded, so West Germany and Germany are separate). World Cup player dossiers are not yet sourced.',
+SP.worldcup={label:'FIFA World Cup',icon:'⚽',scope:'FIFA World Cup only — national teams in the men’s and women’s tournaments held in the site’s archive (names as recorded, so West Germany and Germany are separate). World Cup player dossiers are not on record.',
  async ready(){await need([['WORLD_CUP_MEN','sports-data.js']])},
  kinds:{teams:{label:'National teams',
   list(){const st=new Set();[...(G('WORLD_CUP_MEN')||[]),...(G('typeof WORLD_CUP_WOMEN!=="undefined"?WORLD_CUP_WOMEN:[]')||[])].forEach(r=>{[r.winner,r.runnerUp].forEach(x=>x&&st.add(x))});return [...st].sort((a,b)=>a.localeCompare(b)).map(n=>({id:n,name:n,sub:'National team'}))},
@@ -195,8 +195,8 @@ SP.worldcup={label:'FIFA World Cup',icon:'⚽',scope:'FIFA World Cup only — na
      M('Men’s tournament','Latest title year',mw.length?mw[mw.length-1].year:null,{b:'high',nt:'No men’s title indexed'}),M('Men’s tournament','Times host',cnt(m,r=>r.host===id),{b:null}),
      M('Women’s tournament','Titles',ww.length,{b:'high'}),M('Women’s tournament','Finals lost',wl.length,{b:null}),M('Women’s tournament','Title years',yrs(ww)),
      M('Squad','Tournament squad lists',null,{missing:true})],
-    scope:'Counts come from the champions and runners-up tables in this archive; squads and match statistics are not yet sourced.'}}}}};
-SP.cricket={label:'Cricket',icon:'🏏',scope:'Cricket only — Men’s T20 World Cup nations and Indian Premier League franchises from the site’s archive. Cricket player dossiers are not yet sourced.',
+    scope:'Counts come from the champions and runners-up tables in this archive; squads and match statistics are not on record.'}}}}};
+SP.cricket={label:'Cricket',icon:'🏏',scope:'Cricket only — Men’s T20 World Cup nations and Indian Premier League franchises from the site’s archive. Cricket player dossiers are not on record.',
  async ready(){await need([['T20_WORLD_CUPS','sports-data-2.js']])},
  kinds:{teams:{label:'Teams',
   list(){const t=G('T20_WORLD_CUPS')||[],i=G('typeof IPL_CHAMPIONS!=="undefined"?IPL_CHAMPIONS:[]')||[],out=new Map();t.forEach(r=>[r.winner,r.runnerUp].forEach(x=>x&&out.set(x,'T20 World Cup nation')));i.forEach(r=>[r.champion,r.runnerUp].forEach(x=>x&&!out.has(x)&&out.set(x,'IPL franchise')));return [...out].sort((a,b)=>a[0].localeCompare(b[0])).map(([n,s])=>({id:n,name:n,sub:s}))},
@@ -218,7 +218,7 @@ SP.chess={label:'Chess',icon:'♟️',scope:'World Chess Championship only — t
    return {id:n,name:n,sub:p.fed||'',link:'chess.html',linkLabel:'Open the Chess room',
     metrics:[M('Identity','Full name',p.full||n),M('Identity','Born',p.born||null),M('Identity','Birthplace',p.bornIn||null),M('Identity','Died',p.died||'Living or not recorded',{}),M('Identity','Federation',p.fed||null),
      M('Championship','Champion number',p.num,{b:null}),M('Championship','Championship matches won',w.length,{b:'high'}),M('Championship','Years',w.map(r=>r[0]).join(', ')||null),
-     M('Championship','First title',w.length?w[0][0]:null,{b:'low'}),M('Rating','Peak rating',p.peak?Number(p.peak)||p.peak:null,{b:'high',nt:'Not yet sourced'})],
+     M('Championship','First title',w.length?w[0][0]:null,{b:'low'}),M('Rating','Peak rating',p.peak?Number(p.peak)||p.peak:null,{b:'high',nt:'Not on record'})],
     scope:'Match wins are counted from the world-championship table as recorded; a rematch won by the same player counts once per match.'}}}}};
 const EURO=(key,label,tab)=>{const L=()=>((window.LLL_EURO||{}).data||{})[key]||{clubs:[]};
  const grp=(c,re)=>(c.groups||[]).filter(g=>re.test(g.label)).reduce((n,g)=>n+g.players.length,0);
@@ -233,9 +233,9 @@ const EURO=(key,label,tab)=>{const L=()=>((window.LLL_EURO||{}).data||{})[key]||
     return {id,name:nm+' ('+c.name+')',sub:c.name+' · '+(pos||''),link:'sports.html?tab='+tab,linkLabel:'Open the '+label+' room',
      metrics:[M('Identity','Club',c.name),M('Identity','Position',pos||null),M('Identity','Squad group',grpL||null),M('Identity','Club manager',c.manager||null),M('Squad','Players in the club squad list',n,{b:null}),M('Squad','Season',L().season||null),M('Squad','Squad list as of',L().squadAsOf||null),
       M('Output','Appearances',N(ex.apps),{b:'high',missing:ex.apps==null}),M('Output','Goals',N(ex.goals),{b:'high',missing:ex.goals==null}),M('Output','Assists',N(ex.assists),{b:'high',missing:ex.assists==null}),M('Identity','Nationality',null,{missing:true})],
-     scope:'Squad membership and position come from the squad archive; career statistics are blank, not zero, where unsourced.'}}},
+     scope:'Squad membership and position come from the squad archive; career statistics are blank, not zero, where no source gives them.'}}},
   teams:{label:'Clubs',
-   list(){return (L().clubs||[]).map(c=>({id:c.id,name:c.name,sub:'Manager: '+(c.manager||'Not yet sourced')})).sort((a,b)=>a.name.localeCompare(b.name))},
+   list(){return (L().clubs||[]).map(c=>({id:c.id,name:c.name,sub:'Manager: '+(c.manager||'Not on record')})).sort((a,b)=>a.name.localeCompare(b.name))},
    defaults:null,
    profile(id){const c=(L().clubs||[]).find(x=>x.id===id);if(!c)return null;const n=c.groups.reduce((a,g)=>a+g.players.length,0);
     return {id,name:c.name,sub:label+' · '+(L().season||''),link:'sports.html?tab='+tab,linkLabel:'Open the '+label+' room',
@@ -273,7 +273,7 @@ SP.wrc=titleSport('World Rally Championship','🚙','WRC_CHAMPIONS','driver',{d:
 SP.tdf=titleSport('Tour de France','🚴','TDF_WINNERS','rider',{d:['Tadej Pogačar','Jonas Vingegaard'],k:'tdf',t:'Tour de France wins',dnf:'Abandons'});
 
 /* Tennis: Grand Slam singles titles by player, and the four Grand Slams (tennis only) */
-SP.tennis={label:'Tennis',icon:'🎾',scope:'Tennis only: Grand Slam singles titles by player, or the four Grand Slam tournaments. Rankings and match records appear as Not yet sourced.',
+SP.tennis={label:'Tennis',icon:'🎾',scope:'Tennis only: Grand Slam singles titles by player, or the four Grand Slam tournaments. Rankings and match records appear as Not on record.',
  async ready(){await need([['LLL_TENNIS','tennis-data.js']])},
  kinds:{
   athletes:{label:'Players',
@@ -314,7 +314,7 @@ SP.boxing={label:'World Boxing (WBC)',icon:'🥊',scope:'World Boxing Council (W
       M('Record','Draws',r&&r.d!=null?r.d:null,{b:null,missing:!(r&&r.d!=null)}),
       M('Career','Title defences',N(ex.defences),{b:'high',missing:ex.defences==null}),M('Career','Rounds boxed',N(ex.rounds),{b:'high',missing:ex.rounds==null}),
       M('Physical','Reach (cm)',N(ex.reach),{b:'high',missing:ex.reach==null}),M('Physical','Height (cm)',N(ex.height),{b:null,missing:ex.height==null}),M('Physical','Stance',ex.stance||null,{missing:!ex.stance})
-     ],scope:'Only sourced figures are compared; a blank row means “not yet sourced”, not zero. Boxers in different divisions can be compared, but the divisions are different weights.'}}},
+     ],scope:'Only sourced figures are compared; a blank row means “not on record”, not zero. Boxers in different divisions can be compared, but the divisions are different weights.'}}},
   divisions:{label:'Divisions',
    list(){const B=G('LLL_BOXING')||{divisions:[]};return B.divisions.map(d=>({id:d.key,name:d.name,sub:(d.lb==null?'Unlimited':d.lb+' lb')+' · no. '+d.n}))},
    defaults:['flyweight','heavyweight'],

@@ -3,7 +3,7 @@
   'use strict';
   var H = window.LLL_HANGAR, host = document.getElementById('hangar-app'); if (!H || !host) return;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NS = 'Not yet sourced', uid = 0;
+  var NS = 'Not on record', uid = 0;
   var PAL = { Airliner: ['#f4f7fb', '#9fb3c8', '#2a6fb0'], 'Retired icon': ['#fbf3df', '#c9b27a', '#a83232'], Fighter: ['#8a96a6', '#3c4756', '#ffb347'], Bomber: ['#6f7b6a', '#2f382e', '#d4af37'], Tank: ['#7f8a5a', '#3a4226', '#c8b878'], 'Naval vessel': ['#9aa7b5', '#43505e', '#d8e0e8'] };
   function g(id, a, b) { return '<linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + a + '"/><stop offset="1" stop-color="' + b + '"/></linearGradient>'; }
   function floor(w) { return '<ellipse cx="120" cy="132" rx="' + (w || 100) + '" ry="14" fill="rgba(0,0,0,.45)"/><path d="M120 142 L222 128 L120 114 L18 128Z" fill="#1c2742" stroke="#3a4a72" stroke-width="1"/><path d="M69 135 L171 121 M95 138 L197 124 M43 131 L145 117" stroke="#2b3a60" stroke-width=".8" fill="none"/>'; }

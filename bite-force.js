@@ -12,7 +12,7 @@
     expert: ['Expert Biomechanical Estimate', 'Extinct: modelled from fossils, never measured'],
     unv: ['Unverified · estimate only', 'No peer-reviewed measurement'],
     none: ['No biting jaws', 'About 0 N by anatomy'],
-    brief: ['Not yet verified', 'Often-quoted figure; its primary source could not be reached']
+    brief: ['Primary source not reached', 'Often-quoted figure; its primary source could not be reached']
   };
   var LO = -1, HI = 5.3; // log10 newtons: 0.1 N to about 200,000 N
   var rows = D.rows.slice();
@@ -62,7 +62,7 @@
     var c = CLS[r.cls];
     $('.bf-cls').innerHTML = '<span class="bf-tag bf-' + r.cls + '">' + esc(c[0]) + '</span> ' + esc(c[1]) + (r.record ? ' · <strong>record holder</strong>' : '');
     $('.bf-name').textContent = r.name;
-    if (r.n == null) { $('.bf-n').textContent = 'No figure'; $('.bf-units').textContent = r.psiBrief ? 'Reported figure: about ' + r.psiBrief + ' “psi” (Not yet verified)' + (r.bfq ? ' · BFQ ' + r.bfq : '') : 'Not yet sourced'; }
+    if (r.n == null) { $('.bf-n').textContent = 'No figure'; $('.bf-units').textContent = r.psiBrief ? 'Reported figure: about ' + r.psiBrief + ' “psi” (primary source not reached)' + (r.bfq ? ' · BFQ ' + r.bfq : '') : 'No bite-force figure on record'; }
     else if (r.n === 0) { $('.bf-n').textContent = '≈ 0 N'; $('.bf-units').textContent = 'No jaws or no teeth to bite with'; }
     else {
       if (r.mid) { $('.bf-n').innerHTML = num(r.lo) + '–' + num(r.hi) + ' <abbr title="newtons">N</abbr><small>cited range; the needle points at its middle</small>'; $('.bf-units').textContent = num(r.lo * 0.224809, 0) + '–' + num(r.hi * 0.224809, 0) + ' lbf · ' + num(r.lo / 9.80665, 0) + '–' + num(r.hi / 9.80665, 0) + ' kgf'; }
@@ -92,17 +92,17 @@
   var ledger = Z.map(function (z) {
     var r = by[z[0]], b = D.bfq[z[0]], sp = D.bfqSpecies[z[0]];
     if (r) return { n: z[1], k: r.cls, t: CLS[r.cls][0] + (r.n ? ': ' + (r.mid ? num(r.lo) + '–' + num(r.hi) : num(r.n)) + ' N' : r.n === 0 ? ': ≈0 N' : '') + (b ? ' · BFQ ' + b : ''), id: r.id };
-    if (b) return { n: z[1], k: 'bfq', t: 'Bite force quotient ' + b + (sp ? ' (species-level figure: ' + sp + ')' : '') + ' · force Not yet sourced' };
-    return { n: z[1], k: 'ns', t: 'Not yet sourced' };
+    if (b) return { n: z[1], k: 'bfq', t: 'Bite force quotient ' + b + (sp ? ' (species-level figure: ' + sp + ')' : '') + ' · no force figure on record' };
+    return { n: z[1], k: 'ns', t: 'No bite-force figure on record' };
   }).sort(function (a, b) { return a.n.localeCompare(b.n); });
   var cnt = {}; ledger.forEach(function (x) { cnt[x.k] = (cnt[x.k] || 0) + 1; });
-  $('.bf-sum').textContent = ledger.length + ' species: ' + [['meas', 'measured'], ['est', 'cited estimates'], ['unv', 'unverified'], ['none', 'no biting jaws'], ['bfq', 'bite force quotient only'], ['ns', 'Not yet sourced']].filter(function (p) { return cnt[p[0]]; }).map(function (p) { return cnt[p[0]] + ' ' + p[1]; }).join(' · ') + '.';
+  $('.bf-sum').textContent = ledger.length + ' species: ' + [['meas', 'measured'], ['est', 'cited estimates'], ['unv', 'unverified'], ['none', 'no biting jaws'], ['bfq', 'bite force quotient only'], ['ns', 'no figure on record']].filter(function (p) { return cnt[p[0]]; }).map(function (p) { return cnt[p[0]] + ' ' + p[1]; }).join(' · ') + '.';
   function list() {
     var q = $('.bf-q').value.trim().toLowerCase();
     var hits = ledger.filter(function (x) { return !q || x.n.toLowerCase().indexOf(q) > -1; });
     var top = q ? hits : hits.filter(function (x) { return x.k !== 'ns'; });
     $('.bf-list').innerHTML = top.slice(0, 120).map(function (x) { return '<li class="bf-' + x.k + '">' + (x.id ? '<button type="button" class="bf-chip bf-' + x.k + '" data-id="' + x.id + '">' + esc(x.n) + '</button>' : '<b>' + esc(x.n) + '</b>') + '<span>' + esc(x.t) + '</span></li>'; }).join('') +
-      (q ? (hits.length ? '' : '<li>No species matches.</li>') : '<li class="bf-more">Type a name to see any of the other ' + (ledger.length - top.length) + ' species, all marked Not yet sourced.</li>');
+      (q ? (hits.length ? '' : '<li>No species matches.</li>') : '<li class="bf-more">Type a name to see any of the other ' + (ledger.length - top.length) + ' species, none with a bite-force figure on record.</li>');
   }
   $('.bf-q').addEventListener('input', list);
   legend(); chips(); list();

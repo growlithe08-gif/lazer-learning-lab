@@ -1,9 +1,9 @@
 /* T8cc: one search bar on every awards room. Searches recipient, category, work and ceremony across every winner ledger (winners-*.js),
-   and every recipient opens a full-screen Personal Profile Card listing their recorded honours. Built only from the ledgers; anything else reads "Not yet sourced". */
+   and every recipient opens a full-screen Personal Profile Card listing their recorded honours. Built only from the ledgers; anything else reads "Not on record". */
 (function () {
   'use strict';
   if (window.LLL_AWARDS_SEARCH) return;
-  var NS = 'Not yet sourced';
+  var NS = 'Not on record';
   var $ = function (s, r) { return (r || document).querySelector(s); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function nk(n) { return String(n || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }

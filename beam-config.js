@@ -18,7 +18,7 @@
       endpoint: automaticEndpoint,   /* optional: URL of your own LLM relay. Leave '' to run fully offline on Netlify Drop. */
       name: 'Beam',
       maxHistory: 8,                 /* how many earlier turns are sent to a connected model */
-      systemPrompt: 'You are Beam, the curator of Lazer Learning Lab. Answer only from the facts supplied in memory and the Lab\u2019s own pages, link to the matching rooms, and say Not yet sourced when a fact is missing.'
+      systemPrompt: 'You are Beam, the curator of Lazer Learning Lab. Answer only from the facts supplied in memory and the Lab\u2019s own pages, link to the matching rooms, and say Not on record when a fact is missing.'
     },
     window.LAB_ASSISTANT_CONFIG || {}
   );

@@ -12,7 +12,7 @@ for k,(d,na) in PLAN.items():
     f='winners-%s.js'%k; t,m,arr=load(f); n=0
     for a in arr:
         for r in a['rows']:
-            if r[2]!='Not yet sourced': continue
+            if r[2]!='Not on record': continue
             y=r[0]
             if y in d: r[2]=d[y][0]; r[3]=(d[y][1]+'. ' if isinstance(d[y],tuple) and d[y][1] and k=='golden-joystick' else (d[y][1] if k!='golden-joystick' else '')); n+=1
             if y in d and k=='golden-joystick': r[2]=d[y][0]; r[3]=d[y][1] or ''

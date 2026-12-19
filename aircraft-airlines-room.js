@@ -5,7 +5,7 @@
   var cats = function (a, k) { var s = {}; a.forEach(function (x) { s[x[k]] = 1; }); return Object.keys(s); };
   window.LLL_CAT = {
     root: '#cat-root', kicker: 'WING 04 · DISCOVERY & INNOVATION',
-    lede: 'Commercial and retired airliners and the airlines that fly them: ' + AC.length + ' aircraft and ' + AL.length + ' major airlines, each with a full-screen card and a side-by-side comparison. Search by name, manufacturer, airline code or country. Figures are rounded and compiled from public manufacturer and airline references; where a value is not recorded it reads <a class="lll-nys" href="policy.html#editorial-standard">Not yet sourced</a>. The airline list covers the major carriers, not all 1,000+ active airlines.',
+    lede: 'Commercial and retired airliners and the airlines that fly them: ' + AC.length + ' aircraft and ' + AL.length + ' major airlines, each with a full-screen card and a side-by-side comparison. Search by name, manufacturer, airline code or country. Figures are rounded and compiled from public manufacturer and airline references; where a value is not recorded it reads <a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>. The airline list covers the major carriers, not all 1,000+ active airlines.',
     source: 'Rounded figures from public manufacturer and airline references. List prices are the 2018 catalogue values airlines rarely pay; speeds are typical cruise and maximum operating speeds; fleet sizes are approximate. See the <a href="policy.html#editorial-standard">Editorial Policy</a>.',
     sets: [
       { id: 'aircraft', name: 'Aircraft', noun: 'Aircraft', items: AC, cats: cats(AC, 'cat'), catLabel: 'types', hint: 'by model, maker or airline', placeholder: 'Try Concorde, A380, Embraer, Emirates…', defA: 'a380-800', defB: '747-400', glyphDefault: '✈',
@@ -24,12 +24,12 @@
           var h = (a.hubs || []).map(function (i) { var t = (a.terms && a.terms[i] || []).map(function (x) { return x.id; }).join(', '); var lab = esc(D.hubName(i)) + ' (' + i + ')' + (t ? ' · ' + esc(t) : ''); return D.hubs[i] ? '<a class="cat-chip" href="airport-terminal.html?code=' + D.hubs[i].cc + '&amp;hub=' + i + '">' + lab + '</a>' : '<span class="cat-chip cat-chip-plain">' + lab + '</span>'; }).join('');
           var chip = function (i) { var x = acBy[i]; return '<a class="cat-chip" href="#aircraft-' + esc(i) + '" data-set="aircraft" data-id="' + esc(i) + '">' + esc(x.name) + '</a>' + (x.inHangar ? '<a class="cat-chip cat-chip-hangar" href="hangar.html#' + esc(i) + '" aria-label="' + esc(x.name) + ' in the Hangar">Hangar</a>' : ''); };
           var cur = a.cur || [], oth = (a.aircraft || []).filter(function (i) { return cur.indexOf(i) < 0; });
-          var none = '<span class="cat-chip cat-chip-plain">Not yet sourced</span>';
+          var none = '<span class="cat-chip cat-chip-plain">Not on record</span>';
           return '<h4 class="cat-h4">Hub airports and terminals</h4><p class="cat-links">' + (h || none) + '</p>' +
             '<h4 class="cat-h4">Fleet breakdown: models flown today (' + cur.length + ')</h4><p class="cat-links">' + (cur.map(chip).join('') || none) + '</p>' +
             (oth.length ? '<h4 class="cat-h4">Retired, on order or earlier types (' + oth.length + ')</h4><p class="cat-links">' + oth.map(chip).join('') + '</p>' : '');
         },
-        blurb: function (a) { return (a.revNative ? 'Reported revenue: ' + a.revNative + ' (converted at fixed reference rates). ' : '') + 'Fleet sizes, destinations and revenue are rounded approximations; the annual flights figure is a model estimate (fleet × typical daily flights per aircraft for this kind of airline), not a reported number. Airlines marked verified were re-read from their English Wikipedia infobox on 7 December 2026; where that page gave no figure the cell reads Not yet sourced.'; },
+        blurb: function (a) { return (a.revNative ? 'Reported revenue: ' + a.revNative + ' (converted at fixed reference rates). ' : '') + 'Fleet sizes, destinations and revenue are rounded approximations; the annual flights figure is a model estimate (fleet × typical daily flights per aircraft for this kind of airline), not a reported number. Airlines marked verified were re-read from their English Wikipedia infobox on 7 December 2026; where that page gave no figure the cell reads Not on record.'; },
         links: function () { return []; } }
     ]
   };

@@ -54,7 +54,7 @@
     if (PP) Object.keys(PP).forEach(function (k) { var p = k.split('-'); PP[k].forEach(function (x) { if (x[2].toLowerCase().indexOf(re) > -1) res.push({ m: +p[0], d: +p[1], k: x[0] === 'b' ? 'Born' : 'Died', y: x[1], t: x[2] }); }); });
     res.sort(function (a, b) { return a.m - b.m || a.d - b.d; });
     sum.textContent = res.length + (res.length === 1 ? ' match' : ' matches') + ' for “' + t + '” across all 366 days' + (res.length > 80 ? ' (showing the first 80)' : '') + '.';
-    out.innerHTML = res.length ? '<ul class="otd-res">' + res.slice(0, 80).map(function (r) { return '<li><button type="button" class="otd-go" data-m="' + r.m + '" data-d="' + r.d + '">' + MON[r.m - 1].slice(0, 3) + ' ' + r.d + '</button> <i>' + r.k + '</i> ' + (r.y == null ? '' : '<b>' + yr(r.y) + '</b> ') + esc(r.t) + '</li>'; }).join('') + '</ul>' : '<p class="otd-none">Not yet sourced: nothing in our calendar matches that search.</p>';
+    out.innerHTML = res.length ? '<ul class="otd-res">' + res.slice(0, 80).map(function (r) { return '<li><button type="button" class="otd-go" data-m="' + r.m + '" data-d="' + r.d + '">' + MON[r.m - 1].slice(0, 3) + ' ' + r.d + '</button> <i>' + r.k + '</i> ' + (r.y == null ? '' : '<b>' + yr(r.y) + '</b> ') + esc(r.t) + '</li>'; }).join('') + '</ul>' : '<p class="otd-none">Not on record: nothing in our calendar matches that search.</p>';
   }
   function set(m, d) { sm.value = m; days(m, d); q.value = ''; day(); }
   sm.addEventListener('change', function () { days(+sm.value, +sd.value); q.value = ''; day(); });

@@ -12,8 +12,9 @@
   var yt = function (q) { return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q); }, sp = function (q) { return 'https://open.spotify.com/search/' + encodeURIComponent(q); };
   var ext = 'target="_blank" rel="noopener noreferrer"';
   function musicalsFor(c) {
-    var D = window.LLL_MUSICAL_DOSSIER || {}, M = window.LLL_MUSICALS || [], out = [];
-    Object.keys(D).forEach(function (id) { var t = D[id].team || []; if (norm((t[0] || '') + ' ' + (t[1] || '')).indexOf(norm(c.match[0])) >= 0) { var m = M.filter(function (x) { return x.id === id; })[0]; if (m) out.push(m.title); } });
+    var D = window.LLL_MUSICAL_DOSSIER || {}, TM = window.LLL_MUSICAL_TEAMS || {}, M = window.LLL_MUSICALS || [], out = [];
+    var ids = Object.keys(TM).length ? Object.keys(TM) : Object.keys(D);
+    ids.forEach(function (id) { var t = TM[id] ? [TM[id].music, TM[id].lyrics] : (D[id].team || []); if (norm((t[0] || '') + ' ' + (t[1] || '')).indexOf(norm(c.match[0])) >= 0) { var m = M.filter(function (x) { return x.id === id; })[0]; if (m) out.push(m.title); } });
     return out;
   }
   function trophy(id, icon, t, sub) { if (!X.hasTrophy(id)) X.addTrophy({ id: id, kind: 'listening', icon: icon, title: t, sub: sub }); }
@@ -25,8 +26,8 @@
     var mu = musicalsFor(c), co = by[c.cn];
     var list = function (a, none) { return a.length ? '<details><summary>' + a.length + ' in our records</summary><ul>' + a.sort().map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></details>' : '<p>' + none + '</p>'; };
     return '<details class="lllx-card snd-card" data-id="' + c.id + '"><summary><strong>' + esc(c.n) + '</strong>' + (co ? ' · ' + co.flag : '') + '</summary><p>' + esc(c.what) + (co ? ' <a href="countries.html#' + c.cn + '">' + esc(co.name) + '</a>' : '') + '</p>' +
-      '<h4>Oscars (wins)</h4>' + list(os, 'No Oscar win in our records.') + '<h4>Grammys (wins, selected categories)</h4>' + list(gr, 'No win in the Grammy categories we checked. Other categories: Not yet sourced.') +
-      '<h4>Musicals</h4><p>' + (mu.length ? mu.map(function (t) { return '<a href="musicals.html">' + esc(t) + '</a>'; }).join(' · ') : 'None among our 20 curated musicals.') + '</p>' +
+      '<h4>Oscars (wins)</h4>' + list(os, 'No Oscar win in our records.') + '<h4>Grammys (wins, selected categories)</h4>' + list(gr, 'No win in the Grammy categories we checked. Other Grammy categories are not covered here.') +
+      '<h4>Musicals</h4><p>' + (mu.length ? mu.map(function (t) { return '<a href="musicals.html">' + esc(t) + '</a>'; }).join(' · ') : 'None among the musicals in our Musicals wing.') + '</p>' +
       '<p class="snd-links"><a class="st-btn" ' + ext + ' href="' + yt(c.n + ' official') + '">▶ Search YouTube</a> <a class="st-btn" ' + ext + ' href="' + sp(c.n) + '">♫ Search Spotify</a></p></details>';
   }
   function quiz() {

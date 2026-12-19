@@ -136,7 +136,7 @@ function adoptGeographicRoutes(){
   geoAvailable.add(t.id);t.points=imported.points;
   paths[t.id]=imported.points.map(pt=>pt.slice());
   let card=document.querySelector('[data-track-link="'+t.id+'"]');
-  if(card){let shape=card.querySelector('svg path');if(shape)shape.setAttribute('d',t.points.map((pt,i)=>(i?'L':'M')+(pt[0]*100).toFixed(2)+' '+(pt[1]*100).toFixed(2)).join(' ')+' Z');let badge=card.querySelector('.track-geo-provenance');if(badge){badge.textContent='GeoJSON outline';badge.setAttribute('aria-label','Open geographic outline imported; official route details not yet verified');}}
+  if(card){let shape=card.querySelector('svg path');if(shape)shape.setAttribute('d',t.points.map((pt,i)=>(i?'L':'M')+(pt[0]*100).toFixed(2)+' '+(pt[1]*100).toFixed(2)).join(' ')+' Z');let badge=card.querySelector('.track-geo-provenance');if(badge){badge.textContent='GeoJSON outline';badge.setAttribute('aria-label','Open geographic outline imported; official route details unconfirmed');}}
   if(current.id===t.id)activeChanged=true;
  }
  geoStats();

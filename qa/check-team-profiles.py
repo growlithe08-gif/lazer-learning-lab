@@ -52,7 +52,7 @@ try:
                 if r['beam'] != 'none': fail(f'{tag}: Beam helper overlaps the profile')
                 for k in ('City', 'Country', 'Home venue', 'Founded'):
                     v = r['facts'].get(k, '')
-                    if not v or v == 'Not yet sourced': fail(f'{tag}: missing {k}')
+                    if not v or v == 'Not on record': fail(f'{tag}: missing {k}')
                 if not r['hasHon']: fail(f'{tag}: no honours section')
                 if not r['roster']: no_roster.append(f'{label}: {it["name"]}')
                 # exact scroll restoration, via the × (every team) and Esc (every 7th)
@@ -78,7 +78,7 @@ try:
             r = pg.evaluate(CHECK); checked += 1
             if r.get('err'): fail(f'La Liga table {nm}: {r["err"]}'); continue
             for k in ('City', 'Country', 'Home venue', 'Founded'):
-                if r['facts'].get(k, '') in ('', 'Not yet sourced'): fail(f'La Liga table {nm}: missing {k}')
+                if r['facts'].get(k, '') in ('', 'Not on record'): fail(f'La Liga table {nm}: missing {k}')
             if not r['full'] or not r['xOK']: fail(f'La Liga table {nm}: layout')
             pg.click('#lll-team-detail .lll-pb-close'); pg.wait_for_timeout(450)
             if pg.evaluate('Math.round(scrollY)') != y: fail(f'La Liga table {nm}: scrollY not restored')
@@ -93,5 +93,5 @@ try:
 finally:
     srv.terminate()
 print(f'\n{checked} team profiles opened and checked')
-if no_roster: print(f'{len(no_roster)} teams show "Roster: Not yet sourced":', no_roster[:12])
+if no_roster: print(f'{len(no_roster)} teams show "Roster: Not on record":', no_roster[:12])
 print('TEAM PROFILE CHECKS FAILED' if fails else 'ALL TEAM PROFILE CHECKS PASSED'); sys.exit(1 if fails else 0)

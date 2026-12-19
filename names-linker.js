@@ -1,6 +1,6 @@
 /* Names linker (23 Nov 2026). Turns plain-text athlete, coach and manager names in a Sports room into buttons that open that
    person's card. Each room only matches names from its OWN sport, so a name never opens another sport's record.
-   Names with no individual profile open a short card built from the site's own award or roster records ("Not yet sourced" for the rest). */
+   Names with no individual profile open a short card built from the site's own award or roster records ("Not on record" for the rest). */
 (function () {
   'use strict';
   var panel = document.getElementById('sports-panel'); if (!panel) return;

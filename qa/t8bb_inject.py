@@ -17,6 +17,6 @@ for mod in sorted(glob.glob('qa/t8bb_data[0-9]*.py')):
         obj['pending']=[p for p in obj.get('pending',[]) if p['id'] not in done]
         names={'food':'food','drinks':'drink','places':'places'}
         left=[x for x in ['people','inventions','wildlife','food','drink','places'] if x not in [names[k] for k in done]]
-        obj['checked']='Baseline dossier: catalogue facts, flag and landscape notes written; food, drink and places written from established general knowledge; '+', '.join(left)+' Not yet sourced' if left else obj['checked']
+        obj['checked']='Baseline dossier: catalogue facts, flag and landscape notes written; food, drink and places written from established general knowledge; '+', '.join(left)+' Not on record' if left else obj['checked']
         open(f,'w').write(m.group(1)+json.dumps(obj,ensure_ascii=False,indent=0)+');\n'); n+=1
 print('updated',n)

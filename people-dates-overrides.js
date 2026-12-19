@@ -1,4 +1,4 @@
-/* T8cz: only dates the editor is confident of; everything else stays "Not yet sourced". */
+/* T8cz: only dates the editor is confident of; everything else stays "Not on record". */
 window.LLL_PEOPLE_DATES_ADD = {
  "alain-ducasse":{b:"1956-09-13",d:""},"ferran-adria":{b:"1962-05-14",d:""},"gordon-ramsay":{b:"1966-11-08",d:""},
  "heston-blumenthal":{b:"1966-05-27",d:""},"thomas-keller":{b:"1955-10-14",d:""},

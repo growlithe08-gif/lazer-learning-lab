@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var NYS = '<a class="lll-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
+  var NYS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
   // name, a (AU), period (yr), g (m/s2), colour, radius px, note
   var PL = [
     ['Mercury', .387, .2408, 3.70, '#b7b1a8', 4, 'Smallest planet; no real atmosphere.'], ['Venus', .723, .6152, 8.87, '#e3c06a', 7, 'Dense carbon-dioxide atmosphere; spins backwards.'],

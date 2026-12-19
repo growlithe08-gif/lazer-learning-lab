@@ -1,12 +1,12 @@
 /* Team profile layer: one clean, full-screen profile for every team name in the league tables.
    Premier League, La Liga, Bundesliga, Serie A, Ligue 1, NBA, MLB and NFL.
    A team name (or tile, or club row) anywhere in the Sports room opens this layer instead of an inline card, so every team shows
-   the same fields: city, country, home venue, founding year, honours and roster. Missing data reads "Not yet sourced".
+   the same fields: city, country, home venue, founding year, honours and roster. Missing data reads "Not on record".
    The layer is a profile panel, so lll-profile-modal.js gives it the × / Back / Esc controls and restores the exact scroll position. */
 (function () {
   'use strict';
   if (window.LLL_TEAM_PROFILE) return;
-  var NS = 'Not yet sourced';
+  var NS = 'Not on record';
   var LEAGUES = {
     pl:         { tab: 'premier-league', label: 'Premier League', sport: 'Football', season: '2026/27' },
     laliga:     { tab: 'la-liga',        label: 'La Liga',        sport: 'Football', season: '2026–27' },
@@ -152,7 +152,7 @@
   }
 
   /* T18: notable former players for football clubs, from the Wikidata club file (club-facts.js, CC0): players whose recorded spells at the club have all ended,
-     ranked by how widely their Wikipedia articles are translated. Appearances and goals per club are not in that file, so they read Not yet sourced. */
+     ranked by how widely their Wikipedia articles are translated. Appearances and goals per club are not in that file, so they read Not on record. */
   var cfLoading = null;
   function clubFacts() {
     if (window.LLL_CLUB_FACTS) return Promise.resolve(window.LLL_CLUB_FACTS);

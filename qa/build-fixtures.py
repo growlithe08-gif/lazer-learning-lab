@@ -3,7 +3,7 @@
 into one lazy-loaded file per league: fixtures-<code>.js.
 usage: build-fixtures.py <dir with <season>.<league>.json files>
 Each season keeps every match in calendar order, so the room can list the exact order in which every club met its opponents.
-Matches dated before the release day with no score in the source are marked unscored (shown as Not yet sourced), never guessed."""
+Matches dated before the release day with no score in the source are marked unscored (shown as Not on record), never guessed."""
 import json, os, re, sys, glob
 SRC = sys.argv[1]
 TODAY = '2026-12-10'
@@ -60,7 +60,7 @@ for code, v in out.items():
     v['source'] = 'openfootball football.json (public domain, CC0), read 10 December 2026'
     js = ('/* Every match of every season in calendar order, %s. Built by qa/build-fixtures.py from openfootball football.json (CC0).\n'
           '   m rows: [round, yyyymmdd, home team index, away team index, home goals, away goals] or [.., state] with state p/u/f: '
-          'u = dated before 10 December 2026 but no score in the source (Not yet sourced), f = still to be played. */\n'
+          'u = dated before 10 December 2026 but no score in the source (Not on record), f = still to be played. */\n'
           'window.LLL_FIXTURES=window.LLL_FIXTURES||{};window.LLL_FIXTURES[%s]=%s;\n') % (v['name'], json.dumps(code), json.dumps(v, ensure_ascii=False, separators=(',', ':')))
     open('fixtures-%s.js' % code, 'w', encoding='utf8').write(js)
     print(code, len(v['seasons']), 'seasons', sum(len(s['m']) for s in v['seasons'].values()), 'matches', len(js) // 1024, 'KB')

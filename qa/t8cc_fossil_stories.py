@@ -69,7 +69,7 @@ def story(i, f):
             else:
                 v = ['brought it to light', 'uncovered it', 'turned it up', 'recovered it'][h(f['id'] + 'v') % 4]
                 s2 = f"{cap(disc)} {v} {when}, at {site}.".replace(' ,', ',').replace('  ', ' ')
-            if 'Not yet' in site: s2 = s2.replace(', at Not yet sourced', '').replace(' at Not yet sourced', '')
+            if 'Not yet' in site: s2 = s2.replace(', at Not on record', '').replace(' at Not on record', '')
         if s2: out.append(s2)
     out.append(fact)
     return ' '.join(out)

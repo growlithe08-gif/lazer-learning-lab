@@ -1,6 +1,6 @@
 /* Builds a profile for every WBC champion in wbc-history-data.js and merges them into LLL_BOXING.
    Load after boxing-data.js and wbc-history-data.js. Nothing here is invented: reign years and title defences come from the
-   history list; nationality, record, reach and stance stay "Not yet sourced" unless boxing-data.js already carries them. */
+   history list; nationality, record, reach and stance stay "Not on record" unless boxing-data.js already carries them. */
 (()=>{'use strict';
 const B=window.LLL_BOXING,H=window.LLL_WBC_HISTORY;if(!B||!H||B.history)return;
 const ALIAS={"Christian M'billi":'Christian Mbilli'};

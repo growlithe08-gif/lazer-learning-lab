@@ -12,7 +12,7 @@ window.LLL_MASTERCHEF=[
 "id": "joe-bastianich",
 "name": "Joe Bastianich",
 "nat": "Italian-American (born in New York)",
-"editions": "MasterChef US: Seasons 1–5 and again from Season 9 (published judge list; one source gives 9–10); MasterChef Junior (Seasons 1, 3 and 6); MasterChef Italia (from its debut, exact seasons Not yet sourced)",
+"editions": "MasterChef US: Seasons 1–5 and again from Season 9 (published judge list; one source gives 9–10); MasterChef Junior (Seasons 1, 3 and 6); MasterChef Italia (from its debut, exact seasons Not on record)",
 "style": "Babbo and Del Posto, New York (restaurateur with Mario Batali and Lidia Bastianich); Eataly co-founder; wine-maker in Friuli",
 "bio": "A restaurateur, wine-maker and author, Bastianich grew up in his mother Lidia’s Italian-American restaurant family. On MasterChef he is the stern, palate-first judge, and he carried that role to the Italian version of the show."
 },
@@ -28,7 +28,7 @@ window.LLL_MASTERCHEF=[
 "id": "graham-elliot",
 "name": "Graham Elliot",
 "nat": "American (Chicago-based)",
-"editions": "MasterChef US: Seasons 1–6 (published judge list); MasterChef Junior (three seasons, exact seasons Not yet sourced)",
+"editions": "MasterChef US: Seasons 1–6 (published judge list); MasterChef Junior (three seasons, exact seasons Not on record)",
 "style": "Graham Elliot, Chicago (Michelin-starred); Grahamwich; modern American, playful fine dining",
 "bio": "Elliot made his name in Chicago and cooked in a casual, jokey style that broke fine-dining rules. On MasterChef he was the warm, gently teasing judge beside Ramsay and Bastianich."
 },
@@ -52,7 +52,7 @@ window.LLL_MASTERCHEF=[
 "id": "marco-pierre-white",
 "name": "Marco Pierre White",
 "nat": "English (born in Leeds)",
-"editions": "MasterChef editions: Not yet sourced (best known on television for Hell’s Kitchen, UK)",
+"editions": "MasterChef editions: Not on record (best known on television for Hell’s Kitchen, UK)",
 "style": "Harveys, London; The Restaurant Marco Pierre White; became the youngest chef to win three Michelin stars (1995) and gave them back in 1999",
 "bio": "Often called the first celebrity chef, White trained a generation of British chefs, including Gordon Ramsay and Marcus Wareing. He walked away from Michelin stars at the top of his career and has since worked as a restaurateur and television personality."
 },
@@ -93,7 +93,7 @@ window.LLL_MASTERCHEF=[
 "name": "Andy Allen",
 "nat": "Australian",
 "editions": "MasterChef Australia: judge from Season 12 (2020)",
-"style": "Signature restaurants: Not yet sourced",
+"style": "Signature restaurants: Not on record",
 "bio": "Allen was announced as one of the three new MasterChef Australia judges for 2020, alongside Jock Zonfrillo and Melissa Leong. A chef and presenter, he became known for his cheerful, down-to-earth encouragement."
 },
 {
@@ -132,7 +132,7 @@ window.LLL_MASTERCHEF=[
 "id": "marcus-wareing",
 "name": "Marcus Wareing",
 "nat": "English (born in Southport)",
-"editions": "MasterChef: The Professionals: judge (exact series Not yet sourced)",
+"editions": "MasterChef: The Professionals: judge (exact series Not on record)",
 "style": "Marcus at The Berkeley, London (Michelin-starred); Tredwells; The Gilbert Scott",
 "bio": "Wareing trained in leading London kitchens, including Le Gavroche, and built a leading British fine-dining name. On The Professionals he judged with the exacting standards of a star kitchen."
 },
@@ -149,7 +149,7 @@ window.LLL_MASTERCHEF=[
 "name": "Audra Morrice",
 "nat": "Singapore-born Australian",
 "editions": "MasterChef Singapore: judge on the debut season and returning for Season 3 (MasterChef Australia finalist, 2012)",
-"style": "Singapore-style home cooking; signature restaurants: Not yet sourced",
+"style": "Singapore-style home cooking; signature restaurants: Not on record",
 "bio": "Morrice rose to fame as a finalist on MasterChef Australia in 2012, and later judged the Singapore version. Her cooking draws on Singapore home and hawker food."
 },
 {

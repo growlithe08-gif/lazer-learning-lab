@@ -2,7 +2,7 @@
    founded  = the year the club or franchise itself records as its founding (merged or renamed clubs: see note).
    city / venue for NFL, NBA, MLB and the Premier League come from LEAGUE_VENUES (sports-leagues-data.js);
    the four continental leagues carry their own city and ground here.
-   Anything not listed here reads "Not yet sourced" in the profile; nothing is estimated. */
+   Anything not listed here reads "Not on record" in the profile; nothing is estimated. */
 (function () {
   'use strict';
   var T = {

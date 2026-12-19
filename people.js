@@ -47,9 +47,9 @@
   }
   var MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var longDate = function (s) { var m = String(s || '').match(/^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/); if (!m) return esc(s); return (m[3] ? +m[3] + ' ' : '') + (m[2] ? MN[+m[2] - 1] + ' ' : '') + m[1]; };
-  /* Born and died, from people-dates.js; nothing is guessed, so anyone without a verified date shows Not yet sourced */
+  /* Born and died, from people-dates.js; nothing is guessed, so anyone without a verified date shows Not on record */
   function dates(slug) {
-    var d = (window.LLL_PEOPLE_DATES || {})[slug] || {}, ns = '<a class="lll-nys" href="policy.html#editorial-standard">Not yet sourced</a>';
+    var d = (window.LLL_PEOPLE_DATES || {})[slug] || {}, ns = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
     return '<dl class="pp-dates"><div><dt>Born</dt><dd>' + (d.b ? longDate(d.b) : ns) + '</dd></div><div><dt>Died</dt><dd>' + (d.d ? longDate(d.d) : (d.b ? 'No death recorded' : ns)) + '</dd></div></dl>' + (d.q ? '<p class="pp-dsrc">Dates from <a href="https://www.wikidata.org/wiki/' + esc(d.q) + '" target="_blank" rel="noopener noreferrer">Wikidata ' + esc(d.q) + ' ↗</a>, read 15 December 2026.</p>' : '');
   }
   function person(slug) {
@@ -74,7 +74,7 @@
     if (o) withOsc(function () {
       var D = window.LLL_OSCARS, nm = fold(o.dataset.osc), rows = D ? D.rows.filter(function (x) { return fold(x[5]).indexOf(nm) >= 0; }) : [];
       rows.sort(function (a, b) { return a[0] - b[0]; });
-      o.innerHTML = rows.length ? '<table class="pp-t"><thead><tr><th>Ceremony</th><th>Category</th><th>Film</th><th>Result</th></tr></thead><tbody>' + rows.map(function (x) { return '<tr class="' + (x[6] ? 'pp-win' : '') + '"><td data-l="Ceremony"><a href="oscars-ledger.html#c=' + x[0] + '">' + x[0] + ' · ' + esc(D.ceremonies[x[0]]) + '</a></td><td data-l="Category">' + esc(D.cats[x[1]].toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); })) + '</td><td data-l="Film"><a href="oscars-ledger.html#q=' + encodeURIComponent(x[4]) + '">' + esc(x[4] || 'Not yet sourced') + '</a></td><td data-l="Result">' + (x[6] ? '<b>Winner</b>' : 'Nominee') + '</td></tr>'; }).join('') + '</tbody></table>' : '<p>Nominations Not yet sourced for this name.</p>';
+      o.innerHTML = rows.length ? '<table class="pp-t"><thead><tr><th>Ceremony</th><th>Category</th><th>Film</th><th>Result</th></tr></thead><tbody>' + rows.map(function (x) { return '<tr class="' + (x[6] ? 'pp-win' : '') + '"><td data-l="Ceremony"><a href="oscars-ledger.html#c=' + x[0] + '">' + x[0] + ' · ' + esc(D.ceremonies[x[0]]) + '</a></td><td data-l="Category">' + esc(D.cats[x[1]].toLowerCase().replace(/(^|\s)\S/g, function (c) { return c.toUpperCase(); })) + '</td><td data-l="Film"><a href="oscars-ledger.html#q=' + encodeURIComponent(x[4]) + '">' + esc(x[4] || 'Not on record') + '</a></td><td data-l="Result">' + (x[6] ? '<b>Winner</b>' : 'Nominee') + '</td></tr>'; }).join('') + '</tbody></table>' : '<p>Nominations Not on record for this name.</p>';
     });
   }
   function route() { var m = /^#p\/(.+)$/.exec(location.hash), qm = /^#q\/(.+)$/.exec(location.hash); if (qm) { st.q = decodeURIComponent(qm[1]); $('pp-q').value = st.q; st.shown = 48; draw(); $('pp-view').innerHTML = ''; $('pp-list-wrap').hidden = false; } else if (m) person(decodeURIComponent(m[1])); else { $('pp-view').innerHTML = ''; $('pp-list-wrap').hidden = false; } }

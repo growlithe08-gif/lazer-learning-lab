@@ -37,7 +37,7 @@ FEATURES=[
  ('Passport (Lab Save Code)','passport.html',"/save code|export/i.test(document.body.innerText)"),
  ('Auto-hiding Photo Checker','photo-checker.html',"document.body.innerText.length>50"),
  ('Wing 06 room: Premier League','premier-league.html',Q('#sports-panel')+'==1'),
- ('Wing 06 room: Tennis','tennis.html',"/Not yet sourced/.test(document.body.innerText)"),
+ ('Wing 06 room: Tennis','tennis.html',"/Not on record/.test(document.body.innerText)"),
  ('Notice on home','index.html',Q('.lll-beta-note')+'>=1'),('Notice on policy','policy.html',Q('.lll-beta-note')+'>=1'),('Notice on about','about.html',Q('.lll-beta-note')+'>=1'),
 ]
 with sync_playwright() as pw:

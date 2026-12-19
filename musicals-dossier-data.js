@@ -1,5 +1,5 @@
 /* Curated dossier facts for the 20 landmark musicals. Format: id: { team:[composer, lyricist, book, director], cast:[[performer, role, note]] }.
-   Only well-documented original or landmark names are listed; anything else says Not yet sourced. Awards come from musicals-awards-data.js (our Awards wing). */
+   Only well-documented original or landmark names are listed; other roles are left out; the full creative teams for all 93 musicals live in musicals-team-data.js. Awards come from musicals-awards-data.js (our Awards wing). */
 window.LLL_MUSICAL_CURATED = ['wicked', 'phantom', 'les-miserables', 'hamilton', 'cats', 'the-lion-king', 'chicago', 'west-side-story', 'hadestown', 'sweeney-todd', 'into-the-woods', 'rent', 'cabaret', 'the-sound-of-music', 'my-fair-lady', 'miss-saigon', 'dear-evan-hansen', 'matilda-the-musical', 'come-from-away', 'six'];
 window.LLL_MUSICAL_DOSSIER = {
   'wicked': { team: ['Stephen Schwartz', 'Stephen Schwartz', 'Winnie Holzman', 'Joe Mantello'], cast: [['Idina Menzel', 'Elphaba', 'Original Broadway Elphaba (2003).'], ['Kristin Chenoweth', 'Glinda', 'Original Broadway Glinda (2003).']] },

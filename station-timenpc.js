@@ -15,12 +15,12 @@
     nodes.a = { text: 'I am the ' + nm + ' guide. ' + (nm === 'World' ? 'I keep the entries that belong to no single region.' : 'I keep the ' + nm + ' entries of our timeline.') + ' We hold ' + rows.length + '. Which era shall we visit?', choices: [] };
     ERAS.forEach(function (e, ei) {
       var list = rows.filter(function (r) { return e[1](r[0]); }), pages = Math.max(1, Math.ceil(list.length / 5));
-      if (!list.length) { nodes['e' + ei] = { text: 'Not yet sourced: our timeline has no ' + e[0].toLowerCase() + ' entry filed under ' + nm + '.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] }; }
+      if (!list.length) { nodes['e' + ei] = { text: 'Not on record: our timeline has no ' + e[0].toLowerCase() + ' entry filed under ' + nm + '.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] }; }
       else for (var p = 0; p < pages; p++) {
         var slice = list.slice(p * 5, p * 5 + 5), id = 'e' + ei + '_' + p, ch = slice.map(function (r) { return { t: yr(r[0]) + ': ' + r[1], next: 'v' + ei + '_' + p + '_' + slice.indexOf(r), run: (function (rr) { return function () { var added = S.add('timenpc', 'events', key(rr)); S.add('timenpc', 'guides', nm); var n = S.list('timenpc', 'events').length; S.award('tm-first', '⏳', 'First stop in time', 'Time Machine guides'); if (n >= 10) S.award('tm-10', '🕰', 'Ten moments', '10 timeline entries visited'); if (S.list('timenpc', 'guides').length >= names.length) S.award('tm-guides', '🧭', 'Met every guide', 'All six Time Machine guides'); }; })(r) }; });
         if (p + 1 < pages) ch.push({ t: 'Later entries…', next: 'e' + ei + '_' + (p + 1) }); ch.push({ t: 'Back', next: 'a' }); ch.push({ t: 'Goodbye', end: true });
         nodes[id] = { text: e[0] + ' era, ' + nm + (pages > 1 ? ' (page ' + (p + 1) + ' of ' + pages + ')' : '') + '. Pick an entry.', choices: ch };
-        slice.forEach(function (r, i) { nodes['v' + ei + '_' + p + '_' + i] = { text: yr(r[0]) + ' · ' + r[1] + '. ' + r[2] + ' (' + (r[3] || 'Not yet sourced') + ')', choices: [{ t: 'Back to the list', next: id }, { t: 'Another era', next: 'a' }, { t: 'Goodbye', end: true }] }; });
+        slice.forEach(function (r, i) { nodes['v' + ei + '_' + p + '_' + i] = { text: yr(r[0]) + ' · ' + r[1] + '. ' + r[2] + ' (' + (r[3] || 'Not on record') + ')', choices: [{ t: 'Back to the list', next: id }, { t: 'Another era', next: 'a' }, { t: 'Goodbye', end: true }] }; });
         if (p === 0) nodes['e' + ei] = nodes[id];
       }
       nodes.a.choices.push({ t: e[0] + ' era', next: 'e' + ei + (list.length ? '_0' : '') });

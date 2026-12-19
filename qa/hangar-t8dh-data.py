@@ -112,7 +112,7 @@ MIL=[
 OPC={'f-22':['us'],'f-35a':['us','gb','it','nl','no','dk','au','kr','jp','il','pl','be','fi','ch','de'],'typhoon':['gb','de','it','es','at','sa','om','qa','kw'],'rafale':['fr','eg','qa','in','gr','ae','hr','id','rs'],'f-16c':['us','tr','il','eg','kr','pk','jo','sg','tw','gr','pl','ro','bg','ma','id','th','cl','ae','bh','iq','ua'],'b-2':['us'],'b-52h':['us'],'tu-160':['ru'],'b-1b':['us'],'m1a2':['us','sa','kw','eg','au','ma','pl'],'leopard-2a7':['de','dk','hu','qa'],'t-90m':['ru','in'],'k2':['kr','pl'],'merkava-4':['il'],'leclerc':['fr','ae'],'arleigh-burke':['us'],'cvn-78':['us'],'hms-queen-elizabeth':['gb'],'type-055':['cn'],'virginia':['us']}
 # operator names for types the lab's airline directory does not cover (from public fleet histories; indicative, not exhaustive)
 EXTRA_OPS={
-'a319neo':'Not yet sourced (small production run)',
+'a319neo':'Not on record (small production run)',
 'a300-600':'FedEx Express, UPS Airlines, Iran Air, Mahan Air, Air Hong Kong',
 '767-200er':'Delta Air Lines, United Airlines, American Airlines, Air Canada, All Nippon Airways, Japan Airlines, Ethiopian Airlines, Qantas',
 'e145':'ExpressJet, Envoy (American Eagle), Flybe, Eastern Airways',
