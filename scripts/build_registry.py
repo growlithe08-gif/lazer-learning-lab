@@ -42,8 +42,8 @@ SPORTS = [  # id, name, wikidata file, source label, source url, property
  ('mma', 'Mixed martial arts', 'mma', 'Wikidata: people with a Sherdog fighter ID (P2818); UFC titles from the UFC champions category', 'https://www.wikidata.org/wiki/Property:P2818'),
  ('f1', 'Formula One', None, 'F1DB: every driver entered in a World Championship race, with career totals', 'https://github.com/f1db/f1db'),
  ('motogp', 'MotoGP and Grand Prix motorcycle racing', 'motogp', 'Wikidata: people with a MotoGP.com racer ID (P3928)', 'https://www.wikidata.org/wiki/Property:P3928'),
- ('cycling', 'Road cycling', 'cycling', 'Wikidata: people with a ProCyclingStats cyclist ID (P1663)', 'https://www.wikidata.org/wiki/Property:P1663'),
- ('olympic-medal', 'Olympic medallists', 'olympic-medal', 'Wikidata: people whose awards (P166) include an Olympic gold, silver or bronze medal', 'https://www.wikidata.org/wiki/Q15243387'),
+ ('cycling', 'ProCyclingStats road and track riders', 'cycling', 'Wikidata: people with a ProCyclingStats cyclist ID (P1663)', 'https://www.wikidata.org/wiki/Property:P1663'),
+ ('olympic-medal', 'Olympic medallists (Wikidata medal-linked entries)', 'olympic-medal', 'Wikidata medal-linked entries: people whose awards (P166) include an Olympic gold, silver or bronze medal', 'https://www.wikidata.org/wiki/Q15243387'),
 ]
 
 # boxing world titles by sanctioning body and weight class (category membership, by Wikidata item)

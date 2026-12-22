@@ -19,6 +19,8 @@ fifaConfederationsCup:{name:'King Fahd Cup / FIFA Confederations Cup',subtitle:'
 goldCup:{name:'CONCACAF Gold Cup',subtitle:'1991–2025 · 18 tournaments',about:'Every completed CONCACAF Gold Cup title from its 1991 inauguration through Mexico’s 2025 victory. This is the Gold Cup era register, not the predecessor CONCACAF Championship.',label:'National teams',headers:['Year','Champion'],keys:['year','champion'],sources:[['CONCACAF champions through 2023',data.sources.goldCup],['CONCACAF 2025 champion',data.sources.goldCup2025]]}
 };
 const escape=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+/* 22 Dec 2026: these championships moved to their own Wing 06 rooms (one championship, one room). */
+["copaLibertadores", "uefaChampionsLeague", "fifaMensWorldCup", "mensEuro", "copaAmerica", "afcon", "afcAsianCup", "cafChampionsLeague"].forEach(k=>{delete configs[k];});
 const allNames=Object.keys(configs);const nav=document.querySelector('.competition-nav');const search=document.getElementById('archive-search');const body=document.getElementById('competition-body');const count=document.getElementById('search-count');const stats=document.getElementById('archive-stats');const decade=document.getElementById('archive-decade');const exportBtn=document.getElementById('export-history');
 const total=allNames.reduce((sum,key)=>sum+data[key].length,0);
 stats.innerHTML=`<div class="stat"><strong>${total}</strong><small>documented editions</small></div><div class="stat"><strong>${allNames.length}</strong><small>competition registers</small></div><div class="stat"><strong>1916–2026</strong><small>historic editions covered</small></div>`;

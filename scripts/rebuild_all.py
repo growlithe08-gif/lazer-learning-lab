@@ -6,7 +6,7 @@ import os, subprocess, sys, time
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 os.chdir(ROOT)
 STEPS = ['build-photo-manifest', 'build-image-index', 'build-syllabus-index', 'build-museum-cast', 'build-npc-dialogue', 'build-seo-pack', 'build-integrity']
-CHECKS = ['check-integrity', 'check-no-public-slots', 'check-unlinked-jpgs']
+CHECKS = ['check-integrity', 'check-no-public-slots', 'check-unlinked-jpgs', 'check-competitions']
 def run(name):
     t = time.time(); p = subprocess.run([sys.executable, 'qa/%s.py' % name], capture_output=True, text=True)
     tail = (p.stdout.strip().splitlines() or [''])[-1][:110]

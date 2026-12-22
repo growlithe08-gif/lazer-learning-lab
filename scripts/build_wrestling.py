@@ -106,6 +106,23 @@ FEATURED = [('Ric_Flair', 'Ric Flair'), ('Hulk_Hogan', 'Hulk Hogan'), ('Stone_Co
             ('Kurt_Angle', 'Kurt Angle')]
 KEEP = {'Born': 'Born', 'Died': 'Died', 'Ringname(s)': 'Ring names', 'Billedheight': 'Billed height', 'Billedweight': 'Billed weight',
         'Billedfrom': 'Billed from', 'Trainedby': 'Trained by', 'Debut': 'Debut', 'Retired': 'Retired'}
+# Finishing and signature moves: only where the wrestler's own article prose names them; every name is checked against that text below.
+MOVES = {
+    'Ric_Flair': [('Finishing move', 'Figure-four leglock'), ('Signature move', 'Knife-edge chop')],
+    'Hulk_Hogan': [('Finishing moves', 'Running leg drop; Axe Bomber (in Japan)')],
+    'Stone_Cold_Steve_Austin': [('Finishing moves', 'Stone Cold Stunner; Million Dollar Dream (as The Ringmaster)')],
+    'John_Cena': [('Finishing moves', 'Attitude Adjustment (first called the F-U); STF')],
+    'Bret_Hart': [('Finishing move', 'Sharpshooter')],
+    'Rey_Mysterio': [('Signature move', '619')],
+    'Rob_Van_Dam': [('Finishing moves', 'Five Star Frog Splash; Van Terminator; split-legged moonsault (early career)')],
+    'Kenta_Kobashi': [('Finishing move', 'Moonsault (mainly until 1996)')],
+    'Brock_Lesnar': [('Finishing move', 'F-5 (called The Verdict outside WWE)')],
+    'Kurt_Angle': [('Finishing move', 'Ankle lock')],
+}
+MOVE_WORDS = {'Ric_Flair': ['figure-four leglock', 'knife-edge chop'], 'Hulk_Hogan': ['running leg drop', 'Axe Bomber'],
+    'Stone_Cold_Steve_Austin': ['Stone Cold Stunner', 'Million Dollar Dream'], 'John_Cena': ['Attitude Adjustment', 'F-U', 'STF'],
+    'Bret_Hart': ['Sharpshooter'], 'Rey_Mysterio': ['619'], 'Rob_Van_Dam': ['Five Star Frog Splash', 'Van Terminator', 'split-legged moonsault'],
+    'Kenta_Kobashi': ['moonsault'], 'Brock_Lesnar': ['F-5', 'The Verdict'], 'Kurt_Angle': ['ankle lock']}
 profiles = []
 for f, label in FEATURED:
     p = os.path.join(SRC, 'fc', f + '.md')
@@ -118,6 +135,9 @@ for f, label in FEATURED:
         promo = promo.replace('*', '').replace('_', '').strip()
         if '(Mixed martial arts)' in promo: mma = True; continue  # MMA titles live only in ufc.html (one championship, one room)
         champ.setdefault(promo, []).append(line.replace('_', ''))
+    txt = open(p).read()
+    for w in MOVE_WORDS.get(f, []): assert w in txt, (f, w)
+    facts += [list(m) for m in MOVES.get(f, [])]
     style = next((s['name'] for s in STYLES if any(e['a'] == f for e in s['ex'])), '')
     profiles.append({'n': label, 'a': f, 'style': style, 'facts': facts, 'champ': [[k, v] for k, v in champ.items()], **({'mma': 'ufc.html'} if mma else {}),
                      'p': slug(label) if slug(label) in PSLUG else ''})

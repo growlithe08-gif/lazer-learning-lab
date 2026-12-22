@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var page = (document.documentElement.getAttribute('data-lab-page') || location.pathname.split('/').pop() || '').toLowerCase();
-  var ROOMS = 'fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl motogp boxing-championship ufc tennis cricket nba nfl mlb nhl tour-de-france chess olympics wrestling'.split(' ');
+  var ROOMS = 'fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl motogp boxing-championship ufc tennis cricket nba nfl mlb nhl tour-de-france chess olympics wrestling field-hockey champions-league europa-league conference-league copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague giro-d-italia vuelta'.split(' ');
   if (ROOMS.indexOf(page.replace('.html', '')) < 0 || document.getElementById('rulebook')) return;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   /* bodies are plain text; the only markup allowed back is a link to another room of the Lab */

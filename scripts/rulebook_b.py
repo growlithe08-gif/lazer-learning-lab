@@ -157,9 +157,7 @@ ROOMS['olympics.html'] = dict(name='The Olympic Games', src=['Ancient Olympic Ga
  ]),
  ('Hockey (field) at the Games', [
   ('Olympic history', 'Men\'s hockey has been played at the Olympics since 1908 and women\'s since 1980; matches have been on artificial turf since 1976.'),
-  ('Match format', 'Four 15-minute quarters since 2014, replacing two 35-minute halves. Drawn knockout matches go to a shoot-out, one attacker against the goalkeeper from the 23-metre line with eight seconds to score.'),
-  ('Set pieces', 'Penalty corner (attackers insert the ball from the back line; at most five defenders behind it); penalty stroke from 6.4 m for an offence that stops a probable goal.'),
-  ('Cards', 'Green: a two-minute suspension. Yellow: at least five minutes. Red: permanent.'),
+  ('Rules', 'The full field hockey rulebook (quarters, penalty corners and strokes, cards, indoor hockey and Hockey5s) is in the <a href="field-hockey.html">Field Hockey World Cups</a> room.'),
   ('Other competitions compared', 'The Hockey World Cup (men 1971, women 1974), the FIH Pro League (2019), the former Champions Trophy (1978–2018), the EuroHockey League (2007), indoor hockey and Hockey5s.'),
  ]),
 ])

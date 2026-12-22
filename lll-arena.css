@@ -62,3 +62,8 @@
 .ar-empty{color:var(--ar-dim);padding:1rem}
 @media (max-width:640px){.ar-dl{grid-template-columns:1fr}.ar-table{font-size:.86rem}}
 @media (prefers-reduced-motion:reduce){.ar-chip,.ar-card,.ar-more{transition:none}}
+/* Competition rooms (competition-room.js), 22 Dec 2026 */
+.cr-scroll{max-height:72vh}
+.ar-table tr.cr-era th{position:static;background:rgba(216,180,106,.08);color:#f6e7c3;font-size:.86rem;letter-spacing:.02em}
+.ar-table tbody th{font-weight:600;white-space:nowrap}
+.ar-table thead th{white-space:nowrap}

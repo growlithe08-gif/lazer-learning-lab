@@ -169,7 +169,82 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "Athlete Registry",
     summary: "A registry of more than 280,000 athletes from published datasets: Wikidata, the Chadwick Baseball Bureau register and F1DB, one sport and one letter at a time.",
     youWill: ["Browse sixteen lists, from MLB to Olympic medallists, one letter at a time", "See every MLB player and Formula One driver", "Follow a name to its Wikipedia, Wikidata or People registry entry"]
+  },  "field-hockey.html": {
+    wing: 6, title: "Field Hockey World Cups",
+    summary: "Every FIH Hockey World Cup and Indoor Hockey World Cup final for men and women, medal tables by nation, and the full rulebook: quarters since 2014, indoor six-a-side, Hockey5s, turf eras, penalty corners and strokes, and green, yellow and red cards.",
+    youWill: ["See every World Cup final since 1971", "Learn when a penalty corner or a penalty stroke is given", "Compare the 11-a-side, indoor and Hockey5s games"]
   },
+  "champions-league.html": {
+    wing: 6, title: "UEFA Champions League",
+    summary: "Every European Cup and UEFA Champions League final since 1955–56 with the score, runner-up and venue, titles by club and by nation, the players with the most winner's medals and the league-phase format.",
+    youWill: ["Follow every final from 1956 to 2026", "See which clubs and nations have won most", "Learn how the 36-club league phase works"]
+  },
+  "europa-league.html": {
+    wing: 6, title: "UEFA Europa League",
+    summary: "Every UEFA Cup and UEFA Europa League final since 1971–72, both legs of the two-legged finals, titles by club and by nation, the Player of the Season and the format.",
+    youWill: ["Follow every final since the first UEFA Cup", "See both legs of the early two-legged finals", "Find the Player of the Season"]
+  },
+  "conference-league.html": {
+    wing: 6, title: "UEFA Conference League",
+    summary: "Every UEFA Conference League final since the first season in 2021–22, titles by club and by nation, the Player of the Season and the format of UEFA's third club competition.",
+    youWill: ["See every final since 2022", "Find each Player of the Season", "Learn how clubs qualify for the league phase"]
+  },
+  "copa-libertadores.html": {
+    wing: 6, title: "Copa Libertadores",
+    summary: "Every Copa Libertadores final since 1960, both legs of the two-legged finals and the play-offs, titles by club and by nation, the all-time top scorers and the format.",
+    youWill: ["Follow every final since 1960", "See which finals needed a play-off", "Find the all-time top scorers"]
+  },
+  "afc-champions-league.html": {
+    wing: 6, title: "AFC Champions League Elite",
+    summary: "Every champion of Asia's club competition since the 1967 Asian Champion Club Tournament, titles by club and by nation, each season's Most Valuable Player and top scorer, and the East and West league format.",
+    youWill: ["See every Asian club champion since 1967", "Find each season's MVP and top scorer", "Learn how the East and West leagues work"]
+  },
+  "caf-champions-league.html": {
+    wing: 6, title: "CAF Champions League",
+    summary: "Every African Cup of Champions Clubs and CAF Champions League final since 1964–65, with both legs and the aggregate result, titles by club and by nation, and the format.",
+    youWill: ["Follow every final since 1964–65", "See both legs and the aggregate of each final", "Find the clubs and nations with most titles"]
+  },
+  "euro.html": {
+    wing: 6, title: "UEFA European Championship",
+    summary: "Every men's European Championship final since 1960 with the score, runner-up and venue, titles by nation, the all-time top goalscorers and how the finals grew from four teams to twenty-four.",
+    youWill: ["See every Euro final since 1960", "Find the all-time top goalscorers", "Learn how the tournament grew"]
+  },
+  "copa-america.html": {
+    wing: 6, title: "Copa América",
+    summary: "Every Copa América since 1916, round-robin years included, with the champion, runner-up and third place, finals by nation and the format.",
+    youWill: ["See every edition since 1916", "Find which editions had no final", "Compare finals by nation"]
+  },
+  "afcon.html": {
+    wing: 6, title: "Africa Cup of Nations",
+    summary: "Every Africa Cup of Nations final since 1957 with the score, runner-up and venue, finals by nation, and the format of the 24-team finals.",
+    youWill: ["See every final since 1957", "Find which nations have won most", "Learn how the 24-team finals work"]
+  },
+  "asian-cup.html": {
+    wing: 6, title: "AFC Asian Cup",
+    summary: "Every AFC Asian Cup since 1956, the round-robin years and every final since 1972, titles by nation and the format of the 24-team finals.",
+    youWill: ["See every Asian Cup since 1956", "Find the round-robin years with no final", "Compare titles by nation"]
+  },
+  "wnba.html": {
+    wing: 6, title: "WNBA Championship",
+    summary: "Every WNBA champion since 1997 with the series result, both head coaches and the Finals MVP, finals appearances by team and the league format.",
+    youWill: ["See every WNBA champion since 1997", "Find each Finals MVP", "Compare finals appearances by team"]
+  },
+  "euroleague.html": {
+    wing: 6, title: "EuroLeague",
+    summary: "Every final of Europe's top basketball club competition since 1958, titles by club and by domestic league, and each final's top scorer, Final Four MVP and champion coach.",
+    youWill: ["See every final since 1958", "Find each Final Four MVP and champion coach", "Compare titles by domestic league"]
+  },
+  "giro-d-italia.html": {
+    wing: 6, title: "Giro d'Italia",
+    summary: "Every Giro d'Italia general classification winner since 1909 with the team, distance, winning time and margin, multiple winners, wins by country and the race format.",
+    youWill: ["See every pink-jersey winner since 1909", "Find the riders with five wins", "Learn how the classifications work"]
+  },
+  "vuelta.html": {
+    wing: 6, title: "Vuelta a España",
+    summary: "Every Vuelta a España general classification winner since 1935 with the team, distance, winning time and margin, multiple winners, wins by country and the race format.",
+    youWill: ["See every winner since 1935", "Find the riders with four wins", "Learn what each jersey means"]
+  },
+
   "conquerors.html": {
     wing: 2, title: "Conquerors, Empires & Great Campaigns",
     summary: "Twenty-eight rulers and commanders on one world map, with their peak territory, armies, funding, death tolls, reforms, harms, falls and deaths, all from cited sources.",
