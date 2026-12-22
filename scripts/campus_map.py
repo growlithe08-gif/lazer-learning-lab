@@ -159,8 +159,8 @@ WINGS = [
 # Every room's wing. Pages not listed stay in Wing 0 (Atrium & Visitor Services).
 ROOMS = {
     1: 'solar-system milky-way observatory cosmic-scale-universe cosmos-meteor-showers cosmos-impact-craters cosmos-space-telescopes cosmos-largest-stars',
-    2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units',
-    3: 'animals animals-az animal-atlas animal fossils lost-worlds',
+    2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity',
+    3: 'animals animals-az animal-atlas animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds',
     4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '

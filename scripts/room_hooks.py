@@ -17,6 +17,9 @@ HOOKS = {
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',
  'phys-si-units': 'The speed of light is exactly 299,792,458 metres per second, because the metre is defined by it. Which other constants fix our units?',
+ 'phys-refractive-indices': 'Water has a refractive index of 1.333 and diamond 2.417. Which material in the list has the highest?',
+ 'phys-heat-capacities': 'It takes 4.181 joules to warm a gram of water by one kelvin, and 0.129 for gold. Which substance takes the most?',
+ 'phys-thermal-conductivity': 'Silver conducts heat better than any other pure metal. Which materials in the list beat it?',
  # 03 Wildlife, Fossils & Natural History
  'animals': 'The blue whale is the largest animal alive today. Which animals hold the other records for size, speed and bite?',
  'animals-az': 'Scientists have formally described more than a million animal species, most of them insects. How many can you name from A to Z?',
@@ -24,6 +27,9 @@ HOOKS = {
  'animal': 'Every species has a scientific name in two parts, a system Carl Linnaeus made standard in the 1750s. What does this animal\'s name tell you?',
  'fossils': 'Birds are living dinosaurs: they descend from the same group as Tyrannosaurus rex. What else does the rock record show?',
  'lost-worlds': 'The Indus Valley script is still undeciphered. Which other civilisations left traces we cannot yet read?',
+ 'wild-fastest-animals': 'A cheetah can run at up to 93 to 104 km/h. Which animal is faster still?',
+ 'wild-heaviest-land-mammals': 'The African bush elephant can weigh up to 10.1 tonnes. Which land mammals come after the elephants?',
+ 'wild-largest-birds': 'A male ostrich can weigh up to 156.8 kg. How heavy was the extinct elephant bird?',
  # 04 Discovery, Computing & Innovation
  'innovation': 'Paper reached Europe more than a thousand years after it was invented in China. How do inventions travel?',
  'interdisciplinary-lab': 'The same mathematics describes waves in the sea, in sound and in light. Where else do the sciences meet?',
