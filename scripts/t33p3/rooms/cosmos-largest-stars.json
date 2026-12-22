@@ -1,0 +1,3263 @@
+{
+ "slug": "cosmos-largest-stars",
+ "wing": 1,
+ "title": "The Largest Stars",
+ "desc": "The 348 stars of the Milky Way in the English Wikipedia list of largest stars, measured against the Sun, with the orbits of the planets as yardsticks.",
+ "read": "22 December 2026",
+ "lede": "The biggest radius in the Milky Way list, about 1,840 times the Sun’s, belongs to Stephenson 2 DFK 1. That is wider than the orbit of Jupiter, which the same list gives as 1,064.5 to 1,173.5 solar radii. This room lists 348 stars of the Milky Way by size, with the orbits of the planets and the Sun itself for scale.",
+ "notice": "Every entry comes from the Milky Way table of the English Wikipedia list of largest stars (revision of 20 December 2026), read on 22 December 2026. Sizes are radii in solar radii (R☉): 1 is the size of the Sun. The list warns that the radii of the largest stars are hard to determine and in many cases carry significant errors. Many figures carry a margin of error, and where the list gives several estimates for one star they are separated here by semicolons. The Method column uses the list’s own codes: AD, radius from angular diameter and distance; L/Teff, from luminosity and effective temperature; SEIS, from seismic data; OD, from optical depth. Rows marked Yardstick are the list’s own reference points.",
+ "tables": [
+  {
+   "id": "tr-stars",
+   "heading": "Largest stars in the Milky Way",
+   "note": "Ranked by radius. Type a star’s name in the filter box.",
+   "sort": "r",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Star",
+     "link": "wp"
+    },
+    {
+     "k": "r",
+     "label": "Radius (Sun = 1)",
+     "sortk": "rn"
+    },
+    {
+     "k": "kind",
+     "label": "Entry"
+    },
+    {
+     "k": "how",
+     "label": "Method"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Orbit of Saturn",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Saturn",
+     "r": "1,951.4–2,165.4",
+     "rn": 1951.4,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "Stephenson 2 DFK 1 (St2-18)",
+     "wp": "https://en.wikipedia.org/wiki/Stephenson_2_DFK_1",
+     "r": "1,840+310, −360",
+     "rn": 1840.0,
+     "how": "L/Teff",
+     "note": "Models cannot accurately reproduce the spectrum at the distance to Stephenson 2, indicating a foreground star given its deviating radial velocity. However, this does not achieve satisfactory results, so the star remains considered to be a member of the cluster, with only spectra at the smallest beam being considered.",
+     "kind": "Star"
+    },
+    {
+     "name": "Theoretical limit of star size (Milky Way)",
+     "wp": null,
+     "r": "1,690+1,030, −610–1,950+500, −370",
+     "rn": 1690.0,
+     "how": "L/Teff",
+     "note": "Estimated by measuring the fraction of red supergiants at higher luminosities in a large sample of supernova progenitor candidates. The former and latter radii are applicable for M3+ and K0+ red supergiants respectively., Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "NML Cygni",
+     "wp": "https://en.wikipedia.org/wiki/NML_Cygni",
+     "r": "1,590±40–2,770+245, −270",
+     "rn": 1590.0,
+     "how": "L/Teff",
+     "note": "Surrounding dusty region is very complex, making the radius hard to determine. However, the star's radio angular diameter, combined with all infrared data and shell models, is consistent with a much larger radius estimate, which would make it potentially the largest known star.",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F01",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1-F01",
+     "r": "1,470 ± 230",
+     "rn": 1470.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "VX Sagittarii",
+     "wp": "https://en.wikipedia.org/wiki/VX_Sagittarii",
+     "r": "1,456±108–1,556±110",
+     "rn": 1456.0,
+     "how": "AD",
+     "note": "Widely recognized as being among the largest known stars. The lower value is the mean radius during quiescent pulsation cycle, with an amplitude of 60 R ☉, while the higher value is the mean radius during the active pulsation cycle, with an amplitude of 197 R ☉. Reached a maximum radius of 1,798±127 R ☉ in September 2019.",
+     "kind": "Star"
+    },
+    {
+     "name": "V538 Carinae",
+     "wp": null,
+     "r": "1,435+111, −140",
+     "rn": 1435.0,
+     "how": "L/Teff",
+     "note": "High-mass-losing red supergiant. Earlier measurements, such as those from Hipparcos, suggested it may be a smaller giant with both a much lower distance and a correspondingly smaller radius.",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F13",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1-F13",
+     "r": "1,430",
+     "rn": 1430.0,
+     "how": "L/Teff",
+     "note": "Its spectral type is commonly accepted as K2, suggesting a lower estimate, but this has later been confounded by the star's strong mass loss, suggesting a cooler spectral type instead and hence the quoted radius. Its surrounding material may also affect its luminosity values, suggesting an even higher luminosity and radius.",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15317-5848",
+     "wp": null,
+     "r": "1,428+49, −43",
+     "rn": 1428.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Stephenson 2 DFK 2 (St2-3)",
+     "wp": "https://en.wikipedia.org/wiki/Stephenson_2",
+     "r": "1,420 ± 250",
+     "rn": 1420.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "VY Canis Majoris",
+     "wp": "https://en.wikipedia.org/wiki/VY_Canis_Majoris",
+     "r": "1,420±120",
+     "rn": 1420.0,
+     "how": "AD",
+     "note": "Potentially the largest known star. There is a possibility that this size might be a bit overestimated (on the order of 1 sigma). Hence, the quoted radius might be just an upper limit.",
+     "kind": "Star"
+    },
+    {
+     "name": "AH Scorpii",
+     "wp": "https://en.wikipedia.org/wiki/AH_Scorpii",
+     "r": "1,411±124",
+     "rn": 1411.0,
+     "how": "AD",
+     "note": "Its angular diameter was re-measured at 5.05 ± 0.5 mas in 2023, which would yield a smaller radius of 1,227 R☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "BC Cygni",
+     "wp": "https://en.wikipedia.org/wiki/BC_Cygni",
+     "r": "1,389+33, −47",
+     "rn": 1389.0,
+     "how": "L/Teff",
+     "note": "A more detailed but older study gives values of 1,081 R ☉ (856–1,375) for the year 2000, and 1,303 R ☉ (1,021–1,553) for the year 1900.",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F06",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,380 ± 330",
+     "rn": 1380.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11463-6220",
+     "wp": null,
+     "r": "1,360+49, −56",
+     "rn": 1360.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "KY Cygni",
+     "wp": "https://en.wikipedia.org/wiki/KY_Cygni",
+     "r": "1,350+41, −38",
+     "rn": 1350.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BI Carinae",
+     "wp": null,
+     "r": "1,317+32, −41",
+     "rn": 1317.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "PZ Cassiopeiae",
+     "wp": "https://en.wikipedia.org/wiki/PZ_Cassiopeiae",
+     "r": "1,313+43, −84",
+     "rn": 1313.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "EV Carinae",
+     "wp": null,
+     "r": "1,302+104, −33",
+     "rn": 1302.0,
+     "how": "L/Teff",
+     "note": "Red supergiant. An older study suggests an extremely high radius of 2,877 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F02",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1-F02",
+     "r": "1,290 ± 210",
+     "rn": 1290.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17116-4036",
+     "wp": null,
+     "r": "1,296+120, −198",
+     "rn": 1296.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +60377",
+     "wp": null,
+     "r": "1,280+42, −56",
+     "rn": 1280.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -10454",
+     "wp": null,
+     "r": "1,275+87, −132",
+     "rn": 1275.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V530 Cassiopeiae",
+     "wp": null,
+     "r": "1,256+136, −185",
+     "rn": 1256.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F10",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,250 ± 290",
+     "rn": 1250.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Westerlund 1 W237 (Westerlund 1 BKS B)",
+     "wp": "https://en.wikipedia.org/wiki/Westerlund_1-237",
+     "r": "1,241±70",
+     "rn": 1241.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15483-5514",
+     "wp": null,
+     "r": "1,230+64, −99",
+     "rn": 1230.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S Persei",
+     "wp": "https://en.wikipedia.org/wiki/S_Persei",
+     "r": "1,212 ± 124",
+     "rn": 1212.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15027-5959",
+     "wp": null,
+     "r": "1,212+215, −170",
+     "rn": 1212.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -30312",
+     "wp": null,
+     "r": "1,204",
+     "rn": 1204.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 143183 (V558 Normae)",
+     "wp": "https://en.wikipedia.org/wiki/HD_143183",
+     "r": "1,200+215, −167",
+     "rn": 1200.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -10414",
+     "wp": "https://en.wikipedia.org/wiki/IRC_-10414",
+     "r": "~1,200",
+     "rn": 1200.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 20005+2931",
+     "wp": null,
+     "r": "1,193+238, −236",
+     "rn": 1193.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16570-4403",
+     "wp": null,
+     "r": "1,191+226, −224",
+     "rn": 1191.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F05",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,190 ± 280",
+     "rn": 1190.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 07300-2140",
+     "wp": null,
+     "r": "1,180+177, −170",
+     "rn": 1180.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V353 Puppis",
+     "wp": null,
+     "r": "1,177+232, −315",
+     "rn": 1177.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V674 Cephei",
+     "wp": null,
+     "r": "1,172+87, −85",
+     "rn": 1172.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V517 Monocerotis",
+     "wp": null,
+     "r": "1,170+247, −327",
+     "rn": 1170.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Westerlund 1 W26 (Westerlund 1 BKS AS)",
+     "wp": "https://en.wikipedia.org/wiki/Westerlund_1-26",
+     "r": "1,165±58–1,221±120",
+     "rn": 1165.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "WY Velorum A",
+     "wp": "https://en.wikipedia.org/wiki/WY_Velorum",
+     "r": "1,160+246, −375",
+     "rn": 1160.0,
+     "how": "L/Teff",
+     "note": "A symbiotic binary.",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 14014-6210",
+     "wp": null,
+     "r": "1,159+66, −75",
+     "rn": 1159.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S1* 631",
+     "wp": null,
+     "r": "1,151+166, −121",
+     "rn": 1151.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19437+2408",
+     "wp": null,
+     "r": "1,150+70, −132",
+     "rn": 1150.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F08",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,150 ± 260",
+     "rn": 1150.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -30303",
+     "wp": null,
+     "r": "1,147",
+     "rn": 1147.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F03",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,140 ± 180",
+     "rn": 1140.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V774 Sagittarii",
+     "wp": null,
+     "r": "1,137+66, −107",
+     "rn": 1137.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16372-4614",
+     "wp": null,
+     "r": "1,135+59, −51",
+     "rn": 1135.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16108-5115",
+     "wp": null,
+     "r": "1,132+116, −207",
+     "rn": 1132.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "MY Cephei",
+     "wp": "https://en.wikipedia.org/wiki/MY_Cephei",
+     "r": "1,130+100, −90–2,060+220, −250",
+     "rn": 1130.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 14434-5910",
+     "wp": null,
+     "r": "1,128+25, −19",
+     "rn": 1128.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17050-4123",
+     "wp": null,
+     "r": "1,127+74, −133",
+     "rn": 1127.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HR 5171 Aa (V766 Centauri Aa)",
+     "wp": "https://en.wikipedia.org/wiki/HR_5171",
+     "r": "1,125+67, −72",
+     "rn": 1125.0,
+     "how": "L/Teff",
+     "note": "V766 Centauri Aa is a rare variable yellow hypergiant (potentially the largest one known) as well as a member double or triple system containing a potential contact binary.",
+     "kind": "Star"
+    },
+    {
+     "name": "RW Cephei",
+     "wp": "https://en.wikipedia.org/wiki/RW_Cephei",
+     "r": "1,105+49, −46",
+     "rn": 1105.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RW Cygni",
+     "wp": "https://en.wikipedia.org/wiki/RW_Cygni",
+     "r": "1,103+251, −177",
+     "rn": 1103.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F04",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,100 ± 180",
+     "rn": 1100.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V354 Cephei",
+     "wp": "https://en.wikipedia.org/wiki/V354_Cephei",
+     "r": "1,099+220, −319",
+     "rn": 1099.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BM VIII 26",
+     "wp": null,
+     "r": "1,097+97, −121",
+     "rn": 1097.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17067-4042",
+     "wp": null,
+     "r": "1,095+207, −153",
+     "rn": 1095.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RT Carinae",
+     "wp": "https://en.wikipedia.org/wiki/RT_Carinae",
+     "r": "1,090",
+     "rn": 1090.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "U Lacertae A",
+     "wp": "https://en.wikipedia.org/wiki/U_Lacertae",
+     "r": "1,084+147, −150",
+     "rn": 1084.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD-34 11856",
+     "wp": null,
+     "r": "1,083+98, −152",
+     "rn": 1083.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UU Persei",
+     "wp": null,
+     "r": "1,079+9, −8",
+     "rn": 1079.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19102+1100",
+     "wp": null,
+     "r": "1,074+88, −118",
+     "rn": 1074.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "LL Pegasi",
+     "wp": "https://en.wikipedia.org/wiki/LL_Pegasi",
+     "r": "1,070",
+     "rn": 1070.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 126577",
+     "wp": null,
+     "r": "1,066+9, −32",
+     "rn": 1066.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Orbit of Jupiter",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Jupiter",
+     "r": "1,064.5–1,173.5",
+     "rn": 1064.5,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "HaroChavira 1",
+     "wp": null,
+     "r": "1,058",
+     "rn": 1058.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 14122-6133",
+     "wp": null,
+     "r": "1,049+107, −197",
+     "rn": 1049.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CM Velorum",
+     "wp": null,
+     "r": "1,048–1,416.24+0.40, −0.96",
+     "rn": 1048.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "SU Persei",
+     "wp": "https://en.wikipedia.org/wiki/SU_Persei",
+     "r": "1,044+31, −21–1,139+34, −23",
+     "rn": 1044.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "SW Cephei",
+     "wp": null,
+     "r": "1,035+75, −120",
+     "rn": 1035.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 20028+3602",
+     "wp": null,
+     "r": "1,033+210, −248",
+     "rn": 1033.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F11",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,030 ± 230",
+     "rn": 1030.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Stephenson 2 DFK 3 (St2-4)",
+     "wp": "https://en.wikipedia.org/wiki/Stephenson_2",
+     "r": "1,030 ± 190",
+     "rn": 1030.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 10315-5757",
+     "wp": null,
+     "r": "1,027+72, −130",
+     "rn": 1027.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V346 Puppis",
+     "wp": null,
+     "r": "1,025",
+     "rn": 1025.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IO Persei",
+     "wp": null,
+     "r": "1,021+61, −25",
+     "rn": 1021.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TZ Cassiopeiae",
+     "wp": "https://en.wikipedia.org/wiki/TZ_Cassiopeiae",
+     "r": "1,019+132, −101",
+     "rn": 1019.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V602 Carinae",
+     "wp": "https://en.wikipedia.org/wiki/V602_Carinae",
+     "r": "1,015",
+     "rn": 1015.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V582 Cassiopeiae",
+     "wp": null,
+     "r": "1,012+165, −186",
+     "rn": 1012.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +60393",
+     "wp": null,
+     "r": "1,011+230, −279",
+     "rn": 1011.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F07",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,010 ± 240",
+     "rn": 1010.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "KW Sagittarii",
+     "wp": "https://en.wikipedia.org/wiki/KW_Sagittarii",
+     "r": "1,009±142",
+     "rn": 1009.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Ve 4-64",
+     "wp": null,
+     "r": "1,007",
+     "rn": 1007.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V349 Carinae",
+     "wp": null,
+     "r": "1,002+12, −74",
+     "rn": 1002.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F09",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "1,000 ± 230",
+     "rn": 1000.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "DO 26226",
+     "wp": null,
+     "r": "994+159, −149",
+     "rn": 994.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "ST Cephei",
+     "wp": "https://en.wikipedia.org/wiki/ST_Cephei",
+     "r": "991+177, −202",
+     "rn": 991.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CZ Hydrae",
+     "wp": null,
+     "r": "990",
+     "rn": 990.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18111-2257",
+     "wp": null,
+     "r": "~990–1,180",
+     "rn": 990.0,
+     "how": "L/Teff",
+     "note": "Estimated based on the bolometric luminosity (14,000–20,000L☉) and assumed effective temperature of 2,000 K. Another period-luminosity-derived luminosity for this star results in a radius of 1,730 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "V483 Scorpii",
+     "wp": null,
+     "r": "985+203, −90",
+     "rn": 985.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CIT 11 (V3060 Cygni)",
+     "wp": null,
+     "r": "982",
+     "rn": 982.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J18085198−2616210",
+     "wp": null,
+     "r": "979",
+     "rn": 979.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V381 Cephei Aa",
+     "wp": "https://en.wikipedia.org/wiki/V381_Cephei",
+     "r": "977",
+     "rn": 977.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "MSX6C G086.5890–00.7718",
+     "wp": null,
+     "r": "(975+175, −183–1,035+186, −158)–1,196.91+6.31, −6.35",
+     "rn": 975.0,
+     "how": "L/Teff",
+     "note": "Lower values based on the Gaia DR3 effective temperature and the luminosity of Levesque et al. (2005) and that of Messineo & Brown (2019). Higher value based on the GSP Phot-Aeneas library using BR/RP spectra in Gaia DR3.",
+     "kind": "Star"
+    },
+    {
+     "name": "XY Ophiuchi",
+     "wp": null,
+     "r": "972+171, −142",
+     "rn": 972.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UY Scuti",
+     "wp": "https://en.wikipedia.org/wiki/UY_Scuti",
+     "r": "971+151, −164",
+     "rn": 971.0,
+     "how": "L/Teff",
+     "note": "Once thought to have a radius of 1,708±192 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "V3953 Sagittarii (IRC −30398)",
+     "wp": null,
+     "r": "970",
+     "rn": 970.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18492-1222",
+     "wp": null,
+     "r": "965+197, −193",
+     "rn": 965.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15385-5601",
+     "wp": null,
+     "r": "964+179, −155",
+     "rn": 964.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UW Aquilae",
+     "wp": null,
+     "r": "964",
+     "rn": 964.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GCIRS 7",
+     "wp": "https://en.wikipedia.org/wiki/GCIRS_7",
+     "r": "960 ± 92; 1,170±60; 1,359; 1,368 ± 26",
+     "rn": 960.0,
+     "how": "AD & L/Teff",
+     "note": "Difference in radius measurements is explained by heavy pulsation, as the star appears to vary between 1,000 and 1,500 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "V358 Cassiopeiae",
+     "wp": null,
+     "r": "958+94, −208",
+     "rn": 958.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TYC 9014-606-1",
+     "wp": null,
+     "r": "956+204, −157",
+     "rn": 956.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V396 Centauri",
+     "wp": null,
+     "r": "951+140, −102",
+     "rn": 951.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC1-F12",
+     "wp": "https://en.wikipedia.org/wiki/RSGC1",
+     "r": "950 ± 230",
+     "rn": 950.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UCAC4 142-065845",
+     "wp": null,
+     "r": "947+77, −47",
+     "rn": 947.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "AS Cephei",
+     "wp": null,
+     "r": "947+84, −92",
+     "rn": 947.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GX Monocerotis",
+     "wp": null,
+     "r": "931",
+     "rn": 931.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18406-0820",
+     "wp": null,
+     "r": "923+140, −166",
+     "rn": 923.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "NR Vulpeculae",
+     "wp": "https://en.wikipedia.org/wiki/NR_Vulpeculae",
+     "r": "923+62, −50",
+     "rn": 923.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19519+2527",
+     "wp": null,
+     "r": "921+190, −199",
+     "rn": 921.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "AG Camelopardalis",
+     "wp": null,
+     "r": "919+145, −147",
+     "rn": 919.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S Cassiopeiae",
+     "wp": "https://en.wikipedia.org/wiki/S_Cassiopeiae",
+     "r": "920",
+     "rn": 920.0,
+     "how": "L/Teff",
+     "note": "One of the coolest known stars, at an effective temperature of 1,800 K (1,500 °C).",
+     "kind": "Star"
+    },
+    {
+     "name": "NV Aurigae (IRC +50137)",
+     "wp": null,
+     "r": "918",
+     "rn": 918.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TYC 8995-2238-1",
+     "wp": null,
+     "r": "918+123, −119",
+     "rn": 918.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16114-5155",
+     "wp": null,
+     "r": "912+74, −78",
+     "rn": 912.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11192-5709",
+     "wp": null,
+     "r": "906+135, −127",
+     "rn": 906.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "[W61c] R 53",
+     "wp": null,
+     "r": "904+213, −204",
+     "rn": 904.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V5102 Sagittarii",
+     "wp": null,
+     "r": "902+122, −98",
+     "rn": 902.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "KU Andromedae (IRC +40004)",
+     "wp": null,
+     "r": "900–1,040",
+     "rn": 900.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V1417 Aquilae",
+     "wp": null,
+     "r": "900",
+     "rn": 900.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 12552-6300",
+     "wp": null,
+     "r": "898+242, −162",
+     "rn": 898.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 20150+3334",
+     "wp": null,
+     "r": "898+40, −56",
+     "rn": 898.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CL Carinae",
+     "wp": null,
+     "r": "898+170, −127",
+     "rn": 898.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V411 Persei",
+     "wp": null,
+     "r": "894+160, −114",
+     "rn": 894.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD–34°11794",
+     "wp": null,
+     "r": "892+216, −250",
+     "rn": 892.0,
+     "how": "L/Teff",
+     "note": "Oxygen-rich red supergiant and OH/IR star.",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 62745",
+     "wp": null,
+     "r": "890+74, −106",
+     "rn": 890.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V439 Puppis",
+     "wp": null,
+     "r": "889+125, −102",
+     "rn": 889.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16115-5019",
+     "wp": null,
+     "r": "886+57, −42",
+     "rn": 886.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19263+2036",
+     "wp": null,
+     "r": "885+263, −190",
+     "rn": 885.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +60096",
+     "wp": null,
+     "r": "884+69, −55",
+     "rn": 884.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +40444",
+     "wp": null,
+     "r": "880+70, −89",
+     "rn": 880.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 20341+4047",
+     "wp": null,
+     "r": "880",
+     "rn": 880.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17418−2713",
+     "wp": null,
+     "r": "880",
+     "rn": 880.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V540 Sagittarii",
+     "wp": null,
+     "r": "880",
+     "rn": 880.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "T Lyrae",
+     "wp": null,
+     "r": "880",
+     "rn": 880.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +60091",
+     "wp": null,
+     "r": "871+191, −229",
+     "rn": 871.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TYC 3996-552-2",
+     "wp": null,
+     "r": "870",
+     "rn": 870.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "OH 26.5+0.6",
+     "wp": null,
+     "r": "862",
+     "rn": 862.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD-34 4786",
+     "wp": null,
+     "r": "862+92, −117",
+     "rn": 862.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V1300 Aquilae (IRC −10529)",
+     "wp": null,
+     "r": "860–1,100",
+     "rn": 860.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Westerlund 1 W20 (Westerlund 1 BKS D)",
+     "wp": "https://en.wikipedia.org/wiki/Westerlund_1-20",
+     "r": "858±48",
+     "rn": 858.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "FX Serpentis",
+     "wp": null,
+     "r": "857",
+     "rn": 857.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "DO 41868",
+     "wp": null,
+     "r": "857+94, −74",
+     "rn": 857.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "AZ Cygni",
+     "wp": "https://en.wikipedia.org/wiki/AZ_Cygni",
+     "r": "856+20, −14–927+21, −15",
+     "rn": 856.0,
+     "how": "AD",
+     "note": "Estimated based on data from the CHARA array. Other radii of 890+21, −15 R ☉ (2014), 895+21, −15 R ☉ (2015) and 890+21, −15 R ☉ (2016) are calculated based on the same data.",
+     "kind": "Star"
+    },
+    {
+     "name": "V647 Cassiopeiae",
+     "wp": null,
+     "r": "853+109, −99",
+     "rn": 853.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V647 Cassiopeiae",
+     "wp": null,
+     "r": "853+109, −99",
+     "rn": 853.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -30318",
+     "wp": null,
+     "r": "852+126, −103",
+     "rn": 852.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BI Cygni",
+     "wp": "https://en.wikipedia.org/wiki/BI_Cygni",
+     "r": "852+12, −9–908+12, −10",
+     "rn": 852.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "WOS 64",
+     "wp": null,
+     "r": "850+81, −87",
+     "rn": 850.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V430 Cygni",
+     "wp": null,
+     "r": "850+261, −157",
+     "rn": 850.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BD+63 3",
+     "wp": null,
+     "r": "843+193, −145",
+     "rn": 843.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18507-0227",
+     "wp": null,
+     "r": "839+172, −115",
+     "rn": 839.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "MY Aurigae",
+     "wp": null,
+     "r": "838+95, −170",
+     "rn": 838.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TW Carinae",
+     "wp": null,
+     "r": "835",
+     "rn": 835.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "VLH96 A",
+     "wp": null,
+     "r": "833",
+     "rn": 833.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J17572314−1802456",
+     "wp": null,
+     "r": "832",
+     "rn": 832.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "NSV 18110",
+     "wp": null,
+     "r": "829+72, −69",
+     "rn": 829.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17149-3700",
+     "wp": null,
+     "r": "828+74, −80",
+     "rn": 828.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V415 Persei",
+     "wp": null,
+     "r": "826+155, −165",
+     "rn": 826.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "LLNS 539",
+     "wp": null,
+     "r": "824+172, −124",
+     "rn": 824.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21107+4710",
+     "wp": null,
+     "r": "822+129, −183",
+     "rn": 822.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19584+3316",
+     "wp": null,
+     "r": "821+105, −110",
+     "rn": 821.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD-55 3254",
+     "wp": null,
+     "r": "821+115, −150",
+     "rn": 821.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "6 Geminorum",
+     "wp": "https://en.wikipedia.org/wiki/6_Geminorum",
+     "r": "821",
+     "rn": 821.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RW Leonis Minoris",
+     "wp": "https://en.wikipedia.org/wiki/CIT_6",
+     "r": "820–1,000",
+     "rn": 820.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 252078",
+     "wp": null,
+     "r": "819+57, −67",
+     "rn": 819.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19351+1922",
+     "wp": null,
+     "r": "819+158, −205",
+     "rn": 819.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 09255-5214",
+     "wp": null,
+     "r": "819+74, −60",
+     "rn": 819.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V3194 Sagittarii",
+     "wp": null,
+     "r": "818+113, −95",
+     "rn": 818.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V718 Cygni",
+     "wp": null,
+     "r": "817+193, −173",
+     "rn": 817.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -10151",
+     "wp": null,
+     "r": "817+179, −233",
+     "rn": 817.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HaroChavira 2",
+     "wp": null,
+     "r": "813",
+     "rn": 813.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21153+5158",
+     "wp": null,
+     "r": "812+57, −55",
+     "rn": 812.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 300933",
+     "wp": "https://en.wikipedia.org/wiki/HD_300933",
+     "r": "806",
+     "rn": 806.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J15391830-5556146",
+     "wp": null,
+     "r": "805+75, −78",
+     "rn": 805.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V923 Centauri",
+     "wp": null,
+     "r": "802+96, −113",
+     "rn": 802.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RT Ophiuchi",
+     "wp": null,
+     "r": "801±217",
+     "rn": 801.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "ψ1 Aurigae",
+     "wp": "https://en.wikipedia.org/wiki/Psi1_Aurigae",
+     "r": "800+148, −138",
+     "rn": 800.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "KU Aquilae",
+     "wp": null,
+     "r": "799+89, −63",
+     "rn": 799.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BD+63 270",
+     "wp": null,
+     "r": "798+53, −86",
+     "rn": 798.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16108-5134",
+     "wp": null,
+     "r": "798+77, −95",
+     "rn": 798.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V645 Cephei",
+     "wp": null,
+     "r": "798+86, −81",
+     "rn": 798.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V704 Cassiopeiae",
+     "wp": null,
+     "r": "793+51, −39",
+     "rn": 793.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19185+1225",
+     "wp": null,
+     "r": "792+181, −239",
+     "rn": 792.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17047-4217",
+     "wp": null,
+     "r": "791+186, −134",
+     "rn": 791.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BD-12 5006",
+     "wp": null,
+     "r": "791+140, −172",
+     "rn": 791.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19454+2421",
+     "wp": null,
+     "r": "790+131, −194",
+     "rn": 790.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BO Carinae",
+     "wp": "https://en.wikipedia.org/wiki/BO_Carinae",
+     "r": "790±158",
+     "rn": 790.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "WX Piscium",
+     "wp": null,
+     "r": "790–1,000",
+     "rn": 790.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BM VIII 11",
+     "wp": null,
+     "r": "788+36, −44",
+     "rn": 788.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BD+13 1212",
+     "wp": null,
+     "r": "787+200, −106",
+     "rn": 787.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD Cephei",
+     "wp": null,
+     "r": "787+34, −38",
+     "rn": 787.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GP Cassiopeiae",
+     "wp": null,
+     "r": "785+94, −100",
+     "rn": 785.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 10359-5955",
+     "wp": null,
+     "r": "784+169, −108",
+     "rn": 784.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 303250",
+     "wp": null,
+     "r": "784+108, −131",
+     "rn": 784.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "MC79 1-197",
+     "wp": null,
+     "r": "782+167, −128",
+     "rn": 782.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 95687",
+     "wp": null,
+     "r": "781+102, −93",
+     "rn": 781.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18523-1009",
+     "wp": null,
+     "r": "780+216, −158",
+     "rn": 780.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19294+1345",
+     "wp": null,
+     "r": "778+109, −74",
+     "rn": 778.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21021+4919",
+     "wp": null,
+     "r": "775+100, −93",
+     "rn": 775.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V446 Aquilae",
+     "wp": null,
+     "r": "775+191, −117",
+     "rn": 775.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "VR5–7",
+     "wp": null,
+     "r": "775 ± 65",
+     "rn": 775.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 20115+3409",
+     "wp": null,
+     "r": "774+131, −184",
+     "rn": 774.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 13243-6159",
+     "wp": null,
+     "r": "774+44, −33",
+     "rn": 774.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V719 Cygni",
+     "wp": null,
+     "r": "772+154, −98",
+     "rn": 772.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J17101127-3939547",
+     "wp": null,
+     "r": "772+130, −201",
+     "rn": 772.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V643 Cephei",
+     "wp": null,
+     "r": "771+68, −56",
+     "rn": 771.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +40413",
+     "wp": null,
+     "r": "770+147, −149",
+     "rn": 770.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 10545-6116",
+     "wp": null,
+     "r": "770+63, −88",
+     "rn": 770.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "T Cancri",
+     "wp": null,
+     "r": "770",
+     "rn": 770.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V Cygni",
+     "wp": "https://en.wikipedia.org/wiki/V_Cygni",
+     "r": "770",
+     "rn": 770.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RS Persei",
+     "wp": "https://en.wikipedia.org/wiki/RS_Persei",
+     "r": "770±30; 775+110, −85",
+     "rn": 770.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V374 Monocerotis",
+     "wp": null,
+     "r": "769+111, −157",
+     "rn": 769.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21103+5111",
+     "wp": null,
+     "r": "767+79, −77",
+     "rn": 767.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18023-2058",
+     "wp": null,
+     "r": "766+96, −119",
+     "rn": 766.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V355 Cephei",
+     "wp": "https://en.wikipedia.org/wiki/V355_Cephei",
+     "r": "766+100, −87",
+     "rn": 766.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S1* 604",
+     "wp": null,
+     "r": "765+91, −97",
+     "rn": 765.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V644 Cephei",
+     "wp": null,
+     "r": "765",
+     "rn": 765.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 12029-6044",
+     "wp": null,
+     "r": "764+131, −167",
+     "rn": 764.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V348 Velorum",
+     "wp": null,
+     "r": "764+114, −109",
+     "rn": 764.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "EI Tau",
+     "wp": null,
+     "r": "762+77, −70",
+     "rn": 762.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Garnet Star (μ Cephei)",
+     "wp": "https://en.wikipedia.org/wiki/Mu_Cephei",
+     "r": "762",
+     "rn": 762.0,
+     "how": "AD",
+     "note": "Widely recognised as being among the largest known stars.",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21204+5251",
+     "wp": null,
+     "r": "761+68, −42",
+     "rn": 761.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17577-2438",
+     "wp": null,
+     "r": "759+87, −173",
+     "rn": 759.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 155737",
+     "wp": null,
+     "r": "758+67, −67",
+     "rn": 758.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18399-0149",
+     "wp": null,
+     "r": "757+82, −199",
+     "rn": 757.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Gaia DR4 4266103917531931520",
+     "wp": null,
+     "r": "754+138, −86",
+     "rn": 754.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 18253-1058",
+     "wp": null,
+     "r": "754+179, −196",
+     "rn": 754.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Gaia DR4 6061787240948163712",
+     "wp": null,
+     "r": "753+150, −153",
+     "rn": 753.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15564-5040",
+     "wp": null,
+     "r": "753+91, −111",
+     "rn": 753.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "StRS 383",
+     "wp": null,
+     "r": "752+103, −84",
+     "rn": 752.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11020-6023",
+     "wp": null,
+     "r": "752+131, −92",
+     "rn": 752.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "[SLN74] 2130",
+     "wp": null,
+     "r": "752",
+     "rn": 752.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 01080+6446",
+     "wp": null,
+     "r": "750+104, −95",
+     "rn": 750.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V384 Persei",
+     "wp": null,
+     "r": "750–940",
+     "rn": 750.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V466 Persei",
+     "wp": null,
+     "r": "750",
+     "rn": 750.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V Coronae Borealis",
+     "wp": "https://en.wikipedia.org/wiki/V_Coronae_Borealis",
+     "r": "750",
+     "rn": 750.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11083-6054",
+     "wp": null,
+     "r": "749+139, −118",
+     "rn": 749.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11025-6117",
+     "wp": null,
+     "r": "749+109, −93",
+     "rn": 749.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16561-4458",
+     "wp": null,
+     "r": "748+67, −132",
+     "rn": 748.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GY Aquilae",
+     "wp": null,
+     "r": "748–920",
+     "rn": 748.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16123-5140",
+     "wp": null,
+     "r": "746+78, −100",
+     "rn": 746.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD-29 5167",
+     "wp": null,
+     "r": "744+185, −220",
+     "rn": 744.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19291+2004",
+     "wp": null,
+     "r": "743+221, −161",
+     "rn": 743.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 13110-6237",
+     "wp": null,
+     "r": "743+202, −177",
+     "rn": 743.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V717 Cygni",
+     "wp": null,
+     "r": "743+159, −166",
+     "rn": 743.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UCAC4 386-097855",
+     "wp": null,
+     "r": "742+127, −188",
+     "rn": 742.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BM VIII 31",
+     "wp": null,
+     "r": "742+99, −67",
+     "rn": 742.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UU Pegasi",
+     "wp": null,
+     "r": "742±193",
+     "rn": 742.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TU Lacertae",
+     "wp": null,
+     "r": "741+175, −138",
+     "rn": 741.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17439-2658",
+     "wp": null,
+     "r": "740+121, −125",
+     "rn": 740.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GY Camelopardalis",
+     "wp": null,
+     "r": "740",
+     "rn": 740.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RAFGL 5457",
+     "wp": null,
+     "r": "739+163, −94",
+     "rn": 739.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17273-3640",
+     "wp": null,
+     "r": "739+164, −181",
+     "rn": 739.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S1* 628",
+     "wp": null,
+     "r": "737+62, −105",
+     "rn": 737.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "UCAC4 140-113792",
+     "wp": null,
+     "r": "736+88, −117",
+     "rn": 736.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "StRS 272",
+     "wp": null,
+     "r": "736+153, −127",
+     "rn": 736.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC +00363",
+     "wp": null,
+     "r": "734+92, −94",
+     "rn": 734.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 06487-1059",
+     "wp": null,
+     "r": "733+102, −86",
+     "rn": 733.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V385 Scuti",
+     "wp": null,
+     "r": "732+59, −61",
+     "rn": 732.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J17065394-4051348",
+     "wp": null,
+     "r": "731+102, −86",
+     "rn": 731.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRC -20457",
+     "wp": null,
+     "r": "730+77, −97",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "R Andromedae",
+     "wp": "https://en.wikipedia.org/wiki/R_Andromedae",
+     "r": "730",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC3-S3",
+     "wp": "https://en.wikipedia.org/wiki/RSGC3",
+     "r": "730 ± 150",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Stephenson 2 DFK 5 (St2-14)",
+     "wp": "https://en.wikipedia.org/wiki/Stephenson_2",
+     "r": "740 ± 130",
+     "rn": 740.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TT Centauri",
+     "wp": null,
+     "r": "740",
+     "rn": 740.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Stephenson 2 DFK 10 (St2-5)",
+     "wp": null,
+     "r": "730",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V1259 Orionis",
+     "wp": null,
+     "r": "730",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RSGC3-S15",
+     "wp": "https://en.wikipedia.org/wiki/RSGC3",
+     "r": "730 ± 140",
+     "rn": 730.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 09395-6605",
+     "wp": null,
+     "r": "727+188, −89",
+     "rn": 727.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "BD+35 4077",
+     "wp": null,
+     "r": "726+97, −62",
+     "rn": 726.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V441 Persei",
+     "wp": null,
+     "r": "726+96, −110",
+     "rn": 726.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J16234123-4921423",
+     "wp": null,
+     "r": "725+107, −125",
+     "rn": 725.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "VdBH 222#566",
+     "wp": null,
+     "r": "725",
+     "rn": 725.0,
+     "how": "L/Teff",
+     "note": "May be larger at 912 R ☉, however this is unlikely due to the luminosity not matching with the H-R diagram where the temperature was calculated.",
+     "kind": "Star"
+    },
+    {
+     "name": "EH Cassiopeiae",
+     "wp": null,
+     "r": "723+91, −91",
+     "rn": 723.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 14285-6053",
+     "wp": null,
+     "r": "723+53, −56",
+     "rn": 723.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 10261-5717",
+     "wp": null,
+     "r": "723+60, −67",
+     "rn": 723.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HD 105563 A",
+     "wp": null,
+     "r": "723",
+     "rn": 723.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "HS Cassiopeiae",
+     "wp": null,
+     "r": "722+82, −94",
+     "rn": 722.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19397+2340",
+     "wp": null,
+     "r": "722+124, −116",
+     "rn": 722.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Westerlund 1 W75 (Westerlund 1 BKS E)",
+     "wp": "https://en.wikipedia.org/wiki/Westerlund_1-75",
+     "r": "722±36",
+     "rn": 722.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 08274-3626",
+     "wp": null,
+     "r": "721+182, −173",
+     "rn": 721.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 11409-6109",
+     "wp": null,
+     "r": "720+75, −79",
+     "rn": 720.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "TYC 4265-470-1",
+     "wp": null,
+     "r": "720+102, −100",
+     "rn": 720.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "KZ Herculis",
+     "wp": null,
+     "r": "720+144, −124",
+     "rn": 720.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "AI Volantis",
+     "wp": null,
+     "r": "720",
+     "rn": 720.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V1111 Ophiuchi (IRC +10365)",
+     "wp": null,
+     "r": "720–900",
+     "rn": 720.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "OH 30.1−0.7",
+     "wp": null,
+     "r": "719",
+     "rn": 719.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17284-3229",
+     "wp": null,
+     "r": "719+180, −144",
+     "rn": 719.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V419 Cephei",
+     "wp": "https://en.wikipedia.org/wiki/V419_Cephei",
+     "r": "718+128, −125",
+     "rn": 718.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IM Cassiopeiae",
+     "wp": null,
+     "r": "718+57, −73",
+     "rn": 718.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "XX Persei",
+     "wp": "https://en.wikipedia.org/wiki/XX_Persei",
+     "r": "718+80, −56",
+     "rn": 718.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RX Telescopii",
+     "wp": null,
+     "r": "716",
+     "rn": 716.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V Camelopardalis",
+     "wp": null,
+     "r": "716±185",
+     "rn": 716.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD–61°3575",
+     "wp": null,
+     "r": "716",
+     "rn": 716.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J11041960-6146302",
+     "wp": null,
+     "r": "715+51, −48",
+     "rn": 715.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "S Cephei",
+     "wp": "https://en.wikipedia.org/wiki/S_Cephei",
+     "r": "715",
+     "rn": 715.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 15305-5352",
+     "wp": null,
+     "r": "713+202, −183",
+     "rn": 713.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 21358+5127",
+     "wp": null,
+     "r": "713+45, −65",
+     "rn": 713.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V770 Cassiopeiae (BD+60 299)",
+     "wp": null,
+     "r": "713",
+     "rn": 713.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 00220+6519",
+     "wp": null,
+     "r": "712+36, −34",
+     "rn": 712.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "R Leporis (Hind's Crimson Star)",
+     "wp": "https://en.wikipedia.org/wiki/R_Leporis",
+     "r": "710–910",
+     "rn": 710.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17067-4123",
+     "wp": null,
+     "r": "709+146, −135",
+     "rn": 709.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 17416-3003",
+     "wp": null,
+     "r": "708+82, −78",
+     "rn": 708.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "DO 27878",
+     "wp": null,
+     "r": "708+164, −169",
+     "rn": 708.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "MZ Puppis",
+     "wp": "https://en.wikipedia.org/wiki/MZ_Puppis",
+     "r": "708",
+     "rn": 708.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "ZTF J184007.04-052534.6",
+     "wp": null,
+     "r": "706+194, −167",
+     "rn": 706.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 16403-1906",
+     "wp": null,
+     "r": "704+125, −121",
+     "rn": 704.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "IRAS 19195+0919",
+     "wp": null,
+     "r": "703+158, −196",
+     "rn": 703.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "2MASS J16511751-4453480",
+     "wp": null,
+     "r": "703+95, −160",
+     "rn": 703.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "GCIRS 12N",
+     "wp": null,
+     "r": "703 ± 107",
+     "rn": 703.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CD-32 4371",
+     "wp": null,
+     "r": "701+51, −57",
+     "rn": 701.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "RU Herculis",
+     "wp": null,
+     "r": "700 ± 90",
+     "rn": 700.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "V528 Carinae",
+     "wp": "https://en.wikipedia.org/wiki/V528_Carinae",
+     "r": "700±140",
+     "rn": 700.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Antares (α Scorpii A)",
+     "wp": "https://en.wikipedia.org/wiki/Antares",
+     "r": "680",
+     "rn": 680.0,
+     "how": "AD",
+     "note": "Fourteenth brightest star in the night sky. Widely recognised as being among the largest known stars.",
+     "kind": "Star"
+    },
+    {
+     "name": "Betelgeuse (α Orionis)",
+     "wp": "https://en.wikipedia.org/wiki/Betelgeuse",
+     "r": "640; 764+116, −62; 782 ± 55; 812",
+     "rn": 640.0,
+     "how": "AD & SEIS",
+     "note": "Tenth brightest star in the night sky. Widely recognised as being among the largest known stars, radius decreased to ~500 R ☉ during the 2020 great dimming event.",
+     "kind": "Star"
+    },
+    {
+     "name": "ρ Cassiopeiae",
+     "wp": "https://en.wikipedia.org/wiki/Rho_Cassiopeiae",
+     "r": "634±24",
+     "rn": 634.0,
+     "how": "AD",
+     "note": "A yellow hypergiant star, similar to V382 Carinae, that is also visible to the naked eye.",
+     "kind": "Star"
+    },
+    {
+     "name": "R Horologii",
+     "wp": "https://en.wikipedia.org/wiki/R_Horologii",
+     "r": "630",
+     "rn": 630.0,
+     "how": "L/Teff",
+     "note": "A red giant star with one of the largest ranges in brightness known of stars in the night sky visible to the unaided eye. Despite its large radius, it is less massive than the Sun.",
+     "kind": "Star"
+    },
+    {
+     "name": "V382 Carinae",
+     "wp": "https://en.wikipedia.org/wiki/V382_Carinae",
+     "r": "616±69",
+     "rn": 616.0,
+     "how": "AD",
+     "note": "A yellow hypergiant, one of the rarest types of stars.",
+     "kind": "Star"
+    },
+    {
+     "name": "119 Tauri (CE Tauri, Ruby Star)",
+     "wp": "https://en.wikipedia.org/wiki/119_Tauri",
+     "r": "587–593",
+     "rn": 587.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "CW Leonis",
+     "wp": "https://en.wikipedia.org/wiki/CW_Leonis",
+     "r": "560",
+     "rn": 560.0,
+     "how": "L/Teff",
+     "note": "The nearest carbon star.",
+     "kind": "Star"
+    },
+    {
+     "name": "V838 Monocerotis",
+     "wp": "https://en.wikipedia.org/wiki/V838_Monocerotis",
+     "r": "464",
+     "rn": 464.0,
+     "how": "L/Teff",
+     "note": "During the 2002 Red Nova, the star's radius may have increased up to 3,190 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "V509 Cassiopeiae",
+     "wp": "https://en.wikipedia.org/wiki/V509_Cassiopeiae",
+     "r": "433±17",
+     "rn": 433.0,
+     "how": "AD",
+     "note": "A variable yellow hypergiant whose size varied from around 680 R ☉ in 1950–1970 to 910 R ☉ in 1977, and later decreased to 390 R ☉ in the 1990s.",
+     "kind": "Star"
+    },
+    {
+     "name": "Mira (ο Ceti A)",
+     "wp": "https://en.wikipedia.org/wiki/Mira",
+     "r": "332–402",
+     "rn": 332.0,
+     "how": "AD",
+     "note": "Prototype of the Mira variables.",
+     "kind": "Star"
+    },
+    {
+     "name": "La Superba (Y Canum Venaticorum)",
+     "wp": "https://en.wikipedia.org/wiki/La_Superba",
+     "r": "315",
+     "rn": 315.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Pistol Star (V4647 Sagittarii)",
+     "wp": "https://en.wikipedia.org/wiki/Pistol_Star",
+     "r": "308",
+     "rn": 308.0,
+     "how": "L/Teff",
+     "note": "One of the most luminous stars known.",
+     "kind": "Star"
+    },
+    {
+     "name": "R Doradus",
+     "wp": "https://en.wikipedia.org/wiki/R_Doradus",
+     "r": "298 ± 21",
+     "rn": 298.0,
+     "how": "AD",
+     "note": "The extrasolar star with the largest apparent size.",
+     "kind": "Star"
+    },
+    {
+     "name": "Orbit of Mars",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Mars",
+     "r": "297.1—358.3",
+     "rn": 297.1,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "Rasalgethi (α Herculis A)",
+     "wp": "https://en.wikipedia.org/wiki/Alpha_Herculis",
+     "r": "284±60 (264–303)",
+     "rn": 284.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Cygnus OB2#12",
+     "wp": "https://en.wikipedia.org/wiki/Cygnus_OB2-12",
+     "r": "246",
+     "rn": 246.0,
+     "how": "?",
+     "note": "One of the most massive and luminous stars known.",
+     "kind": "Star"
+    },
+    {
+     "name": "Orbit of Earth (~1 AU)",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Earth",
+     "r": "211.4–218.6",
+     "rn": 211.4,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "Suhail (λ Velorum)",
+     "wp": "https://en.wikipedia.org/wiki/Lambda_Velorum",
+     "r": "211±6",
+     "rn": 211.0,
+     "how": "AD",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Wezen (δ Canis Majoris)",
+     "wp": "https://en.wikipedia.org/wiki/Delta_Canis_Majoris",
+     "r": "188",
+     "rn": 188.0,
+     "how": "L/Teff",
+     "note": "Thirty-sixth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Enif (ε Pegasi)",
+     "wp": "https://en.wikipedia.org/wiki/Epsilon_Pegasi",
+     "r": "178",
+     "rn": 178.0,
+     "how": "L/Teff",
+     "note": "",
+     "kind": "Star"
+    },
+    {
+     "name": "Orbit of Venus",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Venus",
+     "r": "154.5–156.5",
+     "rn": 154.5,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "η Carinae A",
+     "wp": "https://en.wikipedia.org/wiki/Eta_Carinae",
+     "r": "128–742",
+     "rn": 128.0,
+     "how": "OD",
+     "note": "During the 1843 Great Eruption, the star's radius may have increased up to 4,319–6,032 R ☉.",
+     "kind": "Star"
+    },
+    {
+     "name": "Deneb (α Cygni)",
+     "wp": "https://en.wikipedia.org/wiki/Deneb",
+     "r": "107–203±17",
+     "rn": 107.0,
+     "how": "AD &?",
+     "note": "Eighteenth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Orbit of Mercury",
+     "wp": "https://en.wikipedia.org/wiki/Orbit_of_Mercury",
+     "r": "66.1–100.3",
+     "rn": 66.1,
+     "how": "",
+     "note": "Perihelion and aphelion. Reported for reference",
+     "kind": "Yardstick"
+    },
+    {
+     "name": "Rigel (β Orionis A)",
+     "wp": "https://en.wikipedia.org/wiki/Rigel",
+     "r": "74.1+6.1, −7.3",
+     "rn": 74.1,
+     "how": "AD",
+     "note": "Seventh brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Canopus (α Carinae)",
+     "wp": "https://en.wikipedia.org/wiki/Canopus",
+     "r": "73.3",
+     "rn": 73.3,
+     "how": "AD",
+     "note": "Second brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Gacrux (γ Crucis)",
+     "wp": "https://en.wikipedia.org/wiki/Gacrux",
+     "r": "73",
+     "rn": 73.0,
+     "how": "L/Teff",
+     "note": "Twenty-sixth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Polaris (α Ursae Minoris Aa)",
+     "wp": "https://en.wikipedia.org/wiki/Polaris",
+     "r": "46.27±0.42",
+     "rn": 46.27,
+     "how": "AD",
+     "note": "The current star in the North Pole. It is a Classical Cepheid variable, and the brightest example of its class.",
+     "kind": "Star"
+    },
+    {
+     "name": "Aldebaran (α Tauri A)",
+     "wp": "https://en.wikipedia.org/wiki/Aldebaran",
+     "r": "45.1±0.1",
+     "rn": 45.1,
+     "how": "AD",
+     "note": "Fourteenth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Arcturus (α Boötis)",
+     "wp": "https://en.wikipedia.org/wiki/Arcturus",
+     "r": "25.4 ± 0.2",
+     "rn": 25.4,
+     "how": "AD",
+     "note": "This is the nearest red giant to the Earth, and the fourth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Pollux (β Geminorum)",
+     "wp": "https://en.wikipedia.org/wiki/Pollux_(star)",
+     "r": "9.06 ± 0.03",
+     "rn": 9.06,
+     "how": "AD",
+     "note": "The nearest giant star to the Earth.",
+     "kind": "Star"
+    },
+    {
+     "name": "Spica (α Virginis A)",
+     "wp": "https://en.wikipedia.org/wiki/Spica",
+     "r": "7.47±0.54",
+     "rn": 7.47,
+     "how": "",
+     "note": "One of the nearest supernova candidates and the sixteenth-brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Regulus (α Leonis A)",
+     "wp": "https://en.wikipedia.org/wiki/Regulus",
+     "r": "4.16 × 3.14",
+     "rn": 4.16,
+     "how": "",
+     "note": "The nearest B-type star to the Earth.",
+     "kind": "Star"
+    },
+    {
+     "name": "Vega (α Lyrae)",
+     "wp": "https://en.wikipedia.org/wiki/Vega",
+     "r": "2.726±0.006 × 2.418±0.012",
+     "rn": 2.726,
+     "how": "AD",
+     "note": "Fifth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Altair (α Aquilae)",
+     "wp": "https://en.wikipedia.org/wiki/Altair",
+     "r": "2.01 × 1.57",
+     "rn": 2.01,
+     "how": "",
+     "note": "Twelfth brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Sirius (α Canis Majoris A)",
+     "wp": "https://en.wikipedia.org/wiki/Sirius",
+     "r": "1.713",
+     "rn": 1.713,
+     "how": "AD",
+     "note": "The brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Rigil Kentaurus (α Centauri A)",
+     "wp": "https://en.wikipedia.org/wiki/Rigil_Kentaurus",
+     "r": "1.2175",
+     "rn": 1.2175,
+     "how": "AD",
+     "note": "Third brightest star in the night sky.",
+     "kind": "Star"
+    },
+    {
+     "name": "Sun",
+     "wp": "https://en.wikipedia.org/wiki/Sun",
+     "r": "1",
+     "rn": 1.0,
+     "how": "",
+     "note": "The largest object in the Solar System.",
+     "kind": "Yardstick"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "milky-way.html",
+   "Milky Way"
+  ],
+  [
+   "cosmic-scale-universe.html",
+   "Cosmic Scale"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest stars",
+   "https://en.wikipedia.org/wiki/List_of_largest_stars"
+  ]
+ ]
+}

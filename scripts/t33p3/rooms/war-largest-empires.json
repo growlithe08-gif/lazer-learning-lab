@@ -1,0 +1,1993 @@
+{
+ "slug": "war-largest-empires",
+ "wing": 16,
+ "title": "The Largest Empires",
+ "desc": "The 173 largest empires in history by the land they controlled at their greatest extent, how the record for the largest empire passed from one to the next, and the empires that ruled the biggest share of the world’s people.",
+ "read": "22 December 2026",
+ "lede": "At its height in 1920 the British Empire controlled 35.5 million km², about a quarter of the world’s land, the largest empire in history. Next comes the Mongol Empire, at 24.0 million km². This room ranks 173 empires by area, follows the record for the largest empire from ancient Egypt to the British Empire, and lists the empires that ruled the biggest share of the world’s people.",
+ "notice": "All three tables come from the English Wikipedia list of largest empires (revision of 13 December 2026), read on 22 December 2026. An empire’s size there is the dry land it actually controlled, which can differ a great deal from the land it claimed. Where estimates vary, the list ranks an empire by the lowest estimate. Years are given as the list gives them, and a table sorted by year places BC years first.",
+ "tables": [
+  {
+   "id": "tr-emp",
+   "heading": "Empires at their greatest extent",
+   "note": "Ranked by land area. Type an empire or a year in the filter box.",
+   "sort": "km",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Empire",
+     "link": "wp"
+    },
+    {
+     "k": "km",
+     "label": "Area (million km²)",
+     "num": true,
+     "best": "max",
+     "dec": 2
+    },
+    {
+     "k": "mi",
+     "label": "Area (million sq mi)",
+     "num": true,
+     "dec": 2
+    },
+    {
+     "k": "pct",
+     "label": "Share of world land (%)",
+     "num": true,
+     "dec": 2
+    },
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "ys"
+    }
+   ],
+   "rows": [
+    {
+     "name": "British Empire",
+     "wp": "https://en.wikipedia.org/wiki/British_Empire",
+     "km": 35.5,
+     "mi": 13.71,
+     "pct": 26.35,
+     "year": "1920",
+     "ys": 1920
+    },
+    {
+     "name": "Mongol Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "km": 24.0,
+     "mi": 9.27,
+     "pct": 17.81,
+     "year": "1270 or 1309",
+     "ys": 1270
+    },
+    {
+     "name": "Russian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Russian_Empire",
+     "km": 22.8,
+     "mi": 8.8,
+     "pct": 16.92,
+     "year": "1895",
+     "ys": 1895
+    },
+    {
+     "name": "Qing dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Qing_dynasty",
+     "km": 14.7,
+     "mi": 5.68,
+     "pct": 10.91,
+     "year": "1790",
+     "ys": 1790
+    },
+    {
+     "name": "Spanish Empire",
+     "wp": "https://en.wikipedia.org/wiki/Spanish_Empire",
+     "km": 13.7,
+     "mi": 5.29,
+     "pct": 10.17,
+     "year": "1810",
+     "ys": 1810
+    },
+    {
+     "name": "Second French colonial empire",
+     "wp": "https://en.wikipedia.org/wiki/French_colonial_empire#Second_French_colonial_empire_(post-1830)",
+     "km": 11.5,
+     "mi": 4.44,
+     "pct": 8.53,
+     "year": "1920",
+     "ys": 1920
+    },
+    {
+     "name": "Abbasid Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+     "km": 11.1,
+     "mi": 4.29,
+     "pct": 8.24,
+     "year": "750",
+     "ys": 750
+    },
+    {
+     "name": "Umayyad Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+     "km": 11.1,
+     "mi": 4.29,
+     "pct": 8.24,
+     "year": "720",
+     "ys": 720
+    },
+    {
+     "name": "Yuan dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Yuan_dynasty",
+     "km": 11.0,
+     "mi": 4.25,
+     "pct": 8.16,
+     "year": "1310",
+     "ys": 1310
+    },
+    {
+     "name": "United States",
+     "wp": "https://en.wikipedia.org/wiki/United_States",
+     "km": 9.5,
+     "mi": 3.67,
+     "pct": 7.05,
+     "year": "1900",
+     "ys": 1900
+    },
+    {
+     "name": "Xiongnu Empire",
+     "wp": "https://en.wikipedia.org/wiki/Xiongnu_Empire",
+     "km": 9.0,
+     "mi": 3.47,
+     "pct": 6.68,
+     "year": "176 BC",
+     "ys": -176
+    },
+    {
+     "name": "Empire of Brazil",
+     "wp": "https://en.wikipedia.org/wiki/Empire_of_Brazil",
+     "km": 8.337,
+     "mi": 3.22,
+     "pct": 6.19,
+     "year": "1889",
+     "ys": 1889
+    },
+    {
+     "name": "Empire of Japan",
+     "wp": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+     "km": 7.4,
+     "mi": 2.86,
+     "pct": 5.49,
+     "year": "1942",
+     "ys": 1942
+    },
+    {
+     "name": "Eastern Han dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Eastern_Han_dynasty",
+     "km": 6.5,
+     "mi": 2.51,
+     "pct": 4.82,
+     "year": "100",
+     "ys": 100
+    },
+    {
+     "name": "Ming dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Ming_dynasty",
+     "km": 6.5,
+     "mi": 2.51,
+     "pct": 4.82,
+     "year": "1450",
+     "ys": 1450
+    },
+    {
+     "name": "Rashidun Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Rashidun_Caliphate",
+     "km": 6.4,
+     "mi": 2.47,
+     "pct": 4.75,
+     "year": "655",
+     "ys": 655
+    },
+    {
+     "name": "First Turkic Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/First_Turkic_Khaganate",
+     "km": 6.0,
+     "mi": 2.32,
+     "pct": 4.45,
+     "year": "557",
+     "ys": 557
+    },
+    {
+     "name": "Golden Horde",
+     "wp": "https://en.wikipedia.org/wiki/Golden_Horde",
+     "km": 6.0,
+     "mi": 2.32,
+     "pct": 4.45,
+     "year": "1310",
+     "ys": 1310
+    },
+    {
+     "name": "Western Han dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Han_dynasty#Western_Han_(202_BC_%E2%80%93_9_AD)",
+     "km": 6.0,
+     "mi": 2.32,
+     "pct": 4.45,
+     "year": "50 BC",
+     "ys": -50
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "km": 5.5,
+     "mi": 2.12,
+     "pct": 4.08,
+     "year": "500 BC",
+     "ys": -500
+    },
+    {
+     "name": "Second Portuguese Empire",
+     "wp": "https://en.wikipedia.org/wiki/Portuguese_Empire#Second_Empire_(1663%E2%80%931822)",
+     "km": 5.5,
+     "mi": 2.12,
+     "pct": 4.08,
+     "year": "1820",
+     "ys": 1820
+    },
+    {
+     "name": "Tang dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Tang_dynasty",
+     "km": 5.4,
+     "mi": 2.08,
+     "pct": 4.01,
+     "year": "715",
+     "ys": 715
+    },
+    {
+     "name": "Macedonian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Macedonia_(ancient_kingdom)",
+     "km": 5.2,
+     "mi": 2.01,
+     "pct": 3.86,
+     "year": "323 BC",
+     "ys": -323
+    },
+    {
+     "name": "Ottoman Empire",
+     "wp": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+     "km": 5.2,
+     "mi": 2.01,
+     "pct": 3.86,
+     "year": "1683",
+     "ys": 1683
+    },
+    {
+     "name": "Northern Yuan dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Yuan_dynasty",
+     "km": 5.0,
+     "mi": 1.93,
+     "pct": 3.71,
+     "year": "1368",
+     "ys": 1368
+    },
+    {
+     "name": "Roman Empire",
+     "wp": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "km": 5.0,
+     "mi": 1.93,
+     "pct": 3.71,
+     "year": "117",
+     "ys": 117
+    },
+    {
+     "name": "Xin dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Xin_dynasty",
+     "km": 4.7,
+     "mi": 1.81,
+     "pct": 3.49,
+     "year": "10",
+     "ys": 10
+    },
+    {
+     "name": "Tibetan Empire",
+     "wp": "https://en.wikipedia.org/wiki/Tibetan_Empire",
+     "km": 4.6,
+     "mi": 1.78,
+     "pct": 3.41,
+     "year": "800",
+     "ys": 800
+    },
+    {
+     "name": "Xianbei state",
+     "wp": "https://en.wikipedia.org/wiki/Xianbei_state",
+     "km": 4.5,
+     "mi": 1.74,
+     "pct": 3.34,
+     "year": "200",
+     "ys": 200
+    },
+    {
+     "name": "First Mexican Empire",
+     "wp": "https://en.wikipedia.org/wiki/First_Mexican_Empire",
+     "km": 4.429,
+     "mi": 1.71,
+     "pct": 3.29,
+     "year": "1821",
+     "ys": 1821
+    },
+    {
+     "name": "Timurid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Timurid_Empire",
+     "km": 4.4,
+     "mi": 1.7,
+     "pct": 3.27,
+     "year": "1405",
+     "ys": 1405
+    },
+    {
+     "name": "Fatimid Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Fatimid_Caliphate",
+     "km": 4.1,
+     "mi": 1.58,
+     "pct": 3.04,
+     "year": "969",
+     "ys": 969
+    },
+    {
+     "name": "Eastern Turkic Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/Eastern_Turkic_Khaganate",
+     "km": 4.0,
+     "mi": 1.54,
+     "pct": 2.97,
+     "year": "624",
+     "ys": 624
+    },
+    {
+     "name": "Hunnic Empire",
+     "wp": "https://en.wikipedia.org/wiki/Hunnic_Empire",
+     "km": 4.0,
+     "mi": 1.54,
+     "pct": 2.97,
+     "year": "441",
+     "ys": 441
+    },
+    {
+     "name": "Mughal Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "km": 4.0,
+     "mi": 1.54,
+     "pct": 2.97,
+     "year": "1690",
+     "ys": 1690
+    },
+    {
+     "name": "Great Seljuk Empire",
+     "wp": "https://en.wikipedia.org/wiki/Seljuk_Empire",
+     "km": 3.9,
+     "mi": 1.51,
+     "pct": 2.89,
+     "year": "1080",
+     "ys": 1080
+    },
+    {
+     "name": "Seleucid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Seleucid_Empire",
+     "km": 3.9,
+     "mi": 1.51,
+     "pct": 2.89,
+     "year": "301 BC",
+     "ys": -301
+    },
+    {
+     "name": "Italian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Italian_Empire",
+     "km": 3.798,
+     "mi": 1.47,
+     "pct": 2.82,
+     "year": "1938",
+     "ys": 1938
+    },
+    {
+     "name": "Ilkhanate",
+     "wp": "https://en.wikipedia.org/wiki/Ilkhanate",
+     "km": 3.75,
+     "mi": 1.45,
+     "pct": 2.78,
+     "year": "1310",
+     "ys": 1310
+    },
+    {
+     "name": "Dzungar Khanate",
+     "wp": "https://en.wikipedia.org/wiki/Dzungar_Khanate",
+     "km": 3.6,
+     "mi": 1.39,
+     "pct": 2.67,
+     "year": "1650",
+     "ys": 1650
+    },
+    {
+     "name": "Chagatai Khanate",
+     "wp": "https://en.wikipedia.org/wiki/Chagatai_Khanate",
+     "km": 3.5,
+     "mi": 1.35,
+     "pct": 2.6,
+     "year": "1310 or 1350",
+     "ys": 1310
+    },
+    {
+     "name": "Sasanian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Sasanian_Empire",
+     "km": 3.5,
+     "mi": 1.35,
+     "pct": 2.6,
+     "year": "550",
+     "ys": 550
+    },
+    {
+     "name": "Western Turkic Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/Western_Turkic_Khaganate",
+     "km": 3.5,
+     "mi": 1.35,
+     "pct": 2.6,
+     "year": "630",
+     "ys": 630
+    },
+    {
+     "name": "Western Xiongnu",
+     "wp": "https://en.wikipedia.org/wiki/Xiongnu",
+     "km": 3.5,
+     "mi": 1.35,
+     "pct": 2.6,
+     "year": "20",
+     "ys": 20
+    },
+    {
+     "name": "First French colonial empire",
+     "wp": "https://en.wikipedia.org/wiki/French_colonial_empire#First_French_colonial_empire",
+     "km": 3.4,
+     "mi": 1.31,
+     "pct": 2.52,
+     "year": "1670",
+     "ys": 1670
+    },
+    {
+     "name": "Ghaznavid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Ghaznavids",
+     "km": 3.4,
+     "mi": 1.31,
+     "pct": 2.52,
+     "year": "1029",
+     "ys": 1029
+    },
+    {
+     "name": "Maurya Empire",
+     "wp": "https://en.wikipedia.org/wiki/Maurya_Empire",
+     "km": 3.4,
+     "mi": 1.31,
+     "pct": 2.52,
+     "year": "261 BC or 250 BC",
+     "ys": -261
+    },
+    {
+     "name": "Delhi Sultanate",
+     "wp": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+     "km": 3.2,
+     "mi": 1.24,
+     "pct": 2.37,
+     "year": "1312",
+     "ys": 1312
+    },
+    {
+     "name": "German colonial empire",
+     "wp": "https://en.wikipedia.org/wiki/German_colonial_empire",
+     "km": 3.147,
+     "mi": 1.215,
+     "pct": 2.34,
+     "year": "1911",
+     "ys": 1911
+    },
+    {
+     "name": "Northern Song dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Song_dynasty",
+     "km": 3.1,
+     "mi": 1.2,
+     "pct": 2.3,
+     "year": "980",
+     "ys": 980
+    },
+    {
+     "name": "Uyghur Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/Uyghur_Khaganate",
+     "km": 3.1,
+     "mi": 1.2,
+     "pct": 2.3,
+     "year": "800",
+     "ys": 800
+    },
+    {
+     "name": "Western Jin dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Western_Jin_dynasty",
+     "km": 3.1,
+     "mi": 1.2,
+     "pct": 2.3,
+     "year": "280",
+     "ys": 280
+    },
+    {
+     "name": "Danish Empire",
+     "wp": "https://en.wikipedia.org/wiki/Danish_Colonial_Empire",
+     "km": 3.0,
+     "mi": 1.16,
+     "pct": 2.23,
+     "year": "1700",
+     "ys": 1700
+    },
+    {
+     "name": "Sui dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Sui_dynasty",
+     "km": 3.0,
+     "mi": 1.16,
+     "pct": 2.23,
+     "year": "589",
+     "ys": 589
+    },
+    {
+     "name": "Safavid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Safavid_Iran",
+     "km": 2.9,
+     "mi": 1.12,
+     "pct": 2.15,
+     "year": "1630",
+     "ys": 1630
+    },
+    {
+     "name": "Samanid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Samanid_Empire",
+     "km": 2.85,
+     "mi": 1.1,
+     "pct": 2.12,
+     "year": "928",
+     "ys": 928
+    },
+    {
+     "name": "Eastern Jin dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Eastern_Jin_dynasty",
+     "km": 2.8,
+     "mi": 1.08,
+     "pct": 2.08,
+     "year": "347",
+     "ys": 347
+    },
+    {
+     "name": "Median Empire",
+     "wp": "https://en.wikipedia.org/wiki/Median_Empire",
+     "km": 2.8,
+     "mi": 1.08,
+     "pct": 2.08,
+     "year": "585 BC",
+     "ys": -585
+    },
+    {
+     "name": "Parthian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Parthian_Empire",
+     "km": 2.8,
+     "mi": 1.08,
+     "pct": 2.08,
+     "year": "1",
+     "ys": 1
+    },
+    {
+     "name": "Rouran Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/Rouran_Khaganate",
+     "km": 2.8,
+     "mi": 1.08,
+     "pct": 2.08,
+     "year": "405",
+     "ys": 405
+    },
+    {
+     "name": "Byzantine Empire",
+     "wp": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+     "km": 2.7,
+     "mi": 1.04,
+     "pct": 2.0,
+     "year": "555 or 450",
+     "ys": 555
+    },
+    {
+     "name": "Indo-Scythian Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Indo-Scythians",
+     "km": 2.6,
+     "mi": 1.0,
+     "pct": 1.93,
+     "year": "20",
+     "ys": 20
+    },
+    {
+     "name": "Liao dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Liao_dynasty",
+     "km": 2.6,
+     "mi": 1.0,
+     "pct": 1.93,
+     "year": "947",
+     "ys": 947
+    },
+    {
+     "name": "Greco-Bactrian Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Greco-Bactrian_Kingdom",
+     "km": 2.5,
+     "mi": 0.97,
+     "pct": 1.86,
+     "year": "184 BC",
+     "ys": -184
+    },
+    {
+     "name": "Later Zhao",
+     "wp": "https://en.wikipedia.org/wiki/Later_Zhao",
+     "km": 2.5,
+     "mi": 0.97,
+     "pct": 1.86,
+     "year": "329",
+     "ys": 329
+    },
+    {
+     "name": "Maratha Empire",
+     "wp": "https://en.wikipedia.org/wiki/Maratha_Empire",
+     "km": 2.5,
+     "mi": 0.97,
+     "pct": 1.86,
+     "year": "1760",
+     "ys": 1760
+    },
+    {
+     "name": "Belgian colonial empire",
+     "wp": "https://en.wikipedia.org/wiki/Belgian_colonial_empire",
+     "km": 2.47,
+     "mi": 0.95,
+     "pct": 1.83,
+     "year": "1939",
+     "ys": 1939
+    },
+    {
+     "name": "Jin dynasty (1115–1234)",
+     "wp": "https://en.wikipedia.org/wiki/Jin_dynasty_(1115%E2%80%931234)",
+     "km": 2.3,
+     "mi": 0.89,
+     "pct": 1.71,
+     "year": "1126",
+     "ys": 1126
+    },
+    {
+     "name": "Khwarazmian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Khwarazmian_Empire",
+     "km": 2.3,
+     "mi": 0.89,
+     "pct": 1.71,
+     "year": "1210 or 1218",
+     "ys": 1210
+    },
+    {
+     "name": "Qin dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Qin_dynasty",
+     "km": 2.3,
+     "mi": 0.89,
+     "pct": 1.71,
+     "year": "220 BC",
+     "ys": -220
+    },
+    {
+     "name": "Dutch Empire",
+     "wp": "https://en.wikipedia.org/wiki/Dutch_Empire",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1938",
+     "ys": 1938
+    },
+    {
+     "name": "First French Empire",
+     "wp": "https://en.wikipedia.org/wiki/First_French_Empire",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1813",
+     "ys": 1813
+    },
+    {
+     "name": "Kievan Rus'",
+     "wp": "https://en.wikipedia.org/wiki/Kievan_Rus'",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1000",
+     "ys": 1000
+    },
+    {
+     "name": "Mamluk Sultanate",
+     "wp": "https://en.wikipedia.org/wiki/Mamluk_Sultanate",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1300 or 1400",
+     "ys": 1300
+    },
+    {
+     "name": "Southern Song dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Southern_Song_dynasty",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1127",
+     "ys": 1127
+    },
+    {
+     "name": "Third Portuguese Empire",
+     "wp": "https://en.wikipedia.org/wiki/Third_Portuguese_Empire",
+     "km": 2.1,
+     "mi": 0.81,
+     "pct": 1.56,
+     "year": "1900",
+     "ys": 1900
+    },
+    {
+     "name": "Almohad Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Almohad_Caliphate",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "1200 or 1150",
+     "ys": 1200
+    },
+    {
+     "name": "Cao Wei",
+     "wp": "https://en.wikipedia.org/wiki/Cao_Wei",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "263",
+     "ys": 263
+    },
+    {
+     "name": "Former Qin",
+     "wp": "https://en.wikipedia.org/wiki/Former_Qin",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "376",
+     "ys": 376
+    },
+    {
+     "name": "Former Zhao",
+     "wp": "https://en.wikipedia.org/wiki/Former_Zhao",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "316",
+     "ys": 316
+    },
+    {
+     "name": "Ghurid dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Ghurid_dynasty",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "1200",
+     "ys": 1200
+    },
+    {
+     "name": "Inca Empire",
+     "wp": "https://en.wikipedia.org/wiki/Inca_Empire",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "1527",
+     "ys": 1527
+    },
+    {
+     "name": "Kushan Empire",
+     "wp": "https://en.wikipedia.org/wiki/Kushan_Empire",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "200",
+     "ys": 200
+    },
+    {
+     "name": "Liu Song dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Liu_Song_dynasty",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "450",
+     "ys": 450
+    },
+    {
+     "name": "Northern Wei",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Wei",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "450",
+     "ys": 450
+    },
+    {
+     "name": "Western Roman Empire",
+     "wp": "https://en.wikipedia.org/wiki/Western_Roman_Empire",
+     "km": 2.0,
+     "mi": 0.77,
+     "pct": 1.48,
+     "year": "395",
+     "ys": 395
+    },
+    {
+     "name": "Ayyubid dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Ayyubid_dynasty",
+     "km": 1.7,
+     "mi": 0.66,
+     "pct": 1.26,
+     "year": "1200 or 1190",
+     "ys": 1200
+    },
+    {
+     "name": "Gupta Empire",
+     "wp": "https://en.wikipedia.org/wiki/Gupta_Empire",
+     "km": 1.7,
+     "mi": 0.66,
+     "pct": 1.26,
+     "year": "440 or 400",
+     "ys": 440
+    },
+    {
+     "name": "Hephthalite Empire",
+     "wp": "https://en.wikipedia.org/wiki/Hephthalite_Empire",
+     "km": 1.7,
+     "mi": 0.66,
+     "pct": 1.26,
+     "year": "500 or 470",
+     "ys": 500
+    },
+    {
+     "name": "Buyid dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Buyid_dynasty",
+     "km": 1.6,
+     "mi": 0.62,
+     "pct": 1.19,
+     "year": "980",
+     "ys": 980
+    },
+    {
+     "name": "Eastern Wu",
+     "wp": "https://en.wikipedia.org/wiki/Eastern_Wu",
+     "km": 1.5,
+     "mi": 0.58,
+     "pct": 1.11,
+     "year": "221",
+     "ys": 221
+    },
+    {
+     "name": "Northern Qi",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Qi",
+     "km": 1.5,
+     "mi": 0.58,
+     "pct": 1.11,
+     "year": "557",
+     "ys": 557
+    },
+    {
+     "name": "Northern Xiongnu",
+     "wp": "https://en.wikipedia.org/wiki/Xiongnu",
+     "km": 1.5,
+     "mi": 0.58,
+     "pct": 1.11,
+     "year": "60",
+     "ys": 60
+    },
+    {
+     "name": "Northern Zhou",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Zhou",
+     "km": 1.5,
+     "mi": 0.58,
+     "pct": 1.11,
+     "year": "577",
+     "ys": 577
+    },
+    {
+     "name": "Neo-Assyrian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+     "km": 1.4,
+     "mi": 0.54,
+     "pct": 1.04,
+     "year": "670 BC",
+     "ys": -670
+    },
+    {
+     "name": "Eastern Maurya Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Maurya_Empire",
+     "km": 1.3,
+     "mi": 0.5,
+     "pct": 0.96,
+     "year": "210 BC",
+     "ys": -210
+    },
+    {
+     "name": "Liang dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Liang_dynasty",
+     "km": 1.3,
+     "mi": 0.5,
+     "pct": 0.96,
+     "year": "502,549, or 579",
+     "ys": 502
+    },
+    {
+     "name": "Qajar Empire",
+     "wp": "https://en.wikipedia.org/wiki/Qajar_Empire",
+     "km": 1.29,
+     "mi": 0.5,
+     "pct": 0.96,
+     "year": "1873",
+     "ys": 1873
+    },
+    {
+     "name": "Kingdom of Aksum",
+     "wp": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+     "km": 1.25,
+     "mi": 0.48,
+     "pct": 0.93,
+     "year": "350",
+     "ys": 350
+    },
+    {
+     "name": "Shang dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Shang_dynasty",
+     "km": 1.25,
+     "mi": 0.48,
+     "pct": 0.93,
+     "year": "1122 BC",
+     "ys": -1122
+    },
+    {
+     "name": "Francia",
+     "wp": "https://en.wikipedia.org/wiki/Francia",
+     "km": 1.2,
+     "mi": 0.46,
+     "pct": 0.89,
+     "year": "814",
+     "ys": 814
+    },
+    {
+     "name": "Srivijaya",
+     "wp": "https://en.wikipedia.org/wiki/Srivijaya",
+     "km": 1.2,
+     "mi": 0.46,
+     "pct": 0.89,
+     "year": "1200",
+     "ys": 1200
+    },
+    {
+     "name": "Indo-Greek Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+     "km": 1.1,
+     "mi": 0.42,
+     "pct": 0.82,
+     "year": "150 BC",
+     "ys": -150
+    },
+    {
+     "name": "Mali Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mali_Empire",
+     "km": 1.1,
+     "mi": 0.42,
+     "pct": 0.82,
+     "year": "1380",
+     "ys": 1380
+    },
+    {
+     "name": "Polish–Lithuanian Commonwealth",
+     "wp": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth",
+     "km": 1.1,
+     "mi": 0.42,
+     "pct": 0.82,
+     "year": "1480 or 1650",
+     "ys": 1480
+    },
+    {
+     "name": "Almoravid dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Almoravid_dynasty",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1120",
+     "ys": 1120
+    },
+    {
+     "name": "Pushyabhuti dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "625 or 648",
+     "ys": 625
+    },
+    {
+     "name": "Gurjara-Pratihara dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "860",
+     "ys": 860
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wp": "https://en.wikipedia.org/wiki/Holy_Roman_Empire",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1050",
+     "ys": 1050
+    },
+    {
+     "name": "Khazar Khanate",
+     "wp": "https://en.wikipedia.org/wiki/Khazar_Khanate",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "900 or 850",
+     "ys": 900
+    },
+    {
+     "name": "Khmer Empire",
+     "wp": "https://en.wikipedia.org/wiki/Khmer_Empire",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1290",
+     "ys": 1290
+    },
+    {
+     "name": "New Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1450 BC or 1300 BC",
+     "ys": -1450
+    },
+    {
+     "name": "Ptolemaic Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "301 BC",
+     "ys": -301
+    },
+    {
+     "name": "Qara Khitai",
+     "wp": "https://en.wikipedia.org/wiki/Qara_Khitai",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1130 or 1210",
+     "ys": 1130
+    },
+    {
+     "name": "Scythia",
+     "wp": "https://en.wikipedia.org/wiki/Scythia",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "400 BC",
+     "ys": -400
+    },
+    {
+     "name": "Shu Han",
+     "wp": "https://en.wikipedia.org/wiki/Shu_Han",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "221",
+     "ys": 221
+    },
+    {
+     "name": "Tahirid dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Tahirid_dynasty",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "800",
+     "ys": 800
+    },
+    {
+     "name": "Western Xia",
+     "wp": "https://en.wikipedia.org/wiki/Western_Xia",
+     "km": 1.0,
+     "mi": 0.39,
+     "pct": 0.74,
+     "year": "1100",
+     "ys": 1100
+    },
+    {
+     "name": "Swedish Empire",
+     "wp": "https://en.wikipedia.org/wiki/Swedish_Empire",
+     "km": 0.99,
+     "mi": 0.38,
+     "pct": 0.73,
+     "year": "1700",
+     "ys": 1700
+    },
+    {
+     "name": "Kingdom of Armenia",
+     "wp": "https://en.wikipedia.org/wiki/Kingdom_of_Armenia_(antiquity)",
+     "km": 0.9,
+     "mi": 0.35,
+     "pct": 0.67,
+     "year": "70 BC",
+     "ys": -70
+    },
+    {
+     "name": "Akkadian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+     "km": 0.8,
+     "mi": 0.31,
+     "pct": 0.59,
+     "year": "2250 BC",
+     "ys": -2250
+    },
+    {
+     "name": "Avar Khaganate",
+     "wp": "https://en.wikipedia.org/wiki/Avar_Khaganate",
+     "km": 0.8,
+     "mi": 0.31,
+     "pct": 0.59,
+     "year": "600",
+     "ys": 600
+    },
+    {
+     "name": "Chu",
+     "wp": "https://en.wikipedia.org/wiki/Chu_(state)",
+     "km": 0.8,
+     "mi": 0.31,
+     "pct": 0.59,
+     "year": "300 BC",
+     "ys": -300
+    },
+    {
+     "name": "Huns",
+     "wp": null,
+     "km": 0.8,
+     "mi": 0.31,
+     "pct": 0.59,
+     "year": "287",
+     "ys": 287
+    },
+    {
+     "name": "Songhai Empire",
+     "wp": "https://en.wikipedia.org/wiki/Songhai_Empire",
+     "km": 0.8,
+     "mi": 0.31,
+     "pct": 0.59,
+     "year": "1550",
+     "ys": 1550
+    },
+    {
+     "name": "Hyksos",
+     "wp": "https://en.wikipedia.org/wiki/Hyksos",
+     "km": 0.65,
+     "mi": 0.25,
+     "pct": 0.48,
+     "year": "1650 BC",
+     "ys": -1650
+    },
+    {
+     "name": "Twenty-sixth Dynasty of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt",
+     "km": 0.65,
+     "mi": 0.25,
+     "pct": 0.48,
+     "year": "550 BC",
+     "ys": -550
+    },
+    {
+     "name": "Rozvi Empire",
+     "wp": "https://en.wikipedia.org/wiki/Rozvi_Empire",
+     "km": 0.624,
+     "mi": 0.24,
+     "pct": 0.46,
+     "year": "1700",
+     "ys": 1700
+    },
+    {
+     "name": "Austro-Hungarian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Austro-Hungarian_Empire",
+     "km": 0.62,
+     "mi": 0.24,
+     "pct": 0.46,
+     "year": "1905",
+     "ys": 1905
+    },
+    {
+     "name": "Caliphate of Córdoba",
+     "wp": "https://en.wikipedia.org/wiki/Caliphate_of_C%C3%B3rdoba",
+     "km": 0.6,
+     "mi": 0.23,
+     "pct": 0.45,
+     "year": "1000",
+     "ys": 1000
+    },
+    {
+     "name": "First Portuguese Empire",
+     "wp": "https://en.wikipedia.org/wiki/First_Portuguese_Empire",
+     "km": 0.6,
+     "mi": 0.23,
+     "pct": 0.45,
+     "year": "1580",
+     "ys": 1580
+    },
+    {
+     "name": "Visigothic Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Visigothic_Kingdom",
+     "km": 0.6,
+     "mi": 0.23,
+     "pct": 0.45,
+     "year": "580",
+     "ys": 580
+    },
+    {
+     "name": "Zhou dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+     "km": 0.55,
+     "mi": 0.21,
+     "pct": 0.41,
+     "year": "1100 BC",
+     "ys": -1100
+    },
+    {
+     "name": "Sikh Empire",
+     "wp": "https://en.wikipedia.org/wiki/Sikh_Empire",
+     "km": 0.52,
+     "mi": 0.2,
+     "pct": 0.39,
+     "year": "1839",
+     "ys": 1839
+    },
+    {
+     "name": "Emirate of Córdoba",
+     "wp": "https://en.wikipedia.org/wiki/Emirate_of_C%C3%B3rdoba",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "756",
+     "ys": 756
+    },
+    {
+     "name": "Kosala",
+     "wp": "https://en.wikipedia.org/wiki/Kosala",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "543 BC",
+     "ys": -543
+    },
+    {
+     "name": "Lydia",
+     "wp": "https://en.wikipedia.org/wiki/Lydia",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "585 BC",
+     "ys": -585
+    },
+    {
+     "name": "Magadha",
+     "wp": "https://en.wikipedia.org/wiki/Magadha_(Mahajanapada)",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "510 BC",
+     "ys": -510
+    },
+    {
+     "name": "Middle Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "1850 BC",
+     "ys": -1850
+    },
+    {
+     "name": "Neo-Babylonian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Neo-Babylonian_Empire",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "562 BC",
+     "ys": -562
+    },
+    {
+     "name": "Satavahana dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Satavahana_dynasty",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "150",
+     "ys": 150
+    },
+    {
+     "name": "Twenty-fifth Dynasty of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "715 BC",
+     "ys": -715
+    },
+    {
+     "name": "Western Satraps",
+     "wp": "https://en.wikipedia.org/wiki/Western_Satraps",
+     "km": 0.5,
+     "mi": 0.19,
+     "pct": 0.37,
+     "year": "100",
+     "ys": 100
+    },
+    {
+     "name": "New Hittite Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/New_Hittite_Kingdom",
+     "km": 0.45,
+     "mi": 0.17,
+     "pct": 0.33,
+     "year": "1250 BC–1220 BC",
+     "ys": -1250
+    },
+    {
+     "name": "Xia dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Xia_dynasty",
+     "km": 0.45,
+     "mi": 0.17,
+     "pct": 0.33,
+     "year": "1800 BC",
+     "ys": -1800
+    },
+    {
+     "name": "Bulgarian Empire",
+     "wp": "https://en.wikipedia.org/wiki/First_Bulgarian_Empire",
+     "km": 0.4,
+     "mi": 0.15,
+     "pct": 0.3,
+     "year": "850 [need quotation to verify]",
+     "ys": 850
+    },
+    {
+     "name": "Kingdom of France (Middle Ages)",
+     "wp": "https://en.wikipedia.org/wiki/Kingdom_of_France_(Middle_Ages)",
+     "km": 0.4,
+     "mi": 0.15,
+     "pct": 0.3,
+     "year": "1250",
+     "ys": 1250
+    },
+    {
+     "name": "Middle Assyrian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Middle_Assyrian_Empire",
+     "km": 0.4,
+     "mi": 0.15,
+     "pct": 0.3,
+     "year": "1080 BC",
+     "ys": -1080
+    },
+    {
+     "name": "Old Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+     "km": 0.4,
+     "mi": 0.15,
+     "pct": 0.3,
+     "year": "2400 BC",
+     "ys": -2400
+    },
+    {
+     "name": "Sokoto Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Sokoto_Caliphate",
+     "km": 0.4,
+     "mi": 0.15,
+     "pct": 0.3,
+     "year": "1804",
+     "ys": 1804
+    },
+    {
+     "name": "Latin Empire",
+     "wp": "https://en.wikipedia.org/wiki/Latin_Empire",
+     "km": 0.35,
+     "mi": 0.14,
+     "pct": 0.26,
+     "year": "1204",
+     "ys": 1204
+    },
+    {
+     "name": "Ancient Carthage",
+     "wp": "https://en.wikipedia.org/wiki/Ancient_Carthage",
+     "km": 0.3,
+     "mi": 0.12,
+     "pct": 0.22,
+     "year": "220 BC",
+     "ys": -220
+    },
+    {
+     "name": "Indus Valley Civilisation",
+     "wp": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+     "km": 0.3,
+     "mi": 0.12,
+     "pct": 0.22,
+     "year": "1800 BC",
+     "ys": -1800
+    },
+    {
+     "name": "Mitanni",
+     "wp": "https://en.wikipedia.org/wiki/Mitanni",
+     "km": 0.3,
+     "mi": 0.12,
+     "pct": 0.22,
+     "year": "1450 BC–1375 BC",
+     "ys": -1450
+    },
+    {
+     "name": "Ashanti Empire",
+     "wp": "https://en.wikipedia.org/wiki/Ashanti_Empire",
+     "km": 0.25,
+     "mi": 0.1,
+     "pct": 0.19,
+     "year": "1820",
+     "ys": 1820
+    },
+    {
+     "name": "First Babylonian Empire",
+     "wp": "https://en.wikipedia.org/wiki/First_Babylonian_Empire",
+     "km": 0.25,
+     "mi": 0.1,
+     "pct": 0.19,
+     "year": "1690 BC",
+     "ys": -1690
+    },
+    {
+     "name": "Aztec Empire",
+     "wp": "https://en.wikipedia.org/wiki/Aztec_Empire",
+     "km": 0.22,
+     "mi": 0.08,
+     "pct": 0.16,
+     "year": "1520",
+     "ys": 1520
+    },
+    {
+     "name": "Zulu Empire",
+     "wp": "https://en.wikipedia.org/wiki/Zulu_Empire",
+     "km": 0.21,
+     "mi": 0.08,
+     "pct": 0.16,
+     "year": "1822",
+     "ys": 1822
+    },
+    {
+     "name": "Elamite Empire",
+     "wp": "https://en.wikipedia.org/wiki/Elamite_Empire",
+     "km": 0.2,
+     "mi": 0.08,
+     "pct": 0.15,
+     "year": "1160 BC",
+     "ys": -1160
+    },
+    {
+     "name": "Phrygia",
+     "wp": "https://en.wikipedia.org/wiki/Phrygia",
+     "km": 0.2,
+     "mi": 0.08,
+     "pct": 0.15,
+     "year": "750 BC",
+     "ys": -750
+    },
+    {
+     "name": "Second Dynasty of Isin",
+     "wp": "https://en.wikipedia.org/wiki/Second_Dynasty_of_Isin",
+     "km": 0.2,
+     "mi": 0.08,
+     "pct": 0.15,
+     "year": "1130 BC",
+     "ys": -1130
+    },
+    {
+     "name": "Urartu",
+     "wp": "https://en.wikipedia.org/wiki/Urartu",
+     "km": 0.2,
+     "mi": 0.08,
+     "pct": 0.15,
+     "year": "800 BC",
+     "ys": -800
+    },
+    {
+     "name": "Eastern Zhou",
+     "wp": "https://en.wikipedia.org/wiki/Eastern_Zhou",
+     "km": 0.15,
+     "mi": 0.06,
+     "pct": 0.11,
+     "year": "770 BC",
+     "ys": -770
+    },
+    {
+     "name": "Middle Hittite Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Middle_Hittite_Kingdom",
+     "km": 0.15,
+     "mi": 0.06,
+     "pct": 0.11,
+     "year": "1450 BC",
+     "ys": -1450
+    },
+    {
+     "name": "Old Assyrian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Old_Assyrian_Empire",
+     "km": 0.15,
+     "mi": 0.06,
+     "pct": 0.11,
+     "year": "1730 BC",
+     "ys": -1730
+    },
+    {
+     "name": "Old Hittite Empire",
+     "wp": "https://en.wikipedia.org/wiki/Old_Hittite_Empire",
+     "km": 0.15,
+     "mi": 0.06,
+     "pct": 0.11,
+     "year": "1530 BC",
+     "ys": -1530
+    },
+    {
+     "name": "Oyo Empire",
+     "wp": "https://en.wikipedia.org/wiki/Oyo_Empire",
+     "km": 0.15,
+     "mi": 0.06,
+     "pct": 0.11,
+     "year": "1680",
+     "ys": 1680
+    },
+    {
+     "name": "Bornu Empire",
+     "wp": "https://en.wikipedia.org/wiki/Bornu_Empire",
+     "km": 0.13,
+     "mi": 0.05,
+     "pct": 0.1,
+     "year": "1892",
+     "ys": 1892
+    },
+    {
+     "name": "Larsa",
+     "wp": "https://en.wikipedia.org/wiki/Larsa",
+     "km": 0.1,
+     "mi": 0.04,
+     "pct": 0.07,
+     "year": "1750 BC–1700 BC",
+     "ys": -1750
+    },
+    {
+     "name": "Neo-Sumerian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Neo-Sumerian_Empire",
+     "km": 0.1,
+     "mi": 0.04,
+     "pct": 0.07,
+     "year": "2000 BC",
+     "ys": -2000
+    },
+    {
+     "name": "Tarascan empire",
+     "wp": "https://en.wikipedia.org/wiki/Tarascan_empire",
+     "km": 0.075,
+     "mi": 0.03,
+     "pct": 0.06,
+     "year": "1450",
+     "ys": 1450
+    },
+    {
+     "name": "Lagash",
+     "wp": "https://en.wikipedia.org/wiki/Lagash",
+     "km": 0.05,
+     "mi": 0.02,
+     "pct": 0.04,
+     "year": "2400 BC",
+     "ys": -2400
+    },
+    {
+     "name": "Sumer",
+     "wp": "https://en.wikipedia.org/wiki/Sumer",
+     "km": 0.05,
+     "mi": 0.02,
+     "pct": 0.04,
+     "year": "2400 BC",
+     "ys": -2400
+    }
+   ]
+  },
+  {
+   "id": "tr-emp-tl",
+   "heading": "The record for the largest empire",
+   "note": "Each empire here was larger than any before it.",
+   "sort": "year",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Empire",
+     "link": "wp"
+    },
+    {
+     "k": "km",
+     "label": "Area (million km²)",
+     "num": true,
+     "dec": 2
+    },
+    {
+     "k": "mi",
+     "label": "Area (million sq mi)",
+     "num": true,
+     "dec": 2
+    },
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "ys"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Upper and Lower Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Upper_and_Lower_Egypt",
+     "km": 0.1,
+     "mi": 0.04,
+     "year": "3000 BC",
+     "ys": -3000
+    },
+    {
+     "name": "Old Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+     "km": 0.25,
+     "mi": 0.1,
+     "year": "2850 BC",
+     "ys": -2850
+    },
+    {
+     "name": "Old Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt",
+     "km": 0.4,
+     "mi": 0.15,
+     "year": "2400 BC",
+     "ys": -2400
+    },
+    {
+     "name": "Akkadian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+     "km": 0.65,
+     "mi": 0.25,
+     "year": "2300 BC",
+     "ys": -2300
+    },
+    {
+     "name": "Akkadian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+     "km": 0.8,
+     "mi": 0.31,
+     "year": "2250 BC",
+     "ys": -2250
+    },
+    {
+     "name": "New Kingdom of Egypt",
+     "wp": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt",
+     "km": 1.0,
+     "mi": 0.39,
+     "year": "1450 BC",
+     "ys": -1450
+    },
+    {
+     "name": "Shang dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Shang_dynasty",
+     "km": 1.25,
+     "mi": 0.48,
+     "year": "1122 BC",
+     "ys": -1122
+    },
+    {
+     "name": "Neo-Assyrian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire",
+     "km": 1.4,
+     "mi": 0.54,
+     "year": "670 BC",
+     "ys": -670
+    },
+    {
+     "name": "Median Empire",
+     "wp": "https://en.wikipedia.org/wiki/Median_Empire",
+     "km": 2.8,
+     "mi": 1.08,
+     "year": "585 BC",
+     "ys": -585
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "km": 3.6,
+     "mi": 1.39,
+     "year": "539 BC",
+     "ys": -539
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "km": 5.5,
+     "mi": 2.12,
+     "year": "500 BC",
+     "ys": -500
+    },
+    {
+     "name": "Xiongnu Empire",
+     "wp": "https://en.wikipedia.org/wiki/Xiongnu_Empire",
+     "km": 9.0,
+     "mi": 3.47,
+     "year": "176 BC",
+     "ys": -176
+    },
+    {
+     "name": "Umayyad Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+     "km": 11.1,
+     "mi": 4.29,
+     "year": "720",
+     "ys": 720
+    },
+    {
+     "name": "Mongol Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "km": 13.5,
+     "mi": 5.21,
+     "year": "1227",
+     "ys": 1227
+    },
+    {
+     "name": "Mongol Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "km": 24.0,
+     "mi": 9.27,
+     "year": "1309",
+     "ys": 1309
+    },
+    {
+     "name": "British Empire",
+     "wp": "https://en.wikipedia.org/wiki/British_Empire",
+     "km": 24.5,
+     "mi": 9.46,
+     "year": "1880",
+     "ys": 1880
+    },
+    {
+     "name": "British Empire",
+     "wp": "https://en.wikipedia.org/wiki/British_Empire",
+     "km": 35.5,
+     "mi": 13.71,
+     "year": "1920",
+     "ys": 1920
+    }
+   ]
+  },
+  {
+   "id": "tr-emp-pop",
+   "heading": "The largest share of the world’s people",
+   "note": "The percentage of the world’s population an empire ruled in the year shown.",
+   "sort": "pct",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Empire",
+     "link": "wp"
+    },
+    {
+     "k": "pct",
+     "label": "Share of world population (%)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "ys"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Qing dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Qing_dynasty",
+     "pct": 37.0,
+     "year": "1800",
+     "ys": 1800
+    },
+    {
+     "name": "Northern Song dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Song_dynasty",
+     "pct": 33.0,
+     "year": "1100",
+     "ys": 1100
+    },
+    {
+     "name": "Western Han dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Western_Han_dynasty",
+     "pct": 32.0,
+     "year": "1",
+     "ys": 1
+    },
+    {
+     "name": "Mongol Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mongol_Empire",
+     "pct": 31.0,
+     "year": "1290",
+     "ys": 1290
+    },
+    {
+     "name": "Roman Empire",
+     "wp": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "pct": 30.0,
+     "year": "150",
+     "ys": 150
+    },
+    {
+     "name": "Jin dynasty (266–420)",
+     "wp": "https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420)",
+     "pct": 28.0,
+     "year": "280",
+     "ys": 280
+    },
+    {
+     "name": "Ming dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Ming_dynasty",
+     "pct": 28.0,
+     "year": "1600",
+     "ys": 1600
+    },
+    {
+     "name": "Qin dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Qin_dynasty",
+     "pct": 24.0,
+     "year": "220 BC",
+     "ys": -220
+    },
+    {
+     "name": "Mughal Empire",
+     "wp": "https://en.wikipedia.org/wiki/Mughal_Empire",
+     "pct": 24.0,
+     "year": "1700",
+     "ys": 1700
+    },
+    {
+     "name": "Tang dynasty",
+     "wp": "https://en.wikipedia.org/wiki/Tang_dynasty",
+     "pct": 23.0,
+     "year": "900",
+     "ys": 900
+    },
+    {
+     "name": "Delhi Sultanate",
+     "wp": "https://en.wikipedia.org/wiki/Delhi_Sultanate",
+     "pct": 23.0,
+     "year": "1350",
+     "ys": 1350
+    },
+    {
+     "name": "British Empire",
+     "wp": "https://en.wikipedia.org/wiki/British_Empire",
+     "pct": 23.0,
+     "year": "1938",
+     "ys": 1938
+    },
+    {
+     "name": "Empire of Japan",
+     "wp": "https://en.wikipedia.org/wiki/Empire_of_Japan",
+     "pct": 20.0,
+     "year": "1943",
+     "ys": 1943
+    },
+    {
+     "name": "Maurya Empire",
+     "wp": "https://en.wikipedia.org/wiki/Maurya_Empire",
+     "pct": 19.0,
+     "year": "250 BC",
+     "ys": -250
+    },
+    {
+     "name": "Former Qin",
+     "wp": "https://en.wikipedia.org/wiki/Former_Qin",
+     "pct": 19.0,
+     "year": "376",
+     "ys": 376
+    },
+    {
+     "name": "Northern Zhou",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Zhou",
+     "pct": 16.0,
+     "year": "580",
+     "ys": 580
+    },
+    {
+     "name": "Macedonian Empire",
+     "wp": "https://en.wikipedia.org/wiki/Macedonian_Empire",
+     "pct": 15.0,
+     "year": "323 BC",
+     "ys": -323
+    },
+    {
+     "name": "Empire of Harsha",
+     "wp": "https://en.wikipedia.org/wiki/Empire_of_Harsha",
+     "pct": 15.0,
+     "year": "647",
+     "ys": 647
+    },
+    {
+     "name": "Gupta Empire",
+     "wp": "https://en.wikipedia.org/wiki/Gupta_Empire",
+     "pct": 13.0,
+     "year": "450",
+     "ys": 450
+    },
+    {
+     "name": "Northern Wei",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Wei",
+     "pct": 13.0,
+     "year": "500",
+     "ys": 500
+    },
+    {
+     "name": "Umayyad Caliphate",
+     "wp": "https://en.wikipedia.org/wiki/Umayyad_Caliphate",
+     "pct": 13.0,
+     "year": "750",
+     "ys": 750
+    },
+    {
+     "name": "Achaemenid Empire",
+     "wp": "https://en.wikipedia.org/wiki/Achaemenid_Empire",
+     "pct": 12.0,
+     "year": "450 BC",
+     "ys": -450
+    },
+    {
+     "name": "Former Yan",
+     "wp": "https://en.wikipedia.org/wiki/Former_Yan",
+     "pct": 12.0,
+     "year": "366",
+     "ys": 366
+    },
+    {
+     "name": "Jin dynasty (1115–1234)",
+     "wp": "https://en.wikipedia.org/wiki/Jin_dynasty_(1115%E2%80%931234)",
+     "pct": 12.0,
+     "year": "1200",
+     "ys": 1200
+    },
+    {
+     "name": "Nazi Germany",
+     "wp": "https://en.wikipedia.org/wiki/Nazi_Germany",
+     "pct": 12.0,
+     "year": "1943",
+     "ys": 1943
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "conquerors.html",
+   "Conquerors"
+  ],
+  [
+   "war-death-toll.html",
+   "The Deadliest Wars"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest empires",
+   "https://en.wikipedia.org/wiki/List_of_largest_empires"
+  ]
+ ]
+}

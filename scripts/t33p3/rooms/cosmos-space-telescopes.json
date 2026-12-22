@@ -1,0 +1,1716 @@
+{
+ "slug": "cosmos-space-telescopes",
+ "wing": 1,
+ "title": "Telescopes in Space",
+ "desc": "The 114 telescopes and observatories in the English Wikipedia list of space telescopes, with the kind of light or signal they collect, when they were launched, who built them and where they went, and 16 planned for launch.",
+ "read": "22 December 2026",
+ "lede": "The oldest telescope in this list, the Soviet Proton-1, was launched on 16 July 1965 to study gamma rays from Earth orbit. This room lists 114 space telescopes, from gamma rays and X-rays through visible light to radio waves, particles and gravitational waves; 33 of them have no end date in the list. 16 more are planned.",
+ "notice": "Every entry comes from the English Wikipedia list of space telescopes (revision of 26 November 2026), read on 22 December 2026. “Still working” means the list gives no end date for that telescope. A telescope the list places under more than one kind of light has a row for each, so 114 telescopes fill 134 rows. Planned launch dates are the ones the list gives and may change.",
+ "tables": [
+  {
+   "id": "tr-scopes",
+   "heading": "Space telescopes",
+   "note": "In order of launch. Type a telescope, an agency or a kind of light in the filter box.",
+   "sort": "launch",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Telescope",
+     "link": "wp"
+    },
+    {
+     "k": "band",
+     "label": "Observes"
+    },
+    {
+     "k": "agency",
+     "label": "Space agency"
+    },
+    {
+     "k": "launch",
+     "label": "Launched",
+     "sortk": "lk"
+    },
+    {
+     "k": "end",
+     "label": "Ended",
+     "sortk": "ek"
+    },
+    {
+     "k": "where",
+     "label": "Location"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Proton-1",
+     "wp": "https://en.wikipedia.org/wiki/Proton_(satellite_program)",
+     "band": "Gamma ray",
+     "agency": "USSR",
+     "launch": "16 Jul 1965",
+     "lk": 19650716,
+     "end": "11 Oct 1965",
+     "ek": 19651011,
+     "where": "Earth orbit (183-589km)"
+    },
+    {
+     "name": "Proton-2",
+     "wp": "https://en.wikipedia.org/wiki/Proton_(satellite_program)",
+     "band": "Gamma ray",
+     "agency": "USSR",
+     "launch": "2 Nov 1965",
+     "lk": 19651102,
+     "end": "6 Feb 1966",
+     "ek": 19660206,
+     "where": "Earth orbit (191-637km)"
+    },
+    {
+     "name": "Proton-4",
+     "wp": "https://en.wikipedia.org/wiki/Proton_(satellite_program)",
+     "band": "Gamma ray",
+     "agency": "USSR",
+     "launch": "16 Nov 1968",
+     "lk": 19681116,
+     "end": "24 Jul 1969",
+     "ek": 19690724,
+     "where": "Earth orbit (248-477km)"
+    },
+    {
+     "name": "Small Astronomy Satellite 2 (SAS-B)",
+     "wp": "https://en.wikipedia.org/wiki/Small_Astronomy_Satellite_2",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "15 Nov 1972",
+     "lk": 19721115,
+     "end": "8 Jun 1973",
+     "ek": 19730608,
+     "where": "Earth orbit (443–632km)"
+    },
+    {
+     "name": "Cos-B",
+     "wp": "https://en.wikipedia.org/wiki/Cos-B",
+     "band": "Gamma ray",
+     "agency": "ESA",
+     "launch": "9 Aug 1975",
+     "lk": 19750809,
+     "end": "25 Apr 1982",
+     "ek": 19820425,
+     "where": "Earth orbit (339.6–99,876km)"
+    },
+    {
+     "name": "High Energy Astronomy Observatory 3",
+     "wp": "https://en.wikipedia.org/wiki/High_Energy_Astronomy_Observatory_3",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "20 Sep 1979",
+     "lk": 19790920,
+     "end": "29 May 1981",
+     "ek": 19810529,
+     "where": "Earth orbit (486.4–504.9km)"
+    },
+    {
+     "name": "Granat",
+     "wp": "https://en.wikipedia.org/wiki/Granat",
+     "band": "Gamma ray",
+     "agency": "CNRS & IKI",
+     "launch": "1 Dec 1989",
+     "lk": 19891201,
+     "end": "25 May 1999",
+     "ek": 19990525,
+     "where": "Earth orbit (2,000–200,000km)"
+    },
+    {
+     "name": "Gamma",
+     "wp": "https://en.wikipedia.org/wiki/Gamma_(satellite)",
+     "band": "Gamma ray",
+     "agency": "USSR, CNES, RSA",
+     "launch": "11 Jul 1990",
+     "lk": 19900711,
+     "end": "28 Feb 1992",
+     "ek": 19920228,
+     "where": "Earth orbit (375km)"
+    },
+    {
+     "name": "Compton Gamma Ray Observatory (CGRO)",
+     "wp": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "5 Apr 1991",
+     "lk": 19910405,
+     "end": "4 Jun 2000",
+     "ek": 20000604,
+     "where": "Earth orbit (362–457km)"
+    },
+    {
+     "name": "Low Energy Gamma Ray Imager (LEGRI)",
+     "wp": "https://en.wikipedia.org/wiki/LEGRI",
+     "band": "Gamma ray",
+     "agency": "INTA",
+     "launch": "19 May 1997",
+     "lk": 19970519,
+     "end": "Feb 2002",
+     "ek": 20020200,
+     "where": "Earth orbit (600km)"
+    },
+    {
+     "name": "High Energy Transient Explorer 2 (HETE 2)",
+     "wp": "https://en.wikipedia.org/wiki/HETE_2",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "9 Oct 2000",
+     "lk": 20001009,
+     "end": "Mar 2008",
+     "ek": 20080300,
+     "where": "Earth orbit (590–650km)"
+    },
+    {
+     "name": "International Gamma Ray Astrophysics Laboratory (INTEGRAL)",
+     "wp": "https://en.wikipedia.org/wiki/INTEGRAL",
+     "band": "Gamma ray",
+     "agency": "ESA",
+     "launch": "17 Oct 2002",
+     "lk": 20021017,
+     "end": "28 Feb 2025",
+     "ek": 20250228,
+     "where": "Earth orbit (639–153,000km)"
+    },
+    {
+     "name": "Neil Gehrels Swift Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "20 Nov 2004",
+     "lk": 20041120,
+     "end": "23 Oct 2026",
+     "ek": 20261023,
+     "where": "Earth orbit (585–604km)"
+    },
+    {
+     "name": "Astrorivelatore Gamma ad Immagini Leggero (AGILE)",
+     "wp": "https://en.wikipedia.org/wiki/AGILE_(satellite)",
+     "band": "Gamma ray",
+     "agency": "ISA",
+     "launch": "23 Apr 2007",
+     "lk": 20070423,
+     "end": "18 Feb 2024",
+     "ek": 20240218,
+     "where": "Earth orbit (524–553km)"
+    },
+    {
+     "name": "Fermi Gamma-ray Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Fermi_Gamma-ray_Space_Telescope",
+     "band": "Gamma ray",
+     "agency": "NASA",
+     "launch": "11 Jun 2008",
+     "lk": 20080611,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (555km)"
+    },
+    {
+     "name": "Gamma-Ray Burst Polarimeter (IKAROS)",
+     "wp": "https://en.wikipedia.org/wiki/IKAROS",
+     "band": "Gamma ray",
+     "agency": "JAXA",
+     "launch": "21 May 2010",
+     "lk": 20100521,
+     "end": "21 May 2015",
+     "ek": 20150521,
+     "where": "Heliocentric orbit"
+    },
+    {
+     "name": "Space Variable Objects Monitor (SVOM)",
+     "wp": "https://en.wikipedia.org/wiki/Space_Variable_Objects_Monitor",
+     "band": "Gamma ray",
+     "agency": "CNSA & CNES",
+     "launch": "22 Jun 2024",
+     "lk": 20240622,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (625–625km)"
+    },
+    {
+     "name": "Uhuru (Small Astronomy Satellite 1, SAS-A)",
+     "wp": "https://en.wikipedia.org/wiki/Uhuru_(satellite)",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "12 Dec 1970",
+     "lk": 19701212,
+     "end": "Mar 1973",
+     "ek": 19730300,
+     "where": "Earth orbit (531–572km)"
+    },
+    {
+     "name": "Astronomical Netherlands Satellite (ANS)",
+     "wp": "https://en.wikipedia.org/wiki/Astronomical_Netherlands_Satellite",
+     "band": "X-ray",
+     "agency": "SRON",
+     "launch": "30 Aug 1974",
+     "lk": 19740830,
+     "end": "Jun 1976",
+     "ek": 19760600,
+     "where": "Earth orbit (266–1176km)"
+    },
+    {
+     "name": "Ariel V",
+     "wp": "https://en.wikipedia.org/wiki/Ariel_5",
+     "band": "X-ray",
+     "agency": "SRC & NASA",
+     "launch": "15 Oct 1974",
+     "lk": 19741015,
+     "end": "14 Mar 1980",
+     "ek": 19800314,
+     "where": "Earth orbit (520km)"
+    },
+    {
+     "name": "Aryabhata",
+     "wp": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+     "band": "X-ray",
+     "agency": "ISRO",
+     "launch": "19 Apr 1975",
+     "lk": 19750419,
+     "end": "23 Apr 1975",
+     "ek": 19750423,
+     "where": "Earth orbit (563–619km)"
+    },
+    {
+     "name": "Small Astronomy Satellite 3 (SAS-C)",
+     "wp": "https://en.wikipedia.org/wiki/Small_Astronomy_Satellite_3",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "7 May 1975",
+     "lk": 19750507,
+     "end": "Apr 1979",
+     "ek": 19790400,
+     "where": "Earth orbit (509–516km)"
+    },
+    {
+     "name": "Cos-B",
+     "wp": "https://en.wikipedia.org/wiki/Cos-B",
+     "band": "X-ray",
+     "agency": "ESA",
+     "launch": "9 Aug 1975",
+     "lk": 19750809,
+     "end": "25 Apr 1982",
+     "ek": 19820425,
+     "where": "Earth orbit (339.6–99,876km)"
+    },
+    {
+     "name": "Cosmic Radiation Satellite (CORSA)",
+     "wp": "https://en.wikipedia.org/wiki/Cosmic_Radiation_Satellite",
+     "band": "X-ray",
+     "agency": "ISAS",
+     "launch": "4 Feb 1976",
+     "lk": 19760204,
+     "end": "4 Feb 1976",
+     "ek": 19760204,
+     "where": "Failed launch"
+    },
+    {
+     "name": "High Energy Astronomy Observatory 1 (HEAO 1)",
+     "wp": "https://en.wikipedia.org/wiki/High_Energy_Astronomy_Observatory_1",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "12 Aug 1977",
+     "lk": 19770812,
+     "end": "9 Jan 1979",
+     "ek": 19790109,
+     "where": "Earth orbit (445km)"
+    },
+    {
+     "name": "Einstein Observatory (HEAO 2)",
+     "wp": "https://en.wikipedia.org/wiki/Einstein_Observatory",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "13 Nov 1978",
+     "lk": 19781113,
+     "end": "26 Apr 1981",
+     "ek": 19810426,
+     "where": "Earth orbit (465–476km)"
+    },
+    {
+     "name": "Hakucho (CORSA-b)",
+     "wp": "https://en.wikipedia.org/wiki/Hakucho",
+     "band": "X-ray",
+     "agency": "ISAS",
+     "launch": "21 Feb 1979",
+     "lk": 19790221,
+     "end": "16 Apr 1985",
+     "ek": 19850416,
+     "where": "Earth orbit (421–433km)"
+    },
+    {
+     "name": "High Energy Astronomy Observatory 3 (HEAO 3)",
+     "wp": "https://en.wikipedia.org/wiki/High_Energy_Astronomy_Observatory_3",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "20 Sep 1979",
+     "lk": 19790920,
+     "end": "29 May 1981",
+     "ek": 19810529,
+     "where": "Earth orbit (486.4–504.9km)"
+    },
+    {
+     "name": "Tenma (Astro-B)",
+     "wp": "https://en.wikipedia.org/wiki/Tenma",
+     "band": "X-ray",
+     "agency": "ISAS",
+     "launch": "20 Feb 1983",
+     "lk": 19830220,
+     "end": "19 Jan 1989",
+     "ek": 19890119,
+     "where": "Earth orbit (489–503km)"
+    },
+    {
+     "name": "Astron",
+     "wp": "https://en.wikipedia.org/wiki/Astron_(spacecraft)",
+     "band": "X-ray",
+     "agency": "IKI",
+     "launch": "23 Mar 1983",
+     "lk": 19830323,
+     "end": "Jun 1989",
+     "ek": 19890600,
+     "where": "Earth orbit (2,000–200,000km)"
+    },
+    {
+     "name": "EXOSAT",
+     "wp": "https://en.wikipedia.org/wiki/EXOSAT",
+     "band": "X-ray",
+     "agency": "ESA",
+     "launch": "26 May 1983",
+     "lk": 19830526,
+     "end": "8 Apr 1986",
+     "ek": 19860408,
+     "where": "Earth orbit (347–191,709km)"
+    },
+    {
+     "name": "Ginga (Astro-C)",
+     "wp": "https://en.wikipedia.org/wiki/Ginga_(satellite)",
+     "band": "X-ray",
+     "agency": "ISAS",
+     "launch": "5 Feb 1987",
+     "lk": 19870205,
+     "end": "1 Nov 1991",
+     "ek": 19911101,
+     "where": "Earth orbit (517–708km)"
+    },
+    {
+     "name": "Granat",
+     "wp": "https://en.wikipedia.org/wiki/Granat",
+     "band": "X-ray",
+     "agency": "CNRS & IKI",
+     "launch": "1 Dec 1989",
+     "lk": 19891201,
+     "end": "25 May 1999",
+     "ek": 19990525,
+     "where": "Earth orbit (2,000–200,000km)"
+    },
+    {
+     "name": "ROSAT",
+     "wp": "https://en.wikipedia.org/wiki/ROSAT",
+     "band": "X-ray",
+     "agency": "NASA & DLR",
+     "launch": "1 Jun 1990",
+     "lk": 19900601,
+     "end": "12 Feb 1999",
+     "ek": 19990212,
+     "where": "Re-entry 23 October 2011., Formerly Earth orbit (580km)"
+    },
+    {
+     "name": "Broad Band X-ray Telescope / Astro 1",
+     "wp": "https://en.wikipedia.org/wiki/Broad_Band_X-ray_Telescope",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "2 Dec 1990",
+     "lk": 19901202,
+     "end": "11 Dec 1990",
+     "ek": 19901211,
+     "where": "Earth orbit (500km)"
+    },
+    {
+     "name": "Advanced Satellite for Cosmology and Astrophysics (ASCA, Astro-D)",
+     "wp": "https://en.wikipedia.org/wiki/Advanced_Satellite_for_Cosmology_and_Astrophysics",
+     "band": "X-ray",
+     "agency": "ISAS & NASA",
+     "launch": "20 Feb 1993",
+     "lk": 19930220,
+     "end": "2 Mar 2001",
+     "ek": 20010302,
+     "where": "Earth orbit (523.6–615.3km)"
+    },
+    {
+     "name": "Array of Low Energy X-ray Imaging Sensors (Alexis)",
+     "wp": "https://en.wikipedia.org/wiki/Array_of_Low_Energy_X-ray_Imaging_Sensors",
+     "band": "X-ray",
+     "agency": "LANL",
+     "launch": "25 Apr 1993",
+     "lk": 19930425,
+     "end": "2005",
+     "ek": 20050000,
+     "where": "Earth orbit (749–844km)"
+    },
+    {
+     "name": "Rossi X-ray Timing Explorer (RXTE)",
+     "wp": "https://en.wikipedia.org/wiki/Rossi_X-ray_Timing_Explorer",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "30 Dec 1995",
+     "lk": 19951230,
+     "end": "3 Jan 2012",
+     "ek": 20120103,
+     "where": "Earth orbit (409km)"
+    },
+    {
+     "name": "BeppoSAX",
+     "wp": "https://en.wikipedia.org/wiki/BeppoSAX",
+     "band": "X-ray",
+     "agency": "ASI",
+     "launch": "30 Apr 1996",
+     "lk": 19960430,
+     "end": "30 Apr 2002",
+     "ek": 20020430,
+     "where": "Earth orbit (575–594km)"
+    },
+    {
+     "name": "A Broadband Imaging X-ray All-sky Survey (ABRIXAS)",
+     "wp": "https://en.wikipedia.org/wiki/ABRIXAS",
+     "band": "X-ray",
+     "agency": "DLR",
+     "launch": "28 Apr 1999",
+     "lk": 19990428,
+     "end": "1 Jul 1999",
+     "ek": 19990701,
+     "where": "Earth orbit (549–598km)"
+    },
+    {
+     "name": "Chandra X-ray Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Chandra_X-ray_Observatory",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "23 Jul 1999",
+     "lk": 19990723,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (9,942–140,000km)"
+    },
+    {
+     "name": "XMM-Newton",
+     "wp": "https://en.wikipedia.org/wiki/XMM-Newton",
+     "band": "X-ray",
+     "agency": "ESA",
+     "launch": "10 Dec 1999",
+     "lk": 19991210,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (7,365–114,000km)"
+    },
+    {
+     "name": "High Energy Transient Explorer 2 (HETE 2)",
+     "wp": "https://en.wikipedia.org/wiki/HETE_2",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "9 Oct 2000",
+     "lk": 20001009,
+     "end": "Mar 2008",
+     "ek": 20080300,
+     "where": "Earth orbit (590–650km)"
+    },
+    {
+     "name": "International Gamma Ray Astrophysics Laboratory (INTEGRAL)",
+     "wp": "https://en.wikipedia.org/wiki/INTEGRAL",
+     "band": "X-ray",
+     "agency": "ESA",
+     "launch": "17 Oct 2002",
+     "lk": 20021017,
+     "end": "28 Feb 2025",
+     "ek": 20250228,
+     "where": "Earth orbit (639–153,000km)"
+    },
+    {
+     "name": "Neil Gehrels Swift Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "20 Nov 2004",
+     "lk": 20041120,
+     "end": "23 Oct 2026",
+     "ek": 20261023,
+     "where": "Earth orbit (585–604km)"
+    },
+    {
+     "name": "Suzaku (Astro-E2)",
+     "wp": "https://en.wikipedia.org/wiki/Suzaku_(satellite)",
+     "band": "X-ray",
+     "agency": "JAXA & NASA",
+     "launch": "10 Jul 2005",
+     "lk": 20050710,
+     "end": "2 Sep 2015",
+     "ek": 20150902,
+     "where": "Earth orbit (550km)"
+    },
+    {
+     "name": "Astrorivelatore Gamma ad Immagini Leggero (AGILE)",
+     "wp": "https://en.wikipedia.org/wiki/AGILE_(satellite)",
+     "band": "X-ray",
+     "agency": "ISA",
+     "launch": "23 Apr 2007",
+     "lk": 20070423,
+     "end": "18 Jan 2024",
+     "ek": 20240118,
+     "where": "Earth orbit (524–553km)"
+    },
+    {
+     "name": "Nuclear Spectroscopic Telescope Array (NuSTAR)",
+     "wp": "https://en.wikipedia.org/wiki/NuSTAR",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "13 Jun 2012",
+     "lk": 20120613,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (603.5km)"
+    },
+    {
+     "name": "AstroSat",
+     "wp": "https://en.wikipedia.org/wiki/AstroSat",
+     "band": "X-ray",
+     "agency": "ISRO",
+     "launch": "28 Sep 2015",
+     "lk": 20150928,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (600–650km)"
+    },
+    {
+     "name": "Hitomi (Astro-H)",
+     "wp": "https://en.wikipedia.org/wiki/Hitomi_(satellite)",
+     "band": "X-ray",
+     "agency": "JAXA",
+     "launch": "17 Feb 2016",
+     "lk": 20160217,
+     "end": "28 Apr 2016",
+     "ek": 20160428,
+     "where": "Earth orbit (575km)"
+    },
+    {
+     "name": "Mikhailo Lomonosov",
+     "wp": "https://en.wikipedia.org/wiki/Mikhailo_Lomonosov_(satellite)",
+     "band": "X-ray",
+     "agency": "Moscow State University",
+     "launch": "28 Apr 2016",
+     "lk": 20160428,
+     "end": "30 Jun 2018",
+     "ek": 20180630,
+     "where": "Earth orbit (478–493km)"
+    },
+    {
+     "name": "Neutron Star Interior Composition Explorer (NICER)",
+     "wp": "https://en.wikipedia.org/wiki/Neutron_Star_Interior_Composition_Explorer",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "7 Jun 2017",
+     "lk": 20170607,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "International Space Station"
+    },
+    {
+     "name": "Hard X-ray Modulation Telescope (HXMT)",
+     "wp": "https://en.wikipedia.org/wiki/Hard_X-ray_Modulation_Telescope",
+     "band": "X-ray",
+     "agency": "CNSA & CAS",
+     "launch": "14 Jun 2017",
+     "lk": 20170614,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Low Earth orbit (545–554.1km)"
+    },
+    {
+     "name": "Spektr-RG",
+     "wp": "https://en.wikipedia.org/wiki/Spektr-RG",
+     "band": "X-ray",
+     "agency": "RSRI & MPE",
+     "launch": "Jul 13, 2019",
+     "lk": 20190000,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun-Earth L2"
+    },
+    {
+     "name": "Imaging X-ray Polarimetry Explorer (IXPE)",
+     "wp": "https://en.wikipedia.org/wiki/IXPE",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "9 Dec 2021",
+     "lk": 20211209,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (540km)"
+    },
+    {
+     "name": "Lobster Eye Imager for Astronomy (LEIA)",
+     "wp": "https://en.wikipedia.org/wiki/Lobster_Eye_Imager_for_Astronomy",
+     "band": "X-ray",
+     "agency": "CAS",
+     "launch": "27 Jul 2022",
+     "lk": 20220727,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "X-ray Imaging and Spectroscopy Mission (XRISM)",
+     "wp": "https://en.wikipedia.org/wiki/XRISM",
+     "band": "X-ray",
+     "agency": "JAXA & NASA",
+     "launch": "7 Sep 2023",
+     "lk": 20230907,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (550km)"
+    },
+    {
+     "name": "X-ray Polarimeter Satellite (XPoSat)",
+     "wp": "https://en.wikipedia.org/wiki/X-ray_Polarimeter_Satellite",
+     "band": "X-ray",
+     "agency": "ISRO & RRI",
+     "launch": "1 Jan 2024",
+     "lk": 20240101,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (638–653km)"
+    },
+    {
+     "name": "Einstein Probe",
+     "wp": "https://en.wikipedia.org/wiki/Einstein_Probe",
+     "band": "X-ray",
+     "agency": "CAS & ESA & MPE",
+     "launch": "9 Jan 2024",
+     "lk": 20240109,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (581–593km)"
+    },
+    {
+     "name": "Space Variable Objects Monitor (SVOM)",
+     "wp": "https://en.wikipedia.org/wiki/Space_Variable_Objects_Monitor",
+     "band": "X-ray",
+     "agency": "CNSA & CNES",
+     "launch": "22 Jun 2024",
+     "lk": 20240622,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (625–625km)"
+    },
+    {
+     "name": "BlackCAT",
+     "wp": "https://en.wikipedia.org/wiki/BlackCAT",
+     "band": "X-ray",
+     "agency": "NASA",
+     "launch": "11 Jan 2026",
+     "lk": 20260111,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Geocentric orbit"
+    },
+    {
+     "name": "OAO-2 (Stargazer)",
+     "wp": "https://en.wikipedia.org/wiki/Orbiting_Astronomical_Observatory_2",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "7 Dec 1968",
+     "lk": 19681207,
+     "end": "Jan 1973",
+     "ek": 19730100,
+     "where": "Earth orbit (749–758km)"
+    },
+    {
+     "name": "Orion 1 and Orion 2 Space Observatories",
+     "wp": "https://en.wikipedia.org/wiki/Orion_(space_telescope)",
+     "band": "Ultraviolet",
+     "agency": "USSR",
+     "launch": "19 Apr 1971 (Orion 1); (Orion 2) 18 Dec 1973",
+     "lk": 19710419,
+     "end": "1971; 1973",
+     "ek": 19710000,
+     "where": "Earth orbit (Orion 1: 200–222km; Orion 2: 188–247km)"
+    },
+    {
+     "name": "Far Ultraviolet Camera/Spectrograph (UVC)",
+     "wp": "https://en.wikipedia.org/wiki/Far_Ultraviolet_Camera/Spectrograph",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "16 Apr 1972",
+     "lk": 19720416,
+     "end": "23 Apr 1972",
+     "ek": 19720423,
+     "where": "Descartes Highlands on lunar surface"
+    },
+    {
+     "name": "OAO-3 Copernicus",
+     "wp": "https://en.wikipedia.org/wiki/Orbiting_Astronomical_Observatory",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "21 Aug 1972",
+     "lk": 19720821,
+     "end": "Feb 1981",
+     "ek": 19810200,
+     "where": "Earth orbit (713–724km)"
+    },
+    {
+     "name": "Astronomical Netherlands Satellite (ANS)",
+     "wp": "https://en.wikipedia.org/wiki/Astronomical_Netherlands_Satellite",
+     "band": "Ultraviolet",
+     "agency": "SRON",
+     "launch": "30 Aug 1974",
+     "lk": 19740830,
+     "end": "Jun 1976",
+     "ek": 19760600,
+     "where": "Earth orbit (266–1176km)"
+    },
+    {
+     "name": "International Ultraviolet Explorer (IUE)",
+     "wp": "https://en.wikipedia.org/wiki/International_Ultraviolet_Explorer",
+     "band": "Ultraviolet",
+     "agency": "ESA & NASA & SERC",
+     "launch": "26 Jan 1978",
+     "lk": 19780126,
+     "end": "30 Sep 1996",
+     "ek": 19960930,
+     "where": "Earth orbit (32,050–52,254km)"
+    },
+    {
+     "name": "Astron",
+     "wp": "https://en.wikipedia.org/wiki/Astron_(spacecraft)",
+     "band": "Ultraviolet",
+     "agency": "IKI",
+     "launch": "23 Mar 1983",
+     "lk": 19830323,
+     "end": "Jun 1989",
+     "ek": 19890600,
+     "where": "Earth orbit (2,000–200,000km)"
+    },
+    {
+     "name": "Hubble Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+     "band": "Ultraviolet",
+     "agency": "NASA & ESA",
+     "launch": "24 Apr 1990",
+     "lk": 19900424,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (586–610km)"
+    },
+    {
+     "name": "Broad Band X-ray Telescope / Astro 1",
+     "wp": "https://en.wikipedia.org/wiki/Broad_Band_X-ray_Telescope",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "2 Dec 1990",
+     "lk": 19901202,
+     "end": "11 Dec 1990",
+     "ek": 19901211,
+     "where": "Earth orbit (500km)"
+    },
+    {
+     "name": "Extreme Ultraviolet Explorer (EUVE)",
+     "wp": "https://en.wikipedia.org/wiki/Extreme_Ultraviolet_Explorer",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "7 Jun 1992",
+     "lk": 19920607,
+     "end": "31 Jan 2001",
+     "ek": 20010131,
+     "where": "Earth orbit (515–527km)"
+    },
+    {
+     "name": "Astro 2",
+     "wp": "https://en.wikipedia.org/wiki/STS-67",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "2 Mar 1995",
+     "lk": 19950302,
+     "end": "18 Mar 1995",
+     "ek": 19950318,
+     "where": "Earth orbit (349–363km)"
+    },
+    {
+     "name": "Far Ultraviolet Spectroscopic Explorer (FUSE)",
+     "wp": "https://en.wikipedia.org/wiki/Far_Ultraviolet_Spectroscopic_Explorer",
+     "band": "Ultraviolet",
+     "agency": "NASA & CNES & CSA",
+     "launch": "24 Jun 1999",
+     "lk": 19990624,
+     "end": "12 Jul 2007",
+     "ek": 20070712,
+     "where": "Earth orbit (752–767km)"
+    },
+    {
+     "name": "Cosmic Hot Interstellar Spectrometer (CHIPS)",
+     "wp": "https://en.wikipedia.org/wiki/Cosmic_Hot_Interstellar_Spectrometer",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "13 Jan 2003",
+     "lk": 20030113,
+     "end": "11 Apr 2008",
+     "ek": 20080411,
+     "where": "Earth orbit (578–594km)"
+    },
+    {
+     "name": "Galaxy Evolution Explorer (GALEX)",
+     "wp": "https://en.wikipedia.org/wiki/GALEX",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "28 Apr 2003",
+     "lk": 20030428,
+     "end": "28 Jun 2013",
+     "ek": 20130628,
+     "where": "Earth orbit (691–697km)"
+    },
+    {
+     "name": "Korea Advanced Institute of Science and Technology Satellite 4 (Kaistsat 4)",
+     "wp": "https://en.wikipedia.org/wiki/STSat-1",
+     "band": "Ultraviolet",
+     "agency": "KARI",
+     "launch": "27 Sep 2003",
+     "lk": 20030927,
+     "end": "2007?",
+     "ek": 20070000,
+     "where": "Earth orbit (675–695km)"
+    },
+    {
+     "name": "Neil Gehrels Swift Observatory (Swift)",
+     "wp": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "20 Nov 2004",
+     "lk": 20041120,
+     "end": "23 Oct 2026",
+     "ek": 20261023,
+     "where": "Earth orbit (585–604km)"
+    },
+    {
+     "name": "Interface Region Imaging Spectrograph (IRIS)",
+     "wp": "https://en.wikipedia.org/wiki/Interface_Region_Imaging_Spectrograph",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "27 Jun 2013",
+     "lk": 20130627,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (387–415km)"
+    },
+    {
+     "name": "Hisaki (SPRINT-A)",
+     "wp": "https://en.wikipedia.org/wiki/Hisaki_(satellite)",
+     "band": "Ultraviolet",
+     "agency": "JAXA",
+     "launch": "14 Sep 2013",
+     "lk": 20130914,
+     "end": "8 December 2023",
+     "ek": 20231208,
+     "where": "Earth orbit (957–1151km)"
+    },
+    {
+     "name": "Venus Spectral Rocket Experiment",
+     "wp": "https://en.wikipedia.org/wiki/Venus_Spectral_Rocket_Experiment",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "26 Nov 2013",
+     "lk": 20131126,
+     "end": "reusable",
+     "ek": null,
+     "where": "Suborbital to 300km"
+    },
+    {
+     "name": "Lunar-based ultraviolet telescope (LUT)",
+     "wp": "https://en.wikipedia.org/wiki/Chang'e_3#Lunar-based_ultraviolet_telescope_(LUT)",
+     "band": "Ultraviolet",
+     "agency": "CNSA",
+     "launch": "1 Dec 2013",
+     "lk": 20131201,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Lunar surface (On Chang'e 3 lander)"
+    },
+    {
+     "name": "AstroSat",
+     "wp": "https://en.wikipedia.org/wiki/AstroSat",
+     "band": "Ultraviolet",
+     "agency": "ISRO",
+     "launch": "28 Sep 2015",
+     "lk": 20150928,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (600–650km)"
+    },
+    {
+     "name": "Spatial Heterodyne Interferometric Emission Line Dynamics Spectrometer (SHIELDS)",
+     "wp": "https://en.wikipedia.org/wiki/SHIELDS",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "19 Apr 2021",
+     "lk": 20210419,
+     "end": "19 Apr 2021",
+     "ek": 20210419,
+     "where": "Suborbital to 284.8 km"
+    },
+    {
+     "name": "Colorado Ultraviolet Transit Experiment (CUTE)",
+     "wp": "https://en.wikipedia.org/wiki/Colorado_Ultraviolet_Transit_Experiment",
+     "band": "Ultraviolet",
+     "agency": "NASA, Colorado University",
+     "launch": "27 Sep 2021",
+     "lk": 20210927,
+     "end": "",
+     "ek": 99999999,
+     "where": "nearly Sun-synchronous orbit with a ~90 minute orbital period"
+    },
+    {
+     "name": "Carruthers Geocorona Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Carruthers_Geocorona_Observatory",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "24 Sep 2025",
+     "lk": 20250924,
+     "end": "",
+     "ek": 99999999,
+     "where": "L1 Lagrange point"
+    },
+    {
+     "name": "SPARCS",
+     "wp": "https://en.wikipedia.org/wiki/SPARCS",
+     "band": "Ultraviolet",
+     "agency": "NASA",
+     "launch": "11 Jan 2026",
+     "lk": 20260111,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Geocentric orbit"
+    },
+    {
+     "name": "Hipparcos",
+     "wp": "https://en.wikipedia.org/wiki/Hipparcos",
+     "band": "Visible light",
+     "agency": "ESA",
+     "launch": "8 Aug 1989",
+     "lk": 19890808,
+     "end": "Mar 1993",
+     "ek": 19930300,
+     "where": "Earth orbit (223–35,632km)"
+    },
+    {
+     "name": "Hubble Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
+     "band": "Visible light",
+     "agency": "NASA & ESA",
+     "launch": "24 Apr 1990",
+     "lk": 19900424,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (586.47–610.44km)"
+    },
+    {
+     "name": "MOST",
+     "wp": "https://en.wikipedia.org/wiki/Microvariability_and_Oscillations_of_STars_telescope",
+     "band": "Visible light",
+     "agency": "CSA",
+     "launch": "30 Jun 2003",
+     "lk": 20030630,
+     "end": "Mar 2019",
+     "ek": 20190300,
+     "where": "Earth orbit (819–832km)"
+    },
+    {
+     "name": "Neil Gehrels Swift Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Neil_Gehrels_Swift_Observatory",
+     "band": "Visible light",
+     "agency": "NASA",
+     "launch": "20 Nov 2004",
+     "lk": 20041120,
+     "end": "23 Oct 2026",
+     "ek": 20261023,
+     "where": "Earth orbit (585–604km)"
+    },
+    {
+     "name": "COROT",
+     "wp": "https://en.wikipedia.org/wiki/COROT",
+     "band": "Visible light",
+     "agency": "CNES & ESA",
+     "launch": "27 Dec 2006",
+     "lk": 20061227,
+     "end": "2013",
+     "ek": 20130000,
+     "where": "Earth orbit (872–884km)"
+    },
+    {
+     "name": "Kepler",
+     "wp": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+     "band": "Visible light",
+     "agency": "NASA",
+     "launch": "6 Mar 2009",
+     "lk": 20090306,
+     "end": "30 Oct 2018",
+     "ek": 20181030,
+     "where": "Earth-trailing heliocentric orbit"
+    },
+    {
+     "name": "BRITE constellation",
+     "wp": "https://en.wikipedia.org/wiki/BRITE",
+     "band": "Visible light",
+     "agency": "Austria, Canada, Poland",
+     "launch": "25 Feb 2013 - 19 Aug 2014",
+     "lk": 20130225,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit"
+    },
+    {
+     "name": "Near Earth Object Surveillance Satellite (NEOSSat)",
+     "wp": "https://en.wikipedia.org/wiki/Near_Earth_Object_Surveillance_Satellite",
+     "band": "Visible light",
+     "agency": "CSA, DRDC",
+     "launch": "25 Feb 2013",
+     "lk": 20130225,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun-synchronous Earth orbit (776–792km)"
+    },
+    {
+     "name": "Gaia (astrometry)",
+     "wp": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+     "band": "Visible light",
+     "agency": "ESA",
+     "launch": "19 Dec 2013",
+     "lk": 20131219,
+     "end": "27 Mar 2025",
+     "ek": 20250327,
+     "where": "Sun- Earth L2 Lagrange point"
+    },
+    {
+     "name": "AstroSat",
+     "wp": "https://en.wikipedia.org/wiki/Astrosat",
+     "band": "Visible light",
+     "agency": "ISRO",
+     "launch": "28 Sep 2015",
+     "lk": 20150928,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (600–650km)"
+    },
+    {
+     "name": "Transiting Exoplanet Survey Satellite (TESS)",
+     "wp": "https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite",
+     "band": "Visible light",
+     "agency": "NASA",
+     "launch": "18 Apr 2018",
+     "lk": 20180418,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "High Earth Orbit"
+    },
+    {
+     "name": "CHEOPS",
+     "wp": "https://en.wikipedia.org/wiki/CHEOPS",
+     "band": "Visible light",
+     "agency": "ESA",
+     "launch": "18 Dec 2019",
+     "lk": 20191218,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun-synchronous orbit"
+    },
+    {
+     "name": "ILO-X",
+     "wp": "https://en.wikipedia.org/wiki/International_Lunar_Observatory#ILO-X_precursor",
+     "band": "Visible light",
+     "agency": "ILOA",
+     "launch": "15 Feb 2024",
+     "lk": 20240215,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Lunar surface"
+    },
+    {
+     "name": "Space Variable Objects Monitor (SVOM)",
+     "wp": "https://en.wikipedia.org/wiki/Space_Variable_Objects_Monitor",
+     "band": "Visible light",
+     "agency": "CNSA & CNES",
+     "launch": "22 Jun 2024",
+     "lk": 20240622,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (625–625km)"
+    },
+    {
+     "name": "Nancy Grace Roman Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+     "band": "Visible light",
+     "agency": "NASA",
+     "launch": "30 Aug 2026",
+     "lk": 20260830,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "IRAS",
+     "wp": "https://en.wikipedia.org/wiki/IRAS",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "25 Jan 1983",
+     "lk": 19830125,
+     "end": "21 Nov 1983",
+     "ek": 19831121,
+     "where": "Earth orbit (889–903km)"
+    },
+    {
+     "name": "Infrared Telescope in Space",
+     "wp": "https://en.wikipedia.org/wiki/Infrared_Telescope_in_Space",
+     "band": "Infrared and submillimetre",
+     "agency": "ISAS & NASDA",
+     "launch": "18 Mar 1995",
+     "lk": 19950318,
+     "end": "25 Apr 1995",
+     "ek": 19950425,
+     "where": "Earth orbit (486km)"
+    },
+    {
+     "name": "Infrared Space Observatory (ISO)",
+     "wp": "https://en.wikipedia.org/wiki/Infrared_Space_Observatory",
+     "band": "Infrared and submillimetre",
+     "agency": "ESA",
+     "launch": "17 Nov 1995",
+     "lk": 19951117,
+     "end": "16 May 1998",
+     "ek": 19980516,
+     "where": "Earth orbit (1000–70500km)"
+    },
+    {
+     "name": "Midcourse Space Experiment (MSX)",
+     "wp": "https://en.wikipedia.org/wiki/Midcourse_Space_Experiment",
+     "band": "Infrared and submillimetre",
+     "agency": "USN",
+     "launch": "24 Apr 1996",
+     "lk": 19960424,
+     "end": "26 Feb 1997",
+     "ek": 19970226,
+     "where": "Earth orbit (900km)"
+    },
+    {
+     "name": "Submillimeter Wave Astronomy Satellite (SWAS)",
+     "wp": "https://en.wikipedia.org/wiki/Submillimeter_Wave_Astronomy_Satellite",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "6 Dec 1998",
+     "lk": 19981206,
+     "end": "Last used in 2005",
+     "ek": 20050000,
+     "where": "Earth orbit (638–651km)"
+    },
+    {
+     "name": "Wide Field Infrared Explorer (WIRE)",
+     "wp": "https://en.wikipedia.org/wiki/Wide_Field_Infrared_Explorer",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "5 Mar 1999",
+     "lk": 19990305,
+     "end": "no observations",
+     "ek": null,
+     "where": "Re-entered May 10, 2011"
+    },
+    {
+     "name": "Spitzer Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Spitzer_Space_Telescope",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "25 Aug 2003",
+     "lk": 20030825,
+     "end": "30 Jan 2020",
+     "ek": 20200130,
+     "where": "Solar orbit (0.98–1.02 AU)"
+    },
+    {
+     "name": "Akari (Astro-F)",
+     "wp": "https://en.wikipedia.org/wiki/Akari_(satellite)",
+     "band": "Infrared and submillimetre",
+     "agency": "JAXA",
+     "launch": "21 Feb 2006",
+     "lk": 20060221,
+     "end": "24 Nov 2011",
+     "ek": 20111124,
+     "where": "Earth orbit (586.47–610.44km)"
+    },
+    {
+     "name": "Herschel Space Observatory",
+     "wp": "https://en.wikipedia.org/wiki/Herschel_Space_Observatory",
+     "band": "Infrared and submillimetre",
+     "agency": "ESA & NASA",
+     "launch": "14 May 2009",
+     "lk": 20090514,
+     "end": "29 Apr 2013",
+     "ek": 20130429,
+     "where": "Sun- Earth L2 Lagrange point"
+    },
+    {
+     "name": "Wide-field Infrared Survey Explorer (WISE)",
+     "wp": "https://en.wikipedia.org/wiki/Wide-field_Infrared_Survey_Explorer",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "14 Dec 2009",
+     "lk": 20091214,
+     "end": "(hibernation Feb 2011 – Aug 2013) Last contact 31 July 2024",
+     "ek": 20110200,
+     "where": "Earth orbit (500km)"
+    },
+    {
+     "name": "CHEOPS",
+     "wp": "https://en.wikipedia.org/wiki/CHEOPS",
+     "band": "Infrared and submillimetre",
+     "agency": "ESA",
+     "launch": "18 Dec 2019",
+     "lk": 20191218,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun-synchronous orbit"
+    },
+    {
+     "name": "James Webb Space Telescope (JWST)",
+     "wp": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA/ ESA/ CSA",
+     "launch": "25 Dec 2021",
+     "lk": 20211225,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun– Earth L2 Lagrange point"
+    },
+    {
+     "name": "Euclid",
+     "wp": "https://en.wikipedia.org/wiki/Euclid_(spacecraft)",
+     "band": "Infrared and submillimetre",
+     "agency": "ESA",
+     "launch": "1 Jul 2023",
+     "lk": 20230701,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "SPHEREx",
+     "wp": "https://en.wikipedia.org/wiki/SPHEREx",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "11 Mar 2025",
+     "lk": 20250311,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit"
+    },
+    {
+     "name": "Pandora",
+     "wp": "https://en.wikipedia.org/wiki/Pandora_(spacecraft)",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "11 Jan 2026",
+     "lk": 20260111,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Geocentric orbit"
+    },
+    {
+     "name": "Nancy Grace Roman Space Telescope",
+     "wp": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope",
+     "band": "Infrared and submillimetre",
+     "agency": "NASA",
+     "launch": "30 Aug 2026",
+     "lk": 20260830,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "Cosmic Background Explorer (COBE)",
+     "wp": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer_(COBE)",
+     "band": "Microwave",
+     "agency": "NASA",
+     "launch": "18 Nov 1989",
+     "lk": 19891118,
+     "end": "23 Dec 1993",
+     "ek": 19931223,
+     "where": "Earth orbit (900km)"
+    },
+    {
+     "name": "Odin",
+     "wp": "https://en.wikipedia.org/wiki/Odin_(satellite)",
+     "band": "Microwave",
+     "agency": "Swedish Space Corporation",
+     "launch": "20 Feb 2001",
+     "lk": 20010220,
+     "end": "3 Aug 2026",
+     "ek": 20260803,
+     "where": "Earth orbit (622km)"
+    },
+    {
+     "name": "WMAP",
+     "wp": "https://en.wikipedia.org/wiki/WMAP",
+     "band": "Microwave",
+     "agency": "NASA",
+     "launch": "30 Jun 2001",
+     "lk": 20010630,
+     "end": "Oct 2010",
+     "ek": 20101000,
+     "where": "Sun- Earth L2 Lagrange point"
+    },
+    {
+     "name": "Planck",
+     "wp": "https://en.wikipedia.org/wiki/Planck_(spacecraft)",
+     "band": "Microwave",
+     "agency": "ESA",
+     "launch": "14 May 2009",
+     "lk": 20090514,
+     "end": "Oct 2013",
+     "ek": 20131000,
+     "where": "Sun- Earth L2 Lagrange point"
+    },
+    {
+     "name": "Highly Advanced Laboratory for Communications and Astronomy (HALCA, VSOP or MUSES-B)",
+     "wp": "https://en.wikipedia.org/wiki/HALCA",
+     "band": "Radio",
+     "agency": "ISAS",
+     "launch": "12 Feb 1997",
+     "lk": 19970212,
+     "end": "30 Nov 2005",
+     "ek": 20051130,
+     "where": "Earth orbit (560–21,400km)"
+    },
+    {
+     "name": "Spektr-R (RadioAstron)",
+     "wp": "https://en.wikipedia.org/wiki/Spektr-R",
+     "band": "Radio",
+     "agency": "ASC LPI",
+     "launch": "18 Jul 2011",
+     "lk": 20110718,
+     "end": "11 Jan 2019",
+     "ek": 20190111,
+     "where": "Earth orbit (10,000–390,000km)"
+    },
+    {
+     "name": "Proton-1",
+     "wp": "https://en.wikipedia.org/wiki/Proton_satellite",
+     "band": "Particle detection",
+     "agency": "USSR",
+     "launch": "16 Jul 1965",
+     "lk": 19650716,
+     "end": "11 Oct 1965",
+     "ek": 19651011,
+     "where": "Earth orbit (589–183km)"
+    },
+    {
+     "name": "Proton-2",
+     "wp": "https://en.wikipedia.org/wiki/Proton_satellite",
+     "band": "Particle detection",
+     "agency": "USSR",
+     "launch": "2 Nov 1965",
+     "lk": 19651102,
+     "end": "6 Feb 1966",
+     "ek": 19660206,
+     "where": "Earth orbit (637–191km)"
+    },
+    {
+     "name": "High Energy Astronomy Observatory 3 (HEAO 3)",
+     "wp": "https://en.wikipedia.org/wiki/High_Energy_Astronomy_Observatory_3",
+     "band": "Particle detection",
+     "agency": "NASA",
+     "launch": "20 Sep 1979",
+     "lk": 19790920,
+     "end": "29 May 1981",
+     "ek": 19810529,
+     "where": "Earth orbit (486.4–504.9km)"
+    },
+    {
+     "name": "SAMPEX",
+     "wp": "https://en.wikipedia.org/wiki/Solar_Anomalous_and_Magnetospheric_Particle_Explorer",
+     "band": "Particle detection",
+     "agency": "NASA / DE",
+     "launch": "3 Jul 1992",
+     "lk": 19920703,
+     "end": "30 Jun 2004",
+     "ek": 20040630,
+     "where": "Earth orbit (512–687km)"
+    },
+    {
+     "name": "Alpha Magnetic Spectrometer 01 (AMS-01)",
+     "wp": "https://en.wikipedia.org/wiki/AMS-01",
+     "band": "Particle detection",
+     "agency": "NASA",
+     "launch": "2 Jun 1998",
+     "lk": 19980602,
+     "end": "12 Jun 1998",
+     "ek": 19980612,
+     "where": "Earth orbit (296km)"
+    },
+    {
+     "name": "Payload for Antimatter Matter Exploration and Light-nuclei Astrophysics (PAMELA)",
+     "wp": "https://en.wikipedia.org/wiki/Payload_for_Antimatter_Matter_Exploration_and_Light-nuclei_Astrophysics",
+     "band": "Particle detection",
+     "agency": "ISA, INFN, RSA, DLR & SNSB",
+     "launch": "15 May 2006",
+     "lk": 20060515,
+     "end": "7 Feb 2016",
+     "ek": 20160207,
+     "where": "Earth orbit (350–610km)"
+    },
+    {
+     "name": "IBEX",
+     "wp": "https://en.wikipedia.org/wiki/IBEX",
+     "band": "Particle detection",
+     "agency": "NASA",
+     "launch": "19 Oct 2008",
+     "lk": 20081019,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (86,000–259,000km)"
+    },
+    {
+     "name": "Alpha Magnetic Spectrometer 02 (AMS-02)",
+     "wp": "https://en.wikipedia.org/wiki/Alpha_Magnetic_Spectrometer",
+     "band": "Particle detection",
+     "agency": "NASA",
+     "launch": "16 May 2011",
+     "lk": 20110516,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (353km) on ISS"
+    },
+    {
+     "name": "Calorimetric Electron Telescope (CALET)",
+     "wp": "https://en.wikipedia.org/wiki/Calorimetric_Electron_Telescope",
+     "band": "Particle detection",
+     "agency": "JAXA",
+     "launch": "19 Oct 2015",
+     "lk": 20151019,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (353km) on ISS"
+    },
+    {
+     "name": "Dark Matter Particle Explorer (DAMPE)",
+     "wp": "https://en.wikipedia.org/wiki/Dark_Matter_Particle_Explorer",
+     "band": "Particle detection",
+     "agency": "CNSA & CAS",
+     "launch": "17 Dec 2015",
+     "lk": 20151217,
+     "end": "Still working",
+     "ek": 99999999,
+     "where": "Earth orbit (500km)"
+    },
+    {
+     "name": "Lunar Surface Gravimeter",
+     "wp": "https://en.wikipedia.org/wiki/Lunar_Surface_Gravimeter",
+     "band": "Gravitational waves",
+     "agency": "NASA",
+     "launch": "7 Dec 1972",
+     "lk": 19721207,
+     "end": "14 Dec 1972",
+     "ek": 19721214,
+     "where": "Taurus–Littrow"
+    }
+   ]
+  },
+  {
+   "id": "tr-scopes-next",
+   "heading": "Planned launches",
+   "note": "Telescopes the list gives as still to be launched.",
+   "sort": "when",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Telescope",
+     "link": "wp"
+    },
+    {
+     "k": "agency",
+     "label": "Space agency"
+    },
+    {
+     "k": "band",
+     "label": "Observes"
+    },
+    {
+     "k": "when",
+     "label": "Planned launch",
+     "sortk": "wk"
+    },
+    {
+     "k": "where",
+     "label": "Location"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Gamma-ray Transients Monitor",
+     "wp": "https://en.wikipedia.org/wiki/Gamma-ray_Transients_Monitor",
+     "agency": "TASA",
+     "band": "Gamma ray",
+     "when": "2026",
+     "wk": 20260000,
+     "where": ""
+    },
+    {
+     "name": "Xuntian",
+     "wp": "https://en.wikipedia.org/wiki/Xuntian",
+     "agency": "CNSA/ CAS",
+     "band": "Visible light/ Terahertz radiation",
+     "when": "2026",
+     "wk": 20260000,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "Aspera",
+     "wp": "https://en.wikipedia.org/wiki/Aspera_(spacecraft)",
+     "agency": "NASA",
+     "band": "UV",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "CubeSpec",
+     "wp": "https://en.wikipedia.org/wiki/CubeSpec",
+     "agency": "ESA",
+     "band": "Visible light/ UV",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "PLATO",
+     "wp": "https://en.wikipedia.org/wiki/PLATO_(spacecraft)",
+     "agency": "ESA",
+     "band": "Visible light (planet transits)",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "ULTRASAT",
+     "wp": "https://en.wikipedia.org/wiki/ULTRASAT",
+     "agency": "Israel Space Agency",
+     "band": "Near-ultraviolet",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "Compton Spectrometer and Imager",
+     "wp": "https://en.wikipedia.org/wiki/Compton_Spectrometer_and_Imager",
+     "agency": "NASA",
+     "band": "Soft gamma-rays",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "NEO Surveyor",
+     "wp": "https://en.wikipedia.org/wiki/NEO_Surveyor",
+     "agency": "NASA",
+     "band": "Infrared (Near-Earth object detection)",
+     "when": "2027",
+     "wk": 20270000,
+     "where": "Sun–Earth L1 Lagrange point"
+    },
+    {
+     "name": "ARIEL",
+     "wp": "https://en.wikipedia.org/wiki/ARIEL",
+     "agency": "ESA",
+     "band": "Visible light/ Near-infrared",
+     "when": "2029",
+     "wk": 20290000,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "UVEX",
+     "wp": "https://en.wikipedia.org/wiki/UVEX",
+     "agency": "NASA",
+     "band": "Ultraviolet",
+     "when": "2030",
+     "wk": 20300000,
+     "where": "Highly elliptical orbit"
+    },
+    {
+     "name": "ARRAKIHS",
+     "wp": "https://en.wikipedia.org/wiki/ARRAKIHS",
+     "agency": "ESA",
+     "band": "Visible light/ Near-infrared",
+     "when": "2030",
+     "wk": 20300000,
+     "where": "Low Earth orbit"
+    },
+    {
+     "name": "Taiji",
+     "wp": "https://en.wikipedia.org/wiki/Taiji_Program_in_Space",
+     "agency": "CNSA/ CAS",
+     "band": "Gravitational waves",
+     "when": "2033",
+     "wk": 20330000,
+     "where": "Heliocentric orbit"
+    },
+    {
+     "name": "PRIMA",
+     "wp": "https://en.wikipedia.org/wiki/PRIMA_(space_telescope)",
+     "agency": "NASA",
+     "band": "Far infrared",
+     "when": "2033",
+     "wk": 20330000,
+     "where": "Sun-Earth L2 orbit"
+    },
+    {
+     "name": "NEOMIR",
+     "wp": "https://en.wikipedia.org/wiki/NEOMIR",
+     "agency": "ESA",
+     "band": "Infrared (Near-Earth object detection)",
+     "when": "2030s",
+     "wk": 20300000,
+     "where": "Sun–Earth L1 Lagrange point"
+    },
+    {
+     "name": "Athena",
+     "wp": "https://en.wikipedia.org/wiki/Advanced_Telescope_for_High_Energy_Astrophysics",
+     "agency": "ESA/ NASA/ JAXA",
+     "band": "X-rays",
+     "when": "2037",
+     "wk": 20370000,
+     "where": "Sun–Earth L2 Lagrange point"
+    },
+    {
+     "name": "LISA",
+     "wp": "https://en.wikipedia.org/wiki/Laser_Interferometer_Space_Antenna",
+     "agency": "ESA",
+     "band": "Gravitational waves",
+     "when": "2037",
+     "wk": 20370000,
+     "where": "Heliocentric orbit"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "observatory.html",
+   "Observatory"
+  ],
+  [
+   "cosmos-largest-stars.html",
+   "The Largest Stars"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of space telescopes",
+   "https://en.wikipedia.org/wiki/List_of_space_telescopes"
+  ]
+ ]
+}

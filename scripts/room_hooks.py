@@ -6,6 +6,10 @@ HOOKS = {
  'milky-way': 'Sunlight takes about eight minutes to reach Earth, but light needs about 100,000 years to cross the Milky Way. Where in the galaxy are we?',
  'observatory': 'The sky is divided into exactly 88 official constellations. Which ones can you see from where you live tonight?',
  'cosmic-scale-universe': 'An atom is mostly empty space. How many steps of ten does it take to get from an atom to the observable universe?',
+ 'cosmos-meteor-showers': 'The Geminids can bring 150 meteors an hour at their peak in December. Which shower is next?',
+ 'cosmos-impact-craters': 'Vredefort in South Africa is about 160 km across and about 2,023 million years old. Where did the other rocks from space land?',
+ 'cosmos-space-telescopes': 'The first telescope in this list went into space in July 1965. How many are still working?',
+ 'cosmos-largest-stars': 'The biggest radius in the Milky Way list is about 1,840 times the Sun\u2019s. Which stars come close?',
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',
  'nobel-science-history': 'Marie Curie is the only person to win Nobel Prizes in two different sciences. Who else has won the prize twice?',
@@ -152,6 +156,9 @@ HOOKS = {
  # 16 Conquerors, Empires & Military History
  'conquerors': 'At its height the Mongol Empire was the largest contiguous land empire in history. How far did the great campaigns reach?',
  'military-vehicles': 'The first tanks went into battle in 1916. How have armoured vehicles changed since?',
+ 'war-largest-empires': 'At its height in 1920 the British Empire controlled about a quarter of the world\u2019s land. Which empires came closest?',
+ 'war-death-toll': 'World War II killed an estimated 70 to 85 million people. Which other wars cost the most lives?',
+ 'war-armed-forces': 'More than two million people serve full-time in China\u2019s armed forces. How do other countries compare?',
  # 17 Global Brands & Industry
  'global-companies': 'Some of the world\'s oldest companies have traded for more than a thousand years. Which firms became global icons?',
  'economic-ideas': 'The Nobel memorial prize in economics was first awarded in 1969. Which ideas has it honoured?',

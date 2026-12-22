@@ -158,7 +158,7 @@ WINGS = [
 
 # Every room's wing. Pages not listed stay in Wing 0 (Atrium & Visitor Services).
 ROOMS = {
-    1: 'solar-system milky-way observatory cosmic-scale-universe',
+    1: 'solar-system milky-way observatory cosmic-scale-universe cosmos-meteor-showers cosmos-impact-craters cosmos-space-telescopes cosmos-largest-stars',
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units',
     3: 'animals animals-az animal-atlas animal fossils lost-worlds',
     4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics',
@@ -178,7 +178,7 @@ ROOMS = {
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '
          'awards-coverage-desk awards-inventory awards-quality awards-booker-ledger awards-international-booker-chronicle awards-globes-2024-2026 '
          'awards-2024-2025-film-source-check awards-pritzker-chronicle'),
-    16: 'conquerors military-vehicles',
+    16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces',
     17: 'global-companies economic-ideas brands',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',

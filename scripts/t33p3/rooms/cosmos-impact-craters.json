@@ -1,0 +1,2170 @@
+{
+ "slug": "cosmos-impact-craters",
+ "wing": 1,
+ "title": "Impact Craters on Earth",
+ "desc": "The 204 confirmed impact structures in the English Wikipedia list, from craters a few thousand years old to scars two billion years old, with their size, age and place.",
+ "read": "22 December 2026",
+ "lede": "The widest confirmed impact structure in this list, Vredefort in South Africa, measures about 160 km across and is about 2,023 million years old. Chicxulub in Mexico, about 150 km across, was made about 66 million years ago. This room lists 204 confirmed impact structures by size and age, and where on Earth they have been found.",
+ "notice": "Every entry comes from the English Wikipedia list of impact structures on Earth (revision of 20 December 2026), read on 22 December 2026. The list says that for eroded or buried craters the diameter is usually the best estimate of the original rim, which may not match what can be seen today. Ages are given as the list gives them, many as a range or with a margin of error; the table sorts by the first figure. The table by continent is the list’s own count: it gives a total of 190, although its continent figures add up to 191.",
+ "tables": [
+  {
+   "id": "tr-craters",
+   "heading": "Confirmed impact structures",
+   "note": "Ranked by diameter. Type a crater, a region or a country in the filter box.",
+   "sort": "diam",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Crater",
+     "link": "wp"
+    },
+    {
+     "k": "diam",
+     "label": "Diameter (km)",
+     "sortk": "dn"
+    },
+    {
+     "k": "age",
+     "label": "Age",
+     "sortk": "an"
+    },
+    {
+     "k": "where",
+     "label": "Region"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Jinlin",
+     "wp": "https://en.wikipedia.org/wiki/Jinlin_Crater",
+     "where": "Guangdong Province",
+     "country": "China",
+     "diam": "0.9",
+     "dn": 0.9,
+     "age": "<10 thousand years",
+     "an": 0.01
+    },
+    {
+     "name": "Wabar",
+     "wp": "https://en.wikipedia.org/wiki/Wabar_crater",
+     "where": "Rub' al Khali desert",
+     "country": "Saudi Arabia",
+     "diam": "0.1",
+     "dn": 0.1,
+     "age": "0.2 thousand years",
+     "an": 0.0002
+    },
+    {
+     "name": "Dalgaranga",
+     "wp": "https://en.wikipedia.org/wiki/Dalgaranga_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "0.024",
+     "dn": 0.024,
+     "age": "less than 3? thousand years",
+     "an": 0.003
+    },
+    {
+     "name": "Whitecourt",
+     "wp": "https://en.wikipedia.org/wiki/Whitecourt_crater",
+     "where": "Alberta",
+     "country": "Canada",
+     "diam": "0.04",
+     "dn": 0.04,
+     "age": "1.1 thousand years",
+     "an": 0.0011
+    },
+    {
+     "name": "Kaali",
+     "wp": "https://en.wikipedia.org/wiki/Kaali_crater",
+     "where": "Saaremaa",
+     "country": "Estonia",
+     "diam": "0.1",
+     "dn": 0.1,
+     "age": "3.5 thousand years",
+     "an": 0.0035
+    },
+    {
+     "name": "Campo del Cielo",
+     "wp": "https://en.wikipedia.org/wiki/Campo_del_Cielo",
+     "where": "Chaco",
+     "country": "Argentina",
+     "diam": "0.1",
+     "dn": 0.1,
+     "age": "4.5 thousand years",
+     "an": 0.0045
+    },
+    {
+     "name": "Henbury",
+     "wp": "https://en.wikipedia.org/wiki/Henbury_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "0.2",
+     "dn": 0.2,
+     "age": "4.7 thousand years",
+     "an": 0.0047
+    },
+    {
+     "name": "Morasko",
+     "wp": "https://en.wikipedia.org/wiki/Morasko_Meteorite_Nature_Reserve",
+     "where": "Poznań",
+     "country": "Poland",
+     "diam": "0.1",
+     "dn": 0.1,
+     "age": "5.0 thousand years",
+     "an": 0.005
+    },
+    {
+     "name": "Boxhole",
+     "wp": "https://en.wikipedia.org/wiki/Boxhole_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "0.2",
+     "dn": 0.2,
+     "age": "5.4 thousand years",
+     "an": 0.0054
+    },
+    {
+     "name": "Macha",
+     "wp": "https://en.wikipedia.org/wiki/Macha_crater",
+     "where": "Sakha Republic",
+     "country": "Russia",
+     "diam": "0.3",
+     "dn": 0.3,
+     "age": "7.3 thousand years",
+     "an": 0.0073
+    },
+    {
+     "name": "Luna",
+     "wp": "https://en.wikipedia.org/wiki/Luna_crater",
+     "where": "Gujarat",
+     "country": "India",
+     "diam": "1.5–1.8",
+     "dn": 1.5,
+     "age": "less than 6.9 thousand years",
+     "an": 0.006900000000000001
+    },
+    {
+     "name": "Wolfe Creek",
+     "wp": "https://en.wikipedia.org/wiki/Wolfe_Creek_Crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "0.9",
+     "dn": 0.9,
+     "age": "< 120 thousand years",
+     "an": 0.12
+    },
+    {
+     "name": "Hickman",
+     "wp": "https://en.wikipedia.org/wiki/Hickman_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "0.26",
+     "dn": 0.26,
+     "age": "10–100 thousand years",
+     "an": 0.01
+    },
+    {
+     "name": "Kalkkop",
+     "wp": "https://en.wikipedia.org/wiki/Kalkkop_crater",
+     "where": "Eastern Cape",
+     "country": "South Africa",
+     "diam": "0.64",
+     "dn": 0.64,
+     "age": "~250 thousand years",
+     "an": 0.25
+    },
+    {
+     "name": "Jeokjung-Chogye Basin",
+     "wp": null,
+     "where": "Gyeongsangnam",
+     "country": "South Korea",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "30–63 thousand years",
+     "an": 0.03
+    },
+    {
+     "name": "Monturaqui",
+     "wp": "https://en.wikipedia.org/wiki/Monturaqui_crater",
+     "where": "Atacama Desert",
+     "country": "Chile",
+     "diam": "0.455",
+     "dn": 0.455,
+     "age": "640±140 thousand years",
+     "an": 0.64
+    },
+    {
+     "name": "Pantasma",
+     "wp": "https://en.wikipedia.org/wiki/Pantasma",
+     "where": "Jinotega",
+     "country": "Nicaragua",
+     "diam": "14",
+     "dn": 14.0,
+     "age": "804 thousand years",
+     "an": 0.804
+    },
+    {
+     "name": "Amguid",
+     "wp": "https://en.wikipedia.org/wiki/Amguid_crater",
+     "where": "Tamanrasset",
+     "country": "Algeria",
+     "diam": "0.45",
+     "dn": 0.45,
+     "age": "10–100 thousand years",
+     "an": 0.01
+    },
+    {
+     "name": "Aorounga Central",
+     "wp": "https://en.wikipedia.org/wiki/Aorounga_crater",
+     "where": "Borkou",
+     "country": "Chad",
+     "diam": "16",
+     "dn": 16.0,
+     "age": "Possibly 500 thousand years",
+     "an": 0.5
+    },
+    {
+     "name": "Yilan",
+     "wp": "https://en.wikipedia.org/wiki/Yilan_crater",
+     "where": "Heilongjiang",
+     "country": "China",
+     "diam": "1.85",
+     "dn": 1.85,
+     "age": "49 thousand years",
+     "an": 0.049
+    },
+    {
+     "name": "Meteor/Barringer",
+     "wp": "https://en.wikipedia.org/wiki/Meteor_Crater",
+     "where": "Arizona",
+     "country": "United States",
+     "diam": "1.2",
+     "dn": 1.2,
+     "age": "49 thousand years",
+     "an": 0.049
+    },
+    {
+     "name": "Xiuyan",
+     "wp": null,
+     "where": "Xiuyan",
+     "country": "China",
+     "diam": "1.8",
+     "dn": 1.8,
+     "age": "50 thousand years",
+     "an": 0.05
+    },
+    {
+     "name": "Lonar",
+     "wp": "https://en.wikipedia.org/wiki/Lonar_crater_lake",
+     "where": "Maharashtra",
+     "country": "India",
+     "diam": "1.8",
+     "dn": 1.8,
+     "age": "576±47 thousand years",
+     "an": 0.576
+    },
+    {
+     "name": "Agoudal",
+     "wp": null,
+     "where": "Atlas Mountains",
+     "country": "Morocco",
+     "diam": "3.0",
+     "dn": 3.0,
+     "age": "105 thousand years",
+     "an": 0.105
+    },
+    {
+     "name": "Tswaing",
+     "wp": "https://en.wikipedia.org/wiki/Tswaing_crater",
+     "where": "Pretoria Saltpan",
+     "country": "South Africa",
+     "diam": "1.1",
+     "dn": 1.1,
+     "age": "220 thousand years",
+     "an": 0.22
+    },
+    {
+     "name": "Zhamanshin",
+     "wp": "https://en.wikipedia.org/wiki/Zhamanshin_crater",
+     "where": "Kazakhstan",
+     "country": "Kazakhstan",
+     "diam": "14.0",
+     "dn": 14.0,
+     "age": "900±100 thousand years",
+     "an": 0.9
+    },
+    {
+     "name": "Tenoumer",
+     "wp": "https://en.wikipedia.org/wiki/Tenoumer_crater",
+     "where": "Sahara Desert",
+     "country": "Mauritania",
+     "diam": "1.9",
+     "dn": 1.9,
+     "age": "1.6 ± 0.1 million years",
+     "an": 1.6
+    },
+    {
+     "name": "Bosumtwi",
+     "wp": "https://en.wikipedia.org/wiki/Lake_Bosumtwi",
+     "where": "Ashanti",
+     "country": "Ghana",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "1.1 million years",
+     "an": 1.1
+    },
+    {
+     "name": "New Quebec/Pingualuit",
+     "wp": "https://en.wikipedia.org/wiki/Pingualuit_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "3.4",
+     "dn": 3.4,
+     "age": "1.4 ± 0.1 million years",
+     "an": 1.4
+    },
+    {
+     "name": "El'gygytgyn",
+     "wp": "https://en.wikipedia.org/wiki/El'gygytgyn",
+     "where": "Chukotka Autonomous Okrug",
+     "country": "Russia",
+     "diam": "18",
+     "dn": 18.0,
+     "age": "3.5 million years",
+     "an": 3.5
+    },
+    {
+     "name": "Bigach",
+     "wp": "https://en.wikipedia.org/wiki/Bigach_crater",
+     "where": "Kazakhstan",
+     "country": "Kazakhstan",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "5 million years",
+     "an": 5.0
+    },
+    {
+     "name": "Karla",
+     "wp": "https://en.wikipedia.org/wiki/Karla_crater",
+     "where": "Tatarstan",
+     "country": "Russia",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "5 million years",
+     "an": 5.0
+    },
+    {
+     "name": "Alhama de Almería",
+     "wp": "https://en.wikipedia.org/wiki/Alhama_de_Almer%C3%ADa",
+     "where": "Almería",
+     "country": "Spain",
+     "diam": "22",
+     "dn": 22.0,
+     "age": "8 million years",
+     "an": 8.0
+    },
+    {
+     "name": "Roter Kamm",
+     "wp": "https://en.wikipedia.org/wiki/Roter_Kamm_crater",
+     "where": "Karas",
+     "country": "Namibia",
+     "diam": "2.4",
+     "dn": 2.4,
+     "age": "3.8 ± 0.3 million years",
+     "an": 3.8
+    },
+    {
+     "name": "Talemzane",
+     "wp": "https://en.wikipedia.org/wiki/Talemzane_crater",
+     "where": "Djelfa",
+     "country": "Algeria",
+     "diam": "1.6",
+     "dn": 1.6,
+     "age": "< 3 million years",
+     "an": 3.0
+    },
+    {
+     "name": "Tsenkher",
+     "wp": null,
+     "where": "Gobi-Altai",
+     "country": "Mongolia",
+     "diam": "3.7",
+     "dn": 3.7,
+     "age": "4.9 ± 0.9 million years",
+     "an": 4.9
+    },
+    {
+     "name": "Aouelloul",
+     "wp": "https://en.wikipedia.org/wiki/Aouelloul_crater",
+     "where": "Adrar",
+     "country": "Mauritania",
+     "diam": "0.39",
+     "dn": 0.39,
+     "age": "3.1 ± 0.3 million years",
+     "an": 3.1
+    },
+    {
+     "name": "Vredefort",
+     "wp": "https://en.wikipedia.org/wiki/Vredefort_impact_structure",
+     "where": "Free State",
+     "country": "South Africa",
+     "diam": "160",
+     "dn": 160.0,
+     "age": "2023 ± 4 million years",
+     "an": 2023.0
+    },
+    {
+     "name": "Chicxulub",
+     "wp": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+     "where": "Yucatán",
+     "country": "Mexico",
+     "diam": "150",
+     "dn": 150.0,
+     "age": "66.051 ± 0.031 million years",
+     "an": 66.051
+    },
+    {
+     "name": "Sudbury",
+     "wp": "https://en.wikipedia.org/wiki/Sudbury_Basin",
+     "where": "Ontario",
+     "country": "Canada",
+     "diam": "130",
+     "dn": 130.0,
+     "age": "1849 million years",
+     "an": 1849.0
+    },
+    {
+     "name": "Popigai",
+     "wp": "https://en.wikipedia.org/wiki/Popigai_impact_structure",
+     "where": "Siberia",
+     "country": "Russia",
+     "diam": "100",
+     "dn": 100.0,
+     "age": "35.7 ± 0.2 million years",
+     "an": 35.7
+    },
+    {
+     "name": "Manicouagan",
+     "wp": "https://en.wikipedia.org/wiki/Manicouagan_Reservoir",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "100",
+     "dn": 100.0,
+     "age": "215.56 ± 0.05 million years",
+     "an": 215.56
+    },
+    {
+     "name": "Acraman",
+     "wp": "https://en.wikipedia.org/wiki/Acraman_impact_structure",
+     "where": "South Australia",
+     "country": "Australia",
+     "diam": "90",
+     "dn": 90.0,
+     "age": "580 million years",
+     "an": 580.0
+    },
+    {
+     "name": "Morokweng",
+     "wp": "https://en.wikipedia.org/wiki/Morokweng_impact_structure",
+     "where": "Kalahari Desert",
+     "country": "South Africa",
+     "diam": "70",
+     "dn": 70.0,
+     "age": "146.06 ± 0.16 million years",
+     "an": 146.06
+    },
+    {
+     "name": "Kara",
+     "wp": "https://en.wikipedia.org/wiki/Kara_crater",
+     "where": "Nenetsia",
+     "country": "Russia",
+     "diam": "65",
+     "dn": 65.0,
+     "age": "75.34 ± 0.66 million years",
+     "an": 75.34
+    },
+    {
+     "name": "Beaverhead",
+     "wp": "https://en.wikipedia.org/wiki/Beaverhead_impact_structure",
+     "where": "Idaho and Montana",
+     "country": "United States",
+     "diam": "60",
+     "dn": 60.0,
+     "age": "600 million years",
+     "an": 600.0
+    },
+    {
+     "name": "Tookoonooka",
+     "wp": "https://en.wikipedia.org/wiki/Tookoonooka_impact_structure",
+     "where": "Queensland",
+     "country": "Australia",
+     "diam": "66",
+     "dn": 66.0,
+     "age": "121.8–123.8 million years",
+     "an": 121.8
+    },
+    {
+     "name": "Charlevoix",
+     "wp": "https://en.wikipedia.org/wiki/Charlevoix_impact_structure",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "54",
+     "dn": 54.0,
+     "age": "342 million years",
+     "an": 342.0
+    },
+    {
+     "name": "Siljan Ring",
+     "wp": "https://en.wikipedia.org/wiki/Siljan_Ring",
+     "where": "Dalarna",
+     "country": "Sweden",
+     "diam": "65–75",
+     "dn": 65.0,
+     "age": "380.9 ± 4.6 million years",
+     "an": 380.9
+    },
+    {
+     "name": "Karakul",
+     "wp": "https://en.wikipedia.org/wiki/Karakul_(Tajikistan)",
+     "where": "Pamir Mountains",
+     "country": "Tajikistan",
+     "diam": "52",
+     "dn": 52.0,
+     "age": "less than 60 million years",
+     "an": 60.0
+    },
+    {
+     "name": "Montagnais",
+     "wp": "https://en.wikipedia.org/wiki/Montagnais_crater",
+     "where": "Nova Scotia",
+     "country": "Canada",
+     "diam": "45",
+     "dn": 45.0,
+     "age": "50.5 million years",
+     "an": 50.5
+    },
+    {
+     "name": "Araguainha",
+     "wp": "https://en.wikipedia.org/wiki/Araguainha_crater",
+     "where": "Central Brazil",
+     "country": "Brazil",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "244.4 million years",
+     "an": 244.4
+    },
+    {
+     "name": "Chesapeake Bay",
+     "wp": "https://en.wikipedia.org/wiki/Chesapeake_Bay_impact_crater",
+     "where": "Virginia",
+     "country": "United States",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "34.86 ± 0.23 million years",
+     "an": 34.86
+    },
+    {
+     "name": "Mjølnir",
+     "wp": "https://en.wikipedia.org/wiki/Mj%C3%B8lnir_crater",
+     "where": "Barents Sea",
+     "country": "Norway",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "142 million years",
+     "an": 142.0
+    },
+    {
+     "name": "Puchezh-Katunki",
+     "wp": "https://en.wikipedia.org/wiki/Puchezh-Katunki_crater",
+     "where": "Nizhny Novgorod Oblast",
+     "country": "Russia",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "195.9 ± 1.0 million years",
+     "an": 195.9
+    },
+    {
+     "name": "Saint Martin",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Martin_impact_structure",
+     "where": "Manitoba",
+     "country": "Canada",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "227.8 ± 1.1 million years",
+     "an": 227.8
+    },
+    {
+     "name": "Woodleigh",
+     "wp": "https://en.wikipedia.org/wiki/Woodleigh_impact_structure",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "40",
+     "dn": 40.0,
+     "age": "364 million years",
+     "an": 364.0
+    },
+    {
+     "name": "Carswell",
+     "wp": "https://en.wikipedia.org/wiki/Carswell_impact_structure",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "39",
+     "dn": 39.0,
+     "age": "115 million years",
+     "an": 115.0
+    },
+    {
+     "name": "Clearwater West",
+     "wp": "https://en.wikipedia.org/wiki/Clearwater_Lakes",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "36",
+     "dn": 36.0,
+     "age": "290 million years",
+     "an": 290.0
+    },
+    {
+     "name": "Manson",
+     "wp": "https://en.wikipedia.org/wiki/Manson_impact_structure",
+     "where": "Iowa",
+     "country": "United States",
+     "diam": "35",
+     "dn": 35.0,
+     "age": "74 million years",
+     "an": 74.0
+    },
+    {
+     "name": "Hiawatha",
+     "wp": "https://en.wikipedia.org/wiki/Hiawatha_impact_structure",
+     "where": "Greenland",
+     "country": "Denmark",
+     "diam": "31",
+     "dn": 31.0,
+     "age": "57.99 ± 0.54 million years",
+     "an": 57.99
+    },
+    {
+     "name": "Slate Islands",
+     "wp": "https://en.wikipedia.org/wiki/Slate_Islands_(Ontario)",
+     "where": "Ontario",
+     "country": "Canada",
+     "diam": "30",
+     "dn": 30.0,
+     "age": "450 million years",
+     "an": 450.0
+    },
+    {
+     "name": "Yarrabubba",
+     "wp": "https://en.wikipedia.org/wiki/Yarrabubba_impact_structure",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "30",
+     "dn": 30.0,
+     "age": "2229 million years",
+     "an": 2229.0
+    },
+    {
+     "name": "Keurusselkä",
+     "wp": "https://en.wikipedia.org/wiki/Keurusselk%C3%A4",
+     "where": "Western Finland",
+     "country": "Finland",
+     "diam": "30",
+     "dn": 30.0,
+     "age": "1400–1500 million years",
+     "an": 1400.0
+    },
+    {
+     "name": "Shoemaker",
+     "wp": "https://en.wikipedia.org/wiki/Shoemaker_impact_structure",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "30",
+     "dn": 30.0,
+     "age": "1630? million years",
+     "an": 1630.0
+    },
+    {
+     "name": "Mistastin",
+     "wp": "https://en.wikipedia.org/wiki/Mistastin_crater",
+     "where": "Newfoundland and Labrador",
+     "country": "Canada",
+     "diam": "28",
+     "dn": 28.0,
+     "age": "36.4 million years",
+     "an": 36.4
+    },
+    {
+     "name": "Clearwater East",
+     "wp": "https://en.wikipedia.org/wiki/Clearwater_Lakes",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "26",
+     "dn": 26.0,
+     "age": "465 million years",
+     "an": 465.0
+    },
+    {
+     "name": "Kamensk",
+     "wp": "https://en.wikipedia.org/wiki/Kamensk_crater",
+     "where": "Southern Federal District",
+     "country": "Russia",
+     "diam": "25",
+     "dn": 25.0,
+     "age": "49 million years",
+     "an": 49.0
+    },
+    {
+     "name": "Steen River",
+     "wp": "https://en.wikipedia.org/wiki/Steen_River_impact_structure",
+     "where": "Alberta",
+     "country": "Canada",
+     "diam": "25",
+     "dn": 25.0,
+     "age": "91 million years",
+     "an": 91.0
+    },
+    {
+     "name": "Strangways",
+     "wp": "https://en.wikipedia.org/wiki/Strangways_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "25",
+     "dn": 25.0,
+     "age": "646 million years",
+     "an": 646.0
+    },
+    {
+     "name": "Tunnunik",
+     "wp": "https://en.wikipedia.org/wiki/Tunnunik_impact_structure",
+     "where": "Northwest Territories",
+     "country": "Canada",
+     "diam": "25",
+     "dn": 25.0,
+     "age": "430–450 million years",
+     "an": 430.0
+    },
+    {
+     "name": "Boltysh",
+     "wp": "https://en.wikipedia.org/wiki/Boltysh_crater",
+     "where": "Kirovohrad Oblast",
+     "country": "Ukraine",
+     "diam": "24",
+     "dn": 24.0,
+     "age": "65.17 million years",
+     "an": 65.17
+    },
+    {
+     "name": "Nördlinger Ries",
+     "wp": "https://en.wikipedia.org/wiki/N%C3%B6rdlinger_Ries",
+     "where": "Bavaria, Baden-Württemberg",
+     "country": "Germany",
+     "diam": "24",
+     "dn": 24.0,
+     "age": "14.808 ± 0.038 million years",
+     "an": 14.808
+    },
+    {
+     "name": "Presqu'île",
+     "wp": "https://en.wikipedia.org/wiki/Presqu'%C3%AEle_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "24",
+     "dn": 24.0,
+     "age": "less than 500 million years",
+     "an": 500.0
+    },
+    {
+     "name": "Haughton",
+     "wp": "https://en.wikipedia.org/wiki/Haughton_impact_crater",
+     "where": "Nunavut",
+     "country": "Canada",
+     "diam": "23",
+     "dn": 23.0,
+     "age": "39 million years",
+     "an": 39.0
+    },
+    {
+     "name": "Lappajärvi",
+     "wp": "https://en.wikipedia.org/wiki/Lake_Lappaj%C3%A4rvi",
+     "where": "Western Finland",
+     "country": "Finland",
+     "diam": "23",
+     "dn": 23.0,
+     "age": "77.85 ± 0.78 million years",
+     "an": 77.85
+    },
+    {
+     "name": "Rochechouart",
+     "wp": "https://en.wikipedia.org/wiki/Rochechouart_impact_structure",
+     "where": "France",
+     "country": "France",
+     "diam": "23",
+     "dn": 23.0,
+     "age": "206.92 ± 0.32 million years",
+     "an": 206.92
+    },
+    {
+     "name": "Cerro do Jarau",
+     "wp": "https://en.wikipedia.org/wiki/Cerro_do_Jarau_crater",
+     "where": "Rio Grande do Sul",
+     "country": "Brazil",
+     "diam": "13.5",
+     "dn": 13.5,
+     "age": "less than 135 million years",
+     "an": 135.0
+    },
+    {
+     "name": "Cleanskin",
+     "wp": "https://en.wikipedia.org/wiki/Cleanskin_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "15",
+     "dn": 15.0,
+     "age": "520–1400 million years",
+     "an": 520.0
+    },
+    {
+     "name": "Amelia Creek",
+     "wp": "https://en.wikipedia.org/wiki/Amelia_Creek_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "20",
+     "dn": 20.0,
+     "age": "600–1640 million years",
+     "an": 600.0
+    },
+    {
+     "name": "Avak",
+     "wp": "https://en.wikipedia.org/wiki/Avak_crater",
+     "where": "Alaska",
+     "country": "United States",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "90-94 million years",
+     "an": 90.0
+    },
+    {
+     "name": "Ames",
+     "wp": "https://en.wikipedia.org/wiki/Ames_crater",
+     "where": "Oklahoma",
+     "country": "United States",
+     "diam": "16",
+     "dn": 16.0,
+     "age": "458–478 million years",
+     "an": 458.0
+    },
+    {
+     "name": "Beyenchime-Salaatin",
+     "wp": "https://en.wikipedia.org/wiki/Beyenchime-Salaatin_crater",
+     "where": "Sakha",
+     "country": "Russia",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "Likely less than 66 million years",
+     "an": 66.0
+    },
+    {
+     "name": "BP",
+     "wp": "https://en.wikipedia.org/wiki/BP_Impact_Structure",
+     "where": "Cyrenaica",
+     "country": "Libya",
+     "diam": "3.2",
+     "dn": 3.2,
+     "age": "less than 120 million years",
+     "an": 120.0
+    },
+    {
+     "name": "Brent",
+     "wp": "https://en.wikipedia.org/wiki/Brent_crater",
+     "where": "Ontario",
+     "country": "Canada",
+     "diam": "3.4",
+     "dn": 3.4,
+     "age": "453.2 ± 6.0 million years",
+     "an": 453.2
+    },
+    {
+     "name": "Calvin",
+     "wp": "https://en.wikipedia.org/wiki/Calvin_crater",
+     "where": "Michigan",
+     "country": "United States",
+     "diam": "8.5",
+     "dn": 8.5,
+     "age": "444–458 million years",
+     "an": 444.0
+    },
+    {
+     "name": "Chiyli",
+     "wp": "https://en.wikipedia.org/wiki/Chiyli_crater",
+     "where": "Aktobe",
+     "country": "Kazakhstan",
+     "diam": "5.5",
+     "dn": 5.5,
+     "age": "41–56 million years",
+     "an": 41.0
+    },
+    {
+     "name": "Chukcha",
+     "wp": "https://en.wikipedia.org/wiki/Chukcha_crater",
+     "where": "Taymyr",
+     "country": "Russia",
+     "diam": "6",
+     "dn": 6.0,
+     "age": "less than 70 million years",
+     "an": 70.0
+    },
+    {
+     "name": "Cloud Creek",
+     "wp": "https://en.wikipedia.org/wiki/Cloud_Creek_crater",
+     "where": "Wyoming",
+     "country": "United States",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "166–227 million years",
+     "an": 166.0
+    },
+    {
+     "name": "Colonia",
+     "wp": "https://en.wikipedia.org/wiki/Col%C3%B4nia_crater",
+     "where": "São Paulo",
+     "country": "Brazil",
+     "diam": "3.6",
+     "dn": 3.6,
+     "age": "5–36 million years",
+     "an": 5.0
+    },
+    {
+     "name": "Connolly Basin",
+     "wp": "https://en.wikipedia.org/wiki/Connolly_Basin_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "9",
+     "dn": 9.0,
+     "age": "23–36 million years",
+     "an": 23.0
+    },
+    {
+     "name": "Couture",
+     "wp": "https://en.wikipedia.org/wiki/Couture_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "429 ± 25 million years",
+     "an": 429.0
+    },
+    {
+     "name": "Crooked Creek",
+     "wp": "https://en.wikipedia.org/wiki/Crooked_Creek_crater",
+     "where": "Missouri",
+     "country": "United States",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "323–485 million years",
+     "an": 323.0
+    },
+    {
+     "name": "Decaturville",
+     "wp": "https://en.wikipedia.org/wiki/Decaturville_crater",
+     "where": "Missouri",
+     "country": "United States",
+     "diam": "6",
+     "dn": 6.0,
+     "age": "less than 323 million years",
+     "an": 323.0
+    },
+    {
+     "name": "Decorah",
+     "wp": "https://en.wikipedia.org/wiki/Decorah_crater",
+     "where": "Iowa",
+     "country": "United States",
+     "diam": "5.6",
+     "dn": 5.6,
+     "age": "464–467 million years",
+     "an": 464.0
+    },
+    {
+     "name": "Deep Bay",
+     "wp": "https://en.wikipedia.org/wiki/Deep_Bay_crater",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "13",
+     "dn": 13.0,
+     "age": "95–102 million years",
+     "an": 95.0
+    },
+    {
+     "name": "Dellen",
+     "wp": "https://en.wikipedia.org/wiki/Dellen",
+     "where": "Gavleborgs",
+     "country": "Sweden",
+     "diam": "19",
+     "dn": 19.0,
+     "age": "140.82 ± 0.51 million years",
+     "an": 140.82
+    },
+    {
+     "name": "Des Plaines",
+     "wp": "https://en.wikipedia.org/wiki/Des_Plaines_crater",
+     "where": "Illinois",
+     "country": "United States",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "less than 299 million years",
+     "an": 299.0
+    },
+    {
+     "name": "Dhala",
+     "wp": "https://en.wikipedia.org/wiki/Dhala_impact_structure",
+     "where": "Madhya Pradesh",
+     "country": "India",
+     "diam": "11",
+     "dn": 11.0,
+     "age": "1700–2500 million years",
+     "an": 1700.0
+    },
+    {
+     "name": "Dobele",
+     "wp": "https://en.wikipedia.org/wiki/Dobele_crater",
+     "where": "Dobele",
+     "country": "Latvia",
+     "diam": "4.5",
+     "dn": 4.5,
+     "age": "252–359 million years",
+     "an": 252.0
+    },
+    {
+     "name": "Douglas",
+     "wp": null,
+     "where": "Wyoming",
+     "country": "United States",
+     "diam": "16",
+     "dn": 16.0,
+     "age": "~280 million years",
+     "an": 280.0
+    },
+    {
+     "name": "Eagle Butte",
+     "wp": "https://en.wikipedia.org/wiki/Eagle_Butte_crater",
+     "where": "Alberta",
+     "country": "Canada",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "less than 65 million years",
+     "an": 65.0
+    },
+    {
+     "name": "Elbow",
+     "wp": "https://en.wikipedia.org/wiki/Elbow_crater",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "3.8",
+     "dn": 3.8,
+     "age": "201–393 million years",
+     "an": 201.0
+    },
+    {
+     "name": "Flaxman",
+     "wp": "https://en.wikipedia.org/wiki/Flaxman_crater",
+     "where": "South Australia",
+     "country": "Australia",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "34–541 million years",
+     "an": 34.0
+    },
+    {
+     "name": "Flynn Creek",
+     "wp": "https://en.wikipedia.org/wiki/Flynn_Creek_crater",
+     "where": "Tennessee",
+     "country": "United States",
+     "diam": "3.8",
+     "dn": 3.8,
+     "age": "~382 million years",
+     "an": 382.0
+    },
+    {
+     "name": "Foelsche",
+     "wp": "https://en.wikipedia.org/wiki/Foelsche_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "6",
+     "dn": 6.0,
+     "age": "520–1496 million years",
+     "an": 520.0
+    },
+    {
+     "name": "Gardnos",
+     "wp": "https://en.wikipedia.org/wiki/Gardnos_crater",
+     "where": "Buskerud",
+     "country": "Norway",
+     "diam": "5",
+     "dn": 5.0,
+     "age": "546 ± 5 million years",
+     "an": 546.0
+    },
+    {
+     "name": "Glasford",
+     "wp": "https://en.wikipedia.org/wiki/Glasford_crater",
+     "where": "Illinois",
+     "country": "United States",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "453–457 million years",
+     "an": 453.0
+    },
+    {
+     "name": "Glikson",
+     "wp": "https://en.wikipedia.org/wiki/Glikson_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "19",
+     "dn": 19.0,
+     "age": "less than 513 million years",
+     "an": 513.0
+    },
+    {
+     "name": "Glover Bluff",
+     "wp": "https://en.wikipedia.org/wiki/Glover_Bluff_crater",
+     "where": "Wisconsin",
+     "country": "United States",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "less than 485 million years",
+     "an": 485.0
+    },
+    {
+     "name": "Goat Paddock",
+     "wp": "https://en.wikipedia.org/wiki/Goat_Paddock_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "5",
+     "dn": 5.0,
+     "age": "48–56 million years",
+     "an": 48.0
+    },
+    {
+     "name": "Gosses Bluff",
+     "wp": "https://en.wikipedia.org/wiki/Gosses_Bluff_impact_structure",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "32",
+     "dn": 32.0,
+     "age": "165–383 million years",
+     "an": 165.0
+    },
+    {
+     "name": "Gow",
+     "wp": "https://en.wikipedia.org/wiki/Gow_crater",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "196.8 ± 9.9 million years",
+     "an": 196.8
+    },
+    {
+     "name": "Goyder",
+     "wp": "https://en.wikipedia.org/wiki/Goyder_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "150–1325 million years",
+     "an": 150.0
+    },
+    {
+     "name": "Granby",
+     "wp": "https://en.wikipedia.org/wiki/Granby_crater",
+     "where": "Ostergotland",
+     "country": "Sweden",
+     "diam": "3",
+     "dn": 3.0,
+     "age": "478–468 million years",
+     "an": 478.0
+    },
+    {
+     "name": "Gweni-Fada",
+     "wp": "https://en.wikipedia.org/wiki/Gweni-Fada_crater",
+     "where": "Ennedi",
+     "country": "Chad",
+     "diam": "22",
+     "dn": 22.0,
+     "age": "less than 383 million years",
+     "an": 383.0
+    },
+    {
+     "name": "Holleford",
+     "wp": "https://en.wikipedia.org/wiki/Holleford_crater",
+     "where": "Ontario",
+     "country": "Canada",
+     "diam": "2.35",
+     "dn": 2.35,
+     "age": "450–650 million years",
+     "an": 450.0
+    },
+    {
+     "name": "Hummeln",
+     "wp": "https://en.wikipedia.org/wiki/Hummeln_structure",
+     "where": "Småland",
+     "country": "Sweden",
+     "diam": "1.2",
+     "dn": 1.2,
+     "age": "~465 million years",
+     "an": 465.0
+    },
+    {
+     "name": "Ile Rouleau",
+     "wp": "https://en.wikipedia.org/wiki/%C3%8Ele_Rouleau_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "less than 300 million years",
+     "an": 300.0
+    },
+    {
+     "name": "Ilkurlka",
+     "wp": null,
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "12",
+     "dn": 12.0,
+     "age": "\"Middle Cambrian\" million years",
+     "an": null
+    },
+    {
+     "name": "Ilyinets",
+     "wp": "https://en.wikipedia.org/wiki/Ilyinets_crater",
+     "where": "Vinnytsia",
+     "country": "Ukraine",
+     "diam": "4.5",
+     "dn": 4.5,
+     "age": "445 ± 10 million years",
+     "an": 445.0
+    },
+    {
+     "name": "Iso-Naakkima",
+     "wp": "https://en.wikipedia.org/wiki/Iso-Naakkima",
+     "where": "Mikkeli",
+     "country": "Finland",
+     "diam": "3",
+     "dn": 3.0,
+     "age": "900–1200 million years",
+     "an": 900.0
+    },
+    {
+     "name": "Jake Seller Draw",
+     "wp": null,
+     "where": "Wyoming",
+     "country": "United States",
+     "diam": "4.3",
+     "dn": 4.3,
+     "age": "280 million years",
+     "an": 280.0
+    },
+    {
+     "name": "Jänisjärvi",
+     "wp": "https://en.wikipedia.org/wiki/J%C3%A4nisj%C3%A4rvi",
+     "where": "Karelia",
+     "country": "Russia",
+     "diam": "14",
+     "dn": 14.0,
+     "age": "687 ± 5 million years",
+     "an": 687.0
+    },
+    {
+     "name": "Jabel Waqf as Suwwan",
+     "wp": "https://en.wikipedia.org/wiki/Jabel_Waqf_as_Suwwan_crater",
+     "where": "Ma'an",
+     "country": "Jordan",
+     "diam": "5.5",
+     "dn": 5.5,
+     "age": "2.6–30 million years",
+     "an": 2.6
+    },
+    {
+     "name": "Kaluga",
+     "wp": "https://en.wikipedia.org/wiki/Kaluga_crater",
+     "where": "Kaluga",
+     "country": "Russia",
+     "diam": "15",
+     "dn": 15.0,
+     "age": "383–394 million years",
+     "an": 383.0
+    },
+    {
+     "name": "Kamenetsk",
+     "wp": "https://en.wikipedia.org/wiki/Kamensk_crater",
+     "where": "Mykolaiv",
+     "country": "Ukraine",
+     "diam": "1.2",
+     "dn": 1.2,
+     "age": "11.63–2100 million years",
+     "an": 11.63
+    },
+    {
+     "name": "Kardla",
+     "wp": "https://en.wikipedia.org/wiki/K%C3%A4rdla_crater",
+     "where": "Hiiu",
+     "country": "Estonia",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "~455 million years",
+     "an": 455.0
+    },
+    {
+     "name": "Karikkoselkä",
+     "wp": "https://en.wikipedia.org/wiki/Karikkoselk%C3%A4",
+     "where": "Central Finland",
+     "country": "Finland",
+     "diam": "2.1–2.4",
+     "dn": 2.1,
+     "age": "230–260 million years",
+     "an": 230.0
+    },
+    {
+     "name": "Kelly West",
+     "wp": "https://en.wikipedia.org/wiki/Kelly_West_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "6.6",
+     "dn": 6.6,
+     "age": "500–1640 million years",
+     "an": 500.0
+    },
+    {
+     "name": "Kentland",
+     "wp": "https://en.wikipedia.org/wiki/Kentland_crater",
+     "where": "Indiana",
+     "country": "United States",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "less than 97 million years",
+     "an": 97.0
+    },
+    {
+     "name": "Kgagodi",
+     "wp": "https://en.wikipedia.org/wiki/Kgagodi_crater",
+     "where": "Central District",
+     "country": "Botswana",
+     "diam": "3.4",
+     "dn": 3.4,
+     "age": "less than 180 million years",
+     "an": 180.0
+    },
+    {
+     "name": "Kursk",
+     "wp": "https://en.wikipedia.org/wiki/Kursk_crater",
+     "where": "Kursk",
+     "country": "Russia",
+     "diam": "5.5",
+     "dn": 5.5,
+     "age": "163–359 million years",
+     "an": 163.0
+    },
+    {
+     "name": "La Moinerie",
+     "wp": "https://en.wikipedia.org/wiki/La_Moinerie_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "453 ± 5 million years",
+     "an": 453.0
+    },
+    {
+     "name": "Lake Raeside",
+     "wp": null,
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "11",
+     "dn": 11.0,
+     "age": "34–250 million years",
+     "an": 34.0
+    },
+    {
+     "name": "Lawn Hill",
+     "wp": "https://en.wikipedia.org/wiki/Lawn_Hill_crater",
+     "where": "Queensland",
+     "country": "Australia",
+     "diam": "16.8",
+     "dn": 16.8,
+     "age": "476 ± 8 million years",
+     "an": 476.0
+    },
+    {
+     "name": "Liverpool",
+     "wp": "https://en.wikipedia.org/wiki/Liverpool_crater",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "1.6",
+     "dn": 1.6,
+     "age": "541–1870 million years",
+     "an": 541.0
+    },
+    {
+     "name": "Lockne",
+     "wp": "https://en.wikipedia.org/wiki/Lockne_crater",
+     "where": "Jämtland",
+     "country": "Sweden",
+     "diam": "13.5",
+     "dn": 13.5,
+     "age": "~455 million years",
+     "an": 455.0
+    },
+    {
+     "name": "Logancha",
+     "wp": "https://en.wikipedia.org/wiki/Logancha_crater",
+     "where": "Siberia",
+     "country": "Russia",
+     "diam": "20",
+     "dn": 20.0,
+     "age": "40 million years",
+     "an": 40.0
+    },
+    {
+     "name": "Logoisk",
+     "wp": "https://en.wikipedia.org/wiki/Logoisk_crater",
+     "where": "Minsk",
+     "country": "Belarus",
+     "diam": "17",
+     "dn": 17.0,
+     "age": "30 ± 0.5 million years",
+     "an": 30.0
+    },
+    {
+     "name": "Luizi",
+     "wp": "https://en.wikipedia.org/wiki/Luizi_crater",
+     "where": "Katanga",
+     "country": "Dem. Rep. of the Congo",
+     "diam": "15",
+     "dn": 15.0,
+     "age": "less than 573 million years",
+     "an": 573.0
+    },
+    {
+     "name": "Lumparn",
+     "wp": "https://en.wikipedia.org/wiki/Lumparn",
+     "where": "Southwest Finland",
+     "country": "Finland",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "less than 458 million years",
+     "an": 458.0
+    },
+    {
+     "name": "Malingen",
+     "wp": "https://en.wikipedia.org/wiki/Malingen_crater",
+     "where": "Jämtland",
+     "country": "Sweden",
+     "diam": "0.7",
+     "dn": 0.7,
+     "age": "~455 million years",
+     "an": 455.0
+    },
+    {
+     "name": "Maple Creek",
+     "wp": "https://en.wikipedia.org/wiki/Maple_Creek_crater",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "5.75",
+     "dn": 5.75,
+     "age": "less than 72 million years",
+     "an": 72.0
+    },
+    {
+     "name": "Marquez",
+     "wp": "https://en.wikipedia.org/wiki/Marquez_crater",
+     "where": "Texas",
+     "country": "United States",
+     "diam": "12.7",
+     "dn": 12.7,
+     "age": "58.3 ± 3.1 million years",
+     "an": 58.3
+    },
+    {
+     "name": "Matt Wilson",
+     "wp": "https://en.wikipedia.org/wiki/Matt_Wilson_(crater)",
+     "where": "Northern Territory",
+     "country": "Australia",
+     "diam": "7.5",
+     "dn": 7.5,
+     "age": "less than 1344 million years",
+     "an": 1344.0
+    },
+    {
+     "name": "Middlesboro",
+     "wp": "https://en.wikipedia.org/wiki/Middlesboro_crater",
+     "where": "Kentucky",
+     "country": "United States",
+     "diam": "5.5",
+     "dn": 5.5,
+     "age": "less than 299 million years",
+     "an": 299.0
+    },
+    {
+     "name": "Mien",
+     "wp": "https://en.wikipedia.org/wiki/Mien_(lake)",
+     "where": "Kronoberg",
+     "country": "Sweden",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "120 ± 1 million years",
+     "an": 120.0
+    },
+    {
+     "name": "Mishina Gora",
+     "wp": "https://en.wikipedia.org/wiki/Mishina_Gora_crater",
+     "where": "Pskov",
+     "country": "Russia",
+     "diam": "2.5",
+     "dn": 2.5,
+     "age": "less than 360 million years",
+     "an": 360.0
+    },
+    {
+     "name": "Mizarai",
+     "wp": "https://en.wikipedia.org/wiki/Mizarai_crater",
+     "where": "Alytus",
+     "country": "Lithuania",
+     "diam": "5",
+     "dn": 5.0,
+     "age": "480–520 million years",
+     "an": 480.0
+    },
+    {
+     "name": "Mount Toondina",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Toondina_crater",
+     "where": "South Australia",
+     "country": "Australia",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "less than 125 million years",
+     "an": 125.0
+    },
+    {
+     "name": "Neugrund",
+     "wp": "https://en.wikipedia.org/wiki/Neugrund_crater",
+     "where": "Harju",
+     "country": "Estonia",
+     "diam": "20",
+     "dn": 20.0,
+     "age": "530–540 million years",
+     "an": 530.0
+    },
+    {
+     "name": "Newporte",
+     "wp": "https://en.wikipedia.org/wiki/Newporte_crater",
+     "where": "North Dakota",
+     "country": "United States",
+     "diam": "3.2",
+     "dn": 3.2,
+     "age": "480–500 million years",
+     "an": 480.0
+    },
+    {
+     "name": "Nicholson",
+     "wp": "https://en.wikipedia.org/wiki/Nicholson_crater",
+     "where": "Northwest Territories",
+     "country": "Canada",
+     "diam": "12.5",
+     "dn": 12.5,
+     "age": "387 ± 5 million years",
+     "an": 387.0
+    },
+    {
+     "name": "Nova Colinas",
+     "wp": null,
+     "where": "Maranhao",
+     "country": "Brazil",
+     "diam": "7",
+     "dn": 7.0,
+     "age": "Unknown million years",
+     "an": null
+    },
+    {
+     "name": "Oasis",
+     "wp": "https://en.wikipedia.org/wiki/Oasis_Impact_Structure",
+     "where": "Kufra",
+     "country": "Libya",
+     "diam": "18",
+     "dn": 18.0,
+     "age": "less than 120 million years",
+     "an": 120.0
+    },
+    {
+     "name": "Obolon'",
+     "wp": "https://en.wikipedia.org/wiki/Obolon'_crater",
+     "where": "Poltava Oblast",
+     "country": "Ukraine",
+     "diam": "20",
+     "dn": 20.0,
+     "age": "169 million years",
+     "an": 169.0
+    },
+    {
+     "name": "Ora Banda",
+     "wp": "https://en.wikipedia.org/wiki/Ora_Banda,_Western_Australia",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "5",
+     "dn": 5.0,
+     "age": "100 million years",
+     "an": 100.0
+    },
+    {
+     "name": "Ouarkziz",
+     "wp": "https://en.wikipedia.org/wiki/Ouarkziz_crater",
+     "where": "Tindouf",
+     "country": "Algeria",
+     "diam": "3",
+     "dn": 3.0,
+     "age": "65–345 million years",
+     "an": 65.0
+    },
+    {
+     "name": "Paasselkä",
+     "wp": "https://en.wikipedia.org/wiki/Paasselk%C3%A4",
+     "where": "Mikkeli",
+     "country": "Finland",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "231.0 ± 2.2 million years",
+     "an": 231.0
+    },
+    {
+     "name": "Pilot",
+     "wp": "https://en.wikipedia.org/wiki/Pilot_crater",
+     "where": "Northwest Territories",
+     "country": "Canada",
+     "diam": "~6",
+     "dn": 6.0,
+     "age": "450 ± 2 million years",
+     "an": 450.0
+    },
+    {
+     "name": "Presqu'île",
+     "wp": "https://en.wikipedia.org/wiki/Presqu'%C3%AEle_crater",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "15",
+     "dn": 15.0,
+     "age": "less than 2729 million years",
+     "an": 2729.0
+    },
+    {
+     "name": "Ragozinka",
+     "wp": "https://en.wikipedia.org/wiki/Ragozinka_crater",
+     "where": "Sverdlovsk",
+     "country": "Russia",
+     "diam": "9",
+     "dn": 9.0,
+     "age": "56–59 million years",
+     "an": 56.0
+    },
+    {
+     "name": "Ramgarh",
+     "wp": "https://en.wikipedia.org/wiki/Ramgarh_crater",
+     "where": "Rajasthan",
+     "country": "India",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "165–750 million years",
+     "an": 165.0
+    },
+    {
+     "name": "Red Wing",
+     "wp": "https://en.wikipedia.org/wiki/Red_Wing_crater",
+     "where": "North Dakota",
+     "country": "United States",
+     "diam": "9",
+     "dn": 9.0,
+     "age": "167–250 million years",
+     "an": 167.0
+    },
+    {
+     "name": "Riachão",
+     "wp": "https://en.wikipedia.org/wiki/Riach%C3%A3o_Ring",
+     "where": "Maranhao",
+     "country": "Brazil",
+     "diam": "4",
+     "dn": 4.0,
+     "age": "less than 299 million years",
+     "an": 299.0
+    },
+    {
+     "name": "Ritland",
+     "wp": "https://en.wikipedia.org/wiki/Ritland_crater",
+     "where": "Rogaland",
+     "country": "Norway",
+     "diam": "2.7",
+     "dn": 2.7,
+     "age": "500–541 million years",
+     "an": 500.0
+    },
+    {
+     "name": "Rock Elm",
+     "wp": "https://en.wikipedia.org/wiki/Rock_Elm_Disturbance",
+     "where": "Wisconsin",
+     "country": "United States",
+     "diam": "6.5",
+     "dn": 6.5,
+     "age": "458–485 million years",
+     "an": 458.0
+    },
+    {
+     "name": "Rotmistrovka",
+     "wp": "https://en.wikipedia.org/wiki/Rotmistrivka_crater",
+     "where": "Cherkasy",
+     "country": "Ukraine",
+     "diam": "2.7",
+     "dn": 2.7,
+     "age": "94–145 million years",
+     "an": 94.0
+    },
+    {
+     "name": "Sääksjärvi",
+     "wp": "https://en.wikipedia.org/wiki/S%C3%A4%C3%A4ksj%C3%A4rvi_(Kokem%C3%A4ki)",
+     "where": "Western Finland",
+     "country": "Finland",
+     "diam": "5",
+     "dn": 5.0,
+     "age": "602 ± 17 million years",
+     "an": 602.0
+    },
+    {
+     "name": "Saarijärvi",
+     "wp": "https://en.wikipedia.org/wiki/Saarij%C3%A4rvi_crater",
+     "where": "Oulu",
+     "country": "Finland",
+     "diam": "2",
+     "dn": 2.0,
+     "age": "less than 600 million years",
+     "an": 600.0
+    },
+    {
+     "name": "Santa Fe",
+     "wp": "https://en.wikipedia.org/wiki/Santa_Fe_impact_structure",
+     "where": "New Mexico",
+     "country": "United States",
+     "diam": "13",
+     "dn": 13.0,
+     "age": "350–1200 million years",
+     "an": 350.0
+    },
+    {
+     "name": "Santa Marta",
+     "wp": "https://en.wikipedia.org/wiki/Santa_Marta_crater",
+     "where": "Piaui",
+     "country": "Brazil",
+     "diam": "10",
+     "dn": 10.0,
+     "age": "less than 100 million years",
+     "an": 100.0
+    },
+    {
+     "name": "Saqqar",
+     "wp": null,
+     "where": "Jawf",
+     "country": "Saudi Arabia",
+     "diam": "34",
+     "dn": 34.0,
+     "age": "70–410 million years",
+     "an": 70.0
+    },
+    {
+     "name": "Serpent Mound",
+     "wp": "https://en.wikipedia.org/wiki/Serpent_Mound_crater",
+     "where": "Ohio",
+     "country": "United States",
+     "diam": "8",
+     "dn": 8.0,
+     "age": "less than 359 million years",
+     "an": 359.0
+    },
+    {
+     "name": "Serra da Cangalha",
+     "wp": "https://en.wikipedia.org/wiki/Serra_da_Cangalha",
+     "where": "Tocantins",
+     "country": "Brazil",
+     "diam": "13.7",
+     "dn": 13.7,
+     "age": "less than 250 million years",
+     "an": 250.0
+    },
+    {
+     "name": "Shunak",
+     "wp": "https://en.wikipedia.org/wiki/Shunak_crater",
+     "where": "Karaganda",
+     "country": "Kazakhstan",
+     "diam": "2.8",
+     "dn": 2.8,
+     "age": "7–17 million years",
+     "an": 7.0
+    },
+    {
+     "name": "Sierra Madera",
+     "wp": "https://en.wikipedia.org/wiki/Sierra_Madera_crater",
+     "where": "Texas",
+     "country": "United States",
+     "diam": "20",
+     "dn": 20.0,
+     "age": "less than 113 million years",
+     "an": 113.0
+    },
+    {
+     "name": "Söderfjärden",
+     "wp": "https://en.wikipedia.org/wiki/S%C3%B6derfj%C3%A4rden",
+     "where": "Ostrobothnia",
+     "country": "Finland",
+     "diam": "6.5",
+     "dn": 6.5,
+     "age": "640 million years",
+     "an": 640.0
+    },
+    {
+     "name": "Spider",
+     "wp": "https://en.wikipedia.org/wiki/Spider_crater",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "13",
+     "dn": 13.0,
+     "age": "580–900 million years",
+     "an": 580.0
+    },
+    {
+     "name": "Steinheim",
+     "wp": "https://en.wikipedia.org/wiki/Steinheim_crater",
+     "where": "Baden-Württemberg",
+     "country": "Germany",
+     "diam": "3.8",
+     "dn": 3.8,
+     "age": "~14.8 million years",
+     "an": 14.8
+    },
+    {
+     "name": "Suavjärvi",
+     "wp": "https://en.wikipedia.org/wiki/Suavj%C3%A4rvi",
+     "where": "Karelia",
+     "country": "Russia",
+     "diam": "16",
+     "dn": 16.0,
+     "age": "2200–2700 million years",
+     "an": 2200.0
+    },
+    {
+     "name": "Summasjärvi",
+     "wp": "https://en.wikipedia.org/wiki/Summasj%C3%A4rvi",
+     "where": "Western Finland",
+     "country": "Finland",
+     "diam": "2.6",
+     "dn": 2.6,
+     "age": "less than 1880 million years",
+     "an": 1880.0
+    },
+    {
+     "name": "Suvasvesi North",
+     "wp": "https://en.wikipedia.org/wiki/Suvasvesi",
+     "where": "Northern Savonia",
+     "country": "Finland",
+     "diam": "3.5",
+     "dn": 3.5,
+     "age": "~85 million years",
+     "an": 85.0
+    },
+    {
+     "name": "Suvasvesi South",
+     "wp": "https://en.wikipedia.org/wiki/Suvasvesi",
+     "where": "Northern Savonia",
+     "country": "Finland",
+     "diam": "3.8",
+     "dn": 3.8,
+     "age": "710–1880 million years",
+     "an": 710.0
+    },
+    {
+     "name": "Tabun-Khara-Obo",
+     "wp": "https://en.wikipedia.org/wiki/Tabun-Khara-Obo_crater",
+     "where": "Dornogovi",
+     "country": "Mongolia",
+     "diam": "1.3",
+     "dn": 1.3,
+     "age": "130–170 million years",
+     "an": 130.0
+    },
+    {
+     "name": "Talundilly",
+     "wp": "https://en.wikipedia.org/wiki/Tookoonooka_impact_structure#Talundilly_impact_structure",
+     "where": "Queensland",
+     "country": "Australia",
+     "diam": "84",
+     "dn": 84.0,
+     "age": "~125 million years",
+     "an": 125.0
+    },
+    {
+     "name": "Ternovka",
+     "wp": "https://en.wikipedia.org/wiki/Ternovka_crater",
+     "where": "Dnipropetrovsk",
+     "country": "Ukraine",
+     "diam": "15",
+     "dn": 15.0,
+     "age": "280 ± 10 million years",
+     "an": 280.0
+    },
+    {
+     "name": "Tin Bider",
+     "wp": "https://en.wikipedia.org/wiki/Tin_Bider_crater",
+     "where": "Tamanrasset",
+     "country": "Algeria",
+     "diam": "6",
+     "dn": 6.0,
+     "age": "less than 66 million years",
+     "an": 66.0
+    },
+    {
+     "name": "Tvaren",
+     "wp": "https://en.wikipedia.org/wiki/Tvaren",
+     "where": "Södermanland",
+     "country": "Sweden",
+     "diam": "3.1",
+     "dn": 3.1,
+     "age": "456–458 million years",
+     "an": 456.0
+    },
+    {
+     "name": "Upheaval Dome",
+     "wp": "https://en.wikipedia.org/wiki/Upheaval_Dome",
+     "where": "Utah",
+     "country": "United States",
+     "diam": "5.2",
+     "dn": 5.2,
+     "age": "less than 183 million years",
+     "an": 183.0
+    },
+    {
+     "name": "Vargeao Dome",
+     "wp": "https://en.wikipedia.org/wiki/Varge%C3%A3o_Dome",
+     "where": "Santa Catarina",
+     "country": "Brazil",
+     "diam": "12.4",
+     "dn": 12.4,
+     "age": "123 ± 1.4 million years",
+     "an": 123.0
+    },
+    {
+     "name": "Vepriai",
+     "wp": "https://en.wikipedia.org/wiki/Vepriai_crater",
+     "where": "Vilnius",
+     "country": "Lithuania",
+     "diam": "7.5",
+     "dn": 7.5,
+     "age": "155–165 million years",
+     "an": 155.0
+    },
+    {
+     "name": "Viewfield",
+     "wp": "https://en.wikipedia.org/wiki/Viewfield_crater",
+     "where": "Saskatchewan",
+     "country": "Canada",
+     "diam": "2.4",
+     "dn": 2.4,
+     "age": "170–210 million years",
+     "an": 170.0
+    },
+    {
+     "name": "Vista Alegre",
+     "wp": "https://en.wikipedia.org/wiki/Vista_Alegre_crater",
+     "where": "Paraná",
+     "country": "Brazil",
+     "diam": "9.5",
+     "dn": 9.5,
+     "age": "111–134 million years",
+     "an": 111.0
+    },
+    {
+     "name": "Wanapitei",
+     "wp": "https://en.wikipedia.org/wiki/Lake_Wanapitei",
+     "where": "Ontario",
+     "country": "Canada",
+     "diam": "7.5",
+     "dn": 7.5,
+     "age": "37.7 ± 1.2 million years",
+     "an": 37.7
+    },
+    {
+     "name": "Wells Creek",
+     "wp": "https://en.wikipedia.org/wiki/Wells_Creek_crater",
+     "where": "Tennessee",
+     "country": "United States",
+     "diam": "13.7",
+     "dn": 13.7,
+     "age": "100–323 million years",
+     "an": 100.0
+    },
+    {
+     "name": "West Hawk",
+     "wp": "https://en.wikipedia.org/wiki/West_Hawk_crater",
+     "where": "Manitoba",
+     "country": "Canada",
+     "diam": "3.6",
+     "dn": 3.6,
+     "age": "351 ± 20 million years",
+     "an": 351.0
+    },
+    {
+     "name": "Wetumpka",
+     "wp": "https://en.wikipedia.org/wiki/Wetumpka_crater",
+     "where": "Alabama",
+     "country": "United States",
+     "diam": "6.25",
+     "dn": 6.25,
+     "age": "~83.5 million years",
+     "an": 83.5
+    },
+    {
+     "name": "Yallalie",
+     "wp": null,
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "12",
+     "dn": 12.0,
+     "age": "83.6–89.8 million years",
+     "an": 83.6
+    },
+    {
+     "name": "Zapadnaya",
+     "wp": "https://en.wikipedia.org/wiki/Zapadnaya_crater",
+     "where": "Zhytomyr",
+     "country": "Ukraine",
+     "diam": "3.2",
+     "dn": 3.2,
+     "age": "165 ± 5 million years",
+     "an": 165.0
+    },
+    {
+     "name": "Zeleny Gai",
+     "wp": "https://en.wikipedia.org/wiki/Zeleny_Gai_crater",
+     "where": "Kirovograd",
+     "country": "Ukraine",
+     "diam": "3.5",
+     "dn": 3.5,
+     "age": "60–100 million years",
+     "an": 60.0
+    },
+    {
+     "name": "Miralga",
+     "wp": "https://en.wikipedia.org/wiki/Miralga_impact_structure",
+     "where": "Western Australia",
+     "country": "Australia",
+     "diam": "40–45",
+     "dn": 40.0,
+     "age": "~3024 million years",
+     "an": 3024.0
+    },
+    {
+     "name": "Uhackatik",
+     "wp": "https://en.wikipedia.org/wiki/Uhackatik",
+     "where": "Quebec",
+     "country": "Canada",
+     "diam": "~25",
+     "dn": 25.0,
+     "age": "~390 million years",
+     "an": 390.0
+    }
+   ]
+  },
+  {
+   "id": "tr-craters-cont",
+   "heading": "Impact structures by continent",
+   "note": "The list’s own count, beside each continent’s share of Earth’s land.",
+   "sort": "n",
+   "cols": [
+    {
+     "k": "cont",
+     "label": "Continent"
+    },
+    {
+     "k": "n",
+     "label": "Impact structures",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "land",
+     "label": "Share of Earth’s land"
+    },
+    {
+     "k": "share",
+     "label": "Share of the world’s impact structures"
+    }
+   ],
+   "rows": [
+    {
+     "cont": "Asia and Russia",
+     "land": "30%",
+     "share": "16%",
+     "n": 31.0
+    },
+    {
+     "cont": "Africa",
+     "land": "20%",
+     "share": "11%",
+     "n": 20.0
+    },
+    {
+     "cont": "North America",
+     "land": "16%",
+     "share": "32%",
+     "n": 60.0
+    },
+    {
+     "cont": "South America",
+     "land": "12%",
+     "share": "6%",
+     "n": 11.0
+    },
+    {
+     "cont": "Antarctica",
+     "land": "9%",
+     "share": "0%",
+     "n": 1.0
+    },
+    {
+     "cont": "Europe",
+     "land": "7%",
+     "share": "22%",
+     "n": 41.0
+    },
+    {
+     "cont": "Australia",
+     "land": "6%",
+     "share": "14%",
+     "n": 27.0
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "solar-system.html",
+   "Solar System"
+  ],
+  [
+   "cosmos-meteor-showers.html",
+   "Meteor Showers"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of impact structures on Earth",
+   "https://en.wikipedia.org/wiki/List_of_impact_structures_on_Earth"
+  ]
+ ]
+}
