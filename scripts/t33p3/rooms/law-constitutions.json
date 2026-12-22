@@ -1,0 +1,1762 @@
+{
+ "slug": "law-constitutions",
+ "wing": 21,
+ "title": "Constitutions of the World",
+ "desc": "The codified constitution in use in each of 187 UN member and observer states, 10 other states and 16 dependent territories, with the date it was ratified and, for most UN states, how many words it runs to.",
+ "read": "22 December 2026",
+ "lede": "Of the constitutions of UN member and observer states in this list, the oldest still in use is the Constitution of the United States, ratified on June 21, 1788. The longest is the Constitution of India, at 146,385 words; the shortest with a word count is the Constitution of Monaco, at 3,814 words. This room lists the constitutions in force across 213 states and territories.",
+ "notice": "Every entry comes from the English Wikipedia list of national constitutions (revision of 2 December 2026), read on 22 December 2026, which lists the most recent codified constitution in use in each place. Word counts are given only for UN member and observer states, and not for all of them. The list also names 6 countries with uncodified constitutions, where not all elements are written: Constitution of Canada - some elements inherited from the British system (e.g. 1215), specific documents date from 1867 to 1982; Basic Laws of Israel (1950); Constitution of New Zealand (1840, 1979–2016); Constitution of San Marino (1600, 1974); Basic Laws of Sweden (1810, 1974); Constitution of the United Kingdom (England: 1215, 1688); (Scotland: 1689); Great Britain: 1706; United Kingdom: 1800, 1921). It names 2 sovereign states without a constitution: Afghanistan has not had a constitution since the Taliban took power in 2021. Madagascar's constitution has been suspended since the 2025 coup. A new constitutional document is planned for 2027.",
+ "tables": [
+  {
+   "id": "tr-const",
+   "heading": "Constitutions in force",
+   "note": "Oldest first. Type a country in the filter box.",
+   "sort": "date",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Constitution",
+     "link": "wp"
+    },
+    {
+     "k": "date",
+     "label": "Ratified",
+     "sortk": "dk"
+    },
+    {
+     "k": "words",
+     "label": "Words",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "kind",
+     "label": "Kind of state"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Constitution of Albania",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/40px-Flag_of_Albania.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 28, 1998",
+     "dk": 19981128,
+     "words": 13826.0
+    },
+    {
+     "name": "Constitution of Algeria",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/40px-Flag_of_Algeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 30, 2020",
+     "dk": 20201230,
+     "words": null
+    },
+    {
+     "name": "Constitution of Andorra",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/40px-Flag_of_Andorra.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 28, 1993",
+     "dk": 19930428,
+     "words": 8740.0
+    },
+    {
+     "name": "Constitution of Angola",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/40px-Flag_of_Angola.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 21, 2010",
+     "dk": 20100121,
+     "words": 27181.0
+    },
+    {
+     "name": "Constitution of Antigua and Barbuda",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/40px-Flag_of_Antigua_and_Barbuda.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 31, 1981",
+     "dk": 19811031,
+     "words": 38464.0
+    },
+    {
+     "name": "Constitution of Argentina",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/40px-Flag_of_Argentina.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 1, 1853",
+     "dk": 18530501,
+     "words": 12514.0
+    },
+    {
+     "name": "Constitution of Armenia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/40px-Flag_of_Armenia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 5, 1995",
+     "dk": 19950705,
+     "words": 13786.0
+    },
+    {
+     "name": "Constitution of Australia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/40px-Flag_of_Australia_%28converted%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 1, 1901",
+     "dk": 19010101,
+     "words": 17318.0
+    },
+    {
+     "name": "Constitution of Austria",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/40px-Flag_of_Austria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 1, 1920",
+     "dk": 19201001,
+     "words": 41366.0
+    },
+    {
+     "name": "Constitution of Azerbaijan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/40px-Flag_of_Azerbaijan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 12, 1995",
+     "dk": 19951112,
+     "words": 17354.0
+    },
+    {
+     "name": "Constitution of the Bahamas",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/40px-Flag_of_the_Bahamas.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 10, 1973",
+     "dk": 19730710,
+     "words": 41835.0
+    },
+    {
+     "name": "Constitution of Bahrain",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/40px-Flag_of_Bahrain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 14, 2002",
+     "dk": 20020214,
+     "words": 10806.0
+    },
+    {
+     "name": "Constitution of Bangladesh",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/40px-Flag_of_Bangladesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 4, 1972",
+     "dk": 19721104,
+     "words": 27643.0
+    },
+    {
+     "name": "Constitution of Barbados",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/40px-Flag_of_Barbados.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 30, 1966",
+     "dk": 19661130,
+     "words": 34144.0
+    },
+    {
+     "name": "Constitution of Belarus",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/40px-Flag_of_Belarus.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 15, 1994",
+     "dk": 19940315,
+     "words": 13278.0
+    },
+    {
+     "name": "Constitution of Belgium",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Belgium_%28civil%29.svg/40px-Flag_of_Belgium_%28civil%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 7, 1831",
+     "dk": 18310207,
+     "words": 16119.0
+    },
+    {
+     "name": "Constitution of Belize",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/40px-Flag_of_Belize.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 21, 1981",
+     "dk": 19810921,
+     "words": 39629.0
+    },
+    {
+     "name": "Constitution of Benin",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/40px-Flag_of_Benin.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 2, 1990",
+     "dk": 19901202,
+     "words": 11386.0
+    },
+    {
+     "name": "Constitution of Bhutan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/40px-Flag_of_Bhutan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 18, 2008",
+     "dk": 20080718,
+     "words": 13632.0
+    },
+    {
+     "name": "Constitution of Bolivia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/40px-Flag_of_Bolivia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 7, 2009",
+     "dk": 20090207,
+     "words": 39375.0
+    },
+    {
+     "name": "Constitution of Bosnia and Herzegovina",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/40px-Flag_of_Bosnia_and_Herzegovina.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 14, 1995",
+     "dk": 19951214,
+     "words": 5454.0
+    },
+    {
+     "name": "Constitution of Botswana",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/40px-Flag_of_Botswana.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 30, 1966",
+     "dk": 19660930,
+     "words": 30713.0
+    },
+    {
+     "name": "Constitution of Brazil",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/40px-Flag_of_Brazil.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 5, 1988",
+     "dk": 19881005,
+     "words": 64488.0
+    },
+    {
+     "name": "Constitution of Brunei",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/40px-Flag_of_Brunei.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 29, 1959",
+     "dk": 19590929,
+     "words": 13869.0
+    },
+    {
+     "name": "Constitution of Bulgaria",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/40px-Flag_of_Bulgaria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 12, 1991",
+     "dk": 19910712,
+     "words": 13641.0
+    },
+    {
+     "name": "Constitution of Burkina Faso",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/40px-Flag_of_Burkina_Faso.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 11, 1991",
+     "dk": 19910611,
+     "words": 10030.0
+    },
+    {
+     "name": "Constitution of Burundi",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/40px-Flag_of_Burundi.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 9, 1992",
+     "dk": 19920309,
+     "words": 17574.0
+    },
+    {
+     "name": "Constitution of Cambodia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/40px-Flag_of_Cambodia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 24, 1993",
+     "dk": 19930924,
+     "words": 8936.0
+    },
+    {
+     "name": "Constitution of Cameroon",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/40px-Flag_of_Cameroon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 18, 1996",
+     "dk": 19960118,
+     "words": 8444.0
+    },
+    {
+     "name": "Constitution of Cape Verde",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Cape_Verde_%283-2%29.svg/40px-Flag_of_Cape_Verde_%283-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 5, 1980",
+     "dk": 19800905,
+     "words": 32132.0
+    },
+    {
+     "name": "Constitution of the Central African Republic",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/40px-Flag_of_the_Central_African_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 27, 2016",
+     "dk": 20160327,
+     "words": 9767.0
+    },
+    {
+     "name": "Constitution of Chad",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/40px-Flag_of_Chad.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 31, 1996",
+     "dk": 19960331,
+     "words": 11768.0
+    },
+    {
+     "name": "Constitution of Chile",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/40px-Flag_of_Chile.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 11, 1980",
+     "dk": 19800911,
+     "words": 25821.0
+    },
+    {
+     "name": "Constitution of China",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/40px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 4, 1982",
+     "dk": 19821204,
+     "words": 10960.0
+    },
+    {
+     "name": "Constitution of Colombia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/40px-Flag_of_Colombia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 4, 1991",
+     "dk": 19910704,
+     "words": 46902.0
+    },
+    {
+     "name": "Constitution of the Comoros",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/40px-Flag_of_the_Comoros.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 23, 2001",
+     "dk": 20011223,
+     "words": 6185.0
+    },
+    {
+     "name": "Constitution of the Republic of the Congo",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/40px-Flag_of_the_Republic_of_the_Congo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 25, 2015",
+     "dk": 20151025,
+     "words": 9970.0
+    },
+    {
+     "name": "Constitution of the Democratic Republic of the Congo",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/20px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 18, 2006",
+     "dk": 20060218,
+     "words": 19285.0
+    },
+    {
+     "name": "Constitution of Costa Rica",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/40px-Flag_of_Costa_Rica.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 7, 1949",
+     "dk": 19491107,
+     "words": 16705.0
+    },
+    {
+     "name": "Constitution of Croatia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/40px-Flag_of_Croatia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 22, 1990",
+     "dk": 19901222,
+     "words": 10898.0
+    },
+    {
+     "name": "Constitution of Cuba",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/40px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 10, 2019",
+     "dk": 20190410,
+     "words": 12893.0
+    },
+    {
+     "name": "Constitution of Cyprus",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/40px-Flag_of_Cyprus.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 16, 1960",
+     "dk": 19600816,
+     "words": 37006.0
+    },
+    {
+     "name": "Constitution of the Czech Republic",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/40px-Flag_of_the_Czech_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 16, 1992",
+     "dk": 19921216,
+     "words": 14580.0
+    },
+    {
+     "name": "Constitution of Denmark",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/20px-Flag_of_Denmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 25, 1849",
+     "dk": 18490525,
+     "words": 6221.0
+    },
+    {
+     "name": "Constitution of Djibouti",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/40px-Flag_of_Djibouti.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 15, 1992",
+     "dk": 19920915,
+     "words": 6666.0
+    },
+    {
+     "name": "Constitution of Dominica",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/40px-Flag_of_Dominica.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 3, 1978",
+     "dk": 19781103,
+     "words": 36080.0
+    },
+    {
+     "name": "Constitution of the Dominican Republic",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/40px-Flag_of_the_Dominican_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 26, 2010",
+     "dk": 20100126,
+     "words": 29710.0
+    },
+    {
+     "name": "Constitution of Ecuador",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/40px-Flag_of_Ecuador.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 20, 2008",
+     "dk": 20081020,
+     "words": 54555.0
+    },
+    {
+     "name": "Constitution of Egypt",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/40px-Flag_of_Egypt.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 18, 2014",
+     "dk": 20140118,
+     "words": 22626.0
+    },
+    {
+     "name": "Constitution of El Salvador",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/40px-Flag_of_El_Salvador.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 20, 1983",
+     "dk": 19831220,
+     "words": 22823.0
+    },
+    {
+     "name": "Constitution of Equatorial Guinea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/40px-Flag_of_Equatorial_Guinea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 17, 1991",
+     "dk": 19911117,
+     "words": 5575.0
+    },
+    {
+     "name": "Constitution of Eritrea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/40px-Flag_of_Eritrea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 23, 1997",
+     "dk": 19970523,
+     "words": 6753.0
+    },
+    {
+     "name": "Constitution of Estonia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/40px-Flag_of_Estonia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 28, 1992",
+     "dk": 19920628,
+     "words": 11344.0
+    },
+    {
+     "name": "Constitution of Eswatini",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/40px-Flag_of_Eswatini.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 26, 2005",
+     "dk": 20050726,
+     "words": 48604.0
+    },
+    {
+     "name": "Constitution of Ethiopia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/40px-Flag_of_Ethiopia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 21, 1995",
+     "dk": 19950821,
+     "words": 13630.0
+    },
+    {
+     "name": "Constitution of Fiji",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/40px-Flag_of_Fiji.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 6, 2013",
+     "dk": 20130906,
+     "words": 40773.0
+    },
+    {
+     "name": "Constitution of Finland",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/40px-Flag_of_Finland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 1, 2000",
+     "dk": 20000301,
+     "words": 12640.0
+    },
+    {
+     "name": "Constitution of France",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 4, 1958",
+     "dk": 19581004,
+     "words": 10180.0
+    },
+    {
+     "name": "Constitution of Gabon",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/20px-Flag_of_Gabon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 16, 2024",
+     "dk": 20241116,
+     "words": 11804.0
+    },
+    {
+     "name": "Constitution of the Gambia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/40px-Flag_of_The_Gambia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 16, 1997",
+     "dk": 19970116,
+     "words": 43465.0
+    },
+    {
+     "name": "Constitution of Georgia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/40px-Flag_of_Georgia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 24, 1995",
+     "dk": 19950824,
+     "words": 11490.0
+    },
+    {
+     "name": "Basic Law for the Federal Republic of Germany",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 8, 1949",
+     "dk": 19490508,
+     "words": 27379.0
+    },
+    {
+     "name": "Constitution of Ghana",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/40px-Flag_of_Ghana.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 28, 1992",
+     "dk": 19920428,
+     "words": 53985.0
+    },
+    {
+     "name": "Constitution of Greece",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/40px-Flag_of_Greece.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 11, 1975",
+     "dk": 19750611,
+     "words": 26989.0
+    },
+    {
+     "name": "Constitution of Grenada",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/40px-Flag_of_Grenada.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 19, 1973",
+     "dk": 19731219,
+     "words": 33737.0
+    },
+    {
+     "name": "Constitution of Guatemala",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/40px-Flag_of_Guatemala.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 14, 1986",
+     "dk": 19860114,
+     "words": 28692.0
+    },
+    {
+     "name": "Constitution of Guinea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/40px-Flag_of_Guinea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 7, 2010",
+     "dk": 20100507,
+     "words": 12707.0
+    },
+    {
+     "name": "Constitution of Guinea-Bissau",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/40px-Flag_of_Guinea-Bissau.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 6, 1984",
+     "dk": 19840506,
+     "words": 7820.0
+    },
+    {
+     "name": "Constitution of Guyana",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/40px-Flag_of_Guyana.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 6, 1980",
+     "dk": 19801006,
+     "words": 46221.0
+    },
+    {
+     "name": "Constitution of Haiti",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/40px-Flag_of_Haiti.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 20, 2012",
+     "dk": 20120620,
+     "words": 18488.0
+    },
+    {
+     "name": "Constitution of Honduras",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg/40px-Flag_of_Honduras_%281949%E2%80%932022%2C_2026%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 20, 1982",
+     "dk": 19820120,
+     "words": 23434.0
+    },
+    {
+     "name": "Fundamental Law of Hungary",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/40px-Flag_of_Hungary.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 18, 2011",
+     "dk": 20110418,
+     "words": 15247.0
+    },
+    {
+     "name": "Constitution of Iceland",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/40px-Flag_of_Iceland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 17, 1944",
+     "dk": 19440617,
+     "words": 4089.0
+    },
+    {
+     "name": "Constitution of India",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/40px-Flag_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 26, 1949",
+     "dk": 19491126,
+     "words": 146385.0
+    },
+    {
+     "name": "Constitution of Indonesia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/40px-Flag_of_Indonesia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 18, 1945",
+     "dk": 19450818,
+     "words": 5915.0
+    },
+    {
+     "name": "Constitution of Iran",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/40px-Flag_of_Iran.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 3, 1979",
+     "dk": 19791203,
+     "words": 16179.0
+    },
+    {
+     "name": "Constitution of Iraq",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/40px-Flag_of_Iraq.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 15, 2005",
+     "dk": 20051015,
+     "words": 11550.0
+    },
+    {
+     "name": "Constitution of Ireland",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/40px-Flag_of_Ireland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 29, 1937",
+     "dk": 19371229,
+     "words": 16007.0
+    },
+    {
+     "name": "Constitution of Italy",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 22, 1947",
+     "dk": 19471222,
+     "words": 11708.0
+    },
+    {
+     "name": "Constitution of Ivory Coast",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/40px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 8, 2016",
+     "dk": 20161108,
+     "words": 7897.0
+    },
+    {
+     "name": "Constitution of Jamaica",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/40px-Flag_of_Jamaica.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 1, 1962",
+     "dk": 19620101,
+     "words": 38048.0
+    },
+    {
+     "name": "Constitution of Japan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/40px-Flag_of_Japan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 3, 1947",
+     "dk": 19470503,
+     "words": 4998.0
+    },
+    {
+     "name": "Constitution of Jordan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/40px-Flag_of_Jordan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 11, 1952",
+     "dk": 19520111,
+     "words": 10239.0
+    },
+    {
+     "name": "Constitution of Kazakhstan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/40px-Flag_of_Kazakhstan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 1, 2026",
+     "dk": 20260701,
+     "words": 13482.0
+    },
+    {
+     "name": "Constitution of Kenya",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/40px-Flag_of_Kenya.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 27, 2010",
+     "dk": 20100827,
+     "words": 48818.0
+    },
+    {
+     "name": "Constitution of Kiribati",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/40px-Flag_of_Kiribati.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 12, 1979",
+     "dk": 19790712,
+     "words": 26080.0
+    },
+    {
+     "name": "Constitution of North Korea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/40px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 25, 1972",
+     "dk": 19721225,
+     "words": 7364.0
+    },
+    {
+     "name": "Constitution of South Korea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/40px-Flag_of_South_Korea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 17, 1948",
+     "dk": 19480717,
+     "words": 9059.0
+    },
+    {
+     "name": "Constitution of Kuwait",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/40px-Flag_of_Kuwait.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 11, 1962",
+     "dk": 19621111,
+     "words": 8197.0
+    },
+    {
+     "name": "Constitution of Kyrgyzstan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/40px-Flag_of_Kyrgyzstan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 27, 2010",
+     "dk": 20100627,
+     "words": 14327.0
+    },
+    {
+     "name": "Constitution of Laos",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/40px-Flag_of_Laos.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 14, 1991",
+     "dk": 19910814,
+     "words": 4820.0
+    },
+    {
+     "name": "Constitution of Latvia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/40px-Flag_of_Latvia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 7, 1922",
+     "dk": 19221107,
+     "words": 4917.0
+    },
+    {
+     "name": "Constitution of Lebanon",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/40px-Flag_of_Lebanon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 23, 1926",
+     "dk": 19260523,
+     "words": 6296.0
+    },
+    {
+     "name": "Constitution of Lesotho",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/40px-Flag_of_Lesotho.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 2, 1993",
+     "dk": 19930402,
+     "words": 45532.0
+    },
+    {
+     "name": "Constitution of Liberia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/40px-Flag_of_Liberia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 6, 1986",
+     "dk": 19860106,
+     "words": 11667.0
+    },
+    {
+     "name": "Constitution of Liechtenstein",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/40px-Flag_of_Liechtenstein.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 5, 1921",
+     "dk": 19211005,
+     "words": 9513.0
+    },
+    {
+     "name": "Constitution of Lithuania",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/40px-Flag_of_Lithuania.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 25, 1992",
+     "dk": 19921025,
+     "words": 12214.0
+    },
+    {
+     "name": "Constitution of Luxembourg",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/40px-Flag_of_Luxembourg.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 17, 1868",
+     "dk": 18681017,
+     "words": 5601.0
+    },
+    {
+     "name": "Libyan interim Constitutional Declaration",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/40px-Flag_of_Libya.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 3, 2011",
+     "dk": 20110803,
+     "words": null
+    },
+    {
+     "name": "Constitution of Malawi",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/40px-Flag_of_Malawi.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 16, 1994",
+     "dk": 19940516,
+     "words": 33422.0
+    },
+    {
+     "name": "Constitution of Malaysia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/40px-Flag_of_Malaysia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 27, 1957",
+     "dk": 19570827,
+     "words": 64080.0
+    },
+    {
+     "name": "Constitution of the Maldives",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/40px-Flag_of_Maldives.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 7, 2008",
+     "dk": 20080807,
+     "words": 23991.0
+    },
+    {
+     "name": "Constitution of Mali",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/40px-Flag_of_Mali.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 12, 1992",
+     "dk": 19920112,
+     "words": 7503.0
+    },
+    {
+     "name": "Constitution of Malta",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/40px-Flag_of_Malta.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 21, 1964",
+     "dk": 19640921,
+     "words": 31820.0
+    },
+    {
+     "name": "Constitution of the Marshall Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/40px-Flag_of_the_Marshall_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 1, 1979",
+     "dk": 19790301,
+     "words": 21429.0
+    },
+    {
+     "name": "Constitution of Mauritania",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/40px-Flag_of_Mauritania.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 12, 1991",
+     "dk": 19910712,
+     "words": 6997.0
+    },
+    {
+     "name": "Constitution of Mauritius",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/40px-Flag_of_Mauritius.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 12, 1968",
+     "dk": 19680312,
+     "words": 37320.0
+    },
+    {
+     "name": "Constitution of Mexico",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/40px-Flag_of_Mexico.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 5, 1917",
+     "dk": 19170205,
+     "words": 57087.0
+    },
+    {
+     "name": "Constitution of the Federated States of Micronesia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/40px-Flag_of_the_Federated_States_of_Micronesia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 1, 1978",
+     "dk": 19781001,
+     "words": 5271.0
+    },
+    {
+     "name": "Constitution of Moldova",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/40px-Flag_of_Moldova.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 29, 1994",
+     "dk": 19940729,
+     "words": 12818.0
+    },
+    {
+     "name": "Constitution of Monaco",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/20px-Flag_of_Monaco.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 17, 1962",
+     "dk": 19621217,
+     "words": 3814.0
+    },
+    {
+     "name": "Constitution of Mongolia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/40px-Flag_of_Mongolia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 13, 1992",
+     "dk": 19920113,
+     "words": 8250.0
+    },
+    {
+     "name": "Constitution of Montenegro",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/40px-Flag_of_Montenegro.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 19, 2007",
+     "dk": 20071019,
+     "words": 11572.0
+    },
+    {
+     "name": "Constitution of Morocco",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/40px-Flag_of_Morocco.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 14, 1962",
+     "dk": 19621214,
+     "words": 15897.0
+    },
+    {
+     "name": "Constitution of Mozambique",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/40px-Flag_of_Mozambique.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 21, 2004",
+     "dk": 20041221,
+     "words": 24171.0
+    },
+    {
+     "name": "Constitution of Myanmar",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/40px-Flag_of_Myanmar.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 29, 2008",
+     "dk": 20080529,
+     "words": 40492.0
+    },
+    {
+     "name": "Constitution of Namibia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/40px-Flag_of_Namibia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 9, 1990",
+     "dk": 19900209,
+     "words": 24198.0
+    },
+    {
+     "name": "Constitution of Nauru",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/40px-Flag_of_Nauru.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 31, 1968",
+     "dk": 19680131,
+     "words": 13714.0
+    },
+    {
+     "name": "Constitution of Nepal",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/20px-Flag_of_Nepal.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 20, 2015",
+     "dk": 20150920,
+     "words": 32753.0
+    },
+    {
+     "name": "Constitution of the Netherlands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/40px-Flag_of_the_Netherlands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 24, 1815",
+     "dk": 18150824,
+     "words": 8739.0
+    },
+    {
+     "name": "Constitution of Nicaragua",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/40px-Flag_of_Nicaragua.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 1, 1987",
+     "dk": 19870101,
+     "words": 20535.0
+    },
+    {
+     "name": "Constitution of Niger",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/20px-Flag_of_Niger.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 25, 2010",
+     "dk": 20101125,
+     "words": 14806.0
+    },
+    {
+     "name": "Constitution of Nigeria",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/40px-Flag_of_Nigeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 29, 1999",
+     "dk": 19990529,
+     "words": 66263.0
+    },
+    {
+     "name": "Constitution of North Macedonia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/40px-Flag_of_North_Macedonia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 17, 1991",
+     "dk": 19911117,
+     "words": 13486.0
+    },
+    {
+     "name": "Constitution of Norway",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/40px-Flag_of_Norway.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 17, 1814",
+     "dk": 18140517,
+     "words": 7307.0
+    },
+    {
+     "name": "Basic Statute of Oman",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Oman.svg/40px-Flag_of_Oman.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 6, 1996",
+     "dk": 19961106,
+     "words": 7233.0
+    },
+    {
+     "name": "Constitution of Pakistan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/40px-Flag_of_Pakistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 14, 1973",
+     "dk": 19730814,
+     "words": 56240.0
+    },
+    {
+     "name": "Constitution of Palau",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/40px-Flag_of_Palau.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 9, 1980",
+     "dk": 19800709,
+     "words": null
+    },
+    {
+     "name": "Palestinian National Covenant",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/40px-Flag_of_Palestine.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 28, 1964",
+     "dk": 19640528,
+     "words": null
+    },
+    {
+     "name": "Constitution of Panama",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/40px-Flag_of_Panama.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 11, 1972",
+     "dk": 19721011,
+     "words": 26097.0
+    },
+    {
+     "name": "Law of Papua New Guinea",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/20px-Flag_of_Papua_New_Guinea.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 16, 1975",
+     "dk": 19750916,
+     "words": 58490.0
+    },
+    {
+     "name": "Constitution of Paraguay",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/40px-Flag_of_Paraguay.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 20, 1992",
+     "dk": 19920620,
+     "words": 25461.0
+    },
+    {
+     "name": "Constitution of Peru",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/40px-Flag_of_Peru.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 31, 1993",
+     "dk": 19931231,
+     "words": 19216.0
+    },
+    {
+     "name": "Constitution of the Philippines",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/40px-Flag_of_the_Philippines.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 2, 1987",
+     "dk": 19870202,
+     "words": 21954.0
+    },
+    {
+     "name": "Constitution of Poland",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/40px-Flag_of_Poland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 2, 1997",
+     "dk": 19970402,
+     "words": 19602.0
+    },
+    {
+     "name": "Constitution of Portugal",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/40px-Flag_of_Portugal_%28official%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 25, 1976",
+     "dk": 19760425,
+     "words": 35219.0
+    },
+    {
+     "name": "Constitution of Qatar",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/40px-Flag_of_Qatar.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 9, 2004",
+     "dk": 20040409,
+     "words": 6848.0
+    },
+    {
+     "name": "Constitution of Romania",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/40px-Flag_of_Romania.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 21, 1991",
+     "dk": 19911121,
+     "words": 14663.0
+    },
+    {
+     "name": "Constitution of Russia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/40px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 12, 1993",
+     "dk": 19931212,
+     "words": 12908.0
+    },
+    {
+     "name": "Constitution of Rwanda",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/40px-Flag_of_Rwanda.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 26, 2003",
+     "dk": 20030526,
+     "words": 16940.0
+    },
+    {
+     "name": "Constitution of Saint Kitts and Nevis",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/40px-Flag_of_Saint_Kitts_and_Nevis.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 23, 1983",
+     "dk": 19830623,
+     "words": 49643.0
+    },
+    {
+     "name": "Constitution of Saint Lucia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/40px-Flag_of_Saint_Lucia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 20, 1978",
+     "dk": 19781220,
+     "words": 38271.0
+    },
+    {
+     "name": "Constitution of Saint Vincent and the Grenadines",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/40px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 26, 1979",
+     "dk": 19790726,
+     "words": null
+    },
+    {
+     "name": "Constitution of Samoa",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/40px-Flag_of_Samoa.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 28, 1960",
+     "dk": 19601028,
+     "words": 19611.0
+    },
+    {
+     "name": "Constitution of São Tomé and Príncipe",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/40px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 5, 1975",
+     "dk": 19751105,
+     "words": 7988.0
+    },
+    {
+     "name": "Basic Law of Saudi Arabia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/40px-Flag_of_Saudi_Arabia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 1, 1992",
+     "dk": 19920301,
+     "words": 6335.0
+    },
+    {
+     "name": "Constitution of Senegal",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/40px-Flag_of_Senegal.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 1, 2001",
+     "dk": 20010101,
+     "words": 10866.0
+    },
+    {
+     "name": "Constitution of Serbia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/40px-Flag_of_Serbia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 8, 2006",
+     "dk": 20061108,
+     "words": 19891.0
+    },
+    {
+     "name": "Constitution of Seychelles",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/40px-Flag_of_Seychelles.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 18, 1993",
+     "dk": 19930618,
+     "words": 39729.0
+    },
+    {
+     "name": "Constitution of Sierra Leone",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/40px-Flag_of_Sierra_Leone.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 29, 1996",
+     "dk": 19960329,
+     "words": 44636.0
+    },
+    {
+     "name": "Constitution of Singapore",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/40px-Flag_of_Singapore.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 9, 1965",
+     "dk": 19650809,
+     "words": 40076.0
+    },
+    {
+     "name": "Constitution of Slovakia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/40px-Flag_of_Slovakia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 1, 1992",
+     "dk": 19921001,
+     "words": 18402.0
+    },
+    {
+     "name": "Constitution of Slovenia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Slovenia_%28Pantone%29.svg/40px-Flag_of_Slovenia_%28Pantone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 23, 1991",
+     "dk": 19911223,
+     "words": 11406.0
+    },
+    {
+     "name": "Constitution of Solomon Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/40px-Flag_of_the_Solomon_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 31, 1978",
+     "dk": 19780531,
+     "words": 31826.0
+    },
+    {
+     "name": "Constitution of Somalia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/40px-Flag_of_Somalia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 1, 2012",
+     "dk": 20120801,
+     "words": 19823.0
+    },
+    {
+     "name": "Constitution of South Africa",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/40px-Flag_of_South_Africa.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "February 4, 1997",
+     "dk": 19970204,
+     "words": 43062.0
+    },
+    {
+     "name": "Constitution of South Sudan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/40px-Flag_of_South_Sudan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 9, 2011",
+     "dk": 20110709,
+     "words": 27191.0
+    },
+    {
+     "name": "Constitution of Spain",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 6, 1978",
+     "dk": 19781206,
+     "words": 17608.0
+    },
+    {
+     "name": "Constitution of Sri Lanka",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/40px-Flag_of_Sri_Lanka.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 7, 1978",
+     "dk": 19780907,
+     "words": 40085.0
+    },
+    {
+     "name": "Constitution of Sudan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/40px-Flag_of_Sudan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "August 4, 2019",
+     "dk": 20190804,
+     "words": null
+    },
+    {
+     "name": "Constitution of Suriname",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/40px-Flag_of_Suriname.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "September 30, 1987",
+     "dk": 19870930,
+     "words": 12488.0
+    },
+    {
+     "name": "Swiss Federal Constitution",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Flag_of_Switzerland_%28Pantone%29.svg/20px-Flag_of_Switzerland_%28Pantone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 18, 1999",
+     "dk": 19990418,
+     "words": 16484.0
+    },
+    {
+     "name": "Constitutional Declaration of the Syrian Arab Republic",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/40px-Flag_of_Syria_%282025-%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 13, 2025",
+     "dk": 20250313,
+     "words": 6800.0
+    },
+    {
+     "name": "Constitution of Tajikistan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/40px-Flag_of_Tajikistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 6, 1994",
+     "dk": 19941106,
+     "words": 7917.0
+    },
+    {
+     "name": "Constitution of Tanzania",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/40px-Flag_of_Tanzania.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 25, 1977",
+     "dk": 19770425,
+     "words": 35651.0
+    },
+    {
+     "name": "Constitution of Thailand",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/40px-Flag_of_Thailand.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "April 6, 2017",
+     "dk": 20170406,
+     "words": 7683.0
+    },
+    {
+     "name": "Constitution of Timor-Leste",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/40px-Flag_of_East_Timor.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 20, 2002",
+     "dk": 20020520,
+     "words": 15307.0
+    },
+    {
+     "name": "Constitution of Togo",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_%283-2%29.svg/40px-Flag_of_Togo_%283-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 6, 2024",
+     "dk": 20240506,
+     "words": 10252.0
+    },
+    {
+     "name": "Constitution of Tonga",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/40px-Flag_of_Tonga.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 4, 1875",
+     "dk": 18751104,
+     "words": 10192.0
+    },
+    {
+     "name": "Constitution of Trinidad and Tobago",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/40px-Flag_of_Trinidad_and_Tobago.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "March 29, 1976",
+     "dk": 19760329,
+     "words": 32567.0
+    },
+    {
+     "name": "Constitution of Tunisia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/40px-Flag_of_Tunisia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 26, 2014",
+     "dk": 20140126,
+     "words": 9508.0
+    },
+    {
+     "name": "Constitution of Turkey",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/40px-Flag_of_Turkey.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 7, 1982",
+     "dk": 19821107,
+     "words": 29727.0
+    },
+    {
+     "name": "Constitution of Turkmenistan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/40px-Flag_of_Turkmenistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 18, 1992",
+     "dk": 19920518,
+     "words": 5735.0
+    },
+    {
+     "name": "Constitution of Tuvalu",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/40px-Flag_of_Tuvalu.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 1, 2023",
+     "dk": 20231001,
+     "words": 34801.0
+    },
+    {
+     "name": "Constitution of Uganda",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/40px-Flag_of_Uganda.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "October 8, 1995",
+     "dk": 19951008,
+     "words": 49448.0
+    },
+    {
+     "name": "Constitution of Ukraine",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/40px-Flag_of_Ukraine.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 28, 1996",
+     "dk": 19960628,
+     "words": 19299.0
+    },
+    {
+     "name": "Constitution of the United States",
+     "wp": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/40px-Flag_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "June 21, 1788",
+     "dk": 17880621,
+     "words": 7762.0
+    },
+    {
+     "name": "Constitution of the United Arab Emirates",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/40px-Flag_of_the_United_Arab_Emirates.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 2, 1971",
+     "dk": 19711202,
+     "words": 11557.0
+    },
+    {
+     "name": "Constitution of Uruguay",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/40px-Flag_of_Uruguay.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 18, 1830",
+     "dk": 18300718,
+     "words": 29911.0
+    },
+    {
+     "name": "Constitution of Uzbekistan",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/40px-Flag_of_Uzbekistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 8, 1992",
+     "dk": 19921208,
+     "words": 7941.0
+    },
+    {
+     "name": "Fundamental Law of Vatican City State",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_%282023%E2%80%93present%29.svg/20px-Flag_of_Vatican_City_%282023%E2%80%93present%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 26, 2000",
+     "dk": 20001126,
+     "words": null
+    },
+    {
+     "name": "Constitution of Vanuatu",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/40px-Flag_of_Vanuatu.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "July 30, 1980",
+     "dk": 19800730,
+     "words": 8425.0
+    },
+    {
+     "name": "Constitution of Venezuela",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/40px-Flag_of_Venezuela.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "December 20, 1999",
+     "dk": 19991220,
+     "words": 37344.0
+    },
+    {
+     "name": "Constitution of Vietnam",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/40px-Flag_of_Vietnam.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "November 28, 2013",
+     "dk": 20131128,
+     "words": 11344.0
+    },
+    {
+     "name": "Constitution of Yemen",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/40px-Flag_of_Yemen.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 16, 1991",
+     "dk": 19910516,
+     "words": null
+    },
+    {
+     "name": "Constitution of Zambia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/40px-Flag_of_Zambia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "January 5, 2016",
+     "dk": 20160105,
+     "words": 30696.0
+    },
+    {
+     "name": "Constitution of Zimbabwe",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/40px-Flag_of_Zimbabwe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "UN member or observer state",
+     "date": "May 9, 2013",
+     "dk": 20130509,
+     "words": 55883.0
+    },
+    {
+     "name": "Constitution of Abkhazia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_the_Republic_of_Abkhazia.svg/40px-Flag_of_the_Republic_of_Abkhazia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "October 3, 1999",
+     "dk": 19991003,
+     "words": null
+    },
+    {
+     "name": "Constitution of the Republic of China",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/40px-Flag_of_the_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "December 25, 1947",
+     "dk": 19471225,
+     "words": null
+    },
+    {
+     "name": "Constitution of the Cook Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Flag_of_the_Cook_Islands.svg/40px-Flag_of_the_Cook_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "August 4, 1965",
+     "dk": 19650804,
+     "words": null
+    },
+    {
+     "name": "Constitution of Kosovo",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Kosovo.svg/40px-Flag_of_Kosovo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "June 15, 2008",
+     "dk": 20080615,
+     "words": null
+    },
+    {
+     "name": "Niue Constitution Act",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Niue.svg/40px-Flag_of_Niue.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "October 19, 1974",
+     "dk": 19741019,
+     "words": null
+    },
+    {
+     "name": "Constitution of Northern Cyprus",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg/40px-Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "May 5, 1985",
+     "dk": 19850505,
+     "words": null
+    },
+    {
+     "name": "Constitution of the Sahrawi Arab Democratic Republic",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg/40px-Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "August 1976",
+     "dk": 19760000,
+     "words": null
+    },
+    {
+     "name": "Constitution of Somaliland",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_Somaliland.svg/40px-Flag_of_Somaliland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "May 31, 2001",
+     "dk": 20010531,
+     "words": null
+    },
+    {
+     "name": "Constitution of South Ossetia",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_South_Ossetia.svg/40px-Flag_of_South_Ossetia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "April 8, 2001",
+     "dk": 20010408,
+     "words": null
+    },
+    {
+     "name": "Constitution of Transnistria",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Transnistria_%28state%29.svg/40px-Flag_of_Transnistria_%28state%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Other state",
+     "date": "January 17, 1996",
+     "dk": 19960117,
+     "words": null
+    },
+    {
+     "name": "Constitution of American Samoa",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Flag_of_American_Samoa.svg/40px-Flag_of_American_Samoa.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "October 17, 1960",
+     "dk": 19601017,
+     "words": null
+    },
+    {
+     "name": "Constitution of Aruba",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Aruba.svg/40px-Flag_of_Aruba.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "January 1, 1986",
+     "dk": 19860101,
+     "words": null
+    },
+    {
+     "name": "Constitution of the British Virgin Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Flag_of_the_British_Virgin_Islands.svg/40px-Flag_of_the_British_Virgin_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "June 15, 2007",
+     "dk": 20070615,
+     "words": null
+    },
+    {
+     "name": "Christmas Island Act 1958",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Flag_of_Christmas_Island.svg/40px-Flag_of_Christmas_Island.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "1958",
+     "dk": 19580000,
+     "words": null
+    },
+    {
+     "name": "Cocos (Keeling) Islands Act 1955",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Copyrighted_flag.svg/40px-Copyrighted_flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "1955",
+     "dk": 19550000,
+     "words": null
+    },
+    {
+     "name": "Constitution of Curaçao",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Cura%C3%A7ao.svg/40px-Flag_of_Cura%C3%A7ao.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "October 10, 2010",
+     "dk": 20101010,
+     "words": null
+    },
+    {
+     "name": "Constitution of the Falkland Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_Falkland_Islands.svg/40px-Flag_of_the_Falkland_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "January 1, 2009",
+     "dk": 20090101,
+     "words": null
+    },
+    {
+     "name": "Constitution of Gibraltar",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Flag_of_Gibraltar.svg/40px-Flag_of_Gibraltar.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "January 2, 2007",
+     "dk": 20070102,
+     "words": null
+    },
+    {
+     "name": "Guam Organic Act of 1950",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Flag_of_Guam.svg/40px-Flag_of_Guam.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "August 1, 1950",
+     "dk": 19500801,
+     "words": null
+    },
+    {
+     "name": "Hong Kong Basic Law",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Flag_of_Hong_Kong.svg/40px-Flag_of_Hong_Kong.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "April 4, 1990",
+     "dk": 19900404,
+     "words": null
+    },
+    {
+     "name": "Macao Basic Law",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Macau.svg/40px-Flag_of_Macau.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "March 31, 1993",
+     "dk": 19930331,
+     "words": null
+    },
+    {
+     "name": "Northern Mariana Islands Commonwealth Constitution",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Flag_of_the_Northern_Mariana_Islands.svg/40px-Flag_of_the_Northern_Mariana_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "January 1, 1978",
+     "dk": 19780101,
+     "words": null
+    },
+    {
+     "name": "Constitution of Puerto Rico",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Flag_of_Puerto_Rico.svg/40px-Flag_of_Puerto_Rico.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "July 25, 1952",
+     "dk": 19520725,
+     "words": null
+    },
+    {
+     "name": "Constitution of Sint Maarten",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Sint_Maarten.svg/40px-Flag_of_Sint_Maarten.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "October 10, 2010",
+     "dk": 20101010,
+     "words": null
+    },
+    {
+     "name": "Constitution of the Turks and Caicos Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_the_Turks_and_Caicos_Islands.svg/40px-Flag_of_the_Turks_and_Caicos_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "October 15, 2012",
+     "dk": 20121015,
+     "words": null
+    },
+    {
+     "name": "Constitution of the United States Virgin Islands",
+     "wp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_the_United_States_Virgin_Islands.svg/40px-Flag_of_the_United_States_Virgin_Islands.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+     "kind": "Dependent territory",
+     "date": "July 22, 1954",
+     "dk": 19540722,
+     "words": null
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "law-independence-days.html",
+   "Independence Days"
+  ],
+  [
+   "law-international-courts.html",
+   "International Courts"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of national constitutions",
+   "https://en.wikipedia.org/wiki/List_of_national_constitutions"
+  ]
+ ]
+}

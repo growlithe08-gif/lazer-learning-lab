@@ -1,0 +1,2167 @@
+{
+ "slug": "med-causes-of-death",
+ "wing": 11,
+ "title": "Causes of Death Worldwide",
+ "desc": "What people died of across the world in 2017, from the Global Burden of Disease Study as the English Wikipedia list of causes of death by rate gives it: 20 broad causes and 283 detailed rows, with each one’s death rate and how it changed from 2007.",
+ "read": "22 December 2026",
+ "lede": "In 2017 the age-standardised death rate from all causes was 737.7 for every 100,000 people. Non-communicable diseases made up 72.67% of it, and cardiovascular diseases alone 31.59%.",
+ "notice": "Every figure comes from the English Wikipedia list of causes of death by rate (revision of 17 November 2026), read on 22 December 2026, which takes it from Table 1 of the Global Burden of Disease Study 2017 (GBD 2017 Causes of Death Collaborators, The Lancet, 8 November 2018). Rates are age-standardised deaths per 100,000 people in 2017; the change column compares 2007 with 2017. The detailed table nests causes inside the groups above them, such as tuberculosis inside respiratory infections and tuberculosis, so its percentages add up to more than 100%. Here the rows stay in the list’s order, each group just before the causes inside it.",
+ "tables": [
+  {
+   "id": "tr-cod-ov",
+   "heading": "The broad causes",
+   "note": "Share of all deaths in 2017. Sort by any column.",
+   "sort": "pct",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "cause",
+     "label": "Cause"
+    },
+    {
+     "k": "pct",
+     "label": "Share of deaths (%)",
+     "num": true,
+     "dec": 2,
+     "best": "max"
+    },
+    {
+     "k": "cat",
+     "label": "Group"
+    }
+   ],
+   "rows": [
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Respiratory infections and tuberculosis",
+     "pct": 6.85
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Enteric infections",
+     "pct": 3.31
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Sexually transmitted infections",
+     "pct": 1.88
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Tropical diseases and malaria",
+     "pct": 1.37
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Other infectious diseases",
+     "pct": 1.57
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Maternal and neonatal disorders",
+     "pct": 4.0
+    },
+    {
+     "cat": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "cause": "Nutritional deficiencies",
+     "pct": 0.52
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Cardiovascular diseases",
+     "pct": 31.59
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Neoplasms",
+     "pct": 16.43
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Chronic respiratory diseases",
+     "pct": 6.97
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Digestive diseases",
+     "pct": 4.11
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Neurological disorders",
+     "pct": 5.84
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Substance abuse",
+     "pct": 0.58
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Diabetes and kidney diseases",
+     "pct": 4.55
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Skin diseases",
+     "pct": 0.18
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Musculoskeletal disorders",
+     "pct": 0.22
+    },
+    {
+     "cat": "II. Non-communicable diseases",
+     "cause": "Other non-communicable",
+     "pct": 2.22
+    },
+    {
+     "cat": "III. Injuries",
+     "cause": "Transport injuries",
+     "pct": 2.3
+    },
+    {
+     "cat": "III. Injuries",
+     "cause": "Unintentional injuries",
+     "pct": 3.23
+    },
+    {
+     "cat": "III. Injuries",
+     "cause": "Self harm and violence",
+     "pct": 2.32
+    }
+   ]
+  },
+  {
+   "id": "tr-cod",
+   "heading": "Every cause in the study",
+   "note": "In the list’s order, groups before the causes inside them. Type a disease in the filter box.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "cause",
+     "label": "Cause",
+     "link": "wp"
+    },
+    {
+     "k": "rate",
+     "label": "Deaths per 100,000",
+     "num": true,
+     "dec": 1
+    },
+    {
+     "k": "pct",
+     "label": "Share (%)",
+     "num": true,
+     "dec": 2
+    },
+    {
+     "k": "chg",
+     "label": "Change 2007–2017 (%)",
+     "num": true,
+     "dec": 1
+    }
+   ],
+   "rows": [
+    {
+     "cause": "All causes",
+     "wp": null,
+     "rate": 737.7,
+     "pct": 100.0,
+     "chg": -14.2
+    },
+    {
+     "cause": "I. Communicable, maternal, neonatal, and nutritional disorders",
+     "wp": null,
+     "rate": 143.8,
+     "pct": 19.49,
+     "chg": -31.8
+    },
+    {
+     "cause": "Respiratory infections and tuberculosis",
+     "wp": null,
+     "rate": 50.5,
+     "pct": 6.85,
+     "chg": -24.5
+    },
+    {
+     "cause": "Tuberculosis",
+     "wp": "https://en.wikipedia.org/wiki/Tuberculosis",
+     "rate": 14.9,
+     "pct": 2.02,
+     "chg": -31.4
+    },
+    {
+     "cause": "Drug-susceptible tuberculosis",
+     "wp": null,
+     "rate": 13.2,
+     "pct": 1.79,
+     "chg": -31.9
+    },
+    {
+     "cause": "Multidrug-resistant tuberculosis without extensive drug resistance",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -28.6
+    },
+    {
+     "cause": "Extensively drug-resistant tuberculosis",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -7.7
+    },
+    {
+     "cause": "Lower respiratory infections",
+     "wp": "https://en.wikipedia.org/wiki/Lower_respiratory_tract_infection",
+     "rate": 35.4,
+     "pct": 4.8,
+     "chg": -21.1
+    },
+    {
+     "cause": "Upper respiratory infections",
+     "wp": "https://en.wikipedia.org/wiki/Upper_respiratory_tract_infection",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -42.1
+    },
+    {
+     "cause": "Otitis media",
+     "wp": "https://en.wikipedia.org/wiki/Otitis_media",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -50.4
+    },
+    {
+     "cause": "Enteric infections",
+     "wp": "https://en.wikipedia.org/wiki/Gastrointestinal_tract",
+     "rate": 24.4,
+     "pct": 3.31,
+     "chg": -29.9
+    },
+    {
+     "cause": "Diarrhoeal diseases",
+     "wp": "https://en.wikipedia.org/wiki/Diarrhea",
+     "rate": 21.6,
+     "pct": 2.93,
+     "chg": -30.2
+    },
+    {
+     "cause": "Typhoid and paratyphoid",
+     "wp": "https://en.wikipedia.org/wiki/Typhoid",
+     "rate": 1.9,
+     "pct": 0.26,
+     "chg": -27.8
+    },
+    {
+     "cause": "(Typhoid fever)",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -29.1
+    },
+    {
+     "cause": "(Paratyphoid fever)",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -18.9
+    },
+    {
+     "cause": "iNTS",
+     "wp": null,
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": -24.8
+    },
+    {
+     "cause": "Other intestinal infectious diseases",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -44.7
+    },
+    {
+     "cause": "Sexually transmitted infections",
+     "wp": null,
+     "rate": 13.9,
+     "pct": 1.88,
+     "chg": -53.6
+    },
+    {
+     "cause": "HIV/AIDS",
+     "wp": "https://en.wikipedia.org/wiki/HIV/AIDS",
+     "rate": 12.1,
+     "pct": 1.64,
+     "chg": -56.5
+    },
+    {
+     "cause": "HIV/AIDS – Drug-susceptible Tuberculosis",
+     "wp": null,
+     "rate": 2.5,
+     "pct": 0.34,
+     "chg": -61.1
+    },
+    {
+     "cause": "HIV/AIDS – Multidrug-resistant Tuberculosis, without extensive drug resistance",
+     "wp": "https://en.wikipedia.org/wiki/Multi-drug-resistant_tuberculosis",
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -58.1
+    },
+    {
+     "cause": "HIV/AIDS – Extensively drug-resistant tuberculosis",
+     "wp": "https://en.wikipedia.org/wiki/Extensively_drug-resistant_tuberculosis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -20.3
+    },
+    {
+     "cause": "HIV/AIDS resulting in other diseases",
+     "wp": null,
+     "rate": 9.3,
+     "pct": 1.26,
+     "chg": -55.1
+    },
+    {
+     "cause": "Sexually transmitted infections excluding HIV",
+     "wp": null,
+     "rate": 1.8,
+     "pct": 0.24,
+     "chg": -14.4
+    },
+    {
+     "cause": "Syphilis",
+     "wp": "https://en.wikipedia.org/wiki/Syphilis",
+     "rate": 1.7,
+     "pct": 0.23,
+     "chg": -14.3
+    },
+    {
+     "cause": "Chlamydial infection",
+     "wp": "https://en.wikipedia.org/wiki/Chlamydia",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -15.2
+    },
+    {
+     "cause": "Gonococcal infection",
+     "wp": "https://en.wikipedia.org/wiki/Neisseria_gonorrhoeae",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -14.9
+    },
+    {
+     "cause": "Other sexually transmitted infections",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -15.9
+    },
+    {
+     "cause": "Neglected tropical diseases and malaria",
+     "wp": null,
+     "rate": 10.1,
+     "pct": 1.37,
+     "chg": -36.1
+    },
+    {
+     "cause": "Malaria",
+     "wp": "https://en.wikipedia.org/wiki/Malaria",
+     "rate": 8.7,
+     "pct": 1.18,
+     "chg": -37.3
+    },
+    {
+     "cause": "Chagas disease",
+     "wp": "https://en.wikipedia.org/wiki/Chagas_disease",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -21.1
+    },
+    {
+     "cause": "Leishmaniasis",
+     "wp": "https://en.wikipedia.org/wiki/Leishmaniasis",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -67.8
+    },
+    {
+     "cause": "(Visceral leishmaniasis)",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -67.8
+    },
+    {
+     "cause": "African trypanosomiasis (sleeping sickness)",
+     "wp": "https://en.wikipedia.org/wiki/African_trypanosomiasis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -82.8
+    },
+    {
+     "cause": "Schistosomiasis",
+     "wp": "https://en.wikipedia.org/wiki/Schistosomiasis",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -28.5
+    },
+    {
+     "cause": "Cysticercosis",
+     "wp": "https://en.wikipedia.org/wiki/Cysticercosis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -27.3
+    },
+    {
+     "cause": "Cystic echinococcosis",
+     "wp": "https://en.wikipedia.org/wiki/Echinococcosis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -41.9
+    },
+    {
+     "cause": "Dengue",
+     "wp": "https://en.wikipedia.org/wiki/Dengue_fever",
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": 40.7
+    },
+    {
+     "cause": "Yellow fever",
+     "wp": "https://en.wikipedia.org/wiki/Yellow_fever",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -23.3
+    },
+    {
+     "cause": "Rabies",
+     "wp": "https://en.wikipedia.org/wiki/Rabies",
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -54.8
+    },
+    {
+     "cause": "Intestinal nematode infections",
+     "wp": "https://en.wikipedia.org/wiki/Nematode",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -47.2
+    },
+    {
+     "cause": "(Ascariasis)",
+     "wp": "https://en.wikipedia.org/wiki/Ascariasis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -47.2
+    },
+    {
+     "cause": "Ebola virus disease",
+     "wp": "https://en.wikipedia.org/wiki/Ebola",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -98.4
+    },
+    {
+     "cause": "Zika virus disease",
+     "wp": "https://en.wikipedia.org/wiki/Zika_fever",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": null
+    },
+    {
+     "cause": "Other neglected tropical diseases",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -3.7
+    },
+    {
+     "cause": "Other infectious diseases",
+     "wp": null,
+     "rate": 11.6,
+     "pct": 1.57,
+     "chg": -33.8
+    },
+    {
+     "cause": "Meningitis",
+     "wp": "https://en.wikipedia.org/wiki/Meningitis",
+     "rate": 4.0,
+     "pct": 0.54,
+     "chg": -27.8
+    },
+    {
+     "cause": "Pneumococcal meningitis",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -22.4
+    },
+    {
+     "cause": "H influenzae type B meningitis",
+     "wp": "https://en.wikipedia.org/wiki/Haemophilus_influenzae",
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -40.6
+    },
+    {
+     "cause": "Meningococcal infection",
+     "wp": null,
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -37.1
+    },
+    {
+     "cause": "Other meningitis",
+     "wp": null,
+     "rate": 2.0,
+     "pct": 0.27,
+     "chg": -17.3
+    },
+    {
+     "cause": "Encephalitis",
+     "wp": "https://en.wikipedia.org/wiki/Encephalitis",
+     "rate": 1.2,
+     "pct": 0.16,
+     "chg": -14.3
+    },
+    {
+     "cause": "Diphtheria",
+     "wp": "https://en.wikipedia.org/wiki/Diphtheria",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -28.6
+    },
+    {
+     "cause": "Whooping cough (pertussis)",
+     "wp": "https://en.wikipedia.org/wiki/Whooping_cough",
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": -27.1
+    },
+    {
+     "cause": "Tetanus",
+     "wp": "https://en.wikipedia.org/wiki/Tetanus",
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -59.6
+    },
+    {
+     "cause": "Measles",
+     "wp": "https://en.wikipedia.org/wiki/Measles",
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": -59.3
+    },
+    {
+     "cause": "Varicella (chickenpox) and herpes zoster (shingles)",
+     "wp": "https://en.wikipedia.org/wiki/Varicella",
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -29.2
+    },
+    {
+     "cause": "Acute hepatitis",
+     "wp": "https://en.wikipedia.org/wiki/Hepatitis",
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -24.5
+    },
+    {
+     "cause": "Acute hepatitis A",
+     "wp": "https://en.wikipedia.org/wiki/Hepatitis_A",
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -38.7
+    },
+    {
+     "cause": "Acute hepatitis B",
+     "wp": "https://en.wikipedia.org/wiki/Hepatitis_B",
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -19.6
+    },
+    {
+     "cause": "Acute hepatitis C",
+     "wp": "https://en.wikipedia.org/wiki/Hepatitis_C",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -32.1
+    },
+    {
+     "cause": "Acute hepatitis E",
+     "wp": "https://en.wikipedia.org/wiki/Hepatitis_E",
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -25.8
+    },
+    {
+     "cause": "Other unspecified infectious diseases",
+     "wp": null,
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -13.4
+    },
+    {
+     "cause": "Maternal and neonatal disorders",
+     "wp": null,
+     "rate": 29.5,
+     "pct": 4.0,
+     "chg": -26.6
+    },
+    {
+     "cause": "Maternal disorders",
+     "wp": null,
+     "rate": 2.5,
+     "pct": 0.34,
+     "chg": -30.7
+    },
+    {
+     "cause": "Maternal haemorrhage",
+     "wp": "https://en.wikipedia.org/wiki/Bleeding",
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -56.4
+    },
+    {
+     "cause": "Maternal sepsis and other pregnancy related infections",
+     "wp": "https://en.wikipedia.org/wiki/Sepsis",
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -33.5
+    },
+    {
+     "cause": "Maternal hypertensive disorders",
+     "wp": "https://en.wikipedia.org/wiki/Hypertension",
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -13.0
+    },
+    {
+     "cause": "Maternal obstructed labour and uterine rupture",
+     "wp": "https://en.wikipedia.org/wiki/Uterine_rupture",
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -25.2
+    },
+    {
+     "cause": "Maternal abortive outcome",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -15.7
+    },
+    {
+     "cause": "Ectopic pregnancy",
+     "wp": "https://en.wikipedia.org/wiki/Ectopic_pregnancy",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -19.2
+    },
+    {
+     "cause": "Indirect maternal deaths",
+     "wp": null,
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -12.5
+    },
+    {
+     "cause": "Late maternal deaths",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -9.5
+    },
+    {
+     "cause": "Maternal deaths aggravated by HIV/AIDS",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -32.1
+    },
+    {
+     "cause": "Other maternal disorders",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -16.5
+    },
+    {
+     "cause": "Neonatal disorders",
+     "wp": null,
+     "rate": 27.1,
+     "pct": 3.67,
+     "chg": -26.2
+    },
+    {
+     "cause": "Neonatal preterm birth",
+     "wp": "https://en.wikipedia.org/wiki/Preterm_birth",
+     "rate": 9.9,
+     "pct": 1.34,
+     "chg": -28.1
+    },
+    {
+     "cause": "Neonatal encephalopathy due to birth asphyxia and trauma",
+     "wp": "https://en.wikipedia.org/wiki/Neonatal_encephalopathy",
+     "rate": 8.1,
+     "pct": 1.1,
+     "chg": -26.5
+    },
+    {
+     "cause": "Neonatal sepsis and other neonatal infections",
+     "wp": "https://en.wikipedia.org/wiki/Neonatal_sepsis",
+     "rate": 3.1,
+     "pct": 0.42,
+     "chg": -14.4
+    },
+    {
+     "cause": "Hemolytic disease and other neonatal jaundice",
+     "wp": "https://en.wikipedia.org/wiki/Hemolytic_disease_of_the_newborn",
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -39.3
+    },
+    {
+     "cause": "Other neonatal disorders",
+     "wp": null,
+     "rate": 5.3,
+     "pct": 0.72,
+     "chg": -25.7
+    },
+    {
+     "cause": "Nutritional deficiencies",
+     "wp": "https://en.wikipedia.org/wiki/Malnutrition",
+     "rate": 3.8,
+     "pct": 0.52,
+     "chg": -33.6
+    },
+    {
+     "cause": "Protein-energy malnutrition",
+     "wp": null,
+     "rate": 3.3,
+     "pct": 0.45,
+     "chg": -34.6
+    },
+    {
+     "cause": "Other nutritional deficiencies",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -25.8
+    },
+    {
+     "cause": "II. Non-communicable diseases",
+     "wp": null,
+     "rate": 536.1,
+     "pct": 72.67,
+     "chg": -7.9
+    },
+    {
+     "cause": "Cardiovascular diseases",
+     "wp": "https://en.wikipedia.org/wiki/Cardiovascular_disease",
+     "rate": 233.1,
+     "pct": 31.6,
+     "chg": -10.3
+    },
+    {
+     "cause": "Rheumatic heart disease",
+     "wp": null,
+     "rate": 3.7,
+     "pct": 0.5,
+     "chg": -21.3
+    },
+    {
+     "cause": "Ischaemic heart disease",
+     "wp": null,
+     "rate": 116.9,
+     "pct": 15.85,
+     "chg": -9.7
+    },
+    {
+     "cause": "Stroke",
+     "wp": null,
+     "rate": 80.5,
+     "pct": 10.91,
+     "chg": -13.6
+    },
+    {
+     "cause": "Ischaemic stroke",
+     "wp": null,
+     "rate": 36.6,
+     "pct": 4.96,
+     "chg": -11.8
+    },
+    {
+     "cause": "Intracerebral hemorrhage",
+     "wp": null,
+     "rate": 38.2,
+     "pct": 5.18,
+     "chg": -15.7
+    },
+    {
+     "cause": "Subarachnoid hemorrhage",
+     "wp": null,
+     "rate": 5.7,
+     "pct": 0.77,
+     "chg": -9.4
+    },
+    {
+     "cause": "Hypertensive heart disease",
+     "wp": null,
+     "rate": 12.3,
+     "pct": 1.67,
+     "chg": 7.5
+    },
+    {
+     "cause": "Non-rheumatic valvular heart disease",
+     "wp": null,
+     "rate": 2.0,
+     "pct": 0.27,
+     "chg": -5.3
+    },
+    {
+     "cause": "Non-rheumatic calcific aortic valve disease",
+     "wp": null,
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": -1.0
+    },
+    {
+     "cause": "Non-rheumatic degenerative mitral valve disease",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -14.0
+    },
+    {
+     "cause": "Other non-rheumatic valve diseases",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -17.8
+    },
+    {
+     "cause": "Cardiomyopathy and myocarditis",
+     "wp": null,
+     "rate": 4.8,
+     "pct": 0.65,
+     "chg": -16.6
+    },
+    {
+     "cause": "Myocarditis",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -13.3
+    },
+    {
+     "cause": "Alcoholic cardiomyopathy",
+     "wp": null,
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -40.5
+    },
+    {
+     "cause": "Other cardiomyopathy",
+     "wp": null,
+     "rate": 3.1,
+     "pct": 0.42,
+     "chg": -3.6
+    },
+    {
+     "cause": "Atrial fibrillation and flutter",
+     "wp": null,
+     "rate": 4.0,
+     "pct": 0.54,
+     "chg": 2.6
+    },
+    {
+     "cause": "Aortic aneurysm",
+     "wp": null,
+     "rate": 2.2,
+     "pct": 0.3,
+     "chg": -8.5
+    },
+    {
+     "cause": "Peripheral vascular disease",
+     "wp": null,
+     "rate": 1.0,
+     "pct": 0.14,
+     "chg": 10.5
+    },
+    {
+     "cause": "Endocarditis",
+     "wp": null,
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": 1.0
+    },
+    {
+     "cause": "Other cardiovascular and circulatory diseases",
+     "wp": null,
+     "rate": 4.7,
+     "pct": 0.64,
+     "chg": -7.9
+    },
+    {
+     "cause": "Neoplasms",
+     "wp": "https://en.wikipedia.org/wiki/Neoplasm",
+     "rate": 121.2,
+     "pct": 16.43,
+     "chg": -4.4
+    },
+    {
+     "cause": "Lip and oral cavity cancer",
+     "wp": "https://en.wikipedia.org/wiki/Oral_cancer",
+     "rate": 2.4,
+     "pct": 0.33,
+     "chg": 4.0
+    },
+    {
+     "cause": "Nasopharynx cancer",
+     "wp": "https://en.wikipedia.org/wiki/Nasopharyngeal_carcinoma",
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -3.0
+    },
+    {
+     "cause": "Other pharynx cancer",
+     "wp": null,
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": 7.9
+    },
+    {
+     "cause": "Oesophageal cancer",
+     "wp": "https://en.wikipedia.org/wiki/Esophageal_cancer",
+     "rate": 5.5,
+     "pct": 0.75,
+     "chg": -14.5
+    },
+    {
+     "cause": "Stomach cancer",
+     "wp": "https://en.wikipedia.org/wiki/Stomach_cancer",
+     "rate": 11.0,
+     "pct": 1.49,
+     "chg": -17.1
+    },
+    {
+     "cause": "Colon and rectum cancer",
+     "wp": "https://en.wikipedia.org/wiki/Colorectal_cancer",
+     "rate": 11.5,
+     "pct": 1.56,
+     "chg": -4.3
+    },
+    {
+     "cause": "Liver cancer",
+     "wp": "https://en.wikipedia.org/wiki/Liver_cancer",
+     "rate": 10.2,
+     "pct": 1.38,
+     "chg": -2.5
+    },
+    {
+     "cause": "(Liver cancer due to hepatitis B)",
+     "wp": null,
+     "rate": 4.0,
+     "pct": 0.54,
+     "chg": -6.2
+    },
+    {
+     "cause": "(Liver cancer due to hepatitis C)",
+     "wp": null,
+     "rate": 3.0,
+     "pct": 0.41,
+     "chg": -2.1
+    },
+    {
+     "cause": "(Liver cancer due to alcohol use)",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": 0.6
+    },
+    {
+     "cause": "(Liver cancer due to NASH)",
+     "wp": "https://en.wikipedia.org/wiki/Non-alcoholic_fatty_liver_disease",
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": 7.6
+    },
+    {
+     "cause": "(Liver cancer due to other causes)",
+     "wp": null,
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": -0.9
+    },
+    {
+     "cause": "Gallbladder and biliary tract cancer",
+     "wp": "https://en.wikipedia.org/wiki/Gallbladder_cancer",
+     "rate": 2.2,
+     "pct": 0.3,
+     "chg": -6.7
+    },
+    {
+     "cause": "Pancreatic cancer",
+     "wp": "https://en.wikipedia.org/wiki/Pancreatic_cancer",
+     "rate": 5.6,
+     "pct": 0.76,
+     "chg": 4.8
+    },
+    {
+     "cause": "Larynx cancer",
+     "wp": "https://en.wikipedia.org/wiki/Laryngeal_cancer",
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -7.7
+    },
+    {
+     "cause": "Tracheal, bronchus, and lung cancer",
+     "wp": null,
+     "rate": 23.7,
+     "pct": 3.21,
+     "chg": -2.0
+    },
+    {
+     "cause": "Malignant skin melanoma",
+     "wp": "https://en.wikipedia.org/wiki/Melanoma",
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": -5.1
+    },
+    {
+     "cause": "Non-melanoma skin cancer",
+     "wp": "https://en.wikipedia.org/wiki/Skin_cancer",
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": 2.7
+    },
+    {
+     "cause": "(Non-melanoma skin cancer (squamous-cell carcinoma))",
+     "wp": "https://en.wikipedia.org/wiki/Squamous_cell_carcinoma",
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": 2.7
+    },
+    {
+     "cause": "Breast cancer",
+     "wp": null,
+     "rate": 7.6,
+     "pct": 1.03,
+     "chg": -2.6
+    },
+    {
+     "cause": "Cervical cancer",
+     "wp": "https://en.wikipedia.org/wiki/Cervical_cancer",
+     "rate": 3.2,
+     "pct": 0.43,
+     "chg": -7.2
+    },
+    {
+     "cause": "Uterine cancer",
+     "wp": "https://en.wikipedia.org/wiki/Uterine_cancer",
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -10.4
+    },
+    {
+     "cause": "Ovarian cancer",
+     "wp": "https://en.wikipedia.org/wiki/Ovarian_cancer",
+     "rate": 2.2,
+     "pct": 0.3,
+     "chg": -1.0
+    },
+    {
+     "cause": "Prostate cancer",
+     "wp": "https://en.wikipedia.org/wiki/Prostate_cancer",
+     "rate": 5.5,
+     "pct": 0.75,
+     "chg": -2.5
+    },
+    {
+     "cause": "Testicular cancer",
+     "wp": "https://en.wikipedia.org/wiki/Testicular_cancer",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -9.4
+    },
+    {
+     "cause": "Kidney cancer",
+     "wp": "https://en.wikipedia.org/wiki/Kidney_cancer",
+     "rate": 1.8,
+     "pct": 0.24,
+     "chg": -1.3
+    },
+    {
+     "cause": "Bladder cancer",
+     "wp": "https://en.wikipedia.org/wiki/Bladder_cancer",
+     "rate": 2.6,
+     "pct": 0.35,
+     "chg": -5.4
+    },
+    {
+     "cause": "Brain and nervous system cancer",
+     "wp": "https://en.wikipedia.org/wiki/Brain_tumor",
+     "rate": 3.1,
+     "pct": 0.42,
+     "chg": 3.8
+    },
+    {
+     "cause": "Thyroid cancer",
+     "wp": "https://en.wikipedia.org/wiki/Thyroid_cancer",
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -1.2
+    },
+    {
+     "cause": "Mesothelioma",
+     "wp": "https://en.wikipedia.org/wiki/Mesothelioma",
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -3.4
+    },
+    {
+     "cause": "Hodgkin lymphoma",
+     "wp": "https://en.wikipedia.org/wiki/Hodgkin_lymphoma",
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -16.8
+    },
+    {
+     "cause": "Non-Hodgkin's lymphoma",
+     "wp": "https://en.wikipedia.org/wiki/Non-Hodgkin's_lymphoma",
+     "rate": 3.2,
+     "pct": 0.43,
+     "chg": 0.1
+    },
+    {
+     "cause": "Multiple myeloma",
+     "wp": "https://en.wikipedia.org/wiki/Multiple_myeloma",
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": -0.4
+    },
+    {
+     "cause": "Leukaemia",
+     "wp": "https://en.wikipedia.org/wiki/Leukemia",
+     "rate": 4.5,
+     "pct": 0.61,
+     "chg": -9.6
+    },
+    {
+     "cause": "Acute lymphoid leukaemia",
+     "wp": "https://en.wikipedia.org/wiki/Acute_lymphoblastic_leukemia",
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -1.5
+    },
+    {
+     "cause": "Chronic lymphoid leukaemia",
+     "wp": "https://en.wikipedia.org/wiki/Chronic_lymphocytic_leukemia",
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -10.3
+    },
+    {
+     "cause": "Acute myeloid leukaemia",
+     "wp": "https://en.wikipedia.org/wiki/Acute_myeloid_leukemia",
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": -1.0
+    },
+    {
+     "cause": "Chronic myeloid leukaemia",
+     "wp": "https://en.wikipedia.org/wiki/Chronic_myelogenous_leukemia",
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -19.9
+    },
+    {
+     "cause": "Other leukaemia",
+     "wp": null,
+     "rate": 1.8,
+     "pct": 0.24,
+     "chg": -15.6
+    },
+    {
+     "cause": "Other malignant cancers",
+     "wp": null,
+     "rate": 4.6,
+     "pct": 0.62,
+     "chg": 0.1
+    },
+    {
+     "cause": "Other neoplasms",
+     "wp": null,
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": 7.4
+    },
+    {
+     "cause": "Myelodysplastic, myeloproliferative and, other hematopoietic neoplasms",
+     "wp": "https://en.wikipedia.org/wiki/Myelodysplastic_syndrome",
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": 7.1
+    },
+    {
+     "cause": "Other benign and in situ neoplasms",
+     "wp": "https://en.wikipedia.org/wiki/Carcinoma_in_situ",
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": 15.5
+    },
+    {
+     "cause": "Chronic respiratory diseases",
+     "wp": null,
+     "rate": 51.4,
+     "pct": 6.97,
+     "chg": -14.2
+    },
+    {
+     "cause": "Chronic obstructive pulmonary disease",
+     "wp": null,
+     "rate": 42.2,
+     "pct": 5.72,
+     "chg": -13.6
+    },
+    {
+     "cause": "Pneumoconiosis",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -16.7
+    },
+    {
+     "cause": "(Silicosis)",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -15.5
+    },
+    {
+     "cause": "(Asbestosis)",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -8.3
+    },
+    {
+     "cause": "(Coal workers pneumoconiosis)",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -26.6
+    },
+    {
+     "cause": "(Other pneumoconiosis)",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -17.5
+    },
+    {
+     "cause": "Asthma",
+     "wp": null,
+     "rate": 6.3,
+     "pct": 0.85,
+     "chg": -23.9
+    },
+    {
+     "cause": "Interstitial lung disease and pulmonary sarcoidosis",
+     "wp": null,
+     "rate": 1.9,
+     "pct": 0.26,
+     "chg": 11.4
+    },
+    {
+     "cause": "Other chronic respiratory diseases",
+     "wp": null,
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -3.2
+    },
+    {
+     "cause": "Digestive diseases",
+     "wp": null,
+     "rate": 30.3,
+     "pct": 4.11,
+     "chg": -10.7
+    },
+    {
+     "cause": "Cirrhosis and other chronic liver diseases",
+     "wp": null,
+     "rate": 16.5,
+     "pct": 2.24,
+     "chg": -9.7
+    },
+    {
+     "cause": "Cirrhosis and other chronic liver diseases due to hepatitis B",
+     "wp": null,
+     "rate": 4.8,
+     "pct": 0.65,
+     "chg": -14.3
+    },
+    {
+     "cause": "Cirrhosis and other chronic liver diseases due to hepatitis C",
+     "wp": null,
+     "rate": 4.2,
+     "pct": 0.57,
+     "chg": -8.4
+    },
+    {
+     "cause": "Cirrhosis and other chronic liver diseases due to alcohol use",
+     "wp": null,
+     "rate": 4.1,
+     "pct": 0.56,
+     "chg": -8.8
+    },
+    {
+     "cause": "Cirrhosis due to NASH",
+     "wp": null,
+     "rate": 1.5,
+     "pct": 0.2,
+     "chg": -1.4
+    },
+    {
+     "cause": "Cirrhosis and other chronic liver diseases due to other causes",
+     "wp": null,
+     "rate": 1.9,
+     "pct": 0.26,
+     "chg": -8.6
+    },
+    {
+     "cause": "Upper digestive system diseases",
+     "wp": null,
+     "rate": 3.8,
+     "pct": 0.52,
+     "chg": -21.6
+    },
+    {
+     "cause": "Peptic ulcer disease",
+     "wp": null,
+     "rate": 3.1,
+     "pct": 0.42,
+     "chg": -23.5
+    },
+    {
+     "cause": "Gastritis and duodenitis",
+     "wp": null,
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -11.7
+    },
+    {
+     "cause": "Appendicitis",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -17.0
+    },
+    {
+     "cause": "Paralytic ileus and intestinal obstruction",
+     "wp": null,
+     "rate": 3.2,
+     "pct": 0.43,
+     "chg": -5.8
+    },
+    {
+     "cause": "Inguinal, femoral, and abdominal hernia",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -8.9
+    },
+    {
+     "cause": "Inflammatory bowel disease",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -10.5
+    },
+    {
+     "cause": "Vascular intestinal disorders",
+     "wp": null,
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": -10.2
+    },
+    {
+     "cause": "Gallbladder and biliary diseases",
+     "wp": null,
+     "rate": 1.5,
+     "pct": 0.2,
+     "chg": -5.0
+    },
+    {
+     "cause": "Pancreatitis",
+     "wp": null,
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": -5.7
+    },
+    {
+     "cause": "Other digestive diseases",
+     "wp": null,
+     "rate": 1.2,
+     "pct": 0.16,
+     "chg": -7.1
+    },
+    {
+     "cause": "Neurological disorders",
+     "wp": null,
+     "rate": 43.1,
+     "pct": 5.84,
+     "chg": 0.1
+    },
+    {
+     "cause": "Alzheimer's disease and other dementias",
+     "wp": null,
+     "rate": 35.4,
+     "pct": 4.8,
+     "chg": 0.6
+    },
+    {
+     "cause": "Parkinson's disease",
+     "wp": null,
+     "rate": 4.6,
+     "pct": 0.62,
+     "chg": 0.8
+    },
+    {
+     "cause": "Epilepsy",
+     "wp": null,
+     "rate": 1.7,
+     "pct": 0.23,
+     "chg": -10.7
+    },
+    {
+     "cause": "Multiple sclerosis",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -3.9
+    },
+    {
+     "cause": "Motor neuron disease",
+     "wp": null,
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": 1.2
+    },
+    {
+     "cause": "Other neurological disorders",
+     "wp": null,
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": 2.0
+    },
+    {
+     "cause": "Mental disorders",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 7.5
+    },
+    {
+     "cause": "Eating disorders",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 7.5
+    },
+    {
+     "cause": "Anorexia nervosa",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 5.5
+    },
+    {
+     "cause": "Bulimia nervosa",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 13.5
+    },
+    {
+     "cause": "Substance use disorders",
+     "wp": null,
+     "rate": 4.3,
+     "pct": 0.58,
+     "chg": 2.0
+    },
+    {
+     "cause": "Alcohol use disorders",
+     "wp": null,
+     "rate": 2.3,
+     "pct": 0.31,
+     "chg": -16.5
+    },
+    {
+     "cause": "Drug use disorders",
+     "wp": null,
+     "rate": 2.1,
+     "pct": 0.28,
+     "chg": 34.1
+    },
+    {
+     "cause": "Opioid use disorders",
+     "wp": null,
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": 49.4
+    },
+    {
+     "cause": "Cocaine use disorders",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": 19.6
+    },
+    {
+     "cause": "Amphetamine use disorders",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": 8.7
+    },
+    {
+     "cause": "Other drug use disorders",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": 11.3
+    },
+    {
+     "cause": "Diabetes and kidney diseases",
+     "wp": null,
+     "rate": 33.6,
+     "pct": 4.55,
+     "chg": 1.3
+    },
+    {
+     "cause": "Diabetes mellitus",
+     "wp": null,
+     "rate": 17.5,
+     "pct": 2.37,
+     "chg": 1.2
+    },
+    {
+     "cause": "Diabetes mellitus type 1",
+     "wp": null,
+     "rate": 4.3,
+     "pct": 0.58,
+     "chg": -11.0
+    },
+    {
+     "cause": "Diabetes mellitus type 2",
+     "wp": null,
+     "rate": 13.2,
+     "pct": 1.79,
+     "chg": 5.9
+    },
+    {
+     "cause": "Chronic kidney disease",
+     "wp": null,
+     "rate": 15.9,
+     "pct": 2.16,
+     "chg": 1.5
+    },
+    {
+     "cause": "Chronic kidney disease due to diabetes mellitus type 1",
+     "wp": null,
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -1.2
+    },
+    {
+     "cause": "Chronic kidney disease due to diabetes mellitus type 2",
+     "wp": null,
+     "rate": 4.5,
+     "pct": 0.61,
+     "chg": 4.2
+    },
+    {
+     "cause": "Chronic kidney disease due to hypertension",
+     "wp": null,
+     "rate": 4.6,
+     "pct": 0.62,
+     "chg": 3.2
+    },
+    {
+     "cause": "Chronic kidney disease due to glomerulonephritis",
+     "wp": null,
+     "rate": 2.4,
+     "pct": 0.33,
+     "chg": -1.3
+    },
+    {
+     "cause": "Chronic kidney disease due to other and unspecified causes",
+     "wp": null,
+     "rate": 3.4,
+     "pct": 0.46,
+     "chg": -1.4
+    },
+    {
+     "cause": "Acute glomerulonephritis",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -9.5
+    },
+    {
+     "cause": "Skin and subcutaneous diseases",
+     "wp": null,
+     "rate": 1.3,
+     "pct": 0.18,
+     "chg": 8.1
+    },
+    {
+     "cause": "Bacterial skin diseases",
+     "wp": null,
+     "rate": 1.0,
+     "pct": 0.14,
+     "chg": 12.7
+    },
+    {
+     "cause": "(Cellulitis)",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": 19.6
+    },
+    {
+     "cause": "(Pyoderma)",
+     "wp": null,
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": 10.5
+    },
+    {
+     "cause": "Decubitus ulcer",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -5.1
+    },
+    {
+     "cause": "Other skin and subcutaneous diseases",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": 3.3
+    },
+    {
+     "cause": "Musculoskeletal disorders",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -0.1
+    },
+    {
+     "cause": "Rheumatoid arthritis",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -5.9
+    },
+    {
+     "cause": "Other musculoskeletal disorders",
+     "wp": null,
+     "rate": 1.0,
+     "pct": 0.14,
+     "chg": 3.9
+    },
+    {
+     "cause": "Other non-communicable diseases",
+     "wp": null,
+     "rate": 16.3,
+     "pct": 2.21,
+     "chg": -11.2
+    },
+    {
+     "cause": "Congenital anomalies",
+     "wp": null,
+     "rate": 8.7,
+     "pct": 1.18,
+     "chg": -18.2
+    },
+    {
+     "cause": "Neural tube defects",
+     "wp": null,
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -16.5
+    },
+    {
+     "cause": "Congenital heart anomalies",
+     "wp": null,
+     "rate": 3.9,
+     "pct": 0.53,
+     "chg": -21.8
+    },
+    {
+     "cause": "Orofacial clefts",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -41.9
+    },
+    {
+     "cause": "Down syndrome",
+     "wp": "https://en.wikipedia.org/wiki/Down_syndrome",
+     "rate": 0.4,
+     "pct": 0.05,
+     "chg": -5.2
+    },
+    {
+     "cause": "Other chromosomal abnormalities",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": 0.3
+    },
+    {
+     "cause": "Congenital musculoskeletal and limb anomalies",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -12.8
+    },
+    {
+     "cause": "Urogenital congenital anomalies",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -8.5
+    },
+    {
+     "cause": "Digestive congenital anomalies",
+     "wp": null,
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": -19.3
+    },
+    {
+     "cause": "Other congenital anomalies",
+     "wp": null,
+     "rate": 2.1,
+     "pct": 0.28,
+     "chg": -15.9
+    },
+    {
+     "cause": "Urinary diseases and male infertility",
+     "wp": null,
+     "rate": 3.6,
+     "pct": 0.49,
+     "chg": 5.7
+    },
+    {
+     "cause": "Urinary tract infections",
+     "wp": "https://en.wikipedia.org/wiki/Urinary_tract_infection",
+     "rate": 2.7,
+     "pct": 0.37,
+     "chg": 10.9
+    },
+    {
+     "cause": "Urolithiasis (Kidney stone disease)",
+     "wp": "https://en.wikipedia.org/wiki/Urolithiasis",
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -1.2
+    },
+    {
+     "cause": "Other urinary diseases",
+     "wp": null,
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -9.9
+    },
+    {
+     "cause": "Gynecological diseases",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -2.6
+    },
+    {
+     "cause": "Uterine fibroids",
+     "wp": "https://en.wikipedia.org/wiki/Uterine_fibroid",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 8.1
+    },
+    {
+     "cause": "Polyendocrine metabolic ovarian syndrome (PMOS)",
+     "wp": "https://en.wikipedia.org/wiki/Polyendocrine_metabolic_ovarian_syndrome",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": 1.0
+    },
+    {
+     "cause": "Endometriosis",
+     "wp": "https://en.wikipedia.org/wiki/Endometriosis",
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -3.2
+    },
+    {
+     "cause": "Genital prolapse",
+     "wp": null,
+     "rate": 0.0,
+     "pct": 0.0,
+     "chg": -24.1
+    },
+    {
+     "cause": "Other gynecological diseases",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -3.6
+    },
+    {
+     "cause": "Hemoglobinopathies and hemolytic anaemias",
+     "wp": "https://en.wikipedia.org/wiki/Hemolytic_anaemia",
+     "rate": 1.4,
+     "pct": 0.19,
+     "chg": -11.3
+    },
+    {
+     "cause": "Thalassemias",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -27.9
+    },
+    {
+     "cause": "Sickle cell disorders",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -3.1
+    },
+    {
+     "cause": "G6PD deficiency",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": -7.1
+    },
+    {
+     "cause": "Other hemoglobinopathies and hemolytic anaemias",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -16.1
+    },
+    {
+     "cause": "Endocrine, metabolic, blood, and immune disorders",
+     "wp": null,
+     "rate": 1.9,
+     "pct": 0.26,
+     "chg": 0.8
+    },
+    {
+     "cause": "Sudden infant death syndrome",
+     "wp": null,
+     "rate": 0.6,
+     "pct": 0.08,
+     "chg": -20.2
+    },
+    {
+     "cause": "III. Injuries",
+     "wp": null,
+     "rate": 57.9,
+     "pct": 7.85,
+     "chg": -13.7
+    },
+    {
+     "cause": "Transport injuries",
+     "wp": null,
+     "rate": 17.0,
+     "pct": 2.3,
+     "chg": -17.0
+    },
+    {
+     "cause": "Road injuries",
+     "wp": null,
+     "rate": 15.8,
+     "pct": 2.14,
+     "chg": -17.1
+    },
+    {
+     "cause": "Pedestrian road injuries",
+     "wp": null,
+     "rate": 6.2,
+     "pct": 0.84,
+     "chg": -21.4
+    },
+    {
+     "cause": "Cyclist road injuries",
+     "wp": null,
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -8.8
+    },
+    {
+     "cause": "Motorcyclist road injuries",
+     "wp": null,
+     "rate": 2.9,
+     "pct": 0.39,
+     "chg": -12.4
+    },
+    {
+     "cause": "Motor vehicle road injuries",
+     "wp": null,
+     "rate": 5.8,
+     "pct": 0.79,
+     "chg": -15.6
+    },
+    {
+     "cause": "Other road injuries",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -19.4
+    },
+    {
+     "cause": "Other transport injuries",
+     "wp": null,
+     "rate": 1.2,
+     "pct": 0.16,
+     "chg": -15.5
+    },
+    {
+     "cause": "Unintentional injuries",
+     "wp": null,
+     "rate": 23.8,
+     "pct": 3.23,
+     "chg": -15.3
+    },
+    {
+     "cause": "Falls",
+     "wp": null,
+     "rate": 9.2,
+     "pct": 1.25,
+     "chg": -2.8
+    },
+    {
+     "cause": "Drowning",
+     "wp": null,
+     "rate": 4.0,
+     "pct": 0.54,
+     "chg": -27.3
+    },
+    {
+     "cause": "Fire, heat, and hot substances",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -22.9
+    },
+    {
+     "cause": "Poisonings",
+     "wp": null,
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -20.8
+    },
+    {
+     "cause": "(Poisoning by carbon monoxide)",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -26.6
+    },
+    {
+     "cause": "(Poisoning by other means)",
+     "wp": null,
+     "rate": 0.5,
+     "pct": 0.07,
+     "chg": -14.4
+    },
+    {
+     "cause": "Exposure to mechanical forces",
+     "wp": null,
+     "rate": 1.8,
+     "pct": 0.24,
+     "chg": -20.3
+    },
+    {
+     "cause": "(Unintentional firearm injuries)",
+     "wp": null,
+     "rate": 0.3,
+     "pct": 0.04,
+     "chg": -16.4
+    },
+    {
+     "cause": "(Other exposure to mechanical forces)",
+     "wp": null,
+     "rate": 1.5,
+     "pct": 0.2,
+     "chg": -21.0
+    },
+    {
+     "cause": "Adverse effects of medical treatment",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -6.2
+    },
+    {
+     "cause": "Animal contact",
+     "wp": null,
+     "rate": 1.1,
+     "pct": 0.15,
+     "chg": -16.0
+    },
+    {
+     "cause": "(Venomous animal contact)",
+     "wp": null,
+     "rate": 0.9,
+     "pct": 0.12,
+     "chg": -16.0
+    },
+    {
+     "cause": "(Non-venomous animal contact)",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -16.1
+    },
+    {
+     "cause": "Foreign body",
+     "wp": null,
+     "rate": 1.7,
+     "pct": 0.23,
+     "chg": -14.1
+    },
+    {
+     "cause": "(Pulmonary aspiration and foreign body in airway)",
+     "wp": null,
+     "rate": 1.6,
+     "pct": 0.22,
+     "chg": -13.9
+    },
+    {
+     "cause": "(Foreign body in other body part)",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -15.8
+    },
+    {
+     "cause": "Environmental heat and cold exposure",
+     "wp": null,
+     "rate": 0.7,
+     "pct": 0.09,
+     "chg": -29.4
+    },
+    {
+     "cause": "Exposure to forces of nature",
+     "wp": null,
+     "rate": 0.1,
+     "pct": 0.01,
+     "chg": -45.8
+    },
+    {
+     "cause": "Other unintentional injuries",
+     "wp": null,
+     "rate": 1.2,
+     "pct": 0.16,
+     "chg": -25.8
+    },
+    {
+     "cause": "Self-harm and interpersonal violence",
+     "wp": null,
+     "rate": 17.1,
+     "pct": 2.32,
+     "chg": -7.6
+    },
+    {
+     "cause": "Self-harm",
+     "wp": null,
+     "rate": 10.0,
+     "pct": 1.36,
+     "chg": -14.8
+    },
+    {
+     "cause": "Self-harm by firearm",
+     "wp": null,
+     "rate": 0.8,
+     "pct": 0.11,
+     "chg": -10.3
+    },
+    {
+     "cause": "Self-harm by other specified means",
+     "wp": null,
+     "rate": 9.2,
+     "pct": 1.25,
+     "chg": -15.2
+    },
+    {
+     "cause": "Interpersonal violence",
+     "wp": null,
+     "rate": 5.2,
+     "pct": 0.7,
+     "chg": -11.1
+    },
+    {
+     "cause": "Assault by firearm",
+     "wp": null,
+     "rate": 2.2,
+     "pct": 0.3,
+     "chg": -3.6
+    },
+    {
+     "cause": "Assault by sharp object",
+     "wp": null,
+     "rate": 1.2,
+     "pct": 0.16,
+     "chg": -22.3
+    },
+    {
+     "cause": "Assault by other means",
+     "wp": null,
+     "rate": 1.8,
+     "pct": 0.24,
+     "chg": -11.5
+    },
+    {
+     "cause": "Conflict and terrorism",
+     "wp": null,
+     "rate": 1.7,
+     "pct": 0.23,
+     "chg": 98.4
+    },
+    {
+     "cause": "Executions and police conflict",
+     "wp": null,
+     "rate": 0.2,
+     "pct": 0.03,
+     "chg": 172.4
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "conditions.html",
+   "Conditions & Diseases"
+  ],
+  [
+   "body-hormones.html",
+   "Hormones of the Body"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of causes of death by rate",
+   "https://en.wikipedia.org/wiki/List_of_causes_of_death_by_rate"
+  ]
+ ]
+}

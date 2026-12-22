@@ -1,0 +1,836 @@
+{
+ "slug": "body-hormones",
+ "wing": 11,
+ "title": "Hormones of the Body",
+ "desc": "The 77 hormones in the English Wikipedia list of human hormones, with the tissue that makes each one, the cells, the tissues it acts on and what it does.",
+ "read": "22 December 2026",
+ "lede": "The list of human hormones names 77 of them: 55 peptides or proteins, 12 steroids, 6 amines and 4 eicosanoids. The anterior pituitary is named as a source of 8 of them, more than any other tissue, followed by the hypothalamus with 7.",
+ "notice": "Every entry comes from the English Wikipedia list of human hormones (revision of 24 October 2026), read on 22 December 2026. The kind of each hormone is the section of the list it sits in; for steroids the list also gives a chemical class. Some cells of the list are empty, mostly target tissues, and are left empty here. The counts in the opening lines are this room’s own tally, where a hormone made in several tissues counts once for each.",
+ "tables": [
+  {
+   "id": "tr-horm",
+   "heading": "Hormones and what they do",
+   "note": "In the list’s order. Type a hormone, a gland such as pituitary, or an effect such as sleep in the filter box.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Hormone",
+     "link": "wp"
+    },
+    {
+     "k": "abbr",
+     "label": "Short name"
+    },
+    {
+     "k": "kind",
+     "label": "Kind"
+    },
+    {
+     "k": "tissue",
+     "label": "Made in"
+    },
+    {
+     "k": "cells",
+     "label": "Cells"
+    },
+    {
+     "k": "target",
+     "label": "Acts on"
+    },
+    {
+     "k": "effect",
+     "label": "Effect"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Adrenaline (or epinephrine)",
+     "wp": "https://en.wikipedia.org/wiki/Adrenaline",
+     "abbr": "EPI",
+     "kind": "Amine",
+     "tissue": "adrenal gland",
+     "cells": "Adrenal medulla / Tyrosine",
+     "target": "nearly all tissues",
+     "effect": "increase systolic blood pressure, glycogenolysis, lipolysis, increase cardiac output, influence goosebumps, etc."
+    },
+    {
+     "name": "Melatonin",
+     "wp": "https://en.wikipedia.org/wiki/Melatonin",
+     "abbr": "MT",
+     "kind": "Amine",
+     "tissue": "pineal gland",
+     "cells": "Pinealocyte / Tryptophan",
+     "target": "CNS and peripheral tissue",
+     "effect": "sleep–wake cycle"
+    },
+    {
+     "name": "Noradrenaline (or norepinephrine)",
+     "wp": "https://en.wikipedia.org/wiki/Norepinephrine",
+     "abbr": "NE",
+     "kind": "Amine",
+     "tissue": "adrenal gland",
+     "cells": "Adrenal medulla / Tyrosine",
+     "target": "nearly all tissues",
+     "effect": "increases both systolic and diastolic blood pressure, glycogenolysis, lipolysis increases metabolism, etc."
+    },
+    {
+     "name": "Triiodothyronine",
+     "wp": "https://en.wikipedia.org/wiki/Triiodothyronine",
+     "abbr": "T3",
+     "kind": "Amine",
+     "tissue": "peripheral tissue of thyroid gland",
+     "cells": "Thyroid follicular cell / Tyrosine",
+     "target": "nearly every cell in the body",
+     "effect": "increased metabolism"
+    },
+    {
+     "name": "Thyroxine",
+     "wp": "https://en.wikipedia.org/wiki/Thyroxine",
+     "abbr": "T4",
+     "kind": "Amine",
+     "tissue": "thyroid gland",
+     "cells": "Thyroid follicular cell / Tyrosine",
+     "target": "nearly every cell in the body",
+     "effect": "control carbohydrate, protein and fat metabolism and control physical, mental growth of body"
+    },
+    {
+     "name": "Dopamine",
+     "wp": "https://en.wikipedia.org/wiki/Dopamine",
+     "abbr": "DA",
+     "kind": "Amine",
+     "tissue": "substantia nigra (mainly)",
+     "cells": "Phenylalanine / Tyrosine",
+     "target": "system-wide",
+     "effect": "regulation of cellular cAMP levels, prolactin antagonist"
+    },
+    {
+     "name": "Prostaglandins",
+     "wp": "https://en.wikipedia.org/wiki/Prostaglandin",
+     "abbr": "PG",
+     "kind": "Eicosanoid",
+     "tissue": "All nucleated cells",
+     "cells": "",
+     "target": "",
+     "effect": "vasodilation"
+    },
+    {
+     "name": "Leukotrienes",
+     "wp": "https://en.wikipedia.org/wiki/Leukotriene",
+     "abbr": "LT",
+     "kind": "Eicosanoid",
+     "tissue": "Blood",
+     "cells": "white blood cells",
+     "target": "",
+     "effect": "increase vascular permeability"
+    },
+    {
+     "name": "Prostacyclin",
+     "wp": "https://en.wikipedia.org/wiki/Prostacyclin",
+     "abbr": "PGI2",
+     "kind": "Eicosanoid",
+     "tissue": "",
+     "cells": "",
+     "target": "",
+     "effect": "vasodilation, platelet activation inhibitor"
+    },
+    {
+     "name": "Thromboxane",
+     "wp": "https://en.wikipedia.org/wiki/Thromboxane",
+     "abbr": "TXA2",
+     "kind": "Eicosanoid",
+     "tissue": "Blood",
+     "cells": "platelets",
+     "target": "",
+     "effect": "vasoconstriction, platelet aggregation"
+    },
+    {
+     "name": "Amylin (or Islet Amyloid Polypeptide)",
+     "wp": "https://en.wikipedia.org/wiki/Amylin",
+     "abbr": "IAPP",
+     "kind": "Peptide or protein",
+     "tissue": "pancreas",
+     "cells": "pancreatic β-cells",
+     "target": "",
+     "effect": "Slows down gastric emptying, inhibits digestive secretion to reduce food intake"
+    },
+    {
+     "name": "Anti-Müllerian hormone (or Müllerian-inhibiting factor/hormone)",
+     "wp": "https://en.wikipedia.org/wiki/Anti-M%C3%BCllerian_hormone",
+     "abbr": "AMH (or MIF or MIH)",
+     "kind": "Peptide or protein",
+     "tissue": "testes",
+     "cells": "Sertoli cell",
+     "target": "",
+     "effect": "Inhibit release of prolactin and TRH from anterior pituitary"
+    },
+    {
+     "name": "Adiponectin",
+     "wp": "https://en.wikipedia.org/wiki/Adiponectin",
+     "abbr": "Acrp30",
+     "kind": "Peptide or protein",
+     "tissue": "adipose tissue",
+     "cells": "",
+     "target": "",
+     "effect": "regulating glucose levels"
+    },
+    {
+     "name": "Adrenocorticotropic hormone (or corticotropin)",
+     "wp": "https://en.wikipedia.org/wiki/Adrenocorticotropic_hormone",
+     "abbr": "ACTH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "corticotrope",
+     "target": "",
+     "effect": "synthesis of corticosteroids (glucocorticoids and androgens) in adrenocortical cells"
+    },
+    {
+     "name": "Angiotensinogen and, Angiotensin",
+     "wp": "https://en.wikipedia.org/wiki/Angiotensinogen",
+     "abbr": "AGT",
+     "kind": "Peptide or protein",
+     "tissue": "liver",
+     "cells": "",
+     "target": "",
+     "effect": "vasoconstriction, release of aldosterone from adrenal cortex dipsogen."
+    },
+    {
+     "name": "Antidiuretic hormone (or vasopressin, arginine vasopressin)",
+     "wp": "https://en.wikipedia.org/wiki/Antidiuretic_hormone",
+     "abbr": "ADH",
+     "kind": "Peptide or protein",
+     "tissue": "posterior pituitary",
+     "cells": "Parvocellular neurosecretory neurons in hypothalamus, Magnocellular neurosecretory cells in posterior pituitary",
+     "target": "Renal tubules of nephrons of kidneys (mainly)",
+     "effect": "reabsorption of water in kidneys, moderate vasoconstriction, increase permeability of distal tubule of nephrons (in kidneys) to water, release ACTH in anterior pituitary"
+    },
+    {
+     "name": "Atrial natriuretic peptide (or atriopeptin)",
+     "wp": "https://en.wikipedia.org/wiki/Atrial_natriuretic_peptide",
+     "abbr": "ANP",
+     "kind": "Peptide or protein",
+     "tissue": "heart",
+     "cells": "",
+     "target": "",
+     "effect": "increase sodium and GFR excretion, antagonize venal constriction, inhibit renin secretion"
+    },
+    {
+     "name": "Brain natriuretic peptide",
+     "wp": "https://en.wikipedia.org/wiki/Brain_natriuretic_peptide",
+     "abbr": "BNP",
+     "kind": "Peptide or protein",
+     "tissue": "heart (marked as disputed in the list)",
+     "cells": "Cardiac myocytes",
+     "target": "",
+     "effect": "(To a minor degree than ANP) reduce blood pressure by: reducing systemic vascular resistance, reducing blood water, sodium and fats"
+    },
+    {
+     "name": "Calcitonin",
+     "wp": "https://en.wikipedia.org/wiki/Calcitonin",
+     "abbr": "CT",
+     "kind": "Peptide or protein",
+     "tissue": "thyroid gland",
+     "cells": "parafollicular cell",
+     "target": "",
+     "effect": "Construct bone, reduce blood Ca2+"
+    },
+    {
+     "name": "Cholecystokinin",
+     "wp": "https://en.wikipedia.org/wiki/Cholecystokinin",
+     "abbr": "CCK",
+     "kind": "Peptide or protein",
+     "tissue": "duodenum",
+     "cells": "",
+     "target": "",
+     "effect": "Release of digestive enzymes from pancreas, Release of bile from gallbladder, Hunger suppressant"
+    },
+    {
+     "name": "Corticotropin-releasing hormone",
+     "wp": "https://en.wikipedia.org/wiki/Corticotropin-releasing_hormone",
+     "abbr": "CRH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "",
+     "target": "",
+     "effect": "Release ACTH from anterior pituitary"
+    },
+    {
+     "name": "Cortistatin",
+     "wp": "https://en.wikipedia.org/wiki/Cortistatin_(neuropeptide)",
+     "abbr": "CORT",
+     "kind": "Peptide or protein",
+     "tissue": "cerebral cortex",
+     "cells": "inhibitory neurons",
+     "target": "",
+     "effect": "depression of neuronal activity; induction of slow-wave sleep; reduction of locomotor activity; activation of cation selective currents not responsive to somatostatin"
+    },
+    {
+     "name": "Enkephalin",
+     "wp": "https://en.wikipedia.org/wiki/Enkephalin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "Kidney",
+     "cells": "Chromaffin cells",
+     "target": "",
+     "effect": "Regulate pain"
+    },
+    {
+     "name": "Endothelin",
+     "wp": "https://en.wikipedia.org/wiki/Endothelin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "Vascular endothelium",
+     "cells": "Endothelial cells",
+     "target": "",
+     "effect": "Smooth muscle contraction of medium-sized vessels"
+    },
+    {
+     "name": "Erythropoietin",
+     "wp": "https://en.wikipedia.org/wiki/Erythropoietin",
+     "abbr": "EPO",
+     "kind": "Peptide or protein",
+     "tissue": "kidney",
+     "cells": "Extraglomerular mesangial cells",
+     "target": "",
+     "effect": "Stimulate erythrocyte production"
+    },
+    {
+     "name": "Follicle-stimulating hormone",
+     "wp": "https://en.wikipedia.org/wiki/Follicle-stimulating_hormone",
+     "abbr": "FSH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "gonadotrope",
+     "target": "",
+     "effect": "In female: stimulates maturation of Graafian follicles in ovary., In male: spermatogenesis, enhances production of androgen-binding protein by the Sertoli cells of the testes"
+    },
+    {
+     "name": "Galanin",
+     "wp": "https://en.wikipedia.org/wiki/Galanin",
+     "abbr": "GAL",
+     "kind": "Peptide or protein",
+     "tissue": "central nervous system and gastrointestinal tract",
+     "cells": "",
+     "target": "",
+     "effect": "modulation and inhibition of action potentials in neurons"
+    },
+    {
+     "name": "Gastric inhibitory polypeptide",
+     "wp": "https://en.wikipedia.org/wiki/Gastric_inhibitory_polypeptide",
+     "abbr": "GIP",
+     "kind": "Peptide or protein",
+     "tissue": "mucosa of the duodenum and the jejunum",
+     "cells": "K cell",
+     "target": "",
+     "effect": "Induces insulin secretion"
+    },
+    {
+     "name": "Gastrin",
+     "wp": "https://en.wikipedia.org/wiki/Gastrin",
+     "abbr": "GAS",
+     "kind": "Peptide or protein",
+     "tissue": "stomach, duodenum",
+     "cells": "G cell",
+     "target": "",
+     "effect": "Secretion of gastric acid by parietal cells"
+    },
+    {
+     "name": "Ghrelin",
+     "wp": "https://en.wikipedia.org/wiki/Ghrelin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "stomach",
+     "cells": "P/D1 cell",
+     "target": "",
+     "effect": "Stimulate appetite, secretion of growth hormone from anterior pituitary gland"
+    },
+    {
+     "name": "Glucagon",
+     "wp": "https://en.wikipedia.org/wiki/Glucagon",
+     "abbr": "GCG",
+     "kind": "Peptide or protein",
+     "tissue": "pancreas",
+     "cells": "alpha cells of Islets of Langerhans",
+     "target": "",
+     "effect": "glycogenolysis and gluconeogenesis in liver, activates lipase enzyme in adipose tissue cells, increases blood glucose level, inhibits storage of triglyceride in liver"
+    },
+    {
+     "name": "Glucagon-like peptide-1",
+     "wp": "https://en.wikipedia.org/wiki/Glucagon-like_peptide-1",
+     "abbr": "GLP1",
+     "kind": "Peptide or protein",
+     "tissue": "ileum",
+     "cells": "L cells",
+     "target": "pancreatic beta cells of Islets of Langerhans",
+     "effect": "Stimulates the adenylyl cyclase pathway, resulting in increased synthesis and release of insulin"
+    },
+    {
+     "name": "Gonadotropin-Releasing Hormone",
+     "wp": "https://en.wikipedia.org/wiki/Gonadotropin-Releasing_Hormone",
+     "abbr": "GnRH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "",
+     "target": "pituitary gland",
+     "effect": "Release of FSH and LH from anterior pituitary."
+    },
+    {
+     "name": "Growth Hormone-Releasing Hormone",
+     "wp": "https://en.wikipedia.org/wiki/Growth_Hormone-Releasing_Hormone",
+     "abbr": "GHRH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "",
+     "target": "pituitary gland",
+     "effect": "Release GH from anterior pituitary"
+    },
+    {
+     "name": "Hepcidin",
+     "wp": "https://en.wikipedia.org/wiki/Hepcidin",
+     "abbr": "HAMP",
+     "kind": "Peptide or protein",
+     "tissue": "liver",
+     "cells": "",
+     "target": "",
+     "effect": "Inhibits iron export from cells"
+    },
+    {
+     "name": "Human Chorionic Gonadotropin",
+     "wp": "https://en.wikipedia.org/wiki/Human_Chorionic_Gonadotropin",
+     "abbr": "HCG",
+     "kind": "Peptide or protein",
+     "tissue": "placenta",
+     "cells": "syncytiotrophoblast cells",
+     "target": "",
+     "effect": "Promote maintenance of corpus luteum during beginning of pregnancy, Inhibit immune response, towards the human embryo, serves as the basis of early pregnancy test"
+    },
+    {
+     "name": "Human placental lactogen",
+     "wp": "https://en.wikipedia.org/wiki/Human_placental_lactogen",
+     "abbr": "HPL",
+     "kind": "Peptide or protein",
+     "tissue": "placenta",
+     "cells": "",
+     "target": "",
+     "effect": "Increase production of insulin and IGF-1, Increase insulin resistance and carbohydrate intolerance"
+    },
+    {
+     "name": "Growth hormone",
+     "wp": "https://en.wikipedia.org/wiki/Growth_hormone",
+     "abbr": "GH or hGH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "somatotropes",
+     "target": "",
+     "effect": "Stimulates growth and cell reproduction, Release Insulin-like growth factor 1 from liver"
+    },
+    {
+     "name": "Activin",
+     "wp": "https://en.wikipedia.org/wiki/Activin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "gonads, pituitary, placenta",
+     "cells": "granulosa cells of ovary, Sertoli cells of testes, gonadotrophs in anterior pituitary, trophoblasts in placenta",
+     "target": "anterior pituitary",
+     "effect": "Stimulates production and secretion of FSH"
+    },
+    {
+     "name": "Inhibin",
+     "wp": "https://en.wikipedia.org/wiki/Inhibin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "testes, ovary, fetus",
+     "cells": "Sertoli cells of testes, granulosa cells of ovary, trophoblasts in foetus",
+     "target": "anterior pituitary",
+     "effect": "Inhibit production of FSH"
+    },
+    {
+     "name": "Insulin, also called hypoglycemic hormone and anti ketogenic hormone ||",
+     "wp": "https://en.wikipedia.org/wiki/Insulin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "pancreas",
+     "cells": "beta cells of Islets of Langerhans",
+     "target": "",
+     "effect": "Intake of glucose, promotes glycogenesis, prevents glycogenolysis and neoglucogenesis, intake of lipids, synthesis of triglycerides in adipocytes, helps in oxidation of sugar through Krebs cycle, inhibits production of ketone bodies, inactivates phosphorylase enzyme, Other anabolic effects"
+    },
+    {
+     "name": "Insulin-like growth factor (or somatomedin)",
+     "wp": "https://en.wikipedia.org/wiki/Insulin-like_growth_factor",
+     "abbr": "IGF",
+     "kind": "Peptide or protein",
+     "tissue": "liver",
+     "cells": "Hepatocytes",
+     "target": "",
+     "effect": "Insulin-like effects, regulates cell growth and development|-"
+    },
+    {
+     "name": "Leptin",
+     "wp": "https://en.wikipedia.org/wiki/Leptin",
+     "abbr": "LEP",
+     "kind": "Peptide or protein",
+     "tissue": "adipose tissue",
+     "cells": "",
+     "target": "",
+     "effect": "Decrease of appetite and increase of metabolism."
+    },
+    {
+     "name": "Lipotropin",
+     "wp": "https://en.wikipedia.org/wiki/Lipotropin",
+     "abbr": "LPH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "Corticotropes",
+     "target": "",
+     "effect": "Lipolysis and steroidogenesis, stimulates melanocytes to produce melanin"
+    },
+    {
+     "name": "Luteinizing hormone",
+     "wp": "https://en.wikipedia.org/wiki/Luteinizing_hormone",
+     "abbr": "LH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "gonadotropes",
+     "target": "",
+     "effect": "In female: ovulation, In male: stimulates Leydig cell production of testosterone"
+    },
+    {
+     "name": "Melanocyte stimulating hormone",
+     "wp": "https://en.wikipedia.org/wiki/Melanocyte_stimulating_hormone",
+     "abbr": "MSH or α-MSH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary/ pars intermedia",
+     "cells": "Melanotroph",
+     "target": "",
+     "effect": "melanogenesis by melanocytes in skin and hair"
+    },
+    {
+     "name": "Motilin",
+     "wp": "https://en.wikipedia.org/wiki/Motilin",
+     "abbr": "MLN",
+     "kind": "Peptide or protein",
+     "tissue": "Small intestine",
+     "cells": "",
+     "target": "",
+     "effect": "stimulates gastric activity"
+    },
+    {
+     "name": "Orexin",
+     "wp": "https://en.wikipedia.org/wiki/Orexin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "",
+     "target": "",
+     "effect": "Wakefulness and increased energy expenditure, increased appetite"
+    },
+    {
+     "name": "Osteocalcin",
+     "wp": "https://en.wikipedia.org/wiki/Osteocalcin",
+     "abbr": "OCN",
+     "kind": "Peptide or protein",
+     "tissue": "Skeleton",
+     "cells": "Osteoblasts",
+     "target": "Muscle Brain Pancreas Testes",
+     "effect": "Favors muscle function, memory formation, testosterone synthesis and energy expenditure"
+    },
+    {
+     "name": "Oxytocin",
+     "wp": "https://en.wikipedia.org/wiki/Oxytocin",
+     "abbr": "OXT",
+     "kind": "Peptide or protein",
+     "tissue": "posterior pituitary",
+     "cells": "Magnocellular neurosecretory cells",
+     "target": "",
+     "effect": "Stimulates contraction of cervix and vagina. Involved in orgasm, social bonding, and circadian homeostasis (body temperature, activity level, wakefulness)."
+    },
+    {
+     "name": "Pancreatic polypeptide",
+     "wp": "https://en.wikipedia.org/wiki/Pancreatic_polypeptide",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "Pancreas",
+     "cells": "PP cells",
+     "target": "",
+     "effect": "Self-regulation of pancreatic secretions (endocrine and exocrine). It also affects hepatic glycogen levels and gastrointestinal secretions."
+    },
+    {
+     "name": "Parathyroid hormone",
+     "wp": "https://en.wikipedia.org/wiki/Parathyroid_hormone",
+     "abbr": "PTH",
+     "kind": "Peptide or protein",
+     "tissue": "parathyroid gland",
+     "cells": "parathyroid chief cell",
+     "target": "",
+     "effect": "increase blood Ca2+: - indirectly stimulate osteoclasts, - Ca2+ reabsorption in kidney, - activate vitamin D (Slightly) decrease blood phosphate: - (decreased reuptake in kidney but increased uptake from bones, - activate vitamin D )"
+    },
+    {
+     "name": "Pituitary adenylate cyclase-activating peptide",
+     "wp": "https://en.wikipedia.org/wiki/Pituitary_adenylate_cyclase-activating_peptide",
+     "abbr": "PACAP",
+     "kind": "Peptide or protein",
+     "tissue": "multiple",
+     "cells": "",
+     "target": "",
+     "effect": "Stimulates enterochromaffin-like cells"
+    },
+    {
+     "name": "Prolactin (or luteotropic hormone)",
+     "wp": "https://en.wikipedia.org/wiki/Prolactin",
+     "abbr": "PRL",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary, uterus",
+     "cells": "lactotrophs of anterior pituitary, Decidual cells of uterus",
+     "target": "",
+     "effect": "Milk production in mammary glands"
+    },
+    {
+     "name": "Prolactin-releasing hormone",
+     "wp": "https://en.wikipedia.org/wiki/Prolactin-releasing_hormone",
+     "abbr": "PRLH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "",
+     "target": "",
+     "effect": "Release prolactin from anterior pituitary"
+    },
+    {
+     "name": "Relaxin",
+     "wp": "https://en.wikipedia.org/wiki/Relaxin",
+     "abbr": "RLN",
+     "kind": "Peptide or protein",
+     "tissue": "Corpus luteum, Uterus, placenta, and Mammary gland",
+     "cells": "Decidual cells",
+     "target": "",
+     "effect": "Relaxation of muscle and ligament tissues in female humans as preparation for menstruation. Anticipatory release for ductus deferens in males. Cardiac vasodilator."
+    },
+    {
+     "name": "Renin",
+     "wp": "https://en.wikipedia.org/wiki/Renin",
+     "abbr": "",
+     "kind": "Peptide or protein",
+     "tissue": "Kidney",
+     "cells": "Juxtaglomerular cells",
+     "target": "",
+     "effect": "Activates the renin–angiotensin system by producing angiotensin I of angiotensinogen"
+    },
+    {
+     "name": "Secretin",
+     "wp": "https://en.wikipedia.org/wiki/Secretin",
+     "abbr": "SCT",
+     "kind": "Peptide or protein",
+     "tissue": "duodenum",
+     "cells": "S cell",
+     "target": "",
+     "effect": "Secretion of bicarbonate from liver, pancreas and duodenal Brunner's glands, Enhances effects of cholecystokinin, Stops production of gastric juice"
+    },
+    {
+     "name": "Somatostatin (or growth hormone–inhibiting hormone or, growth hormone release–inhibiting hormone or, somatotropin release–inhibiting factor or somatotropin release–inhibiting hormone)",
+     "wp": "https://en.wikipedia.org/wiki/Somatostatin",
+     "abbr": "GHIH or GHRIH or SRIF or SRIH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus, islets of Langerhans, gastrointestinal system",
+     "cells": "delta cells in islets, Neuroendocrince cells of the Periventricular nucleus in hypothalamus",
+     "target": "",
+     "effect": "Inhibit release of GH and TRH from anterior pituitary, Suppress release of gastrin, cholecystokinin (CCK), secretin, motilin, vasoactive intestinal peptide (VIP), gastric inhibitory polypeptide (GIP), enteroglucagon in gastrointestinal system, Lowers rate of gastric emptying, Reduces smooth muscle contractions and blood flow within the intestine, Inhibit release of insulin from beta cells, Inhibit release of glucagon from alpha cells, Suppress the exocrine secretory action of pancreas."
+    },
+    {
+     "name": "Thrombopoietin",
+     "wp": "https://en.wikipedia.org/wiki/Thrombopoietin",
+     "abbr": "TPO",
+     "kind": "Peptide or protein",
+     "tissue": "liver, kidney, striated muscle",
+     "cells": "Myocytes",
+     "target": "megakaryocytes",
+     "effect": "produce platelets"
+    },
+    {
+     "name": "Thyroid-stimulating hormone (or thyrotropin)",
+     "wp": "https://en.wikipedia.org/wiki/Thyroid-stimulating_hormone",
+     "abbr": "TSH",
+     "kind": "Peptide or protein",
+     "tissue": "anterior pituitary",
+     "cells": "thyrotropes",
+     "target": "thyroid gland",
+     "effect": "secrete thyroxine (T4) and triiodothyronine (T3)"
+    },
+    {
+     "name": "Thyrotropin-releasing hormone",
+     "wp": "https://en.wikipedia.org/wiki/Thyrotropin-releasing_hormone",
+     "abbr": "TRH",
+     "kind": "Peptide or protein",
+     "tissue": "hypothalamus",
+     "cells": "Parvocellular neurosecretory neurons",
+     "target": "anterior pituitary",
+     "effect": "Release thyroid-stimulating hormone (primarily), Stimulate prolactin release"
+    },
+    {
+     "name": "Vasoactive intestinal peptide",
+     "wp": "https://en.wikipedia.org/wiki/Vasoactive_intestinal_peptide",
+     "abbr": "VIP",
+     "kind": "Peptide or protein",
+     "tissue": "gut, pancreas, and suprachiasmatic nuclei of the hypothalamus",
+     "cells": "",
+     "target": "",
+     "effect": "stimulates contractility in the heart, causes vasodilation, increases glycogenolysis, lowers arterial blood pressure and relaxes the smooth muscle of trachea, stomach and gall bladder"
+    },
+    {
+     "name": "Guanylin",
+     "wp": "https://en.wikipedia.org/wiki/Guanylin",
+     "abbr": "GN",
+     "kind": "Peptide or protein",
+     "tissue": "gut",
+     "cells": "",
+     "target": "",
+     "effect": "regulates electrolyte and water transport in intestinal epithelia."
+    },
+    {
+     "name": "Uroguanylin",
+     "wp": "https://en.wikipedia.org/wiki/Uroguanylin",
+     "abbr": "UGN",
+     "kind": "Peptide or protein",
+     "tissue": "renal tissues",
+     "cells": "",
+     "target": "",
+     "effect": "regulates electrolyte and water transport in renal epithelia."
+    },
+    {
+     "name": "Testosterone",
+     "wp": "https://en.wikipedia.org/wiki/Testosterone",
+     "abbr": "",
+     "kind": "Steroid (androgen)",
+     "tissue": "testes, ovary",
+     "cells": "Leydig cells",
+     "target": "",
+     "effect": "libido, Anabolic: growth of muscle mass and strength, increased bone density, growth and strength, Virilizing: maturation of sex organs, formation of scrotum, deepening of voice, growth of beard and axillary hair."
+    },
+    {
+     "name": "Dehydroepiandrosterone",
+     "wp": "https://en.wikipedia.org/wiki/Dehydroepiandrosterone",
+     "abbr": "DHEA",
+     "kind": "Steroid (androgen)",
+     "tissue": "testes, ovary, kidney",
+     "cells": "Zona fasciculata and Zona reticularis cells of kidney, theca cells of ovary, Leydig cells of testes",
+     "target": "",
+     "effect": "Virilization, anabolic"
+    },
+    {
+     "name": "Androstenedione",
+     "wp": "https://en.wikipedia.org/wiki/Androstenedione",
+     "abbr": "",
+     "kind": "Steroid (androgen)",
+     "tissue": "adrenal glands, gonads",
+     "cells": "",
+     "target": "",
+     "effect": "Substrate for estrogen"
+    },
+    {
+     "name": "Dihydrotestosterone",
+     "wp": "https://en.wikipedia.org/wiki/Dihydrotestosterone",
+     "abbr": "DHT",
+     "kind": "Steroid (androgen)",
+     "tissue": "multiple",
+     "cells": "",
+     "target": "",
+     "effect": "5-DHT or DHT is a male reproductive hormone that targets the prostate gland, bulbourethral gland, seminal vesicles, penis and scrotum and promotes growth/mitosis/cell maturation and differentiation. Testosterone is converted to 5-DHT by 5alpha-reductase, usually within the target tissues of 5-DHT because of the need for high concentrations of 5-dht to produce the physiological effects."
+    },
+    {
+     "name": "Aldosterone",
+     "wp": "https://en.wikipedia.org/wiki/Aldosterone",
+     "abbr": "",
+     "kind": "Steroid (mineralocorticoid)",
+     "tissue": "adrenal cortex (zona glomerulosa)",
+     "cells": "",
+     "target": "",
+     "effect": "Increase blood volume by reabsorption of sodium in kidneys (primarily), Potassium and H+ secretion in kidney."
+    },
+    {
+     "name": "Estradiol",
+     "wp": "https://en.wikipedia.org/wiki/Estradiol",
+     "abbr": "E2",
+     "kind": "Steroid (estrogen)",
+     "tissue": "females: ovary, males testes",
+     "cells": "females: granulosa cells, males: Sertoli cell",
+     "target": "",
+     "effect": "Females: Structural: - promote formation of female secondary sex characteristics, - stimulate endometrial growth, - increase uterine growth, - maintenance of blood vessels and skin, - reduce bone resorption, - increase hepatic production of binding proteins, Coagulation: - increase circulating level of factors 2, 7, 9, 10, antithrombin III, plasminogen, - increase platelet adhesiveness, Fluid balance: - salt (sodium) and water retention, - increase growth hormone, - increase cortisol, SHBG, Gastrointestinal tract: - reduce bowel motility, - increase cholesterol in bile, Lung function: - promote lung function by supporting alveoli., Males: Prevent apoptosis of germ cells"
+    },
+    {
+     "name": "Estrone",
+     "wp": "https://en.wikipedia.org/wiki/Estrone",
+     "abbr": "",
+     "kind": "Steroid (estrogen)",
+     "tissue": "ovary",
+     "cells": "granulosa cells, Adipocytes",
+     "target": "",
+     "effect": ""
+    },
+    {
+     "name": "Estriol",
+     "wp": "https://en.wikipedia.org/wiki/Estriol",
+     "abbr": "E3",
+     "kind": "Steroid (estrogen)",
+     "tissue": "placenta",
+     "cells": "syncytiotrophoblast",
+     "target": "",
+     "effect": ""
+    },
+    {
+     "name": "Cortisol",
+     "wp": "https://en.wikipedia.org/wiki/Cortisol",
+     "abbr": "",
+     "kind": "Steroid (glucocorticoid)",
+     "tissue": "adrenal cortex (zona fasciculata and zona reticularis cells)",
+     "cells": "",
+     "target": "",
+     "effect": "Stimulation of gluconeogenesis, Inhibition of glucose uptake in muscle and adipose tissue, Mobilization of amino acids from extrahepatic tissues, Stimulation of fat breakdown in adipose tissue, anti-inflammatory and immunosuppressive"
+    },
+    {
+     "name": "Progesterone",
+     "wp": "https://en.wikipedia.org/wiki/Progesterone",
+     "abbr": "",
+     "kind": "Steroid (progestogen)",
+     "tissue": "ovary, adrenal glands, placenta (when pregnant)",
+     "cells": "Granulosa cells theca cells of ovary",
+     "target": "",
+     "effect": "Support pregnancy: - Convert endometrium to secretory stage, - Make cervical mucus permeable to sperm, - Inhibit immune response, e.g. towards the human embryo., - Decrease uterine smooth muscle contractility, - Inhibit lactation, - Inhibit onset of labor, - Support fetal production of adrenal mineralo- and glucosteroids, Other: - Raise epidermal growth factor-1 levels, - Increase core temperature during ovulation, - Reduce spasm and relax smooth muscle (widen bronchi and regulate mucus), - Antiinflammatory. Regulate immune response, - Reduce gall-bladder activity, - Normalize blood clotting and vascular tone, zinc and copper levels, cell oxygen levels, and use of fat stores for energy, - Assist in thyroid function and bone growth by osteoblasts, - Resilience in bone, teeth, gums, joint, tendon, ligament and skin healing by regulating collagen, - Nerve function and healing by regulating myelin, - Prevent endometrial cancer by regulating effects of estrogen"
+    },
+    {
+     "name": "Calcitriol",
+     "wp": "https://en.wikipedia.org/wiki/Calcitriol",
+     "abbr": "",
+     "kind": "Steroid (secosteroid (1,25-dihydroxyvitamin D3))",
+     "tissue": "skin/ proximal tubule of kidneys",
+     "cells": "",
+     "target": "",
+     "effect": "Active form of vitamin D3, Increase absorption of calcium and phosphate from gastrointestinal tract and kidneys, inhibit release of PTH"
+    },
+    {
+     "name": "Calcidiol",
+     "wp": "https://en.wikipedia.org/wiki/Calcidiol",
+     "abbr": "",
+     "kind": "Steroid (secosteroid (25-hydroxyvitamin D3))",
+     "tissue": "skin/ proximal tubule of kidneys",
+     "cells": "",
+     "target": "",
+     "effect": "Inactive form of vitamin D3"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "body-bones.html",
+   "The Bones of the Skeleton"
+  ],
+  [
+   "anatomy.html",
+   "Anatomy"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of human hormones",
+   "https://en.wikipedia.org/wiki/List_of_human_hormones"
+  ]
+ ]
+}

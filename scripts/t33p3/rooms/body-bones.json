@@ -1,0 +1,591 @@
+{
+ "slug": "body-bones",
+ "wing": 11,
+ "title": "The Bones of the Skeleton",
+ "desc": "All 206 bones of the adult human skeleton as the English Wikipedia list counts them, region by region, from the skull to the toes.",
+ "read": "22 December 2026",
+ "lede": "The adult skeleton in this list has 206 bones: 80 in the axial skeleton of the head, chest and spine, and 126 in the limbs and the girdles that hold them. The hands and feet alone hold 106 of them. Infants are born with an estimated 270 bones, and many fuse as they grow.",
+ "notice": "Every count comes from the English Wikipedia list of bones of the human skeleton (revision of 15 December 2026), read on 22 December 2026. Each row gives the number of that bone in the whole body, both sides together. Where the list breaks a bone into parts that fuse, such as the three parts of the hip bone, the parts are shown on the bone’s row and not counted again. The list notes that people may have more or fewer bones than the average, and that some sesamoid bones are counted while others are not.",
+ "tables": [
+  {
+   "id": "tr-bones",
+   "heading": "Bones from head to toe",
+   "note": "In the list’s order. Type a bone or a region such as hand in the filter box.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "bone",
+     "label": "Bone"
+    },
+    {
+     "k": "count",
+     "label": "In the body",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "region",
+     "label": "Region"
+    },
+    {
+     "k": "group",
+     "label": "Group"
+    },
+    {
+     "k": "skel",
+     "label": "Skeleton"
+    },
+    {
+     "k": "parts",
+     "label": "Parts and notes"
+    }
+   ],
+   "rows": [
+    {
+     "bone": "Occipital bone",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Parietal bones",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Frontal bone",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Temporal bones",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Sphenoid bone",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 1,
+     "parts": "sometimes counted as facial",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Ethmoid bone",
+     "region": "Head",
+     "group": "Cranial bones",
+     "count": 1,
+     "parts": "sometimes counted as facial",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Nasal bones",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Maxilla",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Lacrimal bones",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Zygomatic bones",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Palatine bones",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Inferior nasal concha bones",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Vomer",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Mandible",
+     "region": "Head",
+     "group": "Facial bones",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Malleus",
+     "region": "Head",
+     "group": "Middle ear bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Incus",
+     "region": "Head",
+     "group": "Middle ear bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Stapes",
+     "region": "Head",
+     "group": "Middle ear bones",
+     "count": 2,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Hyoid bone",
+     "region": "Head",
+     "group": "",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Sternum",
+     "region": "Chest (thorax)",
+     "group": "",
+     "count": 1,
+     "parts": "Manubrium; Gladiolus; Xiphoid process",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Ribs",
+     "region": "Chest (thorax)",
+     "group": "",
+     "count": 24,
+     "parts": "Cervical ribs are extra or supernumerary ribs that can occur pathologically in some people.",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Cervical vertebrae",
+     "region": "Spine (vertebral column)",
+     "group": "",
+     "count": 7,
+     "parts": "Atlas or C1 (1); Axis or C2 (1)",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Thoracic vertebrae",
+     "region": "Spine (vertebral column)",
+     "group": "",
+     "count": 12,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Lumbar vertebrae",
+     "region": "Spine (vertebral column)",
+     "group": "",
+     "count": 5,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Sacrum",
+     "region": "Spine (vertebral column)",
+     "group": "",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Coccyx",
+     "region": "Spine (vertebral column)",
+     "group": "",
+     "count": 1,
+     "parts": "",
+     "skel": "Axial"
+    },
+    {
+     "bone": "Hip bone",
+     "region": "Pelvis",
+     "group": "",
+     "count": 2,
+     "parts": "Ilium (2); Ischium (2); Pubis (2)",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Clavicle",
+     "region": "Shoulder",
+     "group": "Shoulder girdle",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Scapula",
+     "region": "Shoulder",
+     "group": "Shoulder girdle",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Humerus",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Ulna",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Radius",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Scaphoid",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Lunate",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Triquetrum",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Pisiform bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Trapezium",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Trapezoid bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Capitate bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Hamate bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Carpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "First metacarpal bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Metacarpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Second metacarpal bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Metacarpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Third metacarpal bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Metacarpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Fourth metacarpal bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Metacarpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Fifth metacarpal bone",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Metacarpals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Proximal phalanges",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Phalanges of the hand",
+     "count": 10,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Intermediate phalanges",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Phalanges of the hand",
+     "count": 8,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Distal phalanges",
+     "region": "Upper limb (arm and forearm), and hand",
+     "group": "Hand › Phalanges of the hand",
+     "count": 10,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Femur",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Patella",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Tibia",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Fibula",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Calcaneus or heel bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Talus",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Navicular bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Medial cuneiform bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Intermediate cuneiform bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Lateral cuneiform bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Cuboid bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Tarsus",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "First metatarsal bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Metatarsals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Second metatarsal bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Metatarsals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Third metatarsal bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Metatarsals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Fourth metatarsal bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Metatarsals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Fifth metatarsal bone",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Metatarsals",
+     "count": 2,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Proximal phalanges",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Phalanges of the foot",
+     "count": 10,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Intermediate phalanges",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Phalanges of the foot",
+     "count": 8,
+     "parts": "",
+     "skel": "Appendicular"
+    },
+    {
+     "bone": "Distal phalanges",
+     "region": "Lower limb (thigh and leg) and foot",
+     "group": "Foot › Phalanges of the foot",
+     "count": 10,
+     "parts": "",
+     "skel": "Appendicular"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "anatomy.html",
+   "Anatomy"
+  ],
+  [
+   "body-hormones.html",
+   "Hormones of the Body"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of bones of the human skeleton",
+   "https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton"
+  ]
+ ]
+}
