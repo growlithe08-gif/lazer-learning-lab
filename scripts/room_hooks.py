@@ -41,6 +41,9 @@ HOOKS = {
  'global-breadth': 'Every inhabited continent is in this Lab. Which regions does each wing cover?',
  'research-log': 'Every country file starts from sources you can check. How is a dossier put together?',
  'field-notes-challenge': 'Can you name a country from three clues: its capital, its flag and its neighbours?',
+ 'world-land-borders': 'China and Russia each border 14 countries. How many neighbours does your country have?',
+ 'world-capitals': 'Beijing has 21,858,000 people in its official capital area. Which capitals come next?',
+ 'world-elevation-extremes': 'Lesotho\u2019s lowest point is 1,400 metres above the sea. Which country has the lowest high point?',
  # 06 Sports & Champions
  'sports-sim': 'A tennis serve can travel faster than 250 km/h. How would your timing hold up in a simulation?',
  'glossary': 'A "hat-trick" scores three in football, ice hockey and cricket alike. Which sporting words cross between games?',
@@ -230,5 +233,8 @@ HOOKS = {
  'econ-stock-exchanges': 'In September 2026 the companies listed on Nasdaq were worth US$36.0 trillion. Which other exchanges pass a trillion?',
  'econ-largest-banks': 'China is home to 21 of the world\u2019s 100 largest banks. Which country comes next?',
  'econ-currencies': 'The euro is used in 44 countries and territories. Which other currencies cross borders?',
+ 'econ-oldest-companies': 'Kong\u014d Gumi, a Japanese builder, was founded in 578. How many companies still running are older than 1700?',
+ 'econ-valuable-brands': 'One ranking puts Google first and two put Apple first. Which brands make every top ten?',
+ 'econ-largest-companies': 'Amazon took in US$717 billion in a year. Which companies employ the most people?',
  'destinations': 'Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?',
 }

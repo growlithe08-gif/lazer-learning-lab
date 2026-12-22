@@ -1,0 +1,695 @@
+{
+ "slug": "econ-largest-companies",
+ "wing": 17,
+ "title": "The Largest Companies by Revenue",
+ "desc": "The 50 companies with the largest revenues in the 2026 Fortune Global 500, with each one’s industry, revenue, profit, staff and headquarters, and a count by country, from the English Wikipedia list.",
+ "read": "22 December 2026",
+ "lede": "Amazon is the largest company in the world by revenue in the 2026 Fortune Global 500, with US$717 billion, according to the English Wikipedia article List of largest companies by revenue. All 50 companies in the list reported more than US$150 billion a year. Of the 50, 26 are in the United States, 17 in Asia and 7 in Europe, and 11 are owned by a state. Walmart employs the most people, 2,100,000.",
+ "notice": "Every row comes from the tables “List” and “By country” in the English Wikipedia article List of largest companies by revenue (revision of 5 December 2026), read on 22 December 2026. The article takes the ranking from the 2026 Fortune Global 500, which covers fiscal years ending on or before 31 March 2026. Revenue and profit are in billions of US dollars; a negative profit is a loss.",
+ "tables": [
+  {
+   "id": "tr-revenue",
+   "heading": "The 50 largest companies by revenue",
+   "note": "Ranked as Fortune ranks them. Tap a column to sort by it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Company",
+     "link": "wp"
+    },
+    {
+     "k": "ind",
+     "label": "Industry"
+    },
+    {
+     "k": "rev",
+     "label": "Revenue, US$ bn",
+     "num": true,
+     "best": "max",
+     "dec": 1
+    },
+    {
+     "k": "profit",
+     "label": "Profit, US$ bn",
+     "num": true,
+     "dec": 1
+    },
+    {
+     "k": "emp",
+     "label": "Employees",
+     "num": true
+    },
+    {
+     "k": "hq",
+     "label": "Headquarters"
+    },
+    {
+     "k": "state",
+     "label": "State-owned"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Amazon",
+     "wp": "https://en.wikipedia.org/wiki/Amazon_(company)",
+     "ind": "Information technology",
+     "rev": 717.0,
+     "profit": 77.7,
+     "emp": 1576000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 2,
+     "name": "Walmart",
+     "wp": "https://en.wikipedia.org/wiki/Walmart",
+     "ind": "Retail",
+     "rev": 713.0,
+     "profit": 21.9,
+     "emp": 2100000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 3,
+     "name": "State Grid Corporation of China",
+     "wp": "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
+     "ind": "Electricity",
+     "rev": 555.0,
+     "profit": 11.1,
+     "emp": 1350000.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 4,
+     "name": "UnitedHealth Group",
+     "wp": "https://en.wikipedia.org/wiki/UnitedHealth_Group",
+     "ind": "Healthcare",
+     "rev": 448.0,
+     "profit": 12.1,
+     "emp": 390000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 5,
+     "name": "Saudi Aramco",
+     "wp": "https://en.wikipedia.org/wiki/Saudi_Aramco",
+     "ind": "Oil and gas",
+     "rev": 446.0,
+     "profit": 92.8,
+     "emp": 76660.0,
+     "hq": "Saudi Arabia",
+     "state": "Yes"
+    },
+    {
+     "rank": 6,
+     "name": "Apple",
+     "wp": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "ind": "Information technology",
+     "rev": 416.0,
+     "profit": 112.0,
+     "emp": 166000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 7,
+     "name": "McKesson",
+     "wp": "https://en.wikipedia.org/wiki/McKesson_Corporation",
+     "ind": "Healthcare",
+     "rev": 403.0,
+     "profit": 4.8,
+     "emp": 42300.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 8,
+     "name": "Alphabet",
+     "wp": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+     "ind": "Information technology",
+     "rev": 403.0,
+     "profit": 132.0,
+     "emp": 190820.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 9,
+     "name": "CVS Health",
+     "wp": "https://en.wikipedia.org/wiki/CVS_Health",
+     "ind": "Healthcare",
+     "rev": 402.0,
+     "profit": 1.8,
+     "emp": 259500.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 10,
+     "name": "China National Petroleum Corporation",
+     "wp": "https://en.wikipedia.org/wiki/China_National_Petroleum_Corporation",
+     "ind": "Oil and gas",
+     "rev": 402.0,
+     "profit": 21.2,
+     "emp": 948580.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 11,
+     "name": "Berkshire Hathaway",
+     "wp": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+     "ind": "Financials",
+     "rev": 371.0,
+     "profit": 67.0,
+     "emp": 387800.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 12,
+     "name": "China Petrochemical Corporation",
+     "wp": "https://en.wikipedia.org/wiki/China_Petrochemical_Corporation",
+     "ind": "Oil and gas",
+     "rev": 364.0,
+     "profit": 5.1,
+     "emp": 488020.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 13,
+     "name": "Volkswagen Group",
+     "wp": "https://en.wikipedia.org/wiki/Volkswagen_Group",
+     "ind": "Automotive",
+     "rev": 363.0,
+     "profit": 8.3,
+     "emp": 628890.0,
+     "hq": "Germany",
+     "state": "No"
+    },
+    {
+     "rank": 14,
+     "name": "Toyota",
+     "wp": "https://en.wikipedia.org/wiki/Toyota",
+     "ind": "Automotive",
+     "rev": 336.0,
+     "profit": 25.5,
+     "emp": 390930.0,
+     "hq": "Japan",
+     "state": "No"
+    },
+    {
+     "rank": 15,
+     "name": "ExxonMobil",
+     "wp": "https://en.wikipedia.org/wiki/ExxonMobil",
+     "ind": "Oil and gas",
+     "rev": 332.0,
+     "profit": 28.8,
+     "emp": 57900.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 16,
+     "name": "Cencora",
+     "wp": "https://en.wikipedia.org/wiki/Cencora",
+     "ind": "Healthcare",
+     "rev": 321.0,
+     "profit": 1.6,
+     "emp": 49000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 17,
+     "name": "China State Construction Engineering",
+     "wp": "https://en.wikipedia.org/wiki/China_State_Construction_Engineering",
+     "ind": "Construction",
+     "rev": 290.0,
+     "profit": 3.1,
+     "emp": 370270.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 18,
+     "name": "Microsoft",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft",
+     "ind": "Information technology",
+     "rev": 282.0,
+     "profit": 102.0,
+     "emp": 228000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 19,
+     "name": "JPMorgan Chase",
+     "wp": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+     "ind": "Financials",
+     "rev": 280.0,
+     "profit": 57.0,
+     "emp": 318510.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 20,
+     "name": "Costco",
+     "wp": "https://en.wikipedia.org/wiki/Costco",
+     "ind": "Retail",
+     "rev": 275.0,
+     "profit": 8.1,
+     "emp": 341000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 21,
+     "name": "Cigna",
+     "wp": "https://en.wikipedia.org/wiki/Cigna",
+     "ind": "Healthcare",
+     "rev": 275.0,
+     "profit": 6.0,
+     "emp": 66690.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 22,
+     "name": "Shell",
+     "wp": "https://en.wikipedia.org/wiki/Shell_plc",
+     "ind": "Oil and gas",
+     "rev": 274.0,
+     "profit": 17.8,
+     "emp": 85000.0,
+     "hq": "United Kingdom",
+     "state": "No"
+    },
+    {
+     "rank": 23,
+     "name": "Foxconn",
+     "wp": "https://en.wikipedia.org/wiki/Foxconn",
+     "ind": "Electronics",
+     "rev": 260.0,
+     "profit": 6.1,
+     "emp": 648490.0,
+     "hq": "Taiwan",
+     "state": "No"
+    },
+    {
+     "rank": 24,
+     "name": "Glencore",
+     "wp": "https://en.wikipedia.org/wiki/Glencore",
+     "ind": "Commodities",
+     "rev": 248.0,
+     "profit": 0.36,
+     "emp": 80420.0,
+     "hq": "Switzerland",
+     "state": "No"
+    },
+    {
+     "rank": 25,
+     "name": "Trafigura",
+     "wp": "https://en.wikipedia.org/wiki/Trafigura",
+     "ind": "Commodities",
+     "rev": 240.0,
+     "profit": 2.7,
+     "emp": 14480.0,
+     "hq": "Singapore",
+     "state": "No"
+    },
+    {
+     "rank": 26,
+     "name": "Samsung Electronics",
+     "wp": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+     "ind": "Information technology",
+     "rev": 235.0,
+     "profit": 31.1,
+     "emp": 259150.0,
+     "hq": "South Korea",
+     "state": "No"
+    },
+    {
+     "rank": 27,
+     "name": "Cardinal Health",
+     "wp": "https://en.wikipedia.org/wiki/Cardinal_Health",
+     "ind": "Healthcare",
+     "rev": 223.0,
+     "profit": 1.6,
+     "emp": 55390.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 28,
+     "name": "Nvidia",
+     "wp": "https://en.wikipedia.org/wiki/Nvidia",
+     "ind": "Semiconductors",
+     "rev": 216.0,
+     "profit": 120.0,
+     "emp": 42000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 29,
+     "name": "Industrial and Commercial Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Industrial_and_Commercial_Bank_of_China",
+     "ind": "Financials",
+     "rev": 211.0,
+     "profit": 51.3,
+     "emp": 409758.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 30,
+     "name": "Meta Platforms",
+     "wp": "https://en.wikipedia.org/wiki/Meta_Platforms",
+     "ind": "Information technology",
+     "rev": 201.0,
+     "profit": 60.5,
+     "emp": 78860.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 31,
+     "name": "Elevance Health",
+     "wp": "https://en.wikipedia.org/wiki/Elevance_Health",
+     "ind": "Healthcare",
+     "rev": 199.0,
+     "profit": 5.7,
+     "emp": 97100.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 32,
+     "name": "Centene",
+     "wp": "https://en.wikipedia.org/wiki/Centene_Corporation",
+     "ind": "Healthcare",
+     "rev": 195.0,
+     "profit": -6.7,
+     "emp": 61100.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 33,
+     "name": "BP",
+     "wp": "https://en.wikipedia.org/wiki/BP",
+     "ind": "Oil and gas",
+     "rev": 193.0,
+     "profit": 0.06,
+     "emp": 93700.0,
+     "hq": "United Kingdom",
+     "state": "No"
+    },
+    {
+     "rank": 34,
+     "name": "Bank of America",
+     "wp": "https://en.wikipedia.org/wiki/Bank_of_America",
+     "ind": "Financials",
+     "rev": 192.0,
+     "profit": 30.5,
+     "emp": 211304.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 35,
+     "name": "Agricultural Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Agricultural_Bank_of_China",
+     "ind": "Financials",
+     "rev": 191.0,
+     "profit": 40.5,
+     "emp": 457835.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 36,
+     "name": "Chevron",
+     "wp": "https://en.wikipedia.org/wiki/Chevron_Corporation",
+     "ind": "Oil and gas",
+     "rev": 189.0,
+     "profit": 12.3,
+     "emp": 43039.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 37,
+     "name": "China Construction Bank",
+     "wp": "https://en.wikipedia.org/wiki/China_Construction_Bank",
+     "ind": "Financials",
+     "rev": 189.0,
+     "profit": 47.2,
+     "emp": 378344.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 38,
+     "name": "Ford Motor Company",
+     "wp": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+     "ind": "Automotive",
+     "rev": 187.0,
+     "profit": -8.2,
+     "emp": 169000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 39,
+     "name": "General Motors",
+     "wp": "https://en.wikipedia.org/wiki/General_Motors",
+     "ind": "Automotive",
+     "rev": 185.0,
+     "profit": 2.7,
+     "emp": 156000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 40,
+     "name": "TotalEnergies",
+     "wp": "https://en.wikipedia.org/wiki/TotalEnergies",
+     "ind": "Oil and gas",
+     "rev": 182.0,
+     "profit": 13.1,
+     "emp": 101513.0,
+     "hq": "France",
+     "state": "No"
+    },
+    {
+     "rank": 41,
+     "name": "JD.com",
+     "wp": "https://en.wikipedia.org/wiki/JD.com",
+     "ind": "Retail",
+     "rev": 182.0,
+     "profit": 2.7,
+     "emp": 776682.0,
+     "hq": "China",
+     "state": "No"
+    },
+    {
+     "rank": 42,
+     "name": "China Life Insurance",
+     "wp": "https://en.wikipedia.org/wiki/China_Life_Insurance_Company",
+     "ind": "Financials",
+     "rev": 178.0,
+     "profit": 3.5,
+     "emp": 175710.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 43,
+     "name": "Stellantis",
+     "wp": "https://en.wikipedia.org/wiki/Stellantis",
+     "ind": "Automotive",
+     "rev": 173.0,
+     "profit": -25.2,
+     "emp": 259206.0,
+     "hq": "Netherlands",
+     "state": "No"
+    },
+    {
+     "rank": 44,
+     "name": "Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Bank_of_China",
+     "ind": "Financials",
+     "rev": 172.0,
+     "profit": 33.8,
+     "emp": 313746.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 45,
+     "name": "Citigroup",
+     "wp": "https://en.wikipedia.org/wiki/Citigroup",
+     "ind": "Financials",
+     "rev": 168.0,
+     "profit": 14.3,
+     "emp": 219000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 46,
+     "name": "Home Depot",
+     "wp": "https://en.wikipedia.org/wiki/Home_Depot",
+     "ind": "Retail",
+     "rev": 165.0,
+     "profit": 14.2,
+     "emp": 472400.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 47,
+     "name": "Fannie Mae",
+     "wp": "https://en.wikipedia.org/wiki/Fannie_Mae",
+     "ind": "Financials",
+     "rev": 159.0,
+     "profit": 14.4,
+     "emp": 7000.0,
+     "hq": "United States",
+     "state": "No"
+    },
+    {
+     "rank": 48,
+     "name": "Ping An Insurance",
+     "wp": "https://en.wikipedia.org/wiki/Ping_An_Insurance",
+     "ind": "Financials",
+     "rev": 159.0,
+     "profit": 18.8,
+     "emp": 258806.0,
+     "hq": "China",
+     "state": "No"
+    },
+    {
+     "rank": 49,
+     "name": "China Railway Engineering Corporation",
+     "wp": "https://en.wikipedia.org/wiki/China_Railway_Engineering_Corporation",
+     "ind": "Construction",
+     "rev": 152.0,
+     "profit": 1.2,
+     "emp": 302527.0,
+     "hq": "China",
+     "state": "Yes"
+    },
+    {
+     "rank": 50,
+     "name": "BMW Group",
+     "wp": "https://en.wikipedia.org/wiki/BMW_Group",
+     "ind": "Automotive",
+     "rev": 151.0,
+     "profit": 8.2,
+     "emp": 154540.0,
+     "hq": "Germany",
+     "state": "No"
+    }
+   ]
+  },
+  {
+   "id": "tr-revenue-country",
+   "heading": "By country",
+   "note": "As the article gives it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "where",
+     "label": "Country"
+    },
+    {
+     "k": "n",
+     "label": "Companies in the top 50",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "where": "United States",
+     "n": 26
+    },
+    {
+     "where": "China",
+     "n": 12
+    },
+    {
+     "where": "Germany",
+     "n": 2
+    },
+    {
+     "where": "United Kingdom",
+     "n": 2
+    },
+    {
+     "where": "France",
+     "n": 1
+    },
+    {
+     "where": "Japan",
+     "n": 1
+    },
+    {
+     "where": "Netherlands",
+     "n": 1
+    },
+    {
+     "where": "Saudi Arabia",
+     "n": 1
+    },
+    {
+     "where": "Singapore",
+     "n": 1
+    },
+    {
+     "where": "South Korea",
+     "n": 1
+    },
+    {
+     "where": "Switzerland",
+     "n": 1
+    },
+    {
+     "where": "Taiwan",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "econ-valuable-brands.html",
+   "The Most Valuable Brands"
+  ],
+  [
+   "econ-oldest-companies.html",
+   "The Oldest Companies"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest companies by revenue",
+   "https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue"
+  ]
+ ]
+}

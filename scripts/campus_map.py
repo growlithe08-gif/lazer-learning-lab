@@ -162,7 +162,7 @@ ROOMS = {
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity',
     3: 'animals animals-az animal-atlas animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds',
     4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games',
-    5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge',
+    5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
@@ -179,7 +179,7 @@ ROOMS = {
          'awards-coverage-desk awards-inventory awards-quality awards-booker-ledger awards-international-booker-chronicle awards-globes-2024-2026 '
          'awards-2024-2025-film-source-check awards-pritzker-chronicle'),
     16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending',
-    17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies',
+    17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies econ-oldest-companies econ-valuable-brands econ-largest-companies',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
     20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours',

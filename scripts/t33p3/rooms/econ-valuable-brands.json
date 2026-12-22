@@ -1,0 +1,2065 @@
+{
+ "slug": "econ-valuable-brands",
+ "wing": 17,
+ "title": "The Most Valuable Brands",
+ "desc": "The world’s most valuable brands as three firms rank them: the Kantar BrandZ top 100 for 2026, the Brand Finance top 50 for 2026 and the Interbrand top 100 for 2025, with Kantar’s top ten for every year since 2007, from the English Wikipedia list.",
+ "read": "22 December 2026",
+ "lede": "The three brand rankings in the English Wikipedia article List of most valuable brands do not agree on the top spot. Kantar BrandZ puts Google first for 2026, at US$1,484,895 million; Brand Finance puts Apple first for 2026, at US$608 billion; and Interbrand puts Apple first for 2025, at US$470.9 billion. The article calls the list subjective, because each firm values brands its own way. American brands make up 62 of Kantar’s top 100 and 27 of Brand Finance’s top 50.",
+ "notice": "Every row comes from the tables in the English Wikipedia article List of most valuable brands (revision of 17 November 2026), read on 22 December 2026. Kantar gives values in millions of US dollars; Brand Finance and Interbrand in billions; the figures are shown in each firm’s own unit and cannot be compared directly from one table to another. Brand names are written as each table writes them. The Interbrand table in the article gives no country column.",
+ "tables": [
+  {
+   "id": "tr-brands-kantar",
+   "heading": "Kantar BrandZ top 100, 2026",
+   "note": "Ranked as Kantar ranks them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Brand",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country"
+    },
+    {
+     "k": "v",
+     "label": "Brand value, US$ millions",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Google",
+     "wp": "https://en.wikipedia.org/wiki/Google",
+     "where": "United States",
+     "v": 1484895.0
+    },
+    {
+     "rank": 2,
+     "name": "Apple Inc.",
+     "wp": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "where": "United States",
+     "v": 1380294.0
+    },
+    {
+     "rank": 3,
+     "name": "Microsoft",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft",
+     "where": "United States",
+     "v": 1111788.0
+    },
+    {
+     "rank": 4,
+     "name": "Amazon",
+     "wp": "https://en.wikipedia.org/wiki/Amazon_(company)",
+     "where": "United States",
+     "v": 1022820.0
+    },
+    {
+     "rank": 5,
+     "name": "Nvidia",
+     "wp": "https://en.wikipedia.org/wiki/Nvidia",
+     "where": "United States",
+     "v": 814906.0
+    },
+    {
+     "rank": 6,
+     "name": "Facebook",
+     "wp": "https://en.wikipedia.org/wiki/Facebook",
+     "where": "United States",
+     "v": 366624.0
+    },
+    {
+     "rank": 7,
+     "name": "Instagram",
+     "wp": "https://en.wikipedia.org/wiki/Instagram",
+     "where": "United States",
+     "v": 286158.0
+    },
+    {
+     "rank": 8,
+     "name": "Tencent",
+     "wp": "https://en.wikipedia.org/wiki/Tencent",
+     "where": "China",
+     "v": 251551.0
+    },
+    {
+     "rank": 9,
+     "name": "Oracle Corporation",
+     "wp": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+     "where": "United States",
+     "v": 235838.0
+    },
+    {
+     "rank": 10,
+     "name": "McDonald's",
+     "wp": "https://en.wikipedia.org/wiki/McDonald's",
+     "where": "United States",
+     "v": 235095.0
+    },
+    {
+     "rank": 11,
+     "name": "Visa Inc.",
+     "wp": "https://en.wikipedia.org/wiki/Visa_Inc.",
+     "where": "United States",
+     "v": 228570.0
+    },
+    {
+     "rank": 12,
+     "name": "Mastercard",
+     "wp": "https://en.wikipedia.org/wiki/Mastercard",
+     "where": "United States",
+     "v": 184721.0
+    },
+    {
+     "rank": 13,
+     "name": "Walmart",
+     "wp": "https://en.wikipedia.org/wiki/Walmart",
+     "where": "United States",
+     "v": 176706.0
+    },
+    {
+     "rank": 14,
+     "name": "YouTube",
+     "wp": "https://en.wikipedia.org/wiki/YouTube",
+     "where": "United States",
+     "v": 168547.0
+    },
+    {
+     "rank": 15,
+     "name": "ChatGPT",
+     "wp": "https://en.wikipedia.org/wiki/ChatGPT",
+     "where": "United States",
+     "v": 167765.0
+    },
+    {
+     "rank": 16,
+     "name": "IBM",
+     "wp": "https://en.wikipedia.org/wiki/IBM",
+     "where": "United States",
+     "v": 150760.0
+    },
+    {
+     "rank": 17,
+     "name": "Netflix",
+     "wp": "https://en.wikipedia.org/wiki/Netflix",
+     "where": "United States",
+     "v": 139422.0
+    },
+    {
+     "rank": 18,
+     "name": "T-Mobile",
+     "wp": "https://en.wikipedia.org/wiki/T-Mobile_(brand)",
+     "where": "Germany",
+     "v": 124636.0
+    },
+    {
+     "rank": 19,
+     "name": "Alibaba",
+     "wp": "https://en.wikipedia.org/wiki/Alibaba_Group",
+     "where": "China",
+     "v": 122266.0
+    },
+    {
+     "rank": 20,
+     "name": "Coca-Cola",
+     "wp": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company",
+     "where": "United States",
+     "v": 121324.0
+    },
+    {
+     "rank": 21,
+     "name": "Costco",
+     "wp": "https://en.wikipedia.org/wiki/Costco",
+     "where": "United States",
+     "v": 114288.0
+    },
+    {
+     "rank": 22,
+     "name": "Hermès",
+     "wp": "https://en.wikipedia.org/wiki/Herm%C3%A8s",
+     "where": "France",
+     "v": 113136.0
+    },
+    {
+     "rank": 23,
+     "name": "Tesla",
+     "wp": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+     "where": "United States",
+     "v": 112097.0
+    },
+    {
+     "rank": 24,
+     "name": "AT&T",
+     "wp": "https://en.wikipedia.org/wiki/AT&T",
+     "where": "United States",
+     "v": 107032.0
+    },
+    {
+     "rank": 25,
+     "name": "TikTok",
+     "wp": "https://en.wikipedia.org/wiki/TikTok",
+     "where": "China",
+     "v": 98436.0
+    },
+    {
+     "rank": 26,
+     "name": "SAP",
+     "wp": "https://en.wikipedia.org/wiki/SAP",
+     "where": "Germany",
+     "v": 98183.0
+    },
+    {
+     "rank": 27,
+     "name": "Claude",
+     "wp": "https://en.wikipedia.org/wiki/Claude_(AI)",
+     "where": "United States",
+     "v": 96577.0
+    },
+    {
+     "rank": 28,
+     "name": "AMD",
+     "wp": "https://en.wikipedia.org/wiki/AMD",
+     "where": "United States",
+     "v": 91089.0
+    },
+    {
+     "rank": 29,
+     "name": "Verizon",
+     "wp": "https://en.wikipedia.org/wiki/Verizon",
+     "where": "United States",
+     "v": 90494.0
+    },
+    {
+     "rank": 30,
+     "name": "Cisco",
+     "wp": "https://en.wikipedia.org/wiki/Cisco",
+     "where": "United States",
+     "v": 90483.0
+    },
+    {
+     "rank": 31,
+     "name": "Home Depot",
+     "wp": "https://en.wikipedia.org/wiki/Home_Depot",
+     "where": "United States",
+     "v": 87634.0
+    },
+    {
+     "rank": 32,
+     "name": "Louis Vuitton",
+     "wp": "https://en.wikipedia.org/wiki/Louis_Vuitton",
+     "where": "France",
+     "v": 87532.0
+    },
+    {
+     "rank": 33,
+     "name": "VMWare",
+     "wp": "https://en.wikipedia.org/wiki/VMWare",
+     "where": "United States",
+     "v": 84311.0
+    },
+    {
+     "rank": 34,
+     "name": "Aramco",
+     "wp": "https://en.wikipedia.org/wiki/Aramco",
+     "where": "Saudi Arabia",
+     "v": 82917.0
+    },
+    {
+     "rank": 35,
+     "name": "American Express",
+     "wp": "https://en.wikipedia.org/wiki/American_Express",
+     "where": "United States",
+     "v": 80316.0
+    },
+    {
+     "rank": 36,
+     "name": "JPMorgan",
+     "wp": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+     "where": "United States",
+     "v": 76651.0
+    },
+    {
+     "rank": 37,
+     "name": "LinkedIn",
+     "wp": "https://en.wikipedia.org/wiki/LinkedIn",
+     "where": "United States",
+     "v": 76485.0
+    },
+    {
+     "rank": 38,
+     "name": "Moutai",
+     "wp": "https://en.wikipedia.org/wiki/Moutai",
+     "where": "China",
+     "v": 73630.0
+    },
+    {
+     "rank": 39,
+     "name": "Marlboro",
+     "wp": "https://en.wikipedia.org/wiki/Marlboro",
+     "where": "United States",
+     "v": 73336.0
+    },
+    {
+     "rank": 40,
+     "name": "Intel",
+     "wp": "https://en.wikipedia.org/wiki/Intel",
+     "where": "United States",
+     "v": 69108.0
+    },
+    {
+     "rank": 41,
+     "name": "Huawei",
+     "wp": "https://en.wikipedia.org/wiki/Huawei",
+     "where": "China",
+     "v": 68156.0
+    },
+    {
+     "rank": 42,
+     "name": "Starbucks",
+     "wp": "https://en.wikipedia.org/wiki/Starbucks",
+     "where": "United States",
+     "v": 66210.0
+    },
+    {
+     "rank": 43,
+     "name": "Chase",
+     "wp": "https://en.wikipedia.org/wiki/Chase_Bank",
+     "where": "United States",
+     "v": 63078.0
+    },
+    {
+     "rank": 44,
+     "name": "Siemens",
+     "wp": "https://en.wikipedia.org/wiki/Siemens",
+     "where": "Germany",
+     "v": 61126.0
+    },
+    {
+     "rank": 45,
+     "name": "Uber",
+     "wp": "https://en.wikipedia.org/wiki/Uber",
+     "where": "United States",
+     "v": 58186.0
+    },
+    {
+     "rank": 46,
+     "name": "Salesforce",
+     "wp": "https://en.wikipedia.org/wiki/Salesforce",
+     "where": "United States",
+     "v": 56110.0
+    },
+    {
+     "rank": 47,
+     "name": "Intuit",
+     "wp": "https://en.wikipedia.org/wiki/Intuit",
+     "where": "United States",
+     "v": 55516.0
+    },
+    {
+     "rank": 48,
+     "name": "ADP",
+     "wp": "https://en.wikipedia.org/wiki/ADP_(company)",
+     "where": "United States",
+     "v": 55505.0
+    },
+    {
+     "rank": 49,
+     "name": "MercadoLibre",
+     "wp": "https://en.wikipedia.org/wiki/MercadoLibre",
+     "where": "Argentina",
+     "v": 54998.0
+    },
+    {
+     "rank": 50,
+     "name": "Texas Instruments",
+     "wp": "https://en.wikipedia.org/wiki/Texas_Instruments",
+     "where": "United States",
+     "v": 54924.0
+    },
+    {
+     "rank": 51,
+     "name": "Chanel",
+     "wp": "https://en.wikipedia.org/wiki/Chanel",
+     "where": "France",
+     "v": 53127.0
+    },
+    {
+     "rank": 52,
+     "name": "Disney",
+     "wp": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+     "where": "United States",
+     "v": 52968.0
+    },
+    {
+     "rank": 53,
+     "name": "Haier",
+     "wp": "https://en.wikipedia.org/wiki/Haier",
+     "where": "China",
+     "v": 52949.0
+    },
+    {
+     "rank": 54,
+     "name": "Wells Fargo",
+     "wp": "https://en.wikipedia.org/wiki/Wells_Fargo",
+     "where": "United States",
+     "v": 52904.0
+    },
+    {
+     "rank": 55,
+     "name": "RBC",
+     "wp": "https://en.wikipedia.org/wiki/Royal_Bank_of_Canada",
+     "where": "Canada",
+     "v": 51480.0
+    },
+    {
+     "rank": 56,
+     "name": "Snapdragon",
+     "wp": "https://en.wikipedia.org/wiki/Qualcomm_Snapdragon",
+     "where": "United States",
+     "v": 51053.0
+    },
+    {
+     "rank": 57,
+     "name": "ICBC",
+     "wp": "https://en.wikipedia.org/wiki/ICBC",
+     "where": "China",
+     "v": 50513.0
+    },
+    {
+     "rank": 58,
+     "name": "Adobe",
+     "wp": "https://en.wikipedia.org/wiki/Adobe_Inc.",
+     "where": "United States",
+     "v": 50511.0
+    },
+    {
+     "rank": 59,
+     "name": "China Mobile",
+     "wp": "https://en.wikipedia.org/wiki/China_Mobile",
+     "where": "China",
+     "v": 50315.0
+    },
+    {
+     "rank": 60,
+     "name": "ServiceNow",
+     "wp": "https://en.wikipedia.org/wiki/ServiceNow",
+     "where": "United States",
+     "v": 49457.0
+    },
+    {
+     "rank": 61,
+     "name": "Samsung",
+     "wp": "https://en.wikipedia.org/wiki/Samsung",
+     "where": "South Korea",
+     "v": 48736.0
+    },
+    {
+     "rank": 62,
+     "name": "Airtel",
+     "wp": "https://en.wikipedia.org/wiki/Airtel",
+     "where": "India",
+     "v": 47628.0
+    },
+    {
+     "rank": 63,
+     "name": "HDFC Bank",
+     "wp": "https://en.wikipedia.org/wiki/HDFC_Bank",
+     "where": "India",
+     "v": 47507.0
+    },
+    {
+     "rank": 64,
+     "name": "Accenture",
+     "wp": "https://en.wikipedia.org/wiki/Accenture",
+     "where": "Ireland",
+     "v": 45240.0
+    },
+    {
+     "rank": 65,
+     "name": "UPS",
+     "wp": "https://en.wikipedia.org/wiki/United_Parcel_Service",
+     "where": "United States",
+     "v": 45234.0
+    },
+    {
+     "rank": 66,
+     "name": "Zara",
+     "wp": "https://en.wikipedia.org/wiki/Zara_(retailer)",
+     "where": "Spain",
+     "v": 44088.0
+    },
+    {
+     "rank": 67,
+     "name": "XBOX",
+     "wp": "https://en.wikipedia.org/wiki/XBOX",
+     "where": "United States",
+     "v": 43972.0
+    },
+    {
+     "rank": 68,
+     "name": "CommBank",
+     "wp": "https://en.wikipedia.org/wiki/CommBank",
+     "where": "Australia",
+     "v": 43306.0
+    },
+    {
+     "rank": 69,
+     "name": "Nike",
+     "wp": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+     "where": "United States",
+     "v": 41188.0
+    },
+    {
+     "rank": 70,
+     "name": "Stripe",
+     "wp": "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+     "where": "United States",
+     "v": 40187.0
+    },
+    {
+     "rank": 71,
+     "name": "Ping An",
+     "wp": "https://en.wikipedia.org/wiki/Ping_An_Insurance",
+     "where": "China",
+     "v": 37219.0
+    },
+    {
+     "rank": 72,
+     "name": "Dell Technologies",
+     "wp": "https://en.wikipedia.org/wiki/Dell_Technologies",
+     "where": "United States",
+     "v": 37124.0
+    },
+    {
+     "rank": 73,
+     "name": "L’Oréal Paris",
+     "wp": "https://en.wikipedia.org/wiki/L%E2%80%99Or%C3%A9al_Paris",
+     "where": "France",
+     "v": 36854.0
+    },
+    {
+     "rank": 74,
+     "name": "IQOS",
+     "wp": "https://en.wikipedia.org/wiki/IQOS",
+     "where": "United States",
+     "v": 36634.0
+    },
+    {
+     "rank": 75,
+     "name": "Morgan Stanley",
+     "wp": "https://en.wikipedia.org/wiki/Morgan_Stanley",
+     "where": "United States",
+     "v": 36509.0
+    },
+    {
+     "rank": 76,
+     "name": "Agricultural Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Agricultural_Bank_of_China",
+     "where": "China",
+     "v": 36332.0
+    },
+    {
+     "rank": 77,
+     "name": "Bank of America",
+     "wp": "https://en.wikipedia.org/wiki/Bank_of_America",
+     "where": "United States",
+     "v": 35942.0
+    },
+    {
+     "rank": 78,
+     "name": "Spotify",
+     "wp": "https://en.wikipedia.org/wiki/Spotify",
+     "where": "Sweden",
+     "v": 34930.0
+    },
+    {
+     "rank": 79,
+     "name": "Spectrum",
+     "wp": null,
+     "where": "United States",
+     "v": 34904.0
+    },
+    {
+     "rank": 80,
+     "name": "Booking.com",
+     "wp": "https://en.wikipedia.org/wiki/Booking.com",
+     "where": "United States",
+     "v": 33389.0
+    },
+    {
+     "rank": 81,
+     "name": "Xiaomi",
+     "wp": "https://en.wikipedia.org/wiki/Xiaomi",
+     "where": "China",
+     "v": 32502.0
+    },
+    {
+     "rank": 82,
+     "name": "TCS",
+     "wp": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services",
+     "where": "India",
+     "v": 32416.0
+    },
+    {
+     "rank": 83,
+     "name": "KFC",
+     "wp": "https://en.wikipedia.org/wiki/KFC",
+     "where": "United States",
+     "v": 32180.0
+    },
+    {
+     "rank": 84,
+     "name": "Toyota",
+     "wp": "https://en.wikipedia.org/wiki/Toyota",
+     "where": "Japan",
+     "v": 31772.0
+    },
+    {
+     "rank": 85,
+     "name": "China Construction Bank",
+     "wp": "https://en.wikipedia.org/wiki/China_Construction_Bank",
+     "where": "China",
+     "v": 30302.0
+    },
+    {
+     "rank": 86,
+     "name": "Lowe's",
+     "wp": "https://en.wikipedia.org/wiki/Lowe's",
+     "where": "United States",
+     "v": 30094.0
+    },
+    {
+     "rank": 87,
+     "name": "China Life",
+     "wp": "https://en.wikipedia.org/wiki/China_Life",
+     "where": "China",
+     "v": 29762.0
+    },
+    {
+     "rank": 88,
+     "name": "Xfinity",
+     "wp": "https://en.wikipedia.org/wiki/Xfinity",
+     "where": "United States",
+     "v": 29580.0
+    },
+    {
+     "rank": 89,
+     "name": "HSBC",
+     "wp": "https://en.wikipedia.org/wiki/HSBC",
+     "where": "United Kingdom",
+     "v": 29558.0
+    },
+    {
+     "rank": 90,
+     "name": "Sony",
+     "wp": "https://en.wikipedia.org/wiki/Sony",
+     "where": "Japan",
+     "v": 28897.0
+    },
+    {
+     "rank": 91,
+     "name": "ExxonMobil",
+     "wp": "https://en.wikipedia.org/wiki/ExxonMobil",
+     "where": "United States",
+     "v": 28097.0
+    },
+    {
+     "rank": 92,
+     "name": "Hilton",
+     "wp": "https://en.wikipedia.org/wiki/Hilton_Worldwide",
+     "where": "United States",
+     "v": 28036.0
+    },
+    {
+     "rank": 93,
+     "name": "Aldi",
+     "wp": "https://en.wikipedia.org/wiki/Aldi",
+     "where": "Germany",
+     "v": 27702.0
+    },
+    {
+     "rank": 94,
+     "name": "Uniqlo",
+     "wp": "https://en.wikipedia.org/wiki/Uniqlo",
+     "where": "Japan",
+     "v": 27284.0
+    },
+    {
+     "rank": 95,
+     "name": "TD",
+     "wp": "https://en.wikipedia.org/wiki/Toronto-Dominion_Bank",
+     "where": "Canada",
+     "v": 27065.0
+    },
+    {
+     "rank": 96,
+     "name": "DoorDash",
+     "wp": "https://en.wikipedia.org/wiki/DoorDash",
+     "where": "United States",
+     "v": 26533.0
+    },
+    {
+     "rank": 97,
+     "name": "UnitedHealthcare",
+     "wp": "https://en.wikipedia.org/wiki/UnitedHealthcare",
+     "where": "United States",
+     "v": 26419.0
+    },
+    {
+     "rank": 98,
+     "name": "Charles Schwab",
+     "wp": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation",
+     "where": "United States",
+     "v": 26083.0
+    },
+    {
+     "rank": 99,
+     "name": "FedEx",
+     "wp": "https://en.wikipedia.org/wiki/FedEx",
+     "where": "United States",
+     "v": 25739.0
+    },
+    {
+     "rank": 100,
+     "name": "BCA",
+     "wp": "https://en.wikipedia.org/wiki/Bank_Central_Asia",
+     "where": "Indonesia",
+     "v": 25663.0
+    }
+   ]
+  },
+  {
+   "id": "tr-brands-bf",
+   "heading": "Brand Finance top 50, 2026",
+   "note": "Ranked as Brand Finance ranks them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Brand",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country"
+    },
+    {
+     "k": "v",
+     "label": "Brand value, US$ billions",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Apple",
+     "wp": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "where": "United States",
+     "v": 608.0
+    },
+    {
+     "rank": 2,
+     "name": "Microsoft",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft",
+     "where": "United States",
+     "v": 565.0
+    },
+    {
+     "rank": 3,
+     "name": "Google",
+     "wp": "https://en.wikipedia.org/wiki/Google",
+     "where": "United States",
+     "v": 433.0
+    },
+    {
+     "rank": 4,
+     "name": "Amazon.com",
+     "wp": "https://en.wikipedia.org/wiki/Amazon_(company)",
+     "where": "United States",
+     "v": 370.0
+    },
+    {
+     "rank": 5,
+     "name": "Nvidia",
+     "wp": "https://en.wikipedia.org/wiki/Nvidia",
+     "where": "United States",
+     "v": 184.0
+    },
+    {
+     "rank": 6,
+     "name": "TikTok / Douyin",
+     "wp": "https://en.wikipedia.org/wiki/TikTok",
+     "where": "China",
+     "v": 154.0
+    },
+    {
+     "rank": 7,
+     "name": "Walmart",
+     "wp": "https://en.wikipedia.org/wiki/Walmart",
+     "where": "United States",
+     "v": 141.0
+    },
+    {
+     "rank": 8,
+     "name": "Samsung",
+     "wp": "https://en.wikipedia.org/wiki/Samsung",
+     "where": "South Korea",
+     "v": 119.0
+    },
+    {
+     "rank": 9,
+     "name": "Facebook",
+     "wp": "https://en.wikipedia.org/wiki/Facebook",
+     "where": "United States",
+     "v": 107.0
+    },
+    {
+     "rank": 10,
+     "name": "State Grid Corporation",
+     "wp": "https://en.wikipedia.org/wiki/State_Grid_Corporation_of_China",
+     "where": "China",
+     "v": 102.0
+    },
+    {
+     "rank": 11,
+     "name": "T-Mobile",
+     "wp": "https://en.wikipedia.org/wiki/T-Mobile_(brand)",
+     "where": "Germany",
+     "v": 96.0
+    },
+    {
+     "rank": 12,
+     "name": "ICBC",
+     "wp": "https://en.wikipedia.org/wiki/ICBC",
+     "where": "China",
+     "v": 91.0
+    },
+    {
+     "rank": 13,
+     "name": "Instagram",
+     "wp": "https://en.wikipedia.org/wiki/Instagram",
+     "where": "United States",
+     "v": 81.0
+    },
+    {
+     "rank": 14,
+     "name": "China Construction Bank",
+     "wp": "https://en.wikipedia.org/wiki/China_Construction_Bank",
+     "where": "China",
+     "v": 77.0
+    },
+    {
+     "rank": 15,
+     "name": "Home Depot",
+     "wp": "https://en.wikipedia.org/wiki/Home_Depot",
+     "where": "United States",
+     "v": 73.0
+    },
+    {
+     "rank": 16,
+     "name": "Verizon",
+     "wp": "https://en.wikipedia.org/wiki/Verizon",
+     "where": "United States",
+     "v": 73.0
+    },
+    {
+     "rank": 17,
+     "name": "Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Bank_of_China",
+     "where": "China",
+     "v": 71.0
+    },
+    {
+     "rank": 18,
+     "name": "Oracle",
+     "wp": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+     "where": "United States",
+     "v": 68.0
+    },
+    {
+     "rank": 19,
+     "name": "Agricultural Bank of China",
+     "wp": "https://en.wikipedia.org/wiki/Agricultural_Bank_of_China",
+     "where": "China",
+     "v": 63.0
+    },
+    {
+     "rank": 20,
+     "name": "Toyota",
+     "wp": "https://en.wikipedia.org/wiki/Toyota",
+     "where": "Japan",
+     "v": 63.0
+    },
+    {
+     "rank": 21,
+     "name": "Allianz Group",
+     "wp": "https://en.wikipedia.org/wiki/Allianz_Group",
+     "where": "Germany",
+     "v": 61.0
+    },
+    {
+     "rank": 22,
+     "name": "Moutai",
+     "wp": "https://en.wikipedia.org/wiki/Moutai",
+     "where": "China",
+     "v": 60.0
+    },
+    {
+     "rank": 23,
+     "name": "American Express",
+     "wp": "https://en.wikipedia.org/wiki/American_Express",
+     "where": "United States",
+     "v": 57.0
+    },
+    {
+     "rank": 24,
+     "name": "UnitedHealthcare",
+     "wp": "https://en.wikipedia.org/wiki/UnitedHealthcare",
+     "where": "United States",
+     "v": 55.0
+    },
+    {
+     "rank": 25,
+     "name": "AT&T",
+     "wp": "https://en.wikipedia.org/wiki/AT&T",
+     "where": "United States",
+     "v": 54.0
+    },
+    {
+     "rank": 26,
+     "name": "Costco",
+     "wp": "https://en.wikipedia.org/wiki/Costco",
+     "where": "United States",
+     "v": 53.0
+    },
+    {
+     "rank": 27,
+     "name": "Tencent",
+     "wp": "https://en.wikipedia.org/wiki/Tencent",
+     "where": "China",
+     "v": 52.0
+    },
+    {
+     "rank": 28,
+     "name": "Shell",
+     "wp": "https://en.wikipedia.org/wiki/Shell_plc",
+     "where": "United Kingdom",
+     "v": 52.0
+    },
+    {
+     "rank": 29,
+     "name": "Disney",
+     "wp": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+     "where": "United States",
+     "v": 51.0
+    },
+    {
+     "rank": 30,
+     "name": "Uber",
+     "wp": "https://en.wikipedia.org/wiki/Uber",
+     "where": "United States",
+     "v": 50.0
+    },
+    {
+     "rank": 31,
+     "name": "China Mobile",
+     "wp": "https://en.wikipedia.org/wiki/China_Mobile",
+     "where": "China",
+     "v": 49.0
+    },
+    {
+     "rank": 32,
+     "name": "Ping An",
+     "wp": "https://en.wikipedia.org/wiki/Ping_An_Insurance",
+     "where": "China",
+     "v": 49.0
+    },
+    {
+     "rank": 33,
+     "name": "WeChat",
+     "wp": "https://en.wikipedia.org/wiki/WeChat",
+     "where": "China",
+     "v": 48.0
+    },
+    {
+     "rank": 34,
+     "name": "Bank of America",
+     "wp": "https://en.wikipedia.org/wiki/Bank_of_America",
+     "where": "United States",
+     "v": 48.0
+    },
+    {
+     "rank": 35,
+     "name": "Aramco",
+     "wp": "https://en.wikipedia.org/wiki/Aramco",
+     "where": "Saudi Arabia",
+     "v": 47.0
+    },
+    {
+     "rank": 36,
+     "name": "Mercedes-Benz",
+     "wp": "https://en.wikipedia.org/wiki/Mercedes-Benz",
+     "where": "Germany",
+     "v": 47.0
+    },
+    {
+     "rank": 37,
+     "name": "Coca-Cola",
+     "wp": "https://en.wikipedia.org/wiki/Coca-Cola",
+     "where": "United States",
+     "v": 46.0
+    },
+    {
+     "rank": 38,
+     "name": "Hyundai Group",
+     "wp": "https://en.wikipedia.org/wiki/Hyundai_Group",
+     "where": "South Korea",
+     "v": 46.0
+    },
+    {
+     "rank": 39,
+     "name": "Chase",
+     "wp": "https://en.wikipedia.org/wiki/Chase_Bank",
+     "where": "United States",
+     "v": 45.0
+    },
+    {
+     "rank": 40,
+     "name": "Visa",
+     "wp": "https://en.wikipedia.org/wiki/Visa_Inc.",
+     "where": "United States",
+     "v": 44.0
+    },
+    {
+     "rank": 41,
+     "name": "BMW",
+     "wp": "https://en.wikipedia.org/wiki/BMW",
+     "where": "Germany",
+     "v": 44.0
+    },
+    {
+     "rank": 42,
+     "name": "Deloitte",
+     "wp": "https://en.wikipedia.org/wiki/Deloitte",
+     "where": "United States",
+     "v": 43.0
+    },
+    {
+     "rank": 43,
+     "name": "McDonald's",
+     "wp": "https://en.wikipedia.org/wiki/McDonald's",
+     "where": "United States",
+     "v": 43.0
+    },
+    {
+     "rank": 44,
+     "name": "Accenture",
+     "wp": "https://en.wikipedia.org/wiki/Accenture",
+     "where": "United States",
+     "v": 42.0
+    },
+    {
+     "rank": 45,
+     "name": "NTT Group",
+     "wp": "https://en.wikipedia.org/wiki/NTT_Group",
+     "where": "Japan",
+     "v": 42.0
+    },
+    {
+     "rank": 46,
+     "name": "Wells Fargo",
+     "wp": "https://en.wikipedia.org/wiki/Wells_Fargo",
+     "where": "United States",
+     "v": 40.0
+    },
+    {
+     "rank": 47,
+     "name": "TSMC",
+     "wp": "https://en.wikipedia.org/wiki/TSMC",
+     "where": "Taiwan",
+     "v": 39.0
+    },
+    {
+     "rank": 48,
+     "name": "Lowe's",
+     "wp": "https://en.wikipedia.org/wiki/Lowe's",
+     "where": "United States",
+     "v": 39.0
+    },
+    {
+     "rank": 49,
+     "name": "YouTube",
+     "wp": "https://en.wikipedia.org/wiki/YouTube",
+     "where": "United States",
+     "v": 38.0
+    },
+    {
+     "rank": 50,
+     "name": "SAP",
+     "wp": "https://en.wikipedia.org/wiki/SAP",
+     "where": "Germany",
+     "v": 38.0
+    }
+   ]
+  },
+  {
+   "id": "tr-brands-ib",
+   "heading": "Interbrand Best Global Brands, 2025",
+   "note": "Ranked as Interbrand ranks them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Brand",
+     "link": "wp"
+    },
+    {
+     "k": "v",
+     "label": "Brand value, US$ billions",
+     "num": true,
+     "best": "max",
+     "dec": 1
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Apple Inc.",
+     "wp": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "v": 470.9
+    },
+    {
+     "rank": 2,
+     "name": "Microsoft",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft",
+     "v": 388.5
+    },
+    {
+     "rank": 3,
+     "name": "Amazon.com",
+     "wp": "https://en.wikipedia.org/wiki/Amazon_(company)",
+     "v": 319.9
+    },
+    {
+     "rank": 4,
+     "name": "Google",
+     "wp": "https://en.wikipedia.org/wiki/Google",
+     "v": 317.1
+    },
+    {
+     "rank": 5,
+     "name": "Samsung",
+     "wp": "https://en.wikipedia.org/wiki/Samsung",
+     "v": 90.5
+    },
+    {
+     "rank": 6,
+     "name": "Toyota",
+     "wp": "https://en.wikipedia.org/wiki/Toyota",
+     "v": 74.2
+    },
+    {
+     "rank": 7,
+     "name": "Coca-Cola",
+     "wp": "https://en.wikipedia.org/wiki/Coca-Cola",
+     "v": 60.1
+    },
+    {
+     "rank": 8,
+     "name": "Instagram",
+     "wp": "https://en.wikipedia.org/wiki/Instagram",
+     "v": 57.3
+    },
+    {
+     "rank": 9,
+     "name": "McDonald's",
+     "wp": "https://en.wikipedia.org/wiki/McDonald's",
+     "v": 53.0
+    },
+    {
+     "rank": 10,
+     "name": "Mercedes-Benz",
+     "wp": "https://en.wikipedia.org/wiki/Mercedes-Benz",
+     "v": 50.1
+    },
+    {
+     "rank": 11,
+     "name": "Cisco",
+     "wp": "https://en.wikipedia.org/wiki/Cisco",
+     "v": 48.7
+    },
+    {
+     "rank": 12,
+     "name": "Louis Vuitton",
+     "wp": "https://en.wikipedia.org/wiki/Louis_Vuitton",
+     "v": 48.4
+    },
+    {
+     "rank": 13,
+     "name": "YouTube",
+     "wp": "https://en.wikipedia.org/wiki/YouTube",
+     "v": 48.4
+    },
+    {
+     "rank": 14,
+     "name": "BMW",
+     "wp": "https://en.wikipedia.org/wiki/BMW",
+     "v": 46.8
+    },
+    {
+     "rank": 15,
+     "name": "NVIDIA",
+     "wp": "https://en.wikipedia.org/wiki/NVIDIA",
+     "v": 43.2
+    },
+    {
+     "rank": 16,
+     "name": "Oracle",
+     "wp": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+     "v": 42.1
+    },
+    {
+     "rank": 17,
+     "name": "Disney",
+     "wp": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+     "v": 41.4
+    },
+    {
+     "rank": 18,
+     "name": "SAP",
+     "wp": "https://en.wikipedia.org/wiki/SAP",
+     "v": 41.3
+    },
+    {
+     "rank": 19,
+     "name": "Facebook",
+     "wp": "https://en.wikipedia.org/wiki/Facebook",
+     "v": 41.3
+    },
+    {
+     "rank": 20,
+     "name": "Adobe",
+     "wp": "https://en.wikipedia.org/wiki/Adobe_Inc.",
+     "v": 41.0
+    },
+    {
+     "rank": 21,
+     "name": "Hermès",
+     "wp": "https://en.wikipedia.org/wiki/Herm%C3%A8s",
+     "v": 40.9
+    },
+    {
+     "rank": 22,
+     "name": "IBM",
+     "wp": "https://en.wikipedia.org/wiki/IBM",
+     "v": 39.4
+    },
+    {
+     "rank": 23,
+     "name": "Nike",
+     "wp": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+     "v": 33.7
+    },
+    {
+     "rank": 24,
+     "name": "Chanel",
+     "wp": "https://en.wikipedia.org/wiki/Chanel",
+     "v": 30.5
+    },
+    {
+     "rank": 25,
+     "name": "Tesla",
+     "wp": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+     "v": 29.5
+    },
+    {
+     "rank": 26,
+     "name": "JPMorgan",
+     "wp": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+     "v": 29.2
+    },
+    {
+     "rank": 27,
+     "name": "Allianz",
+     "wp": "https://en.wikipedia.org/wiki/Allianz",
+     "v": 28.2
+    },
+    {
+     "rank": 28,
+     "name": "Netflix",
+     "wp": "https://en.wikipedia.org/wiki/Netflix",
+     "v": 28.0
+    },
+    {
+     "rank": 29,
+     "name": "Honda",
+     "wp": "https://en.wikipedia.org/wiki/Honda",
+     "v": 24.8
+    },
+    {
+     "rank": 30,
+     "name": "Hyundai",
+     "wp": "https://en.wikipedia.org/wiki/Hyundai",
+     "v": 24.6
+    },
+    {
+     "rank": 31,
+     "name": "BlackRock",
+     "wp": "https://en.wikipedia.org/wiki/BlackRock",
+     "v": 23.7
+    },
+    {
+     "rank": 32,
+     "name": "Booking.com",
+     "wp": "https://en.wikipedia.org/wiki/Booking.com",
+     "v": 23.5
+    },
+    {
+     "rank": 33,
+     "name": "Visa",
+     "wp": "https://en.wikipedia.org/wiki/Visa_Inc.",
+     "v": 23.0
+    },
+    {
+     "rank": 34,
+     "name": "Sony",
+     "wp": "https://en.wikipedia.org/wiki/Sony",
+     "v": 22.3
+    },
+    {
+     "rank": 35,
+     "name": "IKEA",
+     "wp": "https://en.wikipedia.org/wiki/IKEA",
+     "v": 22.2
+    },
+    {
+     "rank": 36,
+     "name": "MasterCard",
+     "wp": "https://en.wikipedia.org/wiki/MasterCard",
+     "v": 21.1
+    },
+    {
+     "rank": 37,
+     "name": "Accenture",
+     "wp": "https://en.wikipedia.org/wiki/Accenture",
+     "v": 20.9
+    },
+    {
+     "rank": 38,
+     "name": "Pepsi",
+     "wp": "https://en.wikipedia.org/wiki/Pepsi",
+     "v": 20.3
+    },
+    {
+     "rank": 39,
+     "name": "Qualcomm",
+     "wp": "https://en.wikipedia.org/wiki/Qualcomm",
+     "v": 20.1
+    },
+    {
+     "rank": 40,
+     "name": "PayPal",
+     "wp": "https://en.wikipedia.org/wiki/PayPal",
+     "v": 19.8
+    },
+    {
+     "rank": 41,
+     "name": "Zara",
+     "wp": "https://en.wikipedia.org/wiki/Zara_(retailer)",
+     "v": 19.4
+    },
+    {
+     "rank": 42,
+     "name": "Salesforce",
+     "wp": "https://en.wikipedia.org/wiki/Salesforce",
+     "v": 19.2
+    },
+    {
+     "rank": 43,
+     "name": "AXA",
+     "wp": "https://en.wikipedia.org/wiki/AXA",
+     "v": 18.3
+    },
+    {
+     "rank": 44,
+     "name": "GE Aerospace",
+     "wp": "https://en.wikipedia.org/wiki/GE_Aerospace",
+     "v": 18.2
+    },
+    {
+     "rank": 45,
+     "name": "Airbnb",
+     "wp": "https://en.wikipedia.org/wiki/Airbnb",
+     "v": 17.9
+    },
+    {
+     "rank": 46,
+     "name": "UPS",
+     "wp": "https://en.wikipedia.org/wiki/United_Parcel_Service",
+     "v": 17.9
+    },
+    {
+     "rank": 47,
+     "name": "UNIQLO",
+     "wp": "https://en.wikipedia.org/wiki/UNIQLO",
+     "v": 17.7
+    },
+    {
+     "rank": 48,
+     "name": "Siemens",
+     "wp": "https://en.wikipedia.org/wiki/Siemens",
+     "v": 17.6
+    },
+    {
+     "rank": 49,
+     "name": "adidas",
+     "wp": "https://en.wikipedia.org/wiki/Adidas",
+     "v": 17.4
+    },
+    {
+     "rank": 50,
+     "name": "LEGO",
+     "wp": "https://en.wikipedia.org/wiki/LEGO",
+     "v": 16.6
+    },
+    {
+     "rank": 51,
+     "name": "Dell Technologies",
+     "wp": "https://en.wikipedia.org/wiki/Dell_Technologies",
+     "v": 16.3
+    },
+    {
+     "rank": 52,
+     "name": "Audi",
+     "wp": "https://en.wikipedia.org/wiki/Audi",
+     "v": 15.4
+    },
+    {
+     "rank": 53,
+     "name": "Nintendo",
+     "wp": "https://en.wikipedia.org/wiki/Nintendo",
+     "v": 15.4
+    },
+    {
+     "rank": 54,
+     "name": "Ferrari",
+     "wp": "https://en.wikipedia.org/wiki/Ferrari",
+     "v": 15.4
+    },
+    {
+     "rank": 55,
+     "name": "Goldman Sachs",
+     "wp": "https://en.wikipedia.org/wiki/Goldman_Sachs",
+     "v": 15.3
+    },
+    {
+     "rank": 56,
+     "name": "Volkswagen",
+     "wp": "https://en.wikipedia.org/wiki/Volkswagen",
+     "v": 15.0
+    },
+    {
+     "rank": 57,
+     "name": "Porsche",
+     "wp": "https://en.wikipedia.org/wiki/Porsche",
+     "v": 15.0
+    },
+    {
+     "rank": 58,
+     "name": "Spotify",
+     "wp": "https://en.wikipedia.org/wiki/Spotify",
+     "v": 14.9
+    },
+    {
+     "rank": 59,
+     "name": "L'Oréal Paris",
+     "wp": "https://en.wikipedia.org/wiki/L'Or%C3%A9al_Paris",
+     "v": 14.7
+    },
+    {
+     "rank": 60,
+     "name": "Pampers",
+     "wp": "https://en.wikipedia.org/wiki/Pampers",
+     "v": 13.8
+    },
+    {
+     "rank": 61,
+     "name": "eBay",
+     "wp": "https://en.wikipedia.org/wiki/EBay",
+     "v": 13.7
+    },
+    {
+     "rank": 62,
+     "name": "Citi",
+     "wp": "https://en.wikipedia.org/wiki/Citi",
+     "v": 13.1
+    },
+    {
+     "rank": 63,
+     "name": "Nescafé",
+     "wp": "https://en.wikipedia.org/wiki/Nescaf%C3%A9",
+     "v": 12.9
+    },
+    {
+     "rank": 64,
+     "name": "Uber",
+     "wp": "https://en.wikipedia.org/wiki/Uber",
+     "v": 12.8
+    },
+    {
+     "rank": 65,
+     "name": "Schneider Electric",
+     "wp": "https://en.wikipedia.org/wiki/Schneider_Electric",
+     "v": 12.7
+    },
+    {
+     "rank": 66,
+     "name": "Budweiser",
+     "wp": "https://en.wikipedia.org/wiki/Budweiser",
+     "v": 12.0
+    },
+    {
+     "rank": 67,
+     "name": "HP",
+     "wp": "https://en.wikipedia.org/wiki/HP_Inc.",
+     "v": 12.0
+    },
+    {
+     "rank": 68,
+     "name": "H&M",
+     "wp": "https://en.wikipedia.org/wiki/H&M",
+     "v": 11.9
+    },
+    {
+     "rank": 69,
+     "name": "Gucci",
+     "wp": "https://en.wikipedia.org/wiki/Gucci",
+     "v": 11.6
+    },
+    {
+     "rank": 70,
+     "name": "Monster",
+     "wp": "https://en.wikipedia.org/wiki/Monster_Energy",
+     "v": 11.5
+    },
+    {
+     "rank": 71,
+     "name": "Intel",
+     "wp": "https://en.wikipedia.org/wiki/Intel",
+     "v": 11.5
+    },
+    {
+     "rank": 72,
+     "name": "HSBC",
+     "wp": "https://en.wikipedia.org/wiki/HSBC",
+     "v": 11.5
+    },
+    {
+     "rank": 73,
+     "name": "Cartier",
+     "wp": "https://en.wikipedia.org/wiki/Cartier_(brand)",
+     "v": 11.2
+    },
+    {
+     "rank": 74,
+     "name": "Philips",
+     "wp": "https://en.wikipedia.org/wiki/Philips",
+     "v": 10.6
+    },
+    {
+     "rank": 75,
+     "name": "LinkedIn",
+     "wp": "https://en.wikipedia.org/wiki/LinkedIn",
+     "v": 10.4
+    },
+    {
+     "rank": 76,
+     "name": "Colgate",
+     "wp": "https://en.wikipedia.org/wiki/Colgate_(toothpaste)",
+     "v": 10.4
+    },
+    {
+     "rank": 77,
+     "name": "Santander",
+     "wp": "https://en.wikipedia.org/wiki/Banco_Santander",
+     "v": 10.3
+    },
+    {
+     "rank": 78,
+     "name": "Gillette",
+     "wp": "https://en.wikipedia.org/wiki/Gillette",
+     "v": 10.2
+    },
+    {
+     "rank": 79,
+     "name": "Nestlé",
+     "wp": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+     "v": 9.8
+    },
+    {
+     "rank": 80,
+     "name": "Corona",
+     "wp": "https://en.wikipedia.org/wiki/Corona_(beer)",
+     "v": 9.7
+    },
+    {
+     "rank": 81,
+     "name": "Xiaomi",
+     "wp": "https://en.wikipedia.org/wiki/Xiaomi",
+     "v": 9.5
+    },
+    {
+     "rank": 82,
+     "name": "Nissan",
+     "wp": "https://en.wikipedia.org/wiki/Nissan",
+     "v": 9.4
+    },
+    {
+     "rank": 83,
+     "name": "Dior",
+     "wp": "https://en.wikipedia.org/wiki/Dior",
+     "v": 9.3
+    },
+    {
+     "rank": 84,
+     "name": "Caterpillar",
+     "wp": "https://en.wikipedia.org/wiki/Caterpillar_Inc.",
+     "v": 9.2
+    },
+    {
+     "rank": 85,
+     "name": "Nasdaq",
+     "wp": "https://en.wikipedia.org/wiki/Nasdaq",
+     "v": 9.2
+    },
+    {
+     "rank": 86,
+     "name": "Prada",
+     "wp": "https://en.wikipedia.org/wiki/Prada",
+     "v": 9.0
+    },
+    {
+     "rank": 87,
+     "name": "3M",
+     "wp": "https://en.wikipedia.org/wiki/3M",
+     "v": 8.9
+    },
+    {
+     "rank": 88,
+     "name": "John Deere",
+     "wp": "https://en.wikipedia.org/wiki/John_Deere",
+     "v": 8.8
+    },
+    {
+     "rank": 89,
+     "name": "Kia",
+     "wp": "https://en.wikipedia.org/wiki/Kia",
+     "v": 8.5
+    },
+    {
+     "rank": 90,
+     "name": "BYD",
+     "wp": "https://en.wikipedia.org/wiki/BYD_Company",
+     "v": 8.1
+    },
+    {
+     "rank": 91,
+     "name": "Danone",
+     "wp": "https://en.wikipedia.org/wiki/Danone",
+     "v": 8.1
+    },
+    {
+     "rank": 92,
+     "name": "FedEx",
+     "wp": "https://en.wikipedia.org/wiki/FedEx",
+     "v": 7.8
+    },
+    {
+     "rank": 93,
+     "name": "Sephora",
+     "wp": "https://en.wikipedia.org/wiki/Sephora",
+     "v": 7.7
+    },
+    {
+     "rank": 94,
+     "name": "Tiffany & Co.",
+     "wp": "https://en.wikipedia.org/wiki/Tiffany_&_Co.",
+     "v": 7.6
+    },
+    {
+     "rank": 95,
+     "name": "Pandora",
+     "wp": "https://en.wikipedia.org/wiki/Pandora_(jewelry)",
+     "v": 7.6
+    },
+    {
+     "rank": 96,
+     "name": "Huawei",
+     "wp": "https://en.wikipedia.org/wiki/Huawei",
+     "v": 7.6
+    },
+    {
+     "rank": 97,
+     "name": "Range Rover",
+     "wp": "https://en.wikipedia.org/wiki/Range_Rover",
+     "v": 7.2
+    },
+    {
+     "rank": 98,
+     "name": "Nespresso",
+     "wp": "https://en.wikipedia.org/wiki/Nespresso",
+     "v": 7.0
+    },
+    {
+     "rank": 99,
+     "name": "Shopify",
+     "wp": "https://en.wikipedia.org/wiki/Shopify",
+     "v": 6.9
+    },
+    {
+     "rank": 100,
+     "name": "DHL",
+     "wp": "https://en.wikipedia.org/wiki/DHL",
+     "v": 6.9
+    }
+   ]
+  },
+  {
+   "id": "tr-brands-years",
+   "heading": "Kantar’s top ten each year since 2007",
+   "note": "As the article gives them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year"
+    },
+    {
+     "k": "p1",
+     "label": "No. 1"
+    },
+    {
+     "k": "p2",
+     "label": "No. 2"
+    },
+    {
+     "k": "p3",
+     "label": "No. 3"
+    },
+    {
+     "k": "p4",
+     "label": "No. 4"
+    },
+    {
+     "k": "p5",
+     "label": "No. 5"
+    },
+    {
+     "k": "p6",
+     "label": "No. 6"
+    },
+    {
+     "k": "p7",
+     "label": "No. 7"
+    },
+    {
+     "k": "p8",
+     "label": "No. 8"
+    },
+    {
+     "k": "p9",
+     "label": "No. 9"
+    },
+    {
+     "k": "p10",
+     "label": "No. 10"
+    }
+   ],
+   "rows": [
+    {
+     "year": 2007,
+     "p1": "Google",
+     "p2": "General Electric",
+     "p3": "Microsoft",
+     "p4": "Coca-Cola",
+     "p5": "China Mobile",
+     "p6": "Marlboro",
+     "p7": "Walmart",
+     "p8": "Citigroup",
+     "p9": "IBM",
+     "p10": "Toyota"
+    },
+    {
+     "year": 2008,
+     "p1": "Google",
+     "p2": "General Electric",
+     "p3": "Microsoft",
+     "p4": "Coca-Cola",
+     "p5": "China Mobile",
+     "p6": "IBM",
+     "p7": "Apple Inc.",
+     "p8": "McDonald's",
+     "p9": "Nokia",
+     "p10": "Marlboro"
+    },
+    {
+     "year": 2009,
+     "p1": "Google",
+     "p2": "Microsoft",
+     "p3": "Coca-Cola",
+     "p4": "IBM",
+     "p5": "McDonald's",
+     "p6": "Apple Inc.",
+     "p7": "China Mobile",
+     "p8": "General Electric",
+     "p9": "Vodafone",
+     "p10": "Marlboro"
+    },
+    {
+     "year": 2010,
+     "p1": "Google",
+     "p2": "IBM",
+     "p3": "Apple Inc.",
+     "p4": "Microsoft",
+     "p5": "Coca-Cola",
+     "p6": "McDonald's",
+     "p7": "Marlboro",
+     "p8": "China Mobile",
+     "p9": "General Electric",
+     "p10": "Vodafone"
+    },
+    {
+     "year": 2011,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "IBM",
+     "p4": "McDonald's",
+     "p5": "Microsoft",
+     "p6": "Coca-Cola",
+     "p7": "AT&T",
+     "p8": "Marlboro",
+     "p9": "China Mobile",
+     "p10": "General Electric"
+    },
+    {
+     "year": 2012,
+     "p1": "Apple Inc.",
+     "p2": "IBM",
+     "p3": "Google",
+     "p4": "McDonald's",
+     "p5": "Microsoft",
+     "p6": "Coca-Cola",
+     "p7": "Marlboro",
+     "p8": "AT&T",
+     "p9": "Verizon",
+     "p10": "China Mobile"
+    },
+    {
+     "year": 2013,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "IBM",
+     "p4": "McDonald's",
+     "p5": "Coca-Cola",
+     "p6": "AT&T",
+     "p7": "Microsoft",
+     "p8": "Marlboro",
+     "p9": "Visa Inc.",
+     "p10": "China Mobile"
+    },
+    {
+     "year": 2014,
+     "p1": "Google",
+     "p2": "Apple Inc.",
+     "p3": "IBM",
+     "p4": "Microsoft",
+     "p5": "McDonald's",
+     "p6": "Coca-Cola",
+     "p7": "Visa Inc.",
+     "p8": "AT&T",
+     "p9": "Marlboro",
+     "p10": "Amazon"
+    },
+    {
+     "year": 2015,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "Microsoft",
+     "p4": "IBM",
+     "p5": "Visa Inc.",
+     "p6": "AT&T",
+     "p7": "Verizon",
+     "p8": "Coca-Cola",
+     "p9": "McDonald's",
+     "p10": "Marlboro"
+    },
+    {
+     "year": 2016,
+     "p1": "Google",
+     "p2": "Apple Inc.",
+     "p3": "Microsoft",
+     "p4": "AT&T",
+     "p5": "Facebook",
+     "p6": "Visa Inc.",
+     "p7": "Amazon",
+     "p8": "Verizon",
+     "p9": "McDonald's",
+     "p10": "IBM"
+    },
+    {
+     "year": 2017,
+     "p1": "Google",
+     "p2": "Apple Inc.",
+     "p3": "Microsoft",
+     "p4": "Amazon",
+     "p5": "Facebook",
+     "p6": "AT&T",
+     "p7": "Visa Inc.",
+     "p8": "Tencent",
+     "p9": "IBM",
+     "p10": "McDonald's"
+    },
+    {
+     "year": 2018,
+     "p1": "Google",
+     "p2": "Apple Inc.",
+     "p3": "Amazon",
+     "p4": "Microsoft",
+     "p5": "Tencent",
+     "p6": "Facebook",
+     "p7": "Visa Inc.",
+     "p8": "McDonald's",
+     "p9": "Alibaba Group",
+     "p10": "AT&T"
+    },
+    {
+     "year": 2019,
+     "p1": "Amazon",
+     "p2": "Apple Inc.",
+     "p3": "Google",
+     "p4": "Microsoft",
+     "p5": "Visa Inc.",
+     "p6": "Facebook",
+     "p7": "Alibaba Group",
+     "p8": "Tencent",
+     "p9": "McDonald's",
+     "p10": "AT&T"
+    },
+    {
+     "year": 2020,
+     "p1": "Amazon",
+     "p2": "Apple Inc.",
+     "p3": "Microsoft",
+     "p4": "Google",
+     "p5": "Visa Inc.",
+     "p6": "Alibaba Group",
+     "p7": "Tencent",
+     "p8": "Facebook",
+     "p9": "McDonald's",
+     "p10": "Mastercard"
+    },
+    {
+     "year": 2021,
+     "p1": "Amazon",
+     "p2": "Apple Inc.",
+     "p3": "Google",
+     "p4": "Microsoft",
+     "p5": "Tencent",
+     "p6": "Facebook",
+     "p7": "Alibaba Group",
+     "p8": "Visa Inc.",
+     "p9": "McDonald's",
+     "p10": "Mastercard"
+    },
+    {
+     "year": 2022,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "Amazon",
+     "p4": "Microsoft",
+     "p5": "Tencent",
+     "p6": "McDonald's",
+     "p7": "Visa Inc.",
+     "p8": "Facebook",
+     "p9": "Alibaba Group",
+     "p10": "Louis Vuitton"
+    },
+    {
+     "year": 2023,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "Microsoft",
+     "p4": "Amazon",
+     "p5": "McDonald's",
+     "p6": "Visa Inc.",
+     "p7": "Tencent",
+     "p8": "Louis Vuitton",
+     "p9": "Mastercard",
+     "p10": "Coca-Cola"
+    },
+    {
+     "year": 2024,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "Microsoft",
+     "p4": "Amazon",
+     "p5": "McDonald's",
+     "p6": "Nvidia",
+     "p7": "Visa Inc.",
+     "p8": "Facebook",
+     "p9": "Oracle",
+     "p10": "Tencent"
+    },
+    {
+     "year": 2025,
+     "p1": "Apple Inc.",
+     "p2": "Google",
+     "p3": "Microsoft",
+     "p4": "Amazon",
+     "p5": "Nvidia",
+     "p6": "Facebook",
+     "p7": "Instagram",
+     "p8": "McDonald's",
+     "p9": "Oracle",
+     "p10": "Visa Inc."
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "econ-oldest-companies.html",
+   "The Oldest Companies"
+  ],
+  [
+   "brands.html",
+   "Brands"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of most valuable brands",
+   "https://en.wikipedia.org/wiki/List_of_most_valuable_brands"
+  ]
+ ]
+}
