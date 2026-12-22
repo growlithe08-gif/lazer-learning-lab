@@ -178,11 +178,11 @@ ROOMS = {
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '
          'awards-coverage-desk awards-inventory awards-quality awards-booker-ledger awards-international-booker-chronicle awards-globes-2024-2026 '
          'awards-2024-2025-film-source-check awards-pritzker-chronicle'),
-    16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces',
+    16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending',
     17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
-    20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks',
+    20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours',
     21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts',
 }
 ROOM_WING = {f + '.html': w for w, s in ROOMS.items() for f in s.split()}

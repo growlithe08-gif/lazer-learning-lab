@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1424,
+"count": 1434,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -447,8 +447,8 @@
 "sha256": "dc1eca4845c96cf4f77c50f47dee2b11f0ef4fb0b75f1a101791a0515d429b7c"
 },
 "atrium-wings-data.js": {
-"bytes": 25408,
-"sha256": "07939e672b4d9a9d24c6772345c3534fdae1a08f56318cc70ecd0fc1eb34d870"
+"bytes": 25825,
+"sha256": "cf9c8ba8684ef8a1c677b9ad91480793a3036aa64a2772d9115a0713701cbf13"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -919,8 +919,8 @@
 "sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
-"bytes": 589692,
-"sha256": "15ce7698d8cd56d68d6d0811425b92a6e5913718a8fe0eb13b1d56d9edf2186e"
+"bytes": 590028,
+"sha256": "e467a8e56cec5c0a218634d521f2662e099293adbf129512e40510b51cf63c62"
 },
 "beam-index-lazy.js": {
 "bytes": 1490,
@@ -1071,8 +1071,8 @@
 "sha256": "81a542d8af8860f849ea0734a4b543dfc3c0d973d24ee69a7d42f866ba82265f"
 },
 "campus-map.js": {
-"bytes": 28681,
-"sha256": "d49db619a7da432899c5d04d0b1a4350aaf83cac5f10342c7d290bd6ce0e0db8"
+"bytes": 28966,
+"sha256": "a612ff4e7e7e45244ff72d873840b52cada46a56d3d551459b57c4891ae5d207"
 },
 "champion-journeys.css": {
 "bytes": 4795,
@@ -1491,8 +1491,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 740252,
-"sha256": "e7090a6d0814f2f865bfb0ade986a6e60675f3eab4ae40618c32fd7b861edea9"
+"bytes": 741145,
+"sha256": "6c6ff3dbfd745effb0ba683a8613e0ccaa3d4ea44b886a86fb098ed282567937"
 },
 "departures.html": {
 "bytes": 8247,
@@ -2423,8 +2423,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 27002,
-"sha256": "d78e7eb4c9f65ce62709c965b5d151f14949045218944f2a7900f2670d3bb806"
+"bytes": 27642,
+"sha256": "979fe441bf5f50e7898f473b12c1fd21b7125983cc3c82b772dbdddce33ce3b9"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2588,7 +2588,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "b0f9407298e542b927bf68fcc3970f8852ecaea49c4b6d0ee97fa2fba03cdd1d"
+"sha256": "2da6171e0077e5814c0356245291980c71fff19e3b21f5f6a44e048bad7df87d"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2671,8 +2671,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 88700,
-"sha256": "b28f6aac1c8f4c16e5fc3869d659f55d59de455f1f83e8032c45e235d76a3b17"
+"bytes": 88938,
+"sha256": "bae59a0ebe30e701c2d2aeb9524da598d0bc4ed4cba786679d9b4ad2aa875946"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -3259,8 +3259,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 86567,
-"sha256": "c7d9ae80a234c6cf6e17cb793ec2b8ea727222fc20a45edf9b1512826f1dcf1d"
+"bytes": 88636,
+"sha256": "4af35775fe0f1cbc7c09e0914fd3903d1af8d325dafc83af48dbaaa13e70cfc5"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -3371,8 +3371,32 @@
 "sha256": "d510cd86c3ae281e68b6be99284efbcadc36ff4b4d68c28729330fc474acba99"
 },
 "museum-room-index.js": {
-"bytes": 68801,
-"sha256": "cedc7a69e6c145f8ba8a5c101432cead23e724e08ce2cec828a8c9cde95fd441"
+"bytes": 70425,
+"sha256": "f83c96ab930f32cc906e9acbe2e61c24b41a7f7ac1ff6c4deab46bc6571f9572"
+},
+"music-best-selling-albums-data.js": {
+"bytes": 20897,
+"sha256": "c8582bc74170852c81788a720f970147d1ed08e556aa9bd48040bff2e2061ac2"
+},
+"music-best-selling-albums.html": {
+"bytes": 8294,
+"sha256": "7f9a9af64e8e43f2254379d7227e4c27929bbdcf6a96ca228f8a706a43275b48"
+},
+"music-best-selling-singles-data.js": {
+"bytes": 4657,
+"sha256": "3d49a73e69e0a0d9b67f81515b8df08be636789c80c9d0c9418a0566a11ee33c"
+},
+"music-best-selling-singles.html": {
+"bytes": 8752,
+"sha256": "aaa2d826ca6d11139a24b44c117ca80a60985d1a00561375ac0274a1089c27d0"
+},
+"music-concert-tours-data.js": {
+"bytes": 16482,
+"sha256": "954f4a666cf9afcd83fb8aace912a94e5cff87532321d36890f78798bc2d2d7b"
+},
+"music-concert-tours.html": {
+"bytes": 8623,
+"sha256": "9e73c23fa18471176ed286c9cb7784a3fc8d6ed52dcab0a2733b5866e7fe0820"
 },
 "musicals-awards-data.js": {
 "bytes": 9642,
@@ -4303,8 +4327,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 124538,
-"sha256": "6f6886fa7ddeee5753cf516e17f5c4c2a4bd268e7765e92e075e078ef3071d5e"
+"bytes": 128091,
+"sha256": "b77346567c293dd7608c5d5305c2307ae92719e799e85ca4c67899a71ae05118"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -4451,8 +4475,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 11776927,
-"sha256": "651af83c34d2812b8067fea8bfcbe7c9bae99aa1b8d5c8d6836e6545839fed91"
+"bytes": 11938432,
+"sha256": "a5a7efc3484deca30210b31897c9a1b18d433e400d009e22d119aced04e4fa77"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -4615,8 +4639,8 @@
 "sha256": "5627d646c5ec5819282c9e34f937c8deed61b7bdd95a5b7d367288a4df96a291"
 },
 "room-hooks.js": {
-"bytes": 25039,
-"sha256": "0a024c211131164ac9a3ec7e50f347629a70300b6fe208e3c1375a87d79f754f"
+"bytes": 25826,
+"sha256": "da898c30322657d8ac7d4192f7a1ab90c0ae18d852a1638246920dd46bdc6d9b"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -4651,8 +4675,8 @@
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 52063,
-"sha256": "274a4e1fd4231a0cef3dd7f2bfa9470cd3916d598df5255e32b4a897b06c184a"
+"bytes": 52973,
+"sha256": "ed727de2debdc317511dca67e86ff84e8eb4fc73f6df16b55ea409ba1a181b1a"
 },
 "solar-system.html": {
 "bytes": 7804,
@@ -4999,8 +5023,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 74297,
-"sha256": "502e12fc1687a52a44c0c1fb70758995e4f7fd887384e309171b99fec03f0811"
+"bytes": 76290,
+"sha256": "298b1f76267e086df65ad3b09ce784f4f95950eb189c10afef05444c026f8f18"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -5274,6 +5298,14 @@
 "bytes": 8012,
 "sha256": "a4501e77b18a5bcdddb373fe095673658dbf9d304ba59702d97d80bd2158fa4c"
 },
+"war-battles-casualties-data.js": {
+"bytes": 126557,
+"sha256": "f0426695019b5eef9ff0bac6da19482455c7123da942107556f8b7301917a148"
+},
+"war-battles-casualties.html": {
+"bytes": 9636,
+"sha256": "8c2dcafa9b125bb1a793f02cdd80469dc5cdcf90b9cd50bf3ca6770c39a3cb70"
+},
 "war-death-toll-data.js": {
 "bytes": 35384,
 "sha256": "d509a3b17e037af42dd77f5bad40762ff234d1c4e3264266a2f63815a98650b8"
@@ -5289,6 +5321,14 @@
 "war-largest-empires.html": {
 "bytes": 8934,
 "sha256": "134e68157faac4bfb38ed028c7019f086d175dcd04b2ad2866b8ac34b9eabdaa"
+},
+"war-military-spending-data.js": {
+"bytes": 8887,
+"sha256": "0308f731a74f0bd69dcc9349399b89441b7dc1b77ec111218d333e24f497de70"
+},
+"war-military-spending.html": {
+"bytes": 8804,
+"sha256": "2582b2ac2d900f6a286250c3a9f2dd5a2bc3c6cb49d83b4dafcc2be8e76a1336"
 },
 "wbc-history-data.js": {
 "bytes": 19184,
@@ -5319,8 +5359,8 @@
 "sha256": "ec5f8a0722218a7ad45440f6a0dcf9d2a13b5a78a49c7934d09f2dd98472f65d"
 },
 "wing-experiences-data.js": {
-"bytes": 42632,
-"sha256": "b0ddb065634f6bc4d678b9ae81a7c19ebd923f037b2d6052a4481e7fa982b68f"
+"bytes": 43884,
+"sha256": "a593fcb70b9dcac6e850c8c6e20f3bc92eb636629c6613cfe7d014fca6312704"
 },
 "wing-experiences.css": {
 "bytes": 4769,

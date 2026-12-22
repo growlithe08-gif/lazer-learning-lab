@@ -1,0 +1,248 @@
+{
+ "slug": "music-best-selling-singles",
+ "wing": 20,
+ "title": "Best-Selling Singles",
+ "desc": "The 10 singles claimed to have sold at least 20 million copies and the 10 highest-certified singles worldwide, from the English Wikipedia list of best-selling singles.",
+ "read": "22 December 2026",
+ "lede": "According to Guinness World Records, Bing Crosby’s “White Christmas” of 1942 is the best-selling single worldwide, with estimated sales of over 50 million copies, and Guinness named Xiao Zhan’s “Spotlight” the best-selling digital single of all time, with 54.3 million downloads. By official certifications, Ed Sheeran’s “Shape of You” is the highest-certified single ever, at 34.68 million units.",
+ "notice": "Every row comes from the tables “Top singles with claimed pure sales of at least 20 million according to various sources” and “Top 10 highest-certified singles worldwide” in the English Wikipedia article List of best-selling singles (revision of 20 December 2026), read on 22 December 2026. The article says no official organization provides global record sales, so reported figures are often exaggerations, and it orders the claimed-sales list by year of release rather than by sales. Certified units are the article’s totals of certifications from certifying bodies around the world, in millions.",
+ "tables": [
+  {
+   "id": "tr-singles-claimed",
+   "heading": "Claimed sales of 20 million or more",
+   "note": "By year of release, as the article orders them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year"
+    },
+    {
+     "k": "name",
+     "label": "Single",
+     "link": "wp"
+    },
+    {
+     "k": "artist",
+     "label": "Artist",
+     "link": "awp"
+    },
+    {
+     "k": "sales",
+     "label": "Claimed sales (millions)",
+     "num": true,
+     "dec": 1
+    }
+   ],
+   "rows": [
+    {
+     "year": "1935",
+     "name": "Silent Night",
+     "wp": "https://en.wikipedia.org/wiki/Silent_Night",
+     "artist": "Bing Crosby",
+     "awp": "https://en.wikipedia.org/wiki/Bing_Crosby",
+     "sales": 30.0
+    },
+    {
+     "year": "1942",
+     "name": "White Christmas",
+     "wp": "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+     "artist": "Bing Crosby",
+     "awp": "https://en.wikipedia.org/wiki/Bing_Crosby",
+     "sales": 50.0
+    },
+    {
+     "year": "1946",
+     "name": "Petit Papa Noël",
+     "wp": "https://en.wikipedia.org/wiki/Petit_Papa_No%C3%ABl",
+     "artist": "Tino Rossi",
+     "awp": "https://en.wikipedia.org/wiki/Tino_Rossi",
+     "sales": 30.0
+    },
+    {
+     "year": "1954",
+     "name": "Rock Around the Clock",
+     "wp": "https://en.wikipedia.org/wiki/Rock_Around_the_Clock",
+     "artist": "Bill Haley & His Comets",
+     "awp": "https://en.wikipedia.org/wiki/Bill_Haley_&_His_Comets",
+     "sales": 25.0
+    },
+    {
+     "year": "1960",
+     "name": "It's Now or Never",
+     "wp": "https://en.wikipedia.org/wiki/It's_Now_or_Never_(song)",
+     "artist": "Elvis Presley",
+     "awp": "https://en.wikipedia.org/wiki/Elvis_Presley",
+     "sales": 20.0
+    },
+    {
+     "year": "1985",
+     "name": "We Are the World",
+     "wp": "https://en.wikipedia.org/wiki/We_Are_the_World",
+     "artist": "USA for Africa",
+     "awp": null,
+     "sales": 20.0
+    },
+    {
+     "year": "1992",
+     "name": "I Will Always Love You",
+     "wp": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You_(Whitney_Houston_recording)",
+     "artist": "Whitney Houston",
+     "awp": "https://en.wikipedia.org/wiki/Whitney_Houston",
+     "sales": 24.0
+    },
+    {
+     "year": "1997",
+     "name": "Something About the Way You Look Tonight / Candle in the Wind 1997",
+     "wp": "https://en.wikipedia.org/wiki/Something_About_the_Way_You_Look_Tonight",
+     "artist": "Elton John",
+     "awp": "https://en.wikipedia.org/wiki/Elton_John",
+     "sales": 33.0
+    },
+    {
+     "year": "2010",
+     "name": "Rolling in the Deep",
+     "wp": "https://en.wikipedia.org/wiki/Rolling_in_the_Deep",
+     "artist": "Adele",
+     "awp": "https://en.wikipedia.org/wiki/Adele",
+     "sales": 20.6
+    },
+    {
+     "year": "2020",
+     "name": "Spotlight",
+     "wp": "https://en.wikipedia.org/wiki/Spotlight_(Xiao_Zhan_song)",
+     "artist": "Xiao Zhan",
+     "awp": "https://en.wikipedia.org/wiki/Xiao_Zhan",
+     "sales": 54.3
+    }
+   ]
+  },
+  {
+   "id": "tr-singles-certified",
+   "heading": "The ten highest-certified singles",
+   "note": "Most certified units first.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Single",
+     "link": "wp"
+    },
+    {
+     "k": "artist",
+     "label": "Artist",
+     "link": "awp"
+    },
+    {
+     "k": "year",
+     "label": "Released"
+    },
+    {
+     "k": "cert",
+     "label": "Certified units (millions)",
+     "num": true,
+     "best": "max",
+     "dec": 2
+    }
+   ],
+   "rows": [
+    {
+     "name": "Shape of You",
+     "wp": "https://en.wikipedia.org/wiki/Shape_of_You",
+     "artist": "Ed Sheeran",
+     "awp": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+     "year": "2017",
+     "cert": 34.68
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "wp": "https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You",
+     "artist": "Mariah Carey",
+     "awp": "https://en.wikipedia.org/wiki/Mariah_Carey",
+     "year": "1994",
+     "cert": 33.87
+    },
+    {
+     "name": "Sunflower",
+     "wp": "https://en.wikipedia.org/wiki/Sunflower_(Post_Malone_and_Swae_Lee_song)",
+     "artist": "Post Malone and Swae Lee",
+     "awp": "https://en.wikipedia.org/wiki/Post_Malone",
+     "year": "2018",
+     "cert": 28.46
+    },
+    {
+     "name": "Closer",
+     "wp": "https://en.wikipedia.org/wiki/Closer_(The_Chainsmokers_song)",
+     "artist": "The Chainsmokers featuring Halsey",
+     "awp": "https://en.wikipedia.org/wiki/The_Chainsmokers",
+     "year": "2016",
+     "cert": 28.36
+    },
+    {
+     "name": "Just the Way You Are",
+     "wp": "https://en.wikipedia.org/wiki/Just_the_Way_You_Are_(Bruno_Mars_song)",
+     "artist": "Bruno Mars",
+     "awp": "https://en.wikipedia.org/wiki/Bruno_Mars",
+     "year": "2010",
+     "cert": 27.65
+    },
+    {
+     "name": "Thinking Out Loud",
+     "wp": "https://en.wikipedia.org/wiki/Thinking_Out_Loud",
+     "artist": "Ed Sheeran",
+     "awp": "https://en.wikipedia.org/wiki/Ed_Sheeran",
+     "year": "2014",
+     "cert": 27.13
+    },
+    {
+     "name": "Don't Stop Believin'",
+     "wp": "https://en.wikipedia.org/wiki/Don't_Stop_Believin'",
+     "artist": "Journey",
+     "awp": "https://en.wikipedia.org/wiki/Journey_(band)",
+     "year": "1981",
+     "cert": 26.52
+    },
+    {
+     "name": "Old Town Road",
+     "wp": "https://en.wikipedia.org/wiki/Old_Town_Road",
+     "artist": "Lil Nas X featuring Billy Ray Cyrus",
+     "awp": "https://en.wikipedia.org/wiki/Lil_Nas_X",
+     "year": "2018",
+     "cert": 25.77
+    },
+    {
+     "name": "Take Me to Church",
+     "wp": "https://en.wikipedia.org/wiki/Take_Me_to_Church",
+     "artist": "Hozier",
+     "awp": "https://en.wikipedia.org/wiki/Hozier",
+     "year": "2013",
+     "cert": 25.57
+    },
+    {
+     "name": "Heat Waves",
+     "wp": "https://en.wikipedia.org/wiki/Heat_Waves",
+     "artist": "Glass Animals",
+     "awp": "https://en.wikipedia.org/wiki/Glass_Animals",
+     "year": "2020",
+     "cert": 25.43
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "music-best-selling-albums.html",
+   "Best-Selling Albums"
+  ],
+  [
+   "music-concert-tours.html",
+   "Highest-Grossing Concert Tours"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of best-selling singles",
+   "https://en.wikipedia.org/wiki/List_of_best-selling_singles"
+  ]
+ ]
+}

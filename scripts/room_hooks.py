@@ -166,6 +166,8 @@ HOOKS = {
  'war-largest-empires': 'At its height in 1920 the British Empire controlled about a quarter of the world\u2019s land. Which empires came closest?',
  'war-death-toll': 'World War II killed an estimated 70 to 85 million people. Which other wars cost the most lives?',
  'war-armed-forces': 'More than two million people serve full-time in China\u2019s armed forces. How do other countries compare?',
+ 'war-battles-casualties': 'Operation Barbarossa in 1941 carries the highest casualty figure in the list, 5,318,000 to 8,050,000. Which battles and sieges come next?',
+ 'war-military-spending': 'The United States spent US$954 billion on its military in 2025, a third of the world\u2019s total. Who spends the most for the size of their economy?',
  # 17 Global Brands & Industry
  'global-companies': 'Some of the world\'s oldest companies have traded for more than a thousand years. Which firms became global icons?',
  'economic-ideas': 'The Nobel memorial prize in economics was first awarded in 1969. Which ideas has it honoured?',
@@ -193,6 +195,9 @@ HOOKS = {
  'awards-tonys-2025-2026': 'Who won the Tony Awards in 2025 and 2026?',
  'latin-grammy-2026-categories': 'The Latin Grammy Awards were first presented in 2000. Which categories were presented in 2026?',
  'soundtracks': 'A leitmotif is a short musical theme tied to a character, an idea Wagner used in his operas. How do film scores tell a story?',
+ 'music-best-selling-albums': 'Thriller is estimated at 70 million copies. Which other albums are claimed to have sold 20 million or more?',
+ 'music-best-selling-singles': 'Is the best-selling single White Christmas, at over 50 million, or the highest-certified, Shape of You?',
+ 'music-concert-tours': 'The Eras Tour took over two billion dollars in 149 shows. Which tours come next, and which led each year since 1987?',
  # 21 Laws, Treaties & World Order
  'alliances': 'NATO\'s founding treaty was signed in 1949 by twelve countries. How do alliances form and grow?',
  'wto': 'The World Trade Organization replaced the GATT in 1995. How are the rules of world trade agreed?',
