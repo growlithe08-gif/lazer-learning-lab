@@ -205,10 +205,10 @@ if os.path.exists(p):
         'The strongest earthquake ever measured struck Valdivia in Chile on %s, at magnitude %s. This room lists the %d strongest earthquakes measured since seismographs came into use around 1900, and the %d earthquakes known to have killed about 100,000 people or more, led by the %s with %s deaths.'
         % (strong[0]['date'], strong[0]['mag'], len(strong), len(dead), dead[0]['name'], ('more than ' + dead[0]['toll'][:-1]) if dead[0]['toll'].endswith('+') else dead[0]['toll']),
         [{'id': 'tr-strong', 'heading': 'The strongest earthquakes since 1900', 'note': 'Magnitudes are moment magnitudes; a range means sources differ. Tied earthquakes share a rank.', 'sort': None,
-          'cols': [{'k': 'rank', 'label': 'Rank', 'num': True}, {'k': 'name', 'label': 'Earthquake', 'link': 'wp'}, {'k': 'date', 'label': 'Date'}, {'k': 'year', 'label': 'Year', 'num': True},
+          'cols': [{'k': 'rank', 'label': 'Rank', 'num': True}, {'k': 'name', 'label': 'Earthquake', 'link': 'wp'}, {'k': 'date', 'label': 'Date'}, {'k': 'year', 'label': 'Year', 'plain': True, 'num': True},
                    {'k': 'where', 'label': 'Where'}, {'k': 'mag', 'label': 'Magnitude'}], 'rows': strong},
          {'id': 'tr-deadly', 'heading': 'Earthquakes with about 100,000 deaths or more', 'note': 'In the order the source lists them. Death tolls for older earthquakes are estimates, and a range means sources differ.', 'sort': None,
-          'cols': [{'k': 'rank', 'label': 'Order', 'num': True}, {'k': 'name', 'label': 'Earthquake', 'link': 'wp'}, {'k': 'date', 'label': 'Date'}, {'k': 'year', 'label': 'Year', 'num': True},
+          'cols': [{'k': 'rank', 'label': 'Order', 'num': True}, {'k': 'name', 'label': 'Earthquake', 'link': 'wp'}, {'k': 'date', 'label': 'Date'}, {'k': 'year', 'label': 'Year', 'plain': True, 'num': True},
                    {'k': 'where', 'label': 'Where'}, {'k': 'toll', 'label': 'Deaths'}, {'k': 'mag', 'label': 'Magnitude'}], 'rows': dead}],
         [('earth-summits-8000.html', 'Summits Above 8,000 Metres'), ('earth-oceans.html', 'The Five Oceans')])
     spec['notice'] = ('Both tables come from the English Wikipedia article Lists of earthquakes (revision of 18 December 2026), read on %s, in the order that article gives. Magnitudes before about 1900 are estimated from historical reports of damage, so the strongest-earthquake table starts in 1900.' % READ)
@@ -233,7 +233,7 @@ if os.path.exists(p):
         [{'id': 'tr-seven', 'heading': 'Every summit on the three lists', 'note': 'The last column shows which of the three lists name each summit. Tap a heading to sort.', 'sort': 'elev',
           'cols': [{'k': 'name', 'label': 'Summit', 'link': 'wp'}, {'k': 'cont', 'label': 'Continent'}, {'k': 'elev', 'label': 'Height (m)', 'num': True, 'best': 'max'},
                    {'k': 'prom', 'label': 'Prominence (m)', 'num': True, 'best': 'max'}, {'k': 'range', 'label': 'Range'}, {'k': 'country', 'label': 'Country'},
-                   {'k': 'first', 'label': 'First ascent', 'num': True, 'best': 'min'}, {'k': 'lists', 'label': 'On the list of'}], 'rows': rows}],
+                   {'k': 'first', 'label': 'First ascent', 'plain': True, 'num': True, 'best': 'min'}, {'k': 'lists', 'label': 'On the list of'}], 'rows': rows}],
         [('earth-summits-8000.html', 'Summits Above 8,000 Metres'), ('earth-trenches.html', 'The Deepest Trenches')])
     spec['notice'] = ('Figures come from the English Wikipedia article Seven Summits (revision of 9 December 2026), read on %s. The Bass list counts Mount Kosciuszko for Australia, the Messner list counts Puncak Jaya instead, and the Hackett list counts Mont Blanc for Europe. Kilimanjaro stands alone and belongs to no range, and Mount Vinson is in Antarctica, which belongs to no country, so those cells are empty.' % READ)
     spec['sources'] = [('English Wikipedia: Seven Summits', 'https://en.wikipedia.org/wiki/Seven_Summits')]

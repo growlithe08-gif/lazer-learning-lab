@@ -1,0 +1,2700 @@
+{
+ "slug": "eng-longest-tunnels",
+ "wing": 12,
+ "title": "The Longest Tunnels",
+ "desc": "The 283 tunnels in use that run unbroken for 13 kilometres or more, with what each one carries, where it is, its length and its year, from the English Wikipedia list of longest tunnels.",
+ "read": "22 December 2026",
+ "lede": "The longest tunnel in use is the Delaware Aqueduct, a water-supply tunnel in New York State opened in 1945 and 137,000 metres long, according to the English Wikipedia article List of longest tunnels. The article counts only unbroken tunnels at least 13 kilometres long, and leaves out buried pipelines. The longest tunnels were dug to carry water, and railway tunnels come next; the longest railway tunnel in the table is the Gotthard Base Tunnel, at 57,104 metres. Metro lines make up 130 of the 283 tunnels.",
+ "notice": "Every row comes from the table “World’s longest tunnels (in use)” in the English Wikipedia article List of longest tunnels (revision of 26 November 2026), read on 22 December 2026. Lengths are in metres and types and years are written as the article writes them; a metro line’s year can span the opening of its sections. Tunnels under construction or being planned are left out. The count by type is made here from the rows.",
+ "tables": [
+  {
+   "id": "tr-tunnels",
+   "heading": "Tunnels in use, 13 km and longer",
+   "note": "In the article’s order, by type. Tap a column to rank by it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "type",
+     "label": "Type"
+    },
+    {
+     "k": "name",
+     "label": "Tunnel",
+     "link": "wp"
+    },
+    {
+     "k": "loc",
+     "label": "Place"
+    },
+    {
+     "k": "m",
+     "label": "Length, m",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "yk"
+    }
+   ],
+   "rows": [
+    {
+     "type": "Water supply",
+     "name": "Delaware Aqueduct",
+     "wp": "https://en.wikipedia.org/wiki/Delaware_Aqueduct",
+     "loc": "New York State, United States",
+     "m": 137000.0,
+     "year": "1945",
+     "yk": 1945
+    },
+    {
+     "type": "Water supply",
+     "name": "Päijänne Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/P%C3%A4ij%C3%A4nne_Water_Tunnel",
+     "loc": "Southern Finland, Finland",
+     "m": 120000.0,
+     "year": "1982",
+     "yk": 1982
+    },
+    {
+     "type": "Metro",
+     "name": "Suzhou Metro Line 3 - 11",
+     "wp": "https://en.wikipedia.org/wiki/Line_3_(Suzhou_Metro)",
+     "loc": "Suzhou, China",
+     "m": 86542.0,
+     "year": "2019–2023",
+     "yk": 2019
+    },
+    {
+     "type": "Water supply",
+     "name": "Dahuofang Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Dahuofang_Water_Tunnel",
+     "loc": "Liaoning, China",
+     "m": 85320.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Water supply",
+     "name": "Orange–Fish River Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Orange%E2%80%93Fish_River_Tunnel",
+     "loc": "South Africa",
+     "m": 82800.0,
+     "year": "1972",
+     "yk": 1972
+    },
+    {
+     "type": "Water supply",
+     "name": "Bolmen Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Bolmen_Water_Tunnel",
+     "loc": "Kronoberg / Scania, Sweden",
+     "m": 82000.0,
+     "year": "1987",
+     "yk": 1987
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M11)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 69110.0,
+     "year": "2023–2025",
+     "yk": 2023
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Line_6_(Chengdu_Metro)",
+     "loc": "Chengdu, China",
+     "m": 68223.0,
+     "year": "2020",
+     "yk": 2020
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Neelum–Jhelum Hydropower Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Neelum%E2%80%93Jhelum_Hydropower_Plant",
+     "loc": "Muzaffarabad, Azad Kashmir, Pakistan",
+     "m": 68000.0,
+     "year": "2017",
+     "yk": 2017
+    },
+    {
+     "type": "Wastewater",
+     "name": "Tunel Emisor Oriente",
+     "wp": "https://en.wikipedia.org/wiki/Tunel_Emisor_Oriente",
+     "loc": "Mexico City, Mexico",
+     "m": 62500.0,
+     "year": "2019",
+     "yk": 2019
+    },
+    {
+     "type": "Metro",
+     "name": "Wuhan Metro Line 12",
+     "wp": "https://en.wikipedia.org/wiki/Line_12_(Wuhan_Metro)",
+     "loc": "Wuhan, China",
+     "m": 59900.0,
+     "year": "2026",
+     "yk": 2026
+    },
+    {
+     "type": "Metro",
+     "name": "Qingdao Metro Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Line_1_(Qingdao_Metro)",
+     "loc": "Qingdao, China",
+     "m": 59818.0,
+     "year": "2020–2021",
+     "yk": 2020
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro Line 18",
+     "wp": "https://en.wikipedia.org/wiki/Line_18_(Guangzhou_Metro)",
+     "loc": "Guangzhou, China",
+     "m": 58300.0,
+     "year": "2021",
+     "yk": 2021
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro Line 3",
+     "wp": "https://en.wikipedia.org/wiki/Line_3_(Guangzhou_Metro)",
+     "loc": "Guangzhou, China",
+     "m": 57930.0,
+     "year": "2005–2018",
+     "yk": 2005
+    },
+    {
+     "type": "Metro",
+     "name": "Moscow Metro Bolshaya Koltsevaya line",
+     "wp": "https://en.wikipedia.org/wiki/Bolshaya_Koltsevaya_line",
+     "loc": "Moscow, Russia",
+     "m": 57538.0,
+     "year": "2018–2023",
+     "yk": 2018
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Gotthard Base Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+     "loc": "Central Swiss Alps, Switzerland",
+     "m": 57104.0,
+     "year": "2016",
+     "yk": 2016
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway Line 10",
+     "wp": "https://en.wikipedia.org/wiki/Line_10_(Beijing_Subway)",
+     "loc": "Beijing, China",
+     "m": 57024.0,
+     "year": "2008–2013",
+     "yk": 2008
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Line_6_(Beijing_Subway)",
+     "loc": "Beijing, China",
+     "m": 55500.0,
+     "year": "2012–2025",
+     "yk": 2012
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Seikan Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Seikan_Tunnel",
+     "loc": "Tsugaru Strait, Japan",
+     "m": 53850.0,
+     "year": "1988",
+     "yk": 1988
+    },
+    {
+     "type": "Water supply",
+     "name": "Želivka Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/%C5%BDelivka_Water_Tunnel",
+     "loc": "Central Bohemian Region, Czech Republic",
+     "m": 51970.0,
+     "year": "1972",
+     "yk": 1972
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 51700.0,
+     "year": "1995–2021",
+     "yk": 1995
+    },
+    {
+     "type": "Wastewater",
+     "name": "Rothschönberger Stolln",
+     "wp": null,
+     "loc": "Freiberg Mining Field, Germany",
+     "m": 50900.0,
+     "year": "1844–1882",
+     "yk": 1844
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Channel Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+     "loc": "English Channel, United Kingdom/ France",
+     "m": 50450.0,
+     "year": "1994",
+     "yk": 1994
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Yulhyeon Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Yulhyeon_Tunnel",
+     "loc": "Seoul Capital Area, South Korea",
+     "m": 50300.0,
+     "year": "2016",
+     "yk": 2016
+    },
+    {
+     "type": "Wastewater",
+     "name": "Tunel Emisor Central",
+     "wp": null,
+     "loc": "Mexico City, Mexico",
+     "m": 49742.0,
+     "year": "1975",
+     "yk": 1975
+    },
+    {
+     "type": "Water supply",
+     "name": "River Arpa – Lake Sevan tunnel",
+     "wp": null,
+     "loc": "Armenia (at the time of construction Soviet Union)",
+     "m": 48358.0,
+     "year": "1981",
+     "yk": 1981
+    },
+    {
+     "type": "Water supply",
+     "name": "Pahang – Selangor Raw Water Transfer Project",
+     "wp": null,
+     "loc": "Pahang & Selangor, Malaysia",
+     "m": 44600.0,
+     "year": "2014",
+     "yk": 2014
+    },
+    {
+     "type": "Metro",
+     "name": "Wuhan Metro Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Line_2_(Wuhan_Metro)",
+     "loc": "Wuhan, China",
+     "m": 44347.0,
+     "year": "2012–2019",
+     "yk": 2012
+    },
+    {
+     "type": "Metro",
+     "name": "Lyublinsko-Dmitrovskaya Line (Zyablikovo – Fiztekh)",
+     "wp": "https://en.wikipedia.org/wiki/Lyublinsko-Dmitrovskaya_Line",
+     "loc": "Moscow Metro, Russia (construction started at the time of Soviet Union)",
+     "m": 44300.0,
+     "year": "1995–2023",
+     "yk": 1995
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 7",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 44200.0,
+     "year": "2009–2010",
+     "yk": 2009
+    },
+    {
+     "type": "Water supply",
+     "name": "#1 Tunnel, Yellow River Diversion to Shanxi North Line",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 43670.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Water supply",
+     "name": "#7 Tunnel, Yellow River Diversion to Shanxi South Line",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 43500.0,
+     "year": "2002",
+     "yk": 2002
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway Line 8",
+     "wp": "https://en.wikipedia.org/wiki/Line_8_(Beijing_Subway)",
+     "loc": "Beijing, China",
+     "m": 42600.0,
+     "year": "2012–2021",
+     "yk": 2012
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Metro Line 15",
+     "wp": "https://en.wikipedia.org/wiki/Line_15_(Shanghai_Metro)",
+     "loc": "Shanghai, China",
+     "m": 42300.0,
+     "year": "2021",
+     "yk": 2021
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Line_5,_Chengdu_Metro",
+     "loc": "Chengdu, China",
+     "m": 42300.0,
+     "year": "2019",
+     "yk": 2019
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway Line 14",
+     "wp": "https://en.wikipedia.org/wiki/Line_14_(Beijing_Subway)",
+     "loc": "Beijing, China",
+     "m": 42000.0,
+     "year": "2015–2021",
+     "yk": 2015
+    },
+    {
+     "type": "Metro",
+     "name": "Tianjin Metro Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Line_6_(Tianjin_Metro)",
+     "loc": "Tianjin, China",
+     "m": 42000.0,
+     "year": "2016–2021",
+     "yk": 2016
+    },
+    {
+     "type": "Metro",
+     "name": "Downtown line",
+     "wp": "https://en.wikipedia.org/wiki/Downtown_Line",
+     "loc": "MRT, Singapore",
+     "m": 41900.0,
+     "year": "2013–2017",
+     "yk": 2013
+    },
+    {
+     "type": "Metro",
+     "name": "Nanjing Metro Line 3",
+     "wp": "https://en.wikipedia.org/wiki/Line_3_(Nanjing_Metro)",
+     "loc": "Nanjing, China",
+     "m": 41567.0,
+     "year": "2011–2015",
+     "yk": 2011
+    },
+    {
+     "type": "Metro",
+     "name": "Suzhou Metro: Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Suzhou_Metro",
+     "loc": "Suzhou, China",
+     "m": 41500.0,
+     "year": "2017",
+     "yk": 2017
+    },
+    {
+     "type": "Metro",
+     "name": "Serpukhovsko-Timiryazevskaya Line (Altufyevo – Bulvar Dmitriya Donskogo)",
+     "wp": "https://en.wikipedia.org/wiki/Serpukhovsko-Timiryazevskaya_Line",
+     "loc": "Moscow Metro, Russia (construction started at the time of Soviet Union)",
+     "m": 41470.0,
+     "year": "1983–2002",
+     "yk": 1983
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 12 (MetroSur)",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 40900.0,
+     "year": "1999–2003",
+     "yk": 1999
+    },
+    {
+     "type": "Metro",
+     "name": "Tocho-mae – Shiodome – Hikarigaoka (Toei Oedo Line)",
+     "wp": "https://en.wikipedia.org/wiki/Tocho-mae_Station",
+     "loc": "Tokyo, Japan",
+     "m": 40700.0,
+     "year": "1991–2000",
+     "yk": 1991
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Kárahnjúkar Hydropower Plant",
+     "wp": "https://en.wikipedia.org/wiki/K%C3%A1rahnj%C3%BAkar_Hydropower_Plant",
+     "loc": "Fljótsdalshreppur, Iceland",
+     "m": 39700.0,
+     "year": "2003–2007",
+     "yk": 2003
+    },
+    {
+     "type": "Water supply",
+     "name": "Quabbin Aqueduct",
+     "wp": "https://en.wikipedia.org/wiki/Quabbin_Aqueduct",
+     "loc": "Massachusetts, United States",
+     "m": 39600.0,
+     "year": "1933",
+     "yk": 1933
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Line_4_(Chengdu_Metro)",
+     "loc": "Chengdu, China",
+     "m": 39300.0,
+     "year": "2015–2017",
+     "yk": 2015
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 7",
+     "wp": "https://en.wikipedia.org/wiki/Line_7_(Chengdu_Metro)",
+     "loc": "Chengdu, China",
+     "m": 38600.0,
+     "year": "2017",
+     "yk": 2017
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 3 (Apgujeong – Ogeum)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 38200.0,
+     "year": "1985–2010",
+     "yk": 1985
+    },
+    {
+     "type": "Metro",
+     "name": "Kaluzhsko-Rizhskaya Line (Novoyasenevskaya – Medvedkovo)",
+     "wp": "https://en.wikipedia.org/wiki/Kaluzhsko-Rizhskaya_Line",
+     "loc": "Moscow Metro, Russia (at the time of construction Soviet Union)",
+     "m": 37800.0,
+     "year": "1958–1990",
+     "yk": 1958
+    },
+    {
+     "type": "Metro",
+     "name": "Shenzhen Subway: Luobao Line",
+     "wp": "https://en.wikipedia.org/wiki/Shenzhen_Subway",
+     "loc": "Shenzhen, China",
+     "m": 37497.0,
+     "year": "2009–2011",
+     "yk": 2009
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Line_1_(Chengdu_Metro)",
+     "loc": "Chengdu, China",
+     "m": 37470.0,
+     "year": "2010–2018",
+     "yk": 2010
+    },
+    {
+     "type": "Water supply",
+     "name": "Harold D. Roberts Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Dillon_Reservoir",
+     "loc": "Colorado, United States",
+     "m": 37464.0,
+     "year": "1962",
+     "yk": 1962
+    },
+    {
+     "type": "Metro",
+     "name": "Shenzhen Subway: Shekou Line",
+     "wp": "https://en.wikipedia.org/wiki/Shenzhen_Subway",
+     "loc": "Shenzhen, China",
+     "m": 36146.0,
+     "year": "2010–2011",
+     "yk": 2010
+    },
+    {
+     "type": "Water supply",
+     "name": "Dawushan Tunnel, Niulan River Diversion to Dianchi",
+     "wp": null,
+     "loc": "Yunnan, China",
+     "m": 36137.0,
+     "year": "2013",
+     "yk": 2013
+    },
+    {
+     "type": "Metro",
+     "name": "Circle line",
+     "wp": "https://en.wikipedia.org/wiki/Circle_Line_(Singapore)",
+     "loc": "MRT, Singapore",
+     "m": 35700.0,
+     "year": "2009–2012",
+     "yk": 2009
+    },
+    {
+     "type": "Metro",
+     "name": "Busan Metro: Line 2 (Dongwon– Jangsan)",
+     "wp": "https://en.wikipedia.org/wiki/Busan_Metro",
+     "loc": "Busan, South Korea",
+     "m": 35500.0,
+     "year": "1999–2009",
+     "yk": 1999
+    },
+    {
+     "type": "Railway",
+     "name": "Songshan Lake Tunnel",
+     "wp": null,
+     "loc": "Dongguan, China",
+     "m": 35391.0,
+     "year": "2016",
+     "yk": 2016
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 35100.0,
+     "year": "2001",
+     "yk": 2001
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 7 (Cheongdam – Bupyeong-gu Office)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, Incheon, Bucheon and Gwangmyeong in South Korea",
+     "m": 35100.0,
+     "year": "2000–2012",
+     "yk": 2000
+    },
+    {
+     "type": "Metro",
+     "name": "Tianjin Metro: Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Tianjin_Metro",
+     "loc": "Tianjin, China",
+     "m": 34800.0,
+     "year": "2018–2021",
+     "yk": 2018
+    },
+    {
+     "type": "Railway single track",
+     "name": "Lötschberg Base Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/L%C3%B6tschberg_Base_Tunnel",
+     "loc": "Bernese Alps, Switzerland",
+     "m": 34577.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M4)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 34050.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Water supply",
+     "name": "Tyne-Tees Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Northumbrian_Water",
+     "loc": "England, United Kingdom",
+     "m": 34000.0,
+     "year": "1983 (and earlier)",
+     "yk": 1983
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro: Line 8",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou_Metro",
+     "loc": "Guangzhou, China",
+     "m": 33900.0,
+     "year": "2010–2020",
+     "yk": 2010
+    },
+    {
+     "type": "Metro",
+     "name": "Mumbai Metro: Line 3 (Aqua Line)",
+     "wp": "https://en.wikipedia.org/wiki/Mumbai_Metro",
+     "loc": "Mumbai, India",
+     "m": 33500.0,
+     "year": "2021",
+     "yk": 2021
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 7",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 32919.0,
+     "year": "1974–2007",
+     "yk": 1974
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Koralm Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Koralm_Tunnel",
+     "loc": "Koralpe, Austria",
+     "m": 32900.0,
+     "year": "2025",
+     "yk": 2025
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "New Guanjiao Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/New_Guanjiao_Tunnel",
+     "loc": "Qinghai, China",
+     "m": 32645.0,
+     "year": "2014",
+     "yk": 2014
+    },
+    {
+     "type": "Metro",
+     "name": "Meijo Line – Meikō Line",
+     "wp": "https://en.wikipedia.org/wiki/Meijo_Line",
+     "loc": "Nagoya Municipal Subway, Japan",
+     "m": 32400.0,
+     "year": "1965–2004",
+     "yk": 1965
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou_Metro",
+     "loc": "Guangzhou, China",
+     "m": 32000.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Metro",
+     "name": "Rathaus Spandau – Rudow (U7)",
+     "wp": "https://en.wikipedia.org/wiki/Rathaus_Spandau_(Berlin_U-Bahn)",
+     "loc": "Berlin U-Bahn, Germany",
+     "m": 31800.0,
+     "year": "1924–1984",
+     "yk": 1924
+    },
+    {
+     "type": "Water supply",
+     "name": "Gerede Water Transmission Tunnel",
+     "wp": null,
+     "loc": "Ankara, Turkey",
+     "m": 31592.0,
+     "year": "2019",
+     "yk": 2019
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Bundang Line (Seoul Forest – Jukjeon)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Subway",
+     "loc": "Seoul, Seongnam and Yongin in South Korea",
+     "m": 31400.0,
+     "year": "1994–2012",
+     "yk": 1994
+    },
+    {
+     "type": "Metro",
+     "name": "Daegu Metro: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Daegu_Metro",
+     "loc": "Daegu and Gyeongsan in South Korea",
+     "m": 31400.0,
+     "year": "2005–2012",
+     "yk": 2005
+    },
+    {
+     "type": "Wastewater",
+     "name": "Milwaukee Metropolitan Sewerage District Deep Tunnel Phase 1",
+     "wp": null,
+     "loc": "Milwaukee County, Wisconsin, United States",
+     "m": 31221.0,
+     "year": "1993",
+     "yk": 1993
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Beijing_Subway",
+     "loc": "Beijing, China",
+     "m": 31040.0,
+     "year": "1971–2000",
+     "yk": 1971
+    },
+    {
+     "type": "Metro",
+     "name": "Bucharest Metro: Line M1",
+     "wp": "https://en.wikipedia.org/wiki/Bucharest_Metro",
+     "loc": "Bucharest, Romania",
+     "m": 31010.0,
+     "year": "1979–1992",
+     "yk": 1979
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M5)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 30900.0,
+     "year": "2017–2018",
+     "yk": 2017
+    },
+    {
+     "type": "Metro",
+     "name": "Côte-Vertu – Montmorency (Line 2 Orange)",
+     "wp": "https://en.wikipedia.org/wiki/C%C3%B4te-Vertu_station",
+     "loc": "Montreal Metro, Canada",
+     "m": 30798.0,
+     "year": "1966–2007",
+     "yk": 1966
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 30187.0,
+     "year": "2000",
+     "yk": 2000
+    },
+    {
+     "type": "Metro",
+     "name": "Parnas – Kupchino (line 2)",
+     "wp": "https://en.wikipedia.org/wiki/Parnas_(Saint_Petersburg_Metro)",
+     "loc": "Saint Petersburg Metro, Russia (construction started at the time of Soviet Union)",
+     "m": 30100.0,
+     "year": "1961–2006",
+     "yk": 1961
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro: Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou_Metro",
+     "loc": "Guangzhou, China",
+     "m": 29900.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Water supply",
+     "name": "Shandaken Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Shandaken_Tunnel",
+     "loc": "Catskill Mountains, New York, United States",
+     "m": 29780.0,
+     "year": "1924",
+     "yk": 1924
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 8",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 29650.0,
+     "year": "2007–2009",
+     "yk": 2007
+    },
+    {
+     "type": "Metro",
+     "name": "Prospekt Veteranov – Devyatkino (line 1)",
+     "wp": "https://en.wikipedia.org/wiki/Prospekt_Veteranov_(Saint_Petersburg_Metro)",
+     "loc": "Saint Petersburg Metro, Russia (at the time of construction Soviet Union)",
+     "m": 29600.0,
+     "year": "1955–1978",
+     "yk": 1955
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 10",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 29600.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Water supply",
+     "name": "Evinos – Mornos Tunnel",
+     "wp": null,
+     "loc": "Aetolia-Acarnania, Greece",
+     "m": 29400.0,
+     "year": "1995",
+     "yk": 1995
+    },
+    {
+     "type": "Metro",
+     "name": "Chengdu Metro Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Line_2_(Chengdu_Metro)",
+     "loc": "Chengdu, China",
+     "m": 29000.0,
+     "year": "2012–2013",
+     "yk": 2012
+    },
+    {
+     "type": "Water supply",
+     "name": "Hultman Aqueduct",
+     "wp": "https://en.wikipedia.org/wiki/Hultman_Aqueduct",
+     "loc": "Eastern Massachusetts, United States",
+     "m": 28640.0,
+     "year": "1939",
+     "yk": 1939
+    },
+    {
+     "type": "Metro",
+     "name": "Sydney Metro City",
+     "wp": "https://en.wikipedia.org/wiki/Sydney_Metro_City_&_Southwest",
+     "loc": "Sydney, New South Wales, Australia",
+     "m": 28500.0,
+     "year": "2019–2024",
+     "yk": 2019
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Guadarrama Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Guadarrama_Tunnel",
+     "loc": "Sierra de Guadarrama, Spain",
+     "m": 28377.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Water supply",
+     "name": "MetroWest Water Supply Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/MetroWest_Water_Supply_Tunnel",
+     "loc": "Eastern Massachusetts, United States",
+     "m": 28300.0,
+     "year": "2003",
+     "yk": 2003
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "West Qinling Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/West_Qinling_Tunnel",
+     "loc": "Gansu, China",
+     "m": 28236.0,
+     "year": "2016",
+     "yk": 2016
+    },
+    {
+     "type": "Metro",
+     "name": "Taipei Metro: Blue Line",
+     "wp": "https://en.wikipedia.org/wiki/Taipei_Metro",
+     "loc": "Taipei, Taiwan",
+     "m": 28200.0,
+     "year": "1999–2015",
+     "yk": 1999
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway: Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Beijing_Subway",
+     "loc": "Beijing, China",
+     "m": 28165.0,
+     "year": "2009–2010",
+     "yk": 2009
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 9 (Gimpo Airport – Sports Complex)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 28100.0,
+     "year": "2009–2015",
+     "yk": 2009
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Taihang Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Taihang_Tunnel",
+     "loc": "Taihang Mountains, China",
+     "m": 27848.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Metro",
+     "name": "Morden – East Finchley (Northern line)",
+     "wp": "https://en.wikipedia.org/wiki/Morden_tube_station",
+     "loc": "London Underground, England, United Kingdom",
+     "m": 27800.0,
+     "year": "1890–1940",
+     "yk": 1890
+    },
+    {
+     "type": "Metro",
+     "name": "Shenyang Subway: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Shenyang_Subway",
+     "loc": "Shenyang, China",
+     "m": 27800.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Water supply",
+     "name": "Melamchi Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Melamchi",
+     "loc": "Melamchi to Kathmandu, Nepal",
+     "m": 27000.0,
+     "year": "2021",
+     "yk": 2021
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Incheon Line 1 (Bakchon – International Business District)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Subway",
+     "loc": "Incheon, South Korea",
+     "m": 27000.0,
+     "year": "1999–2009",
+     "yk": 1999
+    },
+    {
+     "type": "Metro",
+     "name": "Dainichi – Nagahara (Tanimachi Line)",
+     "wp": "https://en.wikipedia.org/wiki/Dainichi_Station",
+     "loc": "Osaka Metro, Japan",
+     "m": 26900.0,
+     "year": "1967–1983",
+     "yk": 1967
+    },
+    {
+     "type": "Particle accelerator",
+     "name": "LEP Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Large_Electron%E2%80%93Positron_Collider",
+     "loc": "CERN, Switzerland/ France",
+     "m": 26659.0,
+     "year": "1988 (breakthrough)",
+     "yk": 1988
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Hakkōda Tunnel (Tōhoku Shinkansen)",
+     "wp": "https://en.wikipedia.org/wiki/Hakk%C5%8Dda_Tunnel",
+     "loc": "Hakkōda Mountains, Japan",
+     "m": 26455.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Water supply",
+     "name": "Şanlıurfa Irrigation Tunnels",
+     "wp": "https://en.wikipedia.org/wiki/%C5%9Eanl%C4%B1urfa_Irrigation_Tunnels",
+     "loc": "Turkey",
+     "m": 26400.0,
+     "year": "2005",
+     "yk": 2005
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 9",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 26263.0,
+     "year": "2007–2010",
+     "yk": 2007
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Gilgel Gibe II Power Station headrace tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Gilgel_Gibe_II_Power_Station",
+     "loc": "Ethiopia",
+     "m": 26000.0,
+     "year": "2005–2009",
+     "yk": 2005
+    },
+    {
+     "type": "Water supply",
+     "name": "#5 Tunnel, Yellow River Diversion to Shanxi South Line",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 26000.0,
+     "year": "2002",
+     "yk": 2002
+    },
+    {
+     "type": "Metro",
+     "name": "Daegu Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Daegu_Metro",
+     "loc": "Daegu, South Korea",
+     "m": 25900.0,
+     "year": "1997–2002",
+     "yk": 1997
+    },
+    {
+     "type": "Metro",
+     "name": "MRT Blue Line",
+     "wp": "https://en.wikipedia.org/wiki/MRT_Blue_Line",
+     "loc": "Bangkok, Thailand",
+     "m": 25800.0,
+     "year": "2004",
+     "yk": 2004
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Iwate-Ichinohe Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Iwate-Ichinohe_Tunnel",
+     "loc": "Ōu Mountains, Japan",
+     "m": 25810.0,
+     "year": "2002",
+     "yk": 2002
+    },
+    {
+     "type": "Water supply",
+     "name": "Sudbury Aqueduct",
+     "wp": "https://en.wikipedia.org/wiki/Sudbury_Aqueduct",
+     "loc": "Eastern Massachusetts, United States",
+     "m": 25750.0,
+     "year": "1878",
+     "yk": 1878
+    },
+    {
+     "type": "Metro",
+     "name": "Suzhou Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Suzhou_Metro",
+     "loc": "Suzhou, China",
+     "m": 25739.0,
+     "year": "2007–2011",
+     "yk": 2007
+    },
+    {
+     "type": "Metro",
+     "name": "Line 3 (Athens Metro)",
+     "wp": "https://en.wikipedia.org/wiki/Line_3_(Athens_Metro)",
+     "loc": "Athens, Greece",
+     "m": 25200.0,
+     "year": "1992–2022",
+     "yk": 1992
+    },
+    {
+     "type": "Metro",
+     "name": "Helsinki metro (Kivenlahti–Sörnäinen)",
+     "wp": "https://en.wikipedia.org/wiki/Helsinki_metro",
+     "loc": "Espoo and Helsinki, Finland",
+     "m": 25200.0,
+     "year": "1982–2022",
+     "yk": 1982
+    },
+    {
+     "type": "Metro",
+     "name": "Taipei Metro: Orange Line (Huilong – Nanshijiao)",
+     "wp": "https://en.wikipedia.org/wiki/Taipei_Metro",
+     "loc": "Taipei, Taiwan",
+     "m": 25100.0,
+     "year": "1998–2013",
+     "yk": 1998
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Musil Tunnel",
+     "wp": null,
+     "loc": "Wonju – Jecheon (Jungang Line), South Korea",
+     "m": 25080.0,
+     "year": "2021",
+     "yk": 2021
+    },
+    {
+     "type": "Waste-water",
+     "name": "Thames Tideway Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Thames_Tideway_Tunnel",
+     "loc": "London, England, United Kingdom",
+     "m": 25000.0,
+     "year": "2025",
+     "yk": 2025
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Pajares Base Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Pajares_Base_Tunnel",
+     "loc": "Asturias / León, Spain",
+     "m": 24667.0,
+     "year": "2023",
+     "yk": 2023
+    },
+    {
+     "type": "Road",
+     "name": "Lærdal Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/L%C3%A6rdal_Tunnel",
+     "loc": "Lærdal – Aurland, Norway",
+     "m": 24510.0,
+     "year": "2000",
+     "yk": 2000
+    },
+    {
+     "type": "Metro",
+     "name": "Yellow Line (Delhi Metro): Guru Tegh Bahadur Nagar – Saket",
+     "wp": "https://en.wikipedia.org/wiki/Yellow_Line_(Delhi_Metro)",
+     "loc": "Delhi, India",
+     "m": 24000.0,
+     "year": "2004–2010",
+     "yk": 2004
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 23876.0,
+     "year": "1919–2007",
+     "yk": 1919
+    },
+    {
+     "type": "Railway",
+     "name": "Lainzer/ Wienerwaldtunnel",
+     "wp": "https://en.wikipedia.org/wiki/Wienerwaldtunnel",
+     "loc": "west of Vienna, Austria",
+     "m": 23844.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Wastewater",
+     "name": "Harbour Area Treatment Scheme (HATS) Stage 1",
+     "wp": "https://en.wikipedia.org/wiki/Harbour_Area_Treatment_Scheme",
+     "loc": "Hong Kong, China (construction started in British Hong Kong)",
+     "m": 23600.0,
+     "year": "2001",
+     "yk": 2001
+    },
+    {
+     "type": "Water supply",
+     "name": "Eucumbene-Snowy Tunnel",
+     "wp": null,
+     "loc": "New South Wales, Australia",
+     "m": 23500.0,
+     "year": "1965",
+     "yk": 1965
+    },
+    {
+     "type": "Railway",
+     "name": "South Lüliangshan Tunnel",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 23473.0,
+     "year": "2014",
+     "yk": 2014
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 23472.0,
+     "year": "1979–2007",
+     "yk": 1979
+    },
+    {
+     "type": "Metro",
+     "name": "Angrignon – Honoré-Beaugrand (Line 1 Green)",
+     "wp": "https://en.wikipedia.org/wiki/Angrignon_(Montreal_Metro)",
+     "loc": "Montreal Metro, Canada",
+     "m": 23262.0,
+     "year": "1966–2007",
+     "yk": 1966
+    },
+    {
+     "type": "Metro",
+     "name": "Warsaw Metro Line 1: Kabaty – Młociny",
+     "wp": "https://en.wikipedia.org/wiki/Warsaw_Metro",
+     "loc": "Warsaw, Poland",
+     "m": 23100.0,
+     "year": "1983–2008",
+     "yk": 1983
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Beijing_Subway",
+     "loc": "Beijing, China",
+     "m": 23100.0,
+     "year": "1969–1987",
+     "yk": 1969
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Xinma Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 22975.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Railway",
+     "name": "Iiyama Tunnel",
+     "wp": null,
+     "loc": "Iiyama, Japan",
+     "m": 22225.0,
+     "year": "2015",
+     "yk": 2015
+    },
+    {
+     "type": "Railway",
+     "name": "Daishimizu Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Daishimizu_Tunnel",
+     "loc": "Mount Tanigawa, Japan",
+     "m": 22221.0,
+     "year": "1982",
+     "yk": 1982
+    },
+    {
+     "type": "Water supply",
+     "name": "Eucumbene-Tumut Tunnel",
+     "wp": null,
+     "loc": "New South Wales, Australia",
+     "m": 22200.0,
+     "year": "1959",
+     "yk": 1959
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Tianshan Shengli Tunnel",
+     "wp": null,
+     "loc": "Xinjiang, China",
+     "m": 22130.0,
+     "year": "2025",
+     "yk": 2025
+    },
+    {
+     "type": "Road",
+     "name": "WestConnex",
+     "wp": "https://en.wikipedia.org/wiki/WestConnex",
+     "loc": "Sydney, New South Wales, Australia",
+     "m": 22000.0,
+     "year": "2023, (2019–2020 partial completion)",
+     "yk": 2023
+    },
+    {
+     "type": "Railway",
+     "name": "Daegwallyeong Tunnel",
+     "wp": null,
+     "loc": "Pyeongchang – Gangneung (Gyeonggang Line), South Korea",
+     "m": 21755.0,
+     "year": "2017",
+     "yk": 2017
+    },
+    {
+     "type": "Water supply",
+     "name": "Vorotan – Arpa Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Vorotan_River",
+     "loc": "Armenia (construction started at the time of Soviet Union)",
+     "m": 21652.0,
+     "year": "2004",
+     "yk": 2004
+    },
+    {
+     "type": "Water supply & hydroelectric",
+     "name": "Alva B. Adams Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Alva_B._Adams_Tunnel",
+     "loc": "Colorado, United States",
+     "m": 21100.0,
+     "year": "1947 (opened)",
+     "yk": 1947
+    },
+    {
+     "type": "Particle accelerator (incomplete)",
+     "name": "UNK proton accelerator",
+     "wp": "https://en.wikipedia.org/wiki/UNK_proton_accelerator",
+     "loc": "Protvino, Russia (construction started at the time of Soviet Union)",
+     "m": 21000.0,
+     "year": "1994 (breakthrough)",
+     "yk": 1994
+    },
+    {
+     "type": "Metro",
+     "name": "Guangfo Metro",
+     "wp": "https://en.wikipedia.org/wiki/Guangfo_Metro",
+     "loc": "Foshan, China",
+     "m": 20900.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Luliangshan Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Luliangshan_Tunnel",
+     "loc": "Shanxi, China",
+     "m": 20785.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 20740.0,
+     "year": "2005–2007",
+     "yk": 2005
+    },
+    {
+     "type": "Metro",
+     "name": "Barcelona Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona_Metro",
+     "loc": "Barcelona, Spain",
+     "m": 20700.0,
+     "year": "1926–1992",
+     "yk": 1926
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Ward Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Category:All_articles_with_unsourced_statements",
+     "loc": "California, United States",
+     "m": 20610.0,
+     "year": "1920–1925",
+     "yk": 1920
+    },
+    {
+     "type": "Metro",
+     "name": "Busan Metro: Line 1 (Hadan -Busan Nat'l Univ. of Education)",
+     "wp": "https://en.wikipedia.org/wiki/Busan_Metro",
+     "loc": "Busan, South Korea",
+     "m": 20600.0,
+     "year": "1985–1994",
+     "yk": 1985
+    },
+    {
+     "type": "Metro",
+     "name": "Xian Subway: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Xian_Subway",
+     "loc": "Xi'an, China",
+     "m": 20500.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Metro",
+     "name": "Daejeon Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Daejeon_Metro",
+     "loc": "Daejeon, South Korea",
+     "m": 20470.0,
+     "year": "2006–2007",
+     "yk": 2006
+    },
+    {
+     "type": "Metro",
+     "name": "Nanjing Metro Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Line_2_(Nanjing_Metro)",
+     "loc": "Nanjing, China",
+     "m": 20380.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 6",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 20336.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Railway",
+     "name": "Geumjeong Tunnel",
+     "wp": null,
+     "loc": "Busan, South Korea",
+     "m": 20323.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Metro",
+     "name": "Baku Metro (Red Line)",
+     "wp": "https://en.wikipedia.org/wiki/Baku_Metro",
+     "loc": "Baku, Azerbaijan",
+     "m": 20100.0,
+     "year": "1967–2002",
+     "yk": 1967
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Wushaoling Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Wushaoling_Tunnel",
+     "loc": "Wuwei, China",
+     "m": 20060.0,
+     "year": "2006–2007",
+     "yk": 2006
+    },
+    {
+     "type": "Water supply",
+     "name": "Olmos Transandino Project",
+     "wp": "https://en.wikipedia.org/wiki/Olmos_Transandino_Project",
+     "loc": "Guabal, Peru",
+     "m": 20000.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Electric power transmission tunnel",
+     "name": "The London Connection",
+     "wp": null,
+     "loc": "London, England, United Kingdom",
+     "m": 20000.0,
+     "year": "2005",
+     "yk": 2005
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Simplon Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Simplon_Tunnel",
+     "loc": "Lepontine Alps, Switzerland/ Italy",
+     "m": 19803.0,
+     "year": "1906",
+     "yk": 1906
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Mantaro Hydroelectricity Project [ es ] Tunnel",
+     "wp": null,
+     "loc": "Colcabamba, Peru",
+     "m": 19800.0,
+     "year": "1973",
+     "yk": 1973
+    },
+    {
+     "type": "Railway",
+     "name": "Shin Hokuriku Tunnel",
+     "wp": null,
+     "loc": "Fukui Prefecture, Japan",
+     "m": 19760.0,
+     "year": "2024",
+     "yk": 2024
+    },
+    {
+     "type": "Railway",
+     "name": "Follo Line",
+     "wp": "https://en.wikipedia.org/wiki/Follo_Line",
+     "loc": "Oslo, Norway",
+     "m": 19500.0,
+     "year": "2022",
+     "yk": 2022
+    },
+    {
+     "type": "Metro",
+     "name": "Koltsevaya Line (Circle Line)",
+     "wp": "https://en.wikipedia.org/wiki/Koltsevaya_Line",
+     "loc": "Moscow Metro, Russia (at the time of construction Soviet Union)",
+     "m": 19400.0,
+     "year": "1950–1954",
+     "yk": 1950
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Futang Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 19319.0,
+     "year": "2004",
+     "yk": 2004
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Bundang Line (Suwon station – Jukjeon station)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Subway",
+     "loc": "Yongin and Suwon in South Korea",
+     "m": 19300.0,
+     "year": "2007–2013",
+     "yk": 2007
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Qamchiq Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Qamchiq_Tunnel",
+     "loc": "Angren–Pap railway, Uzbekistan",
+     "m": 19200.0,
+     "year": "2016",
+     "yk": 2016
+    },
+    {
+     "type": "Metro",
+     "name": "North East line",
+     "wp": "https://en.wikipedia.org/wiki/North_East_Line",
+     "loc": "MRT, Singapore",
+     "m": 19200.0,
+     "year": "2003–2011",
+     "yk": 2003
+    },
+    {
+     "type": "Metro",
+     "name": "Suzhou Metro: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Suzhou_Metro",
+     "loc": "Suzhou, China",
+     "m": 19146.0,
+     "year": "2009–2012",
+     "yk": 2009
+    },
+    {
+     "type": "Metro",
+     "name": "Maskoŭskaja Line",
+     "wp": "https://en.wikipedia.org/wiki/Masko%C5%ADskaja_Line",
+     "loc": "Minsk Metro, Belarus (construction started at the time of Soviet Union)",
+     "m": 19100.0,
+     "year": "1984–2014",
+     "yk": 1984
+    },
+    {
+     "type": "Railway single track",
+     "name": "Vereina",
+     "wp": "https://en.wikipedia.org/wiki/Vereina_Tunnel",
+     "loc": "Silvretta, Switzerland",
+     "m": 19058.0,
+     "year": "1999",
+     "yk": 1999
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 4 (Ssangmun – Ichon)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 19000.0,
+     "year": "1980",
+     "yk": 1980
+    },
+    {
+     "type": "Wastewater",
+     "name": "Harbour Area Treatment Scheme (HATS) Stage 2",
+     "wp": "https://en.wikipedia.org/wiki/Harbour_Area_Treatment_Scheme",
+     "loc": "Hong Kong, China",
+     "m": 18800.0,
+     "year": "2015",
+     "yk": 2015
+    },
+    {
+     "type": "Railway",
+     "name": "Shin-Kanmon Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Shin-Kanmon_Tunnel",
+     "loc": "Kanmon Straits, Japan",
+     "m": 18713.0,
+     "year": "1975",
+     "yk": 1975
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Shiziping Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 18712.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Vaglia",
+     "wp": "https://en.wikipedia.org/wiki/Vaglia",
+     "loc": "Bologna – Firenze, Italy",
+     "m": 18711.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Baoxing Hydroelectric Power Station Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Qiaoqi_Dam",
+     "loc": "Sichuan, China",
+     "m": 18676.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Apennine Base Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Apennine_Base_Tunnel",
+     "loc": "Tuscan-Emilian Apennines, Italy",
+     "m": 18507.0,
+     "year": "1934",
+     "yk": 1934
+    },
+    {
+     "type": "Metro",
+     "name": "Obolonsko–Teremkivska line",
+     "wp": "https://en.wikipedia.org/wiki/Obolonsko%E2%80%93Teremkivska_line",
+     "loc": "Kyiv Metro, Ukraine (construction started at the time of Soviet Union)",
+     "m": 18480.0,
+     "year": "1976–2013",
+     "yk": 1976
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M3)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 18460.0,
+     "year": "2013–2022",
+     "yk": 2013
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Qinling Tunnel I-II",
+     "wp": null,
+     "loc": "Qin Mountains, China",
+     "m": 18460.0,
+     "year": "2000",
+     "yk": 2000
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Tatev Hydroelectric Power Station Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Tatev_Hydroelectric_Power_Station",
+     "loc": "Armenia (at the time of construction Soviet Union)",
+     "m": 18400.0,
+     "year": "1970",
+     "yk": 1970
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Yamate Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Yamate_Tunnel",
+     "loc": "Tokyo, Japan",
+     "m": 18200.0,
+     "year": "2015",
+     "yk": 2015
+    },
+    {
+     "type": "Railway",
+     "name": "South Taihangshan Tunnel",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 18125.0,
+     "year": "2014",
+     "yk": 2014
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 18110.0,
+     "year": "1995",
+     "yk": 1995
+    },
+    {
+     "type": "Metro",
+     "name": "Avtozavodskaya Line",
+     "wp": "https://en.wikipedia.org/wiki/A%C5%ADtazavodskaja_Line",
+     "loc": "Minsk Metro, Belarus (construction started at the time of Soviet Union)",
+     "m": 18100.0,
+     "year": "1990–2005",
+     "yk": 1990
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Zhongnanshan Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Zhongnanshan_Tunnel",
+     "loc": "Shaanxi, China",
+     "m": 18040.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Metro",
+     "name": "Line 2 (Athens Metro)",
+     "wp": "https://en.wikipedia.org/wiki/Line_2_(Athens_Metro)",
+     "loc": "Athens, Greece",
+     "m": 17900.0,
+     "year": "1991–2013",
+     "yk": 1991
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway: Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Beijing_Subway",
+     "loc": "Beijing, China",
+     "m": 17825.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Shuakhevi headrace and pressure tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Shuakhevi_Hydro_Power_Plant",
+     "loc": "Shuakhevi, Adjara, Georgia",
+     "m": 17800.0,
+     "year": "2013–2017",
+     "yk": 2013
+    },
+    {
+     "type": "Metro",
+     "name": "Ankara Metro (AKM-Koru)",
+     "wp": "https://en.wikipedia.org/wiki/Ankara_Metro",
+     "loc": "Ankara, Turkey",
+     "m": 19660.0,
+     "year": "1997–2014",
+     "yk": 1997
+    },
+    {
+     "type": "Road",
+     "name": "Jingpingshan",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 17500.0,
+     "year": "2008",
+     "yk": 2008
+    },
+    {
+     "type": "Metro",
+     "name": "Shenzhen Subway: Longgang Line",
+     "wp": "https://en.wikipedia.org/wiki/Shenzhen_Subway",
+     "loc": "Shenzhen, China",
+     "m": 17333.0,
+     "year": "2010–2011",
+     "yk": 2010
+    },
+    {
+     "type": "Metro",
+     "name": "Kholodnohirsko–Zavodska Line",
+     "wp": "https://en.wikipedia.org/wiki/Kholodnohirsko%E2%80%93Zavodska_Line",
+     "loc": "Kharkiv Metro, Ukraine (at the time of construction Soviet Union)",
+     "m": 17300.0,
+     "year": "1975–1978",
+     "yk": 1975
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Shinbundang Line",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Subway",
+     "loc": "Seoul and Seongnam in South Korea",
+     "m": 17300.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Water supply",
+     "name": "Mavi Tünel (Blue Tunnel)",
+     "wp": "https://en.wikipedia.org/wiki/Blue_Tunnel_Project",
+     "loc": "Konya, Turkey",
+     "m": 17034.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Road",
+     "name": "Gotthard Road Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Gotthard_Road_Tunnel",
+     "loc": "Lepontine Alps, Switzerland",
+     "m": 16918.0,
+     "year": "1980",
+     "yk": 1980
+    },
+    {
+     "type": "Metro",
+     "name": "İzmir Metro Line M1",
+     "wp": "https://en.wikipedia.org/wiki/M1_(%C4%B0zmir_Metro)",
+     "loc": "İzmir, Turkey",
+     "m": 16900.0,
+     "year": "2000–2023",
+     "yk": 2000
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro: Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou_Metro",
+     "loc": "Guangzhou, China",
+     "m": 16790.0,
+     "year": "2005",
+     "yk": 2005
+    },
+    {
+     "type": "Metro",
+     "name": "Barcelona Metro: Line 4",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona_Metro",
+     "loc": "Barcelona, Spain",
+     "m": 16700.0,
+     "year": "1929–1999",
+     "yk": 1929
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 2 (Jamsil – Sillim)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 16700.0,
+     "year": "1980–1984",
+     "yk": 1980
+    },
+    {
+     "type": "Metro",
+     "name": "Barcelona Metro: Line 3",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona_Metro",
+     "loc": "Barcelona, Spain",
+     "m": 16600.0,
+     "year": "1924–2001",
+     "yk": 1924
+    },
+    {
+     "type": "Metro",
+     "name": "Barcelona Metro: Line 5",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona_Metro",
+     "loc": "Barcelona, Spain",
+     "m": 16600.0,
+     "year": "1959–1983",
+     "yk": 1959
+    },
+    {
+     "type": "Water supply",
+     "name": "Murrumbidgee-Eucumbene Tunnel",
+     "wp": null,
+     "loc": "New South Wales, Australia",
+     "m": 16600.0,
+     "year": "1961",
+     "yk": 1961
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M2)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 16500.0,
+     "year": "2000–2009",
+     "yk": 2000
+    },
+    {
+     "type": "Metro",
+     "name": "Beijing Subway: Line 9",
+     "wp": "https://en.wikipedia.org/wiki/Beijing_Subway",
+     "loc": "Beijing, China",
+     "m": 16500.0,
+     "year": "2011–2012",
+     "yk": 2011
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Jinkang Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 16490.0,
+     "year": "2006",
+     "yk": 2006
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 8",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 16467.0,
+     "year": "1998–2007",
+     "yk": 1998
+    },
+    {
+     "type": "Metro",
+     "name": "Guangzhou Metro: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou_Metro",
+     "loc": "Guangzhou, China",
+     "m": 16449.0,
+     "year": "1997",
+     "yk": 1997
+    },
+    {
+     "type": "Metro",
+     "name": "Madrid Metro: Line 3",
+     "wp": "https://en.wikipedia.org/wiki/Madrid_Metro",
+     "loc": "Madrid, Spain",
+     "m": 16424.0,
+     "year": "1939–2007",
+     "yk": 1939
+    },
+    {
+     "type": "Railway",
+     "name": "Rokkō Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Rokk%C5%8D_Tunnel",
+     "loc": "Mount Rokkō, Japan",
+     "m": 16250.0,
+     "year": "1972",
+     "yk": 1972
+    },
+    {
+     "type": "Railway",
+     "name": "Solan Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Solan_Tunnel",
+     "loc": "Taebaek, Gangwon-do, South Korea",
+     "m": 16240.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Hydroelectric twin tube",
+     "name": "Kemano T1 and T2",
+     "wp": "https://en.wikipedia.org/wiki/Kemano_Generating_Station",
+     "loc": "Kemano, Canada",
+     "m": 16000.0,
+     "year": "1954; 2022",
+     "yk": 1954
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 7 (Suraksan – Konkuk University)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 16000.0,
+     "year": "1996",
+     "yk": 1996
+    },
+    {
+     "type": "Railway",
+     "name": "Münsterertunnel [ de ]",
+     "wp": null,
+     "loc": "Tyrol, Austria",
+     "m": 15990.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Railway",
+     "name": "Xiangshan Tunnel 象山隧道",
+     "wp": null,
+     "loc": "Fujian, China",
+     "m": 15917.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Railway",
+     "name": "Terfenertunnel [ de ]",
+     "wp": null,
+     "loc": "Tyrol, Austria",
+     "m": 15840.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Former railway",
+     "name": "Henderson Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Henderson_Tunnel",
+     "loc": "Front Range, United States",
+     "m": 15800.0,
+     "year": "1976",
+     "yk": 1976
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M9)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 15800.0,
+     "year": "2013–2024",
+     "yk": 2013
+    },
+    {
+     "type": "Water supply",
+     "name": "Pandaoling Tunnel, Datong River Diversion to Shaanxi Project",
+     "wp": null,
+     "loc": "Shaanxi, China",
+     "m": 15723.0,
+     "year": "1994",
+     "yk": 1994
+    },
+    {
+     "type": "Metro",
+     "name": "Copenhagen Metro: City Circle Line",
+     "wp": "https://en.wikipedia.org/wiki/Copenhagen_Metro",
+     "loc": "Denmark",
+     "m": 15500.0,
+     "year": "2019",
+     "yk": 2019
+    },
+    {
+     "type": "Metro",
+     "name": "Budapest Metro: Line 3",
+     "wp": "https://en.wikipedia.org/wiki/Line_3_(Budapest_Metro)",
+     "loc": "Hungary",
+     "m": 15500.0,
+     "year": "1976–1990",
+     "yk": 1976
+    },
+    {
+     "type": "Railway single track",
+     "name": "Furka Base",
+     "wp": "https://en.wikipedia.org/wiki/Furka_Base_Tunnel",
+     "loc": "Urner Alps, Switzerland",
+     "m": 15442.0,
+     "year": "1982",
+     "yk": 1982
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Ceneri Base Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Ceneri_Base_Tunnel",
+     "loc": "Lepontine Alps, Switzerland",
+     "m": 15400.0,
+     "year": "2020",
+     "yk": 2020
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 3 (Gupabal – Geumho)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Metropolitan_Subway",
+     "loc": "Seoul, South Korea",
+     "m": 15400.0,
+     "year": "1985",
+     "yk": 1985
+    },
+    {
+     "type": "Metro",
+     "name": "Tianjin Subway: Line 1",
+     "wp": "https://en.wikipedia.org/wiki/Tianjin_Subway",
+     "loc": "Tianjin, China",
+     "m": 15378.0,
+     "year": "1976–2006",
+     "yk": 1976
+    },
+    {
+     "type": "Railway",
+     "name": "Haruna Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Haruna_Tunnel",
+     "loc": "Gunma Prefecture, Japan",
+     "m": 15350.0,
+     "year": "1982",
+     "yk": 1982
+    },
+    {
+     "type": "Railway single track",
+     "name": "Severomuysky Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Severomuysky_Tunnel",
+     "loc": "Severomuysky Range, Russia (construction started at the time of Soviet Union)",
+     "m": 15343.0,
+     "year": "2003",
+     "yk": 2003
+    },
+    {
+     "type": "Wastewater",
+     "name": "Deer Island Outfall Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Deer_Island_Waste_Water_Treatment_Plant",
+     "loc": "Deer Island, Boston, Massachusetts, United States",
+     "m": 15290.0,
+     "year": "2000",
+     "yk": 2000
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Firenzuola",
+     "wp": "https://en.wikipedia.org/wiki/Firenzuola",
+     "loc": "Bologna – Firenze, Italy",
+     "m": 15285.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Inguri Hydroelectric Power Station Water Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Inguri_Dam",
+     "loc": "Georgia (at the time of construction Soviet Union)",
+     "m": 15279.0,
+     "year": "1978",
+     "yk": 1978
+    },
+    {
+     "type": "Metro",
+     "name": "Shanghai Subway: Line 2",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Subway",
+     "loc": "Shanghai, China",
+     "m": 15274.0,
+     "year": "2000",
+     "yk": 2000
+    },
+    {
+     "type": "Water supply",
+     "name": "Jinquidi Tunnel, Niulan River Diversion to Dianchi",
+     "wp": null,
+     "loc": "Yunnan, China",
+     "m": 15257.0,
+     "year": "2013",
+     "yk": 2013
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Baotan Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Guangxi, China",
+     "m": 15200.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Railway",
+     "name": "Gorigamine Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Gorigamine_Tunnel",
+     "loc": "Nagano Prefecture, Japan",
+     "m": 15175.0,
+     "year": "1997",
+     "yk": 1997
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Xuecheng Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Sichuan, China",
+     "m": 15174.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Railway single track",
+     "name": "Monte Santomarco",
+     "wp": "https://en.wikipedia.org/wiki/Monte_Santomarco_Tunnel",
+     "loc": "Paola – Cosenza, Italy",
+     "m": 15040.0,
+     "year": "1987",
+     "yk": 1987
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Gotthard Rail Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Gotthard_Rail_Tunnel",
+     "loc": "Lepontine Alps, Switzerland",
+     "m": 15003.0,
+     "year": "1882",
+     "yk": 1882
+    },
+    {
+     "type": "Metro",
+     "name": "Gwangju Metro: Line 1 (Sotae station – Dosan station)",
+     "wp": "https://en.wikipedia.org/wiki/Gwangju_Metro",
+     "loc": "Gwangju, South Korea",
+     "m": 15000.0,
+     "year": "2004",
+     "yk": 2004
+    },
+    {
+     "type": "Railway",
+     "name": "Nakayama Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Nakayama_Tunnel",
+     "loc": "Gunma Prefecture, Japan",
+     "m": 14857.0,
+     "year": "1982",
+     "yk": 1982
+    },
+    {
+     "type": "Water supply",
+     "name": "Dangara Irrigation Tunnel",
+     "wp": null,
+     "loc": "Nurek, Tajikistan (at the time of construction Soviet Union)",
+     "m": 14800.0,
+     "year": "1987",
+     "yk": 1987
+    },
+    {
+     "type": "Railway",
+     "name": "Cuajone-El Sargento",
+     "wp": null,
+     "loc": "Ilo-Toquepala / Cuajone Industrial Railroad – Southern Peru Copper Corporation, Peru",
+     "m": 14724.0,
+     "year": "1975",
+     "yk": 1975
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Mount Macdonald Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Macdonald_Tunnel",
+     "loc": "Rogers Pass, Glacier National Park, Canada",
+     "m": 14723.0,
+     "year": "1989",
+     "yk": 1989
+    },
+    {
+     "type": "Railway (maglev)",
+     "name": "Misaka Sasago Tunnel",
+     "wp": null,
+     "loc": "Yamanashi, Japan",
+     "m": 14613.0,
+     "year": "1996",
+     "yk": 1996
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Lötschberg Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/L%C3%B6tschberg_Tunnel",
+     "loc": "Bernese Alps, Switzerland",
+     "m": 14612.0,
+     "year": "1913",
+     "yk": 1913
+    },
+    {
+     "type": "Water supply",
+     "name": "Caoe River Diversion Project",
+     "wp": null,
+     "loc": "Zhejiang, China",
+     "m": 14600.0,
+     "year": "2011",
+     "yk": 2011
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Romerike Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Romerike_Tunnel",
+     "loc": "Oslo – Lillestrøm, Norway",
+     "m": 14580.0,
+     "year": "1999",
+     "yk": 1999
+    },
+    {
+     "type": "Railway",
+     "name": "Fajiushan Tunnel",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 14573.0,
+     "year": "2014",
+     "yk": 2014
+    },
+    {
+     "type": "Water supply",
+     "name": "Snowy-Geehi Tunnel",
+     "wp": null,
+     "loc": "New South Wales, Australia",
+     "m": 14500.0,
+     "year": "1966",
+     "yk": 1966
+    },
+    {
+     "type": "Metro",
+     "name": "Baku Metro (Green Line)",
+     "wp": "https://en.wikipedia.org/wiki/Baku_Metro",
+     "loc": "Baku Azerbaijan",
+     "m": 14500.0,
+     "year": "1976–2011",
+     "yk": 1976
+    },
+    {
+     "type": "Metro",
+     "name": "Seoul Subway: Line 4 (Isu – Beomgye)",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_Subway",
+     "loc": "Seoul, Gwacheon and Anyang in South Korea",
+     "m": 14500.0,
+     "year": "1980–1994",
+     "yk": 1980
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Zigana Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Zigana_Tunnel_(2023)",
+     "loc": "Torul – Maçka, Turkey",
+     "m": 14481.0,
+     "year": "2023",
+     "yk": 2023
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Jisha Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Yunnan, China",
+     "m": 14467.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Ryfylke Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Ryfylke_Tunnel",
+     "loc": "Stavanger – Strand, Norway",
+     "m": 14400.0,
+     "year": "2019",
+     "yk": 2019
+    },
+    {
+     "type": "Water supply",
+     "name": "#6 Tunnel, Yellow River Diversion to Shanxi South Line",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 14400.0,
+     "year": "2002",
+     "yk": 2002
+    },
+    {
+     "type": "Water supply",
+     "name": "Ala Mountain Pass Water Supply Project",
+     "wp": null,
+     "loc": "Xinjiang, China",
+     "m": 14346.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Ovit Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Ovit_Tunnel",
+     "loc": "Erzurum Province – Rize Province, Turkey",
+     "m": 14346.0,
+     "year": "2018",
+     "yk": 2018
+    },
+    {
+     "type": "Metro",
+     "name": "Stockholm Metro: Tunnelbana 3 (Blue Line) Kungsträdgården – Hjulsta",
+     "wp": "https://en.wikipedia.org/wiki/Stockholm_Metro",
+     "loc": "Stockholm, Sweden",
+     "m": 14300.0,
+     "year": "1975–1977",
+     "yk": 1975
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Dayaoshan Tunnel",
+     "wp": null,
+     "loc": "Nanling Mountains, China",
+     "m": 14294.0,
+     "year": "1987",
+     "yk": 1987
+    },
+    {
+     "type": "Metro",
+     "name": "Istanbul Metro (Line M8)",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+     "loc": "Istanbul, Turkey",
+     "m": 14270.0,
+     "year": "2023",
+     "yk": 2023
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Zaramag Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Ardon River, North Ossetia, Russia",
+     "m": 14226.0,
+     "year": "2015",
+     "yk": 2015
+    },
+    {
+     "type": "Water supply",
+     "name": "Tooma-Tumut Tunnel",
+     "wp": null,
+     "loc": "New South Wales, Australia",
+     "m": 14200.0,
+     "year": "1961",
+     "yk": 1961
+    },
+    {
+     "type": "Metro",
+     "name": "Metro Lisbon – Blue (Seagull) Line",
+     "wp": "https://en.wikipedia.org/wiki/Lisbon_Metro",
+     "loc": "Lisbon, Portugal",
+     "m": 14000.0,
+     "year": "1959–2007",
+     "yk": 1959
+    },
+    {
+     "type": "Metro",
+     "name": "MTR – Island line (West of Heng Fa Chuen)",
+     "wp": "https://en.wikipedia.org/wiki/Island_line_(MTR)",
+     "loc": "Hong Kong, China (construction started at the time of British Hong Kong)",
+     "m": 14000.0,
+     "year": "1985–2014",
+     "yk": 1985
+    },
+    {
+     "type": "Road",
+     "name": "Arlberg Road Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Arlberg_Road_Tunnel",
+     "loc": "Arlberg, Austria",
+     "m": 13972.0,
+     "year": "1978",
+     "yk": 1978
+    },
+    {
+     "type": "Water supply",
+     "name": "Shanggongshan Tunnel, Zhangjiuhe Water Supply Project",
+     "wp": null,
+     "loc": "Yunnan, China",
+     "m": 13941.0,
+     "year": "2007",
+     "yk": 2007
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Dayingshan #4 Hydroelectric Power Station Water Tunnel",
+     "wp": null,
+     "loc": "Yunnan, China",
+     "m": 13932.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Railway",
+     "name": "Hokuriku Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Hokuriku_Tunnel",
+     "loc": "Fukui Prefecture, Japan",
+     "m": 13870.0,
+     "year": "1962",
+     "yk": 1962
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Xiapu Tunnel",
+     "wp": null,
+     "loc": "Fujian, China",
+     "m": 13838.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Yesanguan Tunnel",
+     "wp": null,
+     "loc": "Hubei, China",
+     "m": 13838.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Hydroelectric",
+     "name": "Centrala Hidroelectrică Lotru-Ciunget",
+     "wp": null,
+     "loc": "Ciungetu, Romania",
+     "m": 13719.0,
+     "year": "1972",
+     "yk": 1972
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Fréjus (Mont Cenis)",
+     "wp": "https://en.wikipedia.org/wiki/Fr%C3%A9jus_Rail_Tunnel",
+     "loc": "Alps, France/Italy (construction started in the Kingdom of Sardinia)",
+     "m": 13657.0,
+     "year": "1871",
+     "yk": 1871
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Xishan Tunnel",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 13654.0,
+     "year": "2012",
+     "yk": 2012
+    },
+    {
+     "type": "Railway single tube",
+     "name": "North Tianshan Tunnel",
+     "wp": null,
+     "loc": "Xinjiang, China",
+     "m": 13610.0,
+     "year": "2009",
+     "yk": 2009
+    },
+    {
+     "type": "Railway",
+     "name": "Marmaray",
+     "wp": "https://en.wikipedia.org/wiki/Marmaray",
+     "loc": "Istanbul, Turkey",
+     "m": 13600.0,
+     "year": "2013",
+     "yk": 2013
+    },
+    {
+     "type": "Railway single track",
+     "name": "Savio Rail Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Savio_Rail_Tunnel",
+     "loc": "Helsinki – Kerava, Finland",
+     "m": 13575.0,
+     "year": "2008",
+     "yk": 2008
+    },
+    {
+     "type": "Metro",
+     "name": "Busan Metro: Line 3 (Suyeong – Deokcheon)",
+     "wp": "https://en.wikipedia.org/wiki/Busan_Metro",
+     "loc": "Busan, South Korea",
+     "m": 13500.0,
+     "year": "2005",
+     "yk": 2005
+    },
+    {
+     "type": "Railway twin tube",
+     "name": "Shin Shimizu Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Shimizu_Tunnel",
+     "loc": "Mount Tanigawa, Japan",
+     "m": 13500.0,
+     "year": "1967",
+     "yk": 1967
+    },
+    {
+     "type": "Road",
+     "name": "Mount Erlang Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Erlang_Tunnel",
+     "loc": "Sichuan, China",
+     "m": 13433.0,
+     "year": "2018",
+     "yk": 2018
+    },
+    {
+     "type": "Railway single track",
+     "name": "Hex River Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Hex_River_Tunnel",
+     "loc": "Hex River Pass, South Africa",
+     "m": 13400.0,
+     "year": "1989",
+     "yk": 1989
+    },
+    {
+     "type": "Railway",
+     "name": "Wonhyo Tunnel",
+     "wp": null,
+     "loc": "Ulsan, South Korea",
+     "m": 13270.0,
+     "year": "2010",
+     "yk": 2010
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Dabieshan Tunnel",
+     "wp": null,
+     "loc": "Hubei, China",
+     "m": 13256.0,
+     "year": "2008",
+     "yk": 2008
+    },
+    {
+     "type": "Railway",
+     "name": "Schlern Tunnel",
+     "wp": null,
+     "loc": "South Tyrol, Italy",
+     "m": 13159.0,
+     "year": "1993",
+     "yk": 1993
+    },
+    {
+     "type": "Railway single tube",
+     "name": "Caponero-Capoverde",
+     "wp": "https://en.wikipedia.org/wiki/Genoa-Ventimiglia_railway_line",
+     "loc": "Genova – Ventimiglia, Italy",
+     "m": 13135.0,
+     "year": "2001",
+     "yk": 2001
+    },
+    {
+     "type": "Road twin tube",
+     "name": "Hongtiguan Tunnel",
+     "wp": null,
+     "loc": "Shanxi, China",
+     "m": 13122.0,
+     "year": "2013",
+     "yk": 2013
+    },
+    {
+     "type": "Metro",
+     "name": "Barcelona Metro line 2",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona_Metro_line_2",
+     "loc": "Barcelona, Spain",
+     "m": 13100.0,
+     "year": "1985–1997",
+     "yk": 1985
+    },
+    {
+     "type": "Railway",
+     "name": "Aki Tunnel",
+     "wp": "https://en.wikipedia.org/wiki/Aki_Tunnel",
+     "loc": "Hiroshima Prefecture, Japan",
+     "m": 13030.0,
+     "year": "1975",
+     "yk": 1975
+    }
+   ]
+  },
+  {
+   "id": "tr-tunnels-type",
+   "heading": "By type",
+   "note": "Counted from the table.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "type",
+     "label": "Type"
+    },
+    {
+     "k": "n",
+     "label": "Tunnels",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "type": "Metro",
+     "n": 130
+    },
+    {
+     "type": "Water supply",
+     "n": 38
+    },
+    {
+     "type": "Railway",
+     "n": 26
+    },
+    {
+     "type": "Hydroelectric",
+     "n": 19
+    },
+    {
+     "type": "Railway single tube",
+     "n": 19
+    },
+    {
+     "type": "Railway twin tube",
+     "n": 15
+    },
+    {
+     "type": "Road twin tube",
+     "n": 8
+    },
+    {
+     "type": "Railway single track",
+     "n": 7
+    },
+    {
+     "type": "Wastewater",
+     "n": 7
+    },
+    {
+     "type": "Road",
+     "n": 6
+    },
+    {
+     "type": "Electric power transmission tunnel",
+     "n": 1
+    },
+    {
+     "type": "Former railway",
+     "n": 1
+    },
+    {
+     "type": "Hydroelectric twin tube",
+     "n": 1
+    },
+    {
+     "type": "Particle accelerator",
+     "n": 1
+    },
+    {
+     "type": "Particle accelerator (incomplete)",
+     "n": 1
+    },
+    {
+     "type": "Railway (maglev)",
+     "n": 1
+    },
+    {
+     "type": "Waste-water",
+     "n": 1
+    },
+    {
+     "type": "Water supply & hydroelectric",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "eng-suspension-bridges.html",
+   "Suspension Bridges"
+  ],
+  [
+   "eng-tallest-buildings.html",
+   "The Tallest Buildings"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of longest tunnels",
+   "https://en.wikipedia.org/wiki/List_of_longest_tunnels"
+  ]
+ ]
+}

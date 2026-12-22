@@ -105,6 +105,9 @@ HOOKS = {
  'food-coffee-production': 'Brazil produced about 31% of the world\'s green coffee in 2023. Where does the rest come from?',
  'food-wine-production': 'Italy made 5,088,500 tonnes of wine in 2021, more than any other country. Which countries come next?',
  'food-national-dishes': 'Couscous, paella, kabuli palaw: which dishes have been suggested as national dishes, and for which countries?',
+ 'food-cocoa-production': 'Ivory Coast grew 1,890,442 tonnes of cocoa beans in 2024. Which country came second?',
+ 'food-rice-production': 'India and China grew two thirds of the world\u2019s rice in 2022. Who comes next?',
+ 'food-potato-production': 'China grows a quarter of the world\u2019s potatoes. Which European country is in the top three?',
  # 10 Earth, Oceans & Climate
  'astral': 'Earth\'s seasons come from its tilted axis, not from its distance to the Sun. How does the planet move through a year?',
  'earth-summits-8000': 'Every summit on Earth higher than 8,000 metres stands in the Himalaya or the Karakoram of Asia. How do they compare?',
@@ -127,6 +130,9 @@ HOOKS = {
  'airport-terminal': 'Some airports serve more than 80 million passengers a year. How are terminals designed to move them?',
  'airports-atlas': 'Every major airport has a three-letter IATA code. Can you guess the airport from its code?',
  'departures': 'A long-haul flight crosses several time zones. Where would you fly today?',
+ 'eng-tallest-buildings': 'The Burj Khalifa stands 828 metres tall. How many buildings top 350 metres?',
+ 'eng-suspension-bridges': 'The 1915 \u00c7anakkale Bridge spans 2,023 metres. Which bridges held the record before it?',
+ 'eng-longest-tunnels': 'The Delaware Aqueduct runs for 137 kilometres. How long is the longest railway tunnel?',
  # 13 Time Machine & Chronicles
  'time-machine': 'Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. Which other dates surprise you?',
  'chronicle-corridor': 'History is written from records that survived. What did each age leave behind?',
@@ -135,6 +141,9 @@ HOOKS = {
  'time-oldest-universities': 'Teaching began in Bologna around 1088. Which other universities founded by 1500 are still running?',
  'time-largest-cities': 'In 7000 BC the largest settlement held about 1,000 to 2,000 people; in AD 2000 it was Tokyo, with 26 million. Which cities led in between?',
  'time-far-future': 'Around 4200 CE, Gamma Cephei will replace Polaris as the northern pole star. What else lies ahead?',
+ 'time-longest-reigns': 'Louis XIV reigned over France for 72 years and 110 days. Which monarchs come closest?',
+ 'time-oldest-buildings': 'A tower at Tell Qaramel in Syria is dated to about 10,650 BCE. Which other buildings have kept their walls and roofs?',
+ 'time-egyptian-pyramids': 'The Great Pyramid of Giza stands 146.6 metres tall. How do the other pyramids of Egypt measure up?',
  # 14 Visual Arts & World Museum of Antiquities
  'gallery': 'Many ancient Greek marble statues were once brightly painted. What did the masterworks look like when they were new?',
  'art-paintings-prices': 'A painting attributed to Leonardo da Vinci sold for $450.3 million in 2017. Which other paintings have sold for record sums?',
@@ -222,6 +231,9 @@ HOOKS = {
  'tech-transistors': 'The Intel 4004 of 1971 held 2,250 transistors. How many does a chip hold today?',
  'tech-game-consoles': 'The PlayStation 2 sold 160 million units and the Nintendo Switch 157.2 million. Which consoles come next?',
  'tech-video-games': 'Is the best-selling video game Tetris, at 520 million copies across all its versions, or Minecraft, at over 425 million?',
+ 'tech-best-selling-phones': 'Two plain Nokia phones each sold more than 250 million. Which smartphone comes closest?',
+ 'tech-largest-companies': 'Apple took in US$416.2 billion in the 2026 list. Which tech company made the biggest profit?',
+ 'tech-programming-languages': 'Ada Lovelace\u2019s Note G is dated 1843. Which decade gave us the most new languages?',
  'psychology-lab': 'The colour you see depends on what surrounds it, so two identical greys can look different. Can you trust your own eyes?',
  'body-bones': 'The hands and feet hold 106 of the 206 bones in the adult skeleton. Which bones are they?',
  'body-hormones': 'The anterior pituitary is named as the source of 8 of the 77 hormones in the list of human hormones. What do they control?',
@@ -237,4 +249,7 @@ HOOKS = {
  'econ-valuable-brands': 'One ranking puts Google first and two put Apple first. Which brands make every top ten?',
  'econ-largest-companies': 'Amazon took in US$717 billion in a year. Which companies employ the most people?',
  'destinations': 'Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?',
+ 'travel-tourist-arrivals': 'France received 102.0 million international visitors in 2024. Which countries come next?',
+ 'travel-museums': 'The Palace Museum in Beijing had 19,000,000 visitors in 2025. Which museums draw the biggest crowds?',
+ 'travel-city-visitors': 'Bangkok received 30.3 million international visitors in 2025. Which cities follow?',
 }

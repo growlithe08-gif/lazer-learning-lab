@@ -78,7 +78,7 @@ if m:
         'Figures come from the English Wikipedia list of largest art museums (revision of 4 December 2026), read on %s. It counts gallery space only, not the whole building, and includes a museum only where a reliable source publishes the figure, so some large museums are missing. Museums with equal space share a rank.' % READ,
         [{'id': 'tr-largest', 'heading': 'Gallery space', 'note': 'Ranked by gallery space in square metres. Tap a heading to sort by the year a museum was founded.', 'sort': 'area',
           'cols': [{'k': 'rank', 'label': 'Rank', 'num': True}, {'k': 'name', 'label': 'Museum', 'link': 'wp'}, {'k': 'city', 'label': 'City'}, {'k': 'country', 'label': 'Country'},
-                   {'k': 'area', 'label': 'Gallery space (m\u00b2)', 'num': True, 'best': 'max'}, {'k': 'est', 'label': 'Founded', 'num': True, 'best': 'min'}], 'rows': rows}],
+                   {'k': 'area', 'label': 'Gallery space (m\u00b2)', 'num': True, 'best': 'max'}, {'k': 'est', 'label': 'Founded', 'plain': True, 'num': True, 'best': 'min'}], 'rows': rows}],
         [('art-museums-visited.html', 'The Most-Visited Art Museums'), ('gallery.html', 'World Museum')], [WP('List of largest art museums')]))
 
 # ---- Tallest statues: "List of tallest statues", section Existing (revision of 19 Dec 2026)

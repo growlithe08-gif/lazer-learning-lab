@@ -161,18 +161,18 @@ ROOMS = {
     1: 'solar-system milky-way observatory cosmic-scale-universe cosmos-meteor-showers cosmos-impact-craters cosmos-space-telescopes cosmos-largest-stars',
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity',
     3: 'animals animals-az animal-atlas animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds',
-    4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games',
+    4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games tech-best-selling-phones tech-largest-companies tech-programming-languages',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam',
-    9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes',
+    9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death med-life-expectancy med-child-mortality med-doctors',
-    12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',
-    13: 'time-machine chronicle-corridor history-periods time-oldest-cities time-oldest-universities time-largest-cities time-far-future',
+    12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures eng-tallest-buildings eng-suspension-bridges eng-longest-tunnels',
+    13: 'time-machine chronicle-corridor history-periods time-oldest-cities time-oldest-universities time-largest-cities time-far-future time-longest-reigns time-oldest-buildings time-egyptian-pyramids',
     14: 'gallery art-paintings-prices art-museums-visited art-museums-largest art-statues-tallest art-sculpture-prices art-photo-prices art-stolen-paintings art-monoliths art-egypt-pyramids',
     15: ('awards oscars-ledger screen-archive awards-ceremonies awards-30-master awards-eight-rooms awards-eight-histories awards-research-overview '
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '
@@ -180,7 +180,7 @@ ROOMS = {
          'awards-2024-2025-film-source-check awards-pritzker-chronicle'),
     16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending',
     17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies econ-oldest-companies econ-valuable-brands econ-largest-companies',
-    18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations',
+    18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations travel-tourist-arrivals travel-museums travel-city-visitors',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
     20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours',
     21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts law-un-members law-rome-statute law-security-council',

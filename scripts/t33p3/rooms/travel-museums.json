@@ -1,0 +1,820 @@
+{
+ "slug": "travel-museums",
+ "wing": 18,
+ "title": "The Most Visited Museums",
+ "desc": "The 82 museums in the world with the most visitors, with their latest yearly attendance, city and country, and a count by country, from the English Wikipedia list of most-visited museums.",
+ "read": "22 December 2026",
+ "lede": "The Palace Museum in Beijing had 19,000,000 visitors in 2025, more than any other museum in the English Wikipedia article List of most-visited museums, and Beijing’s Summer Palace came second with 17,381,000. The Louvre in Paris is the most visited museum outside China, with 9,000,000. China has 18 of the 82 museums in the table and the United States 17.",
+ "notice": "Every row comes from the table in the English Wikipedia article List of most-visited museums (revision of 17 December 2026), read on 22 December 2026. Attendance is the latest figure the article gives, with its year; 24 of the figures are for 2025, and the article notes that most figures for Britain and the Asia-Pacific are for financial years, from April to March. The article’s introduction says most palace museums are left out, yet its table includes the Palace Museum and the Summer Palace; the table is shown as it stands. The list is sorted here by attendance.",
+ "tables": [
+  {
+   "id": "tr-museums",
+   "heading": "The most visited museums",
+   "note": "Most visitors first. Tap a column to sort by it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Museum",
+     "link": "wp"
+    },
+    {
+     "k": "v",
+     "label": "Visitors",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "yr",
+     "label": "Year"
+    },
+    {
+     "k": "city",
+     "label": "City"
+    },
+    {
+     "k": "where",
+     "label": "Country"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Palace Museum",
+     "wp": "https://en.wikipedia.org/wiki/Palace_Museum",
+     "v": 19000000.0,
+     "yr": "2025",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "Summer Palace",
+     "wp": "https://en.wikipedia.org/wiki/Summer_Palace",
+     "v": 17381000.0,
+     "yr": "2025",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "Emperor Qin Shihuang’s Museum",
+     "wp": null,
+     "v": 10970000.0,
+     "yr": "2025",
+     "city": "Xi’an",
+     "where": "China"
+    },
+    {
+     "name": "Louvre",
+     "wp": "https://en.wikipedia.org/wiki/Louvre",
+     "v": 9000000.0,
+     "yr": "2025",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "Palace of Versailles",
+     "wp": "https://en.wikipedia.org/wiki/Palace_of_Versailles",
+     "v": 8400000.0,
+     "yr": "2025",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "Nanshan Museum",
+     "wp": "https://en.wikipedia.org/wiki/Nanshan_Museum",
+     "v": 7455000.0,
+     "yr": "2025",
+     "city": "Shenzhen",
+     "where": "China"
+    },
+    {
+     "name": "Natural History Museum",
+     "wp": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+     "v": 7117000.0,
+     "yr": "2025",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Vatican Museums",
+     "wp": "https://en.wikipedia.org/wiki/Vatican_Museums",
+     "v": 6934000.0,
+     "yr": "2025",
+     "city": "Vatican City",
+     "where": "Vatican"
+    },
+    {
+     "name": "Opium War Museum",
+     "wp": "https://en.wikipedia.org/wiki/Opium_War_Museum",
+     "v": 6929000.0,
+     "yr": "2025",
+     "city": "Dongguan",
+     "where": "China"
+    },
+    {
+     "name": "National Museum of China",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_China",
+     "v": 6900000.0,
+     "yr": "2025",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "Gyeongbokgung Palace",
+     "wp": "https://en.wikipedia.org/wiki/Gyeongbokgung_Palace",
+     "v": 6887000.0,
+     "yr": "2025",
+     "city": "Seoul",
+     "where": "South Korea"
+    },
+    {
+     "name": "National Museum of Korea",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Korea",
+     "v": 6507483.0,
+     "yr": "2025",
+     "city": "Seoul",
+     "where": "South Korea"
+    },
+    {
+     "name": "British Museum",
+     "wp": "https://en.wikipedia.org/wiki/British_Museum",
+     "v": 6440120.0,
+     "yr": "2025",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Prince Gong's Mansion",
+     "wp": "https://en.wikipedia.org/wiki/Prince_Gong's_Mansion",
+     "v": 6120000.0,
+     "yr": "2025",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "Sanxingdui Museum",
+     "wp": "https://en.wikipedia.org/wiki/Sanxingdui_Museum",
+     "v": 6080000.0,
+     "yr": "2025",
+     "city": "Guanghan",
+     "where": "China"
+    },
+    {
+     "name": "Chengdu Wuhou Shrine Museum",
+     "wp": null,
+     "v": 6030000.0,
+     "yr": "2025",
+     "city": "Chengdu",
+     "where": "China"
+    },
+    {
+     "name": "Metropolitan Museum of Art",
+     "wp": "https://en.wikipedia.org/wiki/Metropolitan_Museum_of_Art",
+     "v": 5984091.0,
+     "yr": "2025",
+     "city": "New York City",
+     "where": "United States"
+    },
+    {
+     "name": "Nanjing Museum",
+     "wp": "https://en.wikipedia.org/wiki/Nanjing_Museum",
+     "v": 5860000.0,
+     "yr": "2025",
+     "city": "Nanjing",
+     "where": "China"
+    },
+    {
+     "name": "Shenyang Palace Museum",
+     "wp": "https://en.wikipedia.org/wiki/Shenyang_Palace_Museum",
+     "v": 5852000.0,
+     "yr": "2025",
+     "city": "Shenyang",
+     "where": "China"
+    },
+    {
+     "name": "China Science and Technology Museum",
+     "wp": "https://en.wikipedia.org/wiki/China_Science_and_Technology_Museum",
+     "v": 5530000.0,
+     "yr": "2025",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "American Museum of Natural History",
+     "wp": "https://en.wikipedia.org/wiki/American_Museum_of_Natural_History",
+     "v": 5400000.0,
+     "yr": "2024",
+     "city": "New York City",
+     "where": "United States"
+    },
+    {
+     "name": "State Russian Museum",
+     "wp": "https://en.wikipedia.org/wiki/State_Russian_Museum",
+     "v": 5087276.0,
+     "yr": "2025",
+     "city": "Saint Petersburg",
+     "where": "Russia"
+    },
+    {
+     "name": "Tate Modern",
+     "wp": "https://en.wikipedia.org/wiki/Tate_Modern",
+     "v": 4603025.0,
+     "yr": "2024",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Hubei Provincial Museum",
+     "wp": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum",
+     "v": 4356943.0,
+     "yr": "2024",
+     "city": "Wuhan",
+     "where": "China"
+    },
+    {
+     "name": "Shanghai Museum East",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai_Museum_East",
+     "v": 4230000.0,
+     "yr": "2024",
+     "city": "Shanghai",
+     "where": "China"
+    },
+    {
+     "name": "National Gallery of Art",
+     "wp": "https://en.wikipedia.org/wiki/National_Gallery_of_Art",
+     "v": 3936543.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "National Museum of Natural History",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History",
+     "v": 3900000.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "State Hermitage Museum",
+     "wp": "https://en.wikipedia.org/wiki/State_Hermitage_Museum",
+     "v": 3846375.0,
+     "yr": "2025",
+     "city": "Saint Petersburg",
+     "where": "Russia"
+    },
+    {
+     "name": "Musée d'Orsay",
+     "wp": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay",
+     "v": 3751000.0,
+     "yr": "2024",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "National Museum of Anthropology",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Mexico)",
+     "v": 3700000.0,
+     "yr": "2024",
+     "city": "Mexico City",
+     "where": "Mexico"
+    },
+    {
+     "name": "Victoria and Albert Museum",
+     "wp": "https://en.wikipedia.org/wiki/Victoria_and_Albert_Museum",
+     "v": 3525700.0,
+     "yr": "2024",
+     "city": "London, South Kensington",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Prado Museum",
+     "wp": "https://en.wikipedia.org/wiki/Prado_Museum",
+     "v": 3457057.0,
+     "yr": "2024",
+     "city": "Madrid",
+     "where": "Spain"
+    },
+    {
+     "name": "Centre Pompidou",
+     "wp": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+     "v": 3204369.0,
+     "yr": "2024",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "National Gallery",
+     "wp": "https://en.wikipedia.org/wiki/National_Gallery",
+     "v": 3203451.0,
+     "yr": "2024",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Musée National d'Histoire Naturelle",
+     "wp": "https://en.wikipedia.org/wiki/Mus%C3%A9e_National_d'Histoire_Naturelle",
+     "v": 3200000.0,
+     "yr": "2024",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "National Air and Space Museum",
+     "wp": "https://en.wikipedia.org/wiki/National_Air_and_Space_Museum",
+     "v": 3100000.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "State Tretyakov Gallery",
+     "wp": "https://en.wikipedia.org/wiki/State_Tretyakov_Gallery",
+     "v": 3075976.0,
+     "yr": "2025",
+     "city": "Moscow",
+     "where": "Russia"
+    },
+    {
+     "name": "Mevlana Museum",
+     "wp": "https://en.wikipedia.org/wiki/Mevlana_Museum",
+     "v": 3048000.0,
+     "yr": "2024",
+     "city": "Konya",
+     "where": "Turkey"
+    },
+    {
+     "name": "Galleria degli Uffizi",
+     "wp": "https://en.wikipedia.org/wiki/Galleria_degli_Uffizi",
+     "v": 2908828.0,
+     "yr": "2024",
+     "city": "Florence",
+     "where": "Italy"
+    },
+    {
+     "name": "National Museum of Natural Science",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_Science",
+     "v": 2854455.0,
+     "yr": "2024",
+     "city": "Taichung",
+     "where": "Taiwan"
+    },
+    {
+     "name": "London Science Museum",
+     "wp": "https://en.wikipedia.org/wiki/London_Science_Museum",
+     "v": 2827242.0,
+     "yr": "2024",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Museum of Modern Art",
+     "wp": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art",
+     "v": 2657377.0,
+     "yr": "2024",
+     "city": "New York City",
+     "where": "United States"
+    },
+    {
+     "name": "National Museum of Nature and Science",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Nature_and_Science",
+     "v": 2634997.0,
+     "yr": "2024",
+     "city": "Tokyo",
+     "where": "Japan"
+    },
+    {
+     "name": "M+",
+     "wp": "https://en.wikipedia.org/wiki/M+",
+     "v": 2610000.0,
+     "yr": "2024",
+     "city": "Hong Kong",
+     "where": "Hong Kong"
+    },
+    {
+     "name": "Rijksmuseum",
+     "wp": "https://en.wikipedia.org/wiki/Rijksmuseum",
+     "v": 2500000.0,
+     "yr": "2024",
+     "city": "Amsterdam",
+     "where": "Netherlands"
+    },
+    {
+     "name": "Tokyo National Museum",
+     "wp": "https://en.wikipedia.org/wiki/Tokyo_National_Museum",
+     "v": 2460000.0,
+     "yr": "2024",
+     "city": "Tokyo",
+     "where": "Japan"
+    },
+    {
+     "name": "National 9/11 Museum",
+     "wp": "https://en.wikipedia.org/wiki/National_9/11_Museum",
+     "v": 2400000.0,
+     "yr": "2024",
+     "city": "New York City",
+     "where": "United States"
+    },
+    {
+     "name": "Art Gallery of NSW",
+     "wp": "https://en.wikipedia.org/wiki/Art_Gallery_of_NSW",
+     "v": 2369339.0,
+     "yr": "2024",
+     "city": "Sydney",
+     "where": "Australia"
+    },
+    {
+     "name": "National Museum of Scotland",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_Scotland",
+     "v": 2314974.0,
+     "yr": "2024",
+     "city": "Edinburgh",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Royal Museums Greenwich",
+     "wp": "https://en.wikipedia.org/wiki/Royal_Museums_Greenwich",
+     "v": 2255753.0,
+     "yr": "2024",
+     "city": "London",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Galleria dell'Accademia",
+     "wp": "https://en.wikipedia.org/wiki/Galleria_dell'Accademia",
+     "v": 2189103.0,
+     "yr": "2024",
+     "city": "Florence",
+     "where": "Italy"
+    },
+    {
+     "name": "Smithsonian Museum of American History",
+     "wp": "https://en.wikipedia.org/wiki/Smithsonian_Museum_of_American_History",
+     "v": 2100000.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "National Gallery Singapore",
+     "wp": "https://en.wikipedia.org/wiki/National_Gallery_Singapore",
+     "v": 2040481.0,
+     "yr": "2024",
+     "city": "Singapore",
+     "where": "Singapore"
+    },
+    {
+     "name": "21st Century Museum of Contemporary Art",
+     "wp": "https://en.wikipedia.org/wiki/21st_Century_Museum_of_Contemporary_Art,_Kanazawa",
+     "v": 1974773.0,
+     "yr": "2023",
+     "city": "Kanazawa",
+     "where": "Japan"
+    },
+    {
+     "name": "National Science and Technology Museum",
+     "wp": "https://en.wikipedia.org/wiki/National_Science_and_Technology_Museum",
+     "v": 1875372.0,
+     "yr": "2023",
+     "city": "Kaohsiung",
+     "where": "Taiwan"
+    },
+    {
+     "name": "National Palace Museum",
+     "wp": "https://en.wikipedia.org/wiki/National_Palace_Museum",
+     "v": 1874994.0,
+     "yr": "2024",
+     "city": "Taipei",
+     "where": "Taiwan"
+    },
+    {
+     "name": "National Museum in Kraków",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_in_Krak%C3%B3w",
+     "v": 1859484.0,
+     "yr": "2024",
+     "city": "Kraków",
+     "where": "Poland"
+    },
+    {
+     "name": "Van Gogh Museum",
+     "wp": "https://en.wikipedia.org/wiki/Van_Gogh_Museum",
+     "v": 1840000.0,
+     "yr": "2024",
+     "city": "Amsterdam",
+     "where": "Netherlands"
+    },
+    {
+     "name": "The National Art Center, Tokyo",
+     "wp": "https://en.wikipedia.org/wiki/The_National_Art_Center,_Tokyo",
+     "v": 1755036.0,
+     "yr": "",
+     "city": "Tokyo",
+     "where": "Japan"
+    },
+    {
+     "name": "California Science Center",
+     "wp": "https://en.wikipedia.org/wiki/California_Science_Center",
+     "v": 1700000.0,
+     "yr": "2024",
+     "city": "Los Angeles",
+     "where": "United States"
+    },
+    {
+     "name": "China National Silk Museum",
+     "wp": "https://en.wikipedia.org/wiki/China_National_Silk_Museum",
+     "v": 1692697.0,
+     "yr": "2023",
+     "city": "Hangzhou",
+     "where": "China"
+    },
+    {
+     "name": "Kunsthistorisches Museum",
+     "wp": "https://en.wikipedia.org/wiki/Kunsthistorisches_Museum",
+     "v": 1688509.0,
+     "yr": "",
+     "city": "Vienna",
+     "where": "Austria"
+    },
+    {
+     "name": "Fujian Museum",
+     "wp": "https://en.wikipedia.org/wiki/Fujian_Museum",
+     "v": 1676973.0,
+     "yr": "2023",
+     "city": "Fuzhou",
+     "where": "China"
+    },
+    {
+     "name": "Hangzhou Arts and Crafts Museum",
+     "wp": "https://en.wikipedia.org/wiki/Hangzhou_Arts_and_Crafts_Museum",
+     "v": 1641226.0,
+     "yr": "2023",
+     "city": "Hangzhou",
+     "where": "China"
+    },
+    {
+     "name": "National Museum of African American History and Culture",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_of_African_American_History_and_Culture",
+     "v": 1600000.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "National Gallery of Victoria",
+     "wp": "https://en.wikipedia.org/wiki/National_Gallery_of_Victoria",
+     "v": 1580303.0,
+     "yr": "",
+     "city": "Melbourne",
+     "where": "Australia"
+    },
+    {
+     "name": "Houston Museum of Natural Science",
+     "wp": "https://en.wikipedia.org/wiki/Houston_Museum_of_Natural_Science",
+     "v": 1547000.0,
+     "yr": "2024",
+     "city": "Houston",
+     "where": "United States"
+    },
+    {
+     "name": "National Museum in Warsaw",
+     "wp": "https://en.wikipedia.org/wiki/National_Museum_in_Warsaw",
+     "v": 1500655.0,
+     "yr": "2024",
+     "city": "Warsaw",
+     "where": "Poland"
+    },
+    {
+     "name": "Louis Vuitton Foundation",
+     "wp": "https://en.wikipedia.org/wiki/Louis_Vuitton_Foundation",
+     "v": 1500000.0,
+     "yr": "2023",
+     "city": "Paris",
+     "where": "France"
+    },
+    {
+     "name": "Griffin Museum of Science and Industry",
+     "wp": "https://en.wikipedia.org/wiki/Griffin_Museum_of_Science_and_Industry",
+     "v": 1476000.0,
+     "yr": "2024",
+     "city": "Chicago",
+     "where": "United States"
+    },
+    {
+     "name": "Kaohsiung Museum of Fine Arts",
+     "wp": "https://en.wikipedia.org/wiki/Kaohsiung_Museum_of_Fine_Arts",
+     "v": 1461406.0,
+     "yr": "",
+     "city": "Kaohsiung",
+     "where": "Taiwan"
+    },
+    {
+     "name": "Acropolis Museum",
+     "wp": "https://en.wikipedia.org/wiki/Acropolis_Museum",
+     "v": 1451727.0,
+     "yr": "",
+     "city": "Athens",
+     "where": "Greece"
+    },
+    {
+     "name": "Centro Cultural Banco do Brasil",
+     "wp": "https://en.wikipedia.org/wiki/Centro_Cultural_Banco_do_Brasil",
+     "v": 1364208.0,
+     "yr": "",
+     "city": "São Paulo",
+     "where": "Brazil"
+    },
+    {
+     "name": "Denver Museum of Nature and Science",
+     "wp": "https://en.wikipedia.org/wiki/Denver_Museum_of_Nature_and_Science",
+     "v": 1350000.0,
+     "yr": "2024",
+     "city": "Denver",
+     "where": "United States"
+    },
+    {
+     "name": "Art Institute of Chicago",
+     "wp": "https://en.wikipedia.org/wiki/Art_Institute_of_Chicago",
+     "v": 1324241.0,
+     "yr": "2024",
+     "city": "Chicago",
+     "where": "United States"
+    },
+    {
+     "name": "Museum of Science",
+     "wp": "https://en.wikipedia.org/wiki/Museum_of_Science_(Boston)",
+     "v": 1324000.0,
+     "yr": "2024",
+     "city": "Boston",
+     "where": "United States"
+    },
+    {
+     "name": "Palacio de Cristal del Retiro",
+     "wp": "https://en.wikipedia.org/wiki/Palacio_de_Cristal_del_Retiro",
+     "v": 1318823.0,
+     "yr": "",
+     "city": "Madrid",
+     "where": "Spain"
+    },
+    {
+     "name": "Guggenheim Museum Bilbao",
+     "wp": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao",
+     "v": 1301343.0,
+     "yr": "2024",
+     "city": "Bilbao",
+     "where": "Spain"
+    },
+    {
+     "name": "Getty Center",
+     "wp": "https://en.wikipedia.org/wiki/Getty_Center",
+     "v": 1301332.0,
+     "yr": "2024",
+     "city": "Los Angeles",
+     "where": "United States"
+    },
+    {
+     "name": "Chinese Aviation Museum",
+     "wp": "https://en.wikipedia.org/wiki/Chinese_Aviation_Museum",
+     "v": 1292278.0,
+     "yr": "2023",
+     "city": "Beijing",
+     "where": "China"
+    },
+    {
+     "name": "Smithsonian American Art Museum (with Renwick Gallery)",
+     "wp": "https://en.wikipedia.org/wiki/Smithsonian_American_Art_Museum",
+     "v": 1273450.0,
+     "yr": "2024",
+     "city": "Washington, D.C.",
+     "where": "United States"
+    },
+    {
+     "name": "Moscow Kremlin Museum",
+     "wp": "https://en.wikipedia.org/wiki/Moscow_Kremlin_Museum",
+     "v": 1240113.0,
+     "yr": "2025",
+     "city": "Moscow",
+     "where": "Russia"
+    }
+   ]
+  },
+  {
+   "id": "tr-museums-country",
+   "heading": "By country",
+   "note": "Counted from the table.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "where",
+     "label": "Country"
+    },
+    {
+     "k": "n",
+     "label": "Museums",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "where": "China",
+     "n": 18
+    },
+    {
+     "where": "United States",
+     "n": 17
+    },
+    {
+     "where": "United Kingdom",
+     "n": 8
+    },
+    {
+     "where": "France",
+     "n": 6
+    },
+    {
+     "where": "Japan",
+     "n": 4
+    },
+    {
+     "where": "Russia",
+     "n": 4
+    },
+    {
+     "where": "Taiwan",
+     "n": 4
+    },
+    {
+     "where": "Spain",
+     "n": 3
+    },
+    {
+     "where": "Australia",
+     "n": 2
+    },
+    {
+     "where": "Italy",
+     "n": 2
+    },
+    {
+     "where": "Netherlands",
+     "n": 2
+    },
+    {
+     "where": "Poland",
+     "n": 2
+    },
+    {
+     "where": "South Korea",
+     "n": 2
+    },
+    {
+     "where": "Austria",
+     "n": 1
+    },
+    {
+     "where": "Brazil",
+     "n": 1
+    },
+    {
+     "where": "Greece",
+     "n": 1
+    },
+    {
+     "where": "Hong Kong",
+     "n": 1
+    },
+    {
+     "where": "Mexico",
+     "n": 1
+    },
+    {
+     "where": "Singapore",
+     "n": 1
+    },
+    {
+     "where": "Turkey",
+     "n": 1
+    },
+    {
+     "where": "Vatican",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "travel-tourist-arrivals.html",
+   "The Most Visited Countries"
+  ],
+  [
+   "art-museums-largest.html",
+   "The Largest Art Museums"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of most-visited museums",
+   "https://en.wikipedia.org/wiki/List_of_most-visited_museums"
+  ]
+ ]
+}

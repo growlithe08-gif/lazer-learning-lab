@@ -1,0 +1,703 @@
+{
+ "slug": "eng-suspension-bridges",
+ "wing": 12,
+ "title": "The Longest Suspension Bridges",
+ "desc": "The 59 longest suspension bridge spans now open, the bridges that have held the record for the longest span since about 600, from the English Wikipedia list.",
+ "read": "22 December 2026",
+ "lede": "The 1915 Çanakkale Bridge in Turkey has the longest main span of any bridge in the world, 2,023 metres, and has held the record since it opened in March 2022, according to the English Wikipedia article List of longest suspension bridge spans. Japan’s Akashi Kaikyo Bridge held it before, from 1998, with 1,991 metres. Suspension bridges have the longest spans of any kind of bridge; the article notes that the longest cable-stayed span is 1,176 metres. 36 of the 59 bridges in the table are in China. Of the 20 record holders since the Maya Bridge at Yaxchilan, 12 were in the United States.",
+ "notice": "Every row comes from the tables “Completed suspension bridges” and “History of longest suspension spans” in the English Wikipedia article List of longest suspension bridge spans (revision of 12 December 2026), read on 22 December 2026. Bridges are listed by the length of the main span, the roadway hung between the towers; lengths are in metres, as the article gives them. The article marks the Maya Bridge at Yaxchilan as a hypothesis. Bridges still being built are left out.",
+ "tables": [
+  {
+   "id": "tr-bridges",
+   "heading": "Completed suspension bridges",
+   "note": "Longest span first.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Bridge",
+     "link": "wp"
+    },
+    {
+     "k": "m",
+     "label": "Main span, m",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "year",
+     "label": "Opened",
+     "plain": true,
+     "num": true
+    },
+    {
+     "k": "loc",
+     "label": "Place"
+    },
+    {
+     "k": "where",
+     "label": "Country"
+    }
+   ],
+   "rows": [
+    {
+     "name": "1915 Çanakkale Bridge",
+     "wp": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+     "m": 2023.0,
+     "year": 2022,
+     "loc": "Gelibolu – Lapseki, Dardanelles, 40°20′24″N 26°38′12″E ﻿ / ﻿ 40.3399°N 26.6367°E",
+     "where": "Turkey"
+    },
+    {
+     "name": "Akashi Kaikyo Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
+     "m": 1991.0,
+     "year": 1998,
+     "loc": "Kobe – Awaji Island, Hyōgo, 34°36′59″N 135°01′13″E ﻿ / ﻿ 34.616388888889°N 135.02027777778°E",
+     "where": "Japan"
+    },
+    {
+     "name": "Yanji Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yanji_Yangtze_River_Bridge",
+     "m": 1860.0,
+     "year": 2026,
+     "loc": "Huanggang – Ezhou, Hubei, 30°24′26″N 114°59′11″E ﻿ / ﻿ 30.4072°N 114.9864°E",
+     "where": "China"
+    },
+    {
+     "name": "Nanjing Xianxin Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Nanjing_Xianxin_Yangtze_River_Bridge",
+     "m": 1760.0,
+     "year": 2025,
+     "loc": "Nanjing, Jiangsu, 32°10′55″N 118°53′40″E ﻿ / ﻿ 32.1819°N 118.8944°E",
+     "where": "China"
+    },
+    {
+     "name": "Yangsigang Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yangsigang_Yangtze_River_Bridge",
+     "m": 1700.0,
+     "year": 2019,
+     "loc": "Wuhan, Hubei, 30°30′37″N 114°15′24″E ﻿ / ﻿ 30.5103°N 114.2567°E",
+     "where": "China"
+    },
+    {
+     "name": "Nansha Bridge, (East span)",
+     "wp": "https://en.wikipedia.org/wiki/Nansha_Bridge",
+     "m": 1688.0,
+     "year": 2019,
+     "loc": "Nansha – Dongguan, Guangdong, 22°53′05″N 113°33′55″E ﻿ / ﻿ 22.8847°N 113.5653°E",
+     "where": "China"
+    },
+    {
+     "name": "Shenzhen–Zhongshan Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Shenzhen%E2%80%93Zhongshan_Bridge",
+     "m": 1666.0,
+     "year": 2024,
+     "loc": "Shenzhen – Zhongshan, Guangdong, 22°33′20″N 113°43′34″E ﻿ / ﻿ 22.5556°N 113.7261°E",
+     "where": "China"
+    },
+    {
+     "name": "Xihoumen Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Xihoumen_Bridge",
+     "m": 1650.0,
+     "year": 2009,
+     "loc": "Zhoushan, Zhejiang, 30°03′42″N 121°54′55″E ﻿ / ﻿ 30.0617°N 121.9153°E",
+     "where": "China"
+    },
+    {
+     "name": "Great Belt Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Great_Belt_Bridge",
+     "m": 1624.0,
+     "year": 1998,
+     "loc": "Korsør – Sprogø, Region Zealand, 55°20′30″N 11°02′09″E ﻿ / ﻿ 55.3417°N 11.0358°E",
+     "where": "Denmark"
+    },
+    {
+     "name": "Ningyang Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Ningyang_Yangtze_River_Bridge",
+     "m": 1560.0,
+     "year": 2025,
+     "loc": "Nanjing – Yangzhou, Jiangsu, 32°14′38″N 119°05′10″E ﻿ / ﻿ 32.2439°N 119.0861°E",
+     "where": "China"
+    },
+    {
+     "name": "Osman Gazi Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Osman_Gazi_Bridge",
+     "m": 1550.0,
+     "year": 2016,
+     "loc": "Dilovası – Altınova, Gulf of İzmit, 40°45′18″N 29°30′56″E ﻿ / ﻿ 40.755°N 29.5156°E",
+     "where": "Turkey"
+    },
+    {
+     "name": "Yi Sun-sin Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yi_Sun-sin_Bridge",
+     "m": 1545.0,
+     "year": 2012,
+     "loc": "Gwangyang – Yeosu, South Jeolla Province, 34°54′21″N 127°42′19″E ﻿ / ﻿ 34.9058°N 127.7053°E",
+     "where": "South Korea"
+    },
+    {
+     "name": "Runyang Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Runyang_Yangtze_River_Bridge",
+     "m": 1490.0,
+     "year": 2005,
+     "loc": "Yangzhou – Zhenjiang, Jiangsu, 32°12′26″N 119°21′49″E ﻿ / ﻿ 32.2072°N 119.3636°E",
+     "where": "China"
+    },
+    {
+     "name": "Second Dongting Lake Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Second_Dongting_Lake_Bridge",
+     "m": 1480.0,
+     "year": 2018,
+     "loc": "Yueyang, Hunan, 29°25′25″N 113°07′29″E ﻿ / ﻿ 29.4236°N 113.1247°E",
+     "where": "China"
+    },
+    {
+     "name": "Shuangliu Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Shuangliu_Yangtze_River_Bridge",
+     "m": 1430.0,
+     "year": 2026,
+     "loc": "Wuhan – Ezhou, Hubei, 30°36′34″N 114°45′04″E ﻿ / ﻿ 30.6094°N 114.7511°E",
+     "where": "China"
+    },
+    {
+     "name": "Huajiang Canyon Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Huajiang_Canyon_Bridge",
+     "m": 1420.0,
+     "year": 2025,
+     "loc": "Guanling County – Zhenfeng County, Guizhou, 25°42′17″N 105°35′17″E ﻿ / ﻿ 25.7047°N 105.5881°E",
+     "where": "China"
+    },
+    {
+     "name": "Nanjing Qixiashan Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Nanjing_Qixiashan_Yangtze_River_Bridge",
+     "m": 1418.0,
+     "year": 2012,
+     "loc": "Nanjing, Jiangsu, 32°10′40″N 118°56′26″E ﻿ / ﻿ 32.1778°N 118.9406°E",
+     "where": "China"
+    },
+    {
+     "name": "Humber Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Humber_Bridge",
+     "m": 1410.0,
+     "year": 1981,
+     "loc": "Hessle – Barton-upon-Humber, Yorkshire and the Humber, 53°42′25″N 0°27′00″W ﻿ / ﻿ 53.7069°N 0.45°W",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Yavuz Sultan Selim Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yavuz_Sultan_Selim_Bridge",
+     "m": 1408.0,
+     "year": 2016,
+     "loc": "Istanbul, Bosphorus, 41°12′11″N 29°06′42″E ﻿ / ﻿ 41.2031°N 29.1117°E",
+     "where": "Turkey"
+    },
+    {
+     "name": "Jin'an Jinsha River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Jin'an_Bridge",
+     "m": 1386.0,
+     "year": 2020,
+     "loc": "Lijiang, Yunnan, 26°49′N 100°26′E ﻿ / ﻿ 26.82°N 100.44°E",
+     "where": "China"
+    },
+    {
+     "name": "Jiangyin Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Jiangyin_Yangtze_River_Bridge",
+     "m": 1385.0,
+     "year": 1999,
+     "loc": "Jiangyin – Jingjiang, Jiangsu, 31°56′43″N 120°16′10″E ﻿ / ﻿ 31.9453°N 120.2694°E",
+     "where": "China"
+    },
+    {
+     "name": "Tsing Ma Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Tsing_Ma_Bridge",
+     "m": 1377.0,
+     "year": 1997,
+     "loc": "Tsing Yi – Ma Wan, Hong Kong, 22°21′05″N 114°04′27″E ﻿ / ﻿ 22.351388888889°N 114.07416666667°E",
+     "where": "China"
+    },
+    {
+     "name": "Hardanger Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Hardanger_Bridge",
+     "m": 1310.0,
+     "year": 2013,
+     "loc": "Ulvik – Eidfjord, Vestland, 60°28′45″N 6°49′47″E ﻿ / ﻿ 60.4792°N 6.8297°E",
+     "where": "Norway"
+    },
+    {
+     "name": "Verrazzano–Narrows Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Verrazzano%E2%80%93Narrows_Bridge",
+     "m": 1298.0,
+     "year": 1964,
+     "loc": "New York City, New York, 40°36′23″N 74°02′44″W ﻿ / ﻿ 40.6064°N 74.0456°W",
+     "where": "United States"
+    },
+    {
+     "name": "Golden Gate Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "m": 1280.0,
+     "year": 1937,
+     "loc": "San Francisco – Marin County, California, 37°49′11″N 122°28′43″W ﻿ / ﻿ 37.8197°N 122.4786°W",
+     "where": "United States"
+    },
+    {
+     "name": "Yangluo Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yangluo_Yangtze_River_Bridge",
+     "m": 1280.0,
+     "year": 2007,
+     "loc": "Wuhan, Hubei, 30°38′11″N 114°33′18″E ﻿ / ﻿ 30.6364°N 114.555°E",
+     "where": "China"
+    },
+    {
+     "name": "Höga Kusten Bridge",
+     "wp": "https://en.wikipedia.org/wiki/H%C3%B6ga_Kusten_Bridge",
+     "m": 1210.0,
+     "year": 1997,
+     "loc": "Utansjö, Västernorrland County, 62°47′52″N 17°56′19″E ﻿ / ﻿ 62.7978°N 17.9386°E",
+     "where": "Sweden"
+    },
+    {
+     "name": "Fuxing Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Fuxing_Yangtze_River_Bridge",
+     "m": 1208.0,
+     "year": 2026,
+     "loc": "Yunyang County, Chongqing, 30°55′33″N 108°46′24″E ﻿ / ﻿ 30.9258°N 108.7733°E",
+     "where": "China"
+    },
+    {
+     "name": "Nansha Bridge, (West span)",
+     "wp": "https://en.wikipedia.org/wiki/Nansha_Bridge",
+     "m": 1200.0,
+     "year": 2019,
+     "loc": "Nansha – Dongguan, Guangdong, 22°52′59″N 113°31′07″E ﻿ / ﻿ 22.8831°N 113.5186°E",
+     "where": "China"
+    },
+    {
+     "name": "Chajiaotan Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Chajiaotan_Bridge",
+     "m": 1200.0,
+     "year": 2019,
+     "loc": "Xishui County, Guizhou – Gulin County, Sichuan, 28°09′57″N 106°08′07″E ﻿ / ﻿ 28.1658°N 106.1353°E",
+     "where": "China"
+    },
+    {
+     "name": "Longjiang Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Longjiang_Bridge",
+     "m": 1196.0,
+     "year": 2016,
+     "loc": "Baoshan, Yunnan, 24°50′19″N 98°40′19″E ﻿ / ﻿ 24.8386°N 98.6719°E",
+     "where": "China"
+    },
+    {
+     "name": "Aizhai Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Aizhai_Bridge",
+     "m": 1176.0,
+     "year": 2012,
+     "loc": "Jishou, Hunan, 28°19′55″N 109°35′54″E ﻿ / ﻿ 28.3319°N 109.5983°E",
+     "where": "China"
+    },
+    {
+     "name": "Wujiagang Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Wujiagang_Yangtze_River_Bridge",
+     "m": 1160.0,
+     "year": 2021,
+     "loc": "Yichang, Hubei, 30°37′03″N 111°21′36″E ﻿ / ﻿ 30.6175°N 111.36°E",
+     "where": "China"
+    },
+    {
+     "name": "Mackinac Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Mackinac_Bridge",
+     "m": 1158.0,
+     "year": 1957,
+     "loc": "Mackinaw City – St. Ignace, Michigan, 45°48′54″N 84°43′41″W ﻿ / ﻿ 45.815°N 84.7281°W",
+     "where": "United States"
+    },
+    {
+     "name": "Ulsan Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Ulsan_Bridge",
+     "m": 1150.0,
+     "year": 2015,
+     "loc": "Ulsan, 35°30′42″N 129°23′29″E ﻿ / ﻿ 35.5117°N 129.3914°E",
+     "where": "South Korea"
+    },
+    {
+     "name": "Hålogaland Bridge",
+     "wp": "https://en.wikipedia.org/wiki/H%C3%A5logaland_Bridge",
+     "m": 1145.0,
+     "year": 2018,
+     "loc": "Rombaken, Narvik, 68°27′35″N 17°28′53″E ﻿ / ﻿ 68.4597°N 17.4814°E",
+     "where": "Norway"
+    },
+    {
+     "name": "Qingshui River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Qingshui_River_Bridge",
+     "m": 1130.0,
+     "year": 2015,
+     "loc": "Kaiyang County – Weng'an County, Guizhou, 27°01′46″N 107°11′24″E ﻿ / ﻿ 27.0294°N 107.19°E",
+     "where": "China"
+    },
+    {
+     "name": "Brăila Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Br%C4%83ila_Bridge",
+     "m": 1120.0,
+     "year": 2023,
+     "loc": "Brăila, Danube, 45°18′54″N 28°00′08″E ﻿ / ﻿ 45.315°N 28.0022°E",
+     "where": "Romania"
+    },
+    {
+     "name": "Huangpu Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Huangpu_Bridge",
+     "m": 1108.0,
+     "year": 2008,
+     "loc": "Guangzhou, Guangdong, 23°04′18″N 113°28′32″E ﻿ / ﻿ 23.0717°N 113.4756°E",
+     "where": "China"
+    },
+    {
+     "name": "Minami Bisan-Seto Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Minami_Bisan-Seto_Bridge",
+     "m": 1100.0,
+     "year": 1989,
+     "loc": "Sakaide – Shiwaku Islands, Kagawa, 34°21′52″N 133°49′31″E ﻿ / ﻿ 34.3644°N 133.8253°E",
+     "where": "Japan"
+    },
+    {
+     "name": "Xingkang Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Xingkang_Bridge",
+     "m": 1100.0,
+     "year": 2018,
+     "loc": "Luding County, Sichuan, 29°57′57″N 102°12′53″E ﻿ / ﻿ 29.9658°N 102.2147°E",
+     "where": "China"
+    },
+    {
+     "name": "Kaizhou Lake Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Kaizhou_Lake_Bridge",
+     "m": 1100.0,
+     "year": 2021,
+     "loc": "Kaiyang County, Guizhou, 27°11′59″N 107°05′14″E ﻿ / ﻿ 27.1997°N 107.0872°E",
+     "where": "China"
+    },
+    {
+     "name": "Longmen Bridge (Guangxi)",
+     "wp": "https://en.wikipedia.org/wiki/Longmen_Bridge_(Guangxi)",
+     "m": 1098.0,
+     "year": 2024,
+     "loc": "Qinzhou, Guangxi, 21°45′12″N 108°33′16″E ﻿ / ﻿ 21.7533°N 108.5544°E",
+     "where": "China"
+    },
+    {
+     "name": "Wufengshan Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Wufengshan_Yangtze_River_Bridge",
+     "m": 1092.0,
+     "year": 2020,
+     "loc": "Zhenjiang, Jiangsu, 32°13′37″N 119°40′30″E ﻿ / ﻿ 32.2269°N 119.675°E",
+     "where": "China"
+    },
+    {
+     "name": "Fatih Sultan Mehmet Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Fatih_Sultan_Mehmet_Bridge",
+     "m": 1090.0,
+     "year": 1988,
+     "loc": "Istanbul, Bosphorus, 41°05′28″N 29°03′41″E ﻿ / ﻿ 41.0911°N 29.0614°E",
+     "where": "Turkey"
+    },
+    {
+     "name": "Baling River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Baling_River_Bridge",
+     "m": 1088.0,
+     "year": 2009,
+     "loc": "Guanling County, Guizhou, 25°57′41″N 105°37′49″E ﻿ / ﻿ 25.9614°N 105.6303°E",
+     "where": "China"
+    },
+    {
+     "name": "Taizhou Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Taizhou_Yangtze_River_Bridge",
+     "m": 1080.0,
+     "year": 2012,
+     "loc": "Taizhou, Jiangsu, 32°14′49″N 119°52′35″E ﻿ / ﻿ 32.2469°N 119.8764°E",
+     "where": "China"
+    },
+    {
+     "name": "Ma'anshan Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Ma'anshan_Yangtze_River_Bridge",
+     "m": 1080.0,
+     "year": 2013,
+     "loc": "Ma'anshan, Anhui, 31°36′50″N 118°23′35″E ﻿ / ﻿ 31.6139°N 118.3931°E",
+     "where": "China"
+    },
+    {
+     "name": "Zangkejiang Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Zangkejiang_Bridge",
+     "m": 1080.0,
+     "year": 2025,
+     "loc": "Shuicheng – Pu'an, Guizhou, 26°09′59″N 105°06′45″E ﻿ / ﻿ 26.1664°N 105.1125°E",
+     "where": "China"
+    },
+    {
+     "name": "Bosphorus Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Bosphorus_Bridge",
+     "m": 1074.0,
+     "year": 1973,
+     "loc": "Istanbul, Bosphorus, 41°02′44″N 29°02′03″E ﻿ / ﻿ 41.04556°N 29.03403°E",
+     "where": "Turkey"
+    },
+    {
+     "name": "George Washington Bridge",
+     "wp": "https://en.wikipedia.org/wiki/George_Washington_Bridge",
+     "m": 1067.0,
+     "year": 1931,
+     "loc": "New York City, New York – Fort Lee, New Jersey, 40°51′06″N 73°57′09″W ﻿ / ﻿ 40.8517°N 73.9525°W",
+     "where": "United States"
+    },
+    {
+     "name": "Fuma Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Fuma_Yangtze_River_Bridge",
+     "m": 1050.0,
+     "year": 2017,
+     "loc": "Wanzhou, Chongqing, 30°50′04″N 108°28′09″E ﻿ / ﻿ 30.8344°N 108.4692°E",
+     "where": "China"
+    },
+    {
+     "name": "Qipanzhou Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Qipanzhou_Yangtze_River_Bridge",
+     "m": 1038.0,
+     "year": 2021,
+     "loc": "Huangshi, Hubei, 30°09′09″N 115°16′02″E ﻿ / ﻿ 30.1525°N 115.2672°E",
+     "where": "China"
+    },
+    {
+     "name": "Third Kurushima Kaikyō Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Kurushima_Kaiky%C5%8D_Bridge",
+     "m": 1030.0,
+     "year": 1999,
+     "loc": "Imabari – Umashima, Ehime, 34°06′56″N 132°59′05″E ﻿ / ﻿ 34.1156°N 132.9847°E",
+     "where": "Japan"
+    },
+    {
+     "name": "Second Kurushima Kaikyō Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Kurushima_Kaiky%C5%8D_Bridge",
+     "m": 1020.0,
+     "year": 1999,
+     "loc": "Umashima – Ōshima, Ehime, 34°07′16″N 133°00′00″E ﻿ / ﻿ 34.1211°N 133°E",
+     "where": "Japan"
+    },
+    {
+     "name": "Xintian Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Xintian_Yangtze_River_Bridge",
+     "m": 1020.0,
+     "year": 2022,
+     "loc": "Wanzhou, Chongqing, 30°38′42″N 108°20′53″E ﻿ / ﻿ 30.645°N 108.3481°E",
+     "where": "China"
+    },
+    {
+     "name": "25 de Abril Bridge",
+     "wp": "https://en.wikipedia.org/wiki/25_de_Abril_Bridge",
+     "m": 1013.0,
+     "year": 1966,
+     "loc": "Lisbon – Almada, Lisboa Region, 38°41′39″N 9°10′41″W ﻿ / ﻿ 38.694183°N 9.178146°W",
+     "where": "Portugal"
+    },
+    {
+     "name": "Forth Road Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Forth_Road_Bridge",
+     "m": 1006.0,
+     "year": 1964,
+     "loc": "South Queensferry – North Queensferry, Fife, 56°00′06″N 3°24′15″W ﻿ / ﻿ 56.0017°N 3.40406°W",
+     "where": "United Kingdom"
+    },
+    {
+     "name": "Yidu Yangtze River Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Yidu_Yangtze_River_Bridge",
+     "m": 1000.0,
+     "year": 2021,
+     "loc": "Yidu, Hubei, 30°24′35″N 111°30′59″E ﻿ / ﻿ 30.4097°N 111.5164°E",
+     "where": "China"
+    }
+   ]
+  },
+  {
+   "id": "tr-bridges-history",
+   "heading": "Record holders through history",
+   "note": "In the order they took the record.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Bridge",
+     "link": "wp"
+    },
+    {
+     "k": "loc",
+     "label": "Place"
+    },
+    {
+     "k": "m",
+     "label": "Span, m",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "years",
+     "label": "Held the record"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Maya Bridge at Yaxchilan",
+     "wp": "https://en.wikipedia.org/wiki/Maya_Bridge_at_Yaxchilan",
+     "loc": "Mexico",
+     "m": 62.0,
+     "years": "600–1430"
+    },
+    {
+     "name": "Chushul Chakzam",
+     "wp": "https://en.wikipedia.org/wiki/Chushul_Chakzam",
+     "loc": "China, Tibet",
+     "m": 137.0,
+     "years": "1430–1820"
+    },
+    {
+     "name": "Union Chain Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Union_Chain_Bridge",
+     "loc": "United Kingdom, Scotland–England",
+     "m": 137.0,
+     "years": "1820–1826"
+    },
+    {
+     "name": "Menai Suspension Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Menai_Suspension_Bridge",
+     "loc": "United Kingdom, Wales",
+     "m": 176.0,
+     "years": "1826–1834"
+    },
+    {
+     "name": "Great Suspension Bridge",
+     "wp": null,
+     "loc": "Switzerland, Fribourg",
+     "m": 271.0,
+     "years": "1834–1849"
+    },
+    {
+     "name": "Wheeling Suspension Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Wheeling_Suspension_Bridge",
+     "loc": "United States, West Virginia",
+     "m": 308.0,
+     "years": "1849–1866"
+    },
+    {
+     "name": "Queenston-Lewiston Bridge",
+     "wp": null,
+     "loc": "United States, Canada",
+     "m": 317.0,
+     "years": "1851–1866"
+    },
+    {
+     "name": "John A. Roebling Suspension Bridge",
+     "wp": "https://en.wikipedia.org/wiki/John_A._Roebling_Suspension_Bridge",
+     "loc": "United States, Kentucky – Ohio",
+     "m": 322.0,
+     "years": "1866–1869"
+    },
+    {
+     "name": "Niagara Clifton Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Niagara_Clifton_Bridge",
+     "loc": "United States, Canada",
+     "m": 384.0,
+     "years": "1869–1883"
+    },
+    {
+     "name": "Brooklyn Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "loc": "United States, New York City",
+     "m": 486.0,
+     "years": "1883–1903"
+    },
+    {
+     "name": "Williamsburg Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Williamsburg_Bridge",
+     "loc": "United States, New York City",
+     "m": 488.0,
+     "years": "1903–1924"
+    },
+    {
+     "name": "Bear Mountain Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Bear_Mountain_Bridge",
+     "loc": "United States, New York",
+     "m": 497.0,
+     "years": "1924–1926"
+    },
+    {
+     "name": "Benjamin Franklin Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Benjamin_Franklin_Bridge",
+     "loc": "United States, Pennsylvania – New Jersey",
+     "m": 533.0,
+     "years": "1926–1929"
+    },
+    {
+     "name": "Ambassador Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Ambassador_Bridge",
+     "loc": "United States, Canada",
+     "m": 564.0,
+     "years": "1929–1931"
+    },
+    {
+     "name": "George Washington Bridge",
+     "wp": "https://en.wikipedia.org/wiki/George_Washington_Bridge",
+     "loc": "United States, New York – New Jersey",
+     "m": 1067.0,
+     "years": "1931–1937"
+    },
+    {
+     "name": "Golden Gate Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "loc": "United States, California",
+     "m": 1280.0,
+     "years": "1937–1964"
+    },
+    {
+     "name": "Verrazzano–Narrows Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Verrazzano%E2%80%93Narrows_Bridge",
+     "loc": "United States, New York City",
+     "m": 1298.0,
+     "years": "1964–1981"
+    },
+    {
+     "name": "Humber Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Humber_Bridge",
+     "loc": "UK, Yorkshire",
+     "m": 1410.0,
+     "years": "1981–1998"
+    },
+    {
+     "name": "Akashi Kaikyo Bridge",
+     "wp": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
+     "loc": "Japan",
+     "m": 1991.0,
+     "years": "1998–2022"
+    },
+    {
+     "name": "Çanakkale 1915 Bridge",
+     "wp": "https://en.wikipedia.org/wiki/%C3%87anakkale_1915_Bridge",
+     "loc": "Turkey",
+     "m": 2023.0,
+     "years": "2022–Present"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "eng-tallest-buildings.html",
+   "The Tallest Buildings"
+  ],
+  [
+   "eng-longest-tunnels.html",
+   "The Longest Tunnels"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of longest suspension bridge spans",
+   "https://en.wikipedia.org/wiki/List_of_longest_suspension_bridge_spans"
+  ]
+ ]
+}

@@ -1,0 +1,1818 @@
+{
+ "slug": "travel-city-visitors",
+ "wing": 18,
+ "title": "The Most Visited Cities",
+ "desc": "The ten cities with the most international visitors in 2025, 2024 and 2023 by Euromonitor’s count, and the 100 most visited in 2016 and 2018 by Euromonitor and Mastercard, from the English Wikipedia list of cities by international visitors.",
+ "read": "22 December 2026",
+ "lede": "Bangkok received 30.3 million international visitors in 2025, more than any other city by Euromonitor’s count in the English Wikipedia article List of cities by international visitors, though 7% fewer than the year before. Hong Kong came second with 23.2 million and London third with 22.7 million. In 2023 Istanbul led, with 20.2 million. The article explains that Euromonitor and Mastercard define a foreign visitor differently, so their rankings differ.",
+ "notice": "Every row comes from the four tables in the English Wikipedia article List of cities by international visitors (revision of 29 March 2026), read on 22 December 2026. The 2024 and 2023 arrivals are given in the article as whole numbers and are shown here in millions. Euromonitor counts each arrival separately, including people who travel more than once a year; Mastercard counts a visitor only after an overnight stay, and leaves out border crossings for cities on a border.",
+ "tables": [
+  {
+   "id": "tr-cityvis-2025",
+   "heading": "The ten most visited cities, 2025",
+   "note": "Euromonitor figures, as the article gives them. Arrivals in millions; growth is against the year before.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "city",
+     "label": "City",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country or territory"
+    },
+    {
+     "k": "m",
+     "label": "Arrivals, millions",
+     "num": true,
+     "dec": 1,
+     "best": "max"
+    },
+    {
+     "k": "g",
+     "label": "Growth"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "city": "Bangkok",
+     "wp": "https://en.wikipedia.org/wiki/Bangkok",
+     "where": "Thailand",
+     "m": 30.3,
+     "g": "-7%"
+    },
+    {
+     "rank": 2,
+     "city": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Hong_Kong",
+     "where": "Hong Kong",
+     "m": 23.2,
+     "g": "6%"
+    },
+    {
+     "rank": 3,
+     "city": "London",
+     "wp": "https://en.wikipedia.org/wiki/London",
+     "where": "United Kingdom",
+     "m": 22.7,
+     "g": "4%"
+    },
+    {
+     "rank": 4,
+     "city": "Macau",
+     "wp": "https://en.wikipedia.org/wiki/Macau",
+     "where": "Macau",
+     "m": 20.4,
+     "g": "14%"
+    },
+    {
+     "rank": 5,
+     "city": "Istanbul",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul",
+     "where": "Turkey",
+     "m": 19.7,
+     "g": "6%"
+    },
+    {
+     "rank": 6,
+     "city": "Dubai",
+     "wp": "https://en.wikipedia.org/wiki/Dubai",
+     "where": "United Arab Emirates",
+     "m": 19.5,
+     "g": "7%"
+    },
+    {
+     "rank": 7,
+     "city": "Mecca",
+     "wp": "https://en.wikipedia.org/wiki/Mecca",
+     "where": "Saudi Arabia",
+     "m": 18.7,
+     "g": "7%"
+    },
+    {
+     "rank": 8,
+     "city": "Antalya",
+     "wp": "https://en.wikipedia.org/wiki/Antalya",
+     "where": "Turkey",
+     "m": 18.6,
+     "g": "8%"
+    },
+    {
+     "rank": 9,
+     "city": "Paris",
+     "wp": "https://en.wikipedia.org/wiki/Paris",
+     "where": "France",
+     "m": 18.3,
+     "g": "4%"
+    },
+    {
+     "rank": 10,
+     "city": "Kuala Lumpur",
+     "wp": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+     "where": "Malaysia",
+     "m": 17.3,
+     "g": "5%"
+    }
+   ]
+  },
+  {
+   "id": "tr-cityvis-2024",
+   "heading": "The ten most visited cities, 2024",
+   "note": "Euromonitor figures, as the article gives them. Arrivals in millions; growth is against the year before.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "city",
+     "label": "City",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country or territory"
+    },
+    {
+     "k": "m",
+     "label": "Arrivals, millions",
+     "num": true,
+     "dec": 1,
+     "best": "max"
+    },
+    {
+     "k": "g",
+     "label": "Growth"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "city": "Bangkok",
+     "wp": "https://en.wikipedia.org/wiki/Bangkok",
+     "where": "Thailand",
+     "m": 32.4,
+     "g": "37%"
+    },
+    {
+     "rank": 2,
+     "city": "Istanbul",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul",
+     "where": "Turkey",
+     "m": 23.0,
+     "g": "14%"
+    },
+    {
+     "rank": 3,
+     "city": "London",
+     "wp": "https://en.wikipedia.org/wiki/London",
+     "where": "United Kingdom",
+     "m": 21.7,
+     "g": "7%"
+    },
+    {
+     "rank": 4,
+     "city": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Hong_Kong",
+     "where": "Hong Kong",
+     "m": 20.5,
+     "g": "19%"
+    },
+    {
+     "rank": 5,
+     "city": "Mecca",
+     "wp": "https://en.wikipedia.org/wiki/Mecca",
+     "where": "Saudi Arabia",
+     "m": 19.3,
+     "g": "20%"
+    },
+    {
+     "rank": 6,
+     "city": "Antalya",
+     "wp": "https://en.wikipedia.org/wiki/Antalya",
+     "where": "Turkey",
+     "m": 19.3,
+     "g": "17%"
+    },
+    {
+     "rank": 7,
+     "city": "Dubai",
+     "wp": "https://en.wikipedia.org/wiki/Dubai",
+     "where": "United Arab Emirates",
+     "m": 18.2,
+     "g": "8%"
+    },
+    {
+     "rank": 8,
+     "city": "Macau",
+     "wp": "https://en.wikipedia.org/wiki/Macau",
+     "where": "Macau",
+     "m": 18.0,
+     "g": "26%"
+    },
+    {
+     "rank": 9,
+     "city": "Paris",
+     "wp": "https://en.wikipedia.org/wiki/Paris",
+     "where": "France",
+     "m": 17.4,
+     "g": "2%"
+    },
+    {
+     "rank": 10,
+     "city": "Kuala Lumpur",
+     "wp": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+     "where": "Malaysia",
+     "m": 16.5,
+     "g": "73%"
+    }
+   ]
+  },
+  {
+   "id": "tr-cityvis-2023",
+   "heading": "The ten most visited cities, 2023",
+   "note": "Euromonitor figures, as the article gives them. Arrivals in millions; growth is against the year before.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "city",
+     "label": "City",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country or territory"
+    },
+    {
+     "k": "m",
+     "label": "Arrivals, millions",
+     "num": true,
+     "dec": 1,
+     "best": "max"
+    },
+    {
+     "k": "g",
+     "label": "Growth"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "city": "Istanbul",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul",
+     "where": "Turkey",
+     "m": 20.2,
+     "g": "26%"
+    },
+    {
+     "rank": 2,
+     "city": "London",
+     "wp": "https://en.wikipedia.org/wiki/London",
+     "where": "United Kingdom",
+     "m": 18.8,
+     "g": "17%"
+    },
+    {
+     "rank": 3,
+     "city": "Dubai",
+     "wp": "https://en.wikipedia.org/wiki/Dubai",
+     "where": "United Arab Emirates",
+     "m": 16.8,
+     "g": "18%"
+    },
+    {
+     "rank": 4,
+     "city": "Antalya",
+     "wp": "https://en.wikipedia.org/wiki/Antalya",
+     "where": "Turkey",
+     "m": 16.5,
+     "g": "29%"
+    },
+    {
+     "rank": 5,
+     "city": "Paris",
+     "wp": "https://en.wikipedia.org/wiki/Paris",
+     "where": "France",
+     "m": 15.5,
+     "g": "4%"
+    },
+    {
+     "rank": 6,
+     "city": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Hong_Kong",
+     "where": "Hong Kong",
+     "m": 14.7,
+     "g": "2,495%"
+    },
+    {
+     "rank": 7,
+     "city": "Bangkok",
+     "wp": "https://en.wikipedia.org/wiki/Bangkok",
+     "where": "Thailand",
+     "m": 12.2,
+     "g": "142%"
+    },
+    {
+     "rank": 8,
+     "city": "New York City",
+     "wp": "https://en.wikipedia.org/wiki/New_York_City",
+     "where": "United States",
+     "m": 11.7,
+     "g": "24%"
+    },
+    {
+     "rank": 9,
+     "city": "Cancún",
+     "wp": "https://en.wikipedia.org/wiki/Canc%C3%BAn",
+     "where": "Mexico",
+     "m": 10.8,
+     "g": "13%"
+    },
+    {
+     "rank": 10,
+     "city": "Mecca",
+     "wp": "https://en.wikipedia.org/wiki/Mecca",
+     "where": "Saudi Arabia",
+     "m": 10.8,
+     "g": "124%"
+    }
+   ]
+  },
+  {
+   "id": "tr-cityvis-old",
+   "heading": "The 100 most visited cities in 2016 and 2018, by two counts",
+   "note": "Euromonitor counts visitors staying 24 hours or more; Mastercard counts those staying at least one night. A blank cell means the city is not in that ranking.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "re",
+     "label": "Euromonitor rank",
+     "num": true
+    },
+    {
+     "k": "rm",
+     "label": "Mastercard rank",
+     "num": true
+    },
+    {
+     "k": "city",
+     "label": "City",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Country or territory"
+    },
+    {
+     "k": "a18",
+     "label": "Arrivals 2018 (Euromonitor)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "a16",
+     "label": "Arrivals 2016 (Mastercard)",
+     "num": true
+    },
+    {
+     "k": "inc",
+     "label": "Spent, US$ bn (Mastercard)",
+     "num": true,
+     "dec": 2
+    }
+   ],
+   "rows": [
+    {
+     "re": 1,
+     "rm": 11,
+     "city": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Hong_Kong",
+     "where": "Hong Kong",
+     "a18": 29262700.0,
+     "a16": 8370000.0,
+     "inc": 6.84
+    },
+    {
+     "re": 2,
+     "rm": 1,
+     "city": "Bangkok",
+     "wp": "https://en.wikipedia.org/wiki/Bangkok",
+     "where": "Thailand",
+     "a18": 24177500.0,
+     "a16": 21470000.0,
+     "inc": 14.84
+    },
+    {
+     "re": 3,
+     "rm": 2,
+     "city": "London",
+     "wp": "https://en.wikipedia.org/wiki/London",
+     "where": "United Kingdom",
+     "a18": 19233000.0,
+     "a16": 19880000.0,
+     "inc": 19.76
+    },
+    {
+     "re": 4,
+     "rm": null,
+     "city": "Macau",
+     "wp": "https://en.wikipedia.org/wiki/Macau",
+     "where": "Macau",
+     "a18": 18931400.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 5,
+     "rm": 6,
+     "city": "Singapore",
+     "wp": "https://en.wikipedia.org/wiki/Singapore",
+     "where": "Singapore",
+     "a18": 18551200.0,
+     "a16": 12110000.0,
+     "inc": 12.54
+    },
+    {
+     "re": 6,
+     "rm": 3,
+     "city": "Paris",
+     "wp": "https://en.wikipedia.org/wiki/Paris",
+     "where": "France",
+     "a18": 17560200.0,
+     "a16": 18030000.0,
+     "inc": 12.88
+    },
+    {
+     "re": 7,
+     "rm": 4,
+     "city": "Dubai",
+     "wp": "https://en.wikipedia.org/wiki/Dubai",
+     "where": "United Arab Emirates",
+     "a18": 15920700.0,
+     "a16": 15270000.0,
+     "inc": 31.3
+    },
+    {
+     "re": 8,
+     "rm": 5,
+     "city": "New York City",
+     "wp": "https://en.wikipedia.org/wiki/New_York_City",
+     "where": "United States",
+     "a18": 13600000.0,
+     "a16": 12750000.0,
+     "inc": 18.52
+    },
+    {
+     "re": 9,
+     "rm": 7,
+     "city": "Kuala Lumpur",
+     "wp": "https://en.wikipedia.org/wiki/Kuala_Lumpur",
+     "where": "Malaysia",
+     "a18": 13434300.0,
+     "a16": 12020000.0,
+     "inc": 11.34
+    },
+    {
+     "re": 10,
+     "rm": 8,
+     "city": "Istanbul",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul",
+     "where": "Turkey",
+     "a18": 13433000.0,
+     "a16": 11950000.0,
+     "inc": 7.54
+    },
+    {
+     "re": 11,
+     "rm": 48,
+     "city": "Delhi",
+     "wp": "https://en.wikipedia.org/wiki/Delhi",
+     "where": "India",
+     "a18": 12645300.0,
+     "a16": 2580000.0,
+     "inc": 1.91
+    },
+    {
+     "re": 12,
+     "rm": null,
+     "city": "Antalya",
+     "wp": "https://en.wikipedia.org/wiki/Antalya",
+     "where": "Turkey",
+     "a18": 12438800.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 13,
+     "rm": 54,
+     "city": "Shenzhen",
+     "wp": "https://en.wikipedia.org/wiki/Shenzhen",
+     "where": "China",
+     "a18": 12202100.0,
+     "a16": 2120000.0,
+     "inc": 0.83
+    },
+    {
+     "re": 14,
+     "rm": 27,
+     "city": "Mumbai",
+     "wp": "https://en.wikipedia.org/wiki/Mumbai",
+     "where": "India",
+     "a18": 10590100.0,
+     "a16": 4860000.0,
+     "inc": 3.6
+    },
+    {
+     "re": 15,
+     "rm": null,
+     "city": "Phuket",
+     "wp": "https://en.wikipedia.org/wiki/Phuket",
+     "where": "Thailand",
+     "a18": 10550700.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 16,
+     "rm": 16,
+     "city": "Rome",
+     "wp": "https://en.wikipedia.org/wiki/Rome",
+     "where": "Italy",
+     "a18": 10065400.0,
+     "a16": 7120000.0,
+     "inc": 4.47
+    },
+    {
+     "re": 17,
+     "rm": 9,
+     "city": "Tokyo",
+     "wp": "https://en.wikipedia.org/wiki/Tokyo",
+     "where": "Japan",
+     "a18": 9985100.0,
+     "a16": 11700000.0,
+     "inc": 13.48
+    },
+    {
+     "re": 18,
+     "rm": null,
+     "city": "Pattaya",
+     "wp": "https://en.wikipedia.org/wiki/Pattaya",
+     "where": "Thailand",
+     "a18": 9606400.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 19,
+     "rm": 15,
+     "city": "Taipei",
+     "wp": "https://en.wikipedia.org/wiki/Taipei",
+     "where": "Taiwan",
+     "a18": 9597800.0,
+     "a16": 7350000.0,
+     "inc": 9.6
+    },
+    {
+     "re": 20,
+     "rm": null,
+     "city": "Mecca",
+     "wp": "https://en.wikipedia.org/wiki/Mecca",
+     "where": "Saudi Arabia",
+     "a18": 9565200.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 21,
+     "rm": 36,
+     "city": "Guangzhou",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhou",
+     "where": "China",
+     "a18": 9004800.0,
+     "a16": 3700000.0,
+     "inc": 1.66
+    },
+    {
+     "re": 22,
+     "rm": 20,
+     "city": "Prague",
+     "wp": "https://en.wikipedia.org/wiki/Prague",
+     "where": "Czech Republic",
+     "a18": 8948600.0,
+     "a16": 5810000.0,
+     "inc": 2.7
+    },
+    {
+     "re": 23,
+     "rm": null,
+     "city": "Medina",
+     "wp": "https://en.wikipedia.org/wiki/Medina",
+     "where": "Saudi Arabia",
+     "a18": 8547200.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 24,
+     "rm": 10,
+     "city": "Seoul",
+     "wp": "https://en.wikipedia.org/wiki/Seoul",
+     "where": "South Korea",
+     "a18": 8431400.0,
+     "a16": 10200000.0,
+     "inc": 12.3
+    },
+    {
+     "re": 25,
+     "rm": 13,
+     "city": "Amsterdam",
+     "wp": "https://en.wikipedia.org/wiki/Amsterdam",
+     "where": "Netherlands",
+     "a18": 8354200.0,
+     "a16": 8000000.0,
+     "inc": 4.2
+    },
+    {
+     "re": 26,
+     "rm": null,
+     "city": "Agra",
+     "wp": "https://en.wikipedia.org/wiki/Agra",
+     "where": "India",
+     "a18": 8138200.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 27,
+     "rm": 24,
+     "city": "Miami",
+     "wp": "https://en.wikipedia.org/wiki/Miami",
+     "where": "United States",
+     "a18": 8121300.0,
+     "a16": 5240000.0,
+     "inc": 8.15
+    },
+    {
+     "re": 28,
+     "rm": 17,
+     "city": "Osaka",
+     "wp": "https://en.wikipedia.org/wiki/Osaka",
+     "where": "Japan",
+     "a18": 7861500.0,
+     "a16": 7020000.0,
+     "inc": 3.39
+    },
+    {
+     "re": 29,
+     "rm": 21,
+     "city": "Los Angeles",
+     "wp": "https://en.wikipedia.org/wiki/Los_Angeles",
+     "where": "United States",
+     "a18": 7500000.0,
+     "a16": 5600000.0,
+     "inc": 8.1
+    },
+    {
+     "re": 30,
+     "rm": 19,
+     "city": "Shanghai",
+     "wp": "https://en.wikipedia.org/wiki/Shanghai",
+     "where": "China",
+     "a18": 7483500.0,
+     "a16": 6120000.0,
+     "inc": 5.0
+    },
+    {
+     "re": 31,
+     "rm": 42,
+     "city": "Ho Chi Minh City",
+     "wp": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+     "where": "Vietnam",
+     "a18": 7200000.0,
+     "a16": 3050000.0,
+     "inc": 3.12
+    },
+    {
+     "re": 32,
+     "rm": null,
+     "city": "Denpasar",
+     "wp": "https://en.wikipedia.org/wiki/Denpasar",
+     "where": "Indonesia",
+     "a18": 7185600.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 33,
+     "rm": 12,
+     "city": "Barcelona",
+     "wp": "https://en.wikipedia.org/wiki/Barcelona",
+     "where": "Spain",
+     "a18": 6714500.0,
+     "a16": 8200000.0,
+     "inc": 9.28
+    },
+    {
+     "re": 34,
+     "rm": null,
+     "city": "Las Vegas",
+     "wp": "https://en.wikipedia.org/wiki/Las_Vegas",
+     "where": "United States",
+     "a18": 6591300.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 35,
+     "rm": 14,
+     "city": "Milan",
+     "wp": "https://en.wikipedia.org/wiki/Milan",
+     "where": "Italy",
+     "a18": 6481300.0,
+     "a16": 7650000.0,
+     "inc": 4.56
+    },
+    {
+     "re": 36,
+     "rm": 30,
+     "city": "Chennai",
+     "wp": "https://en.wikipedia.org/wiki/Chennai",
+     "where": "India",
+     "a18": 6422800.0,
+     "a16": 4370000.0,
+     "inc": 3.24
+    },
+    {
+     "re": 37,
+     "rm": 18,
+     "city": "Vienna",
+     "wp": "https://en.wikipedia.org/wiki/Vienna",
+     "where": "Austria",
+     "a18": 6410300.0,
+     "a16": 6690000.0,
+     "inc": 4.54
+    },
+    {
+     "re": 38,
+     "rm": null,
+     "city": "Johor Bahru",
+     "wp": "https://en.wikipedia.org/wiki/Johor_Bahru",
+     "where": "Malaysia",
+     "a18": 6396000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 39,
+     "rm": null,
+     "city": "Jaipur",
+     "wp": "https://en.wikipedia.org/wiki/Jaipur",
+     "where": "India",
+     "a18": 6383400.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 40,
+     "rm": null,
+     "city": "Cancún",
+     "wp": "https://en.wikipedia.org/wiki/Canc%C3%BAn",
+     "where": "Mexico",
+     "a18": 6041000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 41,
+     "rm": 26,
+     "city": "Berlin",
+     "wp": "https://en.wikipedia.org/wiki/Berlin",
+     "where": "Germany",
+     "a18": 5959400.0,
+     "a16": 4940000.0,
+     "inc": 5.0
+    },
+    {
+     "re": 42,
+     "rm": 67,
+     "city": "Cairo",
+     "wp": "https://en.wikipedia.org/wiki/Cairo",
+     "where": "Egypt",
+     "a18": 5754500.0,
+     "a16": 1550000.0,
+     "inc": 1.08
+    },
+    {
+     "re": 43,
+     "rm": 46,
+     "city": "Athens",
+     "wp": "https://en.wikipedia.org/wiki/Athens",
+     "where": "Greece",
+     "a18": 5728400.0,
+     "a16": 2680000.0,
+     "inc": 1.62
+    },
+    {
+     "re": 44,
+     "rm": null,
+     "city": "Orlando",
+     "wp": "https://en.wikipedia.org/wiki/Orlando,_Florida",
+     "where": "United States",
+     "a18": 5553600.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 45,
+     "rm": 59,
+     "city": "Moscow",
+     "wp": "https://en.wikipedia.org/wiki/Moscow",
+     "where": "Russia",
+     "a18": 5510000.0,
+     "a16": 1830000.0,
+     "inc": 0.94
+    },
+    {
+     "re": 46,
+     "rm": null,
+     "city": "Venice",
+     "wp": "https://en.wikipedia.org/wiki/Venice",
+     "where": "Italy",
+     "a18": 5502500.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 47,
+     "rm": 22,
+     "city": "Madrid",
+     "wp": "https://en.wikipedia.org/wiki/Madrid",
+     "where": "Spain",
+     "a18": 5440100.0,
+     "a16": 5260000.0,
+     "inc": 8.02
+    },
+    {
+     "re": 48,
+     "rm": null,
+     "city": "Ha Long",
+     "wp": "https://en.wikipedia.org/wiki/Ha_Long",
+     "where": "Vietnam",
+     "a18": 5294800.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 49,
+     "rm": 28,
+     "city": "Riyadh",
+     "wp": "https://en.wikipedia.org/wiki/Riyadh",
+     "where": "Saudi Arabia",
+     "a18": 5267500.0,
+     "a16": 4590000.0,
+     "inc": 1.69
+    },
+    {
+     "re": 50,
+     "rm": 25,
+     "city": "Dublin",
+     "wp": "https://en.wikipedia.org/wiki/Dublin",
+     "where": "Ireland",
+     "a18": 5213400.0,
+     "a16": 4970000.0,
+     "inc": 1.87
+    },
+    {
+     "re": 51,
+     "rm": null,
+     "city": "Florence",
+     "wp": "https://en.wikipedia.org/wiki/Florence",
+     "where": "Italy",
+     "a18": 5059900.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 52,
+     "rm": 52,
+     "city": "Hanoi",
+     "wp": "https://en.wikipedia.org/wiki/Hanoi",
+     "where": "Vietnam",
+     "a18": 4687000.0,
+     "a16": 2200000.0,
+     "inc": 1.28
+    },
+    {
+     "re": 53,
+     "rm": 29,
+     "city": "Toronto",
+     "wp": "https://en.wikipedia.org/wiki/Toronto",
+     "where": "Canada",
+     "a18": 4510300.0,
+     "a16": 4520000.0,
+     "inc": 2.16
+    },
+    {
+     "re": 54,
+     "rm": 39,
+     "city": "Johannesburg",
+     "wp": "https://en.wikipedia.org/wiki/Johannesburg",
+     "where": "South Africa",
+     "a18": 4120800.0,
+     "a16": 3600000.0,
+     "inc": 1.73
+    },
+    {
+     "re": 55,
+     "rm": 35,
+     "city": "Sydney",
+     "wp": "https://en.wikipedia.org/wiki/Sydney",
+     "where": "Australia",
+     "a18": 4090600.0,
+     "a16": 3750000.0,
+     "inc": 6.4
+    },
+    {
+     "re": 56,
+     "rm": 23,
+     "city": "Munich",
+     "wp": "https://en.wikipedia.org/wiki/Munich",
+     "where": "Germany",
+     "a18": 4066600.0,
+     "a16": 5250000.0,
+     "inc": 5.32
+    },
+    {
+     "re": 57,
+     "rm": 66,
+     "city": "Jakarta",
+     "wp": "https://en.wikipedia.org/wiki/Jakarta",
+     "where": "Indonesia",
+     "a18": 4033000.0,
+     "a16": 1550000.0,
+     "inc": 1.19
+    },
+    {
+     "re": 58,
+     "rm": 31,
+     "city": "Beijing",
+     "wp": "https://en.wikipedia.org/wiki/Beijing",
+     "where": "China",
+     "a18": 4002400.0,
+     "a16": 4050000.0,
+     "inc": 4.08
+    },
+    {
+     "re": 59,
+     "rm": 85,
+     "city": "Saint Petersburg",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+     "where": "Russia",
+     "a18": 3996000.0,
+     "a16": 990000.0,
+     "inc": 0.51
+    },
+    {
+     "re": 60,
+     "rm": 45,
+     "city": "Brussels",
+     "wp": "https://en.wikipedia.org/wiki/Brussels",
+     "where": "Belgium",
+     "a18": 3942000.0,
+     "a16": 2710000.0,
+     "inc": 1.92
+    },
+    {
+     "re": 61,
+     "rm": null,
+     "city": "Jerusalem",
+     "wp": "https://en.wikipedia.org/wiki/Jerusalem",
+     "where": "Israel, Palestine",
+     "a18": 3930000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 62,
+     "rm": 40,
+     "city": "Budapest",
+     "wp": "https://en.wikipedia.org/wiki/Budapest",
+     "where": "Hungary",
+     "a18": 3822800.0,
+     "a16": 3360000.0,
+     "inc": 0.95
+    },
+    {
+     "re": 63,
+     "rm": 37,
+     "city": "Lisbon",
+     "wp": "https://en.wikipedia.org/wiki/Lisbon",
+     "where": "Portugal",
+     "a18": 3539400.0,
+     "a16": 3630000.0,
+     "inc": 1.43
+    },
+    {
+     "re": 64,
+     "rm": null,
+     "city": "Dammam",
+     "wp": "https://en.wikipedia.org/wiki/Dammam",
+     "where": "Saudi Arabia",
+     "a18": 3498900.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 65,
+     "rm": null,
+     "city": "Penang Island",
+     "wp": "https://en.wikipedia.org/wiki/Penang",
+     "where": "Malaysia",
+     "a18": 3437100.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 66,
+     "rm": null,
+     "city": "Heraklion",
+     "wp": "https://en.wikipedia.org/wiki/Iraklio",
+     "where": "Greece",
+     "a18": 3371800.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 67,
+     "rm": null,
+     "city": "Kyoto",
+     "wp": "https://en.wikipedia.org/wiki/Kyoto",
+     "where": "Japan",
+     "a18": 3294200.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 68,
+     "rm": null,
+     "city": "Zhuhai",
+     "wp": "https://en.wikipedia.org/wiki/Zhuhai",
+     "where": "China",
+     "a18": 3259700.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 69,
+     "rm": 34,
+     "city": "Vancouver",
+     "wp": "https://en.wikipedia.org/wiki/Vancouver",
+     "where": "Canada",
+     "a18": 3212100.0,
+     "a16": 3900000.0,
+     "inc": 2.12
+    },
+    {
+     "re": 70,
+     "rm": null,
+     "city": "Chiang Mai",
+     "wp": "https://en.wikipedia.org/wiki/Chiang_Mai",
+     "where": "Thailand",
+     "a18": 3196000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 71,
+     "rm": 65,
+     "city": "Copenhagen",
+     "wp": "https://en.wikipedia.org/wiki/Copenhagen",
+     "where": "Denmark",
+     "a18": 3069700.0,
+     "a16": 1630000.0,
+     "inc": 0.91
+    },
+    {
+     "re": 72,
+     "rm": 33,
+     "city": "San Francisco",
+     "wp": "https://en.wikipedia.org/wiki/San_Francisco",
+     "where": "United States",
+     "a18": 2901000.0,
+     "a16": 3930000.0,
+     "inc": 5.93
+    },
+    {
+     "re": 73,
+     "rm": 47,
+     "city": "Melbourne",
+     "wp": "https://en.wikipedia.org/wiki/Melbourne",
+     "where": "Australia",
+     "a18": 2889000.0,
+     "a16": 2650000.0,
+     "inc": 4.94
+    },
+    {
+     "re": 74,
+     "rm": null,
+     "city": "Krakow",
+     "wp": "https://en.wikipedia.org/wiki/Krak%C3%B3w",
+     "where": "Poland",
+     "a18": 2850000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 75,
+     "rm": null,
+     "city": "Marrakesh",
+     "wp": "https://en.wikipedia.org/wiki/Marrakesh",
+     "where": "Morocco",
+     "a18": 2838100.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 76,
+     "rm": 62,
+     "city": "Kolkata",
+     "wp": "https://en.wikipedia.org/wiki/Kolkata",
+     "where": "India",
+     "a18": 2826500.0,
+     "a16": 1720000.0,
+     "inc": 1.27
+    },
+    {
+     "re": 77,
+     "rm": null,
+     "city": "Cebu City",
+     "wp": "https://en.wikipedia.org/wiki/Cebu_City",
+     "where": "Philippines",
+     "a18": 2805100.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 78,
+     "rm": null,
+     "city": "Auckland",
+     "wp": "https://en.wikipedia.org/wiki/Auckland",
+     "where": "New Zealand",
+     "a18": 2798900.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 79,
+     "rm": 86,
+     "city": "Tel Aviv",
+     "wp": "https://en.wikipedia.org/wiki/Tel_Aviv",
+     "where": "Israel",
+     "a18": 2777000.0,
+     "a16": 990000.0,
+     "inc": 1.31
+    },
+    {
+     "re": 80,
+     "rm": null,
+     "city": "Guilin",
+     "wp": "https://en.wikipedia.org/wiki/Guilin",
+     "where": "China",
+     "a18": 2747000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 81,
+     "rm": null,
+     "city": "Honolulu",
+     "wp": "https://en.wikipedia.org/wiki/Honolulu",
+     "where": "United States",
+     "a18": 2737300.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 82,
+     "rm": null,
+     "city": "Hurghada",
+     "wp": "https://en.wikipedia.org/wiki/Hurghada",
+     "where": "Egypt",
+     "a18": 2735700.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 83,
+     "rm": 72,
+     "city": "Warsaw",
+     "wp": "https://en.wikipedia.org/wiki/Warsaw",
+     "where": "Poland",
+     "a18": 2732000.0,
+     "a16": 1370000.0,
+     "inc": 0.51
+    },
+    {
+     "re": 84,
+     "rm": null,
+     "city": "Muğla",
+     "wp": "https://en.wikipedia.org/wiki/Mu%C4%9Fla",
+     "where": "Turkey",
+     "a18": 2723800.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 85,
+     "rm": 57,
+     "city": "Buenos Aires",
+     "wp": "https://en.wikipedia.org/wiki/Buenos_Aires",
+     "where": "Argentina",
+     "a18": 2685700.0,
+     "a16": 2020000.0,
+     "inc": 1.69
+    },
+    {
+     "re": 86,
+     "rm": null,
+     "city": "Chiba",
+     "wp": "https://en.wikipedia.org/wiki/Chiba_(city)",
+     "where": "Japan",
+     "a18": 2683900.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 87,
+     "rm": 38,
+     "city": "Frankfurt",
+     "wp": "https://en.wikipedia.org/wiki/Frankfurt",
+     "where": "Germany",
+     "a18": 2636000.0,
+     "a16": 3620000.0,
+     "inc": 3.67
+    },
+    {
+     "re": 88,
+     "rm": 56,
+     "city": "Stockholm",
+     "wp": "https://en.wikipedia.org/wiki/Stockholm",
+     "where": "Sweden",
+     "a18": 2604600.0,
+     "a16": 2080000.0,
+     "inc": 1.68
+    },
+    {
+     "re": 89,
+     "rm": 32,
+     "city": "Lima",
+     "wp": "https://en.wikipedia.org/wiki/Lima",
+     "where": "Peru",
+     "a18": 2535400.0,
+     "a16": 4030000.0,
+     "inc": 1.44
+    },
+    {
+     "re": 90,
+     "rm": null,
+     "city": "Da Nang",
+     "wp": "https://en.wikipedia.org/wiki/Da_Nang",
+     "where": "Vietnam",
+     "a18": 2505000.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 91,
+     "rm": null,
+     "city": "Batam",
+     "wp": "https://en.wikipedia.org/wiki/Batam",
+     "where": "Indonesia",
+     "a18": 2492600.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 92,
+     "rm": null,
+     "city": "Nice",
+     "wp": "https://en.wikipedia.org/wiki/Nice",
+     "where": "France",
+     "a18": 2466800.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 93,
+     "rm": null,
+     "city": "Fukuoka",
+     "wp": "https://en.wikipedia.org/wiki/Fukuoka",
+     "where": "Japan",
+     "a18": 2436900.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 94,
+     "rm": 41,
+     "city": "Abu Dhabi",
+     "wp": "https://en.wikipedia.org/wiki/Abu_Dhabi",
+     "where": "United Arab Emirates",
+     "a18": 2402800.0,
+     "a16": 3140000.0,
+     "inc": 2.65
+    },
+    {
+     "re": 95,
+     "rm": null,
+     "city": "Jeju",
+     "wp": "https://en.wikipedia.org/wiki/Jeju_City",
+     "where": "South Korea",
+     "a18": 2349200.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 96,
+     "rm": null,
+     "city": "Porto",
+     "wp": "https://en.wikipedia.org/wiki/Porto",
+     "where": "Portugal",
+     "a18": 2341300.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 97,
+     "rm": null,
+     "city": "Rhodes",
+     "wp": "https://en.wikipedia.org/wiki/Rhodes_(city)",
+     "where": "Greece",
+     "a18": 2337700.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 98,
+     "rm": 71,
+     "city": "Rio de Janeiro",
+     "wp": "https://en.wikipedia.org/wiki/Rio_de_Janeiro",
+     "where": "Brazil",
+     "a18": 2278300.0,
+     "a16": 1370000.0,
+     "inc": 0.97
+    },
+    {
+     "re": 99,
+     "rm": null,
+     "city": "Krabi",
+     "wp": "https://en.wikipedia.org/wiki/Krabi",
+     "where": "Thailand",
+     "a18": 2255300.0,
+     "a16": null,
+     "inc": null
+    },
+    {
+     "re": 100,
+     "rm": 97,
+     "city": "Bangalore",
+     "wp": "https://en.wikipedia.org/wiki/Bangalore",
+     "where": "India",
+     "a18": 2239200.0,
+     "a16": 740000.0,
+     "inc": 0.55
+    },
+    {
+     "re": null,
+     "rm": 43,
+     "city": "Mexico City",
+     "wp": "https://en.wikipedia.org/wiki/Mexico_City",
+     "where": "Mexico",
+     "a18": null,
+     "a16": 2980000.0,
+     "inc": 2.27
+    },
+    {
+     "re": null,
+     "rm": 44,
+     "city": "Punta Cana",
+     "wp": "https://en.wikipedia.org/wiki/Punta_Cana",
+     "where": "Dominican Republic",
+     "a18": null,
+     "a16": 2730000.0,
+     "inc": 2.95
+    },
+    {
+     "re": null,
+     "rm": 49,
+     "city": "São Paulo",
+     "wp": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+     "where": "Brazil",
+     "a18": null,
+     "a16": 2300000.0,
+     "inc": 1.5
+    },
+    {
+     "re": null,
+     "rm": 50,
+     "city": "Zürich",
+     "wp": "https://en.wikipedia.org/wiki/Z%C3%BCrich",
+     "where": "Switzerland",
+     "a18": null,
+     "a16": 2240000.0,
+     "inc": 2.23
+    },
+    {
+     "re": null,
+     "rm": 51,
+     "city": "Montreal",
+     "wp": "https://en.wikipedia.org/wiki/Montreal",
+     "where": "Canada",
+     "a18": null,
+     "a16": 2240000.0,
+     "inc": 1.08
+    },
+    {
+     "re": null,
+     "rm": 53,
+     "city": "Washington D.C.",
+     "wp": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+     "where": "United States",
+     "a18": null,
+     "a16": 2180000.0,
+     "inc": 2.54
+    },
+    {
+     "re": null,
+     "rm": 55,
+     "city": "Chicago",
+     "wp": "https://en.wikipedia.org/wiki/Chicago",
+     "where": "United States",
+     "a18": null,
+     "a16": 2080000.0,
+     "inc": 2.95
+    },
+    {
+     "re": null,
+     "rm": 58,
+     "city": "Düsseldorf",
+     "wp": "https://en.wikipedia.org/wiki/D%C3%BCsseldorf",
+     "where": "Germany",
+     "a18": null,
+     "a16": 1950000.0,
+     "inc": 1.98
+    },
+    {
+     "re": null,
+     "rm": 60,
+     "city": "Boston",
+     "wp": "https://en.wikipedia.org/wiki/Boston",
+     "where": "United States",
+     "a18": null,
+     "a16": 1740000.0,
+     "inc": 2.18
+    },
+    {
+     "re": null,
+     "rm": 61,
+     "city": "Chengdu",
+     "wp": "https://en.wikipedia.org/wiki/Chengdu",
+     "where": "China",
+     "a18": null,
+     "a16": 1740000.0,
+     "inc": 0.6
+    },
+    {
+     "re": null,
+     "rm": 63,
+     "city": "Edinburgh",
+     "wp": "https://en.wikipedia.org/wiki/Edinburgh",
+     "where": "United Kingdom",
+     "a18": null,
+     "a16": 1660000.0,
+     "inc": 1.13
+    },
+    {
+     "re": null,
+     "rm": 64,
+     "city": "San Jose",
+     "wp": "https://en.wikipedia.org/wiki/San_Jose,_California",
+     "where": "United States",
+     "a18": null,
+     "a16": 1630000.0,
+     "inc": 0.86
+    },
+    {
+     "re": null,
+     "rm": 68,
+     "city": "Tehran",
+     "wp": "https://en.wikipedia.org/wiki/Tehran",
+     "where": "Iran",
+     "a18": null,
+     "a16": 1520000.0,
+     "inc": 0.31
+    },
+    {
+     "re": null,
+     "rm": 69,
+     "city": "Houston",
+     "wp": "https://en.wikipedia.org/wiki/Houston",
+     "where": "United States",
+     "a18": null,
+     "a16": 1500000.0,
+     "inc": 2.48
+    },
+    {
+     "re": null,
+     "rm": 70,
+     "city": "Hamburg",
+     "wp": "https://en.wikipedia.org/wiki/Hamburg",
+     "where": "Germany",
+     "a18": null,
+     "a16": 1450000.0,
+     "inc": 1.47
+    },
+    {
+     "re": null,
+     "rm": 73,
+     "city": "Cape Town",
+     "wp": "https://en.wikipedia.org/wiki/Cape_Town",
+     "where": "South Africa",
+     "a18": null,
+     "a16": 1370000.0,
+     "inc": 1.0
+    },
+    {
+     "re": null,
+     "rm": 74,
+     "city": "Manila",
+     "wp": "https://en.wikipedia.org/wiki/Manila",
+     "where": "Philippines",
+     "a18": null,
+     "a16": 1320000.0,
+     "inc": 0.98
+    },
+    {
+     "re": null,
+     "rm": 75,
+     "city": "Bogota",
+     "wp": "https://en.wikipedia.org/wiki/Bogot%C3%A1",
+     "where": "Colombia",
+     "a18": null,
+     "a16": 1260000.0,
+     "inc": 1.35
+    },
+    {
+     "re": null,
+     "rm": 76,
+     "city": "Xi'an",
+     "wp": "https://en.wikipedia.org/wiki/Xi'an",
+     "where": "China",
+     "a18": null,
+     "a16": 1210000.0,
+     "inc": 0.63
+    },
+    {
+     "re": null,
+     "rm": 77,
+     "city": "Beirut",
+     "wp": "https://en.wikipedia.org/wiki/Beirut",
+     "where": "Lebanon",
+     "a18": null,
+     "a16": 1160000.0,
+     "inc": 1.12
+    },
+    {
+     "re": null,
+     "rm": 78,
+     "city": "Geneva",
+     "wp": "https://en.wikipedia.org/wiki/Geneva",
+     "where": "Switzerland",
+     "a18": null,
+     "a16": 1150000.0,
+     "inc": 1.14
+    },
+    {
+     "re": null,
+     "rm": 79,
+     "city": "Colombo",
+     "wp": "https://en.wikipedia.org/wiki/Colombo",
+     "where": "Sri Lanka",
+     "a18": null,
+     "a16": 1130000.0,
+     "inc": 0.95
+    },
+    {
+     "re": null,
+     "rm": 80,
+     "city": "Xiamen",
+     "wp": "https://en.wikipedia.org/wiki/Xiamen",
+     "where": "China",
+     "a18": null,
+     "a16": 1090000.0,
+     "inc": 0.93
+    },
+    {
+     "re": null,
+     "rm": 81,
+     "city": "Bucharest",
+     "wp": "https://en.wikipedia.org/wiki/Bucharest",
+     "where": "Romania",
+     "a18": null,
+     "a16": 1050000.0,
+     "inc": 0.31
+    },
+    {
+     "re": null,
+     "rm": 82,
+     "city": "Casablanca",
+     "wp": "https://en.wikipedia.org/wiki/Casablanca",
+     "where": "Morocco",
+     "a18": null,
+     "a16": 1050000.0,
+     "inc": 0.62
+    },
+    {
+     "re": null,
+     "rm": 83,
+     "city": "Atlanta",
+     "wp": "https://en.wikipedia.org/wiki/Atlanta",
+     "where": "United States",
+     "a18": null,
+     "a16": 1020000.0,
+     "inc": 1.47
+    },
+    {
+     "re": null,
+     "rm": 84,
+     "city": "Sofia",
+     "wp": "https://en.wikipedia.org/wiki/Sofia",
+     "where": "Bulgaria",
+     "a18": null,
+     "a16": 1010000.0,
+     "inc": 0.44
+    },
+    {
+     "re": null,
+     "rm": 87,
+     "city": "Dalian",
+     "wp": "https://en.wikipedia.org/wiki/Dalian",
+     "where": "China",
+     "a18": null,
+     "a16": 940000.0,
+     "inc": 0.55
+    },
+    {
+     "re": null,
+     "rm": 88,
+     "city": "Montevideo",
+     "wp": "https://en.wikipedia.org/wiki/Montevideo",
+     "where": "Uruguay",
+     "a18": null,
+     "a16": 930000.0,
+     "inc": 0.55
+    },
+    {
+     "re": null,
+     "rm": 89,
+     "city": "Amman",
+     "wp": "https://en.wikipedia.org/wiki/Amman",
+     "where": "Jordan",
+     "a18": null,
+     "a16": 930000.0,
+     "inc": 0.94
+    },
+    {
+     "re": null,
+     "rm": 90,
+     "city": "Hangzhou",
+     "wp": "https://en.wikipedia.org/wiki/Hangzhou",
+     "where": "China",
+     "a18": null,
+     "a16": 900000.0,
+     "inc": 0.43
+    },
+    {
+     "re": null,
+     "rm": 91,
+     "city": "Pune",
+     "wp": "https://en.wikipedia.org/wiki/Pune",
+     "where": "India",
+     "a18": null,
+     "a16": 900000.0,
+     "inc": 0.66
+    },
+    {
+     "re": null,
+     "rm": 92,
+     "city": "Durban",
+     "wp": "https://en.wikipedia.org/wiki/Durban",
+     "where": "South Africa",
+     "a18": null,
+     "a16": 830000.0,
+     "inc": 0.29
+    },
+    {
+     "re": null,
+     "rm": 93,
+     "city": "Dallas/Fort Worth",
+     "wp": "https://en.wikipedia.org/wiki/Dallas%E2%80%93Fort_Worth_metroplex",
+     "where": "United States",
+     "a18": null,
+     "a16": 780000.0,
+     "inc": 1.13
+    },
+    {
+     "re": null,
+     "rm": 94,
+     "city": "Accra",
+     "wp": "https://en.wikipedia.org/wiki/Accra",
+     "where": "Ghana",
+     "a18": null,
+     "a16": 760000.0,
+     "inc": 0.53
+    },
+    {
+     "re": null,
+     "rm": 95,
+     "city": "Quito",
+     "wp": "https://en.wikipedia.org/wiki/Quito",
+     "where": "Ecuador",
+     "a18": null,
+     "a16": 750000.0,
+     "inc": 0.42
+    },
+    {
+     "re": null,
+     "rm": 96,
+     "city": "Tianjin",
+     "wp": "https://en.wikipedia.org/wiki/Tianjin",
+     "where": "China",
+     "a18": null,
+     "a16": 750000.0,
+     "inc": 2.24
+    },
+    {
+     "re": null,
+     "rm": 98,
+     "city": "Qingdao",
+     "wp": "https://en.wikipedia.org/wiki/Qingdao",
+     "where": "China",
+     "a18": null,
+     "a16": 730000.0,
+     "inc": 0.53
+    },
+    {
+     "re": null,
+     "rm": 99,
+     "city": "Philadelphia",
+     "wp": "https://en.wikipedia.org/wiki/Philadelphia",
+     "where": "United States",
+     "a18": null,
+     "a16": 720000.0,
+     "inc": 1.05
+    },
+    {
+     "re": null,
+     "rm": 100,
+     "city": "Lagos",
+     "wp": "https://en.wikipedia.org/wiki/Lagos",
+     "where": "Nigeria",
+     "a18": null,
+     "a16": 710000.0,
+     "inc": 0.16
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "travel-tourist-arrivals.html",
+   "The Most Visited Countries"
+  ],
+  [
+   "time-largest-cities.html",
+   "The Largest Cities"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of cities by international visitors",
+   "https://en.wikipedia.org/wiki/List_of_cities_by_international_visitors"
+  ]
+ ]
+}

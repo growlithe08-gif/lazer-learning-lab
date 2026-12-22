@@ -8,7 +8,7 @@
   function cell(r, c) {
     var v = r[c.k];
     if (v == null || v === '') return '';
-    var t = c.num ? num(v, c.dec) : esc(v);
+    var t = c.num && !c.plain ? num(v, c.dec) : esc(v);
     if (c.link && r[c.link]) t = '<a href="' + esc(r[c.link]) + '" target="_blank" rel="noopener noreferrer">' + t + '</a>';
     return t;
   }

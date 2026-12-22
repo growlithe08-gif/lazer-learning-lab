@@ -1,0 +1,3522 @@
+{
+ "slug": "tech-programming-languages",
+ "wing": 4,
+ "title": "A Timeline of Programming Languages",
+ "desc": "Every one of the 422 programming languages and their forerunners in the English Wikipedia timeline, from the Jacquard loom of 1790 to 2024, with who made each one and the languages it grew from.",
+ "read": "22 December 2026",
+ "lede": "The English Wikipedia article Timeline of programming languages starts in 1790 with Joseph Marie Jacquard’s idea for the Jacquard loom and lists 422 languages and forerunners in all, up to C++23 in 2024. Ada Lovelace’s Note G is dated 1843, and Konrad Zuse’s Plankalkül 1943–45/46. The 1990s have the most entries of any decade, 69, among them Python in 1991.",
+ "notice": "Every row comes from the tables in the English Wikipedia article Timeline of programming languages (revision of 20 November 2026), read on 22 December 2026. Years, developers and forerunners are written as the article writes them; the count by decade is made here from the first year in each row. The article calls itself a record of notable languages, so the list is not complete.",
+ "tables": [
+  {
+   "id": "tr-langs",
+   "heading": "Programming languages by year",
+   "note": "In the article’s order. Search for a language by name.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "yk"
+    },
+    {
+     "k": "name",
+     "label": "Language",
+     "link": "wp"
+    },
+    {
+     "k": "dev",
+     "label": "Chief developer or company"
+    },
+    {
+     "k": "pre",
+     "label": "Grew from"
+    }
+   ],
+   "rows": [
+    {
+     "year": "1790",
+     "yk": 1790,
+     "name": "Jacquard loom (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Jacquard_loom",
+     "dev": "Joseph Marie Jacquard",
+     "pre": ""
+    },
+    {
+     "year": "1801",
+     "yk": 1801,
+     "name": "Jacquard machine (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Jacquard_machine",
+     "dev": "Joseph Marie Jacquard",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1837",
+     "yk": 1837,
+     "name": "BAB L1",
+     "wp": null,
+     "dev": "Charles Babbage",
+     "pre": "Jacquard"
+    },
+    {
+     "year": "1843",
+     "yk": 1843,
+     "name": "Note G",
+     "wp": "https://en.wikipedia.org/wiki/Note_G",
+     "dev": "Ada Lovelace",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1879",
+     "yk": 1879,
+     "name": "Begriffsschrift",
+     "wp": "https://en.wikipedia.org/wiki/Begriffsschrift",
+     "dev": "Gottlob Frege",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1943–45/46",
+     "yk": 1943,
+     "name": "Plankalkül",
+     "wp": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl",
+     "dev": "Konrad Zuse",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1943–46",
+     "yk": 1943,
+     "name": "ENIAC coding system",
+     "wp": "https://en.wikipedia.org/wiki/ENIAC",
+     "dev": "John von Neumann, John Mauchly, J. Presper Eckert, and Herman Goldstine after Alan Turing",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1946",
+     "yk": 1946,
+     "name": "ENIAC Short Code",
+     "wp": null,
+     "dev": "Richard Clippinger and John von Neumann after Alan Turing",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1947–52",
+     "yk": 1947,
+     "name": "ARC/Birkbeck Assembler",
+     "wp": "https://en.wikipedia.org/wiki/Automatic_Relay_Calculator",
+     "dev": "Kathleen Booth",
+     "pre": "ENIAC Short Code"
+    },
+    {
+     "year": "1948",
+     "yk": 1948,
+     "name": "Plankalkül (year of publication)",
+     "wp": null,
+     "dev": "Konrad Zuse",
+     "pre": ""
+    },
+    {
+     "year": "1949",
+     "yk": 1949,
+     "name": "EDSAC Initial Orders",
+     "wp": null,
+     "dev": "David Wheeler",
+     "pre": "ENIAC coding system"
+    },
+    {
+     "year": "1949",
+     "yk": 1949,
+     "name": "Short Code (originally known, as Brief Code)",
+     "wp": "https://en.wikipedia.org/wiki/Short_Code_(computer_language)",
+     "dev": "John Mauchly and William F. Schmitt",
+     "pre": "ENIAC Short Code"
+    },
+    {
+     "year": "1950",
+     "yk": 1950,
+     "name": "Short Code (for UNIVAC I)",
+     "wp": "https://en.wikipedia.org/wiki/Short_Code_(computer_language)",
+     "dev": "William F. Schmitt",
+     "pre": "Short Code"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Superplan",
+     "wp": "https://en.wikipedia.org/wiki/Superplan",
+     "dev": "Heinz Rutishauser",
+     "pre": "Plankalkül"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "ALGAE",
+     "wp": null,
+     "dev": "Edward A. Voorhees, Karl Balke",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Intermediate Programming Language",
+     "wp": null,
+     "dev": "Arthur Burks",
+     "pre": "Short Code"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Boehm unnamed coding system",
+     "wp": null,
+     "dev": "Corrado Böhm",
+     "pre": "CPC Coding scheme"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Klammerausdrücke",
+     "wp": null,
+     "dev": "Konrad Zuse",
+     "pre": "Plankalkül"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Stanislaus (Notation)",
+     "wp": null,
+     "dev": "Fritz Bauer",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1951",
+     "yk": 1951,
+     "name": "Sort Merge Generator",
+     "wp": "https://en.wikipedia.org/wiki/Sort_Merge_Generator",
+     "dev": "Betty Holberton",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "Short Code (for UNIVAC II)",
+     "wp": "https://en.wikipedia.org/wiki/Short_Code_(computer_language)",
+     "dev": "Albert B. Tonik, J. R. Logan",
+     "pre": "Short Code (for UNIVAC I)"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "A-0",
+     "wp": "https://en.wikipedia.org/wiki/A-0_System",
+     "dev": "Grace Hopper",
+     "pre": "Short Code"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "Glennie Autocode",
+     "wp": "https://en.wikipedia.org/wiki/Autocode",
+     "dev": "Alick Glennie",
+     "pre": "CPC Coding scheme"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "Operator programming",
+     "wp": null,
+     "dev": "Alexey Andreevich Lyapunov with the participation Kateryna Yushchenko",
+     "pre": "MESM"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "Editing Generator",
+     "wp": null,
+     "dev": "Milly Koss",
+     "pre": "SORT/MERGE"
+    },
+    {
+     "year": "1952",
+     "yk": 1952,
+     "name": "COMPOOL",
+     "wp": null,
+     "dev": "RAND/SDC",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1953",
+     "yk": 1953,
+     "name": "Speedcoding",
+     "wp": "https://en.wikipedia.org/wiki/Speedcoding",
+     "dev": "John W. Backus",
+     "pre": "none (unique language"
+    },
+    {
+     "year": "1953",
+     "yk": 1953,
+     "name": "READ/PRINT",
+     "wp": null,
+     "dev": "Don Harroff, James Fishman, George Ryckman",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "Laning and Zierler system",
+     "wp": "https://en.wikipedia.org/wiki/Laning_and_Zierler_system",
+     "dev": "J. Halcombe Laning, Niel Zierler, Adams at MIT Project Whirlwind",
+     "pre": "none (unique language"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "Mark I Autocode",
+     "wp": "https://en.wikipedia.org/wiki/Autocode",
+     "dev": "Tony Brooker",
+     "pre": "Glennie Autocode"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "ARITH-MATIC",
+     "wp": "https://en.wikipedia.org/wiki/ARITH-MATIC",
+     "dev": "Team led by Grace Hopper at UNIVAC",
+     "pre": "A-0"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "MATH-MATIC",
+     "wp": "https://en.wikipedia.org/wiki/MATH-MATIC",
+     "dev": "Team led by Charles Katz",
+     "pre": "A-0"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "MATRIX MATH",
+     "wp": null,
+     "dev": "H G Kahrimanian",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1954",
+     "yk": 1954,
+     "name": "IPL I (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+     "dev": "Allen Newell, Cliff Shaw, Herbert A. Simon",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1954–55",
+     "yk": 1954,
+     "name": "FORTRAN (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Fortran",
+     "dev": "Team led by John W. Backus at IBM",
+     "pre": "Speedcoding"
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "Address programming language",
+     "wp": "https://en.wikipedia.org/wiki/Address_programming_language",
+     "dev": "Kateryna Yushchenko",
+     "pre": "Operator programming"
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "FLOW-MATIC",
+     "wp": "https://en.wikipedia.org/wiki/FLOW-MATIC",
+     "dev": "Team led by Grace Hopper at UNIVAC",
+     "pre": "A-0"
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "BACAIC",
+     "wp": null,
+     "dev": "M. Grems, R. Porter",
+     "pre": ""
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "PACT I",
+     "wp": "https://en.wikipedia.org/wiki/PACT_I",
+     "dev": "SHARE",
+     "pre": "FORTRAN, A-2"
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "Freiburger Code",
+     "wp": null,
+     "dev": "University of Freiburg",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1955",
+     "yk": 1955,
+     "name": "PRINT",
+     "wp": null,
+     "dev": "IBM",
+     "pre": ""
+    },
+    {
+     "year": "1955–56",
+     "yk": 1955,
+     "name": "Sequentielle Formelübersetzung",
+     "wp": null,
+     "dev": "Fritz Bauer, Karl Samelson",
+     "pre": "Boehm"
+    },
+    {
+     "year": "1955–56",
+     "yk": 1955,
+     "name": "IT",
+     "wp": null,
+     "dev": "Team led by Alan Perlis",
+     "pre": "Laning and Zierler"
+    },
+    {
+     "year": "1956–58",
+     "yk": 1956,
+     "name": "LISP (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+     "dev": "John McCarthy",
+     "pre": "IPL"
+    },
+    {
+     "year": "1957",
+     "yk": 1957,
+     "name": "COMTRAN",
+     "wp": "https://en.wikipedia.org/wiki/COMTRAN",
+     "dev": "Bob Bemer",
+     "pre": "FLOW-MATIC"
+    },
+    {
+     "year": "1957",
+     "yk": 1957,
+     "name": "GEORGE",
+     "wp": "https://en.wikipedia.org/wiki/GEORGE_(programming_language)",
+     "dev": "Charles Leonard Hamblin",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1957",
+     "yk": 1957,
+     "name": "FORTRAN I (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/FORTRAN_I",
+     "dev": "John W. Backus at IBM",
+     "pre": "FORTRAN"
+    },
+    {
+     "year": "1957",
+     "yk": 1957,
+     "name": "COMIT (concept)",
+     "wp": "https://en.wikipedia.org/wiki/COMIT",
+     "dev": "Victor Yngve",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1957–58",
+     "yk": 1957,
+     "name": "UNICODE",
+     "wp": null,
+     "dev": "Remington Rand UNIVAC",
+     "pre": "MATH-MATIC"
+    },
+    {
+     "year": "1958",
+     "yk": 1958,
+     "name": "FORTRAN II",
+     "wp": null,
+     "dev": "Team led by John W. Backus at IBM",
+     "pre": "FORTRAN I"
+    },
+    {
+     "year": "1958",
+     "yk": 1958,
+     "name": "ALGOL 58 (IAL)",
+     "wp": "https://en.wikipedia.org/wiki/ALGOL_58",
+     "dev": "ACM/GAMM",
+     "pre": "FORTRAN, IT, Sequentielle Formelübersetzung"
+    },
+    {
+     "year": "1958",
+     "yk": 1958,
+     "name": "IPL II (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+     "dev": "Allen Newell, Cliff Shaw, Herbert A. Simon",
+     "pre": "IPL I"
+    },
+    {
+     "year": "1958",
+     "yk": 1958,
+     "name": "IPL V",
+     "wp": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+     "dev": "Allen Newell, Cliff Shaw, Herbert A. Simon",
+     "pre": "IPL II"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "APT",
+     "wp": "https://en.wikipedia.org/wiki/APT_(programming_language)",
+     "dev": "Douglas T. Ross",
+     "pre": ""
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "FACT",
+     "wp": "https://en.wikipedia.org/wiki/FACT_computer_language",
+     "dev": "Fletcher R. Jones, Roy Nutt, Robert L. Patrick",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "COBOL (concept)",
+     "wp": "https://en.wikipedia.org/wiki/COBOL",
+     "dev": "The CODASYL Committee",
+     "pre": "FLOW-MATIC, COMTRAN, FACT"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "JOVIAL",
+     "wp": "https://en.wikipedia.org/wiki/JOVIAL",
+     "dev": "Jules Schwartz at SDC",
+     "pre": "ALGOL 58"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "LISP (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+     "dev": "Steve Russell",
+     "pre": "IPL"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "MAD – Michigan Algorithm Decoder",
+     "wp": "https://en.wikipedia.org/wiki/MAD_(programming_language)",
+     "dev": "Bruce Arden, Bernard Galler, Robert M. Graham",
+     "pre": "ALGOL 58"
+    },
+    {
+     "year": "1959",
+     "yk": 1959,
+     "name": "TRAC (concept)",
+     "wp": "https://en.wikipedia.org/wiki/TRAC_(programming_language)",
+     "dev": "Calvin Mooers",
+     "pre": ""
+    },
+    {
+     "year": "1960",
+     "yk": 1960,
+     "name": "ALGOL 60",
+     "wp": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "dev": "",
+     "pre": "ALGOL 58"
+    },
+    {
+     "year": "1960",
+     "yk": 1960,
+     "name": "COBOL 61 (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/COBOL",
+     "dev": "The CODASYL Committee",
+     "pre": "FLOW-MATIC, COMTRAN"
+    },
+    {
+     "year": "1960",
+     "yk": 1960,
+     "name": "SAKO",
+     "wp": "https://en.wikipedia.org/wiki/SAKO_(programming_language)",
+     "dev": "Leon Łukaszewicz, et al., Polish Academy of Sciences",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1961",
+     "yk": 1961,
+     "name": "COMIT (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/COMIT",
+     "dev": "Victor Yngve",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1961",
+     "yk": 1961,
+     "name": "GPSS",
+     "wp": "https://en.wikipedia.org/wiki/GPSS",
+     "dev": "Geoffrey Gordon, IBM",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1962",
+     "yk": 1962,
+     "name": "FORTRAN IV",
+     "wp": null,
+     "dev": "IBM",
+     "pre": "FORTRAN II"
+    },
+    {
+     "year": "1962",
+     "yk": 1962,
+     "name": "APL (concept)",
+     "wp": "https://en.wikipedia.org/wiki/APL_(programming_language)",
+     "dev": "Kenneth E. Iverson",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1962",
+     "yk": 1962,
+     "name": "Simula (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Simula",
+     "dev": "Ole-Johan Dahl (mostly)",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1962",
+     "yk": 1962,
+     "name": "SNOBOL",
+     "wp": "https://en.wikipedia.org/wiki/SNOBOL",
+     "dev": "Ralph Griswold, et al.",
+     "pre": "FORTRAN II, COMIT"
+    },
+    {
+     "year": "1963",
+     "yk": 1963,
+     "name": "Combined Programming Language (CPL) (concept)",
+     "wp": "https://en.wikipedia.org/wiki/CPL_(programming_language)",
+     "dev": "Barron, Christopher Strachey, et al.",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1963",
+     "yk": 1963,
+     "name": "SNOBOL 3",
+     "wp": "https://en.wikipedia.org/wiki/SNOBOL",
+     "dev": "Griswold, et al.",
+     "pre": "SNOBOL"
+    },
+    {
+     "year": "1963",
+     "yk": 1963,
+     "name": "ALGOL 68 (concept)",
+     "wp": "https://en.wikipedia.org/wiki/ALGOL_68",
+     "dev": "Adriaan van Wijngaarden, et al.",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1963",
+     "yk": 1963,
+     "name": "JOSS I",
+     "wp": "https://en.wikipedia.org/wiki/JOSS",
+     "dev": "Cliff Shaw, RAND",
+     "pre": "ALGOL 58"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "MIMIC",
+     "wp": "https://en.wikipedia.org/wiki/MIMIC",
+     "dev": "H. E. Petersen, et al.",
+     "pre": "MIDAS"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "COWSEL",
+     "wp": "https://en.wikipedia.org/wiki/COWSEL",
+     "dev": "Rod Burstall, Robin Popplestone",
+     "pre": "CPL, LISP"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "PL/I (concept)",
+     "wp": "https://en.wikipedia.org/wiki/PL/I",
+     "dev": "IBM",
+     "pre": "ALGOL 60, COBOL, FORTRAN"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "Basic Assembly Language",
+     "wp": "https://en.wikipedia.org/wiki/Basic_Assembly_Language",
+     "dev": "IBM",
+     "pre": "Assembly language"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "BASIC",
+     "wp": "https://en.wikipedia.org/wiki/BASIC",
+     "dev": "John George Kemeny, Thomas Eugene Kurtz at Dartmouth College",
+     "pre": "FORTRAN II, JOSS"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "IBM RPG",
+     "wp": "https://en.wikipedia.org/wiki/IBM_RPG",
+     "dev": "IBM",
+     "pre": "FARGO"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "Mark-IV",
+     "wp": "https://en.wikipedia.org/wiki/MARK_IV_(software)",
+     "dev": "Informatics",
+     "pre": ""
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "Speakeasy-2",
+     "wp": "https://en.wikipedia.org/wiki/Speakeasy_(computational_environment)",
+     "dev": "Stanley Cohen at Argonne National Laboratory",
+     "pre": "Speakeasy"
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "TRAC (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/TRAC_(programming_language)",
+     "dev": "Calvin Mooers",
+     "pre": ""
+    },
+    {
+     "year": "1964",
+     "yk": 1964,
+     "name": "P′′",
+     "wp": "https://en.wikipedia.org/wiki/P%E2%80%B2%E2%80%B2",
+     "dev": "Corrado Böhm",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1964?",
+     "yk": 1964,
+     "name": "IITRAN",
+     "wp": "https://en.wikipedia.org/wiki/IITRAN",
+     "dev": "",
+     "pre": ""
+    },
+    {
+     "year": "1965",
+     "yk": 1965,
+     "name": "RPG II",
+     "wp": "https://en.wikipedia.org/wiki/RPG_II",
+     "dev": "IBM",
+     "pre": "FARGO, RPG"
+    },
+    {
+     "year": "1965",
+     "yk": 1965,
+     "name": "MAD/I (concept)",
+     "wp": "https://en.wikipedia.org/wiki/MAD_(programming_language)",
+     "dev": "University of Michigan",
+     "pre": "MAD, ALGOL 60, PL/I"
+    },
+    {
+     "year": "1965",
+     "yk": 1965,
+     "name": "TELCOMP",
+     "wp": "https://en.wikipedia.org/wiki/TELCOMP",
+     "dev": "BBN",
+     "pre": "JOSS"
+    },
+    {
+     "year": "1965",
+     "yk": 1965,
+     "name": "Atlas Autocode",
+     "wp": "https://en.wikipedia.org/wiki/Atlas_Autocode",
+     "dev": "Tony Brooker, Derrick Morris at Manchester University",
+     "pre": "ALGOL 60, Autocode"
+    },
+    {
+     "year": "1965",
+     "yk": 1965,
+     "name": "PL360 (concept)",
+     "wp": "https://en.wikipedia.org/wiki/PL360",
+     "dev": "Niklaus Wirth",
+     "pre": "ALGOL 60, ESPOL"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "JOSS II",
+     "wp": "https://en.wikipedia.org/wiki/JOSS",
+     "dev": "Chuck Baker, RAND",
+     "pre": "JOSS I"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "ALGOL W",
+     "wp": "https://en.wikipedia.org/wiki/ALGOL_W",
+     "dev": "Niklaus Wirth, C. A. R. Hoare",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "FORTRAN 66",
+     "wp": "https://en.wikipedia.org/wiki/FORTRAN_66",
+     "dev": "John Backus and his team",
+     "pre": "FORTRAN IV"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "ISWIM (concept)",
+     "wp": "https://en.wikipedia.org/wiki/ISWIM",
+     "dev": "Peter J. Landin",
+     "pre": "LISP"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "CORAL 66",
+     "wp": "https://en.wikipedia.org/wiki/CORAL",
+     "dev": "I. F. Currie, M. Griffiths",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1966",
+     "yk": 1966,
+     "name": "APL (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/APL_(programming_language)",
+     "dev": "Kenneth E. Iverson",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "BCPL",
+     "wp": "https://en.wikipedia.org/wiki/BCPL",
+     "dev": "Martin Richards",
+     "pre": "CPL"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "MUMPS",
+     "wp": "https://en.wikipedia.org/wiki/MUMPS",
+     "dev": "Massachusetts General Hospital",
+     "pre": "FORTRAN, TELCOMP"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "Simula 67 (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Simula",
+     "dev": "Ole-Johan Dahl, Bjørn Myhrhaug, Kristen Nygaard at Norsk Regnesentral",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "Interlisp",
+     "wp": "https://en.wikipedia.org/wiki/Interlisp",
+     "dev": "D.G. Bobrow and D.L. Murphy",
+     "pre": "Lisp"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "EXAPT",
+     "wp": "https://en.wikipedia.org/wiki/EXAPT",
+     "dev": "Herwart Opitz, Wilhelm Simon, Günter Spur, and Gottfried Stute at RWTH Aachen University and TU Berlin",
+     "pre": "APT"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "SNOBOL 4",
+     "wp": "https://en.wikipedia.org/wiki/SNOBOL",
+     "dev": "Ralph Griswold, et al.",
+     "pre": "SNOBOL3"
+    },
+    {
+     "year": "1967",
+     "yk": 1967,
+     "name": "XPL",
+     "wp": "https://en.wikipedia.org/wiki/XPL",
+     "dev": "William M. McKeeman, et al. at University of California, Santa Cruz, J. J. Horning, et al. at Stanford University",
+     "pre": "PL/I"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "ALGOL 68 (UNESCO / IFIP standard)",
+     "wp": "https://en.wikipedia.org/wiki/ALGOL_68",
+     "dev": "Adriaan van Wijngaarden, Barry J. Mailloux, John E. L. Peck and Cornelis H. A. Koster, et al.",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "COBOL 1968",
+     "wp": "https://en.wikipedia.org/wiki/COBOL_1968",
+     "dev": "American National Standard COBOL (X3.23-1968)",
+     "pre": "COBOL"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "POP-1",
+     "wp": "https://en.wikipedia.org/wiki/COWSEL",
+     "dev": "Rod Burstall, Robin Popplestone",
+     "pre": "COWSEL"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "DIBOL -8",
+     "wp": "https://en.wikipedia.org/wiki/DIBOL",
+     "dev": "DEC",
+     "pre": "DIBOL"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "Forth (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Forth_(programming_language)",
+     "dev": "Moore",
+     "pre": ""
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "Logo",
+     "wp": "https://en.wikipedia.org/wiki/Logo_(programming_language)",
+     "dev": "Wally Feurzeig, Seymour Papert, Cynthia Solomon",
+     "pre": "LISP"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "MAPPER",
+     "wp": "https://en.wikipedia.org/wiki/MAPPER",
+     "dev": "Unisys",
+     "pre": "CRT RPS"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "REFAL (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/REFAL",
+     "dev": "Valentin Turchin",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "TTM (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/TTM_(programming_language)",
+     "dev": "Steven Caine and E. Kent Gordon, California Institute of Technology",
+     "pre": "GAP, GPM"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "PILOT",
+     "wp": "https://en.wikipedia.org/wiki/PILOT",
+     "dev": "John Amsden Starkweather, University of California, San Francisco",
+     "pre": "Computest"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "PL360 (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/PL360",
+     "dev": "Niklaus Wirth",
+     "pre": "ALGOL 60, ESPOL"
+    },
+    {
+     "year": "1968",
+     "yk": 1968,
+     "name": "PL/S (as Basic Systems Language)",
+     "wp": "https://en.wikipedia.org/wiki/IBM_PL/S",
+     "dev": "IBM",
+     "pre": "Assembly language"
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "PL/I (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/PL/I",
+     "dev": "IBM",
+     "pre": "ALGOL 60, COBOL, FORTRAN"
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "B",
+     "wp": "https://en.wikipedia.org/wiki/B_(programming_language)",
+     "dev": "Ken Thompson, with contributions from Dennis Ritchie",
+     "pre": "BCPL, Fortran"
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "Polymorphic Programming Language (PPL)",
+     "wp": "https://en.wikipedia.org/wiki/Polymorphic_Programming_Language",
+     "dev": "Thomas A. Standish at Harvard University",
+     "pre": ""
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "SETL",
+     "wp": "https://en.wikipedia.org/wiki/SETL",
+     "dev": "Jack Schwartz at Courant Institute of Mathematical Sciences",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "TUTOR",
+     "wp": "https://en.wikipedia.org/wiki/TUTOR",
+     "dev": "Paul Tenczar & University of Illinois at Urbana–Champaign",
+     "pre": ""
+    },
+    {
+     "year": "1969",
+     "yk": 1969,
+     "name": "Edinburgh IMP",
+     "wp": "https://en.wikipedia.org/wiki/Edinburgh_IMP",
+     "dev": "Edinburgh University",
+     "pre": "ALGOL 60, Autocode, Atlas Autocode"
+    },
+    {
+     "year": "1970",
+     "yk": 1970,
+     "name": "Forth (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Forth_(programming_language)",
+     "dev": "Charles H. Moore",
+     "pre": ""
+    },
+    {
+     "year": "1970",
+     "yk": 1970,
+     "name": "POP-2",
+     "wp": "https://en.wikipedia.org/wiki/POP-2",
+     "dev": "Robin Popplestone",
+     "pre": "POP-1"
+    },
+    {
+     "year": "1970",
+     "yk": 1970,
+     "name": "SAIL",
+     "wp": "https://en.wikipedia.org/wiki/SAIL_(programming_language)",
+     "dev": "Dan Swinehart, Bob Sproull",
+     "pre": "ALGOL 60"
+    },
+    {
+     "year": "1970",
+     "yk": 1970,
+     "name": "Pascal",
+     "wp": "https://en.wikipedia.org/wiki/Pascal_(programming_language)",
+     "dev": "Niklaus Wirth, Kathleen Jensen",
+     "pre": "ALGOL 60, ALGOL W"
+    },
+    {
+     "year": "1970",
+     "yk": 1970,
+     "name": "BLISS",
+     "wp": "https://en.wikipedia.org/wiki/BLISS",
+     "dev": "Wulf, Russell, Habermann at Carnegie Mellon University",
+     "pre": "ALGOL"
+    },
+    {
+     "year": "1971",
+     "yk": 1971,
+     "name": "KRL",
+     "wp": "https://en.wikipedia.org/wiki/KRL_(programming_language)",
+     "dev": "Daniel G. Bobrow at Xerox PARC, Terry Winograd at Stanford University",
+     "pre": "KM, FRL (MIT)"
+    },
+    {
+     "year": "1971",
+     "yk": 1971,
+     "name": "Compiler Description Language (CDL)",
+     "wp": "https://en.wikipedia.org/wiki/Compiler_Description_Language",
+     "dev": "Cornelis H.A. Koster at University of Nijmegen",
+     "pre": ""
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "Smalltalk -72",
+     "wp": "https://en.wikipedia.org/wiki/Smalltalk",
+     "dev": "Alan Kay, Adele Goldberg, Dan Ingalls, Xerox PARC",
+     "pre": "Simula 67"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "PL/M",
+     "wp": "https://en.wikipedia.org/wiki/PL/M",
+     "dev": "Gary Kildall at Digital Research",
+     "pre": "PL/I, ALGOL, XPL"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "C",
+     "wp": "https://en.wikipedia.org/wiki/C_(programming_language)",
+     "dev": "Dennis Ritchie",
+     "pre": "B, BCPL, ALGOL 68"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "INTERCAL",
+     "wp": "https://en.wikipedia.org/wiki/INTERCAL",
+     "dev": "Don Woods, James M. Lyon",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "Prolog",
+     "wp": "https://en.wikipedia.org/wiki/Prolog",
+     "dev": "Alain Colmerauer",
+     "pre": "2-level W-Grammar"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "Structured Query language (SQL)",
+     "wp": "https://en.wikipedia.org/wiki/SQL",
+     "dev": "IBM",
+     "pre": "ALPHA, Quel (Ingres)"
+    },
+    {
+     "year": "1972",
+     "yk": 1972,
+     "name": "SASL",
+     "wp": "https://en.wikipedia.org/wiki/SASL_(programming_language)",
+     "dev": "David Turner at University of St Andrews",
+     "pre": "ISWIM"
+    },
+    {
+     "year": "1973",
+     "yk": 1973,
+     "name": "COMAL",
+     "wp": "https://en.wikipedia.org/wiki/COMAL",
+     "dev": "Børge Christensen, Benedict Løfstedt",
+     "pre": "Pascal, BASIC"
+    },
+    {
+     "year": "1973",
+     "yk": 1973,
+     "name": "ML",
+     "wp": "https://en.wikipedia.org/wiki/ML_(programming_language)",
+     "dev": "Robin Milner",
+     "pre": ""
+    },
+    {
+     "year": "1973",
+     "yk": 1973,
+     "name": "LIS",
+     "wp": "https://en.wikipedia.org/wiki/LIS_(programming_language)",
+     "dev": "Jean Ichbiah et al. at CII Honeywell Bull",
+     "pre": "Pascal, Sue"
+    },
+    {
+     "year": "1973",
+     "yk": 1973,
+     "name": "Speakeasy-3",
+     "wp": "https://en.wikipedia.org/wiki/Speakeasy_(computational_environment)",
+     "dev": "Stanley Cohen, Steven Pieper at Argonne National Laboratory",
+     "pre": "Speakeasy-2"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "CLU",
+     "wp": "https://en.wikipedia.org/wiki/CLU_(programming_language)",
+     "dev": "Barbara Liskov",
+     "pre": "ALGOL 60, Lisp, Simula"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "GRASS",
+     "wp": "https://en.wikipedia.org/wiki/GRASS_(programming_language)",
+     "dev": "Thomas A. DeFanti",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "COBOL 1974",
+     "wp": "https://en.wikipedia.org/wiki/COBOL_1974",
+     "dev": "ANSI X3.23-1974",
+     "pre": "COBOL 1968"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "BASIC FOUR",
+     "wp": "https://en.wikipedia.org/wiki/MAI_Basic_Four",
+     "dev": "MAI BASIC Four Inc.",
+     "pre": "Business BASIC"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "PROSE modeling language",
+     "wp": "https://en.wikipedia.org/wiki/PROSE_modeling_language",
+     "dev": "CDC 6600 Cybernet Services",
+     "pre": "SLANG, FORTRAN"
+    },
+    {
+     "year": "1974",
+     "yk": 1974,
+     "name": "sed",
+     "wp": "https://en.wikipedia.org/wiki/Sed",
+     "dev": "Lee E. McMahon of Bell Labs",
+     "pre": "ed"
+    },
+    {
+     "year": "1975",
+     "yk": 1975,
+     "name": "ABC",
+     "wp": "https://en.wikipedia.org/wiki/ABC_(programming_language)",
+     "dev": "Leo Geurts and Lambert Meertens",
+     "pre": "SETL"
+    },
+    {
+     "year": "1975",
+     "yk": 1975,
+     "name": "PROSE modeling language Time-Sharing Version",
+     "wp": "https://en.wikipedia.org/wiki/PROSE_modeling_language",
+     "dev": "CDC 6400 Cybernet KRONOS Services",
+     "pre": "SLANG, FORTRAN"
+    },
+    {
+     "year": "1975",
+     "yk": 1975,
+     "name": "Scheme",
+     "wp": "https://en.wikipedia.org/wiki/Scheme_(programming_language)",
+     "dev": "Gerald Jay Sussman, Guy L. Steele Jr.",
+     "pre": "LISP"
+    },
+    {
+     "year": "1975",
+     "yk": 1975,
+     "name": "Altair BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Altair_BASIC",
+     "dev": "Bill Gates, Paul Allen",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1975",
+     "yk": 1975,
+     "name": "Modula",
+     "wp": "https://en.wikipedia.org/wiki/Modula",
+     "dev": "Niklaus Wirth",
+     "pre": "Pascal"
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "Smalltalk -76",
+     "wp": "https://en.wikipedia.org/wiki/Smalltalk",
+     "dev": "Xerox PARC",
+     "pre": "Smalltalk-72"
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "Mesa",
+     "wp": "https://en.wikipedia.org/wiki/Mesa_(programming_language)",
+     "dev": "Xerox PARC",
+     "pre": "ALGOL"
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "Ratfor",
+     "wp": "https://en.wikipedia.org/wiki/Ratfor",
+     "dev": "Brian Kernighan",
+     "pre": "C, FORTRAN"
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "S",
+     "wp": "https://en.wikipedia.org/wiki/S_(programming_language)",
+     "dev": "John Chambers at Bell Labs",
+     "pre": "APL, PPL, Scheme"
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "SAS",
+     "wp": "https://en.wikipedia.org/wiki/SAS_language",
+     "dev": "SAS Institute",
+     "pre": ""
+    },
+    {
+     "year": "1976",
+     "yk": 1976,
+     "name": "Integer BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Integer_BASIC",
+     "dev": "Steve Wozniak",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "FP",
+     "wp": "https://en.wikipedia.org/wiki/FP_(programming_language)",
+     "dev": "John Backus",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Bourne Shell (sh)",
+     "wp": "https://en.wikipedia.org/wiki/Bourne_shell",
+     "dev": "Stephen R. Bourne",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Commodore BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Commodore_BASIC",
+     "dev": "Jack Tramiel",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "IDL",
+     "wp": "https://en.wikipedia.org/wiki/IDL_(programming_language)",
+     "dev": "David Stern of Research Systems Inc",
+     "pre": "Fortran"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Standard MUMPS",
+     "wp": "https://en.wikipedia.org/wiki/MUMPS",
+     "dev": "",
+     "pre": "MUMPS"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Icon (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Icon_(programming_language)",
+     "dev": "Ralph Griswold",
+     "pre": "SNOBOL"
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Euclid",
+     "wp": "https://en.wikipedia.org/wiki/Euclid_(programming_language)",
+     "dev": "Butler Lampson at Xerox PARC, Ric Holt and James Cordy at University of Toronto",
+     "pre": ""
+    },
+    {
+     "year": "1977",
+     "yk": 1977,
+     "name": "Applesoft BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Applesoft_BASIC",
+     "dev": "Marc McDonald and Ric Weiland",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "RAPT",
+     "wp": "https://en.wikipedia.org/wiki/Freddy_II",
+     "dev": "Pat Ambler and Robin Popplestone",
+     "pre": "APT"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "C shell",
+     "wp": "https://en.wikipedia.org/wiki/C_shell",
+     "dev": "Bill Joy",
+     "pre": "C"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "RPG III",
+     "wp": "https://en.wikipedia.org/wiki/RPG_III",
+     "dev": "IBM",
+     "pre": "FARGO, RPG, RPG II"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "HAL/S",
+     "wp": "https://en.wikipedia.org/wiki/HAL/S",
+     "dev": "designed by Intermetrics for NASA",
+     "pre": "XPL"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "Applesoft II BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Applesoft_BASIC",
+     "dev": "Marc McDonald and Ric Weiland",
+     "pre": "Applesoft BASIC"
+    },
+    {
+     "year": "1978?",
+     "yk": 1978,
+     "name": "MATLAB",
+     "wp": "https://en.wikipedia.org/wiki/MATLAB",
+     "dev": "Cleve Moler at the University of New Mexico",
+     "pre": "Fortran"
+    },
+    {
+     "year": "1978?",
+     "yk": 1978,
+     "name": "SMALL",
+     "wp": "https://en.wikipedia.org/wiki/SMALL",
+     "dev": "Nevil Brownlee at the University of Auckland",
+     "pre": "Algol60"
+    },
+    {
+     "year": "1978",
+     "yk": 1978,
+     "name": "VisiCalc",
+     "wp": "https://en.wikipedia.org/wiki/VisiCalc",
+     "dev": "Dan Bricklin, Bob Frankston marketed by VisiCorp",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "TI BASIC (TI 99/4A)",
+     "wp": "https://en.wikipedia.org/wiki/TI_BASIC_(TI_99/4A)",
+     "dev": "Texas Instruments",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "Modula-2",
+     "wp": "https://en.wikipedia.org/wiki/Modula-2",
+     "dev": "Niklaus Wirth",
+     "pre": "Modula, Mesa"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "REXX",
+     "wp": "https://en.wikipedia.org/wiki/REXX",
+     "dev": "Mike Cowlishaw at IBM",
+     "pre": "PL/I, BASIC, EXEC 2"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "AWK",
+     "wp": "https://en.wikipedia.org/wiki/AWK",
+     "dev": "Alfred Aho, Peter J. Weinberger, Brian Kernighan",
+     "pre": "C, SNOBOL"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "Icon (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Icon_(programming_language)",
+     "dev": "Ralph Griswold",
+     "pre": "SNOBOL"
+    },
+    {
+     "year": "1979",
+     "yk": 1979,
+     "name": "Vulcan dBase-II",
+     "wp": "https://en.wikipedia.org/wiki/DBase",
+     "dev": "Wayne Ratliff",
+     "pre": "RETRIEVE"
+    },
+    {
+     "year": "1980",
+     "yk": 1980,
+     "name": "Ada 80 (MIL-STD-1815)",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "Jean Ichbiah at CII Honeywell Bull",
+     "pre": "ALGOL 68, Green"
+    },
+    {
+     "year": "1980",
+     "yk": 1980,
+     "name": "C with Classes",
+     "wp": "https://en.wikipedia.org/wiki/C_with_Classes",
+     "dev": "Bjarne Stroustrup",
+     "pre": "C, Simula 67"
+    },
+    {
+     "year": "1980",
+     "yk": 1980,
+     "name": "Applesoft III",
+     "wp": "https://en.wikipedia.org/wiki/Applesoft_BASIC",
+     "dev": "Apple Computer",
+     "pre": "Applesoft II BASIC"
+    },
+    {
+     "year": "1980",
+     "yk": 1980,
+     "name": "Apple III Microsoft BASIC",
+     "wp": "https://en.wikipedia.org/wiki/Applesoft_BASIC",
+     "dev": "Microsoft",
+     "pre": "Microsoft BASIC"
+    },
+    {
+     "year": "1980–81",
+     "yk": 1980,
+     "name": "CBASIC",
+     "wp": "https://en.wikipedia.org/wiki/CBASIC",
+     "dev": "Gordon Eubanks",
+     "pre": "BASIC, Compiler Systems, Digital Research"
+    },
+    {
+     "year": "1980",
+     "yk": 1980,
+     "name": "Smalltalk -80",
+     "wp": "https://en.wikipedia.org/wiki/Smalltalk",
+     "dev": "Adele Goldberg at Xerox PARC",
+     "pre": "Smalltalk-76"
+    },
+    {
+     "year": "1981",
+     "yk": 1981,
+     "name": "TI Extended BASIC",
+     "wp": "https://en.wikipedia.org/wiki/TI_Extended_BASIC",
+     "dev": "Texas Instruments",
+     "pre": "TI BASIC (TI 99/4A)"
+    },
+    {
+     "year": "1981",
+     "yk": 1981,
+     "name": "BBC BASIC",
+     "wp": "https://en.wikipedia.org/wiki/BBC_BASIC",
+     "dev": "Acorn Computers, Sophie Wilson",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1981",
+     "yk": 1981,
+     "name": "IBM BASICA",
+     "wp": "https://en.wikipedia.org/wiki/IBM_BASICA",
+     "dev": "Microsoft",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1982?",
+     "yk": 1982,
+     "name": "Speakeasy-IV",
+     "wp": "https://en.wikipedia.org/wiki/Speakeasy_(computational_environment)",
+     "dev": "Stanley Cohen, et al. at Speakeasy Computing Corporation",
+     "pre": "Speakeasy-3"
+    },
+    {
+     "year": "1982?",
+     "yk": 1982,
+     "name": "Draco",
+     "wp": "https://en.wikipedia.org/wiki/Draco_(programming_language)",
+     "dev": "Chris Gray",
+     "pre": "Pascal, C, ALGOL 68"
+    },
+    {
+     "year": "1982",
+     "yk": 1982,
+     "name": "PostScript",
+     "wp": "https://en.wikipedia.org/wiki/PostScript",
+     "dev": "Warnock",
+     "pre": "InterPress"
+    },
+    {
+     "year": "1982",
+     "yk": 1982,
+     "name": "Turing",
+     "wp": "https://en.wikipedia.org/wiki/Turing_(programming_language)",
+     "dev": "Ric Holt and James Cordy, at University of Toronto",
+     "pre": "Euclid"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "GW-BASIC",
+     "wp": "https://en.wikipedia.org/wiki/GW-BASIC",
+     "dev": "Microsoft",
+     "pre": "IBM BASICA"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "Turbo Pascal",
+     "wp": "https://en.wikipedia.org/wiki/Turbo_Pascal",
+     "dev": "Hejlsberg at Borland",
+     "pre": "Pascal"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "Ada 83 (ANSI/MIL-STD-1815A)",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "Jean Ichbiah at Alsys",
+     "pre": "Ada 80, Green"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "Objective-C",
+     "wp": "https://en.wikipedia.org/wiki/Objective-C",
+     "dev": "Brad Cox",
+     "pre": "Smalltalk, C"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "C++",
+     "wp": "https://en.wikipedia.org/wiki/C++",
+     "dev": "Bjarne Stroustrup",
+     "pre": "C with Classes"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "True BASIC",
+     "wp": "https://en.wikipedia.org/wiki/True_BASIC",
+     "dev": "John George Kemeny, Thomas Eugene Kurtz at Dartmouth College",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "occam",
+     "wp": "https://en.wikipedia.org/wiki/Occam_(programming_language)",
+     "dev": "David May",
+     "pre": "EPL"
+    },
+    {
+     "year": "1983?",
+     "yk": 1983,
+     "name": "ABAP",
+     "wp": "https://en.wikipedia.org/wiki/ABAP",
+     "dev": "SAP AG",
+     "pre": ""
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "KornShell (ksh)",
+     "wp": "https://en.wikipedia.org/wiki/KornShell",
+     "dev": "David Korn",
+     "pre": "sh"
+    },
+    {
+     "year": "1983",
+     "yk": 1983,
+     "name": "Clascal",
+     "wp": "https://en.wikipedia.org/wiki/Clascal",
+     "dev": "Apple Computer",
+     "pre": "Pascal"
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "CLIPPER",
+     "wp": "https://en.wikipedia.org/wiki/Clipper_(programming_language)",
+     "dev": "Nantucket",
+     "pre": "dBase"
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "Common Lisp",
+     "wp": "https://en.wikipedia.org/wiki/Common_Lisp",
+     "dev": "Guy L. Steele, Jr., many others",
+     "pre": "LISP"
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "Rocq (then: Coq)",
+     "wp": "https://en.wikipedia.org/wiki/Rocq",
+     "dev": "INRIA",
+     "pre": ""
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "RPL",
+     "wp": "https://en.wikipedia.org/wiki/RPL_(programming_language)",
+     "dev": "Hewlett-Packard",
+     "pre": "Forth, Lisp"
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "Standard ML",
+     "wp": "https://en.wikipedia.org/wiki/Standard_ML",
+     "dev": "",
+     "pre": "ML"
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "Redcode",
+     "wp": "https://en.wikipedia.org/wiki/Core_War",
+     "dev": "Alexander Dewdney and D.G. Jones",
+     "pre": ""
+    },
+    {
+     "year": "1984",
+     "yk": 1984,
+     "name": "OPL",
+     "wp": "https://en.wikipedia.org/wiki/Open_Programming_Language",
+     "dev": "Psion",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1985",
+     "yk": 1985,
+     "name": "COBOL 1985",
+     "wp": "https://en.wikipedia.org/wiki/COBOL_1985",
+     "dev": "ISO/IEC 1989:1985",
+     "pre": "COBOL 74"
+    },
+    {
+     "year": "1985",
+     "yk": 1985,
+     "name": "PARADOX",
+     "wp": "https://en.wikipedia.org/wiki/Paradox_(database)",
+     "dev": "Borland",
+     "pre": "dBase"
+    },
+    {
+     "year": "1985",
+     "yk": 1985,
+     "name": "QuickBASIC",
+     "wp": "https://en.wikipedia.org/wiki/QuickBASIC",
+     "dev": "Microsoft",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Clarion",
+     "wp": "https://en.wikipedia.org/wiki/Clarion_(programming_language)",
+     "dev": "Bruce Barrington",
+     "pre": ""
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "CorVision",
+     "wp": "https://en.wikipedia.org/wiki/CorVision",
+     "dev": "Cortex",
+     "pre": "INFORM"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Eiffel",
+     "wp": "https://en.wikipedia.org/wiki/Eiffel_(programming_language)",
+     "dev": "Bertrand Meyer",
+     "pre": "Simula 67, Ada"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "GFA BASIC",
+     "wp": "https://en.wikipedia.org/wiki/GFA_BASIC",
+     "dev": "Frank Ostrowski",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Informix-4GL",
+     "wp": "https://en.wikipedia.org/wiki/IBM_Informix-4GL",
+     "dev": "Informix",
+     "pre": ""
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "LabVIEW",
+     "wp": "https://en.wikipedia.org/wiki/LabVIEW",
+     "dev": "National Instruments",
+     "pre": ""
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Miranda",
+     "wp": "https://en.wikipedia.org/wiki/Miranda_(programming_language)",
+     "dev": "David Turner at University of Kent",
+     "pre": "SASL"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Object Pascal",
+     "wp": "https://en.wikipedia.org/wiki/Object_Pascal",
+     "dev": "Apple Computer",
+     "pre": "Pascal"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "PROMAL",
+     "wp": "https://en.wikipedia.org/wiki/PROMAL",
+     "dev": "",
+     "pre": "C"
+    },
+    {
+     "year": "1986",
+     "yk": 1986,
+     "name": "Erlang",
+     "wp": "https://en.wikipedia.org/wiki/Erlang_(programming_language)",
+     "dev": "Joe Armstrong and others in Ericsson",
+     "pre": "PLEX, Prolog"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Ada ISO 8652:1987",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "ANSI/MIL-STD-1815A unchanged",
+     "pre": "Ada 83"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Self (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Self_(programming_language)",
+     "dev": "Sun Microsystems Inc.",
+     "pre": "Smalltalk"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "occam 2",
+     "wp": "https://en.wikipedia.org/wiki/Occam_(programming_language)",
+     "dev": "David May and INMOS",
+     "pre": "occam"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "HyperTalk",
+     "wp": "https://en.wikipedia.org/wiki/HyperTalk",
+     "dev": "Apple Computer",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Clean",
+     "wp": "https://en.wikipedia.org/wiki/Clean_(programming_language)",
+     "dev": "Software Technology Research Group of Radboud University Nijmegen",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Perl",
+     "wp": "https://en.wikipedia.org/wiki/Perl",
+     "dev": "Larry Wall",
+     "pre": "C, sed, awk, sh"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Oberon",
+     "wp": "https://en.wikipedia.org/wiki/Oberon_(programming_language)",
+     "dev": "Niklaus Wirth",
+     "pre": "Modula-2"
+    },
+    {
+     "year": "1987",
+     "yk": 1987,
+     "name": "Turbo Basic",
+     "wp": "https://en.wikipedia.org/wiki/Turbo_Basic",
+     "dev": "Robert 'Bob' Zale",
+     "pre": "BASIC/Z"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Mathematica (Wolfram Language)",
+     "wp": "https://en.wikipedia.org/wiki/Mathematica",
+     "dev": "Wolfram Research",
+     "pre": "none (unique language), though borrowing some syntax from C and certain functionalities of lists from LISP"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Octave",
+     "wp": "https://en.wikipedia.org/wiki/GNU_Octave",
+     "dev": "",
+     "pre": "MATLAB"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Tcl",
+     "wp": "https://en.wikipedia.org/wiki/Tcl_(programming_language)",
+     "dev": "John Ousterhout",
+     "pre": "Awk, Lisp"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "STOS BASIC",
+     "wp": "https://en.wikipedia.org/wiki/STOS_BASIC",
+     "dev": "François Lionet and Constantin Sotiropoulos",
+     "pre": "BASIC"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Actor",
+     "wp": "https://en.wikipedia.org/wiki/Actor_(programming_language)",
+     "dev": "Charles Duff, the Whitewater Group",
+     "pre": "Forth, Smalltalk"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Object REXX",
+     "wp": "https://en.wikipedia.org/wiki/Object_REXX",
+     "dev": "Simon C. Nash",
+     "pre": "REXX, Smalltalk"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "SPARK",
+     "wp": "https://en.wikipedia.org/wiki/SPARK_(programming_language)",
+     "dev": "Bernard A. Carré",
+     "pre": "Ada"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "A+",
+     "wp": "https://en.wikipedia.org/wiki/A+_(programming_language)",
+     "dev": "Arthur Whitney",
+     "pre": "APL, A"
+    },
+    {
+     "year": "1988",
+     "yk": 1988,
+     "name": "Hamilton C shell",
+     "wp": "https://en.wikipedia.org/wiki/Hamilton_C_shell",
+     "dev": "Nicole Hamilton",
+     "pre": "C shell"
+    },
+    {
+     "year": "1988–1989",
+     "yk": 1988,
+     "name": "C90",
+     "wp": "https://en.wikipedia.org/wiki/ANSI_C",
+     "dev": "C90 ISO/IEC 9899:1990",
+     "pre": "C"
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "Turbo Pascal OOP",
+     "wp": null,
+     "dev": "Anders Hejlsberg at Borland",
+     "pre": "Turbo Pascal, Object Pascal"
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "Modula-3",
+     "wp": "https://en.wikipedia.org/wiki/Modula-3",
+     "dev": "Cardeli, et al. DEC and Olivetti",
+     "pre": "Modula-2"
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "PowerBASIC",
+     "wp": "https://en.wikipedia.org/wiki/PowerBASIC",
+     "dev": "Robert 'Bob' Zale",
+     "pre": "Turbo Basic"
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "VisSim",
+     "wp": "https://en.wikipedia.org/wiki/VisSim",
+     "dev": "Peter Darnell, Visual Solutions",
+     "pre": ""
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "LPC",
+     "wp": "https://en.wikipedia.org/wiki/LPC_(programming_language)",
+     "dev": "Lars Pensjö",
+     "pre": ""
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "Bash",
+     "wp": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)",
+     "dev": "Brian Fox",
+     "pre": "Bourne shell, C shell, KornShell"
+    },
+    {
+     "year": "1989",
+     "yk": 1989,
+     "name": "Magik",
+     "wp": "https://en.wikipedia.org/wiki/Magik_(programming_language)",
+     "dev": "Arthur Chance, of Smallworld Systems Ltd",
+     "pre": "Smalltalk"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "Sather",
+     "wp": "https://en.wikipedia.org/wiki/Sather",
+     "dev": "Steve Omohundro",
+     "pre": "Eiffel"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "AMOS BASIC",
+     "wp": "https://en.wikipedia.org/wiki/AMOS_(programming_language)",
+     "dev": "François Lionet and Constantin Sotiropoulos",
+     "pre": "STOS BASIC"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "AMPL",
+     "wp": "https://en.wikipedia.org/wiki/AMPL",
+     "dev": "Robert Fourer, David Gay and Brian Kernighan at Bell Laboratories",
+     "pre": ""
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "Object Oberon",
+     "wp": "https://en.wikipedia.org/wiki/Object_Oberon",
+     "dev": "H Mössenböck, J Templ, R Griesemer",
+     "pre": "Oberon"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "J",
+     "wp": "https://en.wikipedia.org/wiki/J_(programming_language)",
+     "dev": "Kenneth E. Iverson, Roger Hui at Iverson Software",
+     "pre": "APL, FP"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "Haskell",
+     "wp": "https://en.wikipedia.org/wiki/Haskell",
+     "dev": "",
+     "pre": "Miranda, Clean"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "EuLisp",
+     "wp": "https://en.wikipedia.org/wiki/EuLisp",
+     "dev": "",
+     "pre": "Common Lisp, Scheme"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "Z shell (zsh)",
+     "wp": "https://en.wikipedia.org/wiki/Z_shell",
+     "dev": "Paul Falstad at Princeton University",
+     "pre": "ksh"
+    },
+    {
+     "year": "1990",
+     "yk": 1990,
+     "name": "SKILL",
+     "wp": "https://en.wikipedia.org/wiki/SKILL",
+     "dev": "T. J. Barnes at Cadence Design Systems",
+     "pre": "Franz Lisp"
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "GNU E",
+     "wp": "https://en.wikipedia.org/wiki/GNU_E",
+     "dev": "David J. DeWitt, Michael J. Carey",
+     "pre": "C++"
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "Oberon-2",
+     "wp": "https://en.wikipedia.org/wiki/Oberon-2",
+     "dev": "Hanspeter Mössenböck, Niklaus Wirth",
+     "pre": "Object Oberon"
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "Oz",
+     "wp": "https://en.wikipedia.org/wiki/Oz_(programming_language)",
+     "dev": "Gert Smolka and his students",
+     "pre": "Prolog"
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "Q",
+     "wp": "https://en.wikipedia.org/wiki/Pure_(programming_language)",
+     "dev": "Albert Gräf",
+     "pre": ""
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "Python",
+     "wp": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+     "dev": "Guido van Rossum",
+     "pre": "Perl, ABC, C"
+    },
+    {
+     "year": "1991",
+     "yk": 1991,
+     "name": "Visual Basic",
+     "wp": "https://en.wikipedia.org/wiki/Visual_Basic_(classic)",
+     "dev": "Alan Cooper, sold to Microsoft",
+     "pre": "QuickBASIC"
+    },
+    {
+     "year": "1992",
+     "yk": 1992,
+     "name": "Borland Pascal",
+     "wp": "https://en.wikipedia.org/wiki/Turbo_Pascal",
+     "dev": "",
+     "pre": "Turbo Pascal OOP"
+    },
+    {
+     "year": "1992",
+     "yk": 1992,
+     "name": "Dylan",
+     "wp": "https://en.wikipedia.org/wiki/Dylan_(programming_language)",
+     "dev": "Many people at Apple Computer",
+     "pre": "Common Lisp, Scheme"
+    },
+    {
+     "year": "1992",
+     "yk": 1992,
+     "name": "S-Lang",
+     "wp": "https://en.wikipedia.org/wiki/S-Lang",
+     "dev": "John E. Davis",
+     "pre": "PostScript"
+    },
+    {
+     "year": "1993?",
+     "yk": 1993,
+     "name": "Self (implementation)",
+     "wp": "https://en.wikipedia.org/wiki/Self_(programming_language)",
+     "dev": "Sun Microsystems",
+     "pre": "Smalltalk"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "Amiga E",
+     "wp": "https://en.wikipedia.org/wiki/Amiga_E",
+     "dev": "Wouter van Oortmerssen",
+     "pre": "DEX, C, Modula-2"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "Brainfuck",
+     "wp": "https://en.wikipedia.org/wiki/Brainfuck",
+     "dev": "Urban Müller [ it; cs ]",
+     "pre": "P′′"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "LiveCode Transcript",
+     "wp": "https://en.wikipedia.org/wiki/Transcript_(programming_language)",
+     "dev": "",
+     "pre": "HyperTalk"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "AppleScript",
+     "wp": "https://en.wikipedia.org/wiki/AppleScript",
+     "dev": "Apple Computer",
+     "pre": "HyperTalk"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "K",
+     "wp": "https://en.wikipedia.org/wiki/K_(programming_language)",
+     "dev": "Arthur Whitney",
+     "pre": "APL, Lisp"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "Lua",
+     "wp": "https://en.wikipedia.org/wiki/Lua",
+     "dev": "Roberto Ierusalimschy et al. at Tecgraf, PUC-Rio",
+     "pre": "Scheme, SNOBOL, Modula, CLU, C++"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "R",
+     "wp": "https://en.wikipedia.org/wiki/R_(programming_language)",
+     "dev": "Robert Gentleman and Ross Ihaka",
+     "pre": "S"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "ZPL",
+     "wp": "https://en.wikipedia.org/wiki/ZPL_(programming_language)",
+     "dev": "Chamberlain et al. at University of Washington",
+     "pre": "C"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "NewtonScript",
+     "wp": "https://en.wikipedia.org/wiki/NewtonScript",
+     "dev": "Walter Smith",
+     "pre": "Self, Dylan"
+    },
+    {
+     "year": "1993",
+     "yk": 1993,
+     "name": "Euphoria",
+     "wp": "https://en.wikipedia.org/wiki/Euphoria_(programming_language)",
+     "dev": "Robert Craig",
+     "pre": "SNOBOL, AWK, ABC, Icon, Python"
+    },
+    {
+     "year": "1994",
+     "yk": 1994,
+     "name": "Claire",
+     "wp": "https://en.wikipedia.org/wiki/Claire_(programming_language)",
+     "dev": "Yves Caseau",
+     "pre": "Smalltalk, SETL, OPS5, Lisp, ML, C, LORE, LAURE"
+    },
+    {
+     "year": "1994",
+     "yk": 1994,
+     "name": "ANSI Common Lisp",
+     "wp": "https://en.wikipedia.org/wiki/American_National_Standards_Institute",
+     "dev": "",
+     "pre": "Common Lisp"
+    },
+    {
+     "year": "1994",
+     "yk": 1994,
+     "name": "RAPID",
+     "wp": "https://en.wikipedia.org/wiki/RAPID",
+     "dev": "ABB",
+     "pre": "ARLA"
+    },
+    {
+     "year": "1994",
+     "yk": 1994,
+     "name": "Pike",
+     "wp": "https://en.wikipedia.org/wiki/Pike_(programming_language)",
+     "dev": "Fredrik Hübinette et al. at Linköping University",
+     "pre": "LPC, C, μLPC"
+    },
+    {
+     "year": "1994",
+     "yk": 1994,
+     "name": "ANS Forth",
+     "wp": "https://en.wikipedia.org/wiki/Forth_(programming_language)",
+     "dev": "Elizabeth Rather, et al.",
+     "pre": "Forth"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Ada 95",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "S. Tucker Taft, et al. at Intermetrics",
+     "pre": "Ada 83"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Borland Delphi",
+     "wp": "https://en.wikipedia.org/wiki/Borland",
+     "dev": "Anders Hejlsberg at Borland",
+     "pre": "Borland Pascal"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "ColdFusion (CFML)",
+     "wp": "https://en.wikipedia.org/wiki/Adobe_ColdFusion",
+     "dev": "Allaire",
+     "pre": ""
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Java",
+     "wp": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+     "dev": "James Gosling at Sun Microsystems",
+     "pre": "C, Simula 67, C++, Smalltalk, Ada 83, Objective-C, Mesa"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "LiveScript",
+     "wp": "https://en.wikipedia.org/wiki/JavaScript",
+     "dev": "Brendan Eich at Netscape",
+     "pre": "Self, C, Scheme"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Mercury",
+     "wp": "https://en.wikipedia.org/wiki/Mercury_(programming_language)",
+     "dev": "Zoltan Somogyi at University of Melbourne",
+     "pre": "Prolog, Hope, Haskell"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "PHP",
+     "wp": "https://en.wikipedia.org/wiki/PHP",
+     "dev": "Rasmus Lerdorf",
+     "pre": "Perl"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Ruby",
+     "wp": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+     "dev": "Yukihiro Matsumoto",
+     "pre": "Smalltalk, Perl"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "JavaScript",
+     "wp": "https://en.wikipedia.org/wiki/JavaScript",
+     "dev": "Brendan Eich at Netscape",
+     "pre": "LiveScript"
+    },
+    {
+     "year": "1995",
+     "yk": 1995,
+     "name": "Racket",
+     "wp": "https://en.wikipedia.org/wiki/Racket_(programming_language)",
+     "dev": "Matthew Flatt at Rice University",
+     "pre": "Scheme, Lisp"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "CSS",
+     "wp": "https://en.wikipedia.org/wiki/CSS",
+     "dev": "Håkon Wium Lie and Bert Bos",
+     "pre": "SGML"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "Curl",
+     "wp": "https://en.wikipedia.org/wiki/Curl_(programming_language)",
+     "dev": "David Kranz, Steve Ward, Chris Terman at MIT",
+     "pre": "Lisp, C++, Tcl/Tk, TeX, HTML"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "Lasso",
+     "wp": "https://en.wikipedia.org/wiki/Lasso_(programming_language)",
+     "dev": "Blue World Communications",
+     "pre": ""
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "NetRexx",
+     "wp": "https://en.wikipedia.org/wiki/NetRexx",
+     "dev": "Mike Cowlishaw",
+     "pre": "REXX"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "OCaml",
+     "wp": "https://en.wikipedia.org/wiki/OCaml",
+     "dev": "INRIA",
+     "pre": "Caml Light, Standard ML"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "Perl Data Language (PDL)",
+     "wp": "https://en.wikipedia.org/wiki/Perl_Data_Language",
+     "dev": "Karl Glazebrook, Jarle Brinchmann, Tuomas Lukka, and Christian Soeller",
+     "pre": "APL, Perl"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "Pure Data",
+     "wp": "https://en.wikipedia.org/wiki/Pure_Data",
+     "dev": "Miller Puckette",
+     "pre": "Max"
+    },
+    {
+     "year": "1996",
+     "yk": 1996,
+     "name": "VBScript",
+     "wp": "https://en.wikipedia.org/wiki/VBScript",
+     "dev": "Microsoft",
+     "pre": "Visual Basic"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "Component Pascal",
+     "wp": "https://en.wikipedia.org/wiki/Component_Pascal",
+     "dev": "Oberon Microsystems",
+     "pre": "Oberon-2"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "E",
+     "wp": "https://en.wikipedia.org/wiki/E_(programming_language)",
+     "dev": "Mark S. Miller",
+     "pre": "Joule, Original-E"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "Squeak",
+     "wp": "https://en.wikipedia.org/wiki/Squeak_(programming_language)",
+     "dev": "Alan Kay, et al. at Apple Computer",
+     "pre": "Smalltalk-80, Self"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "ECMAScript",
+     "wp": "https://en.wikipedia.org/wiki/ECMAScript",
+     "dev": "ECMA TC39-TG1",
+     "pre": "JavaScript"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "ISLISP",
+     "wp": "https://en.wikipedia.org/wiki/ISLISP",
+     "dev": "ISO Standard ISLISP",
+     "pre": "Common Lisp"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "Tea",
+     "wp": "https://en.wikipedia.org/wiki/Tea_(programming_language)",
+     "dev": "Jorge Nunes",
+     "pre": "Java, Scheme, Tcl"
+    },
+    {
+     "year": "1997",
+     "yk": 1997,
+     "name": "REBOL",
+     "wp": "https://en.wikipedia.org/wiki/REBOL",
+     "dev": "Carl Sassenrath, Rebol Technologies",
+     "pre": "Self, Forth, Lisp, Logo"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "Logtalk",
+     "wp": "https://en.wikipedia.org/wiki/Logtalk",
+     "dev": "Paulo Moura (then at University of Coimbra)",
+     "pre": "Prolog"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "ActionScript",
+     "wp": "https://en.wikipedia.org/wiki/ActionScript",
+     "dev": "Gary Grossman",
+     "pre": "ECMAScript"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "Standard C++",
+     "wp": "https://en.wikipedia.org/wiki/C++",
+     "dev": "ANSI/ISO Standard C++",
+     "pre": "C++, Standard C, C"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "PureBasic",
+     "wp": "https://en.wikipedia.org/wiki/PureBasic",
+     "dev": "Frederic Laboureur, Fantaisie Software",
+     "pre": ""
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "UnrealScript",
+     "wp": "https://en.wikipedia.org/wiki/UnrealScript",
+     "dev": "Tim Sweeney at Epic Games",
+     "pre": "C++, Java"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "XSLT (+ XPath)",
+     "wp": "https://en.wikipedia.org/wiki/XSL_Transformations",
+     "dev": "W3C, James Clark",
+     "pre": "DSSSL"
+    },
+    {
+     "year": "1998",
+     "yk": 1998,
+     "name": "Xojo (REALbasic at the time)",
+     "wp": "https://en.wikipedia.org/wiki/Xojo",
+     "dev": "Xojo, Andrew Barry",
+     "pre": "Visual Basic"
+    },
+    {
+     "year": "1999",
+     "yk": 1999,
+     "name": "C99",
+     "wp": "https://en.wikipedia.org/wiki/C99",
+     "dev": "C99 ISO/IEC 9899:1999",
+     "pre": "C90"
+    },
+    {
+     "year": "1999",
+     "yk": 1999,
+     "name": "Gambas",
+     "wp": "https://en.wikipedia.org/wiki/Gambas",
+     "dev": "Benoît Minisini",
+     "pre": "Visual Basic, Java"
+    },
+    {
+     "year": "1999",
+     "yk": 1999,
+     "name": "Game Maker Language (GML)",
+     "wp": "https://en.wikipedia.org/wiki/Game_Maker_Language",
+     "dev": "Mark Overmars",
+     "pre": "Game Maker"
+    },
+    {
+     "year": "2000",
+     "yk": 2000,
+     "name": "Join Java",
+     "wp": "https://en.wikipedia.org/wiki/Join_Java",
+     "dev": "G Stewart von Itzstein",
+     "pre": "Java"
+    },
+    {
+     "year": "2000",
+     "yk": 2000,
+     "name": "DarkBASIC",
+     "wp": "https://en.wikipedia.org/wiki/DarkBASIC",
+     "dev": "The Game Creators",
+     "pre": ""
+    },
+    {
+     "year": "2000",
+     "yk": 2000,
+     "name": "C#",
+     "wp": "https://en.wikipedia.org/wiki/C_Sharp_(programming_language)",
+     "dev": "Anders Hejlsberg, Microsoft (ECMA)",
+     "pre": "C, C++, Java, Delphi, Modula-2"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "Joy",
+     "wp": "https://en.wikipedia.org/wiki/Joy_(programming_language)",
+     "dev": "Manfred von Thun",
+     "pre": "FP, Forth"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "AspectJ",
+     "wp": "https://en.wikipedia.org/wiki/AspectJ",
+     "dev": "Gregor Kiczales, Xerox PARC",
+     "pre": "Java, Common Lisp"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "D",
+     "wp": "https://en.wikipedia.org/wiki/D_(programming_language)",
+     "dev": "Walter Bright, Digital Mars",
+     "pre": "C, C++, C#, Java"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "Processing",
+     "wp": "https://en.wikipedia.org/wiki/Processing",
+     "dev": "Casey Reas and Benjamin Fry",
+     "pre": "Java, C, C++"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "Visual Basic (.NET)",
+     "wp": "https://en.wikipedia.org/wiki/Visual_Basic_(.NET)",
+     "dev": "Microsoft",
+     "pre": "Visual Basic"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "GDScript (GDS)",
+     "wp": "https://en.wikipedia.org/wiki/GDScript",
+     "dev": "Juan Linietsky, Ariel Manzur (OKAM Studio)",
+     "pre": "Godot"
+    },
+    {
+     "year": "2001",
+     "yk": 2001,
+     "name": "Shakespeare Programming Language",
+     "wp": "https://en.wikipedia.org/wiki/Shakespeare_Programming_Language",
+     "dev": "Jon Åslund, Karl Hasselström",
+     "pre": ""
+    },
+    {
+     "year": "2002",
+     "yk": 2002,
+     "name": "Io",
+     "wp": "https://en.wikipedia.org/wiki/Io_(programming_language)",
+     "dev": "Steve Dekorte",
+     "pre": "Self, NewtonScript, Lua"
+    },
+    {
+     "year": "2002",
+     "yk": 2002,
+     "name": "Gosu",
+     "wp": "https://en.wikipedia.org/wiki/Gosu_(programming_language)",
+     "dev": "Guidewire Software",
+     "pre": "GScript"
+    },
+    {
+     "year": "2002",
+     "yk": 2002,
+     "name": "Scratch",
+     "wp": "https://en.wikipedia.org/wiki/Scratch_(programming_language)",
+     "dev": "Mitchel Resnick, Yasmin Kafai, John Maloney, Natalie Rusk, Evelyn Eastmond, Tammy Stern, Amon Millner, Jay Silver, and Brian Silverman",
+     "pre": "Logo, Smalltalk, Squeak, E-Toys, HyperCard, AgentSheets, StarLogo, Tweak"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Nix",
+     "wp": "https://en.wikipedia.org/wiki/Nix_(package_manager)",
+     "dev": "Eelco Dolstra",
+     "pre": "Miranda/SASL, Haskell"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Nemerle",
+     "wp": "https://en.wikipedia.org/wiki/Nemerle",
+     "dev": "University of Wrocław",
+     "pre": "C#, ML, MetaHaskell"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Factor",
+     "wp": "https://en.wikipedia.org/wiki/Factor_(programming_language)",
+     "dev": "Slava Pestov",
+     "pre": "Joy, Forth, Lisp"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Scala",
+     "wp": "https://en.wikipedia.org/wiki/Scala_(programming_language)",
+     "dev": "Martin Odersky",
+     "pre": "Smalltalk, Java, Haskell, Standard ML, OCaml"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "COBOL 2002",
+     "wp": "https://en.wikipedia.org/wiki/COBOL",
+     "dev": "ISO/IEC 1989:2002",
+     "pre": "COBOL 1985"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "C++03",
+     "wp": "https://en.wikipedia.org/wiki/C++03",
+     "dev": "C++ ISO/IEC 14882:2003",
+     "pre": "C++, Standard C, C"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Squirrel",
+     "wp": "https://en.wikipedia.org/wiki/Squirrel_(programming_language)",
+     "dev": "Alberto Demichelis",
+     "pre": "Lua"
+    },
+    {
+     "year": "2003",
+     "yk": 2003,
+     "name": "Boo",
+     "wp": "https://en.wikipedia.org/wiki/Boo_(programming_language)",
+     "dev": "Rodrigo B. de Oliveira",
+     "pre": "Python, C#"
+    },
+    {
+     "year": "2004",
+     "yk": 2004,
+     "name": "Subtext",
+     "wp": "https://en.wikipedia.org/wiki/Subtext_(programming_language)",
+     "dev": "Jonathan Edwards",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "2004",
+     "yk": 2004,
+     "name": "Alma-0",
+     "wp": "https://en.wikipedia.org/wiki/Alma-0",
+     "dev": "Krzysztof Apt, Centrum Wiskunde & Informatica",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "2004",
+     "yk": 2004,
+     "name": "FreeBASIC",
+     "wp": "https://en.wikipedia.org/wiki/FreeBASIC",
+     "dev": "Andre Victor",
+     "pre": "QBasic"
+    },
+    {
+     "year": "2004",
+     "yk": 2004,
+     "name": "Groovy",
+     "wp": "https://en.wikipedia.org/wiki/Apache_Groovy",
+     "dev": "James Strachan",
+     "pre": "Java"
+    },
+    {
+     "year": "2004",
+     "yk": 2004,
+     "name": "Little b",
+     "wp": "https://en.wikipedia.org/wiki/Little_b_(programming_language)",
+     "dev": "Aneil Mallavarapu, Harvard Medical School, Department of Systems Biology",
+     "pre": "Lisp"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "Fantom",
+     "wp": "https://en.wikipedia.org/wiki/Fantom_(programming_language)",
+     "dev": "Brian Frank, Andy Frank",
+     "pre": "C#, Scala, Ruby, Erlang"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "F#",
+     "wp": "https://en.wikipedia.org/wiki/F_Sharp_(programming_language)",
+     "dev": "Don Syme, Microsoft Research",
+     "pre": "OCaml, C#, Haskell"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "Haxe",
+     "wp": "https://en.wikipedia.org/wiki/Haxe",
+     "dev": "Nicolas Cannasse",
+     "pre": "ActionScript, OCaml, Java"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "Oxygene",
+     "wp": "https://en.wikipedia.org/wiki/Oxygene_(programming_language)",
+     "dev": "RemObjects Software",
+     "pre": "Object Pascal, C#"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "Seed7",
+     "wp": "https://en.wikipedia.org/wiki/Seed7",
+     "dev": "Thomas Mertes",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "fish",
+     "wp": "https://en.wikipedia.org/wiki/Fish_(Unix_shell)",
+     "dev": "Axel Liljencrantz",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "2005",
+     "yk": 2005,
+     "name": "HolyC",
+     "wp": "https://en.wikipedia.org/wiki/HolyC",
+     "dev": "Terry A. Davis",
+     "pre": "C, C++"
+    },
+    {
+     "year": "2006",
+     "yk": 2006,
+     "name": "Cobra",
+     "wp": "https://en.wikipedia.org/wiki/Cobra_(programming_language)",
+     "dev": "Chuck Esterbrook",
+     "pre": "Python, C#, Eiffel, Objective-C"
+    },
+    {
+     "year": "2006",
+     "yk": 2006,
+     "name": "PowerShell",
+     "wp": "https://en.wikipedia.org/wiki/PowerShell",
+     "dev": "Microsoft",
+     "pre": "C#, ksh, Perl, CL, DCL, SQL"
+    },
+    {
+     "year": "2006",
+     "yk": 2006,
+     "name": "OptimJ",
+     "wp": "https://en.wikipedia.org/wiki/OptimJ",
+     "dev": "Ateji",
+     "pre": "Java"
+    },
+    {
+     "year": "2006",
+     "yk": 2006,
+     "name": "Fortress",
+     "wp": "https://en.wikipedia.org/wiki/Fortress_(programming_language)",
+     "dev": "Guy L. Steele Jr.",
+     "pre": "Scala, ML, Haskell"
+    },
+    {
+     "year": "2006",
+     "yk": 2006,
+     "name": "Vala",
+     "wp": "https://en.wikipedia.org/wiki/Vala_(programming_language)",
+     "dev": "GNOME",
+     "pre": "C#"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "Ada 2005",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "Ada Rapporteur Group",
+     "pre": "Ada 95"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "Agda",
+     "wp": "https://en.wikipedia.org/wiki/Agda_(programming_language)",
+     "dev": "Ulf Norell",
+     "pre": "Rocq, Epigram, Haskell"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "QB64",
+     "wp": "https://en.wikipedia.org/wiki/QB64",
+     "dev": "Galleon, QB64Team",
+     "pre": "QBasic"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "Clojure",
+     "wp": "https://en.wikipedia.org/wiki/Clojure",
+     "dev": "Rich Hickey",
+     "pre": "Lisp, ML, Haskell, Erlang"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "LOLCODE",
+     "wp": "https://en.wikipedia.org/wiki/LOLCODE",
+     "dev": "Adam Lindsay",
+     "pre": "none (unique language)"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "Oberon-07",
+     "wp": null,
+     "dev": "Niklaus Wirth",
+     "pre": "Oberon"
+    },
+    {
+     "year": "2007",
+     "yk": 2007,
+     "name": "Swift (parallel scripting language)",
+     "wp": "https://en.wikipedia.org/wiki/Swift_(parallel_scripting_language)",
+     "dev": "University of Chicago, Argonne National Laboratory",
+     "pre": ""
+    },
+    {
+     "year": "2008",
+     "yk": 2008,
+     "name": "Nim",
+     "wp": "https://en.wikipedia.org/wiki/Nim_(programming_language)",
+     "dev": "Andreas Rumpf",
+     "pre": "Python, Lisp, Object Pascal"
+    },
+    {
+     "year": "2008",
+     "yk": 2008,
+     "name": "Pure",
+     "wp": "https://en.wikipedia.org/wiki/Pure_(programming_language)",
+     "dev": "Albert Gräf",
+     "pre": "Q"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Chapel",
+     "wp": "https://en.wikipedia.org/wiki/Chapel_(programming_language)",
+     "dev": "Brad Chamberlain, Cray Inc.",
+     "pre": "HPF, ZPL"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Go",
+     "wp": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+     "dev": "Google",
+     "pre": "C, Oberon, Limbo, Smalltalk"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "CoffeeScript",
+     "wp": "https://en.wikipedia.org/wiki/CoffeeScript",
+     "dev": "Jeremy Ashkenas",
+     "pre": "JavaScript, Ruby, Python, Haskell"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Idris",
+     "wp": "https://en.wikipedia.org/wiki/Idris_(programming_language)",
+     "dev": "Edwin Brady",
+     "pre": "Haskell, Agda, Rocq"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Parasail",
+     "wp": "https://en.wikipedia.org/wiki/ParaSail_(programming_language)",
+     "dev": "S. Tucker Taft, AdaCore",
+     "pre": "Modula, Ada, Pascal, ML"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Whiley",
+     "wp": "https://en.wikipedia.org/wiki/Whiley_(programming_language)",
+     "dev": "David J. Pearce",
+     "pre": "Java, C, Python"
+    },
+    {
+     "year": "2009",
+     "yk": 2009,
+     "name": "Dafny",
+     "wp": "https://en.wikipedia.org/wiki/Dafny",
+     "dev": "K. Rustan M. Leino",
+     "pre": "Java, Spec#"
+    },
+    {
+     "year": "2010",
+     "yk": 2010,
+     "name": "Rust",
+     "wp": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+     "dev": "Graydon Hoare, Mozilla",
+     "pre": "Alef, C++, Camlp4, Erlang, Hermes, Limbo, Napier, Napier88, Newsqueak, NIL, Sather, Standard ML"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "C11",
+     "wp": "https://en.wikipedia.org/wiki/C11_(C_standard_revision)",
+     "dev": "C11 ISO/IEC 9899:2011",
+     "pre": "C99"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "Ceylon",
+     "wp": "https://en.wikipedia.org/wiki/Ceylon_Project",
+     "dev": "Gavin King, Red Hat",
+     "pre": "Java"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "Dart",
+     "wp": "https://en.wikipedia.org/wiki/Dart_(programming_language)",
+     "dev": "Google",
+     "pre": "Java, JavaScript, CoffeeScript, Go"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "C++11",
+     "wp": "https://en.wikipedia.org/wiki/C++11",
+     "dev": "C++ ISO/IEC 14882:2011",
+     "pre": "C++, Standard C, C"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "Kotlin",
+     "wp": "https://en.wikipedia.org/wiki/Kotlin",
+     "dev": "JetBrains",
+     "pre": "Java, Scala, Groovy, C#, Gosu"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "Red",
+     "wp": "https://en.wikipedia.org/wiki/Red_(programming_language)",
+     "dev": "Nenad Rakočević",
+     "pre": "Rebol, Scala, Lua"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "Opa",
+     "wp": "https://en.wikipedia.org/wiki/Opa_(programming_language)",
+     "dev": "MLstate",
+     "pre": "OCaml, Erlang, JavaScript"
+    },
+    {
+     "year": "2011",
+     "yk": 2011,
+     "name": "F",
+     "wp": "https://en.wikipedia.org/wiki/F*_(programming_language)",
+     "dev": "Microsoft Research",
+     "pre": "Dafny, F#, Lean, OCaml, Rocq, Standard ML"
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "Elixir",
+     "wp": "https://en.wikipedia.org/wiki/Elixir_(programming_language)",
+     "dev": "José Valim",
+     "pre": "Erlang, Ruby, Clojure"
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "Elm",
+     "wp": "https://en.wikipedia.org/wiki/Elm_(programming_language)",
+     "dev": "Evan Czaplicki",
+     "pre": "Haskell, Standard ML, OCaml, F#"
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "TypeScript",
+     "wp": "https://en.wikipedia.org/wiki/TypeScript",
+     "dev": "Anders Hejlsberg, Microsoft",
+     "pre": "JavaScript, CoffeeScript"
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "Julia",
+     "wp": "https://en.wikipedia.org/wiki/Julia_(programming_language)",
+     "dev": "Jeff Bezanson, Stefan Karpinski, Viral Shah, Alan Edelman, MIT",
+     "pre": "MATLAB, Lisp, C, Fortran, Mathematica (its Wolfram Language) (strictly its Wolfram Language), Python, Perl, R, Ruby, Lua"
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "P",
+     "wp": "https://en.wikipedia.org/wiki/P_(programming_language)",
+     "dev": "Vivek Gupta, Ethan Jackson, Shaz Qadeer, Sriram Rajamani, Microsoft",
+     "pre": ""
+    },
+    {
+     "year": "2012",
+     "yk": 2012,
+     "name": "Ada 2012",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "ARA and Ada Europe (ISO/IEC 8652:2012)",
+     "pre": "Ada 2005, ISO/IEC 8652:1995/Amd 1:2007"
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "P4",
+     "wp": "https://en.wikipedia.org/wiki/P4_(programming_language)",
+     "dev": "P4 Language Consortium (P4.org)",
+     "pre": ""
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "PureScript",
+     "wp": "https://en.wikipedia.org/wiki/PureScript",
+     "dev": "Phil Freeman",
+     "pre": "Haskell"
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "Hopscotch",
+     "wp": "https://en.wikipedia.org/wiki/Hopscotch_(programming_language)",
+     "dev": "Hopscotch Technologies",
+     "pre": "Scratch"
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "Cuneiform",
+     "wp": "https://en.wikipedia.org/wiki/Cuneiform_(programming_language)",
+     "dev": "Jörgen Brandt",
+     "pre": "Swift (the parallel scripting language)"
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "Lean",
+     "wp": "https://en.wikipedia.org/wiki/Lean_(programming_language)",
+     "dev": "Microsoft Research",
+     "pre": "ML, Rocq, Haskell, Agda"
+    },
+    {
+     "year": "2013",
+     "yk": 2013,
+     "name": "Hy",
+     "wp": "https://en.wikipedia.org/wiki/Hy_(programming_language)",
+     "dev": "Paul Tagliamonte",
+     "pre": "Python, Lisp, Clojure"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "Crystal",
+     "wp": "https://en.wikipedia.org/wiki/Crystal_(programming_language)",
+     "dev": "Ary Borenszweig, Manas Technology Solutions",
+     "pre": "Ruby, C, Rust, Go, C#, Python"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "Hack",
+     "wp": "https://en.wikipedia.org/wiki/Hack_(programming_language)",
+     "dev": "Facebook",
+     "pre": "PHP"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "Swift",
+     "wp": "https://en.wikipedia.org/wiki/Swift_(programming_language)",
+     "dev": "Apple Inc.",
+     "pre": "Objective-C, Rust, Haskell, Ruby, Python, C#, CLU"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "C++14",
+     "wp": "https://en.wikipedia.org/wiki/C++14",
+     "dev": "C++ ISO/IEC 14882:2014",
+     "pre": "C++11, Standard C, C"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "Solidity",
+     "wp": "https://en.wikipedia.org/wiki/Solidity",
+     "dev": "Gavin Wood, Ethereum",
+     "pre": "JavaScript, C++, Python"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "COBOL 2014",
+     "wp": "https://en.wikipedia.org/wiki/COBOL_2014",
+     "dev": "COBOL ISO/IEC 1989:2002",
+     "pre": "COBOL"
+    },
+    {
+     "year": "2014",
+     "yk": 2014,
+     "name": "Jai",
+     "wp": "https://en.wikipedia.org/wiki/Jai_(programming_language)",
+     "dev": "Jonathan Blow",
+     "pre": "C, C++"
+    },
+    {
+     "year": "2015",
+     "yk": 2015,
+     "name": "Raku",
+     "wp": "https://en.wikipedia.org/wiki/Raku_(programming_language)",
+     "dev": "Larry Wall, The Rakudo Team",
+     "pre": "Perl, Haskell, Python, Ruby"
+    },
+    {
+     "year": "2015",
+     "yk": 2015,
+     "name": "Pony",
+     "wp": "https://en.wikipedia.org/wiki/Pony_(programming_language)",
+     "dev": "Sylvan Clebsch",
+     "pre": "E"
+    },
+    {
+     "year": "2016",
+     "yk": 2016,
+     "name": "Zig",
+     "wp": "https://en.wikipedia.org/wiki/Zig_(programming_language)",
+     "dev": "Andrew Kelley",
+     "pre": "C, C++, LLVM IR, Go, Rust"
+    },
+    {
+     "year": "2016",
+     "yk": 2016,
+     "name": "Reason",
+     "wp": "https://en.wikipedia.org/wiki/Reason_(programming_language)",
+     "dev": "Jordan Walke",
+     "pre": "JavaScript, OCaml"
+    },
+    {
+     "year": "2016",
+     "yk": 2016,
+     "name": "Gleam",
+     "wp": "https://en.wikipedia.org/wiki/Gleam_(programming_language)",
+     "dev": "Louis Pilfold, Fly.io",
+     "pre": "Erlang, Elixir, Elm, Rust, Go, OCaml, JavaScript"
+    },
+    {
+     "year": "2017",
+     "yk": 2017,
+     "name": "C++17",
+     "wp": "https://en.wikipedia.org/wiki/C++17",
+     "dev": "",
+     "pre": "C++14, Standard C, C"
+    },
+    {
+     "year": "2017",
+     "yk": 2017,
+     "name": "AssemblyScript",
+     "wp": "https://en.wikipedia.org/wiki/AssemblyScript",
+     "dev": "The AssemblyScript Project",
+     "pre": "JavaScript, TypeScript, WebAssembly"
+    },
+    {
+     "year": "2017",
+     "yk": 2017,
+     "name": "Ballerina",
+     "wp": "https://en.wikipedia.org/wiki/Ballerina_(programming_language)",
+     "dev": "WSO2, open source",
+     "pre": "Java, JavaScript, Go, Rust, C#"
+    },
+    {
+     "year": "2017",
+     "yk": 2017,
+     "name": "Q#",
+     "wp": "https://en.wikipedia.org/wiki/Q_Sharp",
+     "dev": "Microsoft",
+     "pre": "C#, F#, Python"
+    },
+    {
+     "year": "2018",
+     "yk": 2018,
+     "name": "C17",
+     "wp": "https://en.wikipedia.org/wiki/C17_(C_standard_revision)",
+     "dev": "ISO/IEC 9899:2018",
+     "pre": "C11"
+    },
+    {
+     "year": "2018",
+     "yk": 2018,
+     "name": "Fortran 2018",
+     "wp": null,
+     "dev": "ISO/IEC JTC1/SC22/WG5 N2150:2018",
+     "pre": "Fortran 2008"
+    },
+    {
+     "year": "2019",
+     "yk": 2019,
+     "name": "Bosque",
+     "wp": "https://en.wikipedia.org/wiki/Bosque_(programming_language)",
+     "dev": "Mark Marron, Microsoft",
+     "pre": "JavaScript, TypeScript, ML"
+    },
+    {
+     "year": "2019",
+     "yk": 2019,
+     "name": "V (Vlang)",
+     "wp": "https://en.wikipedia.org/wiki/V_(programming_language)",
+     "dev": "Alexander Medvednikov",
+     "pre": "C, Go, Kotlin, Oberon, Python, Rust, Swift"
+    },
+    {
+     "year": "2020",
+     "yk": 2020,
+     "name": "C++20",
+     "wp": "https://en.wikipedia.org/wiki/C++20",
+     "dev": "C++ ISO/IEC 14882:2020",
+     "pre": "C++17, Standard C, C"
+    },
+    {
+     "year": "2020",
+     "yk": 2020,
+     "name": "ReScript",
+     "wp": "https://en.wikipedia.org/wiki/ReScript",
+     "dev": "Bloomberg L.P.",
+     "pre": "Reason, JavaScript"
+    },
+    {
+     "year": "2021",
+     "yk": 2021,
+     "name": "Microsoft Power Fx",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft_Power_Fx",
+     "dev": "Vijay Mital, Robin Abraham, Shon Katzenberger, Darryl Rubin, Microsoft",
+     "pre": "Excel formulas"
+    },
+    {
+     "year": "2021",
+     "yk": 2021,
+     "name": "ArkTS",
+     "wp": "https://en.wikipedia.org/wiki/ArkTS",
+     "dev": "Wang Chenglu, Huawei",
+     "pre": "TypeScript, Swift, Objective-C, JavaScript, C#, F#, Java, ActionScript, AtScript, AssemblyScript"
+    },
+    {
+     "year": "2022",
+     "yk": 2022,
+     "name": "Carbon (concept)",
+     "wp": "https://en.wikipedia.org/wiki/Carbon_(programming_language)",
+     "dev": "Google",
+     "pre": "C++, Rust, Swift, Zig, Kotlin, Haskell"
+    },
+    {
+     "year": "2023",
+     "yk": 2023,
+     "name": "Mojo",
+     "wp": "https://en.wikipedia.org/wiki/Mojo_(programming_language)",
+     "dev": "Modular",
+     "pre": "Python, Rust, Cython, C, C++, CUDA, Swift, Zig"
+    },
+    {
+     "year": "2023",
+     "yk": 2023,
+     "name": "Ada 2022",
+     "wp": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+     "dev": "ISO/IEC 8652:2023",
+     "pre": "Ada 2012 / ISO/IEC 8652:2012"
+    },
+    {
+     "year": "2023",
+     "yk": 2023,
+     "name": "COBOL 2023",
+     "wp": null,
+     "dev": "ISO/IEC 1989:2023",
+     "pre": "COBOL 2014 / ISO/IEC 1989:2014"
+    },
+    {
+     "year": "2023",
+     "yk": 2023,
+     "name": "Fortran 2023",
+     "wp": null,
+     "dev": "ISO/IEC JTC1/SC22 2023",
+     "pre": "Fortran 2018"
+    },
+    {
+     "year": "2023",
+     "yk": 2023,
+     "name": "Verse",
+     "wp": null,
+     "dev": "Epic Games",
+     "pre": "Haskell"
+    },
+    {
+     "year": "2024",
+     "yk": 2024,
+     "name": "C++23",
+     "wp": "https://en.wikipedia.org/wiki/C++23",
+     "dev": "C++ ISO/IEC 14882:2024",
+     "pre": "C++20, Standard C, C"
+    },
+    {
+     "year": "2024",
+     "yk": 2024,
+     "name": "C23",
+     "wp": "https://en.wikipedia.org/wiki/C23_(C_standard_revision)",
+     "dev": "ISO/IEC 9899:2024",
+     "pre": "C17"
+    },
+    {
+     "year": "2024",
+     "yk": 2024,
+     "name": "Cangjie",
+     "wp": "https://en.wikipedia.org/wiki/Cangjie_(programming_language)",
+     "dev": "Xinyu Feng, Huawei",
+     "pre": "ArkTS, TypeScript, JavaScript, Swift, C#, F#, Java, C++, Go, Python"
+    }
+   ]
+  },
+  {
+   "id": "tr-langs-dec",
+   "heading": "By decade",
+   "note": "Counted from the timeline.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "dec",
+     "label": "Decade",
+     "sortk": "dk"
+    },
+    {
+     "k": "n",
+     "label": "Languages",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "dec": "1790s",
+     "dk": 1790,
+     "n": 1
+    },
+    {
+     "dec": "1800s",
+     "dk": 1800,
+     "n": 1
+    },
+    {
+     "dec": "1830s",
+     "dk": 1830,
+     "n": 1
+    },
+    {
+     "dec": "1840s",
+     "dk": 1840,
+     "n": 1
+    },
+    {
+     "dec": "1870s",
+     "dk": 1870,
+     "n": 1
+    },
+    {
+     "dec": "1940s",
+     "dk": 1940,
+     "n": 7
+    },
+    {
+     "dec": "1950s",
+     "dk": 1950,
+     "n": 48
+    },
+    {
+     "dec": "1960s",
+     "dk": 1960,
+     "n": 60
+    },
+    {
+     "dec": "1970s",
+     "dk": 1970,
+     "n": 57
+    },
+    {
+     "dec": "1980s",
+     "dk": 1980,
+     "n": 68
+    },
+    {
+     "dec": "1990s",
+     "dk": 1990,
+     "n": 69
+    },
+    {
+     "dec": "2000s",
+     "dk": 2000,
+     "n": 54
+    },
+    {
+     "dec": "2010s",
+     "dk": 2010,
+     "n": 41
+    },
+    {
+     "dec": "2020s",
+     "dk": 2020,
+     "n": 13
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "tech-transistors.html",
+   "Transistor Counts"
+  ],
+  [
+   "innovation.html",
+   "Innovation"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Timeline of programming languages",
+   "https://en.wikipedia.org/wiki/Timeline_of_programming_languages"
+  ]
+ ]
+}
