@@ -64,3 +64,5 @@
 .rm-sources{font-size:.85rem;color:var(--dim)}.rm-sources li{margin:.2rem 0}
 .rm-tablewrap .lll-tablewrap .rm-table,.rm-tablewrap>.rm-table{min-width:620px}
 .rm-table td,.rm-table th{word-break:normal;overflow-wrap:normal;hyphens:manual}
+.rm-tablewrap .rm-table th,.rm-tablewrap .rm-table th button{word-break:keep-all;overflow-wrap:normal;hyphens:none}
+.rm-tablewrap .rm-table th{min-width:6.5em}

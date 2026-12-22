@@ -1,5 +1,5 @@
 /* T33-P3 table rooms: renders every table in window.LLL_TROOM (written by scripts/t33p3/gen_table_rooms.py).
-   Each column: {k,label,num,best:'max'|'min',dec,link,unit}. Tap a heading to sort; gold marks only the leader of a measurable column. */
+   Each column: {k,label,num,best:'max'|'min',dec,link,unit,sortk}; sortk names a numeric row key to sort a text column by. Tap a heading to sort; gold marks only the leader of a measurable column. */
 (function () {
   'use strict';
   var D = window.LLL_TROOM; if (!D || !D.tables) return;
@@ -25,8 +25,9 @@
     el.appendChild(table);
     function draw() {
       var rs = T.rows.slice();
+      var sk = key; T.cols.forEach(function (c) { if (c.k === key && c.sortk) sk = c.sortk; });
       if (key) rs.sort(function (a, b) {
-        var x = a[key], y = b[key];
+        var x = a[sk], y = b[sk];
         if (x == null || x === '') return 1; if (y == null || y === '') return -1;
         if (typeof x === 'number' && typeof y === 'number') return (x - y) * dir;
         return String(x).localeCompare(String(y)) * dir;

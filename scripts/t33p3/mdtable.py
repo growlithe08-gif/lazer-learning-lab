@@ -15,7 +15,8 @@ def text(c):
     c = c.replace('<br>(', ' (').replace('<br>', ', ').replace('_', '').replace('\\', '')
     return re.sub(r'\s+', ' ', c).replace('( ', '(').strip(' ,')
 def links(c):
-    return [(m.group(1), m.group(2)) for m in LINK.finditer(NOTE.sub('', c))]
+    # a link to an article that does not exist (a 'redlink' edit page) keeps its text but loses its URL
+    return [(m.group(1), None if 'redlink=1' in m.group(2) else m.group(2)) for m in LINK.finditer(NOTE.sub('', c))]
 def num(c):
     m = re.search(r'-?[\d,]+(?:\.\d+)?', text(c).replace('\u2212', '-'))
     return float(m.group().replace(',', '')) if m else None

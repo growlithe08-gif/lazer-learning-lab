@@ -173,7 +173,7 @@ ROOMS = {
     11: 'anatomy conditions psychology-lab',
     12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',
     13: 'time-machine chronicle-corridor history-periods',
-    14: 'gallery',
+    14: 'gallery art-paintings-prices art-museums-visited art-museums-largest art-statues-tallest art-sculpture-prices art-photo-prices art-stolen-paintings art-monoliths art-egypt-pyramids',
     15: ('awards oscars-ledger screen-archive awards-ceremonies awards-30-master awards-eight-rooms awards-eight-histories awards-research-overview '
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '
          'awards-coverage-desk awards-inventory awards-quality awards-booker-ledger awards-international-booker-chronicle awards-globes-2024-2026 '

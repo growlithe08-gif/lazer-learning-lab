@@ -113,6 +113,15 @@ HOOKS = {
  'history-periods': 'While the Western Roman Empire fell, the Gupta Empire flourished in India. What else was happening at the same time?',
  # 14 Visual Arts & World Museum of Antiquities
  'gallery': 'Many ancient Greek marble statues were once brightly painted. What did the masterworks look like when they were new?',
+ 'art-paintings-prices': 'A painting attributed to Leonardo da Vinci sold for $450.3 million in 2017. Which other paintings have sold for record sums?',
+ 'art-museums-visited': 'The Louvre welcomed more than nine million visitors in 2025. Which other art museums draw the biggest crowds?',
+ 'art-museums-largest': 'The Louvre has more gallery space than any other art museum on Earth. How much room do the others have?',
+ 'art-statues-tallest': 'The Statue of Unity in India stands 182 metres tall before you even count its base. Which other statues tower over their landscapes?',
+ 'art-sculpture-prices': 'Alberto Giacometti\u2019s L\u2019Homme au doigt sold for $141.3 million in 2015. Which other sculptures have fetched record prices?',
+ 'art-photo-prices': 'A 1924 photograph by Man Ray, Le Violon d\u2019Ingres, sold for $12.4 million in 2022. Which other photographs have sold for millions?',
+ 'art-stolen-paintings': 'The Mona Lisa was stolen from the Louvre in 1911 and was not recovered until 1913. Which famous paintings have never been found?',
+ 'art-monoliths': 'The Forgotten Stone at Baalbek weighs about 1,650 tonnes and has never left its quarry. How did ancient builders move stones nearly as heavy?',
+ 'art-egypt-pyramids': 'The Great Pyramid of Giza, built for the pharaoh Khufu, stands 146.6 metres high. How many other pyramids did ancient Egypt build?',
  # 15 Screen, Awards & Prizes
  'awards': 'The first Academy Awards ceremony, in 1929, lasted about fifteen minutes. How many prizes does the world now give?',
  'oscars-ledger': 'Ben-Hur, Titanic and The Lord of the Rings: The Return of the King share the record of eleven Oscars each. Who else made history?',

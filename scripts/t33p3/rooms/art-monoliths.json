@@ -1,0 +1,501 @@
+{
+ "slug": "art-monoliths",
+ "wing": 14,
+ "title": "Giant Stones of the Ancient World",
+ "desc": "The heaviest single stones ever quarried, moved, raised upright or lifted onto towers, from Baalbek to the Thunder Stone.",
+ "read": "22 December 2026",
+ "lede": "The heaviest stone in the list of largest monoliths, the Forgotten Stone at Baalbek in Lebanon, weighs about 1,650 tonnes and was never moved from its quarry. The heaviest moved stone on the list, the Thunder Stone, weighs about 1,250 tonnes; it was moved overland for 6 kilometres and became the pedestal of a statue in Saint Petersburg. This room lists 32 giant single stones.",
+ "notice": "Every entry comes from the English Wikipedia list of largest monoliths (revision of 22 November 2026), read on 22 December 2026, in its four lists. Weights are given as that list gives them, in tonnes, and many are estimates worked out from a stone’s size and the density of its rock; a range means the estimates differ.",
+ "tables": [
+  {
+   "id": "tr-situ",
+   "heading": "Quarried but never moved",
+   "note": "Stones cut at least partly free in the quarry and left there.",
+   "sort": "w",
+   "cols": [
+    {
+     "k": "w",
+     "label": "Weight",
+     "sortk": "wn"
+    },
+    {
+     "k": "name",
+     "label": "Monolith or site",
+     "link": "wp"
+    },
+    {
+     "k": "kind",
+     "label": "Type"
+    },
+    {
+     "k": "where",
+     "label": "Where"
+    },
+    {
+     "k": "by",
+     "label": "Builder"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "w": "1,650 t",
+     "wn": 1650.0,
+     "name": "Forgotten Stone",
+     "wp": "https://en.wikipedia.org/wiki/Baalbek_Stones#Forgotten_Stone",
+     "kind": "Block",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": "19.6 m long, 6 m wide, ≥5.5 m high"
+    },
+    {
+     "w": "1,242 t",
+     "wn": 1242.0,
+     "name": "Stone of the South",
+     "wp": "https://en.wikipedia.org/wiki/Baalbek_Stones#Stone_of_the_South",
+     "kind": "Block",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": "19.5–20.5 m long, 4.34–4.56 m wide, 4.5 m high"
+    },
+    {
+     "w": "1,100 t",
+     "wn": 1100.0,
+     "name": "Unfinished obelisk",
+     "wp": "https://en.wikipedia.org/wiki/Unfinished_obelisk",
+     "kind": "Obelisk",
+     "where": "Aswan, Egypt",
+     "by": "Ancient Egypt",
+     "note": "41.75 m long, 2.5–4.4 m wide"
+    },
+    {
+     "w": "1,000 t",
+     "wn": 1000.0,
+     "name": "Stone of the Pregnant Woman",
+     "wp": "https://en.wikipedia.org/wiki/Baalbek_Stones#Stone_of_the_Pregnant_Woman",
+     "kind": "Block",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": "20.31–20.76 m long, 4–5.29 m wide, 4.21–4.32 m high"
+    },
+    {
+     "w": "400–600 t",
+     "wn": 400.0,
+     "name": "Gommateshwara statue",
+     "wp": "https://en.wikipedia.org/wiki/Gommateshwara_statue",
+     "kind": "Statue",
+     "where": "Shravanabelagola of Karnataka, India",
+     "by": "Chavundaraya",
+     "note": "60ft (18m) tall, over 30ft (9.1m) wide"
+    },
+    {
+     "w": "207 t",
+     "wn": 207.0,
+     "name": "Granite column",
+     "wp": "https://en.wikipedia.org/wiki/Granite",
+     "kind": "Column",
+     "where": "Mons Claudianus, Egypt",
+     "by": "Roman Empire",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tr-moved",
+   "heading": "Quarried and moved",
+   "note": "The heaviest stones people have moved in one piece.",
+   "sort": "w",
+   "cols": [
+    {
+     "k": "w",
+     "label": "Weight",
+     "sortk": "wn"
+    },
+    {
+     "k": "name",
+     "label": "Monolith or site",
+     "link": "wp"
+    },
+    {
+     "k": "kind",
+     "label": "Type"
+    },
+    {
+     "k": "where",
+     "label": "Where"
+    },
+    {
+     "k": "by",
+     "label": "Builder"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "w": "1,250 t",
+     "wn": 1250.0,
+     "name": "Thunder Stone",
+     "wp": "https://en.wikipedia.org/wiki/Bronze_Horseman#Thunder_Stone",
+     "kind": "Boulder, Statue pedestal",
+     "where": "Saint Petersburg, Russia",
+     "by": "Russian Empire, 1770",
+     "note": "Moved 6km overland for shipment, and cut from 1,500 t to current size in transport"
+    },
+    {
+     "w": "1,000 t",
+     "wn": 1000.0,
+     "name": "Ramesseum",
+     "wp": "https://en.wikipedia.org/wiki/Ramesseum",
+     "kind": "Statue",
+     "where": "Thebes, Egypt",
+     "by": "Egyptian Empire",
+     "note": "Transported 170 miles (270km) by ship from Aswan"
+    },
+    {
+     "w": "750 t each",
+     "wn": 750.0,
+     "name": "Trilithon (3×)",
+     "wp": "https://en.wikipedia.org/wiki/Baalbek_Stones",
+     "kind": "Blocks",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": "Plus about 24 blocks about 300 tons each"
+    },
+    {
+     "w": "720 t each",
+     "wn": 720.0,
+     "name": "Colossi of Memnon (2×)",
+     "wp": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
+     "kind": "Statues",
+     "where": "Thebes, Egypt",
+     "by": "Egyptian Empire",
+     "note": "Transported 420 miles (680km) from el-Gabal el-Ahmar (near modern-day Cairo) over land without using the Nile"
+    },
+    {
+     "w": "520 tons, 170 tons, and 160 tons",
+     "wn": 520.0,
+     "name": "Great Stele, King Ezana's Stele, Obelisk of Axum",
+     "wp": "https://en.wikipedia.org/wiki/King_Ezana's_Stele",
+     "kind": "Stelae",
+     "where": "Axum, Ethiopia",
+     "by": "",
+     "note": "The stelae were moved about 2.6 miles (4.2km). King Ezana's stele and the \"Obelisk\" of Axum were among seven such monuments set up in Axum in the 4th century AD. The Great Stele was never successfully erected and broke into pieces at its present site"
+    },
+    {
+     "w": "400 t",
+     "wn": 400.0,
+     "name": "Temple in complex for Khafre's Pyramid",
+     "wp": "https://en.wikipedia.org/wiki/Khafre's_Pyramid",
+     "kind": "",
+     "where": "Giza, Egypt",
+     "by": "",
+     "note": ""
+    },
+    {
+     "w": "300–500 t",
+     "wn": 300.0,
+     "name": "Masuda no iwafune",
+     "wp": null,
+     "kind": "",
+     "where": "Asuka, Nara, Japan",
+     "by": "",
+     "note": "Large stone structure approximately 11 meters in length, 8 meters in width, and 4.7 meters In height"
+    },
+    {
+     "w": "340 t",
+     "wn": 340.0,
+     "name": "Levitated Mass",
+     "wp": "https://en.wikipedia.org/wiki/Levitated_Mass",
+     "kind": "",
+     "where": "Los Angeles, California, United States",
+     "by": "Sculpture by Michael Heizer, 2012",
+     "note": "Moved 106 miles"
+    },
+    {
+     "w": "330 t",
+     "wn": 330.0,
+     "name": "The Broken Menhir of Er Grah",
+     "wp": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths#The_Broken_Menhir_of_Er_Grah",
+     "kind": "Menhir",
+     "where": "Locmariaquer, Brittany, France",
+     "by": "Neolithic(4700 BC)",
+     "note": "Moved 10–20km. It once stood but was later broken in 4"
+    },
+    {
+     "w": "250–300 t",
+     "wn": 250.0,
+     "name": "Western Stone, Temple Mount",
+     "wp": "https://en.wikipedia.org/wiki/Western_Stone",
+     "kind": "Block",
+     "where": "Jerusalem, Israel",
+     "by": "Herod, King of Judea during the Second Temple period",
+     "note": "Weight is disputed; a 2006 analysis estimated the depth of this stone at only 1.8–2.5 m, for a weight of 250–300 t. Weight formerly said to be 550 to 600 t"
+    },
+    {
+     "w": "230 t",
+     "wn": 230.0,
+     "name": "Mausoleum of Theodoric",
+     "wp": "https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric",
+     "kind": "Roof slab",
+     "where": "Ravenna, Italy",
+     "by": "Ostrogothic Kingdom",
+     "note": ""
+    },
+    {
+     "w": "220 t",
+     "wn": 220.0,
+     "name": "Menkaure's Pyramid",
+     "wp": "https://en.wikipedia.org/wiki/Menkaure's_Pyramid",
+     "kind": "",
+     "where": "Giza, Egypt",
+     "by": "Fourth Dynasty of Egypt",
+     "note": "Largest stones in mortuary temple"
+    },
+    {
+     "w": "200 t",
+     "wn": 200.0,
+     "name": "Sahure's pyramid",
+     "wp": "https://en.wikipedia.org/wiki/Sahure",
+     "kind": "",
+     "where": "Saqqara, Egypt",
+     "by": "Fifth Dynasty of Egypt",
+     "note": "Largest stones over king's chamber"
+    },
+    {
+     "w": "200 t",
+     "wn": 200.0,
+     "name": "Gochang, Hwasun and Ganghwa Dolmen Sites",
+     "wp": "https://en.wikipedia.org/wiki/Gochang,_Hwasun_and_Ganghwa_Dolmen_Sites",
+     "kind": "",
+     "where": "Korea",
+     "by": "",
+     "note": "Largest stone at the site"
+    }
+   ]
+  },
+  {
+   "id": "tr-up",
+   "heading": "Raised upright",
+   "note": "Columns and obelisks lifted to stand on end.",
+   "sort": "w",
+   "cols": [
+    {
+     "k": "w",
+     "label": "Weight",
+     "sortk": "wn"
+    },
+    {
+     "k": "name",
+     "label": "Monolith or site",
+     "link": "wp"
+    },
+    {
+     "k": "kind",
+     "label": "Type"
+    },
+    {
+     "k": "where",
+     "label": "Where"
+    },
+    {
+     "k": "by",
+     "label": "Builder"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "w": "600 t",
+     "wn": 600.0,
+     "name": "Alexander Column",
+     "wp": "https://en.wikipedia.org/wiki/Alexander_Column",
+     "kind": "Column",
+     "where": "Saint Petersburg, Russia",
+     "by": "Russian Empire",
+     "note": "Lifted in upright position in 1832"
+    },
+    {
+     "w": "455 t",
+     "wn": 455.0,
+     "name": "Lateran Obelisk and Obelisk of Theodosius",
+     "wp": "https://en.wikipedia.org/wiki/Lateran_Obelisk",
+     "kind": "Pair of Obelisks",
+     "where": "Rome, Italy & Istanbul, Turkey",
+     "by": "Thutmose III",
+     "note": "Lifted in upright position originally in 15th century BC as a pair outside the temple of Amun at Karnak, Thebes; both subsequently shipped to Alexandria in the 4th century AD – one then shipped to Rome and erected in 357 AD by Constantius II and the other to Constantinople and installed in 390 AD by Theodosius I. Both partly broken, now 32.18m (Rome) and 19.6m (Istanbul) high"
+    },
+    {
+     "w": "361 t",
+     "wn": 361.0,
+     "name": "Vatican Obelisk",
+     "wp": "https://en.wikipedia.org/wiki/Vatican_Obelisk",
+     "kind": "Obelisk",
+     "where": "St. Peter's Square, Vatican City",
+     "by": "Ancient Egypt",
+     "note": "Removed to Rome in ancient imperial times and re-erected. Relocated in an upright position by Domenico Fontana in 1586 for Pope Sixtus V"
+    },
+    {
+     "w": "285 t",
+     "wn": 285.0,
+     "name": "Pompey's Pillar",
+     "wp": "https://en.wikipedia.org/wiki/Pompey's_Pillar_(column)",
+     "kind": "Column",
+     "where": "Alexandria, Egypt",
+     "by": "Diocletian",
+     "note": "Column shaft 20.75 m long, of pink granite (lapis syeneites) quarried in Aswan. Erected 298–303 AD and crowned with a grey granite Corinthian capital and 7 m-tall statue in porphyry"
+    },
+    {
+     "w": "250 t",
+     "wn": 250.0,
+     "name": "Luxor Obelisk",
+     "wp": "https://en.wikipedia.org/wiki/Luxor_Obelisk",
+     "kind": "Obelisk",
+     "where": "Paris, France",
+     "by": "Louis-Philippe I",
+     "note": "Relocated and lifted in upright position by Apollinaire Lebas in 1836"
+    },
+    {
+     "w": "170 tons & 160 tons",
+     "wn": 170.0,
+     "name": "King Ezana's Stele the Obelisk of Axum",
+     "wp": "https://en.wikipedia.org/wiki/King_Ezana's_Stele",
+     "kind": "Stelae",
+     "where": "Axum, Ethiopia",
+     "by": "Kingdom of Axum – Ezana of Axum and before",
+     "note": "The stelae were moved about 2.6 miles (4.2km) from their quarries. They were the largest Axumite stelae to survive installation; larger attempts failed. The \"Obelisk\" of Axum was removed from a standing position in 1937, cut into five pieces, and taken to Rome to be re-erected. It was again set up in Ethiopia at its original location in 2005"
+    }
+   ]
+  },
+  {
+   "id": "tr-high",
+   "heading": "Lifted onto towers",
+   "note": "Stones raised to the top of a tall building.",
+   "sort": "w",
+   "cols": [
+    {
+     "k": "w",
+     "label": "Weight",
+     "sortk": "wn"
+    },
+    {
+     "k": "name",
+     "label": "Monolith or site",
+     "link": "wp"
+    },
+    {
+     "k": "tower",
+     "label": "Height of the tower"
+    },
+    {
+     "k": "kind",
+     "label": "Stone"
+    },
+    {
+     "k": "where",
+     "label": "Where"
+    },
+    {
+     "k": "by",
+     "label": "Builder"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "w": "80 t",
+     "wn": 80.0,
+     "tower": "66 m (Vimana)",
+     "name": "Brihadisvara Temple",
+     "wp": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+     "kind": "Amalaka block",
+     "where": "Thanjavur, Tamil Nadu, India",
+     "by": "Chola Empire (1010 AD)",
+     "note": "Block of granite, a square of 7.8 m"
+    },
+    {
+     "w": "25 t",
+     "wn": 25.0,
+     "tower": "66 m (Vimana)",
+     "name": "Brihadisvara Temple",
+     "wp": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+     "kind": "Khapuri block",
+     "where": "Thanjavur, Tamil Nadu, India",
+     "by": "Chola Empire (1010 AD)",
+     "note": "Cupolic granite dome"
+    },
+    {
+     "w": "230 t",
+     "wn": 230.0,
+     "tower": "~15 m",
+     "name": "Mausoleum of Theodoric",
+     "wp": "https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric",
+     "kind": "Roof slab",
+     "where": "Ravenna, Italy",
+     "by": "Ostrogothic Kingdom",
+     "note": ""
+    },
+    {
+     "w": "108 t",
+     "wn": 108.0,
+     "tower": "19 m",
+     "name": "Jupiter temple",
+     "wp": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Roman_Heliopolis)",
+     "kind": "Cornice block",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": ""
+    },
+    {
+     "w": "63 t",
+     "wn": 63.0,
+     "tower": "19 m",
+     "name": "Jupiter temple",
+     "wp": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Roman_Heliopolis)",
+     "kind": "Architrave- frieze block",
+     "where": "Baalbek, Lebanon",
+     "by": "Roman Empire",
+     "note": ""
+    },
+    {
+     "w": "53.3 t",
+     "wn": 53.3,
+     "tower": "~34 m",
+     "name": "Trajan's Column",
+     "wp": "https://en.wikipedia.org/wiki/Trajan's_Column",
+     "kind": "Capital block",
+     "where": "Rome, Italy",
+     "by": "Roman Empire",
+     "note": "Dedicated in 113 AD"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "gallery.html",
+   "World Museum"
+  ],
+  [
+   "art-statues-tallest.html",
+   "The Tallest Statues"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest monoliths",
+   "https://en.wikipedia.org/wiki/List_of_largest_monoliths"
+  ]
+ ]
+}
