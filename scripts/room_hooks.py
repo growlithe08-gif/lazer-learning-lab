@@ -194,5 +194,8 @@ HOOKS = {
  'arcade-classics': 'Pong, Atari\'s arcade sports game, came out in 1972; Virtua Fighter, the first arcade fighting game with fully 3D polygon graphics, came out in 1993. What happened in between?',
  'psychology-lab': 'The colour you see depends on what surrounds it, so two identical greys can look different. Can you trust your own eyes?',
  'brands': 'Ravensburger, the German maker of jigsaw puzzles, was founded in 1883. Which of these fifty brands is the oldest?',
+ 'econ-stock-exchanges': 'In September 2026 the companies listed on Nasdaq were worth US$36.0 trillion. Which other exchanges pass a trillion?',
+ 'econ-largest-banks': 'China is home to 21 of the world\u2019s 100 largest banks. Which country comes next?',
+ 'econ-currencies': 'The euro is used in 44 countries and territories. Which other currencies cross borders?',
  'destinations': 'Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?',
 }
