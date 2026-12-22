@@ -161,14 +161,14 @@ ROOMS = {
     1: 'solar-system milky-way observatory cosmic-scale-universe cosmos-meteor-showers cosmos-impact-craters cosmos-space-telescopes cosmos-largest-stars',
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units',
     3: 'animals animals-az animal-atlas animal fossils lost-worlds',
-    4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics',
+    4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam',
-    9: 'michelin flavour-lab culture-culinary',
+    9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death',
     12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',

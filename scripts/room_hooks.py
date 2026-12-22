@@ -93,6 +93,9 @@ HOOKS = {
  'michelin': 'The first Michelin Guide, in 1900, was a free booklet for French motorists. How did it become the world\'s best-known restaurant guide?',
  'flavour-lab': 'Most of what we call flavour comes from smell, not taste. How do flavours combine?',
  'culture-culinary': 'Chilli peppers, tomatoes and potatoes all come from the Americas. How did the world\'s cuisines meet?',
+ 'food-coffee-production': 'Brazil produced about 31% of the world\'s green coffee in 2023. Where does the rest come from?',
+ 'food-wine-production': 'Italy made 5,088,500 tonnes of wine in 2021, more than any other country. Which countries come next?',
+ 'food-national-dishes': 'Couscous, paella, kabuli palaw: which dishes have been suggested as national dishes, and for which countries?',
  # 10 Earth, Oceans & Climate
  'astral': 'Earth\'s seasons come from its tilted axis, not from its distance to the Sun. How does the planet move through a year?',
  'earth-summits-8000': 'Every summit on Earth higher than 8,000 metres stands in the Himalaya or the Karakoram of Asia. How do they compare?',
@@ -199,6 +202,9 @@ HOOKS = {
  'law-international-courts': 'The Permanent Court of International Justice sat in The Hague from 1922 to 1946. Which courts sit there now?',
  # T33-P2 new rooms
  'arcade-classics': 'Pong, Atari\'s arcade sports game, came out in 1972; Virtua Fighter, the first arcade fighting game with fully 3D polygon graphics, came out in 1993. What happened in between?',
+ 'tech-transistors': 'The Intel 4004 of 1971 held 2,250 transistors. How many does a chip hold today?',
+ 'tech-game-consoles': 'The PlayStation 2 sold 160 million units and the Nintendo Switch 157.2 million. Which consoles come next?',
+ 'tech-video-games': 'Is the best-selling video game Tetris, at 520 million copies across all its versions, or Minecraft, at over 425 million?',
  'psychology-lab': 'The colour you see depends on what surrounds it, so two identical greys can look different. Can you trust your own eyes?',
  'body-bones': 'The hands and feet hold 106 of the 206 bones in the adult skeleton. Which bones are they?',
  'body-hormones': 'The anterior pituitary is named as the source of 8 of the 77 hormones in the list of human hormones. What do they control?',

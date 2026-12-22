@@ -1,0 +1,675 @@
+{
+ "slug": "tech-video-games",
+ "wing": 4,
+ "title": "Best-Selling Video Games",
+ "desc": "The 50 best-selling video games in the English Wikipedia list, with the sales reported for each, its series, platforms, release year, developer and publisher.",
+ "read": "22 December 2026",
+ "lede": "Sources disagree over the best-selling video game, the English Wikipedia list explains: Tetris, the 1988 puzzle game created by Alexey Pajitnov, had sold 520 million copies by 2022 if all its versions are added together, while Minecraft, the 2011 sandbox game created by Markus Persson, has sold over 425 million as of 2026. The list ranks both first. Nintendo published or co-published 19 of the 50 games.",
+ "notice": "Every row comes from the table in the English Wikipedia article List of best-selling video games (revision of 19 December 2026), read on 22 December 2026. Sales are in millions of copies. The article says its ranks are for numbering only, because no source tracks the whole industry’s sales, and that games with equal figures share a rank. Re-releases and remasters count with the original game; remakes and expansion packs count separately. Snake, which came preinstalled on Nokia phones, is left out.",
+ "tables": [
+  {
+   "id": "tr-games",
+   "heading": "The best-selling games",
+   "note": "Most sold first. Type a series, a platform or a publisher in the filter box.",
+   "sort": "sales",
+   "dir": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "sortk": "rk"
+    },
+    {
+     "k": "name",
+     "label": "Game",
+     "link": "wp"
+    },
+    {
+     "k": "sales",
+     "label": "Sales (millions)",
+     "num": true,
+     "best": "max",
+     "dec": 2
+    },
+    {
+     "k": "series",
+     "label": "Series"
+    },
+    {
+     "k": "plat",
+     "label": "Platforms"
+    },
+    {
+     "k": "year",
+     "label": "Released"
+    },
+    {
+     "k": "dev",
+     "label": "Developer"
+    },
+    {
+     "k": "pub",
+     "label": "Publisher"
+    }
+   ],
+   "rows": [
+    {
+     "rank": "1",
+     "rk": 1.0,
+     "name": "Tetris",
+     "wp": "https://en.wikipedia.org/wiki/Tetris",
+     "sales": 520.0,
+     "series": "Tetris",
+     "plat": "Multi-platform",
+     "year": "1988",
+     "dev": "Various",
+     "pub": "Various"
+    },
+    {
+     "rank": "1",
+     "rk": 1.0,
+     "name": "Minecraft",
+     "wp": "https://en.wikipedia.org/wiki/Minecraft",
+     "sales": 425.0,
+     "series": "Minecraft",
+     "plat": "Multi-platform",
+     "year": "2011",
+     "dev": "Mojang Studios",
+     "pub": "Mojang Studios"
+    },
+    {
+     "rank": "3",
+     "rk": 3.0,
+     "name": "Grand Theft Auto V",
+     "wp": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+     "sales": 235.0,
+     "series": "Grand Theft Auto",
+     "plat": "Multi-platform",
+     "year": "2013",
+     "dev": "Rockstar North",
+     "pub": "Rockstar Games"
+    },
+    {
+     "rank": "4",
+     "rk": 4.0,
+     "name": "Red Dead Redemption 2",
+     "wp": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+     "sales": 89.0,
+     "series": "Red Dead",
+     "plat": "Multi-platform",
+     "year": "2018",
+     "dev": "Rockstar Games",
+     "pub": "Rockstar Games"
+    },
+    {
+     "rank": "5",
+     "rk": 5.0,
+     "name": "Wii Sports",
+     "wp": "https://en.wikipedia.org/wiki/Wii_Sports",
+     "sales": 82.9,
+     "series": "Wii",
+     "plat": "Wii",
+     "year": "2006",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "6",
+     "rk": 6.0,
+     "name": "Mario Kart 8 / Deluxe",
+     "wp": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+     "sales": 80.46,
+     "series": "Mario Kart",
+     "plat": "Wii U / Switch",
+     "year": "2014",
+     "dev": "Nintendo EAD / Nintendo EPD (Deluxe)",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "7",
+     "rk": 7.0,
+     "name": "PUBG: Battlegrounds",
+     "wp": "https://en.wikipedia.org/wiki/PUBG:_Battlegrounds",
+     "sales": 80.0,
+     "series": "PUBG Universe",
+     "plat": "Multi-platform",
+     "year": "2017",
+     "dev": "PUBG Studios",
+     "pub": "Krafton"
+    },
+    {
+     "rank": "8",
+     "rk": 8.0,
+     "name": "Terraria",
+     "wp": "https://en.wikipedia.org/wiki/Terraria",
+     "sales": 70.0,
+     "series": "",
+     "plat": "Multi-platform",
+     "year": "2011",
+     "dev": "Re-Logic",
+     "pub": "Re-Logic / 505 Games"
+    },
+    {
+     "rank": "9",
+     "rk": 9.0,
+     "name": "The Elder Scrolls V: Skyrim",
+     "wp": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+     "sales": 65.0,
+     "series": "The Elder Scrolls",
+     "plat": "Multi-platform",
+     "year": "2011",
+     "dev": "Bethesda Game Studios",
+     "pub": "Bethesda Softworks"
+    },
+    {
+     "rank": "9",
+     "rk": 9.0,
+     "name": "The Witcher 3: Wild Hunt",
+     "wp": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+     "sales": 65.0,
+     "series": "The Witcher",
+     "plat": "Multi-platform",
+     "year": "2015",
+     "dev": "CD Projekt Red",
+     "pub": "CD Projekt"
+    },
+    {
+     "rank": "11",
+     "rk": 11.0,
+     "name": "Super Mario Bros.",
+     "wp": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+     "sales": 58.0,
+     "series": "Super Mario",
+     "plat": "Multi-platform",
+     "year": "1985",
+     "dev": "Nintendo R&D4",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "11",
+     "rk": 11.0,
+     "name": "Human: Fall Flat",
+     "wp": "https://en.wikipedia.org/wiki/Human:_Fall_Flat",
+     "sales": 58.0,
+     "series": "",
+     "plat": "Multi-platform",
+     "year": "2016",
+     "dev": "No Brakes Games",
+     "pub": "Curve Digital"
+    },
+    {
+     "rank": "13",
+     "rk": 13.0,
+     "name": "Animal Crossing: New Horizons",
+     "wp": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+     "sales": 50.63,
+     "series": "Animal Crossing",
+     "plat": "Nintendo Switch",
+     "year": "2020",
+     "dev": "Nintendo EPD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "14",
+     "rk": 14.0,
+     "name": "Stardew Valley",
+     "wp": "https://en.wikipedia.org/wiki/Stardew_Valley",
+     "sales": 50.0,
+     "series": "",
+     "plat": "Multi-platform",
+     "year": "2016",
+     "dev": "ConcernedApe",
+     "pub": "Chucklefish / ConcernedApe"
+    },
+    {
+     "rank": "14",
+     "rk": 14.0,
+     "name": "Overwatch",
+     "wp": "https://en.wikipedia.org/wiki/Overwatch_(2016_video_game)",
+     "sales": 50.0,
+     "series": "Overwatch",
+     "plat": "Multi-platform",
+     "year": "2016",
+     "dev": "Blizzard Entertainment",
+     "pub": "Blizzard Entertainment"
+    },
+    {
+     "rank": "16",
+     "rk": 16.0,
+     "name": "Pokémon Red / Blue / Yellow",
+     "wp": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow",
+     "sales": 47.44,
+     "series": "Pokémon",
+     "plat": "Multi-platform",
+     "year": "1996",
+     "dev": "Game Freak",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "17",
+     "rk": 17.0,
+     "name": "Wii Fit / Plus",
+     "wp": "https://en.wikipedia.org/wiki/Wii_Fit",
+     "sales": 43.8,
+     "series": "Wii",
+     "plat": "Wii",
+     "year": "2007",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "18",
+     "rk": 18.0,
+     "name": "Call of Duty: Black Ops III",
+     "wp": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_III",
+     "sales": 43.0,
+     "series": "Call of Duty",
+     "plat": "Multi-platform",
+     "year": "2015",
+     "dev": "Treyarch",
+     "pub": "Activision"
+    },
+    {
+     "rank": "19",
+     "rk": 19.0,
+     "name": "Call of Duty: Modern Warfare",
+     "wp": "https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_(2019_video_game)",
+     "sales": 41.0,
+     "series": "Call of Duty",
+     "plat": "Multi-platform",
+     "year": "2019",
+     "dev": "Infinity Ward",
+     "pub": "Activision"
+    },
+    {
+     "rank": "20",
+     "rk": 20.0,
+     "name": "Sonic the Hedgehog",
+     "wp": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+     "sales": 40.0,
+     "series": "Sonic the Hedgehog",
+     "plat": "Multi-platform",
+     "year": "1991",
+     "dev": "Sonic Team",
+     "pub": "Sega"
+    },
+    {
+     "rank": "20",
+     "rk": 20.0,
+     "name": "Payday 2",
+     "wp": "https://en.wikipedia.org/wiki/Payday_2",
+     "sales": 40.0,
+     "series": "Payday",
+     "plat": "Multi-platform",
+     "year": "2013",
+     "dev": "Overkill Software",
+     "pub": "505 Games"
+    },
+    {
+     "rank": "20",
+     "rk": 20.0,
+     "name": "Cyberpunk 2077",
+     "wp": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+     "sales": 40.0,
+     "series": "Cyberpunk",
+     "plat": "Multi-platform",
+     "year": "2020",
+     "dev": "CD Projekt Red",
+     "pub": "CD Projekt"
+    },
+    {
+     "rank": "20",
+     "rk": 20.0,
+     "name": "Hogwarts Legacy",
+     "wp": "https://en.wikipedia.org/wiki/Hogwarts_Legacy",
+     "sales": 40.0,
+     "series": "Wizarding World",
+     "plat": "Multi-platform",
+     "year": "2023",
+     "dev": "Avalanche Software",
+     "pub": "Warner Bros. Games"
+    },
+    {
+     "rank": "24",
+     "rk": 24.0,
+     "name": "Super Smash Bros. Ultimate",
+     "wp": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+     "sales": 38.5,
+     "series": "Super Smash Bros.",
+     "plat": "Nintendo Switch",
+     "year": "2018",
+     "dev": "Bandai Namco Studios / Sora Ltd.",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "25",
+     "rk": 25.0,
+     "name": "Mario Kart Wii",
+     "wp": "https://en.wikipedia.org/wiki/Mario_Kart_Wii",
+     "sales": 37.38,
+     "series": "Mario Kart",
+     "plat": "Wii",
+     "year": "2008",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "26",
+     "rk": 26.0,
+     "name": "The Legend of Zelda: Breath of the Wild",
+     "wp": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+     "sales": 35.98,
+     "series": "The Legend of Zelda",
+     "plat": "Multi-platform",
+     "year": "2017",
+     "dev": "Nintendo EPD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "27",
+     "rk": 27.0,
+     "name": "Fallout 4",
+     "wp": "https://en.wikipedia.org/wiki/Fallout_4",
+     "sales": 35.0,
+     "series": "Fallout",
+     "plat": "Multi-platform",
+     "year": "2015",
+     "dev": "Bethesda Game Studios",
+     "pub": "Bethesda Softworks"
+    },
+    {
+     "rank": "28",
+     "rk": 28.0,
+     "name": "Wii Sports Resort",
+     "wp": "https://en.wikipedia.org/wiki/Wii_Sports_Resort",
+     "sales": 33.14,
+     "series": "Wii",
+     "plat": "Wii",
+     "year": "2009",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "29",
+     "rk": 29.0,
+     "name": "Grand Theft Auto VI",
+     "wp": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+     "sales": 32.5,
+     "series": "Grand Theft Auto",
+     "plat": "Multi-platform",
+     "year": "2026",
+     "dev": "Rockstar Games",
+     "pub": "Rockstar Games"
+    },
+    {
+     "rank": "30",
+     "rk": 30.0,
+     "name": "Super Mario Odyssey",
+     "wp": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+     "sales": 31.06,
+     "series": "Super Mario",
+     "plat": "Nintendo Switch",
+     "year": "2017",
+     "dev": "Nintendo EPD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "31",
+     "rk": 31.0,
+     "name": "Borderlands 2",
+     "wp": "https://en.wikipedia.org/wiki/Borderlands_2",
+     "sales": 31.0,
+     "series": "Borderlands",
+     "plat": "Multi-platform",
+     "year": "2012",
+     "dev": "Gearbox Software",
+     "pub": "2K Games"
+    },
+    {
+     "rank": "32",
+     "rk": 32.0,
+     "name": "New Super Mario Bros.",
+     "wp": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros.",
+     "sales": 30.8,
+     "series": "Super Mario",
+     "plat": "Nintendo DS",
+     "year": "2006",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "32",
+     "rk": 32.0,
+     "name": "Monster Hunter: World",
+     "wp": "https://en.wikipedia.org/wiki/Monster_Hunter:_World",
+     "sales": 30.8,
+     "series": "Monster Hunter",
+     "plat": "Multi-platform",
+     "year": "2018",
+     "dev": "Capcom",
+     "pub": "Capcom"
+    },
+    {
+     "rank": "34",
+     "rk": 34.0,
+     "name": "New Super Mario Bros. Wii",
+     "wp": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros._Wii",
+     "sales": 30.32,
+     "series": "Super Mario",
+     "plat": "Wii",
+     "year": "2009",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "35",
+     "rk": 35.0,
+     "name": "Pokémon Gold / Silver / Crystal",
+     "wp": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+     "sales": 30.12,
+     "series": "Pokémon",
+     "plat": "Game Boy Color",
+     "year": "1999",
+     "dev": "Game Freak",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "36",
+     "rk": 36.0,
+     "name": "Phasmophobia",
+     "wp": "https://en.wikipedia.org/wiki/Phasmophobia_(video_game)",
+     "sales": 30.0,
+     "series": "",
+     "plat": "Multi-platform",
+     "year": "2020",
+     "dev": "Kinetic Games",
+     "pub": "Kinetic Games"
+    },
+    {
+     "rank": "36",
+     "rk": 36.0,
+     "name": "Call of Duty: Black Ops Cold War",
+     "wp": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops_Cold_War",
+     "sales": 30.0,
+     "series": "Call of Duty",
+     "plat": "Multi-platform",
+     "year": "2020",
+     "dev": "Treyarch / Raven Software",
+     "pub": "Activision"
+    },
+    {
+     "rank": "36",
+     "rk": 36.0,
+     "name": "It Takes Two",
+     "wp": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)",
+     "sales": 30.0,
+     "series": "",
+     "plat": "Multi-platform",
+     "year": "2021",
+     "dev": "Hazelight Studios",
+     "pub": "Electronic Arts"
+    },
+    {
+     "rank": "36",
+     "rk": 36.0,
+     "name": "Elden Ring",
+     "wp": "https://en.wikipedia.org/wiki/Elden_Ring",
+     "sales": 30.0,
+     "series": "Elden Ring",
+     "plat": "Multi-platform",
+     "year": "2022",
+     "dev": "FromSoftware",
+     "pub": "Bandai Namco"
+    },
+    {
+     "rank": "36",
+     "rk": 36.0,
+     "name": "Black Myth: Wukong",
+     "wp": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong",
+     "sales": 30.0,
+     "series": "Black Myth",
+     "plat": "Multi-platform",
+     "year": "2024",
+     "dev": "Game Science",
+     "pub": "Game Science"
+    },
+    {
+     "rank": "41",
+     "rk": 41.0,
+     "name": "Pokémon Scarlet / Violet",
+     "wp": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Scarlet_and_Violet",
+     "sales": 28.66,
+     "series": "Pokémon",
+     "plat": "Nintendo Switch",
+     "year": "2022",
+     "dev": "Game Freak",
+     "pub": "Nintendo / The Pokémon Company"
+    },
+    {
+     "rank": "42",
+     "rk": 42.0,
+     "name": "Duck Hunt",
+     "wp": "https://en.wikipedia.org/wiki/Duck_Hunt",
+     "sales": 28.3,
+     "series": "",
+     "plat": "Famicom / NES",
+     "year": "1984",
+     "dev": "Nintendo R&D1",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "43",
+     "rk": 43.0,
+     "name": "Wii Play",
+     "wp": "https://en.wikipedia.org/wiki/Wii_Play",
+     "sales": 28.02,
+     "series": "Wii",
+     "plat": "Wii",
+     "year": "2006",
+     "dev": "Nintendo EAD",
+     "pub": "Nintendo"
+    },
+    {
+     "rank": "44",
+     "rk": 44.0,
+     "name": "Hitman: World of Assassination",
+     "wp": "https://en.wikipedia.org/wiki/Hitman:_World_of_Assassination",
+     "sales": 28.0,
+     "series": "Hitman",
+     "plat": "Multi-platform",
+     "year": "2021",
+     "dev": "IO Interactive",
+     "pub": "IO Interactive"
+    },
+    {
+     "rank": "45",
+     "rk": 45.0,
+     "name": "Grand Theft Auto: San Andreas",
+     "wp": "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+     "sales": 27.5,
+     "series": "Grand Theft Auto",
+     "plat": "Multi-platform",
+     "year": "2004",
+     "dev": "Rockstar North",
+     "pub": "Rockstar Games"
+    },
+    {
+     "rank": "46",
+     "rk": 46.0,
+     "name": "Pokémon Sword / Shield",
+     "wp": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sword_and_Shield",
+     "sales": 27.36,
+     "series": "Pokémon",
+     "plat": "Nintendo Switch",
+     "year": "2019",
+     "dev": "Game Freak",
+     "pub": "Nintendo / The Pokémon Company"
+    },
+    {
+     "rank": "47",
+     "rk": 47.0,
+     "name": "Call of Duty: Modern Warfare 3",
+     "wp": "https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_3",
+     "sales": 26.5,
+     "series": "Call of Duty",
+     "plat": "Multi-platform",
+     "year": "2011",
+     "dev": "Infinity Ward / Sledgehammer",
+     "pub": "Activision"
+    },
+    {
+     "rank": "48",
+     "rk": 48.0,
+     "name": "Call of Duty: Black Ops",
+     "wp": "https://en.wikipedia.org/wiki/Call_of_Duty:_Black_Ops",
+     "sales": 26.2,
+     "series": "Call of Duty",
+     "plat": "Multi-platform",
+     "year": "2010",
+     "dev": "Treyarch",
+     "pub": "Activision"
+    },
+    {
+     "rank": "49",
+     "rk": 49.0,
+     "name": "Pokémon Sun / Moon / Ultra Sun / Ultra Moon",
+     "wp": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sun_and_Moon",
+     "sales": 25.62,
+     "series": "Pokémon",
+     "plat": "Nintendo 3DS",
+     "year": "2016",
+     "dev": "Game Freak",
+     "pub": "Nintendo / The Pokémon Company"
+    },
+    {
+     "rank": "50",
+     "rk": 50.0,
+     "name": "Garry's Mod",
+     "wp": "https://en.wikipedia.org/wiki/Garry's_Mod",
+     "sales": 25.56,
+     "series": "",
+     "plat": "PC",
+     "year": "2006",
+     "dev": "Facepunch Studios",
+     "pub": "Valve"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "tech-game-consoles.html",
+   "Best-Selling Game Consoles"
+  ],
+  [
+   "arcade-classics.html",
+   "Arcade Classics"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of best-selling video games",
+   "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+  ]
+ ]
+}

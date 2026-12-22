@@ -1,0 +1,1634 @@
+{
+ "slug": "food-national-dishes",
+ "wing": 9,
+ "title": "National Dishes",
+ "desc": "The dishes suggested as national dishes for 179 countries and territories in the English Wikipedia article National dish, with 19 more for regions within them.",
+ "read": "22 December 2026",
+ "lede": "The dish suggested for Afghanistan is kabuli palaw; for Spain it is tortilla de patatas, and for Valencia, within Spain, paella. The English Wikipedia article National dish lists dishes suggested for 179 countries and territories, and 19 regions within them. It notes that some countries, such as Mexico, China and India, have no single national dish, even unofficially.",
+ "notice": "Every row comes from the section “By country” of the English Wikipedia article National dish (revision of 8 December 2026), read on 22 December 2026. The article says this is not a definitive list but a list of some foods that have been suggested as national dishes, and that choosing one can stir strong feelings. Places and dishes are written as the article writes them; a region is shown with the country the article lists it under.",
+ "tables": [
+  {
+   "id": "tr-dishes",
+   "heading": "Dishes by country",
+   "note": "In the article’s order, A to Z. Type a dish such as couscous in the filter box to see every place that claims it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country or region",
+     "link": "wp"
+    },
+    {
+     "k": "in",
+     "label": "Within"
+    },
+    {
+     "k": "dishes",
+     "label": "Suggested dishes"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Afghanistan",
+     "wp": "https://en.wikipedia.org/wiki/Afghanistan",
+     "dishes": "Kabuli palaw",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kabuli_palaw"
+    },
+    {
+     "name": "Albania",
+     "wp": "https://en.wikipedia.org/wiki/Albania",
+     "dishes": "Tavë kosi, flia",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Tav%C3%AB_kosi"
+    },
+    {
+     "name": "Algeria",
+     "wp": "https://en.wikipedia.org/wiki/Algeria",
+     "dishes": "Couscous, rechta",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Couscous"
+    },
+    {
+     "name": "Andorra",
+     "wp": "https://en.wikipedia.org/wiki/Andorra",
+     "dishes": "Escudella i carn d'olla",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Escudella_i_carn_d'olla"
+    },
+    {
+     "name": "Angola",
+     "wp": "https://en.wikipedia.org/wiki/Angola",
+     "dishes": "Moamba de galinha",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Moamba_de_galinha"
+    },
+    {
+     "name": "Antigua and Barbuda",
+     "wp": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+     "dishes": "Fungee and pepperpot",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Cou-cou"
+    },
+    {
+     "name": "Argentina",
+     "wp": "https://en.wikipedia.org/wiki/Argentina",
+     "dishes": "Asado, empanada, matambre, locro",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Asado"
+    },
+    {
+     "name": "Armenia",
+     "wp": "https://en.wikipedia.org/wiki/Armenia",
+     "dishes": "Khorovats, harisa (not to be confused with the North African pepper paste harissa)",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Khorovats"
+    },
+    {
+     "name": "Aruba",
+     "wp": "https://en.wikipedia.org/wiki/Aruba",
+     "dishes": "Keshi yena",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Keshi_yena"
+    },
+    {
+     "name": "Australia",
+     "wp": "https://en.wikipedia.org/wiki/Australia",
+     "dishes": "Roast lamb, meat pie, Vegemite on toast",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Lamb_and_mutton"
+    },
+    {
+     "name": "Austria",
+     "wp": "https://en.wikipedia.org/wiki/Austria",
+     "dishes": "Wiener schnitzel",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Wiener_schnitzel"
+    },
+    {
+     "name": "Azerbaijan",
+     "wp": "https://en.wikipedia.org/wiki/Azerbaijan",
+     "dishes": "Dolma",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Dolma"
+    },
+    {
+     "name": "Bahamas",
+     "wp": "https://en.wikipedia.org/wiki/Bahamas",
+     "dishes": "Crack conch with peas and rice",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Conch"
+    },
+    {
+     "name": "Bahrain",
+     "wp": "https://en.wikipedia.org/wiki/Bahrain",
+     "dishes": "Kabsa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kabsa"
+    },
+    {
+     "name": "Bangladesh",
+     "wp": "https://en.wikipedia.org/wiki/Bangladesh",
+     "dishes": "Rice and fish (particularly ilish)",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ilish"
+    },
+    {
+     "name": "Barbados",
+     "wp": "https://en.wikipedia.org/wiki/Barbados",
+     "dishes": "Cou-cou and flying fish",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Cou-cou"
+    },
+    {
+     "name": "Belarus",
+     "wp": "https://en.wikipedia.org/wiki/Belarus",
+     "dishes": "Draniki",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Potato_pancake"
+    },
+    {
+     "name": "Belgium",
+     "wp": "https://en.wikipedia.org/wiki/Belgium",
+     "dishes": "Frites (particularly served with mussels or steak), carbonade flamande, waterzooi, chocolate mousse, Belgian waffle",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Moules-frites"
+    },
+    {
+     "name": "Belize",
+     "wp": "https://en.wikipedia.org/wiki/Belize",
+     "dishes": "Rice and beans",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Rice_and_beans"
+    },
+    {
+     "name": "Benin",
+     "wp": "https://en.wikipedia.org/wiki/Benin",
+     "dishes": "Kuli-kuli",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kuli-kuli"
+    },
+    {
+     "name": "Bhutan",
+     "wp": "https://en.wikipedia.org/wiki/Bhutan",
+     "dishes": "Ema datshi",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ema_datshi"
+    },
+    {
+     "name": "Bolivia",
+     "wp": "https://en.wikipedia.org/wiki/Bolivia",
+     "dishes": "Salteñas",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Salte%C3%B1as"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "wp": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+     "dishes": "Bosnian pot, ćevapi, burek",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bosnian_pot"
+    },
+    {
+     "name": "Botswana",
+     "wp": "https://en.wikipedia.org/wiki/Botswana",
+     "dishes": "Seswaa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Seswaa"
+    },
+    {
+     "name": "Brazil",
+     "wp": "https://en.wikipedia.org/wiki/Brazil",
+     "dishes": "Feijoada, churrasco",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)"
+    },
+    {
+     "name": "Brunei",
+     "wp": "https://en.wikipedia.org/wiki/Brunei",
+     "dishes": "Ambuyat",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ambuyat"
+    },
+    {
+     "name": "Bulgaria",
+     "wp": "https://en.wikipedia.org/wiki/Bulgaria",
+     "dishes": "Shopska salad, banitsa",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Shopska_salad"
+    },
+    {
+     "name": "Burkina Faso",
+     "wp": "https://en.wikipedia.org/wiki/Burkina_Faso",
+     "dishes": "Riz gras",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Riz_gras"
+    },
+    {
+     "name": "Burundi",
+     "wp": "https://en.wikipedia.org/wiki/Burundi",
+     "dishes": "Boko boko",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Harees"
+    },
+    {
+     "name": "Cambodia",
+     "wp": "https://en.wikipedia.org/wiki/Cambodia",
+     "dishes": "Fish amok, num banhchok, samlar kako",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Fish_amok"
+    },
+    {
+     "name": "Cameroon",
+     "wp": "https://en.wikipedia.org/wiki/Cameroon",
+     "dishes": "Ndolé",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ndol%C3%A9"
+    },
+    {
+     "name": "Canada",
+     "wp": "https://en.wikipedia.org/wiki/Canada",
+     "dishes": "Poutine, donair, butter tarts, Nanaimo bar, tourtière",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Poutine"
+    },
+    {
+     "name": "Cape Verde",
+     "wp": "https://en.wikipedia.org/wiki/Cape_Verde",
+     "dishes": "Cachupa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Cachupa"
+    },
+    {
+     "name": "Central African Republic",
+     "wp": "https://en.wikipedia.org/wiki/Central_African_Republic",
+     "dishes": "Cassava",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Cassava"
+    },
+    {
+     "name": "Chad",
+     "wp": "https://en.wikipedia.org/wiki/Chad",
+     "dishes": "Boule",
+     "n": 1,
+     "in": "",
+     "dwp": null
+    },
+    {
+     "name": "Chile",
+     "wp": "https://en.wikipedia.org/wiki/Chile",
+     "dishes": "Empanada, pastel de choclo, marraqueta",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Empanada"
+    },
+    {
+     "name": "China",
+     "wp": "https://en.wikipedia.org/wiki/China",
+     "dishes": "Peking duck, crayfish, hot pot, dumpling, malaxiangguo, dim sum, kaolengmian, tanghulu",
+     "n": 8,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Peking_duck"
+    },
+    {
+     "name": "Colombia",
+     "wp": "https://en.wikipedia.org/wiki/Colombia",
+     "dishes": "Ajiaco, bandeja paisa",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ajiaco"
+    },
+    {
+     "name": "Comoros",
+     "wp": "https://en.wikipedia.org/wiki/Comoros",
+     "dishes": "Langouste a la vanille (vanilla lobster)",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Vanilla"
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+     "dishes": "Poulet à la moambé",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Moambe_chicken"
+    },
+    {
+     "name": "Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+     "dishes": "Poulet moambé",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Moambe_chicken"
+    },
+    {
+     "name": "Costa Rica",
+     "wp": "https://en.wikipedia.org/wiki/Costa_Rica",
+     "dishes": "Casado, chifrijo (chicharrón or deep fried seasoned pork pieces served with beans, usually red or black beans), white rice and pico de gallo (it may be served with avocado and/or corn chips), gallo pinto, olla de carne (stewed beef soup with a variety of vegetables).",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Casado"
+    },
+    {
+     "name": "Croatia",
+     "wp": "https://en.wikipedia.org/wiki/Croatia",
+     "dishes": "Zagorski štrukli, pašticada, sinjski arambaši, soparnik, rapska torta, imotska torta, rafioli, jota",
+     "n": 8,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Zagorski_%C5%A1trukli"
+    },
+    {
+     "name": "Cuba",
+     "wp": "https://en.wikipedia.org/wiki/Cuba",
+     "dishes": "Ropa vieja",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ropa_vieja"
+    },
+    {
+     "name": "Cyprus",
+     "wp": "https://en.wikipedia.org/wiki/Cyprus",
+     "dishes": "Souvla, kleftiko, trachanás",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Souvla"
+    },
+    {
+     "name": "Czech Republic",
+     "wp": "https://en.wikipedia.org/wiki/Czech_Republic",
+     "dishes": "Vepřo knedlo zelo (roast pork with dumplings and sauerkraut), svíčková, paštika",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Vep%C5%99o_knedlo_zelo"
+    },
+    {
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Denmark",
+     "dishes": "Stegt flæsk, smørrebrød, flæskesteg",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Stegt_fl%C3%A6sk"
+    },
+    {
+     "name": "Faroe Islands",
+     "wp": "https://en.wikipedia.org/wiki/Faroe_Islands",
+     "dishes": "Skerpikjøt",
+     "n": 1,
+     "in": "Denmark",
+     "dwp": "https://en.wikipedia.org/wiki/Skerpikj%C3%B8t"
+    },
+    {
+     "name": "Greenland",
+     "wp": "https://en.wikipedia.org/wiki/Greenland",
+     "dishes": "Suaasat",
+     "n": 1,
+     "in": "Denmark",
+     "dwp": "https://en.wikipedia.org/wiki/Suaasat"
+    },
+    {
+     "name": "Djibouti",
+     "wp": "https://en.wikipedia.org/wiki/Djibouti",
+     "dishes": "Skoudehkaris",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Skudahkharis"
+    },
+    {
+     "name": "Dominica",
+     "wp": "https://en.wikipedia.org/wiki/Dominica",
+     "dishes": "Mountain chicken (historical), callaloo",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Mountain_chicken"
+    },
+    {
+     "name": "Dominican Republic",
+     "wp": "https://en.wikipedia.org/wiki/Dominican_Republic",
+     "dishes": "La bandera (rice, beans and meat)",
+     "n": 2,
+     "in": "",
+     "dwp": null
+    },
+    {
+     "name": "Ecuador",
+     "wp": "https://en.wikipedia.org/wiki/Ecuador",
+     "dishes": "Encebollado, guatitas, fanesca",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Encebollado"
+    },
+    {
+     "name": "Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Egypt",
+     "dishes": "Ful medames, kushari, molokhiya, taʿamiya",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ful_medames"
+    },
+    {
+     "name": "El Salvador",
+     "wp": "https://en.wikipedia.org/wiki/El_Salvador",
+     "dishes": "Pupusa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pupusa"
+    },
+    {
+     "name": "Equatorial Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+     "dishes": "Succotash",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Succotash"
+    },
+    {
+     "name": "Eritrea",
+     "wp": "https://en.wikipedia.org/wiki/Eritrea",
+     "dishes": "Zigini with injera",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Wat_(food)"
+    },
+    {
+     "name": "Estonia",
+     "wp": "https://en.wikipedia.org/wiki/Estonia",
+     "dishes": "Kama",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kama_(food)"
+    },
+    {
+     "name": "Eswatini",
+     "wp": "https://en.wikipedia.org/wiki/Eswatini",
+     "dishes": "Shisa Nyama",
+     "n": 1,
+     "in": "",
+     "dwp": null
+    },
+    {
+     "name": "Ethiopia",
+     "wp": "https://en.wikipedia.org/wiki/Ethiopia",
+     "dishes": "Doro wat with injera",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Wat_(food)"
+    },
+    {
+     "name": "Fiji",
+     "wp": "https://en.wikipedia.org/wiki/Fiji",
+     "dishes": "Kokoda (Fijian ceviche)",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/'Ota_'ika"
+    },
+    {
+     "name": "Finland",
+     "wp": "https://en.wikipedia.org/wiki/Finland",
+     "dishes": "Rye bread, Karelian pie, karjalanpaisti, lohikeitto, joulutorttu",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ruisleip%C3%A4"
+    },
+    {
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "dishes": "Escargot, pot-au-feu, beef bourguignon, blanquette de veau, steak frites, baguette, cassoulet, cheese, crêpe, crème caramel, croissant, poule au pot (historical), chou à la crème",
+     "n": 13,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Escargot"
+    },
+    {
+     "name": "Gabon",
+     "wp": "https://en.wikipedia.org/wiki/Gabon",
+     "dishes": "Poulet nyembwe",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Moambe_chicken"
+    },
+    {
+     "name": "The Gambia",
+     "wp": "https://en.wikipedia.org/wiki/The_Gambia",
+     "dishes": "Domoda",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Peanut_stew"
+    },
+    {
+     "name": "Georgia",
+     "wp": "https://en.wikipedia.org/wiki/Georgia_(country)",
+     "dishes": "Khachapuri, khinkali",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Khachapuri"
+    },
+    {
+     "name": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Germany",
+     "dishes": "Schweinshaxe, bratwurst, sauerbraten, döner kebab, currywurst, eisbein with sauerkraut",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Schweinshaxe"
+    },
+    {
+     "name": "Ghana",
+     "wp": "https://en.wikipedia.org/wiki/Ghana",
+     "dishes": "Fufu, jollof rice",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Fufu"
+    },
+    {
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Greece",
+     "dishes": "Horiatiki, moussaka, fasolada souvlaki, gyros, magiritsa, kokoretsi",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Greek_salad"
+    },
+    {
+     "name": "Grenada",
+     "wp": "https://en.wikipedia.org/wiki/Grenada",
+     "dishes": "Oil down",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Oil_down"
+    },
+    {
+     "name": "Guatemala",
+     "wp": "https://en.wikipedia.org/wiki/Guatemala",
+     "dishes": "Pepián",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pepi%C3%A1n"
+    },
+    {
+     "name": "Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Guinea",
+     "dishes": "Poulet yassa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Yassa_(food)"
+    },
+    {
+     "name": "Guinea-Bissau",
+     "wp": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+     "dishes": "Caldo de mancarra",
+     "n": 1,
+     "in": "",
+     "dwp": null
+    },
+    {
+     "name": "Guyana",
+     "wp": "https://en.wikipedia.org/wiki/Guyana",
+     "dishes": "Pepperpot and chicken curry",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Guyanese_pepperpot"
+    },
+    {
+     "name": "Haiti",
+     "wp": "https://en.wikipedia.org/wiki/Haiti",
+     "dishes": "Griot, soup joumou",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Griot_(food)"
+    },
+    {
+     "name": "Honduras",
+     "wp": "https://en.wikipedia.org/wiki/Honduras",
+     "dishes": "Baleada",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Baleada"
+    },
+    {
+     "name": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Hong_Kong",
+     "dishes": "Pineapple bun, dim sum",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pineapple_bun"
+    },
+    {
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Hungary",
+     "dishes": "Goulash",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Goulash"
+    },
+    {
+     "name": "Iceland",
+     "wp": "https://en.wikipedia.org/wiki/Iceland",
+     "dishes": "Lamb, hákarl",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Lamb_and_mutton"
+    },
+    {
+     "name": "India",
+     "wp": "https://en.wikipedia.org/wiki/India",
+     "dishes": "Khichdi, Chaat, butter chicken, biryani, Dal, dosa, idli",
+     "n": 7,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Khichdi_(dish)"
+    },
+    {
+     "name": "Indonesia",
+     "wp": "https://en.wikipedia.org/wiki/Indonesia",
+     "dishes": "Nasi goreng, mie goreng, tumpeng, satay, soto, rendang, gado gado",
+     "n": 7,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Nasi_goreng"
+    },
+    {
+     "name": "Iran",
+     "wp": "https://en.wikipedia.org/wiki/Iran",
+     "dishes": "Abgoosht, chelo kabab, ghormeh sabzi Fesenjan",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Abgoosht"
+    },
+    {
+     "name": "Iraq",
+     "wp": "https://en.wikipedia.org/wiki/Iraq",
+     "dishes": "Masgouf, dolma, Iraqi kebab, quzi",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Masgouf"
+    },
+    {
+     "name": "Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Ireland",
+     "dishes": "Soda bread, butter, Irish stew",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Soda_bread"
+    },
+    {
+     "name": "Israel",
+     "wp": "https://en.wikipedia.org/wiki/Israel",
+     "dishes": "Falafel (served in pita), Israeli salad, meorav Yerushalmi, sabich, Ptitim",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Falafel"
+    },
+    {
+     "name": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Italy",
+     "dishes": "Pasta, pizza, risotto, mozzarella, Parmigiano Reggiano, Italian wine",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pasta"
+    },
+    {
+     "name": "Ivory Coast",
+     "wp": "https://en.wikipedia.org/wiki/Ivory_Coast",
+     "dishes": "Atcheke",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Atti%C3%A9k%C3%A9"
+    },
+    {
+     "name": "Jamaica",
+     "wp": "https://en.wikipedia.org/wiki/Jamaica",
+     "dishes": "Ackee and saltfish",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ackee_and_saltfish"
+    },
+    {
+     "name": "Japan",
+     "wp": "https://en.wikipedia.org/wiki/Japan",
+     "dishes": "Sushi, sashimi, Japanese curry, ramen, tempura, wagashi, miso soup",
+     "n": 7,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Sushi"
+    },
+    {
+     "name": "Jordan",
+     "wp": "https://en.wikipedia.org/wiki/Jordan",
+     "dishes": "Mansaf",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Mansaf"
+    },
+    {
+     "name": "Kazakhstan",
+     "wp": "https://en.wikipedia.org/wiki/Kazakhstan",
+     "dishes": "Beshbarmak",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Beshbarmak"
+    },
+    {
+     "name": "Kenya",
+     "wp": "https://en.wikipedia.org/wiki/Kenya",
+     "dishes": "Ugali with sukuma wiki, githeri, chapati, nyama choma",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ugali"
+    },
+    {
+     "name": "Kiribati",
+     "wp": "https://en.wikipedia.org/wiki/Kiribati",
+     "dishes": "Palusami",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Palusami"
+    },
+    {
+     "name": "Korea, North",
+     "wp": "https://en.wikipedia.org/wiki/Korea,_North",
+     "dishes": "Raengmyŏn, kimchi",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Naengmyeon"
+    },
+    {
+     "name": "Korea, South",
+     "wp": "https://en.wikipedia.org/wiki/Korea,_South",
+     "dishes": "Kimchi, bulgogi, bibimbap, jajangmyeon, bingsu, tteokbokki",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kimchi"
+    },
+    {
+     "name": "Kosovo",
+     "wp": "https://en.wikipedia.org/wiki/Kosovo",
+     "dishes": "Flia",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Flia"
+    },
+    {
+     "name": "Kuwait",
+     "wp": "https://en.wikipedia.org/wiki/Kuwait",
+     "dishes": "Machboos Laham",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kabsa"
+    },
+    {
+     "name": "Kyrgyzstan",
+     "wp": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+     "dishes": "Beshbarmak",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Beshbarmak"
+    },
+    {
+     "name": "Laos",
+     "wp": "https://en.wikipedia.org/wiki/Laos",
+     "dishes": "Larb/laap, sticky rice, tam mak hoong",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Larb"
+    },
+    {
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Latvia",
+     "dishes": "Layered rye bread, sklandrausis, Jāņi cheese, Grey peas",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Layered_rye_bread"
+    },
+    {
+     "name": "Lebanon",
+     "wp": "https://en.wikipedia.org/wiki/Lebanon",
+     "dishes": "Kibbeh, tabbouleh",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kibbeh"
+    },
+    {
+     "name": "Lesotho",
+     "wp": "https://en.wikipedia.org/wiki/Lesotho",
+     "dishes": "Pap-pap",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Ugali"
+    },
+    {
+     "name": "Liberia",
+     "wp": "https://en.wikipedia.org/wiki/Liberia",
+     "dishes": "Dumboy",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Dumboy"
+    },
+    {
+     "name": "Libya",
+     "wp": "https://en.wikipedia.org/wiki/Libya",
+     "dishes": "Couscous",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Couscous"
+    },
+    {
+     "name": "Liechtenstein",
+     "wp": "https://en.wikipedia.org/wiki/Liechtenstein",
+     "dishes": "Käsknöpfle",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/K%C3%A4sesp%C3%A4tzle"
+    },
+    {
+     "name": "Lithuania",
+     "wp": "https://en.wikipedia.org/wiki/Lithuania",
+     "dishes": "Bigos, cepelinai, šaltibarščiai",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bigos"
+    },
+    {
+     "name": "Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/Luxembourg",
+     "dishes": "Judd mat Gaardebounen",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Judd_mat_Gaardebounen"
+    },
+    {
+     "name": "Madagascar",
+     "wp": "https://en.wikipedia.org/wiki/Madagascar",
+     "dishes": "Romazava",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Romazava"
+    },
+    {
+     "name": "Malaysia",
+     "wp": "https://en.wikipedia.org/wiki/Malaysia",
+     "dishes": "Nasi lemak, satay Roti Canai",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Nasi_lemak"
+    },
+    {
+     "name": "Maldives",
+     "wp": "https://en.wikipedia.org/wiki/Maldives",
+     "dishes": "Mas huni",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Mas_huni"
+    },
+    {
+     "name": "Mali",
+     "wp": "https://en.wikipedia.org/wiki/Mali",
+     "dishes": "Tiguadege na",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Domoda"
+    },
+    {
+     "name": "Malta",
+     "wp": "https://en.wikipedia.org/wiki/Malta",
+     "dishes": "Stuffat tal-fenek",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Stuffat_tal-Fenek"
+    },
+    {
+     "name": "Marshall Islands",
+     "wp": "https://en.wikipedia.org/wiki/Marshall_Islands",
+     "dishes": "Barramundi cod",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Humpback_grouper"
+    },
+    {
+     "name": "Mauritius",
+     "wp": "https://en.wikipedia.org/wiki/Mauritius",
+     "dishes": "Dholl puri (flatbread stuffed with lentils)",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Dal"
+    },
+    {
+     "name": "Mexico",
+     "wp": "https://en.wikipedia.org/wiki/Mexico",
+     "dishes": "Taco, mole poblano, chiles en nogada",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Taco"
+    },
+    {
+     "name": "Moldova",
+     "wp": "https://en.wikipedia.org/wiki/Moldova",
+     "dishes": "Mămăligă, ghivetch",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/M%C4%83m%C4%83lig%C4%83"
+    },
+    {
+     "name": "Monaco",
+     "wp": "https://en.wikipedia.org/wiki/Monaco",
+     "dishes": "Barbagiuan",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Barbajuan"
+    },
+    {
+     "name": "Mongolia",
+     "wp": "https://en.wikipedia.org/wiki/Mongolia",
+     "dishes": "Buuz",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Buuz"
+    },
+    {
+     "name": "Montenegro",
+     "wp": "https://en.wikipedia.org/wiki/Montenegro",
+     "dishes": "Njeguški pršut",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Njegu%C5%A1ki_pr%C5%A1ut"
+    },
+    {
+     "name": "Morocco",
+     "wp": "https://en.wikipedia.org/wiki/Morocco",
+     "dishes": "Couscous, tagine",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Couscous"
+    },
+    {
+     "name": "Myanmar",
+     "wp": "https://en.wikipedia.org/wiki/Myanmar",
+     "dishes": "Mohinga, lahpet thoke",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Mohinga"
+    },
+    {
+     "name": "Nauru",
+     "wp": "https://en.wikipedia.org/wiki/Nauru",
+     "dishes": "Coconut fish",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Nauruan_cuisine"
+    },
+    {
+     "name": "Nepal",
+     "wp": "https://en.wikipedia.org/wiki/Nepal",
+     "dishes": "Gundruk and Dhido",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Gundruk"
+    },
+    {
+     "name": "Netherlands",
+     "wp": "https://en.wikipedia.org/wiki/Netherlands",
+     "dishes": "Stamppot, soused herring with onion and pickles",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Stamppot"
+    },
+    {
+     "name": "New Zealand",
+     "wp": "https://en.wikipedia.org/wiki/New_Zealand",
+     "dishes": "Meat pie, bacon and egg pie, lamb, pavlova",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Meat_pie_(Australia_and_New_Zealand)"
+    },
+    {
+     "name": "Nicaragua",
+     "wp": "https://en.wikipedia.org/wiki/Nicaragua",
+     "dishes": "Gallo pinto, nacatamal, vigorón",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Gallo_pinto"
+    },
+    {
+     "name": "Niger",
+     "wp": "https://en.wikipedia.org/wiki/Niger",
+     "dishes": "Dambou",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Dambou"
+    },
+    {
+     "name": "Nigeria",
+     "wp": "https://en.wikipedia.org/wiki/Nigeria",
+     "dishes": "Tuwon shinkafa, Jollof rice, pounded yam and egusi soup, Indomie instant noodles",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Tuwon_shinkafa"
+    },
+    {
+     "name": "North Macedonia",
+     "wp": "https://en.wikipedia.org/wiki/North_Macedonia",
+     "dishes": "Tavče gravče",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Tav%C4%8De_grav%C4%8De"
+    },
+    {
+     "name": "Norway",
+     "wp": "https://en.wikipedia.org/wiki/Norway",
+     "dishes": "Fårikål",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/F%C3%A5rik%C3%A5l"
+    },
+    {
+     "name": "Oman",
+     "wp": "https://en.wikipedia.org/wiki/Oman",
+     "dishes": "Shuwa",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Quzi"
+    },
+    {
+     "name": "Pakistan",
+     "wp": "https://en.wikipedia.org/wiki/Pakistan",
+     "dishes": "Biryani, nihari, chicken karahi, gulab jamun",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Biryani"
+    },
+    {
+     "name": "Palestine",
+     "wp": "https://en.wikipedia.org/wiki/Palestine",
+     "dishes": "Maqluba, musakhan, falafel",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Maqluba"
+    },
+    {
+     "name": "Panama",
+     "wp": "https://en.wikipedia.org/wiki/Panama",
+     "dishes": "Sancocho",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Sancocho"
+    },
+    {
+     "name": "Paraguay",
+     "wp": "https://en.wikipedia.org/wiki/Paraguay",
+     "dishes": "Sopa paraguaya",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Sopa_paraguaya"
+    },
+    {
+     "name": "Peru",
+     "wp": "https://en.wikipedia.org/wiki/Peru",
+     "dishes": "Ceviche, pollo a la brasa",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Peruvian_ceviche"
+    },
+    {
+     "name": "Philippines",
+     "wp": "https://en.wikipedia.org/wiki/Philippines",
+     "dishes": "Adobo, sinigang, sisig, pancit, halo-halo, lechon",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Adobo_(Filipino_cuisine)"
+    },
+    {
+     "name": "Poland",
+     "wp": "https://en.wikipedia.org/wiki/Poland",
+     "dishes": "Bigos, pierogi, kotlet schabowy",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bigos"
+    },
+    {
+     "name": "Portugal",
+     "wp": "https://en.wikipedia.org/wiki/Portugal",
+     "dishes": "Bacalhau, caldo verde, cozido à portuguesa, Pastel de Belem, Sardinha Assada (Grilled Sardines)",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bacalhau"
+    },
+    {
+     "name": "Qatar",
+     "wp": "https://en.wikipedia.org/wiki/Qatar",
+     "dishes": "Machboos",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kabsa"
+    },
+    {
+     "name": "Romania",
+     "wp": "https://en.wikipedia.org/wiki/Romania",
+     "dishes": "Mămăligă, sarmale, mici",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/M%C4%83m%C4%83lig%C4%83"
+    },
+    {
+     "name": "Russia",
+     "wp": "https://en.wikipedia.org/wiki/Russia",
+     "dishes": "Beef stroganoff, chicken Kiev, pierogi, borscht, shchi, Kasha, pelmeni, pirozhki, Olivier salad, blini",
+     "n": 10,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Beef_stroganoff"
+    },
+    {
+     "name": "Rwanda",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Rwanda",
+     "dishes": "Isombe, ibihaza, and ugali",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Isombe"
+    },
+    {
+     "name": "San Marino",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_San_Marino",
+     "dishes": "Torta tre monti",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Torta_Tre_Monti"
+    },
+    {
+     "name": "Saudi Arabia",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Saudi_Arabia",
+     "dishes": "Saleeg, kabsa, jareesh, maqshush",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Saleeg"
+    },
+    {
+     "name": "Senegal",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Senegal",
+     "dishes": "Thieboudienne",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Thieboudienne"
+    },
+    {
+     "name": "Serbia",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Serbia",
+     "dishes": "Ćevapčići, pljeskavica, gibanica (pastry), Karađorđeva steak, sarma, pasulj",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/%C4%86evapi"
+    },
+    {
+     "name": "Singapore",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Singapore",
+     "dishes": "Chilli crab, Hainanese chicken rice, Hokkien mee",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Chilli_crab"
+    },
+    {
+     "name": "Slovakia",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Slovakia",
+     "dishes": "Pirohy, bryndzové halušky",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pierogi"
+    },
+    {
+     "name": "Slovenia",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Slovenia",
+     "dishes": "Cremeschnitte, buckwheat dumplings (particularly štruklji), Idrijski žlikrofi, Carniolan sausage",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Cremeschnitte"
+    },
+    {
+     "name": "Somalia",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Somalia",
+     "dishes": "Bariis Iskukaris",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bariis_Iskukaris"
+    },
+    {
+     "name": "South Africa",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_South_Africa",
+     "dishes": "Bobotie, mieliepap and braai, and boerewors and chakalaka",
+     "n": 3,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Bobotie"
+    },
+    {
+     "name": "Spain",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Spain",
+     "dishes": "Tortilla de patatas",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Spanish_omelette"
+    },
+    {
+     "name": "Asturias",
+     "wp": "https://en.wikipedia.org/wiki/Asturias",
+     "dishes": "Cachopo",
+     "n": 1,
+     "in": "Spain",
+     "dwp": "https://en.wikipedia.org/wiki/Cachopo_(dish)"
+    },
+    {
+     "name": "Catalonia",
+     "wp": "https://en.wikipedia.org/wiki/Catalonia",
+     "dishes": "Pa amb tomaquet",
+     "n": 1,
+     "in": "Spain",
+     "dwp": "https://en.wikipedia.org/wiki/Pa_amb_tomaquet"
+    },
+    {
+     "name": "Galicia",
+     "wp": "https://en.wikipedia.org/wiki/Galicia_(Spain)",
+     "dishes": "Polbo á feira",
+     "n": 1,
+     "in": "Spain",
+     "dwp": "https://en.wikipedia.org/wiki/Polbo_%C3%A1_feira"
+    },
+    {
+     "name": "Madrid",
+     "wp": "https://en.wikipedia.org/wiki/Madrid",
+     "dishes": "Churro",
+     "n": 1,
+     "in": "Spain",
+     "dwp": "https://en.wikipedia.org/wiki/Churro"
+    },
+    {
+     "name": "Valencia",
+     "wp": "https://en.wikipedia.org/wiki/Valencia",
+     "dishes": "Paella",
+     "n": 1,
+     "in": "Spain",
+     "dwp": "https://en.wikipedia.org/wiki/Paella"
+    },
+    {
+     "name": "Sri Lanka",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Sri_Lanka",
+     "dishes": "Rice and curry, kottu",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Rice_and_curry_(Sri_Lanka)"
+    },
+    {
+     "name": "Suriname",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Suriname",
+     "dishes": "Pom",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pom_(dish)"
+    },
+    {
+     "name": "Sweden",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Sweden",
+     "dishes": "Köttbullar, kräftskiva, surströmming (fermented Baltic herring), pickled herring with potatoes, ostkaka, smörgåstårta (savory sandwich cake) and kebab pizza.",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Meatball"
+    },
+    {
+     "name": "Switzerland",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Switzerland",
+     "dishes": "Fondue, muesli, raclette, rösti (core national dishes). Other dishes: cervelat (national sausage), Zürcher geschnetzeltes, cordon bleu",
+     "n": 6,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Fondue"
+    },
+    {
+     "name": "Syria",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Syria",
+     "dishes": "Kibbeh",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Kibbeh"
+    },
+    {
+     "name": "Tajikistan",
+     "wp": "https://en.wikipedia.org/wiki/Tajikistan",
+     "dishes": "Osh palov, qurutob",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Qurutob"
+    },
+    {
+     "name": "Taiwan",
+     "wp": "https://en.wikipedia.org/wiki/Taiwan",
+     "dishes": "Beef noodle soup, minced pork rice",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Taiwanese_beef_noodle_soup"
+    },
+    {
+     "name": "Tanzania",
+     "wp": "https://en.wikipedia.org/wiki/Tanzania",
+     "dishes": "Chipsi mayai",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Chipsi_mayai"
+    },
+    {
+     "name": "Thailand",
+     "wp": "https://en.wikipedia.org/wiki/Thailand",
+     "dishes": "Pad thai, pad gaprao, tom yum kung, som tam",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pad_thai"
+    },
+    {
+     "name": "Togo",
+     "wp": "https://en.wikipedia.org/wiki/Togo",
+     "dishes": "Fufu",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Fufu"
+    },
+    {
+     "name": "Tonga",
+     "wp": "https://en.wikipedia.org/wiki/Tonga",
+     "dishes": "'ota 'ika",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/'ota_'ika"
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "wp": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+     "dishes": "Doubles, pelau, bake and shark, Roti",
+     "n": 4,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Doubles_(food)"
+    },
+    {
+     "name": "Tobago",
+     "wp": "https://en.wikipedia.org/wiki/Tobago",
+     "dishes": "Curry crab and dumplings",
+     "n": 1,
+     "in": "Trinidad and Tobago",
+     "dwp": null
+    },
+    {
+     "name": "Tunisia",
+     "wp": "https://en.wikipedia.org/wiki/Tunisia",
+     "dishes": "Couscous, brik/bric",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Couscous"
+    },
+    {
+     "name": "Turkey",
+     "wp": "https://en.wikipedia.org/wiki/Turkey",
+     "dishes": "Doner kebab, dürüm, kuru fasulye with pilaf, kebap, baklava, simit, kapuska",
+     "n": 7,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Doner_Kebab"
+    },
+    {
+     "name": "Tuvalu",
+     "wp": "https://en.wikipedia.org/wiki/Tuvalu",
+     "dishes": "Pulaka",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pulaka"
+    },
+    {
+     "name": "Uganda",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Uganda",
+     "dishes": "Matooke",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/East_African_Highland_bananas"
+    },
+    {
+     "name": "Ukraine",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Ukraine",
+     "dishes": "Borscht, varenyky",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Borscht"
+    },
+    {
+     "name": "United Arab Emirates",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_United_Arab_Emirates",
+     "dishes": "Harees, shuwa",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Harees"
+    },
+    {
+     "name": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/British_Cuisine",
+     "dishes": "A \"full\" fry-up breakfast, Fried chicken, fish and chips Sunday roast (especially roast beef), chicken tikka masala, potato crisps",
+     "n": 5,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Fry-up"
+    },
+    {
+     "name": "England",
+     "wp": "https://en.wikipedia.org/wiki/English_cuisine",
+     "dishes": "Melton Mowbray pork pies, crumpets, custard, apple pie, rhubarb crumble, pudding: (black pudding, steak and kidney pudding, Yorkshire pudding, plum pudding, spotted dick), trifle, roast beef Cornwall: Cornish pasties",
+     "n": 12,
+     "in": "United Kingdom",
+     "dwp": "https://en.wikipedia.org/wiki/Melton_Mowbray_pork_pie"
+    },
+    {
+     "name": "Devon",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Devon",
+     "dishes": "Devonshire cream tea, pasty",
+     "n": 2,
+     "in": "United Kingdom",
+     "dwp": "https://en.wikipedia.org/wiki/Cream_tea"
+    },
+    {
+     "name": "Northern Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Irish_cuisine",
+     "dishes": "Barmbrack, boxty, champ, Ulster fry",
+     "n": 4,
+     "in": "United Kingdom",
+     "dwp": "https://en.wikipedia.org/wiki/Barmbrack"
+    },
+    {
+     "name": "Scotland",
+     "wp": "https://en.wikipedia.org/wiki/Scottish_cuisine",
+     "dishes": "Burns supper of haggis with neeps and tatties, and scotch whisky, Arbroath smokies, kippers, kedgeree, Cullen skink, cock-a-leekie soup, porridge, rumbledethumps, Clootie dumpling, Cranachan, Dundee cake Shetland Isles: Reestit mutton",
+     "n": 12,
+     "in": "United Kingdom",
+     "dwp": "https://en.wikipedia.org/wiki/Burns_supper"
+    },
+    {
+     "name": "Wales",
+     "wp": "https://en.wikipedia.org/wiki/Welsh_cuisine",
+     "dishes": "Bara brith, cawl, Glamorgan sausages, laverbread, Tatws Pum Munud, Welsh rarebit, Welsh cakes",
+     "n": 7,
+     "in": "United Kingdom",
+     "dwp": "https://en.wikipedia.org/wiki/Bara_brith"
+    },
+    {
+     "name": "United States",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_United_States",
+     "dishes": "Apple pie, cheeseburger, hamburger, hot dog, fried chicken, Salisbury steak, turkey, mashed potatoes and gravy (historical)",
+     "n": 8,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Apple_pie"
+    },
+    {
+     "name": "American Samoa",
+     "wp": "https://en.wikipedia.org/wiki/American_Samoa",
+     "dishes": "Palusami",
+     "n": 1,
+     "in": "United States",
+     "dwp": "https://en.wikipedia.org/wiki/Laulau"
+    },
+    {
+     "name": "Guam",
+     "wp": "https://en.wikipedia.org/wiki/Guam",
+     "dishes": "Kelaguen, Spam",
+     "n": 2,
+     "in": "United States",
+     "dwp": "https://en.wikipedia.org/wiki/Kelaguen"
+    },
+    {
+     "name": "Hawaii",
+     "wp": "https://en.wikipedia.org/wiki/Hawaii",
+     "dishes": "Saimin",
+     "n": 1,
+     "in": "United States",
+     "dwp": "https://en.wikipedia.org/wiki/Saimin"
+    },
+    {
+     "name": "Northern Mariana Islands",
+     "wp": "https://en.wikipedia.org/wiki/Northern_Mariana_Islands",
+     "dishes": "Kelaguen",
+     "n": 1,
+     "in": "United States",
+     "dwp": null
+    },
+    {
+     "name": "Puerto Rico",
+     "wp": "https://en.wikipedia.org/wiki/Puerto_Rico",
+     "dishes": "Lechon, mofongo, arroz con gandules",
+     "n": 3,
+     "in": "United States",
+     "dwp": "https://en.wikipedia.org/wiki/Mofongo"
+    },
+    {
+     "name": "United States Virgin Islands",
+     "wp": "https://en.wikipedia.org/wiki/United_States_Virgin_Islands",
+     "dishes": "Funji",
+     "n": 1,
+     "in": "United States",
+     "dwp": "https://en.wikipedia.org/wiki/Cou-cou"
+    },
+    {
+     "name": "Uruguay",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Uruguay",
+     "dishes": "Chivito",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Chivito_(sandwich)"
+    },
+    {
+     "name": "Uzbekistan",
+     "wp": "https://en.wikipedia.org/wiki/Cuisine_of_Uzbekistan",
+     "dishes": "Uzbek Plov (also spelled palov and sometimes called osh)",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Uzbek_Plov"
+    },
+    {
+     "name": "Vanuatu",
+     "wp": "https://en.wikipedia.org/wiki/Vanuatu",
+     "dishes": "Laplap",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Laplap"
+    },
+    {
+     "name": "Vatican City",
+     "wp": "https://en.wikipedia.org/wiki/Vatican_City",
+     "dishes": "Fettuccine alla Papalina (unofficial)",
+     "n": 1,
+     "in": "",
+     "dwp": null
+    },
+    {
+     "name": "Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Venezuela",
+     "dishes": "Pabellón criollo, arepa",
+     "n": 2,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Pabell%C3%B3n_criollo"
+    },
+    {
+     "name": "Yemen",
+     "wp": "https://en.wikipedia.org/wiki/Yemen",
+     "dishes": "Saltah",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Saltah"
+    },
+    {
+     "name": "Zambia",
+     "wp": "https://en.wikipedia.org/wiki/Zambia",
+     "dishes": "Nshima",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Nshima"
+    },
+    {
+     "name": "Zimbabwe",
+     "wp": "https://en.wikipedia.org/wiki/Zimbabwe",
+     "dishes": "Sadza",
+     "n": 1,
+     "in": "",
+     "dwp": "https://en.wikipedia.org/wiki/Sadza"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "culture-culinary.html",
+   "Culinary Culture"
+  ],
+  [
+   "food-wine-production.html",
+   "Wine Producers"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: National dish",
+   "https://en.wikipedia.org/wiki/National_dish"
+  ]
+ ]
+}
