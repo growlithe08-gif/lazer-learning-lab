@@ -586,7 +586,7 @@
  },
  "bactrian-camel": {
   "name": "Bactrian Camel",
-  "sci": "",
+  "sci": "Camelus bactrianus",
   "countries": [
    "af",
    "mn"
@@ -2006,7 +2006,7 @@
  },
  "eurasian-lynx": {
   "name": "Eurasian lynx",
-  "sci": "",
+  "sci": "Lynx lynx",
   "countries": [
    "af",
    "am",
@@ -2365,7 +2365,7 @@
  },
  "giant-clam": {
   "name": "Giant clam",
-  "sci": "",
+  "sci": "Tridacna gigas",
   "countries": [
    "pw",
    "to",
@@ -2778,7 +2778,7 @@
  },
  "grey-reef-shark": {
   "name": "Grey reef shark",
-  "sci": "",
+  "sci": "Carcharhinus amblyrhynchos",
   "countries": [
    "pw"
   ]
@@ -2802,7 +2802,7 @@
  },
  "grey-wolf": {
   "name": "Grey Wolf",
-  "sci": "",
+  "sci": "Canis lupus",
   "countries": [
    "af",
    "al",
@@ -2996,7 +2996,7 @@
  },
  "himalayan-brown-bear": {
   "name": "Himalayan brown bear",
-  "sci": "",
+  "sci": "Ursus arctos isabellinus",
   "countries": [
    "af",
    "kg",
@@ -3861,18 +3861,6 @@
    "py"
   ]
  },
- "manta-ray": {
-  "name": "Manta ray",
-  "sci": "Mobula alfredi",
-  "countries": [
-   "fm",
-   "mh",
-   "mv",
-   "nr",
-   "sb",
-   "to"
-  ]
- },
  "mantled-howler-monkey": {
   "name": "Mantled Howler Monkey",
   "sci": "Alouatta palliata",
@@ -3905,7 +3893,7 @@
  },
  "marco-polo-sheep": {
   "name": "Marco Polo sheep",
-  "sci": "",
+  "sci": "Ovis ammon polii",
   "countries": [
    "af",
    "kg",
@@ -3922,7 +3910,7 @@
  },
  "markhor": {
   "name": "Markhor",
-  "sci": "",
+  "sci": "Capra falconeri",
   "countries": [
    "af",
    "pk"
@@ -4075,13 +4063,6 @@
   "sci": "",
   "countries": [
    "mx"
-  ]
- },
- "micronesian-kingfisher": {
-  "name": "Micronesian kingfisher",
-  "sci": "",
-  "countries": [
-   "pw"
   ]
  },
  "mona-monkey": {
@@ -4532,7 +4513,14 @@
  },
  "palau-fruit-dove": {
   "name": "Palau fruit dove",
-  "sci": "",
+  "sci": "Ptilinopus pelewensis",
+  "countries": [
+   "pw"
+  ]
+ },
+ "palau-kingfisher-rusty-capped-kingfisher": {
+  "name": "Palau kingfisher (rusty-capped kingfisher)",
+  "sci": "Todiramphus pelewensis",
   "countries": [
    "pw"
   ]
@@ -4996,9 +4984,15 @@
  },
  "reef-manta-ray": {
   "name": "Reef manta ray",
-  "sci": "",
+  "sci": "Mobula alfredi",
   "countries": [
-   "pw"
+   "fm",
+   "mh",
+   "mv",
+   "nr",
+   "pw",
+   "sb",
+   "to"
   ]
  },
  "reindeer": {
@@ -5561,7 +5555,7 @@
  },
  "siberian-ibex": {
   "name": "Siberian ibex",
-  "sci": "",
+  "sci": "Capra sibirica",
   "countries": [
    "af",
    "kg",
@@ -5656,7 +5650,7 @@
  },
  "snow-leopard": {
   "name": "Snow leopard",
-  "sci": "",
+  "sci": "Panthera uncia",
   "countries": [
    "af",
    "bt",
@@ -5689,23 +5683,16 @@
    "ye"
   ]
  },
- "socotra-dragonfly": {
-  "name": "Socotra dragonfly",
-  "sci": "",
-  "countries": [
-   "ye"
-  ]
- },
  "socotra-starling": {
   "name": "Socotra starling",
-  "sci": "",
+  "sci": "Onychognathus frater",
   "countries": [
    "ye"
   ]
  },
  "socotra-sunbird": {
   "name": "Socotra sunbird",
-  "sci": "",
+  "sci": "Chalcomitra balfouri",
   "countries": [
    "ye"
   ]

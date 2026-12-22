@@ -465,7 +465,7 @@ FIELD_NOTES_LOAD({
 "Crocuta crocuta",
 "Large social carnivore",
 "Remaining suitable savanna habitats",
-"Presence and local population status require verification."
+"IUCN: Least Concern globally; Wikipedia describes its West African distribution as patchy (read 21 December 2026)."
 ],
 [
 "African Fish Eagle",

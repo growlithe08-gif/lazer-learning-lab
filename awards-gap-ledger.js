@@ -1,4 +1,4 @@
-(function(){var D=window.LLL_AWARD_GAPS||[],T={none:['No ceremony','#2e7d57'],label:['Year-label difference','#b7892b'],gap:['Real gap · not on record','#b3402f']},cur='all';
+(function(){var D=window.LLL_AWARD_GAPS||[],T={none:['No ceremony','#2e7d57'],label:['Year-label difference','#b7892b'],gap:['Real gap','#b3402f']},cur='all';
 function yr(a){var o=[],i=0;while(i<a.length){var j=i;while(j+1<a.length&&a[j+1]==a[j]+1)j++;o.push(j>i?a[i]+'–'+a[j]:''+a[i]);i=j+1}return o.join(', ')}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function draw(){var c={none:0,label:0,gap:0};D.forEach(function(o){c[o.status]+=o.years.length});

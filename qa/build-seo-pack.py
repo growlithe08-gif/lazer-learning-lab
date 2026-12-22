@@ -41,7 +41,7 @@ def _checker_hidden():
     m = re.search(r'missing:(\d+)', open('lll-checker-gate.js', encoding='utf8').read())
     return bool(m) and int(m.group(1)) == 0
 import datetime as _dt
-_TODAY = '2026-12-16'
+_TODAY = '2026-12-23'
 pages = [p for p in sorted(glob.glob('*.html')) if p not in ('404.html', 'sports.html')]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for f in pages:

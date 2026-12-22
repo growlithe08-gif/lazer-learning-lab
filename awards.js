@@ -3,9 +3,9 @@
   if (!document.getElementById('awards-panel')) return;
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');
   const ctry = code => (typeof COUNTRIES !== 'undefined' ? COUNTRIES.find(c => c.code === code) : null);
-  const NYS = 'Not on record';
+  const NYS = 'Not in the awards ledger';
   const isPh = a => !a.since;   /* placeholder record: origin, founding year and description were never sourced */
-  const whoTxt = a => (!a.who || /^Explore the programme/.test(a.who)) ? NYS : a.who;   /* decision body not on record for these programmes */
+  const whoTxt = a => (!a.who || /^Explore the programme/.test(a.who)) ? NYS : a.who;   /* decision body not in the awards ledger for these programmes */
   const hasTrophy = a => a.trophy && a.trophy !== 'Award programme' && !isPh(a);
   const subLine = a => isPh(a) ? 'Origin and founding year: ' + NYS : ctryLabel(a.country) + ' · since ' + a.since;
   const TERRITORY = { hk: '🇭🇰 Hong Kong SAR', tw: '🇹🇼 Taiwan' };   /* not in the 195-country list */

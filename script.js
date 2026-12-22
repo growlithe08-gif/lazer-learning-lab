@@ -1345,7 +1345,7 @@ function ptDiscoverers(e) {
   const fmt = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? (+m[3]) + ' ' + MON[+m[2] - 1] + ' ' + m[1] : ''; };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const rows = L.map(([n, slug, b, d]) => {
-    const life = b ? fmt(b) + ' – ' + (d ? fmt(d) : '') : '<a class="lll-nys" href="policy.html#editorial-standard">Dates not on record</a>';
+    const life = b ? fmt(b) + ' – ' + (d ? fmt(d) : '') : '<span class="lll-nys">Birth and death dates not given in the source list</span>';
     const name = slug ? `<a href="people.html#p/${encodeURIComponent(slug)}">${esc(n)}</a>` : esc(n);
     return `<li>${name} <span class="pt-life">${life}</span></li>`;
   }).join('');
@@ -2560,8 +2560,8 @@ function renderF1(root) {
 
 function renderTennis(root) {
   const D = window.LLL_TENNIS;
-  const NYS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
-  if (!D) { root.innerHTML = '<div class="sport-note"><p>' + NYS + '. Tennis data did not load.</p></div>'; return; }
+  const NYS = '<a class="lll-nys" href="policy.html#editorial-standard">outside the Grand Slam title table</a>';
+  if (!D) { root.innerHTML = '<div class="sport-note"><p>Tennis data did not load. Rankings and match records sit ' + NYS + '.</p></div>'; return; }
   const e = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const tot = p => p[3] + p[4] + p[5] + p[6];
   const rows = tour => D.players.filter(p => p[1] === tour).sort((a, b) => tot(b) - tot(a) || a[0].localeCompare(b[0]));
@@ -2692,7 +2692,7 @@ function renderMotoSeasons(root) {
   const T26 = window.LLL_MOTOGP_TEAMS_2026 || [];
   const years = ['2026'].concat(Object.keys(S.years).sort().reverse()).concat(S.unlisted.slice().reverse());
   const wrap = document.createElement('details'); wrap.className = 'moto-seasons';
-  wrap.innerHTML = `<summary>Team seasons and rider line-ups by year</summary><p class="sport-note">Premier-class entry lists for 2002–2025 (${esc(S.note)}) plus the 2026 grid. Years without a list say Not on record.</p><label>Season <select class="moto-season-pick">${years.map(y => `<option value="${y}">${y}</option>`).join('')}</select></label><div class="moto-season-body"></div>`;
+  wrap.innerHTML = `<summary>Team seasons and rider line-ups by year</summary><p class="sport-note">Premier-class entry lists for 2002–2025 (${esc(S.note)}) plus the 2026 grid. Years outside 2002–2026 have no entry list here.</p><label>Season <select class="moto-season-pick">${years.map(y => `<option value="${y}">${y}</option>`).join('')}</select></label><div class="moto-season-body"></div>`;
   root.appendChild(wrap);
   const body = wrap.querySelector('.moto-season-body');
   function motoRes(r) {
@@ -2705,7 +2705,7 @@ function renderMotoSeasons(root) {
     let rows, note = '', src = '';
     if (y === '2026') { rows = T26.flatMap(t => t.riders.map(r => ({ team: t.name, make: t.manufacturer, rider: r.name, no: String(r.number), rounds: 'Season in progress' }))); src = T26[0] ? T26[0].source : ''; note = 'Grid as of 12 Nov 2026.'; }
     else if (S.years[y]) { rows = S.years[y].entries; src = S.years[y].source; note = S.years[y].note; }
-    else { body.innerHTML = `<p class="sport-dim">${esc(y)}: Not on record.</p>`; return; }
+    else { body.innerHTML = `<p class="sport-dim">${esc(y)}: no premier-class entry list is held for this year.</p>`; return; }
     const teams = [...new Set(rows.map(r => r.team))];
     body.innerHTML = teams.map(t => { const rs = rows.filter(r => r.team === t); return `<section class="moto-season-team"><h4>${esc(t)} <small>${esc(rs[0].make)}</small></h4><ul>${rs.map(r => `<li>${athLink('moto', r.rider, '')} <small>#${esc(r.no)} · rounds ${esc(r.rounds)}</small>${motoRes(r)}</li>`).join('')}</ul></section>`; }).join('') +
       `<p class="ath-src">${note ? esc(note) + ' ' : ''}Source: <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">${esc(src)} ↗</a>. ${S.years[y] && S.years[y].resultsSource ? `Results: <a href="${esc(S.years[y].resultsSource)}" target="_blank" rel="noopener noreferrer">Riders' standings ↗</a>, read 15 December 2026. Points are season totals.` : ''}</p>`;
@@ -2844,10 +2844,10 @@ function initSportsPage() {
     { id: 'worldcup', label: '⚽ FIFA World Cup', render: renderWorldCup, title: 'FIFA World Cup', blurb: 'Every final of the men\'s and women\'s World Cup, with the countries that lifted the trophy.' },
     { id: 'nfl', label: '🏈 NFL', render: renderNFLOverview, title: 'NFL', blurb: 'Every Super Bowl champion, the reigning champions\' line-up, all 32 teams and their stadiums.' },
     { id: 'premier-league', label: '⚽ Premier League', render: root => window.SPORTS_LEAGUE_UI ? window.SPORTS_LEAGUE_UI.render('premier-league', root) : renderPremierLeague(root), title: 'Premier League', blurb: 'Every Premier League champion, the reigning champions\' line-up, the 20 clubs of 2026–27 and their stadiums.' },
-    { id: 'la-liga', label: '⚽ La Liga', render: root => window.LLL_EURO ? window.LLL_EURO.render('laliga', root) : (root.textContent = 'Not on record.'), title: 'La Liga', blurb: 'All 20 clubs of the 2026–27 season with squads and managers. Open a club to see its players; every name opens a profile card. Shirt numbers are not on record.' },
-    { id: 'bundesliga', label: '⚽ Bundesliga', render: root => window.LLL_EURO ? window.LLL_EURO.render('bundesliga', root) : (root.textContent = 'Not on record.'), title: 'Bundesliga', blurb: 'All 18 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are not on record.' },
-    { id: 'seriea', label: '⚽ Serie A', render: root => window.LLL_EURO ? window.LLL_EURO.render('seriea', root) : (root.textContent = 'Not on record.'), title: 'Serie A', blurb: 'All 20 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are not on record.' },
-    { id: 'ligue1', label: '⚽ Ligue 1', render: root => window.LLL_EURO ? window.LLL_EURO.render('ligue1', root) : (root.textContent = 'Not on record.'), title: 'Ligue 1', blurb: 'All 18 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are not on record.' },
+    { id: 'la-liga', label: '⚽ La Liga', render: root => window.LLL_EURO ? window.LLL_EURO.render('laliga', root) : (root.textContent = 'The squad data file did not load. Reload the page to try again.'), title: 'La Liga', blurb: 'All 20 clubs of the 2026–27 season with squads and managers. Open a club to see its players; every name opens a profile card. Shirt numbers are left out: the squad source does not list them.' },
+    { id: 'bundesliga', label: '⚽ Bundesliga', render: root => window.LLL_EURO ? window.LLL_EURO.render('bundesliga', root) : (root.textContent = 'The squad data file did not load. Reload the page to try again.'), title: 'Bundesliga', blurb: 'All 18 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are left out: the squad sources do not list them.' },
+    { id: 'seriea', label: '⚽ Serie A', render: root => window.LLL_EURO ? window.LLL_EURO.render('seriea', root) : (root.textContent = 'The squad data file did not load. Reload the page to try again.'), title: 'Serie A', blurb: 'All 20 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are left out: the squad sources do not list them.' },
+    { id: 'ligue1', label: '⚽ Ligue 1', render: root => window.LLL_EURO ? window.LLL_EURO.render('ligue1', root) : (root.textContent = 'The squad data file did not load. Reload the page to try again.'), title: 'Ligue 1', blurb: 'All 18 clubs of the 2026–27 season with squads and head coaches. Open a club to see its players; every name opens a profile card. Shirt numbers and birth dates are left out: the squad sources do not list them.' },
     { id: 'tennis', label: '🎾 Tennis', render: renderTennis, title: 'Tennis', blurb: 'The four Grand Slam tournaments and Grand Slam singles titles by player.' },
     { id: 'f1', label: '🏁 Formula 1', render: renderF1, title: 'Formula 1', blurb: 'Every world champion, plus the circuits around the world and who won at each one.' },
     { id: 'rally', label: '🚗 World Rally', render: renderRally, title: 'World Rally Championship', blurb: 'The drivers who became world rally champions, and the countries they came from.' },

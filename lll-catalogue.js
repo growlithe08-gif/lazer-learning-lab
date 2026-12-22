@@ -1,11 +1,11 @@
 /* Shared catalogue room engine (T8ce): tabs of data sets, instant search with real links, filter, clickable cards that open a
    full-screen dossier, cross-set links, and a side-by-side comparison. Used by aircraft-airlines, military-vehicles, airports-atlas.
    Config: window.LLL_CAT = {root, lede, sets:[{id,name,noun,items:[{id,name,cat,...}],cats:[..],fields:[{k,label,unit,cmp:'max'|'min'|'old'|null}],
-   sub(it), search(it), blurb(it), links(it), glyph(it)}]} . A null/undefined field value renders as Not on record. */
+   sub(it), search(it), blurb(it), links(it), glyph(it)}]} . A null/undefined field value renders as Not in the catalogue. */
 (function () {
   'use strict';
   var C = window.LLL_CAT; if (!C) return; var root = document.querySelector(C.root || '#cat-root'); if (!root) return;
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not in the catalogue</a>';
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fold = function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   var hue = function (s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; };

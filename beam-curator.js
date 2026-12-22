@@ -3,7 +3,7 @@
    - natural-language intents: compare two people, "where is <body part>", "which countries have <Michelin stars>", "who is <athlete>", "what is <airport>";
    - cross-wing synthesis with clickable links and suggested follow-ups;
    - an optional live model: when window.LAB_ASSISTANT_CONFIG.endpoint is set, lab-assistant.js posts the question, history AND this engine's retrieved facts (context) to it.
-   Everything here answers from the Lab's own data files, loaded only when a question needs them. It never invents a figure; missing facts read Not on record. */
+   Everything here answers from the Lab's own data files, loaded only when a question needs them. It never invents a figure; missing facts read not in the Lab’s indexes. */
 (function () {
   'use strict';
   var KEY = 'lll-beam-memory-v1';
@@ -39,7 +39,7 @@
   function compare(ps) {
     var a = ps[0], b = ps[1], lines = [personLine(a), personLine(b)];
     var sameSport = a.a.sport === b.a.sport;
-    var bits = (sameSport ? 'Both appear in the Lab’s ' + (SPORT[a.a.sport] || [a.a.sport])[0] + ' data. ' : 'They appear in different Lab rooms. ') + lines.join(' ') + ' These are the career figures the Lab has indexed; ranking weeks, personal bests and anything not shown there are not on record. Open each room for the full profile card.';
+    var bits = (sameSport ? 'Both appear in the Lab’s ' + (SPORT[a.a.sport] || [a.a.sport])[0] + ' data. ' : 'They appear in different Lab rooms. ') + lines.join(' ') + ' These are the career figures the Lab has indexed; ranking weeks, personal bests and anything not shown there are not in the Lab’s indexes. Open each room for the full profile card.';
     return { answer: bits, links: [personLinks(a), personLinks(b), { url: 'wing-experiences.html?wing=6', title: 'Wing 06 · Sports & Champions' }], sugg: ['Tell me about ' + a.a.name, 'Tell me about ' + b.a.name, 'Which wing is ' + (SPORT[a.a.sport] || ['sports'])[0] + ' in?'], people: [a.a.name, b.a.name], topic: 'compare ' + a.a.name + ' and ' + b.a.name };
   }
 
@@ -105,7 +105,7 @@
       : e.kind === 'airline' ? [x.country, 'hub ' + x.hub, x.iata + '/' + x.icao, g('fleet about', x.fleet), x.alliance !== 'None' ? x.alliance : 'no alliance', 'founded ' + x.founded]
       : e.kind === 'vehicle' ? [x.origin, x.cat, x.status, g('crew', x.crew), g('top speed', x.speed, ' km/h'), g('range', x.range, ' km'), g('mass', x.mass, ' t'), x.cost && 'cost ' + x.cost]
       : [g('active', x.active), g('reserve', x.reserve), g('budget US$', x.budget, ' bn (SIPRI 2023)'), g('aircraft', x.aircraft), g('tanks', x.tanks), g('ships', x.navy), 'nuclear: ' + x.nuclear];
-    return x.name + ': ' + parts.filter(Boolean).join('; ') + '. Anything not listed is not on record.';
+    return x.name + ': ' + parts.filter(Boolean).join('; ') + '. Anything not listed is not in the Lab’s indexes.';
   }
   function entCompare(a, b) {
     var keys = a.kind === 'aircraft' ? [['cruise', 'cruise speed', ' km/h', 1], ['range', 'range', ' km', 1], ['cap', 'seats', '', 1], ['first', 'first flight', '', -1]] : a.kind === 'airline' ? [['fleet', 'fleet', '', 1], ['founded', 'founded', '', -1]] : a.kind === 'vehicle' ? [['speed', 'top speed', ' km/h', 1], ['range', 'range', ' km', 1], ['mass', 'mass', ' t', 1], ['crew', 'crew', '', 1]] : [['active', 'active manpower', '', 1], ['reserve', 'reserve manpower', '', 1], ['budget', 'budget (US$ bn)', '', 1], ['aircraft', 'aircraft', '', 1], ['tanks', 'tanks', '', 1]];
@@ -145,7 +145,7 @@
       return michelinCountries(n).then(function (rows) {
         if (!rows.length) return null;
         var top = rows.slice(0, 12).map(function (r) { return r[0] + ' (' + r[1] + ')'; }).join(', ');
-        return { answer: 'In the Lab’s sourced Michelin lists, ' + rows.length + ' places have ' + n + '-star restaurants. The most: ' + top + (rows.length > 12 ? ', and ' + (rows.length - 12) + ' more' : '') + '. Counts cover the lists the Lab holds (the worldwide ' + (n === 3 ? 'three-star' : 'starred') + ' pages plus the 2026 Singapore, Malaysia, Dubai and Hong Kong & Macau guides), not every national guide; anything missing is not on record.', links: [{ url: 'michelin.html', title: 'Michelin room · Restaurant Walk' }, { url: 'michelin.html#edition-singapore-2026', title: 'Michelin Singapore 2026' }, { url: 'michelin.html#edition-dubai-2026', title: 'Michelin Dubai 2026' }], sugg: ['Which countries have 2 star restaurants?', 'Where can I walk the restaurant hall?', 'Show Michelin Dubai'], topic: 'michelin ' + n + ' star' };
+        return { answer: 'In the Lab’s sourced Michelin lists, ' + rows.length + ' places have ' + n + '-star restaurants. The most: ' + top + (rows.length > 12 ? ', and ' + (rows.length - 12) + ' more' : '') + '. Counts cover the lists the Lab holds (the worldwide ' + (n === 3 ? 'three-star' : 'starred') + ' pages plus the 2026 Singapore, Malaysia, Dubai and Hong Kong & Macau guides), not every national guide; anything missing is not in the Lab’s indexes.', links: [{ url: 'michelin.html', title: 'Michelin room · Restaurant Walk' }, { url: 'michelin.html#edition-singapore-2026', title: 'Michelin Singapore 2026' }, { url: 'michelin.html#edition-dubai-2026', title: 'Michelin Dubai 2026' }], sugg: ['Which countries have 2 star restaurants?', 'Where can I walk the restaurant hall?', 'Show Michelin Dubai'], topic: 'michelin ' + n + ' star' };
       });
     }
     /* 2. compare two people (or a follow-up that adds one to the last person) */
@@ -169,7 +169,7 @@
         var ps = findPeople(q, list);
         if (!ps.length && follow && mem.people.length) ps = findPeople(mem.people[0], list);
         if (!ps.length) return null;
-        return { answer: personLine(ps[0]) + ' Open the room to see the full profile card, career table and photo slot; details not shown here are not on record.', links: [personLinks(ps[0])], sugg: ['Compare ' + ps[0].a.name + ' with another champion', 'Which wing is ' + (SPORT[ps[0].a.sport] || ['sports'])[0] + ' in?'], people: [ps[0].a.name], topic: 'person ' + ps[0].a.name };
+        return { answer: personLine(ps[0]) + ' Open the room to see the full profile card, career table and photo slot; details not shown here are not in the Lab’s indexes.', links: [personLinks(ps[0])], sugg: ['Compare ' + ps[0].a.name + ' with another champion', 'Which wing is ' + (SPORT[ps[0].a.sport] || ['sports'])[0] + ' in?'], people: [ps[0].a.name], topic: 'person ' + ps[0].a.name };
       });
     }
     return null;

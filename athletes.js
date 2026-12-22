@@ -260,8 +260,8 @@ function athPlayerSection(name) {
     if (h && h.role === 'manager') return { sport: lg, career: `${name} is listed as ${h.club}'s manager for the ${h.season} ${LB} season. A fuller profile, with career and honours, is still to come.`,
       head: { tile: '🧭', tileLabel: 'Manager', name, sub: 'Manager · ' + h.club }, facts: [['Role', 'Manager'], ['Club', athEsc(h.club)], ['Season', athEsc(h.season)]],
       html: `<p class="ath-src">${h.note ? athEsc(h.note) + '. ' : ''}Source: <a href="${athEsc(h.source)}" target="_blank" rel="noopener noreferrer">${athEsc(h.msrcName||'Source')}, checked ${athEsc(h.asOf)} ↗</a>. Manager lists are dated snapshots.</p>` };
-    if (h) return { sport: lg, career: `${name} is in ${h.club}'s ${h.season} ${LB} squad. A fuller profile, with birth date, career and honours, is not on record.`,
-      head: { tile: '⚽', name, sub: h.club + ' · ' + h.pos }, facts: [['Club', athEsc(h.club)], ['Position', athEsc(h.pos)], ['Squad number', 'Not on record'], ['Born', 'Not on record'], ['Season', athEsc(h.season)]],
+    if (h) return { sport: lg, career: `${name} is in ${h.club}'s ${h.season} ${LB} squad. The squad list the Lab holds gives club and position only, so birth date, career and honours are not shown here.`,
+      head: { tile: '⚽', name, sub: h.club + ' · ' + h.pos }, facts: [['Club', athEsc(h.club)], ['Position', athEsc(h.pos)], ['Squad number', 'Not in the squad list'], ['Born', 'Not in the squad list'], ['Season', athEsc(h.season)]],
       html: `<p class="ath-src">Squad list: <a href="${athEsc(h.source)}" target="_blank" rel="noopener noreferrer">${athEsc(h.ssrcName||'Source')}, ${athEsc(h.asOf)} ↗</a>. This is a squad entry, not a full biography.</p>` }; }
   // Premier League manager: a card from the league's manager line-up, kept separate from player cards
   if (typeof PL_MANAGERS !== 'undefined' && PL_MANAGERS[name]) { const m = PL_MANAGERS[name];
@@ -297,38 +297,55 @@ function athAwardSection(sport, name) {
   if (sport === 'nba' && typeof NBA_CHAMPIONS !== 'undefined') NBA_CHAMPIONS.filter(r => r.mvp === name && !rows.some(x => String(x[0]) === String(r.year) && /Finals MVP/i.test(x[2]))).forEach(r => rows.push([String(r.year), 'NBA Finals', 'Finals MVP', r.champion, '']));
   if (!rows.length) return null;
   rows.sort((a, b) => String(a[0]).localeCompare(String(b[0])));
-  return { sport, career: `${name} appears in the site's ${(ATH_SPORTS[sport] || {}).label || sport} award records. A full career profile is not on record.`,
+  return { sport, career: `${name} appears in the site's ${(ATH_SPORTS[sport] || {}).label || sport} award records; the Lab holds no separate career file for this athlete.`,
     head: { tile: (ATH_SPORTS[sport] || {}).icon || '🏅', name, sub: `${rows.length} award ${rows.length === 1 ? 'entry' : 'entries'} on record` },
     facts: [['Awards on record', String(rows.length)], ['First', athEsc(rows[0][0] + ' · ' + rows[0][2])], ['Latest', athEsc(rows[rows.length - 1][0] + ' · ' + rows[rows.length - 1][2])]],
-    html: `<div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Year</th><th>Event</th><th>Award</th><th>Team / country</th><th>Note</th></tr></thead><tbody>${rows.map(r => '<tr>' + r.map(c => `<td>${athEsc(c)}</td>`).join('') + '</tr>').join('')}</tbody></table></div><p class="ath-src">From the site's championship tables. Birth date, career statistics and honours beyond these awards are not on record.</p>` };
+    html: `<div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Year</th><th>Event</th><th>Award</th><th>Team / country</th><th>Note</th></tr></thead><tbody>${rows.map(r => '<tr>' + r.map(c => `<td>${athEsc(c)}</td>`).join('') + '</tr>').join('')}</tbody></table></div><p class="ath-src">From the site's championship tables. The championship tables list results only, so birth date, career statistics and other honours are not shown.</p>` };
 }
 function athPLScorerSection(name) {
   if (typeof PL_SEASONS === 'undefined') return null;
   const rows = PL_SEASONS.filter(r => String(r.topScorer || '').split(', ').includes(name)); if (!rows.length) return null;
-  return { sport: 'pl', career: `${name} is a Premier League top scorer in ${rows.length} season${rows.length === 1 ? '' : 's'} on the site's record. A full profile is not on record.`,
+  return { sport: 'pl', career: `${name} is a Premier League top scorer in ${rows.length} season${rows.length === 1 ? '' : 's'} in the Lab's Premier League table; the Lab holds no separate player file.`,
     head: { tile: '👟', name, sub: 'Premier League top scorer' }, facts: [['Top-scorer seasons', String(rows.length)], ['First', athEsc(rows[0].season)], ['Latest', athEsc(rows[rows.length - 1].season)]],
-    html: `<div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Season</th><th>Champion</th></tr></thead><tbody>${rows.map(r => `<tr><td>${athEsc(r.season)}</td><td>${athEsc(r.champion)}</td></tr>`).join('')}</tbody></table></div><p class="ath-src">Top scorers as listed in the site's Premier League seasons table (shared awards are listed for each player). Goal counts, birth dates and career details are not on record.</p>` };
+    html: `<div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Season</th><th>Champion</th></tr></thead><tbody>${rows.map(r => `<tr><td>${athEsc(r.season)}</td><td>${athEsc(r.champion)}</td></tr>`).join('')}</tbody></table></div><p class="ath-src">Top scorers as listed in the site's Premier League seasons table (shared awards are listed for each player). That table lists names only, so goal counts, birth dates and career details are not shown.</p>` };
 }
 function athCoachSection(sport, name) {
   const CL = typeof CHAMPION_LINEUPS !== 'undefined' && CHAMPION_LINEUPS[sport];
   if (CL && CL.coach === name && !(window.LLL_VERIFIED_ROSTERS?.data?.[sport] && Object.values(window.LLL_VERIFIED_ROSTERS.data[sport]).some(t => t.coach === name)))
-    return { sport, career: `${name} is listed as head coach of the ${CL.team} (${CL.season}). A fuller profile, with career record and honours, is not on record.`,
+    return { sport, career: `${name} is listed as head coach of the ${CL.team} (${CL.season}); the roster snapshot lists names and roles only.`,
       head: { tile: '🧭', tileLabel: 'Head coach', name, sub: 'Head coach · ' + CL.team }, facts: [['Role', 'Head coach'], ['Team', athEsc(CL.team)], ['Season', athEsc(CL.season)]],
       html: '<p class="ath-src">From the site\'s reigning-champion line-up record. Coach lists are dated snapshots.</p>' };
   const V = window.LLL_VERIFIED_ROSTERS && window.LLL_VERIFIED_ROSTERS.data && window.LLL_VERIFIED_ROSTERS.data[sport]; if (!V) return null;
   const teams = Object.keys(V).filter(t => V[t].coach === name); if (!teams.length) return null;
   const s = V[teams[0]];
-  return { sport, career: `${name} is listed as head coach of the ${teams.join(' and ')} in the ${s.asOf} roster snapshot. A fuller profile, with career record and honours, is not on record.`,
+  return { sport, career: `${name} is listed as head coach of the ${teams.join(' and ')} in the ${s.asOf} roster snapshot, which lists names and roles only.`,
     head: { tile: '🧭', tileLabel: 'Head coach', name, sub: 'Head coach · ' + teams[0] }, facts: [['Role', 'Head coach'], ['Team', athEsc(teams.join(', '))], ['Season', athEsc(s.season || '')], ['Snapshot date', athEsc(s.asOf || '')]],
     html: `<p class="ath-src">Team roster page: <a href="${athEsc(s.source)}" target="_blank" rel="noopener noreferrer">view source ↗</a>. Coach lists are dated snapshots.</p>` };
 }
 /* MotoGP team-season history (2002-2025 entry lists with results + 2026 grid). Returns html or ''. */
+/* Career totals counted from the same 2002-2025 season entries the grid table shows. */
+function athMotoTotals(name) {
+  const S = window.LLL_MOTOGP_SEASONS; if (!S) return null;
+  const t = { seasons: 0, wins: 0, pod: 0, pts: 0, starts: 0, first: '', last: '', best: 0, bestYears: [] };
+  Object.keys(S.years).sort().forEach(y => { const es = S.years[y].entries.filter(e => e.rider === name && e.res); if (!es.length) return;
+    t.seasons++; if (!t.first) t.first = y; t.last = y; const r = es[0].res;
+    t.wins += +r.wins || 0; t.pod += +r.pod || 0; t.pts += +r.pts || 0; t.starts += +r.starts || 0;
+    if (r.pos && (!t.best || r.pos < t.best)) { t.best = r.pos; t.bestYears = [y]; } else if (r.pos && r.pos === t.best) t.bestYears.push(y); });
+  return t.seasons ? t : null;
+}
+function athMotoTotalsHtml(name) {
+  const t = athMotoTotals(name); if (!t) return '';
+  const span = t.first === t.last ? t.first : t.first + '–' + t.last;
+  const W = (window.LLL_MOTOGP_WIKI_CAREERS || {})[name];
+  const wiki = W ? `<p class="sport-dim">Whole Grand Prix career${W.scope === 'premier' ? ' in the premier class (500cc and MotoGP)' : ' across all classes'}, per the rider's Wikipedia infobox read 19 December 2026 (${athEsc(W.years)}): ${W.starts} starts, ${W.wins} wins, ${W.pod} podiums, ${W.pts} points. <a href="${athEsc(W.url)}" target="_blank" rel="noopener noreferrer">Source ↗</a></p>` : '';
+  return wiki + `<div class="ath-stats">${athStat('Premier seasons', t.seasons)}${athStat('Wins', t.wins)}${athStat('Podiums', t.pod)}${athStat('Points', t.pts)}</div><p class="sport-dim">Premier-class totals ${span}, added up by the Lab from the season table below (${t.seasons} season${t.seasons === 1 ? '' : 's'}${t.best ? ', best championship finish P' + t.best + ' in ' + t.bestYears.join(', ') : ''}).</p>`;
+}
 function athMotoGrid(name) {
   const S = window.LLL_MOTOGP_SEASONS, rows = [];
   if (S) Object.keys(S.years).sort().forEach(y => S.years[y].entries.filter(e => e.rider === name).forEach(e => rows.push([y, e.team, e.make, '#' + e.no, e.rounds, e.res ? e.res.wins : '—', e.res ? e.res.pod : '—', e.res ? (e.res.pos ? 'P' + e.res.pos + ' · ' : '') + e.res.pts : '—'])));
   (window.LLL_MOTOGP_TEAMS_2026 || []).forEach(t => t.riders.filter(r => r.name === name).forEach(r => rows.push(['2026', t.name, t.manufacturer, '#' + r.number, 'Season in progress', '', '', ''])));
   if (!rows.length) return '';
-  return `<h4 class="ath-h">Premier-class team seasons</h4><div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Season</th><th>Team</th><th>Bike</th><th>Number</th><th>Rounds</th><th>Wins</th><th>Podiums</th><th>Season pos · pts</th></tr></thead><tbody>${rows.map(r => '<tr>' + r.map(c => `<td>${athEsc(c)}</td>`).join('') + '</tr>').join('')}</tbody></table></div><p class="ath-src">Premier-class seasons 2002–2025 and the 2026 grid. Wins, podiums, championship position and points are counted by the Lab from the Riders’ standings tables of the Wikipedia season articles, read 15 December 2026; points are season totals, not split by team. 500cc seasons before 2002 are not on record.</p>`;
+  return `<h4 class="ath-h">Premier-class team seasons</h4><div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Season</th><th>Team</th><th>Bike</th><th>Number</th><th>Rounds</th><th>Wins</th><th>Podiums</th><th>Season pos · pts</th></tr></thead><tbody>${rows.map(r => '<tr>' + r.map(c => `<td>${athEsc(c)}</td>`).join('') + '</tr>').join('')}</tbody></table></div><p class="ath-src">Premier-class seasons 2002–2025 and the 2026 grid. Wins, podiums, championship position and points are counted by the Lab from the Riders’ standings tables of the Wikipedia season articles, read 15 December 2026; points are season totals, not split by team. The table starts with the 2002 MotoGP season; 500cc results from earlier years are outside it.</p>`;
 }
 function athSiteSections(name, noc) {
   const out = [];
@@ -340,7 +357,7 @@ function athSiteSections(name, noc) {
       out.push({ sport: 'tennis', code: cc, count: [tot, tot === 1 ? 'Grand Slam singles title' : 'Grand Slam singles titles'],
         head: { tile: '🎾', tileLabel: tp[1] + "’s singles", name, nation: tp[2], code: cc, sub: 'Tennis · ' + tp[1] + "’s singles · " + tp[2],
           facts: [['Nationality', athEsc(tp[2])], ['Tour', athEsc(tp[1])]] },
-        html: '<div class="ath-stats">' + athStat('Australian Open', tp[3]) + athStat('French Open', tp[4]) + athStat('Wimbledon', tp[5]) + athStat('US Open', tp[6]) + '</div><p class="sport-dim">Grand Slam singles titles through the ' + athEsc(window.LLL_TENNIS.asOf) + '. Ranking weeks, match records and birth details are <a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>.</p>' });
+        html: '<div class="ath-stats">' + athStat('Australian Open', tp[3]) + athStat('French Open', tp[4]) + athStat('Wimbledon', tp[5]) + athStat('US Open', tp[6]) + '</div><p class="sport-dim">Grand Slam singles titles through the ' + athEsc(window.LLL_TENNIS.asOf) + '. Ranking weeks, match records and birth details are outside the Grand Slam title table.</p>' });
     }
   }
   const player = athPlayerSection(name); if (player) out.push(player);
@@ -359,10 +376,10 @@ function athSiteSections(name, noc) {
     }
   }
   if (!out.some(x => x.sport === 'moto') && typeof MOTOGP_NUMBER_REASONS !== 'undefined' && MOTOGP_NUMBER_REASONS[name]) {
-    out.push({sport:'moto', code:'', count:null, html:'<p>Racing-number research is available below. Career wins and points will appear only after their season records have been sourced.</p>'+athMotoNumberDetails(name)});
+    out.push({sport:'moto', code:'', count:null, html:(athMotoTotalsHtml(name) || '<p>Racing-number research is available below. This rider has no premier-class season in the 2002–2025 entry lists the Lab holds.</p>')+athMotoNumberDetails(name)});
   }
   { const grid = athMotoGrid(name);
-    if (grid) { const ex = out.find(x => x.sport === 'moto'); if (ex) ex.html += grid; else out.push({ sport: 'moto', code: '', count: null, html: '<p>Premier-class rider on the grids below. Career wins and points are not on record.</p>' + grid }); } }
+    if (grid) { const ex = out.find(x => x.sport === 'moto'); const tot = athMotoTotalsHtml(name); if (ex) ex.html += (ex.html.indexOf('Premier-class totals') < 0 ? tot : '') + grid; else out.push({ sport: 'moto', code: '', count: null, html: (tot || '<p>Premier-class rider on the 2026 grid below; no completed premier-class season yet in the Lab’s 2002–2025 entry lists.</p>') + grid }); } }
   if (typeof WRC_CHAMPIONS !== 'undefined') {
     const t = WRC_CHAMPIONS.filter(r => r.driver === name);
     if (t.length) out.push({ sport: 'wrc', code: t[0].country, count: [t.length, t.length === 1 ? 'World title' : 'World titles'], html: `<p><strong>World Rally champion (${t.length}):</strong> ${athYears(t.map(r => r.year))}</p>` });

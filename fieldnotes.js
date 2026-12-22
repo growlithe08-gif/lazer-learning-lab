@@ -38,10 +38,10 @@
     const flat=(group==='food'?'food-':'drink-')+cm+'.jpg', legacy=`images/countries/${code}/${group}-${slug(name)}.jpg`;
     return curatorImage((window.lllImageExists&&!window.lllImageExists(flat)&&window.lllImageExists(legacy))?legacy:flat,caption);
   };
-  /* entries are [emoji, name, story] (hand-written), [emoji, name] (description not on record) or the older 4-6 field form */
-  const more = (arr, label) => { const n = arr.filter(r => r.length < 3); return n.length ? `<p class="fn-more"><span class="fn-k">${label}</span> ${n.map(r => esc(r[1])).join(' · ')} <span class="fn-more-note">— descriptions Not on record.</span></p>` : ''; };
+  /* entries are [emoji, name, story] (hand-written), [emoji, name] (name only) or the older 4-6 field form */
+  const more = (arr, label) => { const n = arr.filter(r => r.length < 3); return n.length ? `<p class="fn-more"><span class="fn-k">${label}</span> ${n.map(r => esc(r[1])).join(' · ')} <span class="fn-more-note">— listed by name.</span></p>` : ''; };
   const rich = arr => arr.filter(r => r.length >= 3);
-  const story = (r, legacy) => r.length === 3 ? `<p class="fn-story">${esc(r[2])}</p>` : r.length < 3 ? '<p class="fn-story">Not on record.</p>' : legacy();
+  const story = (r, legacy) => r.length === 3 ? `<p class="fn-story">${esc(r[2])}</p>` : r.length < 3 ? '' : legacy();
   const facts = obj => (typeof obj === 'string' || Array.isArray(obj)) ? `<p>${esc(Array.isArray(obj) ? obj.join(', ') : obj)}</p>` : `<dl class="ally-facts fn-facts">${Object.entries(obj).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
   const fun = t => t ? `<p class="fn-fun"><strong>💡 Fun Fact</strong> ${esc(t)}</p>` : '';
   // Older Bhutan/Norway dossiers use structured arrays; recent dossiers use written prose.
@@ -87,7 +87,7 @@
       (lead.length ? `<ul class="fn-people">${lead.map(r => `<li><strong>${figBtn(r[0], r[1])}</strong> ${esc(r[1] || '')}</li>`).join('')}</ul>` : '');
     const paras = (h.blocks || []).filter(b => b.p && mentions(b.p)).map(b => `<p>${esc(b.p)}</p>`).join('');
     sec('history', `History of ${esc(N)} ${esc(d.flagEmoji || '')}`,
-      (figHtml || paras ? paras + figHtml : `<p class="fn-sub">Significant historical figures for ${esc(N)}: Not on record.</p>`) +
+      (figHtml || paras ? paras + figHtml : `<p class="fn-sub">The People Registry search below lists everyone filed under ${esc(N)}.</p>`) +
       `<p class="fn-sub">Looking for events and dates? The <a href="time-machine.html">Time Machine</a> holds the timelines; this chapter follows the people.</p>`);
 
     // Land
@@ -153,12 +153,12 @@
     if (d.places) sec('places', `🗺️ Places to Visit — ${esc(N)}`, `<div class="fn-grid">${rich(d.places).map((r, i) => `<div class="fn-item">${entryImage('places',r[1]||r[0],(r[1]||r[0])+' in '+N)}<h4>${esc(r[0])} ${i + 1}. ${esc(r[1])}</h4>${story(r, () => `<p><span class="fn-k">What it is:</span> ${esc(r[2])}</p><p><span class="fn-k">What to see:</span> ${esc(r[3])}</p><p><span class="fn-k">Why visit:</span> ${esc(r[4])}</p>`)}</div>`).join('')}</div>${more(d.places, 'Also worth visiting:')}`);
 
     // Baseline dossiers: sections whose research is not done yet are shown openly, never guessed.
-    (d.pending || []).forEach(x => { if (!document.getElementById(x.id)) sec(x.id, esc(x.title), `<p class="fn-nys"><span class="fn-nys-tag">Not on record</span> ${esc(String(x.text).replace(/^Not on record\.\s*/, ''))}</p>`); });
+    (d.pending || []).forEach(x => { if (!document.getElementById(x.id)) sec(x.id, esc(x.title), `<p class="fn-nys">${esc(String(x.text))}</p>`); });
     toc.innerHTML = `<a class="btn btn-travel fn-back" href="countries.html">← Countries</a>` + S.map(s => `<a href="#${s.id}">${s.title.replace(/<[^>]+>/g, '')}</a>`).join('');
     const gdoc = u => /^https:\/\/docs\.google\.com\//.test(u || '') ? u : '';
     const docUrl = gdoc(country.doc) || gdoc(d.doc);
     const docBox = docUrl ? `<aside class="fn-gdoc"><span>Extended notes</span><a class="btn btn-travel" href="${esc(docUrl)}" target="_blank" rel="noopener noreferrer">Open Extended Google Doc Field Notes →</a></aside>` : '';
-    const baseBox = d.baseline ? `<aside class="fn-baseline"><strong>Baseline dossier.</strong> The catalogue facts below are checked against the Lab's datasets; narrative sections marked <em>Not on record</em> are open research, not guesses.</aside>` : '';
+    const baseBox = d.baseline ? `<aside class="fn-baseline"><strong>Baseline dossier.</strong> The catalogue facts below are checked against the Lab's datasets; narrative sections are written only from named sources.</aside>` : '';
     body.innerHTML = docBox + baseBox + S.map(s => s.html).join('') +
       `<footer class="fn-sign"><p><strong>Signed, Lazer0502</strong> · Checked ${esc(d.checked || '')}</p>
         <p>© 2026 Lazer Learning Lab. All Rights Reserved. Images belong to their owners and are used for education. See the <a href="policy.html">Editorial Policy &amp; Disclaimer</a>.</p></footer>`;
@@ -190,7 +190,7 @@
       const n = b.dataset.fnFig, cap = b.dataset.fnCap || '', N = country.name;
       last = b; const m = ensure();
       m.querySelector('.fnf-body').innerHTML = `<p class="fn-sub">Wing 05 · Countries · ${esc(N)}</p><h3 id="fnf-title">${esc(n)}</h3>` + photo([n], cap || n) +
-        `<p>${cap ? esc(cap) : 'Not on record'}</p><dl class="fnf-facts"><dt>Country</dt><dd>${esc(N)}</dd><dt>Birth, death and offices</dt><dd>${/\d/.test(cap) ? 'As in the note above; anything further is ' : ''}<a href="policy.html#editorial-standard">Not on record</a></dd></dl>` +
+        `${cap ? '<p>' + esc(cap) + '</p>' : ''}<dl class="fnf-facts"><dt>Country</dt><dd>${esc(N)}</dd>${/\d/.test(cap) ? '<dt>Birth, death and offices</dt><dd>As in the note above.</dd>' : ''}</dl>` +
         `<p><a class="btn" href="countries.html#${esc(code)}">Open ${esc(N)}'s country card ↗</a></p>`;
       m.hidden = false; document.body.classList.add('pt-modal-open'); m.querySelector('.fn-fig-card').focus();
     });

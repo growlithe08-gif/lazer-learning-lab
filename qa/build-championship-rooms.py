@@ -10,7 +10,7 @@ if not os.path.exists('qa/sports-template.html'): open('qa/sports-template.html'
 # file, tab id, title, short name, lede, compare mode
 ROOMS = [
  ('f1.html', 'f1', 'Formula 1', 'Formula 1', 'Everything Formula 1: every circuit since 1950 with its winners, the playable 23-circuit drive, teams, drivers, standings, the 2026 results by round and head-to-head comparison.', 'f1', '🏁'),
- ('tennis.html', 'tennis', 'Tennis', 'Tennis', 'Grand Slam tournaments (surfaces, founding years, all-time singles title leaders, 2026 champions) and a head-to-head comparison of players. Rankings and match records are marked Not on record.', 'tennis', '🎾'),
+ ('tennis.html', 'tennis', 'Tennis', 'Tennis', 'Grand Slam tournaments (surfaces, founding years, all-time singles title leaders, 2026 champions) and a head-to-head comparison of players. Rankings and match records sit outside the Grand Slam title table.', 'tennis', '🎾'),
  ('olympics.html', 'olympics', 'The Olympic Games', 'Olympics', 'Every Summer and Winter Games with the Olympic medal table by country, and every medallist the archive holds.', None, '🏅'),
  ('fifa-world-cup.html', 'worldcup', 'FIFA World Cup', 'FIFA World Cup', 'Every FIFA World Cup: winners, runners-up, finals, penalty shoot-outs and the national teams.', 'worldcup', '⚽'),
  ('nfl.html', 'nfl', 'NFL', 'NFL', 'Every Super Bowl, the franchises, their honours and rosters.', 'nfl', '🏈'),

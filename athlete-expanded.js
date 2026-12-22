@@ -1,12 +1,12 @@
 /* T8df: Expanded athlete profile blocks. When an athlete card opens, each sport section gets four expandable blocks:
    Season-by-season / career milestones, Trophy cabinet, Venue / circuit highlights, Head-to-head.
    Everything is assembled from what the card already holds (and, for Formula 1, from the F1DB data on the page).
-   Where the site holds nothing, the block says "Not on record" instead of inventing a number. */
+   Where the site holds nothing, the block says which source lacks it instead of inventing a number. */
 (function () {
   'use strict';
   if (!window.LLL_CHAMPIONS_LEDGER) { var sc = document.createElement('script'); sc.src = 'sports-champions-ledger-data.js'; sc.async = false; document.head.appendChild(sc); }
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NS = '<p class="sport-dim">Not on record</p>';
+  var NS = '<p class="sport-dim">The site’s datasets hold nothing for this block.</p>';
   function chunks(sec, re) {
     var out = [], kids = Array.prototype.slice.call(sec.children), i = 0;
     while (i < kids.length) {
@@ -23,7 +23,7 @@
   function det(title, html) { return '<details class="ath-exp"><summary>' + esc(title) + '</summary><div class="ath-exp-body">' + (html || NS) + '</div></details>'; }
   function f1Milestones(d) {
     var rows = d.teams.map(function (t) { return '<tr><td>' + t[1] + (t[2] !== t[1] ? '–' + t[2] : '') + '</td><td>' + esc(t[0]) + '</td></tr>'; }).join('');
-    return '<p><strong>First race:</strong> ' + esc(d.first || 'Not on record') + ' · <strong>Latest race:</strong> ' + esc(d.last || 'Not on record') + '</p><div class="sport-table-wrap"><table class="sport-table"><thead><tr><th>Years</th><th>Team</th></tr></thead><tbody>' + rows + '</tbody></table></div><p>' + d.starts + ' starts · ' + d.wins + ' wins · ' + d.podiums + ' podiums · ' + d.poles + ' poles · ' + d.fl + ' fastest laps</p>';
+    return '<p><strong>First race:</strong> ' + esc(d.first || 'not in the F1DB dataset') + ' · <strong>Latest race:</strong> ' + esc(d.last || 'not in the F1DB dataset') + '</p><div class="sport-table-wrap"><table class="sport-table"><thead><tr><th>Years</th><th>Team</th></tr></thead><tbody>' + rows + '</tbody></table></div><p>' + d.starts + ' starts · ' + d.wins + ' wins · ' + d.podiums + ' podiums · ' + d.poles + ' poles · ' + d.fl + ' fastest laps</p>';
   }
   function f1Trophy(d) {
     var t = d.titles.length ? '<p><strong>World Championships (' + d.titles.length + '):</strong> ' + d.titles.join(', ') + '</p>' : '<p>No World Championship titles.</p>';
@@ -59,14 +59,14 @@
         if (w.length || r.length) out.push('<li><strong>' + esc(t.title) + ':</strong> ' + w.length + ' title' + (w.length === 1 ? '' : 's') + (w.length ? ' (' + esc(w.slice(0, 12).join(', ')) + (w.length > 12 ? ' …' : '') + ')' : '') + (r.length ? ' · ' + r.length + ' runner-up finish' + (r.length === 1 ? '' : 'es') : '') + '</li>');
       });
     });
-    return out.length ? '<ul class="ath-honours">' + out.join('') + '</ul><p class="sport-dim">Counted from the page Champions Ledger; runner-up counts only where that ledger has sourced them.</p>' : '<p class="sport-dim">No championship title or runner-up finish for this name in the Champions Ledgers. Anything else is not on record.</p>';
+    return out.length ? '<ul class="ath-honours">' + out.join('') + '</ul><p class="sport-dim">Counted from the page Champions Ledger; runner-up counts only where that ledger has sourced them.</p>' : '<p class="sport-dim">No championship title or runner-up finish for this name in the Champions Ledgers.</p>';
   }
   /* T8dh: uniform Home venue / circuit link and Current season vs all-time block on every athlete card */
   function f1Season(name, d) {
     var Y = (typeof F1_DRIVER_YEARS !== 'undefined' && F1_DRIVER_YEARS) || {}, yr = 2026, pos = null, pts = 0, w = 0, p = 0, teams = [];
     Object.keys(Y).forEach(function (t) { (Y[t][name] || []).forEach(function (x) { if (x[0] === yr) { pts += x[2]; w += x[3]; p += x[4]; if (x[1]) pos = x[1]; teams.push(t); } }); });
     if (!teams.length) return '<p class="sport-dim">' + esc(name) + ' has no ' + yr + ' Formula 1 entry in the Databank. All-time figures are in the table above.</p>';
-    var rows = [['Wins', w, d.wins], ['Podiums', p, d.pods.length], ['Championship', pos ? 'P' + pos : 'Not classified', d.titles.length + (d.titles.length === 1 ? ' title' : ' titles')], ['Points scored', pts, 'Not on record']];
+    var rows = [['Wins', w, d.wins], ['Podiums', p, d.pods.length], ['Championship', pos ? 'P' + pos : 'Not classified', d.titles.length + (d.titles.length === 1 ? ' title' : ' titles')], ['Points scored', pts, 'Not in the F1DB dataset']];
     return '<div class="sport-table-wrap"><table class="sport-table"><thead><tr><th></th><th>' + yr + ' season</th><th>All-time</th></tr></thead><tbody>' + rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join('') + '</tbody></table></div><p class="sport-dim">' + yr + ' totals include sprint points; teams: ' + esc(teams.filter(function (t, i) { return teams.indexOf(t) === i; }).join(', ')) + '. Source: F1DB via the lab Databank, through round 23.</p>';
   }
   function homeVenue(d, sec) {
@@ -88,10 +88,10 @@
         mile = chunks(sec, /team|season|result|grid|career|medal|match|club|appearance|event|stage|record|number/i);
         troph = chunks(sec, /honou?r|title|trophy|award|champion|medal|prize/i);
         ven = chunks(sec, /circuit|venue|stadium|track|course|ground|arena/i);
-        h2h = '<p class="sport-dim">Head-to-head is not on record for this sport. Team head-to-heads are in the <a href="sports.html">Sports comparison lab</a>.</p>';
+        h2h = '<p class="sport-dim">Head-to-head records are kept for Formula 1 only. Team head-to-heads are in the <a href="sports.html">Sports comparison lab</a>.</p>';
       }
       var box = document.createElement('div'); box.className = 'ath-expanded';
-      box.innerHTML = '<h4 class="ath-h">Expanded profile</h4>' + det('Season-by-season and career milestones', mile) + det('Trophy cabinet', troph) + det('Championship record (Champions Ledger)', ledgerRecord(name)) + det('Venue and circuit highlights', ven) + det('Home venue / circuit', homeVenue(d, sec)) + det('Current season vs all-time', d ? f1Season(name, d) : '<p class="sport-dim">A current-season split is not on record for this sport; Formula 1 drivers have it. Season-by-season lines are in the milestones section above.</p>') + det('Head-to-head', h2h) +
+      box.innerHTML = '<h4 class="ath-h">Expanded profile</h4>' + det('Season-by-season and career milestones', mile) + det('Trophy cabinet', troph) + det('Championship record (Champions Ledger)', ledgerRecord(name)) + det('Venue and circuit highlights', ven) + det('Home venue / circuit', homeVenue(d, sec)) + det('Current season vs all-time', d ? f1Season(name, d) : '<p class="sport-dim">A current-season split is kept for Formula 1 drivers only. Season-by-season lines are in the milestones section above.</p>') + det('Head-to-head', h2h) +
         '<p class="sport-dim"><a href="people.html#q/' + encodeURIComponent(name || '') + '">Find ' + esc(name || 'this person') + ' in the People index →</a></p>';
       sec.appendChild(box);
     });

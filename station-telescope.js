@@ -1,4 +1,4 @@
-/* Observatory Telescope: the 88 official IAU constellations (locked list) + Orion's Belt star-hop. Notes are only written where we can state them plainly; the rest say Not on record. */
+/* Observatory Telescope: the 88 official IAU constellations (locked list) + Orion's Belt star-hop. Notes are only written where we can state them plainly; the rest say Not written. */
 (function () {
   'use strict';
   var S = window.LLLS; if (!S) return;
@@ -8,7 +8,7 @@
   window.LLL_SCOPE = { list: C, notes: NOTE };
   var H = '<div class="st-bar"><strong id="sc-count"></strong><span class="st-meter" style="flex:1;min-width:120px"><i id="sc-bar" style="width:0"></i></span></div><div class="st-grid" id="sc-grid" role="list"></div><div class="st-out" id="sc-out" aria-live="polite">Pick a constellation to point the telescope at it.</div>' +
     '<h3>Star-hop from Orion’s Belt</h3><p class="st-lede" id="sc-hop-t"></p><div class="st-stage" style="aspect-ratio:16/9"><canvas id="sc-cv" aria-label="Star chart around Orion. Click the star the instructions name."></canvas></div><p class="st-out" id="sc-hop-o" aria-live="polite"></p><div class="st-bar"><button type="button" class="st-btn" id="sc-hop-r">Restart the hop</button></div>';
-  var sec = S.mount('station-telescope', S.head('🔭', 'Observatory Telescope', 'Locked to the 88 official IAU constellations. Notes appear only where we can state them plainly; otherwise the card says <em>Not on record</em>.') + H);
+  var sec = S.mount('station-telescope', S.head('🔭', 'Observatory Telescope', 'Locked to the 88 official IAU constellations. Notes appear only where we can state them plainly; otherwise the card says <em>Not written</em>.') + H);
   var $ = function (i) { return sec.querySelector('#' + i); };
   function seen() { return S.list('telescope', 'seen'); }
   function paint() {
@@ -18,7 +18,7 @@
   $('sc-grid').addEventListener('click', function (e) {
     var b = e.target.closest('[data-i]'); if (!b) return; var c = C[+b.dataset.i];
     S.add('telescope', 'seen', c.a); var n = seen().length;
-    $('sc-out').innerHTML = '<strong>' + S.esc(c.n) + '</strong> (' + c.a + '), one of the 88 official IAU constellations.<br>' + S.esc(NOTE[c.n] || 'Note: Not on record.');
+    $('sc-out').innerHTML = '<strong>' + S.esc(c.n) + '</strong> (' + c.a + '), one of the 88 official IAU constellations.<br>' + S.esc(NOTE[c.n] || '');
     S.award('scope-first', '🔭', 'First light', 'Observatory Telescope', 'Observed a first constellation.'); if (n >= 25) S.award('scope-25', '🌌', 'Sky surveyor', '25 constellations observed'); if (n >= 88) S.award('scope-all', '🌠', 'All 88', 'Every IAU constellation observed');
     paint(); var f = $('sc-grid').querySelector('[data-i="' + b.dataset.i + '"]'); if (f) f.focus();
   });

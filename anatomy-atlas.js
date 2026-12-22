@@ -57,7 +57,7 @@
     last = from; y = window.pageYOffset;
     var note = p.t || (p.src === '3d' ? 'A structure in the 3D model above. Switch to the ' + esc(label[p.s]) + ' view and select it there to see it in place.' : '');
     modal.querySelector('.atl-body').innerHTML = '<h3 id="atl-title">' + esc(p.n) + '</h3><p class="sport-dim">' + esc(label[p.s]) + ' system' + (p.r ? ' · ' + esc(p.r) : '') + '</p>' +
-      (window.LLL_ANAT_REPORT_HTML ? window.LLL_ANAT_REPORT_HTML(p.n, label[p.s] + ' system', p.r, note, 'h4') : '<h4 class="ath-h">Anatomical region</h4><p>' + esc(p.r || 'Not on record') + '</p>');
+      (window.LLL_ANAT_REPORT_HTML ? window.LLL_ANAT_REPORT_HTML(p.n, label[p.s] + ' system', p.r, note, 'h4') : '<h4 class="ath-h">Anatomical region</h4><p>' + esc(p.r || 'Not in the anatomy file') + '</p>');
     modal.hidden = false; document.body.classList.add('pt-modal-open'); var c = modal.querySelector('.pt-card'); c.focus(); c.scrollTop = 0;
   }
   function close() { modal.hidden = true; document.body.classList.remove('pt-modal-open'); window.scrollTo(0, y); if (last && last.focus) try { last.focus({ preventScroll: true }); } catch (e) {} }

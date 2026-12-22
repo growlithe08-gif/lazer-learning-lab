@@ -261,77 +261,77 @@ FIELD_NOTES_LOAD({
 ]
 },
 "wildlife": {
-"intro": "Species recorded in the country or surrounding region; distribution requires checking.",
+"intro": "Species recorded in the country or surrounding region; scientific names and conservation categories come from each species’ Wikipedia taxobox (read 21 December 2026).",
 "animals": [
 [
 "Snow leopard",
-"Scientific name pending verification",
+"Panthera uncia",
 "Snow leopard is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Marco Polo sheep",
-"Scientific name pending verification",
+"Ovis ammon polii",
 "Marco Polo sheep is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Near Threatened (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Himalayan brown bear",
-"Scientific name pending verification",
+"Ursus arctos isabellinus",
 "Himalayan brown bear is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"CITES Appendix II (no separate IUCN category for this subspecies) (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Markhor",
-"Scientific name pending verification",
+"Capra falconeri",
 "Markhor is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Near Threatened (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Siberian ibex",
-"Scientific name pending verification",
+"Capra sibirica",
 "Siberian ibex is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Near Threatened (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Grey wolf",
-"Scientific name pending verification",
+"Canis lupus",
 "Grey wolf is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Red fox",
-"Scientific name pending verification",
+"Vulpes vulpes",
 "Red fox is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Eurasian lynx",
-"Scientific name pending verification",
+"Lynx lynx",
 "Eurasian lynx is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Golden eagle",
-"Scientific name pending verification",
+"Aquila chrysaetos",
 "Golden eagle is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Bactrian camel",
-"Scientific name pending verification",
+"Camelus bactrianus",
 "Bactrian camel is associated with regional habitats.",
 "Central and South Asia",
-"Conservation status and local range require verification."
+"Domesticated; its wild relative Camelus ferus is IUCN Endangered (Wikipedia taxobox, read 21 December 2026)"
 ]
 ]
 },

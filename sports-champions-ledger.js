@@ -14,7 +14,7 @@
       '<label class="champ-find"><span class="sr-only">Filter ' + esc(t.title) + '</span><input type="search" placeholder="Filter year, team or name" autocomplete="off"></label></div>' +
       (t.note ? '<p class="sport-note">' + esc(t.note) + '</p>' : '') +
       '<div class="sport-table-wrap"><table class="sport-table champ-table"><thead><tr>' + t.cols.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' +
-      t.rows.map(function (r, i) { return '<tr' + (i >= N ? ' data-more="1" hidden' : '') + '>' + r.map(function (c, j) { var v = String(c == null ? '' : c); return '<' + (j === 0 ? 'th scope="row"' : 'td') + (v === 'Not on record' ? ' class="champ-ns"' : '') + '>' + (j === 1 ? '<strong>' + esc(v) + '</strong>' : esc(v)) + '</' + (j === 0 ? 'th' : 'td') + '>'; }).join('') + '</tr>'; }).join('') +
+      t.rows.map(function (r, i) { return '<tr' + (i >= N ? ' data-more="1" hidden' : '') + '>' + r.map(function (c, j) { var v = String(c == null ? '' : c); return '<' + (j === 0 ? 'th scope="row"' : 'td') + (v === 'Not on the ledger' ? ' class="champ-ns"' : '') + '>' + (j === 1 ? '<strong>' + esc(v) + '</strong>' : esc(v)) + '</' + (j === 0 ? 'th' : 'td') + '>'; }).join('') + '</tr>'; }).join('') +
       '</tbody></table></div><p class="champ-foot"><button type="button" class="champ-toggle" aria-expanded="false">Show all ' + t.rows.length + ' rows</button> <span class="champ-count"></span> · As of ' + esc(t.asOf) + ' · ' +
       (/^https?:/.test(t.url) ? '<a href="' + esc(t.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.src) + ' ↗</a>' : esc(t.src)) + '</p></div>';
   });

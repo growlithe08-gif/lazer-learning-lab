@@ -6,7 +6,7 @@
   var TECH = { France: 'Classical French cooking is built on “mother sauces”. Auguste Escoffier’s Le Guide culinaire (1903) set out the basic sauces; the usual list of five is béchamel, velouté, espagnole, tomato and hollandaise. (Source: Wikipedia, Mother sauce.)', Spain: 'Ferran Adrià developed spherification, which encloses liquids in a thin gel shell; its best-known use was “liquid olives”. (Source: Encyclopaedia Britannica, spherification.)', Denmark: 'The New Nordic Food Manifesto asks cooks to reflect the seasons and to use produce suited to Nordic climates, landscapes and waters. (Source: Nordic Council of Ministers.)' };
   var countries = {}; R.forEach(function (r) { (countries[r.country] = countries[r.country] || []).push(r); });
   var names = Object.keys(countries).sort();
-  var chef = function (id) { var c = CH.filter(function (x) { return x.id === id; })[0]; return c ? c.name : 'Not on record'; };
+  var chef = function (id) { var c = CH.filter(function (x) { return x.id === id; })[0]; return c ? c.name : 'Not in the curated list'; };
   var W = 900, H = 340;
   var sec = S.mount('station-michelin', S.head('🍽', 'Chef’s Tasting Counter', 'Take a seat at the counter. Choose a country to read its technique note, then taste its starred venues. Our list is a curated sample of ' + R.length + ' restaurants, not the whole guide.') +
     '<div class="st-bar"><strong id="mc-count"></strong><span class="st-meter" style="flex:1;min-width:120px"><i id="mc-bar" style="width:0"></i></span></div><div class="st-stage" id="mc-stage" style="aspect-ratio:900/340"><canvas id="mc-cv" aria-label="A tasting counter with a chef"></canvas></div><div class="st-bar"><label>Country <select id="mc-c"></select></label></div><div class="st-out" id="mc-t"></div><div class="st-grid" id="mc-list" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))"></div><p class="st-note">Star counts and dates are those in the Lab’s checked record (see the Michelin room for the guide edition and date). Technique notes appear only where we can state them plainly.</p>');
@@ -17,7 +17,7 @@
   function stars(n) { return n ? new Array(n + 1).join('★') : 'No star'; }
   function show() {
     var n = $('mc-c').value, list = (countries[n] || []).slice().sort(function (a, b) { return b.stars - a.stars; }), done = tasted();
-    $('mc-t').innerHTML = '<strong>Technique note:</strong> ' + S.esc(TECH[n] || 'Not on record.');
+    $('mc-t').innerHTML = '<strong>Technique note:</strong> ' + S.esc(TECH[n] || 'Not in the curated list.');
     $('mc-list').innerHTML = list.map(function (r) { var d = done.indexOf(r.id) >= 0; return '<div class="st-chip' + (d ? ' seen' : '') + '" style="cursor:default"><strong>' + S.esc(r.name) + '</strong><br>' + S.esc(r.city) + ' · ' + stars(r.stars) + '<br><small>Chef: ' + S.esc(chef(r.chef)) + (r.opened ? ' · opened ' + S.esc(r.opened) : '') + '</small><br><small>' + S.esc(r.history || '') + '</small><br><button type="button" class="st-btn" data-id="' + S.esc(r.id) + '" style="margin-top:.4rem">' + (d ? '✓ Tasted' : 'Taste') + '</button></div>'; }).join('');
   }
   function taste(id) {

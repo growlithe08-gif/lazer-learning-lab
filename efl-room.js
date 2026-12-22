@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var D = window.LLL_EFL, root = document.getElementById('efl-root'); if (!D || !root) return;
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not in the EFL source</a>';
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fold = function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   var DIV = {}; D.divisions.forEach(function (d) { DIV[d.id] = d; });

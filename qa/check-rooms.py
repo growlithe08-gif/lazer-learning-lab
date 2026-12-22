@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     ok('medal' in pg.inner_text('body').lower(),'Olympics: Medal Table present')
     ok(pg.evaluate("document.querySelectorAll('main table').length")>=1 and 'foo' not in pg.inner_text('main').lower(),'Olympics: table renders')
     pg.goto(BASE+'/tennis.html'); pg.wait_for_timeout(2500)
-    ok('Not on record' in pg.inner_text('main'),'Tennis: honest "Not on record" room')
+    ok('outside the Grand Slam title table' in pg.inner_text('main'),'Tennis: scope note names what the title table leaves out')
     for tid,name in ROOMS.items():
         pg.goto(BASE+'/'+TABFILE[tid]); pg.wait_for_timeout(3500); st=paint()
         ok(st['vis'] and name.lower().split()[0] in st['title'].lower(),'%s: built-in comparison present (%s)'%(name,st['title']))

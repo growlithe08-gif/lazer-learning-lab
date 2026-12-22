@@ -81,7 +81,7 @@ try:
             pg.locator('.ally-groups button').nth(i).click(); pg.wait_for_timeout(300)
             got = pg.evaluate("document.querySelector('.award-grid').children.length")
             if got != want: fail(f'awards: chip "{c}" shows {got} cards')
-        bad = pg.evaluate("[...document.querySelectorAll('.award-grid > *')].map(c=>c.innerText).filter(t=>/since 0\\b|Origin and founding year: Not on record/.test(t)).length")
+        bad = pg.evaluate("[...document.querySelectorAll('.award-grid > *')].map(c=>c.innerText).filter(t=>/since 0\\b|Origin and founding year: Not (on record|in the awards ledger)/.test(t)).length")
         if bad: fail(f'awards: {bad} cards still show an origin or year with no named source')
         print('paged lists show <= 24 items')
         for page, sel in PAGERS.items():

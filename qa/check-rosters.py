@@ -30,7 +30,7 @@ try:
         pg.keyboard.press('Escape'); pg.wait_for_timeout(300)
         pg.locator('.euro-player').first.click(); pg.wait_for_timeout(1200)
         t = pg.inner_text('.ath-card')
-        if 'La Liga' not in t or 'not on record' not in t.lower(): bad.append('La Liga player card failed: '+t[:120])
+        if 'La Liga' not in t or 'not in the squad list' not in t.lower(): bad.append('La Liga player card failed: '+t[:120])
         pg.goto('http://localhost:8798/sports.html?sport=laliga&athlete=Lamine%20Yamal'); pg.wait_for_timeout(3000)
         if 'Barcelona' not in pg.inner_text('body'): bad.append('La Liga deep link failed')
         # Bundesliga room: same checks, and no La Liga club leaks in
@@ -45,7 +45,7 @@ try:
         pg.keyboard.press('Escape'); pg.wait_for_timeout(300)
         pg.locator('.euro-player').first.click(); pg.wait_for_timeout(1000)
         t = pg.inner_text('.ath-card')
-        if 'Bundesliga' not in t or 'not on record' not in t.lower(): bad.append('Bundesliga player card failed: '+t[:120])
+        if 'Bundesliga' not in t or 'not in the squad list' not in t.lower(): bad.append('Bundesliga player card failed: '+t[:120])
         for key,n,other,deep,who in [('seriea',20,'Barcelona','Lautaro%20Martínez','Inter'),('ligue1',18,'Bayern','Ousmane%20Dembélé','Paris')]:
             pg.keyboard.press('Escape'); pg.goto('http://localhost:8798/sports.html?x='+key+'#'+key); pg.wait_for_timeout(2500)
             if pg.locator('#sport-body details.euro-club').count()!=n: bad.append(key+' drawers != '+str(n))
@@ -57,7 +57,7 @@ try:
             if 'Manager' not in pg.inner_text('.ath-card'): bad.append(key+' manager card failed')
             pg.keyboard.press('Escape'); pg.wait_for_timeout(300)
             pg.locator('.euro-player').first.click(); pg.wait_for_timeout(1000)
-            if 'not on record' not in pg.inner_text('.ath-card').lower(): bad.append(key+' player card failed')
+            if 'not in the squad list' not in pg.inner_text('.ath-card').lower(): bad.append(key+' player card failed')
             pg.goto('http://localhost:8798/sports.html?sport='+key+'&athlete='+deep); pg.wait_for_timeout(3000)
             if who not in pg.inner_text('body'): bad.append(key+' deep link failed')
         # Names linker: plain-text names now open their own room's card
@@ -92,7 +92,7 @@ try:
             pg.select_option('.moto-season-pick','2019'); pg.wait_for_timeout(200)
             pg.locator('.moto-season-body .ath-link', has_text='Cal Crutchlow').first.click(); pg.wait_for_timeout(1000)
             t=pg.inner_text('.ath-card')
-            if 'team seasons' not in t or 'not on record' not in t.lower(): bad.append('MotoGP rider grid card failed')
+            if 'team seasons' not in t or 'premier-class totals' not in t.lower(): bad.append('MotoGP rider grid card failed')
             pg.keyboard.press('Escape')
         pg.goto('http://localhost:8798/sports.html?sport=bundesliga&athlete=Harry%20Kane'); pg.wait_for_timeout(3000)
         if 'Bayern' not in pg.inner_text('body'): bad.append('Bundesliga deep link failed')

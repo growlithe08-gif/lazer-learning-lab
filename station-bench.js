@@ -176,7 +176,7 @@
     if (isMetal(a) && isMetal(b)) return result({ none: 1, alloy: 1, pl: 'heat', plWhy: 'Two metals do not form a simple salt. Melted together they can form an alloy or intermetallic mixture.', prods: [{ f: a + '–' + b, n: 'alloy or mixture of ' + elName(a) + ' and ' + elName(b), cls: 'alloy' }], predicted: 1, flags: {} });
     var ea = C.en[a], eb = C.en[b], p, n;
     if (isMetal(a) && !isMetal(b)) { p = a; n = b; } else if (isMetal(b) && !isMetal(a)) { p = b; n = a; }
-    else if (ea != null && eb != null) { p = ea <= eb ? a : b; n = p === a ? b : a; } else return result({ none: 1, pl: 'none', plWhy: 'Not on record: the bench has no electronegativity data for this pair.' });
+    else if (ea != null && eb != null) { p = ea <= eb ? a : b; n = p === a ? b : a; } else return result({ none: 1, pl: 'none', plWhy: 'the bench has no electronegativity data for this pair.' });
     var negs = (C.ox[n] || []).filter(function (v) { return v < 0; }), poss = posStates(p).filter(function (v) { return !(p === 'Hg' && v === 1); }); // mercury(I) exists only as the paired ion Hg₂²⁺ (Solubility chart)
     if (!negs.length || !poss.length) return result({ none: 1, pl: 'none', plWhy: 'No simple product from the main oxidation states of ' + EL[p].n.toLowerCase() + ' and ' + EL[n].n.toLowerCase() + ', so the bench does not predict one.' });
     var ns = Math.min.apply(null, negs), strong = n === 'O' || n === 'F', ps = strong ? Math.max.apply(null, poss) : Math.min.apply(null, poss);
@@ -200,7 +200,7 @@
   function metalWater(m) {
     var note = C.seriesNote[m], ps = posStates(m);
     if (!isMetal(m) || !ps.length) return null;
-    if (C.series.indexOf(m) < 0) return result({ none: 1, pl: 'none', plWhy: 'Not on record: ' + EL[m].n + ' is not in the Lab’s reactivity-series source.' });
+    if (C.series.indexOf(m) < 0) return result({ none: 1, pl: 'none', plWhy: '' + EL[m].n + ' is not in the Lab’s reactivity-series source.' });
     var q = ps[0];
     if (note === 'reacts with cold water' || (note || '').indexOf('boiling water') >= 0) {
       var prod = group(m, 1) + group('OH', q), bal = balanced([sp(m), sp('H2O')], [sp(prod), sp('H2')]);
@@ -218,7 +218,7 @@
     if (!isMetal(m)) return null;
     if (r.oxid) return result({ none: 1, pl: 'none', plWhy: 'Nitric acid is an oxidising acid. With metals the products depend on concentration and are not modelled here; such reactions can release toxic nitrogen oxides.', flags: { toxicGas: 'Metals and nitric acid can release toxic nitrogen oxides.' } });
     var i = C.series.indexOf(m), h = C.series.indexOf('H');
-    if (i < 0) return result({ none: 1, pl: 'none', plWhy: 'Not on record: ' + EL[m].n + ' is not in the Lab’s reactivity-series source.' });
+    if (i < 0) return result({ none: 1, pl: 'none', plWhy: '' + EL[m].n + ' is not in the Lab’s reactivity-series source.' });
     if (i > h) return result({ none: 1, pl: 'inert', plWhy: EL[m].n + ' sits below hydrogen in the reactivity series, so it does not push hydrogen out of ' + r.n.toLowerCase() + '.' });
     var q = posStates(m)[0], salt = saltF(m, q, r.an, r.aq), bal = balanced([sp(m), sp(r.f)], [sp(salt), sp('H2')]);
     var violent = C.seriesNote[m] === 'reacts with cold water';
@@ -253,7 +253,7 @@
     }
     var f = saltF(c.f, c.q, an.f, an.q), sol = (c.sol || {})[an.key] || '?', bal = balanced(lhsSp, [sp(f)]);
     var name = (c.n.replace(/^(\w)/, function (m) { return m.toLowerCase(); })) + ' ' + an.n;
-    var SOLT = { S: 'Soluble: stays dissolved, no precipitate.', sS: 'Slightly soluble: a faint precipitate may form.', I: 'Insoluble: a solid precipitate forms.', R: 'Reacts with water instead of forming a simple precipitate.', '?': 'Not on record: the solubility chart has no value for this pair.', 'N/A': 'Not applicable in water.' };
+    var SOLT = { S: 'Soluble: stays dissolved, no precipitate.', sS: 'Slightly soluble: a faint precipitate may form.', I: 'Insoluble: a solid precipitate forms.', R: 'Reacts with water instead of forming a simple precipitate.', '?': 'the solubility chart has no value for this pair.', 'N/A': 'Not applicable in water.' };
     return result({ eq: bal, prods: [{ f: f + (sol === 'I' ? '(s)' : ''), n: name, cls: an.f === 'OH' ? 'base (hydroxide)' : an.f === 'O' ? 'oxide' : 'salt' }], pl: sol === 'I' || sol === 'sS' ? 'spont' : sol === 'R' ? 'special' : 'inert', plWhy: 'Solubility chart: ' + SOLT[sol] , predicted: 1, flags: { reacts: sol === 'I' || sol === 'sS' ? 1 : 0, toxicGas: an.f === 'CN' ? 'Cyanide salts are highly toxic.' : '' } });
   }
   function pair(A, B) {

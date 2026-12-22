@@ -3,7 +3,7 @@ window.LLL_ANAT_REPORT_DATA={"entries":{"olfactory nerve":{"l":"Nervus olfactori
 
 (function(){
  'use strict';
- var D=window.LLL_ANAT_REPORT_DATA,NS='Not on record';
+ var D=window.LLL_ANAT_REPORT_DATA,NS='Not in the anatomy report';
  function norm(n){return String(n||'').toLowerCase().replace(/^(left|right)\s+/,'').replace(/\s+of (left|right) /g,' of ').replace(/\s+/g,' ').trim();}
  function strip(n){return norm(n).replace(/\s*\([^)]*\)\s*/g,' ').replace(/\s+/g,' ').trim();}
  var ORD=['','first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth'],ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];

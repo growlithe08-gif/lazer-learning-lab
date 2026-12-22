@@ -4,7 +4,7 @@
    - structured answers composed from data: Empires & Conquerors dossiers, Time Machine plaques, the museum cast
    - hand-offs to the Room Master and Wing Master of whatever room the answer points to
    - a "did you mean" rescue so a miss never ends in a dead end.
-   It never invents a fact: where a field is missing it says "Not on record". */
+   It never invents a fact: where a field is missing it says so. */
 (function () {
   'use strict';
   var KEY = 'lll-beam-brain-v1', M = { last: null, facet: 0, name: '', turns: 0 };
@@ -42,12 +42,12 @@
   }
   var FACETS = ['overview', 'rise', 'fall', 'countries', 'deaths', 'goal'];
   function empLine(e, facet) {
-    var a = areaOf(e), fall = e.fall || 'Not on record.';
+    var a = areaOf(e), fall = e.fall || 'Not in the Lab.';
     switch (facet) {
       case 'area': return 'At its peak (' + e.peak + ') the ' + e.name + ' covered about ' + a.txt + ' million km², roughly ' + pct(e) + '% of Earth’s land, which ranks it number ' + rank(e) + ' of the ' + EMP.list.length + ' empires in the Lab’s explorer. Outlines in the explorer are schematic, so treat overlaps as estimates.';
       case 'rulers': return 'Key rulers of the ' + e.name + ': ' + e.rulers.join('; ') + '.';
       case 'goal': return 'Strategic goal of the ' + e.name + ': ' + e.goal;
-      case 'deaths': return 'Casualties linked to the ' + e.name + ': ' + e.deaths + ' The Lab only quotes scholarly ranges where documented and otherwise says “Not on record”.';
+      case 'deaths': return 'Casualties linked to the ' + e.name + ': ' + e.deaths + ' The Lab only quotes scholarly ranges where documented and otherwise says the figure is not documented.';
       case 'countries': return 'Modern countries the ' + e.name + ' spanned at or near its peak: ' + e.countries.join(', ') + '.';
       case 'rise': return 'Rise of the ' + e.name + ': ' + e.rise;
       case 'fall': return 'Fall of the ' + e.name + ': ' + fall;
@@ -156,7 +156,7 @@
     if (/^(hi|hello|hey|hiya|howdy|good (morning|afternoon|evening)|greetings|yo)\b/.test(r) && r.split(' ').length <= 4) return { answer: (M.name ? 'Welcome back, ' + M.name + '. ' : 'Hello! ') + 'I can find a room, explain how something works, answer from the Lab’s own data (empires, Time Machine plaques, Hangar, regulations, champions) or introduce you to the curators. Where shall we start?', links: [], sugg: ['Give me a tour', 'Who is the Room Master here?', 'Which empire was largest?'] };
     if (/^(thanks|thank you|thx|cheers|great|perfect|awesome|nice|cool|ok thanks)\b/.test(r) && r.split(' ').length <= 5) return { answer: pick(['You are welcome' + (M.name ? ', ' + M.name : '') + '. Ask me anything else, or say “tell me more” to go deeper on the last topic.', 'Glad that helped. Want a related room, or shall I compare two things?']), links: [], sugg: M.last && M.last.k === 'empire' ? ['Tell me more', 'Compare with another empire'] : ['Give me a tour'] };
     if (/^(bye|goodbye|see you|good night|later)\b/.test(r)) return { answer: 'Goodbye' + (M.name ? ', ' + M.name : '') + '. The curators will be here when you come back.', links: [] };
-    if (/\b(are you|r u)\b.*\b(ai|bot|robot|chatgpt|gpt|claude|human|real|llm|language model|alive)\b/.test(r) || /^(who|what) are you\b/.test(r) || /\bwhat can you do\b/.test(r) || /\bhow do you work\b/.test(r)) return { answer: 'I am Beam, the Lab’s guide. I run inside your browser: no live language model, no account, nothing sent to a server. I reason over the Lab’s own indexes and data: I remember this conversation, compose answers from structured data, and hand you to the Room Master or Wing Master who knows the room. If something is not in the Lab I say “Not on record” rather than guess.', links: [{ url: 'masters.html', title: 'Meet the Masters' }], sugg: ['Which empire was largest?', 'Who is the Room Master here?', 'Give me a tour'] };
+    if (/\b(are you|r u)\b.*\b(ai|bot|robot|chatgpt|gpt|claude|human|real|llm|language model|alive)\b/.test(r) || /^(who|what) are you\b/.test(r) || /\bwhat can you do\b/.test(r) || /\bhow do you work\b/.test(r)) return { answer: 'I am Beam, the Lab’s guide. I run inside your browser: no live language model, no account, nothing sent to a server. I reason over the Lab’s own indexes and data: I remember this conversation, compose answers from structured data, and hand you to the Room Master or Wing Master who knows the room. If something is not in the Lab I say so rather than guess.', links: [{ url: 'masters.html', title: 'Meet the Masters' }], sugg: ['Which empire was largest?', 'Who is the Room Master here?', 'Give me a tour'] };
     return null;
   }
   function selfRoom() {

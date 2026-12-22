@@ -26,7 +26,7 @@
       var ms = state.s ? g.m.filter(function (x) { return x[0] === state.s; }).concat(g.m.filter(function (x) { return x[0] !== state.s; })) : g.m;
       return '<article class="gl-card' + (distinct(g) ? ' gl-multi' : '') + '" id="t-' + esc(g.t.toLowerCase().replace(/[^a-z0-9]+/g, '-')) + '"><h3>' + esc(g.t) + (distinct(g) ? '<span class="gl-flag">' + g.m.length + ' MEANINGS</span>' : '') + '</h3>' +
         ms.map(function (x) { return '<p class="gl-m"><span class="gl-s">' + esc(x[0]) + '</span>' + esc(x[1]) + '</p>'; }).join('') + '</article>';
-    }).join('') : '<p class="gl-empty">No term matches that search yet. Not on record: tell the keeper which word you were after.</p>';
+    }).join('') : '<p class="gl-empty">No term matches that search yet: tell the keeper which word you were after.</p>';
   }
   root.querySelector('#gl-q').addEventListener('input', function (e) { state.q = e.target.value; render(); });
   root.querySelector('#gl-chips').addEventListener('click', function (e) {

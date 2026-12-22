@@ -1,6 +1,6 @@
 /* World Boxing Championship (WBC) · 18 men's divisions.
  * Source-dated snapshot, NOT a live feed. Belt holders change often; every entry carries the source and date it rests on.
- * Rule of the Lab: nothing is invented. Records, reach, stance and KO counts show "Not on record" until a source is cited.
+ * Rule of the Lab: nothing is invented. Records, reach, stance and KO counts show "Not in the WBC source" until a source is cited.
  * Weight limits are the WBC divisions as supplied for the room (lb / kg).
  * Official list: https://wbcboxing.com (champions and status by division). */
 (()=>{'use strict';
@@ -78,16 +78,16 @@ function find(sport,name){
  return {sport:'boxing',
   head:{name:(p.full?p.full+' · ':'')+name,sub:`${ROLE[p.role]} · ${d.name} (${d.limit} / ${d.kgText})`,tile:'🥊',tileLabel:'WBC '+d.name,nation:p.country||''},
   facts:[['Division',esc(d.name)+(d.aka?`<br><span>${esc(d.aka)}</span>`:'')],['Weight limit',esc(d.limit)+`<br><span>${esc(d.kgText)}</span>`],['WBC status',esc(ROLE[p.role])],
-         ['Nationality',esc(p.country||'Not on record')],['Status basis',esc(p.since)],
-         ['Professional record',p.rec?esc(p.rec)+(p.kos!=null?` · ${p.kos} KOs`:'')+`<br><span>as of ${esc(p.recAsOf)}</span>`:'Not on record'],
-         ['Reach · stance · height','Not on record']],
+         ['Nationality',esc(p.country||'Not in the WBC source')],['Status basis',esc(p.since)],
+         ['Professional record',p.rec?esc(p.rec)+(p.kos!=null?` · ${p.kos} KOs`:'')+`<br><span>as of ${esc(p.recAsOf)}</span>`:'Not in the WBC source'],
+         ['Reach · stance · height','Not in the WBC source']],
   count:[p.role==='champion'?1:p.role==='interim'?1:1,p.role==='interim'?'WBC interim title':p.role==='recess'?'WBC title (in recess)':'WBC world title'],
   html:`<h4 class="ath-h">${esc(d.name)} · World Boxing Council</h4><div class="ath-stats">
     <div class="ath-stat"><strong>${esc(d.limit.replace(' lb',''))}</strong><span>Upper limit (lb)</span></div>
     <div class="ath-stat"><strong>${d.kg==null?'∞':esc(d.kg.toFixed(1))}</strong><span>Upper limit (kg)</span></div>
     <div class="ath-stat"><strong>${d.n}</strong><span>Division no. of 18</span></div>
-    <div class="ath-stat"><strong>${p.rec?esc(p.rec):'—'}</strong><span>Record${p.rec?' (W-L)':' · not on record'}</span></div>
-    <div class="ath-stat"><strong>${p.kos!=null?esc(p.kos):'—'}</strong><span>Knockouts${p.kos!=null?'':' · not on record'}</span></div></div>
+    <div class="ath-stat"><strong>${p.rec?esc(p.rec):'—'}</strong><span>Record${p.rec?' (W-L)':' · not in the WBC source'}</span></div>
+    <div class="ath-stat"><strong>${p.kos!=null?esc(p.kos):'—'}</strong><span>Knockouts${p.kos!=null?'':' · not in the WBC source'}</span></div></div>
     ${same.conflict&&p.role==='champion'?`<p class="ath-missing">⚠ ${esc(same.conflict)}</p>`:''}
     <p class="ath-src">Snapshot of the WBC picture as reported by the sources below; belt holders change often, so confirm on <a href="https://wbcboxing.com" target="_blank" rel="noopener noreferrer">wbcboxing.com</a>. Records, reach and stance are left blank until sourced. ${links}</p>
     <p><a class="btn" href="boxing-championship.html#div-${esc(d.key)}">See the ${esc(d.name)} division →</a></p>`};

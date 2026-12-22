@@ -3629,9 +3629,20 @@ const FACT_OR_FICTION = [
 
 const PATCH_NOTES = [
   {
+    week: "Week of December 23, 2026",
+    changes: [
+      "Every gap now names its cause. The four blanket labels the site used for missing facts are gone from the exhibits: a race not yet run says so, an awards year with no ceremony says why, and a record a source leaves out names that source. The Editorial Policy explains the rule and is the one page where the old labels still appear.",
+      "MotoGP: rider cards now show premier-class career totals (seasons, wins, podiums and points, plus best championship finish) added up from the season tables already in the Lab, with each rider's Wikipedia career line alongside.",
+      "Awards gap ledger: all seven years that were open now carry the source that explains them: Blue Dragon 1968, the Canadian Film Awards 1957, Filmfare 1987 and 1988, the Golden Horse 1964 and 1974, the 2020 Helpmann Awards (cancelled because of COVID-19) and the Venice Film Festival 1943 to 1945.",
+      "Formula 1: the Abu Dhabi race now shows the full classification from formula1.com, the ten points finishers and the twelve cars behind them, from Franco Colapinto in 11th to the three non-finishers.",
+      "Also filled from named sources: MasterChef judges' tenures (Joe Bastianich, Graham Elliot, Marco Pierre White, Andy Allen, Marcus Wareing), the number of teams and the hosts at every World Baseball Classic, myths for Equuleus, Lupus, Sagitta and Triangulum, and the scientific name and conservation category of 29 animals in the Yemen, Palau and Afghanistan field notes.",
+      "Photo frames were tested again with pictures from 120 by 120 pixels up to 6000 by 4000, tall and wide, on 16 pages at desktop and phone widths: every one sits whole in its frame, with nothing cropped."
+    ]
+  },
+  {
     week: "Week of December 16, 2026",
     changes: [
-      "One editorial rule now runs across the whole site: a gap says plainly what is missing, and Not yet established is kept for races, seasons and prizes still to be decided. Every one of the 93 musicals now lists its music, lyrics, book, original director and premiere from its Wikipedia article (83 also name a choreographer). 24 fossils now name their finder or find year, or say that the published account names none; Tapejara is now credited to Alexander Kellner, who described it in 1989. Seven muscles, 11 constellations, 217 A–Z animals and the Qatar Grand Prix fastest lap (Kimi Antonelli) were filled in or given a plain note, and Hangar fields that are classified now say Not published.",
+      "One editorial rule now runs across the whole site: a gap says plainly what is missing, and races, seasons and prizes still to be decided carry their own label. Every one of the 93 musicals now lists its music, lyrics, book, original director and premiere from its Wikipedia article (83 also name a choreographer). 24 fossils now name their finder or find year, or say that the published account names none; Tapejara is now credited to Alexander Kellner, who described it in 1989. Seven muscles, 11 constellations, 217 A–Z animals and the Qatar Grand Prix fastest lap (Kimi Antonelli) were filled in or given a plain note, and Hangar fields that are classified now say Not published.",
       "Beam now holds a conversation. During a visit it remembers your last five questions and what you were talking about, so \"tell me more\", \"what's its bite force?\", \"when was he born?\" and \"take me there\" all work. It compares records across the wings: bites in the Bite-Force Lab, two Formula 1 drivers, two fossils, two conditions or two Michelin territories. It can also tell you what happens when two elements meet on the Mixing Bench, and who won any Grand Prix since 1950. It tells jokes, says hello back, and answers \"say 67\" with the Lab's own 67s: Holmium, element 67; the 667 N bite of Cuvier's dwarf caiman; and Denny Hulme, champion of 1967. It won't do your homework, but it will take you to the room that helps.",
       "Zoo diets: 34 more animals now show a diet taken from their own Wikipedia article, with a link to it on the plaque, making 168 of the 199 that once had no sourced diet. The other 31 keep a general summary, because their article says nothing about what that species eats in the wild, or the entry is a subspecies or a group of species.",
       "The Multi-Sport Simulation Arena (Wing 06): a new room with 13 arcade games under one roof. Race karts on the 23 circuits of 2026, then play football, basketball, boxing, cycling, tennis, American football, ice hockey, baseball, field hockey, cricket, chess and a track-and-field 100 m and long jump. Each game lists the basic rules it follows. It works with arrow keys or WASD, a touch pad on phones, and a link that opens a chosen game and track. Chess plays every legal move, including castling, en passant and promotion, against a short-lookahead computer opponent. Ottilie Brannagh, the Arena Referee, is its Room Master.",
@@ -8403,8 +8414,8 @@ const MAP_FAQS = [
     a: "Blue-to-cyan shapes are our 195 countries, shaded by how complete their field notes are (cyan means ready). Flat gray shapes are outside our roster. Amber pins are tiny nations, gray pins are well-known places outside the roster, pink pins are fossil discovery sites, violet pins are cities where elements were first found, and white means whatever you just selected. The key under the map has the full list."
   },
   {
-    q: "What does “Not on record” mean in a country Research Log?",
-    a: "Every one of the 195 countries has its own Research Log with checked basics: capital, region, area, population and a visa explorer. Where the narrative research is not finished, the section says Not on record instead of guessing. Many countries also link to an extended Google Doc. Open any country from the <a href=\"countries.html\">Countries</a> page."
+    q: "What is in a country Research Log?",
+    a: "Every one of the 195 countries has its own Research Log with checked basics: capital, region, area, population and a visa explorer. Narrative sections are written only from named sources, never guessed. Many countries also link to an extended Google Doc. Open any country from the <a href=\"countries.html\">Countries</a> page."
   },
   {
     q: "Why are some countries just dots?",
@@ -8538,8 +8549,8 @@ const FAQS = [
     a: "Yes. Look for the “Suggest a …” links on the Countries, Quotes, Animals, Fossils and Periodic Table pages, and in the <a href=\"policy.html#copyright\">copyright and takedown section</a>. Our <a href=\"policy.html#suggestions\">Editorial Policy</a> explains how requests are considered. You can also check your own pictures with the <a href=\"photo-checker.html\">Photo Checker</a>."
   },
   {
-    q: "How accurate is it, and what does “Not on record” mean?",
-    a: "Facts follow published sources, and where experts disagree we say so instead of picking a winner. If we cannot confirm something, the page says <em>Not on record</em> (or <em>Not yet established</em> for events still to be decided, and <em>No award given</em> for years a prize did not exist). We never guess. The <a href=\"policy.html#methodology\">methodology</a> has the full rules, and the suggestion links are the way to report a mistake."
+    q: "How accurate is it, and what happens when a fact is missing?",
+    a: "Facts follow published sources, and where experts disagree we say so instead of picking a winner. If we cannot confirm something, the page names the source that lacks it (for example <em>Not in the F1DB dataset</em>), undecided events show their scheduled date, and years a prize did not exist say <em>No award given</em>. We never guess. The <a href=\"policy.html#methodology\">methodology</a> has the full rules, and the suggestion links are the way to report a mistake."
   },
   {
     q: "How do I see what is new?",

@@ -1,8 +1,8 @@
 /* 88 IAU constellations. Centre RA (hours) / Dec (degrees) are approximate centres of each figure, used only to aim the telescope.
    brightest = brightest star in the constellation. origin: P = Ptolemy's 48, A = split from Ptolemy's Argo Navis, L = Lacaille (1750s),
-   K = Keyser & de Houtman / Plancius (1590s), H = Hevelius (1680s), E = other early modern. Myth text only where the traditional story is standard; otherwise Not on record. */
+   K = Keyser & de Houtman / Plancius (1590s), H = Hevelius (1680s), E = other early modern. Myth text only where the traditional story is standard. */
 window.LLL_CONST = (function () {
-  var O = { P: 'One of Ptolemy’s 48 classical constellations (2nd century).', A: 'Carved out of Ptolemy’s great ship Argo Navis by Nicolas-Louis de Lacaille in the 1750s.', L: 'A modern constellation introduced by Nicolas-Louis de Lacaille in the 1750s; it has no classical myth.', K: 'A southern constellation from the 1590s charted by Pieter Dirkszoon Keyser and Frederick de Houtman and published by Petrus Plancius; it has no classical myth.', H: 'A modern constellation introduced by Johannes Hevelius in the 1680s; it has no classical myth.', E: 'An early modern constellation (late 16th to early 17th century); exact author Not on record.' };
+  var O = { P: 'One of Ptolemy’s 48 classical constellations (2nd century).', A: 'Carved out of Ptolemy’s great ship Argo Navis by Nicolas-Louis de Lacaille in the 1750s.', L: 'A modern constellation introduced by Nicolas-Louis de Lacaille in the 1750s; it has no classical myth.', K: 'A southern constellation from the 1590s charted by Pieter Dirkszoon Keyser and Frederick de Houtman and published by Petrus Plancius; it has no classical myth.', H: 'A modern constellation introduced by Johannes Hevelius in the 1680s; it has no classical myth.', E: 'An early modern constellation (late 16th to early 17th century).' };
   var R = [
 ['Andromeda','And',1.0,38,'Mirach (Alpheratz is almost as bright)','P','The princess chained to a rock as an offering to a sea monster and rescued by Perseus.'],
 ['Antlia','Ant',10.3,-32,'Alpha Antliae','L'],['Apus','Aps',16.0,-75,'Alpha Apodis','K'],
@@ -26,7 +26,7 @@ window.LLL_CONST = (function () {
 ['Chamaeleon','Cha',10.7,-80,'Alpha Chamaeleontis','K'],['Circinus','Cir',14.6,-63,'Alpha Circini','L'],
 ['Columba','Col',5.9,-35,'Phact','E'],
 ['Coma Berenices','Com',12.8,23,'Beta Comae Berenices','E','Named for the hair of Queen Berenice II of Egypt, offered to the gods for her husband’s safe return.'],
-['Corona Australis','CrA',18.6,-41,'Not on record','P','The southern crown or wreath, set beside Sagittarius.'],
+['Corona Australis','CrA',18.6,-41,'Beta Coronae Australis (Alqubba); Alpha is almost as bright','P','The southern crown or wreath, set beside Sagittarius.'],
 ['Corona Borealis','CrB',15.8,32,'Alphecca','P','The crown of Ariadne, in the Greek tale set in the sky by Dionysus.'],
 ['Corvus','Crv',12.4,-18,'Gienah','P','The crow sent by Apollo to fetch water; it appears with Crater and Hydra.'],
 ['Crater','Crt',11.4,-15,'Delta Crateris','P','The cup of Apollo.'],
@@ -35,7 +35,7 @@ window.LLL_CONST = (function () {
 ['Delphinus','Del',20.7,12,'Rotanev (Beta Delphini)','P','The dolphin said to have rescued the poet Arion.'],
 ['Dorado','Dor',5.2,-60,'Alpha Doradus','K'],
 ['Draco','Dra',17.0,65,'Eltanin','P','The dragon; one tradition has it guarding the golden apples of the Hesperides.'],
-['Equuleus','Equ',21.2,8,'Kitalpha','P'],
+['Equuleus','Equ',21.2,8,'Kitalpha','P','The little horse: one Greek myth links it with the foal Celeris, offspring or brother of Pegasus, given to Castor by Mercury; another with the horse struck from Poseidon’s trident in his contest with Athena (Wikipedia, Equuleus, read 21 December 2026).'],
 ['Eridanus','Eri',3.3,-29,'Achernar','P','A river; one tradition links it to the fall of Phaethon.'],
 ['Fornax','For',3.2,-31,'Alpha Fornacis','L'],
 ['Gemini','Gem',7.0,22,'Pollux','P','The twins Castor and Pollux.'],
@@ -49,7 +49,7 @@ window.LLL_CONST = (function () {
 ['Leo Minor','LMi',10.2,33,'Praecipua (46 Leonis Minoris)','H'],
 ['Lepus','Lep',5.5,-19,'Arneb','P','The hare, pictured at the feet of Orion.'],
 ['Libra','Lib',15.2,-15,'Zubeneschamali','P','The scales; the Romans pictured them held by the maiden Virgo.'],
-['Lupus','Lup',15.2,-43,'Alpha Lupi','P'],['Lynx','Lyn',8.4,47,'Alpha Lyncis','H'],
+['Lupus','Lup',15.2,-43,'Alpha Lupi','P','The wolf: probably based on the Babylonian Mad Dog (UR.IDIM), a man-lion hybrid; Greek astronomers drew it as a wild beast held by the Centaur, and medieval Islamic astronomy named it al-Sab’, a predatory beast (Wikipedia, Lupus, read 21 December 2026).'],['Lynx','Lyn',8.4,47,'Alpha Lyncis','H'],
 ['Lyra','Lyr',18.9,36,'Vega','P','The lyre of Orpheus.'],
 ['Mensa','Men',5.5,-77,'Alpha Mensae','L'],['Microscopium','Mic',21.0,-36,'Gamma Microscopii','L'],
 ['Monoceros','Mon',7.0,-4,'Beta Monocerotis','E'],['Musca','Mus',12.6,-70,'Alpha Muscae','K'],
@@ -63,14 +63,14 @@ window.LLL_CONST = (function () {
 ['Pisces','Psc',0.5,15,'Eta Piscium','P','Two fish tied by a cord; in one tale Aphrodite and Eros turned into fish to escape Typhon.'],
 ['Piscis Austrinus','PsA',22.3,-30,'Fomalhaut','P','The Southern Fish, said to drink the water poured from Aquarius.'],
 ['Puppis','Pup',7.0,-32,'Naos','A'],['Pyxis','Pyx',8.9,-28,'Alpha Pyxidis','L'],['Reticulum','Ret',4.2,-60,'Alpha Reticuli','L'],
-['Sagitta','Sge',19.7,18,'Gamma Sagittae','P'],
+['Sagitta','Sge',19.7,18,'Gamma Sagittae','P','The arrow (Greek Oistos): regarded as the weapon Hercules used to kill the eagle of Zeus that gnawed Prometheus’ liver (Wikipedia, Sagitta, read 21 December 2026).'],
 ['Sagittarius','Sgr',19.0,-29,'Kaus Australis','P','The archer, usually drawn as a centaur.'],
 ['Scorpius','Sco',16.9,-34,'Antares','P','The scorpion that killed Orion in one tradition.'],
 ['Sculptor','Scl',0.5,-32,'Alpha Sculptoris','L'],['Scutum','Sct',18.7,-10,'Alpha Scuti','H'],
 ['Serpens','Ser',17.0,5,'Unukalhai','P','The serpent held by Ophiuchus; the only constellation in two separate parts.'],
 ['Sextans','Sex',10.3,0,'Alpha Sextantis','H'],
 ['Taurus','Tau',4.7,15,'Aldebaran','P','The bull, linked to Zeus and Europa.'],
-['Telescopium','Tel',18.4,-51,'Alpha Telescopii','L'],['Triangulum','Tri',2.1,31,'Beta Trianguli','P'],
+['Telescopium','Tel',18.4,-51,'Alpha Telescopii','L'],['Triangulum','Tri',2.1,31,'Beta Trianguli','P','The triangle (Greek Deltoton, after the letter delta): Eratosthenes linked it with the Nile Delta, and Hyginus with the triangular island of Sicily (Wikipedia, Triangulum, read 21 December 2026).'],
 ['Triangulum Australe','TrA',16.1,-65,'Atria','K'],['Tucana','Tuc',0.0,-65,'Alpha Tucanae','K'],
 ['Ursa Major','UMa',11.3,55,'Alioth','P','The Great Bear; in one Greek tale the nymph Callisto turned into a bear.'],
 ['Ursa Minor','UMi',15.0,78,'Polaris','P','The Little Bear, holding the pole star.'],
@@ -80,6 +80,6 @@ window.LLL_CONST = (function () {
   return R.map(function (r) {
     var ra = r[2], dec = r[3], hemi = dec >= 25 ? 'Northern' : dec <= -25 ? 'Southern' : 'Equatorial';
     var season = Math.abs(dec) >= 70 ? 'Circumpolar' : (ra >= 9 && ra < 14) ? 'Spring' : (ra >= 14 && ra < 20) ? 'Summer' : (ra >= 20 || ra < 2) ? 'Autumn' : 'Winter';
-    return { n: r[0], a: r[1], ra: ra, dec: dec, hemi: hemi, season: season, star: r[4], origin: O[r[5]], myth: r[6] || (r[5] === 'P' ? 'Not on record.' : r[5] === 'A' ? 'Once part of the ship Argo, which carried Jason and the Argonauts.' : 'A modern constellation: no classical myth.') };
+    return { n: r[0], a: r[1], ra: ra, dec: dec, hemi: hemi, season: season, star: r[4], origin: O[r[5]], myth: r[6] || (r[5] === 'P' ? 'A Ptolemaic constellation with no single standard myth.' : r[5] === 'A' ? 'Once part of the ship Argo, which carried Jason and the Argonauts.' : 'A modern constellation: no classical myth.') };
   });
 })();

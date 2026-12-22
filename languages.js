@@ -11,7 +11,7 @@
     var o = seen(); if (o.r.seen.indexOf(id) < 0) { o.r.seen.push(id); X.save(); }
     if (o.r.seen.length >= S.length) trophy('lang-all', '🔤', 'Polyglot of scripts', 'All ' + S.length + ' writing systems viewed'); else trophy('lang-first', '🔤', 'First script', 'Languages & Writing Systems Lab');
     return '<h3>' + esc(d.n) + ' <small>· ' + esc(d.type) + '</small></h3><p>' + esc(d.how) + '</p><div class="lg-samples"><div><small>Greeting (' + esc(d.lang) + ')</small><p class="lg-big"' + dir + '>' + esc(d.hello) + '</p><small>' + esc(d.say) + '</small></div>' + (d.name ? '<div><small>“Lazer Learning Lab”</small><p class="lg-big"' + dir + '>' + esc(d.name) + '</p><small>' + esc(d.note) + '</small></div>' : '<div><small>Languages in our greetings atlas written in ' + esc(d.n.split(' (')[0]) + '</small><p>' + (G.filter(function (g) { return g[1] === d.id; }).map(function (g) { return esc(g[0]); }).join(', ') || 'Only ' + esc(d.lang) + ' in this lab') + '</p></div>') + '</div>' +
-      '<p><strong>Atlas countries using it</strong> (selected, not a complete list' + (d.more ? '; Latin is used almost worldwide' : '') + '): ' + (cs.length ? cs.map(function (c) { return '<a href="countries.html#' + c + '">' + byCode[c].flag + ' ' + esc(byCode[c].name) + '</a>'; }).join(' · ') : 'Not on record') + '</p>';
+      '<p><strong>Atlas countries using it</strong> (selected, not a complete list' + (d.more ? '; Latin is used almost worldwide' : '') + '): ' + (cs.length ? cs.map(function (c) { return '<a href="countries.html#' + c + '">' + byCode[c].flag + ' ' + esc(byCode[c].name) + '</a>'; }).join(' · ') : 'Not in the language file') + '</p>';
   }
   function gtable(q) {
     q = (q || '').toLowerCase(); var nm = {}; S.forEach(function (d) { nm[d.id] = d; });

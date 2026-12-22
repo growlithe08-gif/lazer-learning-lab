@@ -1,7 +1,7 @@
 /* FIFA World Cup National Team Profile Card (Wing 06). Opens from every national-team chip on the World Cup pane.
-   Finals history is computed from WORLD_CUP_MEN; champion squads come from fifa-wc-data.js. Anything else is "Not on record". */
+   Finals history is computed from WORLD_CUP_MEN; champion squads come from fifa-wc-data.js. Anything else is "Not in the Lab’s World Cup files". */
 (function(){'use strict';
-var NYS='<a href="policy.html#editorial-standard">Not on record</a>';
+var NYS='<a href="policy.html#editorial-standard">Not in the Lab’s World Cup files</a>';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function canon(n){return n==='West Germany'?'Germany':n}
 var modal=null,teamKey=null;
@@ -58,7 +58,7 @@ function open(team){
     '<h4 class="ath-h">World Cup appearances</h4>'+appHtml+'<h4 class="ath-h">Finals history</h4>'+finalsHtml+
     '<h4 class="ath-h">Verified historic rosters</h4>'+sqHtml+
     '<h4 class="ath-h">2026 squad</h4><p class="sport-dim">2026 tournament squad and current manager: '+NYS+'. Nothing is filled in until it is sourced.</p>'+
-    '<p class="ath-src">Finals from the site\'s World Cup table (West Germany counts for Germany). Appearances: Wikipedia, read 1 Dec 2026. Squads: Wikipedia World Cup squad pages, fetched 27 Nov 2026; appearances, group-stage results and other rosters are not on record.</p>'+
+    '<p class="ath-src">Finals from the site\'s World Cup table (West Germany counts for Germany). Appearances: Wikipedia, read 1 Dec 2026. Squads: Wikipedia World Cup squad pages, fetched 27 Nov 2026; appearances, group-stage results and other rosters are not in the Lab’s World Cup files.</p>'+
     (cdos?'<p><a class="btn wc-dossier" href="research-log.html?c='+esc(dcode)+'">View Country Dossier ↗</a></p>':'<p class="sport-dim">No country dossier for this team (former country or not on our roster).</p>');
   M.hidden=false;document.body.classList.add('pt-modal-open');M.querySelector('.wc-card').focus();M.querySelector('.wc-card').scrollTop=0;
 }
@@ -69,7 +69,7 @@ function section(name){
   if(!hits.length)return null;
   var P={GK:'Goalkeeper',DF:'Defender',MF:'Midfielder',FW:'Forward'};
   var pos=P[hits[0].pos]||hits[0].pos,t=hits[0].t;
-  return {sport:'worldcup',code:S[t].code,career:name+' was in '+hits.map(function(h){return h.t+'\'s '+h.s.year}).join(' and ')+' World Cup-winning squad'+(hits.length>1?'s':'')+'. Birth date, caps, goals and club career are not on record.',
+  return {sport:'worldcup',code:S[t].code,career:name+' was in '+hits.map(function(h){return h.t+'\'s '+h.s.year}).join(' and ')+' World Cup-winning squad'+(hits.length>1?'s':'')+'. Birth date, caps, goals and club career are not in the Lab’s World Cup files.',
     head:{tile:'⚽',name:name,sub:pos+' · '+t},
     facts:[['Position',esc(pos)],['National team',esc(t)],['Title-winning squads',esc(hits.map(function(h){return h.s.year}).join(', '))],['Head coach',esc(hits.map(function(h){return h.s.coach}).filter(function(v,i,a){return a.indexOf(v)===i}).join(', '))]],
     html:'<p class="ath-src">From the champion squad lists (Wikipedia, fetched 27 Nov 2026). <button type="button" class="btn wc-back" data-wc-team="'+esc(t)+'">Open '+esc(t)+' team card</button></p>'};

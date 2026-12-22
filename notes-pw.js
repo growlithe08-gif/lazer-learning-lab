@@ -235,77 +235,77 @@ FIELD_NOTES_LOAD({
 ]
 },
 "wildlife": {
-"intro": "Species recorded in the country or surrounding region; distribution requires checking.",
+"intro": "Species recorded in the country or surrounding region; scientific names and conservation categories come from each species’ Wikipedia taxobox (read 21 December 2026).",
 "animals": [
 [
 "Dugong",
-"Scientific name pending verification",
+"Dugong dugon",
 "Dugong is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Hawksbill sea turtle",
-"Scientific name pending verification",
+"Eretmochelys imbricata",
 "Hawksbill sea turtle is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Critically Endangered (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Green sea turtle",
-"Scientific name pending verification",
+"Chelonia mydas",
 "Green sea turtle is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Napoleon wrasse",
-"Scientific name pending verification",
+"Cheilinus undulatus (Wikipedia now files it as Crassilabrus undulatus)",
 "Napoleon wrasse is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Endangered (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Reef manta ray",
-"Scientific name pending verification",
+"Mobula alfredi",
 "Reef manta ray is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Grey reef shark",
-"Scientific name pending verification",
+"Carcharhinus amblyrhynchos",
 "Grey reef shark is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Endangered (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Palau fruit dove",
-"Scientific name pending verification",
+"Ptilinopus pelewensis",
 "Palau fruit dove is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
-"Micronesian kingfisher",
-"Scientific name pending verification",
+"Palau kingfisher (rusty-capped kingfisher)",
+"Todiramphus pelewensis",
 "Micronesian kingfisher is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Near Threatened (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Saltwater crocodile",
-"Scientific name pending verification",
+"Crocodylus porosus",
 "Saltwater crocodile is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Giant clam",
-"Scientific name pending verification",
+"Tridacna gigas",
 "Giant clam is associated with regional habitats.",
 "Western Pacific, Micronesia",
-"Conservation status and local range require verification."
+"IUCN: Critically Endangered (Wikipedia taxobox, read 21 December 2026)"
 ]
 ]
 },

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var D = window.LLL_AVIATION, root = document.querySelector('#cat-root'); if (!D || !root || !D._merged) return;
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not in the infobox</a>';
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fold = function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   var AL = D.airlines, by = {}; AL.forEach(function (a) { by[a.id] = a; });
@@ -13,7 +13,7 @@
   ];
   var st = { k: 'fleet', dir: -1, q: '', al: '', picks: [] };
   var sec = document.createElement('section'); sec.className = 'lb'; sec.id = 'airline-leaderboard'; sec.setAttribute('aria-label', 'Airline leaderboard');
-  sec.innerHTML = '<h2>Airline leaderboard</h2><p class="cat-lede">Rank all ' + AL.length + ' airlines by fleet size, destinations, countries served, years of operation, estimated annual flights, estimated revenue, alliance or A–Z. Tick any two rows to compare them side by side. Blank cells read Not on record: they are never guessed.</p>' +
+  sec.innerHTML = '<h2>Airline leaderboard</h2><p class="cat-lede">Rank all ' + AL.length + ' airlines by fleet size, destinations, countries served, years of operation, estimated annual flights, estimated revenue, alliance or A–Z. Tick any two rows to compare them side by side. Blank cells read Not in the infobox: they are never guessed.</p>' +
     '<div class="lb-bar"><label for="lb-k">Rank by<select id="lb-k">' + M.map(function (m) { return '<option value="' + m.k + '">' + esc(m.label) + '</option>'; }).join('') + '</select></label>' +
     '<label for="lb-d">Order<select id="lb-d"><option value="-1">Highest first</option><option value="1">Lowest first</option></select></label>' +
     '<label for="lb-al">Alliance<select id="lb-al"><option value="">All alliances</option><option>Star Alliance</option><option>SkyTeam</option><option>Oneworld</option><option>None</option></select></label>' +
@@ -43,7 +43,7 @@
         cols.map(function (m) { return '<td class="' + (m.num ? 'n' : '') + (m.k === st.k ? ' key' : '') + '">' + cell(a, m) + '</td>'; }).join('') + '</tr>';
     }).join('') || '<tr><td colspan="9">Nothing matches. Try a shorter word.</td></tr>';
     var withVal = M.filter(function (x) { return x.k === st.k; })[0].num ? r.filter(function (a) { return a[st.k] !== null && a[st.k] !== undefined; }).length : r.length;
-    stt.textContent = r.length + ' airline' + (r.length === 1 ? '' : 's') + (M.filter(function (x) { return x.k === st.k; })[0].num ? ' · ' + withVal + ' with a figure for this ranking, the rest listed last as Not on record' : '');
+    stt.textContent = r.length + ' airline' + (r.length === 1 ? '' : 's') + (M.filter(function (x) { return x.k === st.k; })[0].num ? ' · ' + withVal + ' with a figure for this ranking, the rest listed last as Not in the infobox' : '');
     cmp();
   }
   var CF = [{ k: 'country', label: 'Home country', t: 's' }, { k: 'alliance', label: 'Alliance', t: 's' }, { k: 'founded', label: 'Year founded', cmp: 'old' }, { k: 'years', label: 'Years of operation', cmp: 'max' }, { k: 'fleet', label: 'Fleet size', cmp: 'max' }, { k: 'dest', label: 'Destinations', cmp: 'max' }, { k: 'ctry', label: 'Countries served', cmp: 'max' }, { k: 'flights', label: 'Est. annual flights (model)', cmp: 'max' }, { k: 'rev', label: 'Est. revenue (US$ bn)', cmp: 'max' }, { k: 'hub', label: 'Main hubs', t: 's' }, { k: 'callsign', label: 'Callsign', t: 's' }];

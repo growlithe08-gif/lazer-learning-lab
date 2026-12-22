@@ -1,8 +1,8 @@
 /* Alliance dossiers: founding members, treaties, mandates, primary archives and wave-by-wave accession logs.
-   Only checked facts are written. Any wave or reason that is not confirmed reads "Not on record".
+   Only checked facts are written. Any wave or reason that is not confirmed reads "Not confirmed".
    Log entry: {y: year, kind: 'found'|'join'|'exit'|'event', codes: [...roster codes], who: 'names outside the roster', what, why}. */
 window.LLL_ALLIANCE_DOSSIER = (function () {
-  var NYS = 'Not on record';
+  var NYS = 'Not confirmed';
   var D = {};
   D.un = { treaty: 'Charter of the United Nations (signed 26 June 1945; in force 24 October 1945)', mandate: 'Peace & security', archive: 'https://www.un.org/en/about-us/un-charter',
     founding: 'ar au be bo br ca cl cn co cr cu dk do ec eg sv et fr gr gt ht hn in ir iq lb lr lu mx nl nz ni no pa py pe ph pl sa sy tr ua za gb us uy ve by ru'.split(' '),

@@ -1,11 +1,11 @@
 /* T9a: the full chef dossier inside the People Registry (people.html#p/<slug>).
    Loads the Lab's chef files only when a chef's page opens. Stars come from the sourced Michelin dataset match
-   (michelin-chef-verified.js); a restaurant without a match reads Not on record and is not counted. */
+   (michelin-chef-verified.js); a restaurant without a match reads Not in the Michelin dataset and is not counted. */
 (function () {
   'use strict';
   var FILES = ['michelin-data.js', 'michelin-chef-extensions-2026-11-06.js', 'michelin-chef-extensions-2026-11-20.js', 'michelin-chef-verified.js', 'michelin-chef-research-2026-11-06.js'];
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NYS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
+  var NYS = '<a class="lll-nys" href="policy.html#editorial-standard">Not in the Michelin dataset</a>';
   var state = 0, queue = [];
   function load(cb) {
     if (state === 2) return cb(); queue.push(cb); if (state) return; state = 1;

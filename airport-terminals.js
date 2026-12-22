@@ -5,12 +5,12 @@
   var D = window.LLL_AVIATION, X = window.LLL_AIR_X, root = document.getElementById('tm-root'); if (!D || !X || !D._merged || !root) return;
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fold = function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
-  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not on record</a>';
+  var NS = '<a class="lll-nys" href="policy.html#editorial-standard">Not in the terminal file</a>';
   var by = {}; D.airlines.forEach(function (a) { by[a.id] = a; });
   var HUBS = (window.LLL_HUBS || []).filter(function (h) { return X.terminals[h.iata]; });
   var qs = new URLSearchParams(location.search), want = (qs.get('hub') || '').toUpperCase().replace(/[^A-Z]/g, '');
   var st = { hub: HUBS.some(function (h) { return h.iata === want; }) ? want : 'SIN', t: '', mode: 'all', q: '' };
-  root.innerHTML = '<h2>✈ Terminal rosters: departures and arrivals</h2><p class="tm-note">Pick a hub, then a terminal, to see which airlines depart from and arrive at it. Tap an airline to open its profile card. The lists show airlines from our directory; any other carrier, and any seasonal or recently changed assignment, reads Not on record. Terminal assignments are from the editors’ recall and change often, so confirm with the airport or your airline before you travel.</p>' +
+  root.innerHTML = '<h2>✈ Terminal rosters: departures and arrivals</h2><p class="tm-note">Pick a hub, then a terminal, to see which airlines depart from and arrive at it. Tap an airline to open its profile card. The lists show airlines from our directory; any other carrier, and any seasonal or recently changed assignment, reads Not in the terminal file. Terminal assignments are from the editors’ recall and change often, so confirm with the airport or your airline before you travel.</p>' +
     '<div class="tm-bar"><label for="tm-hub">Airport<select id="tm-hub">' + HUBS.map(function (h) { return '<option value="' + h.iata + '">' + esc(h.iata + ' · ' + h.name) + '</option>'; }).join('') + '</select></label>' +
     '<label for="tm-q">Find an airline<input id="tm-q" type="search" autocomplete="off" placeholder="Try Singapore Airlines or SQ"></label>' +
     '<div class="tm-mode" role="group" aria-label="Show"><button type="button" data-m="all" class="on">Departures and arrivals</button><button type="button" data-m="dep">Departures</button><button type="button" data-m="arr">Arrivals</button></div></div>' +

@@ -29,7 +29,7 @@
   (typeof ANIMALS !== 'undefined' ? ANIMALS : []).forEach(function (a) {
     var nm = a.name, key = nm.toLowerCase().replace(/ \(.*/, ''); if (have[key] || have[nm.toLowerCase()]) return; var ex = EXTRA[nm]; if (!ex) return; have[key] = 1;
     var slug = 'log-' + nm.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    SP.push({ r: [slug, nm.replace(/ \(.*/, ''), '', ex[0], ex[1], a.fact || 'Not on record', '', 'Not on record'], i: -1, id: slug, log: a, sw: !!ex[2] });
+    SP.push({ r: [slug, nm.replace(/ \(.*/, ''), '', ex[0], ex[1], a.fact || 'Not in the Species Log', '', 'Not in the Species Log'], i: -1, id: slug, log: a, sw: !!ex[2] });
   });
   /* every A–Z animal gets an enclosure: its own plaque (id 'az-<slug>'), or, where the Field Guide / Species Log already holds that animal, that animal's plaque */
   var AZA = {}, AZST = { own: 0, alias: 0 }, AZALIAS = [];
@@ -38,7 +38,7 @@
     AZ.rows.forEach(function (a) {
       var ex = (a[7] && fgBy[a[7]]) || byName[a[1].toLowerCase()];
       if (ex) { AZA[a[0]] = ex; AZST.alias++; if (ex.r[1].toLowerCase() !== a[1].toLowerCase()) AZALIAS.push({ n: a[1], sp: ex }); return; }
-      var id = 'az-' + a[0], arch = a[2] === 'dino' ? 'dino' : a[3], sp = { r: [id, a[1], a[8] || '', a[4], arch, '', a[5] || '', 'Not on record'], i: -1, id: id, az: a[0], sw: !!a[6] };
+      var id = 'az-' + a[0], arch = a[2] === 'dino' ? 'dino' : a[3], sp = { r: [id, a[1], a[8] || '', a[4], arch, '', a[5] || '', 'Not in the Species Log'], i: -1, id: id, az: a[0], sw: !!a[6] };
       SP.push(sp); AZA[a[0]] = sp; byName[a[1].toLowerCase()] = sp; AZST.own++;
     });
   }
@@ -409,7 +409,7 @@
     '<div class="zw-zones" id="zw-zones" role="group" aria-label="Zones and tram stops"></div>' +
     '<div class="st-stage zw-stage"><canvas id="zw-cv" aria-label="A walkable zoo with ' + zones.length + ' zones, ' + pens.length + ' enclosures and a glass aquarium tunnel. Use the arrow keys or W A S D to walk and E at a plaque to open an animal’s profile. The Field Guide below lists every animal as text."></canvas><canvas id="zw-mini" width="180" height="150" aria-hidden="true"></canvas></div>' +
     '<div class="st-out" id="zw-out" role="status" aria-live="polite">Walk up to any enclosure plaque and press E, or search for an animal and follow the gold arrow.</div>' +
-    '<p class="st-note">Enclosures group animals by zone, habitat and body plan: a simplified grouping, not a claim that these animals share a real enclosure. Animal shapes and colours are stylised, group sizes are rough, and facts come from the Field Guide below, the Species Log, or the A–Z profile opened by the plaque (each field there is labelled with its source). Where a Field Guide entry has no source, the profile says “Not on record”. <a href="#zoo500">Skip to the Field Guide list</a>.</p>');
+    '<p class="st-note">Enclosures group animals by zone, habitat and body plan: a simplified grouping, not a claim that these animals share a real enclosure. Animal shapes and colours are stylised, group sizes are rough, and facts come from the Field Guide below, the Species Log, or the A–Z profile opened by the plaque (each field there is labelled with its source). Where a Field Guide entry has no source, the profile says “Not in the Species Log”. <a href="#zoo500">Skip to the Field Guide list</a>.</p>');
   var host = document.getElementById('zoo500'); if (host && host.parentNode) host.parentNode.insertBefore(sec, host);
   var $ = function (i) { return sec.querySelector('#' + i); };
   function seenCount() { SEEN = seenSet(); return SP.filter(function (s) { return SEEN[s.id]; }).length; }
@@ -440,7 +440,7 @@
     if (s.i >= 0) { setTimeout(function () { U.open(s.i); }, 40); return; }   /* deferred: the Field Guide closes its own profile on the same E keypress that opened it */
     var d = zdlg; if (!d) { d = zdlg = document.createElement('dialog'); d.className = 'fig-modal zoo-modal'; document.body.appendChild(d); d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('.fig-close')) d.close(); }); d.addEventListener('close', function () { var cv = $('zw-cv'); if (cv) cv.focus({ preventScroll: true }); }); }
     if (d.open) return; var a = s.log || {}, z2 = zones[s.zone];
-    d.innerHTML = '<div class="fig-card zoo-card"><button type="button" class="fig-close" aria-label="Close plaque">×</button><p class="zoo-kicker">' + esc(z2.icon + ' ' + z2.name.toUpperCase()) + ' · ' + esc(s.pen.label.toUpperCase()) + ' · SPECIES LOG</p><div class="zoo-head"><span class="zoo-icon" aria-hidden="true">' + esc(a.icon || '') + '</span><h3>' + esc(s.r[1]) + '</h3></div><p>' + esc(a.fact || 'Not on record') + '</p><p class="zoo-src">From the Lab’s Species Log. Drawn in the zoo as a stylised figure, not to scale. <a href="animals.html">Open the full Species Log</a>.</p></div>';
+    d.innerHTML = '<div class="fig-card zoo-card"><button type="button" class="fig-close" aria-label="Close plaque">×</button><p class="zoo-kicker">' + esc(z2.icon + ' ' + z2.name.toUpperCase()) + ' · ' + esc(s.pen.label.toUpperCase()) + ' · SPECIES LOG</p><div class="zoo-head"><span class="zoo-icon" aria-hidden="true">' + esc(a.icon || '') + '</span><h3>' + esc(s.r[1]) + '</h3></div><p>' + esc(a.fact || 'Not in the Species Log') + '</p><p class="zoo-src">From the Lab’s Species Log. Drawn in the zoo as a stylised figure, not to scale. <a href="animals.html">Open the full Species Log</a>.</p></div>';
     d.showModal(); var x = d.querySelector('.fig-close'); if (x) x.focus({ preventScroll: true });
   }
 
@@ -451,7 +451,7 @@
       tram: { text: 'Where to?', choices: zones.filter(function (q) { return q.bi !== z.bi; }).slice(0, 8).map(function (q) { return { t: q.icon + ' ' + q.name, run: function () { var p = ZP[q.bi]; ride(p.x, p.y, q.name); }, end: true }; }).concat([{ t: 'Stay here', end: true }]) } } };
   }
   var npcs = [{ id: 'keeper', name: 'Mei', role: 'Head zookeeper', x: PLAZA.x + PLAZA.w / 2 + 130, y: PLAZA.y + 470, face: -1, look: { skin: 2, hair: 'bun', hairColor: 1, hat: 'cap', outfit: 'jacket', color: 3, badge: 'star' },
-    tree: { start: 's', nodes: { s: { text: 'Welcome to the zoo. It is ' + zones.length + ' zones, about ' + pens.length + ' enclosures and ' + SP.length + ' animals. Use the search box to find any of them, and the tram buttons to jump between zones.', choices: [{ t: 'Where should I start?', next: 'a' }, { t: 'Take me to the aquarium tunnel', run: function () { var p = ZP[3]; ride(p.x, p.y, zones[3].name); }, end: true }, { t: 'Thanks', end: true }] }, a: { text: 'The aquarium tunnel in the middle is the showpiece. For a classic walk, take the savanna and rainforest zones, then end in the nocturnal cavern. Plaques give a profile; “Not on record” means the Lab has not found a citation for that fact.', choices: [{ t: 'Back', next: 's' }, { t: 'Bye', end: true }] } } } }];
+    tree: { start: 's', nodes: { s: { text: 'Welcome to the zoo. It is ' + zones.length + ' zones, about ' + pens.length + ' enclosures and ' + SP.length + ' animals. Use the search box to find any of them, and the tram buttons to jump between zones.', choices: [{ t: 'Where should I start?', next: 'a' }, { t: 'Take me to the aquarium tunnel', run: function () { var p = ZP[3]; ride(p.x, p.y, zones[3].name); }, end: true }, { t: 'Thanks', end: true }] }, a: { text: 'The aquarium tunnel in the middle is the showpiece. For a classic walk, take the savanna and rainforest zones, then end in the nocturnal cavern. Plaques give a profile; “Not in the Species Log” means the Lab has not found a citation for that fact.', choices: [{ t: 'Back', next: 's' }, { t: 'Bye', end: true }] } } } }];
   zones.forEach(function (z) { npcs.push({ id: 'z' + z.bi, name: ['Ravi', 'Amara', 'Ingrid', 'Kai', 'Elena', 'Omar', 'Tashi', 'Lucía', 'Noor', 'Jonas', 'Mina', 'Dario', 'Freya', 'Hugo', 'Sana', 'Tomas', 'Lena', 'Bao', 'Zara', 'Idris'][z.bi % 20], role: z.name.split(/ & |, /)[0] + ' keeper', x: z.x - AV / 2, y: z.streets[0].y + SH / 2 + 26, face: 1, look: { skin: (z.bi * 2) % 6, hair: ['short', 'long', 'bun', 'curly', 'short', 'none', 'long', 'bun', 'short'][z.bi % 9], hairColor: z.bi % 6, hat: ['explorer', 'cap', 'beanie', 'cap', 'none', 'explorer', 'beanie', 'cap', 'none'][z.bi % 9], outfit: ['jacket', 'tee', 'hoodie', 'labcoat', 'jacket', 'tee', 'hoodie', 'jacket', 'labcoat'][z.bi % 9], color: (z.bi * 3) % 8, badge: 'none' }, tree: zoneNpcTree(z) }); });
 
   /* ---------- the roaming world ---------- */

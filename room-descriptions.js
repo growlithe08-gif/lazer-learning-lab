@@ -83,7 +83,7 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "tennis.html": {
     wing: 6, title: "Tennis",
-    summary: "Grand Slam tournaments (surfaces, founding years, all-time singles title leaders, 2026 champions) and a head-to-head comparison of players. Rankings and match records are marked Not on record.",
+    summary: "Grand Slam tournaments (surfaces, founding years, all-time singles title leaders, 2026 champions) and a head-to-head comparison of players. Rankings and match records sit outside the Grand Slam title table.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
   "cricket.html": {

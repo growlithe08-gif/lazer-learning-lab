@@ -2,12 +2,12 @@
    Overview, Distribution, Size compared with a person, At a glance, Scientific classification, Distinguishing features,
    Physical measurements, Conservation, Life cycle, Behaviour, People and this animal, Relationships, Questions.
    All prose is assembled by the Lab from the fields it holds. Classification comes from Wikidata (CC0,
-   read 10 December 2026, az-taxa.js); the IUCN category only where Wikidata cites a named Red List edition (az-data-*.js, read 11 December 2026); every other value keeps its own source label. Anything not on record says so in plain words. */
+   read 10 December 2026, az-taxa.js); the IUCN category only where Wikidata cites a named Red List edition (az-data-*.js, read 11 December 2026); every other value keeps its own source label. Anything not in the A–Z dataset says so in plain words. */
 (function () {
   'use strict';
   var U = window.LLL_AZ_UI, A = window.LLL_AZ; if (!U || !A) return;
   var esc = U.esc, badge = U.badge, W = window.LLL_WORLD, T = window.LLL_AZ_TAXA || { by: {}, rows: [] };
-  var NYS = '<span class="az-nys">Not on record</span>';
+  var NYS = '<span class="az-nys">Not in the A–Z dataset</span>';
   var IUCN = { 'least concern': 'Least Concern', 'near threatened': 'Near Threatened', 'vulnerable': 'Vulnerable', 'endangered': 'Endangered', 'critically endangered': 'Critically Endangered', 'extinct': 'Extinct', 'extinct in the wild': 'Extinct in the Wild', 'data deficient': 'Data Deficient' };
   var MEANING = { 'Least Concern': 'not currently at risk of extinction', 'Near Threatened': 'close to qualifying for a threatened category', 'Vulnerable': 'at high risk of extinction in the wild', 'Endangered': 'at very high risk of extinction in the wild', 'Critically Endangered': 'at extremely high risk of extinction in the wild', 'Extinct in the Wild': 'surviving only in captivity or outside its natural range', 'Extinct': 'no longer living anywhere', 'Data Deficient': 'too poorly known to assess' };
   var DOMESTIC = { dog: 1, dogx: 1, catb: 1, chick: 1, cattle: 1, goat: 1, sheep: 1, horse: 1, pet: 1 };
@@ -79,7 +79,7 @@
   }
   function conservation(r, st) {
     var sc = known(r.sc) ? r.sc : short(r.n);
-    var h = st ? '<p><span class="az-st az-st-' + (U.STC[st.v] || 'ne') + '">' + esc(st.v) + '</span> ' + srcTag(st.src) + (MEANING[st.v] ? ' The category means the animal is ' + MEANING[st.v] + '.' : '') + '</p>' : '<p>Status: not on record.</p>';
+    var h = st ? '<p><span class="az-st az-st-' + (U.STC[st.v] || 'ne') + '">' + esc(st.v) + '</span> ' + srcTag(st.src) + (MEANING[st.v] ? ' The category means the animal is ' + MEANING[st.v] + '.' : '') + '</p>' : '<p>Status: not in the A–Z dataset.</p>';
     if (DOMESTIC[r.k]) h += '<p class="az-muted">Domestic breeds are not assessed on the IUCN Red List.</p>';
     h += '<ul class="az9-links"><li><a href="https://www.iucnredlist.org/search?query=' + encodeURIComponent(sc) + '&searchType=species" target="_blank" rel="noopener noreferrer">Search the IUCN Red List for <i>' + esc(sc) + '</i> ↗</a></li><li><a href="https://www.worldwildlife.org/species/directory" target="_blank" rel="noopener noreferrer">WWF species directory ↗</a></li></ul>';
     return h;
@@ -91,7 +91,7 @@
   }
   function people(r) {
     if (DOMESTIC[r.k]) return '<p>This animal is kept by people as ' + (r.k === 'dog' || r.k === 'dogx' ? 'a dog breed' : r.k === 'catb' ? 'a cat breed' : r.k === 'pet' ? 'a pet' : 'livestock or a working animal') + ', so its range follows where people keep it.</p>';
-    var z = U.zones[r.z]; return '<p>' + (z ? 'In the Lab it lives in the ' + esc(z) + ' area of the walkable zoo. ' : '') + 'Its history with people (hunting, farming, protection) is not on record in the Lab.</p>';
+    var z = U.zones[r.z]; return '<p>' + (z ? 'In the Lab it lives in the ' + esc(z) + ' area of the walkable zoo. ' : '') + 'Its history with people (hunting, farming, protection) is not in the A–Z dataset in the Lab.</p>';
   }
   function relationships(r, t) {
     if (!t) return '<p>' + NYS + '.</p>';

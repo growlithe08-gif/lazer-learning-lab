@@ -14,7 +14,7 @@
   var U = window.LLL_UN_OBS || { days: [] };
   var obsHtml = OBS.map(function (n) {
     var d = U.days.filter(function (x) { return x[2] === n; })[0];
-    return '<li class="a11y-obs"><b>' + (d ? d[1] + ' ' + MON[d[0] - 1] : 'Date not on record') + '</b><span><strong>' + esc(n) + '</strong>' + (d ? esc(d[3]) : '') + '</span></li>';
+    return '<li class="a11y-obs"><b>' + (d ? d[1] + ' ' + MON[d[0] - 1] : 'Date varies by year') + '</b><span><strong>' + esc(n) + '</strong>' + (d ? esc(d[3]) : '') + '</span></li>';
   }).join('');
 
   /* ---------- 2. Vision lenses ---------- */

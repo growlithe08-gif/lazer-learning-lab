@@ -244,77 +244,70 @@ FIELD_NOTES_LOAD({
 ]
 },
 "wildlife": {
-"intro": "Species recorded in the country or surrounding region; distribution requires checking.",
+"intro": "Species recorded in the country or surrounding region; scientific names and conservation categories come from each species’ Wikipedia taxobox (read 21 December 2026).",
 "animals": [
 [
 "Arabian leopard",
-"Scientific name pending verification",
+"Panthera pardus nimr",
 "Arabian leopard is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Critically Endangered (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Arabian oryx",
-"Scientific name pending verification",
+"Oryx leucoryx",
 "Arabian oryx is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Near Threatened (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Hamadryas baboon",
-"Scientific name pending verification",
+"Papio hamadryas",
 "Hamadryas baboon is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Nubian ibex",
-"Scientific name pending verification",
+"Capra nubiana",
 "Nubian ibex is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Arabian wolf",
-"Scientific name pending verification",
+"Canis lupus arabs",
 "Arabian wolf is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
-],
-[
-"Socotra dragonfly",
-"Scientific name pending verification",
-"Socotra dragonfly is associated with regional habitats.",
-"Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Endangered (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Socotra sunbird",
-"Scientific name pending verification",
+"Chalcomitra balfouri",
 "Socotra sunbird is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Socotra starling",
-"Scientific name pending verification",
+"Onychognathus frater",
 "Socotra starling is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Least Concern (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Socotra cormorant",
-"Scientific name pending verification",
+"Phalacrocorax nigrogularis",
 "Socotra cormorant is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ],
 [
 "Dugong",
-"Scientific name pending verification",
+"Dugong dugon",
 "Dugong is associated with regional habitats.",
 "Southwestern Arabian Peninsula",
-"Conservation status and local range require verification."
+"IUCN: Vulnerable (Wikipedia taxobox, read 21 December 2026)"
 ]
 ]
 },
