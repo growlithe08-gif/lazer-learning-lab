@@ -63,3 +63,4 @@
 .rm-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rm-sources{font-size:.85rem;color:var(--dim)}.rm-sources li{margin:.2rem 0}
 .rm-tablewrap .lll-tablewrap .rm-table,.rm-tablewrap>.rm-table{min-width:620px}
+.rm-table td,.rm-table th{word-break:normal;overflow-wrap:normal;hyphens:manual}

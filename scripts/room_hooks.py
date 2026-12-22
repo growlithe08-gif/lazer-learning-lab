@@ -90,6 +90,12 @@ HOOKS = {
  'earth-summits-8000': 'Every summit on Earth higher than 8,000 metres stands in the Himalaya or the Karakoram of Asia. How do they compare?',
  'earth-islands': 'Greenland is almost three times the size of New Guinea, the next largest island. Where does your nearest big island rank?',
  'earth-rivers': 'The Amazon carries more water to the sea than any other river, yet the Nile is usually measured as the longer one. Which rivers run farthest?',
+ 'earth-lakes': 'The Caspian Sea is called a sea, but it is a lake: the largest on Earth, with no outlet to the ocean. Which lake is the deepest?',
+ 'earth-deserts': 'Antarctica is the largest desert on Earth, because a desert is measured by how little rain or snow falls, not by how hot it is. Which hot desert is biggest?',
+ 'earth-oceans': 'All five oceans are joined into one World Ocean, and the Pacific alone holds about half of its water. How do the other four compare?',
+ 'earth-earthquakes': 'The strongest earthquake ever measured shook Chile in 1960, yet the deadliest struck places with weaker quakes. Where did the great earthquakes strike?',
+ 'earth-seven-summits': 'Climbers still argue over which mountain counts as the highest in Europe and in Australia. Which summits make the list?',
+ 'earth-trenches': 'The Challenger Deep lies farther below the sea than Mount Everest rises above it. Where are the other deep trenches?',
  # 11 Human Body, Mind & Medicine
  'anatomy': 'An adult human skeleton has 206 bones, and a newborn has more. Where do the extra bones go?',
  'conditions': 'Some conditions are named after the doctors who first described them. How are diseases told apart?',

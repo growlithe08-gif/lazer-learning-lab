@@ -11,9 +11,9 @@ def cells(line):
     if line.endswith('|'): line = line[:-1]
     return [c.strip() for c in line.split(' | ')]
 def text(c):
-    c = NOTE.sub('', c); c = LINK.sub(lambda m: m.group(1), c)
+    c = re.sub(r'!\[[^\]]*\]\((?:[^()\s]|\([^()\s]*\))*\)', '', NOTE.sub('', c)); c = LINK.sub(lambda m: m.group(1), c)
     c = c.replace('<br>(', ' (').replace('<br>', ', ').replace('_', '').replace('\\', '')
-    return re.sub(r'\s+', ' ', c).strip(' ,')
+    return re.sub(r'\s+', ' ', c).replace('( ', '(').strip(' ,')
 def links(c):
     return [(m.group(1), m.group(2)) for m in LINK.finditer(NOTE.sub('', c))]
 def num(c):

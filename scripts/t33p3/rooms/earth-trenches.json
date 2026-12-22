@@ -1,0 +1,337 @@
+{
+ "slug": "earth-trenches",
+ "wing": 10,
+ "title": "The Deepest Trenches",
+ "desc": "The deepest points of the ocean trenches, with the named deep and its depth, and where the notable trenches lie.",
+ "read": "22 December 2026",
+ "lede": "Ocean trenches form where one tectonic plate slides beneath another. The deepest point on Earth is the Challenger Deep in the Mariana Trench, 10,925 metres below the sea surface: deeper than Mount Everest is tall. This room lists 21 of the deepest points in the trenches and 23 notable trenches.",
+ "notice": "Both tables come from the English Wikipedia article Oceanic trench (revision of 11 December 2026), read on 22 December 2026. That article warns that recent depth measurements are accurate to about 15 metres and older ones may be off by hundreds of metres. Its list of deepest points also includes the Molloy Deep, which it places on the Mid-Atlantic Ridge rather than in a trench. Where no deep has a name, that cell is empty.",
+ "tables": [
+  {
+   "id": "tr-deep",
+   "heading": "The deepest points",
+   "note": "Ranked by depth. Some trenches appear twice because they hold more than one named deep.",
+   "sort": "depth",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Trench",
+     "link": "wp"
+    },
+    {
+     "k": "point",
+     "label": "Deepest point"
+    },
+    {
+     "k": "depth",
+     "label": "Greatest depth (m)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "ocean",
+     "label": "Ocean"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Mariana Trench",
+     "wp": "https://en.wikipedia.org/wiki/Mariana_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "Challenger Deep",
+     "depth": 10925
+    },
+    {
+     "name": "Tonga Trench",
+     "wp": "https://en.wikipedia.org/wiki/Tonga_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "Horizon Deep",
+     "depth": 10820
+    },
+    {
+     "name": "Philippine Trench",
+     "wp": "https://en.wikipedia.org/wiki/Philippine_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "Emden Deep",
+     "depth": 10540
+    },
+    {
+     "name": "Kermadec Trench",
+     "wp": "https://en.wikipedia.org/wiki/Kermadec_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "",
+     "depth": 10047
+    },
+    {
+     "name": "Izu–Bonin Trench (Izu–Ogasawara Trench)",
+     "wp": "https://en.wikipedia.org/wiki/Izu%E2%80%93Ogasawara_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "",
+     "depth": 9810
+    },
+    {
+     "name": "Kuril–Kamchatka Trench",
+     "wp": "https://en.wikipedia.org/wiki/Kuril%E2%80%93Kamchatka_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "",
+     "depth": 9604
+    },
+    {
+     "name": "New Britain Trench",
+     "wp": "https://en.wikipedia.org/wiki/New_Britain_Trench",
+     "ocean": "Pacific Ocean (Solomon Sea)",
+     "point": "Planet Deep",
+     "depth": 9140
+    },
+    {
+     "name": "Puerto Rico Trench",
+     "wp": "https://en.wikipedia.org/wiki/Puerto_Rico_Trench",
+     "ocean": "Atlantic Ocean",
+     "point": "Milwaukee Deep",
+     "depth": 8376
+    },
+    {
+     "name": "South Sandwich Trench",
+     "wp": "https://en.wikipedia.org/wiki/South_Sandwich_Trench",
+     "ocean": "Atlantic Ocean",
+     "point": "Meteor Deep",
+     "depth": 8266
+    },
+    {
+     "name": "Peru–Chile Trench or Atacama Trench",
+     "wp": "https://en.wikipedia.org/wiki/Peru%E2%80%93Chile_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "Richards Deep",
+     "depth": 8055
+    },
+    {
+     "name": "Japan Trench",
+     "wp": "https://en.wikipedia.org/wiki/Japan_Trench",
+     "ocean": "Pacific Ocean",
+     "point": "",
+     "depth": 8412
+    },
+    {
+     "name": "Cayman Trench",
+     "wp": "https://en.wikipedia.org/wiki/Cayman_Trench",
+     "ocean": "Atlantic Ocean",
+     "point": "Caribbean Deep",
+     "depth": 7686
+    },
+    {
+     "name": "South Sandwich Trench",
+     "wp": "https://en.wikipedia.org/wiki/South_Sandwich_Trench",
+     "ocean": "Southern Ocean",
+     "point": "Factorian Deep",
+     "depth": 7334
+    },
+    {
+     "name": "Sunda Trench",
+     "wp": "https://en.wikipedia.org/wiki/Sunda_Trench",
+     "ocean": "Indian Ocean",
+     "point": "Java Deep",
+     "depth": 7192
+    },
+    {
+     "name": "Mauritius Trench",
+     "wp": "https://en.wikipedia.org/wiki/Mauritius",
+     "ocean": "Indian Ocean",
+     "point": "Mauritius Point",
+     "depth": 6875
+    },
+    {
+     "name": "India Trench",
+     "wp": null,
+     "ocean": "Indian Ocean",
+     "point": "Between India & Maldives",
+     "depth": 7225
+    },
+    {
+     "name": "Ceylon Trench",
+     "wp": "https://en.wikipedia.org/wiki/Ceylon",
+     "ocean": "Indian Ocean",
+     "point": "Sri Lanka Deep",
+     "depth": 6400
+    },
+    {
+     "name": "Somalia Trench",
+     "wp": "https://en.wikipedia.org/wiki/Somalia",
+     "ocean": "Indian Ocean",
+     "point": "Somali Deep",
+     "depth": 6084
+    },
+    {
+     "name": "Madagascar Trench",
+     "wp": "https://en.wikipedia.org/wiki/Madagascar",
+     "ocean": "Indian Ocean",
+     "point": "Madagascar Deep",
+     "depth": 6048
+    },
+    {
+     "name": "Puerto Rico Trench",
+     "wp": "https://en.wikipedia.org/wiki/Puerto_Rico_Trench",
+     "ocean": "Atlantic Ocean",
+     "point": "Rio Bermuda Deep",
+     "depth": 5625
+    },
+    {
+     "name": "Mid-Atlantic Ridge",
+     "wp": "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge",
+     "ocean": "Arctic Ocean",
+     "point": "Molloy Deep",
+     "depth": 5550
+    }
+   ]
+  },
+  {
+   "id": "tr-notable",
+   "heading": "Notable trenches",
+   "note": "Where each trench lies, in alphabetical order.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Trench",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Where it lies"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Aleutian Trench",
+     "wp": "https://en.wikipedia.org/wiki/Aleutian_Trench",
+     "where": "South of the Aleutian Islands, west of Alaska"
+    },
+    {
+     "name": "Bougainville Trench",
+     "wp": null,
+     "where": "South of New Guinea"
+    },
+    {
+     "name": "Cayman Trench",
+     "wp": "https://en.wikipedia.org/wiki/Cayman_Trench",
+     "where": "Western Caribbean"
+    },
+    {
+     "name": "Cedros Trench (inactive)",
+     "wp": null,
+     "where": "Pacific coast of Baja California"
+    },
+    {
+     "name": "Hikurangi Trough",
+     "wp": "https://en.wikipedia.org/wiki/Hikurangi_Trough",
+     "where": "East of New Zealand"
+    },
+    {
+     "name": "Hjort Trench",
+     "wp": "https://en.wikipedia.org/wiki/Hjort_Trench",
+     "where": "Southwest of New Zealand"
+    },
+    {
+     "name": "Izu–Ogasawara Trench",
+     "wp": "https://en.wikipedia.org/wiki/Izu%E2%80%93Ogasawara_Trench",
+     "where": "Near Izu and Bonin islands"
+    },
+    {
+     "name": "Japan Trench",
+     "wp": "https://en.wikipedia.org/wiki/Japan_Trench",
+     "where": "East of Japan"
+    },
+    {
+     "name": "Kermadec Trench",
+     "wp": "https://en.wikipedia.org/wiki/Kermadec_Trench",
+     "where": "Northeast of New Zealand"
+    },
+    {
+     "name": "Kuril–Kamchatka Trench",
+     "wp": "https://en.wikipedia.org/wiki/Kuril%E2%80%93Kamchatka_Trench",
+     "where": "Near Kuril Islands"
+    },
+    {
+     "name": "Manila Trench",
+     "wp": "https://en.wikipedia.org/wiki/Manila_Trench",
+     "where": "West of Luzon, Philippines"
+    },
+    {
+     "name": "Mariana Trench",
+     "wp": "https://en.wikipedia.org/wiki/Mariana_Trench",
+     "where": "Western Pacific Ocean; east of Mariana Islands"
+    },
+    {
+     "name": "Middle America Trench",
+     "wp": "https://en.wikipedia.org/wiki/Middle_America_Trench",
+     "where": "Eastern Pacific Ocean; off coast of Mexico, Guatemala, El Salvador, Nicaragua, Costa Rica"
+    },
+    {
+     "name": "New Hebrides Trench",
+     "wp": "https://en.wikipedia.org/wiki/New_Hebrides_Trench",
+     "where": "West of Vanuatu (New Hebrides Islands)"
+    },
+    {
+     "name": "Peru–Chile Trench",
+     "wp": "https://en.wikipedia.org/wiki/Peru%E2%80%93Chile_Trench",
+     "where": "Eastern Pacific Ocean; off coast of Peru & Chile"
+    },
+    {
+     "name": "Philippine Trench",
+     "wp": "https://en.wikipedia.org/wiki/Philippine_Trench",
+     "where": "East of the Philippines"
+    },
+    {
+     "name": "Puerto Rico Trench",
+     "wp": "https://en.wikipedia.org/wiki/Puerto_Rico_Trench",
+     "where": "Boundary of Caribbean and Atlantic Ocean"
+    },
+    {
+     "name": "Puysegur trench",
+     "wp": "https://en.wikipedia.org/wiki/Puysegur_trench",
+     "where": "Southwest of New Zealand"
+    },
+    {
+     "name": "Ryukyu Trench",
+     "wp": "https://en.wikipedia.org/wiki/Ryukyu_Trench",
+     "where": "Eastern edge of Japan's Ryukyu Islands"
+    },
+    {
+     "name": "South Sandwich Trench",
+     "wp": "https://en.wikipedia.org/wiki/South_Sandwich_Trench",
+     "where": "East of the South Sandwich Islands"
+    },
+    {
+     "name": "Sunda Trench",
+     "wp": "https://en.wikipedia.org/wiki/Sunda_Trench",
+     "where": "Curves from south of Java to west of Sumatra and the Andaman and Nicobar Islands"
+    },
+    {
+     "name": "Tonga Trench",
+     "wp": "https://en.wikipedia.org/wiki/Tonga_Trench",
+     "where": "Near Tonga"
+    },
+    {
+     "name": "Yap Trench",
+     "wp": "https://en.wikipedia.org/wiki/Yap_Trench",
+     "where": "Western Pacific Ocean; between Palau Islands and Mariana Trench"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "earth-oceans.html",
+   "The Five Oceans"
+  ],
+  [
+   "earth-seven-summits.html",
+   "The Seven Summits"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Oceanic trench",
+   "https://en.wikipedia.org/wiki/Oceanic_trench"
+  ]
+ ]
+}

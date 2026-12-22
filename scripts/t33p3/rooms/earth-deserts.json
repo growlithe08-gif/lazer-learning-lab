@@ -1,0 +1,344 @@
+{
+ "slug": "earth-deserts",
+ "wing": 10,
+ "title": "Deserts of the World",
+ "desc": "The 31 largest deserts on Earth, from the polar deserts to the Sahara, with type, area, region and countries.",
+ "read": "22 December 2026",
+ "lede": "A desert is defined by how little rain or snow falls, not by heat, so the two largest on Earth are the cold polar deserts of the Antarctic and the Arctic. The Sahara Desert is the largest hot desert at 9,200,000 km². This room lists the 31 largest deserts with their type, area and the countries they cross.",
+ "notice": "Figures come from the English Wikipedia list of deserts by area (revision of 7 October 2026), read on 22 December 2026. Desert boundaries are drawn differently by different sources, so other references give other areas; this room follows that one list throughout. The Antarctic Desert has no countries.",
+ "tables": [
+  {
+   "id": "tr-deserts",
+   "heading": "The largest deserts",
+   "note": "Ranked by area. Tap a heading to sort, or type a type or a country in the filter box.",
+   "sort": "area",
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Desert",
+     "link": "wp"
+    },
+    {
+     "k": "kind",
+     "label": "Type"
+    },
+    {
+     "k": "area",
+     "label": "Area (km²)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "region",
+     "label": "Region"
+    },
+    {
+     "k": "countries",
+     "label": "Countries"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Antarctic Desert",
+     "wp": "https://en.wikipedia.org/wiki/Geography_of_Antarctica",
+     "kind": "Polar ice and tundra",
+     "area": 14200000,
+     "region": "Antarctica",
+     "countries": ""
+    },
+    {
+     "rank": 2,
+     "name": "Arctic Desert",
+     "wp": "https://en.wikipedia.org/wiki/Arctic_Desert",
+     "kind": "Polar ice and tundra",
+     "area": 13900000,
+     "region": "Northern America, Northern Europe, Eastern Europe",
+     "countries": "Canada (Yukon, Northwest Territories, and Nunavut), Finland, Greenland, Iceland, Norway (Svalbard and Jan Mayen), Russia (Siberia), Sweden, and the United States (Alaska)"
+    },
+    {
+     "rank": 3,
+     "name": "Sahara Desert",
+     "wp": "https://en.wikipedia.org/wiki/Sahara",
+     "kind": "Subtropical",
+     "area": 9200000,
+     "region": "Northern Africa, Western Africa, Middle Africa",
+     "countries": "Algeria, Chad, Egypt, Eritrea, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia, and Western Sahara"
+    },
+    {
+     "rank": 4,
+     "name": "Arabian Desert",
+     "wp": "https://en.wikipedia.org/wiki/Arabian_Desert",
+     "kind": "Subtropical",
+     "area": 2330000,
+     "region": "Western Asia, Northern Africa",
+     "countries": "Egypt (Sinai Peninsula), Iraq, Israel, Jordan, Kuwait, Oman, Palestine, Qatar, Saudi Arabia, United Arab Emirates, and Yemen"
+    },
+    {
+     "rank": 5,
+     "name": "Great Australian Desert",
+     "wp": "https://en.wikipedia.org/wiki/Great_Australian_Desert",
+     "kind": "Subtropical",
+     "area": 1371000,
+     "region": "Australasia",
+     "countries": "Australia"
+    },
+    {
+     "rank": 6,
+     "name": "Gobi Desert",
+     "wp": "https://en.wikipedia.org/wiki/Gobi_Desert",
+     "kind": "Cold winter",
+     "area": 1295000,
+     "region": "Eastern Asia",
+     "countries": "China and Mongolia"
+    },
+    {
+     "rank": 7,
+     "name": "Kalahari Desert",
+     "wp": "https://en.wikipedia.org/wiki/Kalahari_Desert",
+     "kind": "Subtropical",
+     "area": 900000,
+     "region": "Southern Africa",
+     "countries": "Botswana, Namibia, and South Africa"
+    },
+    {
+     "rank": 8,
+     "name": "Patagonian Desert",
+     "wp": "https://en.wikipedia.org/wiki/Patagonian_Desert",
+     "kind": "Cold winter",
+     "area": 673000,
+     "region": "South America",
+     "countries": "Argentina and Chile"
+    },
+    {
+     "rank": 9,
+     "name": "Syrian Desert",
+     "wp": "https://en.wikipedia.org/wiki/Syrian_Desert",
+     "kind": "Subtropical",
+     "area": 500000,
+     "region": "Western Asia",
+     "countries": "Iraq, Jordan, Saudi Arabia, and Syria"
+    },
+    {
+     "rank": 10,
+     "name": "Great Basin Desert",
+     "wp": "https://en.wikipedia.org/wiki/Great_Basin_Desert",
+     "kind": "Cold winter",
+     "area": 492000,
+     "region": "Northern America",
+     "countries": "United States (Nevada, Utah, California, and Idaho)"
+    },
+    {
+     "rank": 11,
+     "name": "Chihuahuan Desert",
+     "wp": "https://en.wikipedia.org/wiki/Chihuahuan_Desert",
+     "kind": "Subtropical",
+     "area": 450000,
+     "region": "Central America, Northern America",
+     "countries": "Mexico and the United States"
+    },
+    {
+     "rank": 12,
+     "name": "Karakum Desert",
+     "wp": "https://en.wikipedia.org/wiki/Karakum_Desert",
+     "kind": "Cold winter",
+     "area": 350000,
+     "region": "Central Asia",
+     "countries": "Turkmenistan"
+    },
+    {
+     "rank": 13,
+     "name": "Colorado Plateau",
+     "wp": "https://en.wikipedia.org/wiki/Colorado_Plateau",
+     "kind": "Cold winter",
+     "area": 340000,
+     "region": "Northern America",
+     "countries": "United States"
+    },
+    {
+     "rank": 14,
+     "name": "Taklamakan Desert",
+     "wp": "https://en.wikipedia.org/wiki/Taklamakan_Desert",
+     "kind": "Cold winter",
+     "area": 337000,
+     "region": "Eastern Asia",
+     "countries": "China"
+    },
+    {
+     "rank": 15,
+     "name": "Sonoran Desert",
+     "wp": "https://en.wikipedia.org/wiki/Sonoran_Desert",
+     "kind": "Subtropical",
+     "area": 310000,
+     "region": "Central America, Northern America",
+     "countries": "Mexico and the United States"
+    },
+    {
+     "rank": 16,
+     "name": "Kyzylkum Desert",
+     "wp": "https://en.wikipedia.org/wiki/Kyzylkum_Desert",
+     "kind": "Cold winter",
+     "area": 300000,
+     "region": "Central Asia",
+     "countries": "Kazakhstan, Turkmenistan, and Uzbekistan"
+    },
+    {
+     "rank": 17,
+     "name": "Thar Desert",
+     "wp": "https://en.wikipedia.org/wiki/Thar_Desert",
+     "kind": "Subtropical",
+     "area": 264091,
+     "region": "Southern Asia",
+     "countries": "India and Pakistan"
+    },
+    {
+     "rank": 18,
+     "name": "Ogaden Desert",
+     "wp": "https://en.wikipedia.org/wiki/Ogaden",
+     "kind": "Tropical",
+     "area": 200000,
+     "region": "Eastern Africa",
+     "countries": "Ethiopia, Somalia, and Somaliland"
+    },
+    {
+     "rank": 19,
+     "name": "Ustyurt Plateau",
+     "wp": "https://en.wikipedia.org/wiki/Ustyurt_Plateau",
+     "kind": "Cold winter",
+     "area": 200000,
+     "region": "Central Asia",
+     "countries": "Kazakhstan, Turkmenistan, and Uzbekistan"
+    },
+    {
+     "rank": 20,
+     "name": "Margo Desert",
+     "wp": "https://en.wikipedia.org/wiki/Dasht-e_Margo",
+     "kind": "Subtropical",
+     "area": 150000,
+     "region": "Southern Asia",
+     "countries": "Afghanistan"
+    },
+    {
+     "rank": 21,
+     "name": "Registan Desert",
+     "wp": "https://en.wikipedia.org/wiki/Registan_Desert",
+     "kind": "Subtropical",
+     "area": 146000,
+     "region": "Southern Asia",
+     "countries": "Afghanistan"
+    },
+    {
+     "rank": 22,
+     "name": "Atacama Desert",
+     "wp": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "kind": "Mild coastal",
+     "area": 140000,
+     "region": "South America",
+     "countries": "Chile and Peru"
+    },
+    {
+     "rank": 23,
+     "name": "Danakil Desert",
+     "wp": "https://en.wikipedia.org/wiki/Danakil_Desert",
+     "kind": "Tropical",
+     "area": 136956,
+     "region": "Eastern Africa",
+     "countries": "Djibouti, Eritrea, and Ethiopia"
+    },
+    {
+     "rank": 24,
+     "name": "Mojave Desert",
+     "wp": "https://en.wikipedia.org/wiki/Mojave_Desert",
+     "kind": "Subtropical",
+     "area": 124000,
+     "region": "Northern America",
+     "countries": "United States"
+    },
+    {
+     "rank": 25,
+     "name": "Chalbi Desert",
+     "wp": "https://en.wikipedia.org/wiki/Chalbi_Desert",
+     "kind": "Tropical",
+     "area": 98000,
+     "region": "Eastern Africa",
+     "countries": "Kenya"
+    },
+    {
+     "rank": 26,
+     "name": "Columbia Basin",
+     "wp": "https://en.wikipedia.org/wiki/Columbia_Plateau_(ecoregion)",
+     "kind": "Cold winter",
+     "area": 83100,
+     "region": "Northern America",
+     "countries": "Canada and the United States"
+    },
+    {
+     "rank": 27,
+     "name": "Namib Desert",
+     "wp": "https://en.wikipedia.org/wiki/Namib",
+     "kind": "Cool coastal",
+     "area": 81000,
+     "region": "Middle Africa, Southern Africa",
+     "countries": "Angola, Namibia, and South Africa"
+    },
+    {
+     "rank": 28,
+     "name": "Great Salt Desert",
+     "wp": "https://en.wikipedia.org/wiki/Great_Salt_Desert",
+     "kind": "Subtropical",
+     "area": 77000,
+     "region": "Southern Asia",
+     "countries": "Iran"
+    },
+    {
+     "rank": 29,
+     "name": "Ferlo Desert",
+     "wp": "https://en.wikipedia.org/wiki/Ferlo_Desert",
+     "kind": "Tropical/subtropical",
+     "area": 70000,
+     "region": "Western Africa",
+     "countries": "Senegal"
+    },
+    {
+     "rank": 30,
+     "name": "Ladakh",
+     "wp": "https://en.wikipedia.org/wiki/Ladakh",
+     "kind": "Cold winter",
+     "area": 59146,
+     "region": "Southern Asia",
+     "countries": "India"
+    },
+    {
+     "rank": 31,
+     "name": "Lut Desert",
+     "wp": "https://en.wikipedia.org/wiki/Lut_Desert",
+     "kind": "Subtropical",
+     "area": 52000,
+     "region": "Southern Asia",
+     "countries": "Iran"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "earth-lakes.html",
+   "Great Lakes of the World"
+  ],
+  [
+   "earth-islands.html",
+   "Islands of the World"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of deserts by area",
+   "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+  ]
+ ]
+}

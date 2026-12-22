@@ -1,0 +1,220 @@
+{
+ "slug": "earth-oceans",
+ "wing": 10,
+ "title": "The Five Oceans",
+ "desc": "The five oceans compared by area, volume, average depth and coastline, and how much of the seafloor lies at each depth.",
+ "read": "22 December 2026",
+ "lede": "One connected World Ocean covers about 71% of Earth’s surface, and by convention it is divided into five oceans. The Pacific alone holds 50.1% of all ocean water. More than half of the seafloor, 52.08%, lies between 4,000 and 6,000 metres down.",
+ "notice": "Both tables come from the English Wikipedia article Ocean (revision of 21 December 2026), read on 22 December 2026: the five-ocean table in its section on oceanic divisions and the seafloor table in its section on depth. The five-ocean division has been the convention of the International Hydrographic Organization since 2000.",
+ "tables": [
+  {
+   "id": "tr-oceans",
+   "heading": "The five oceans",
+   "note": "Shares are of the whole World Ocean. Tap a heading to sort.",
+   "sort": "area",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Ocean",
+     "link": "wp"
+    },
+    {
+     "k": "area",
+     "label": "Area (km²)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "areapct",
+     "label": "Share of area (%)",
+     "num": true,
+     "dec": 1
+    },
+    {
+     "k": "vol",
+     "label": "Volume (km³)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "volpct",
+     "label": "Share of water (%)",
+     "num": true,
+     "dec": 1
+    },
+    {
+     "k": "depth",
+     "label": "Average depth (m)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "coast",
+     "label": "Coastline (km)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "where",
+     "label": "Where"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Pacific Ocean",
+     "wp": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+     "where": "Between Asia and Australia, and the Americas",
+     "area": 168723000,
+     "areapct": 46.6,
+     "vol": 669880000,
+     "volpct": 50.1,
+     "depth": 3970,
+     "coast": 135663
+    },
+    {
+     "rank": 2,
+     "name": "Atlantic Ocean",
+     "wp": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
+     "where": "Between Africa and Europe, and the Americas",
+     "area": 85133000,
+     "areapct": 23.5,
+     "vol": 310410900,
+     "volpct": 23.3,
+     "depth": 3646,
+     "coast": 111866
+    },
+    {
+     "rank": 3,
+     "name": "Indian Ocean",
+     "wp": "https://en.wikipedia.org/wiki/Indian_Ocean",
+     "where": "Between Africa, Australia, and the Indian Subcontinent",
+     "area": 70560000,
+     "areapct": 19.5,
+     "vol": 264000000,
+     "volpct": 19.8,
+     "depth": 3741,
+     "coast": 66526
+    },
+    {
+     "rank": 4,
+     "name": "Southern (Antarctic) Ocean",
+     "wp": "https://en.wikipedia.org/wiki/Southern_Ocean",
+     "where": "Between Antarctica and the Atlantic, Indian, and Pacific oceans. Sometimes considered an extension of the three oceans.",
+     "area": 21960000,
+     "areapct": 6.1,
+     "vol": 71800000,
+     "volpct": 5.4,
+     "depth": 3270,
+     "coast": 17968
+    },
+    {
+     "rank": 5,
+     "name": "Arctic Ocean",
+     "wp": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+     "where": "Between northern Eurasia and Northern America in the Arctic. Sometimes considered a marginal sea of the Atlantic.",
+     "area": 15558000,
+     "areapct": 4.3,
+     "vol": 18750000,
+     "volpct": 1.4,
+     "depth": 1205,
+     "coast": 45389
+    }
+   ]
+  },
+  {
+   "id": "tr-depths",
+   "heading": "How deep the seafloor lies",
+   "note": "The area of seafloor in each depth band, from the shallow shelves to the deepest trenches.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "band",
+     "label": "Depth band"
+    },
+    {
+     "k": "area",
+     "label": "Seafloor area (km²)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "pctlabel",
+     "label": "Share of seafloor"
+    }
+   ],
+   "rows": [
+    {
+     "band": "0 to 200 m",
+     "area": 26402000,
+     "pct": 7.3,
+     "pctlabel": "7.30%"
+    },
+    {
+     "band": "201 to 1000 m",
+     "area": 15848000,
+     "pct": 4.38,
+     "pctlabel": "4.38%"
+    },
+    {
+     "band": "1001 to 4000 m",
+     "area": 127423000,
+     "pct": 35.22,
+     "pctlabel": "35.22%"
+    },
+    {
+     "band": "4001 to 6000 m",
+     "area": 188395000,
+     "pct": 52.08,
+     "pctlabel": "52.08%"
+    },
+    {
+     "band": "6001 to 7000 m",
+     "area": 3207000,
+     "pct": 0.89,
+     "pctlabel": "0.89%"
+    },
+    {
+     "band": "7001 to 8000 m",
+     "area": 320000,
+     "pct": 0.09,
+     "pctlabel": "0.09%"
+    },
+    {
+     "band": "8001 to 9000 m",
+     "area": 111000,
+     "pct": 0.03,
+     "pctlabel": "0.03%"
+    },
+    {
+     "band": "9000 to 10,000 m",
+     "area": 37000,
+     "pct": 0.01,
+     "pctlabel": "0.01%"
+    },
+    {
+     "band": "Below 10,000 m",
+     "area": 2000,
+     "pct": null,
+     "pctlabel": "<0.01%"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "earth-lakes.html",
+   "Great Lakes of the World"
+  ],
+  [
+   "earth-islands.html",
+   "Islands of the World"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Ocean",
+   "https://en.wikipedia.org/wiki/Ocean"
+  ]
+ ]
+}

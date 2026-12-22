@@ -1,0 +1,175 @@
+{
+ "slug": "earth-seven-summits",
+ "wing": 10,
+ "title": "The Seven Summits",
+ "desc": "The highest summit of each continent, as climbers count them on the Bass, Messner and Hackett lists, with height, prominence and first ascent.",
+ "read": "22 December 2026",
+ "lede": "On 30 April 1985 Richard Bass became the first climber to reach the highest summit on all seven continents. Climbers disagree on Europe and on Australia, so three lists are in use, and between them they name 9 summits, from Everest at 8,849 metres to Mount Kosciuszko at 2,228 metres.",
+ "notice": "Figures come from the English Wikipedia article Seven Summits (revision of 9 December 2026), read on 22 December 2026. The Bass list counts Mount Kosciuszko for Australia, the Messner list counts Puncak Jaya instead, and the Hackett list counts Mont Blanc for Europe. Kilimanjaro stands alone and belongs to no range, and Mount Vinson is in Antarctica, which belongs to no country, so those cells are empty.",
+ "tables": [
+  {
+   "id": "tr-seven",
+   "heading": "Every summit on the three lists",
+   "note": "The last column shows which of the three lists name each summit. Tap a heading to sort.",
+   "sort": "elev",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Summit",
+     "link": "wp"
+    },
+    {
+     "k": "cont",
+     "label": "Continent"
+    },
+    {
+     "k": "elev",
+     "label": "Height (m)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "prom",
+     "label": "Prominence (m)",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "range",
+     "label": "Range"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "first",
+     "label": "First ascent",
+     "num": true,
+     "best": "min"
+    },
+    {
+     "k": "lists",
+     "label": "On the list of"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Mount Everest",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Everest",
+     "elev": 8849,
+     "prom": 8849,
+     "cont": "Asia",
+     "range": "Himalayas",
+     "country": "China, Nepal",
+     "first": 1953,
+     "lists": "Bass, Messner, Hackett"
+    },
+    {
+     "name": "Aconcagua",
+     "wp": "https://en.wikipedia.org/wiki/Aconcagua",
+     "elev": 6961,
+     "prom": 6961,
+     "cont": "South America",
+     "range": "Andes",
+     "country": "Argentina",
+     "first": 1897,
+     "lists": "Bass, Messner, Hackett"
+    },
+    {
+     "name": "Denali",
+     "wp": "https://en.wikipedia.org/wiki/Denali",
+     "elev": 6194,
+     "prom": 6144,
+     "cont": "North America",
+     "range": "Alaska Range",
+     "country": "United States",
+     "first": 1913,
+     "lists": "Bass, Messner, Hackett"
+    },
+    {
+     "name": "Kilimanjaro",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+     "elev": 5895,
+     "prom": 5885,
+     "cont": "Africa",
+     "range": "",
+     "country": "Tanzania",
+     "first": 1889,
+     "lists": "Bass, Messner, Hackett"
+    },
+    {
+     "name": "Mount Elbrus",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+     "elev": 5642,
+     "prom": 4741,
+     "cont": "Europe",
+     "range": "Caucasus Mountains",
+     "country": "Russia",
+     "first": 1874,
+     "lists": "Bass, Messner"
+    },
+    {
+     "name": "Mount Vinson",
+     "wp": "https://en.wikipedia.org/wiki/Vinson_Massif",
+     "elev": 4892,
+     "prom": 4892,
+     "cont": "Antarctica",
+     "range": "Sentinel Range",
+     "country": "",
+     "first": 1966,
+     "lists": "Bass, Messner, Hackett"
+    },
+    {
+     "name": "Puncak Jaya",
+     "wp": "https://en.wikipedia.org/wiki/Puncak_Jaya",
+     "elev": 4884,
+     "prom": 4884,
+     "cont": "Australia",
+     "range": "Sudirman Range",
+     "country": "Indonesia",
+     "first": 1962,
+     "lists": "Messner"
+    },
+    {
+     "name": "Mont Blanc",
+     "wp": "https://en.wikipedia.org/wiki/Mont_Blanc",
+     "elev": 4810,
+     "prom": 4696,
+     "cont": "Europe",
+     "range": "Alps",
+     "country": "France, Italy",
+     "first": 1786,
+     "lists": "Hackett"
+    },
+    {
+     "name": "Mount Kosciuszko",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Kosciuszko",
+     "elev": 2228,
+     "prom": 2228,
+     "cont": "Australia",
+     "range": "Great Dividing Range",
+     "country": "Australia",
+     "first": 1840,
+     "lists": "Bass, Hackett"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "earth-summits-8000.html",
+   "Summits Above 8,000 Metres"
+  ],
+  [
+   "earth-trenches.html",
+   "The Deepest Trenches"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Seven Summits",
+   "https://en.wikipedia.org/wiki/Seven_Summits"
+  ]
+ ]
+}
