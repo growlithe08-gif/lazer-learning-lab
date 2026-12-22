@@ -2431,12 +2431,10 @@ function renderF1(root) {
     <h3 class="ally-sub">World champions, season by season</h3>
     <div class="sport-table-wrap"><table class="sport-table"><thead><tr><th>Season</th><th>Drivers' champion</th><th>Constructors' champion</th></tr></thead><tbody>${champRows}</tbody></table></div>
     <h3 class="ally-sub">Formula 1 circuit explorer</h3>
-    <div class="calendar-view-switch" role="group" aria-label="Circuit browsing mode"><button type="button" class="btn" id="f1-calendar-mode" aria-pressed="false">On the 2026 calendar</button><button type="button" class="btn" id="f1-all-mode" aria-pressed="true">All countries · historical circuits</button></div>
-    <p class="sport-note" id="f1-calendar-description">Browse all former and current Grand Prix circuits by country. Choose “On the 2026 calendar” for the official race order.</p>
-    <p class="sport-note"><a href="https://www.formula1.com/en/racing/2026" target="_blank" rel="noopener noreferrer">Official 2026 race calendar ↗</a> · This calendar is a dated 2026 snapshot, not live race results.</p>
+    <p class="sport-note">Every Formula 1 World Championship circuit, 1950 to the 2026 Abu Dhabi Grand Prix, in one list. Choose a country to narrow it. Where a circuit was raced only once, the card names that year's winner. Lap length, turns and race laps are listed by year only where they changed.</p>
     <h3 class="ally-sub">Circuits around the world (${D.circuits.length})</h3>
     <div class="sport-controls">
-      <label>Country <select id="f1-country" class="sport-select"><option value="">All countries</option><option value="__cal2026">📅 2026 calendar · all 23 rounds in race order</option>${(window.LLL_F1DB&&window.LLL_F1DB.seasons)?`<optgroup label="Race order by season (F1DB)">${window.LLL_F1DB.seasons.map(s=>s[0]).filter(y=>y!==2026).sort((a,b)=>b-a).map(y=>`<option value="__cal${y}">📅 ${y} · rounds in race order</option>`).join('')}</optgroup>`:''}${countries.map(c => `<option value="${c}">${(countryByCode(c) || { name: c }).name}</option>`).join('')}</select></label>
+      <label>Country <select id="f1-country" class="sport-select"><option value="">All countries</option>${countries.map(c => `<option value="${c}">${(countryByCode(c) || { name: c }).name}</option>`).join('')}</select></label>
       <input type="text" id="f1-find" class="search-input" placeholder="Search circuits…">
     </div>
     <div class="calendar-view-switch" role="group" aria-label="Sort circuits"><span class="sport-dim">Sort:</span><button type="button" class="btn" id="f1-sort-az" aria-pressed="true">Alphabetical (A–Z)</button><button type="button" class="btn" id="f1-sort-chrono" aria-pressed="false">Chronological (first Grand Prix)</button></div>
@@ -2490,57 +2488,40 @@ function renderF1(root) {
     return gpTitleCache[c.id]=t;
   }
   let sortMode='az';
-  let calendarMode=false;
-  const calendarButton=root.querySelector('#f1-calendar-mode');
-  const allButton=root.querySelector('#f1-all-mode');
-  const description=root.querySelector('#f1-calendar-description');
-  function setCalendarMode(on){
-    calendarMode=on; calendarButton.setAttribute('aria-pressed',String(on));allButton.setAttribute('aria-pressed',String(!on));
-    sel.value=on?'__cal2026':(sel.value==='__cal2026'?'':sel.value);
-    description.textContent=on?'Showing all 23 rounds in official 2026 order. Each circuit opens its own photo, winner history and map link.':'Browse all former and current Grand Prix circuits by country. Choose “On the 2026 calendar” for the official race order.';
-    draw();
-  }
   const sortAz=root.querySelector('#f1-sort-az'),sortCh=root.querySelector('#f1-sort-chrono');
   function setSort(m){sortMode=m;sortAz.setAttribute('aria-pressed',String(m==='az'));sortCh.setAttribute('aria-pressed',String(m==='chrono'));draw()}
   sortAz.addEventListener('click',()=>setSort('az'));sortCh.addEventListener('click',()=>setSort('chrono'));
-  calendarButton.addEventListener('click',()=>setCalendarMode(true));
-  allButton.addEventListener('click',()=>setCalendarMode(false));
-  /* T18: every season's round-by-round track order, read from F1DB races (round, date, circuit) when that dataset is on the page */
-  function yearCalendar(y){const F=window.LLL_F1DB;if(!F)return null;return F.races.filter(r=>r[1]===y&&r[5]>=0).sort((a,b)=>a[2]-b[2]).map(r=>{const id=F.circ[r[5]][0];const m=D.circuits.find(c=>c.id===id);return m?{...m,calendarRound:r[2],calendarDate:r[3],calendarYear:y,calendarCount:0,calendarGp:r[13]||''}:null}).filter(Boolean).map((c,i,a)=>(c.calendarCount=a.length,c));}
+  const yrs=c=>[...new Set(c.winners.map(w=>w[0]))];
+  function layoutHTML(c){
+    const L=(window.LLL_F1_LAYOUTS||{})[c.id]||{};let h='';
+    if(L.lay){h+=`<div><dt>Lap and turns by year</dt><dd>${L.lay.map(x=>`${x[0]} km, ${x[1]} turns <span class="sport-dim">(${x[2]})</span>`).join('<br>')}</dd></div>`}
+    else if(c.length){h+=`<div><dt>Lap</dt><dd>${c.length} km${c.turns?`, ${c.turns} turns`:''}</dd></div>`}
+    if(L.laps)h+=`<div><dt>Race laps by year</dt><dd>${L.laps.map(x=>`${x[0]} <span class="sport-dim">(${x[1]})</span>`).join('<br>')}</dd></div>`;
+    return h;
+  }
   function draw() {
     const q = find.value.trim().toLowerCase();
-    const ym=/^__cal(\d{4})$/.exec(sel.value), yr=ym&&ym[1]!=='2026'?+ym[1]:null, yList=yr?yearCalendar(yr):null;
-    if(yList){const sorted=yList;const list=sorted.filter(c=>!q||(gpTitle(c)+' '+c.name+' '+c.fullName+' '+c.place+' '+c.countryName).toLowerCase().includes(q));
-      description.dataset.mode='__cal'+yr;description.textContent='Showing the '+yr+' season: every round in race order, with its official race name and date, from F1DB (CC BY 4.0). Choose All countries to see each circuit’s full winner history.';
-      grid.innerHTML=list.map(c=>`<article id="f1-circuit-${c.id}" class="circuit-card" tabindex="-1">${circuitPhotoHTML(c)}<div class="circuit-round-number">Round ${c.calendarRound} of ${c.calendarCount} · ${new Date(c.calendarDate+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}</div><h4>${c.calendarGp||gpTitle(c)}</h4><p class="circuit-sub">${c.fullName}</p><p class="circuit-place">${sportChip(c.country, c.countryName)} <span>${c.place}</span></p><a class="circuit-map" href="map.html?circuit=${c.id}">📍 See it on the map</a></article>`).join('')||'<p>No circuits match.</p>';
-      const cnt=root.querySelector('#f1-count');if(cnt)cnt.textContent=list.length+' rounds shown in '+yr+' race order.';return;}
-    if(!calendarMode&&/^__cal/.test(description.dataset.mode||''))description.textContent='Browse all former and current Grand Prix circuits by country. Choose “On the 2026 calendar” for the official race order.';
-    description.dataset.mode='';
-    const baseList = calendarMode ? calendar2026.map(([id,date],i)=>{
-      const match=D.circuits.find(c=>c.id===id);
-      return match ? {...match,calendarRound:i+1,calendarDate:date} : null;
-    }).filter(Boolean) : D.circuits;
-    const sorted = calendarMode ? baseList : baseList.slice().sort((a,b)=>sortMode==='chrono'?((a.first||9999)-(b.first||9999)||gpTitle(a).localeCompare(gpTitle(b))):(gpTitle(a).localeCompare(gpTitle(b),'en')||a.fullName.localeCompare(b.fullName)));
-    const list = sorted.filter(c => (!sel.value || sel.value === '__cal2026' || c.country === sel.value) && (!q || (gpTitle(c) + ' ' + c.name + ' ' + c.fullName + ' ' + c.place + ' ' + c.countryName).toLowerCase().includes(q)));
+    const baseList = D.circuits;
+    const sorted = baseList.slice().sort((a,b)=>sortMode==='chrono'?((a.first||9999)-(b.first||9999)||gpTitle(a).localeCompare(gpTitle(b))):(gpTitle(a).localeCompare(gpTitle(b),'en')||a.fullName.localeCompare(b.fullName)));
+    const list = sorted.filter(c => (!sel.value || c.country === sel.value) && (!q || (gpTitle(c) + ' ' + c.name + ' ' + c.fullName + ' ' + c.place + ' ' + c.countryName).toLowerCase().includes(q)));
     grid.innerHTML = list.map(c => `
       <article id="f1-circuit-${c.id}" class="circuit-card${c.on2026 ? ' on-cal' : ''}" tabindex="-1">
         ${circuitPhotoHTML(c)}
-        ${calendarMode?`<div class="circuit-round-number">Round ${c.calendarRound} of 23 · ${c.calendarDate}, 2026</div>`:''}
         <h4>${gpTitle(c)}</h4>
         <p class="circuit-sub">${c.fullName}</p>
         <p class="circuit-place">${sportChip(c.country, c.countryName)} <span>${c.place}</span></p>
         <dl>
-          <div><dt>Grands Prix</dt><dd>${c.races}${c.first ? ` (${c.first}${c.last !== c.first ? ' to ' + c.last : ''})` : ''}</dd></div>
-          ${c.length ? `<div><dt>Lap</dt><dd>${c.length} km${c.turns ? `, ${c.turns} turns` : ''}</dd></div>` : ''}
+          ${layoutHTML(c)}
+          ${c.winners.length && yrs(c).length===1 ? c.winners.map(w=>`<div><dt>Winner, ${w[0]}</dt><dd><button type="button" class="ath-name-link" data-ath="f1" data-ath-name="${w[2]}">${w[2]}</button> (${w[3]})</dd></div>`).join('') : `
           ${c.topDriver ? `<div><dt>Driver, most wins</dt><dd>${f1Ties(c, 2, c.topDriver).map(n => `<button type="button" class="ath-name-link" data-ath="f1" data-ath-name="${n}">${n}</button>`).join(' and ')} (${c.topDriver[1]}${f1Ties(c, 2, c.topDriver).length > 1 ? ' each' : ''})</dd></div>` : ''}
           ${c.topTeam ? `<div><dt>Constructor, most wins</dt><dd>${f1Ties(c, 3, c.topTeam).join(' and ')} (${c.topTeam[1]}${f1Ties(c, 3, c.topTeam).length > 1 ? ' each' : ''})</dd></div>` : ''}
-          ${c.winners.length ? `<div><dt>Most recent winner</dt><dd><button type="button" class="ath-name-link" data-ath="f1" data-ath-name="${c.winners[c.winners.length-1][2]}">${c.winners[c.winners.length-1][2]}</button> (${c.winners[c.winners.length-1][0]})</dd></div>` : ''}
+          ${c.winners.length ? `<div><dt>Most recent winner</dt><dd><button type="button" class="ath-name-link" data-ath="f1" data-ath-name="${c.winners[c.winners.length-1][2]}">${c.winners[c.winners.length-1][2]}</button> (${c.winners[c.winners.length-1][0]})</dd></div>` : ''}`}
         </dl>
         ${c.on2026 ? '<span class="circuit-badge">On the 2026 calendar</span>' : ''}
         ${c.winners.length ? `<details data-cid="${c.id}"><summary>Every winner (${c.winners.length})</summary></details>` : '<p class="sport-dim">No race held here yet.</p>'}
         <a class="circuit-map" href="map.html?circuit=${c.id}">📍 See it on the map</a>
       </article>`).join('') || '<p>No circuits match.</p>';
-    const cnt=root.querySelector('#f1-count');if(cnt)cnt.textContent=list.length+' of '+D.circuits.length+' circuits shown'+(calendarMode?' in 2026 race order.':(sortMode==='chrono'?', ordered by the year of their first Formula 1 World Championship Grand Prix.':', in alphabetical order of Grand Prix title.'));
+    const cnt=root.querySelector('#f1-count');if(cnt)cnt.textContent=list.length+' of '+D.circuits.length+' circuits shown'+(sortMode==='chrono'?', ordered by the year of their first Formula 1 World Championship Grand Prix.':', in alphabetical order of Grand Prix title.');
   }
   /* winners tables are built when a card is opened (a page of ~75 circuits would otherwise create thousands of rows up front) */
   grid.addEventListener('toggle', e => {
@@ -2548,7 +2529,7 @@ function renderF1(root) {
     const c = D.circuits.find(x => x.id === d.dataset.cid); if (!c) return;
     d.insertAdjacentHTML('beforeend', `<table class="sport-table mini"><tbody>${c.winners.slice().reverse().map(w => `<tr><td>${w[0]}</td><td><button type="button" class="ath-name-link" data-ath="f1" data-ath-name="${w[2]}">${w[2]}</button></td><td class="sport-dim">${w[3]}</td></tr>`).join('')}</tbody></table>`);
   }, true);
-  sel.addEventListener('change', () => { if (sel.value === '__cal2026') setCalendarMode(true); else if (calendarMode) setCalendarMode(false); else draw(); });
+  sel.addEventListener('change', draw);
   find.addEventListener('input', draw); draw();
   // Linked wins/podiums open the exact circuit card, including former circuits.
   const requested = new URLSearchParams(location.search).get('circuit');

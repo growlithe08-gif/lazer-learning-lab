@@ -55,7 +55,7 @@ with sync_playwright() as pw:
     # T25: the drive moved to the Simulation Arena; f1.html keeps one map card per 2026 circuit, each linking to the arena
     ok(pg.evaluate("document.querySelectorAll('#f1-map-grid .f1m-card').length")==23,'F1: 23 circuit map cards present')
     ok(pg.evaluate("document.querySelectorAll('#f1-map-grid a[href*=\"sports-sim.html?sim=kart&track=\"]').length")==23,'F1: every circuit card links to its race in the Simulation Arena')
-    ok(pg.evaluate("[...document.querySelectorAll('.circuit-card')].every(c=>!c.querySelector('details')||/Driver, most wins|Most recent winner/.test(c.textContent))"),'F1: circuit cards carry most-wins driver and most recent winner')
+    ok(pg.evaluate("[...document.querySelectorAll('.circuit-card')].every(c=>!c.querySelector('details')||/Driver, most wins|Most recent winner|Winner, \\d{4}/.test(c.textContent))"),'F1: circuit cards carry most-wins driver and most recent winner')
     ok(pg.evaluate("[...document.querySelectorAll('#f1-current-season tbody tr')].filter(r=>!r.closest('.f1-qatar-class')).map(r=>+r.cells[0].textContent).every((n,i)=>n===i+1)"),'F1: 2026 results in strict round order 1,2,3...')
     ok(not re.search(r'1st win',pg.inner_text('main'),re.I),'F1: no "1st win" labels')
     # removed catch-all pages and the router

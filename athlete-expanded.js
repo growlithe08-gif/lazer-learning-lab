@@ -66,7 +66,7 @@
     var Y = (typeof F1_DRIVER_YEARS !== 'undefined' && F1_DRIVER_YEARS) || {}, yr = 2026, pos = null, pts = 0, w = 0, p = 0, teams = [];
     Object.keys(Y).forEach(function (t) { (Y[t][name] || []).forEach(function (x) { if (x[0] === yr) { pts += x[2]; w += x[3]; p += x[4]; if (x[1]) pos = x[1]; teams.push(t); } }); });
     if (!teams.length) return '<p class="sport-dim">' + esc(name) + ' has no ' + yr + ' Formula 1 entry in the Databank. All-time figures are in the table above.</p>';
-    var rows = [['Wins', w, d.wins], ['Podiums', p, d.pods.length], ['Championship', pos ? 'P' + pos : 'Not classified', d.titles.length + (d.titles.length === 1 ? ' title' : ' titles')], ['Points scored', pts, 'Not in the F1DB dataset']];
+    var rows = [['Wins', w, d.wins], ['Podiums', p, d.pods.length], ['Championship', pos ? 'P' + pos : 'Not classified', d.titles.length + (d.titles.length === 1 ? ' title' : ' titles')], ['Points scored', pts, (d && d.pts != null ? (Math.round(d.pts * 100) / 100).toLocaleString('en-GB') : 0)]];
     return '<div class="sport-table-wrap"><table class="sport-table"><thead><tr><th></th><th>' + yr + ' season</th><th>All-time</th></tr></thead><tbody>' + rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join('') + '</tbody></table></div><p class="sport-dim">' + yr + ' totals include sprint points; teams: ' + esc(teams.filter(function (t, i) { return teams.indexOf(t) === i; }).join(', ')) + '. Source: F1DB via the lab Databank, through round 23.</p>';
   }
   function homeVenue(d, sec) {

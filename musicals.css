@@ -73,3 +73,12 @@ body.mu-open{overflow:hidden}
 
 .mu-scene{display:flex;flex-direction:column;gap:.4rem}.mu-scene-ctx{margin:0;font-size:.78rem;line-height:1.45;opacity:.92}.mu-ph figcaption{font-size:.72rem}
 @media(max-width:700px){.mu-scenes{grid-template-columns:1fr}}
+
+/* T29 deep dossiers */
+.mu-right h4.mu-act{margin:.9rem 0 .25rem;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:#d8b46a}
+.mu-chars{display:flex;flex-wrap:wrap;gap:.35rem;padding:0;list-style:none}
+.mu-chars li{padding:.2rem .6rem;border:1px solid rgba(216,180,106,.35);border-radius:999px;font-size:.86rem}
+.mu-numbers{margin:.8rem 0;border:1px solid rgba(216,180,106,.3);border-radius:12px;padding:.5rem .9rem}
+.mu-numbers summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:#f6e7c3}
+.mu-numbers ol{margin:.2rem 0 .6rem;padding-left:1.4rem;columns:2 220px;column-gap:1.6rem}
+.mu-numbers li{break-inside:avoid;margin:0 0 .2rem}

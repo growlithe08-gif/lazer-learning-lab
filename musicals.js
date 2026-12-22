@@ -35,6 +35,13 @@
     const notable = cast0.length ? cast0.map(n => `<li><strong>${esc(n[0])}</strong> · ${esc(n[1])}<br><span>${esc(n[2])}</span></li>`).join('') : (m.notable || []).map(n => `<li><strong>${esc(n.performer)}</strong> · ${esc(n.role)}<br><span>${esc(n.note)}</span></li>`).join('')
       || '<li><span>No original cast highlights are filed for this title.</span></li>';
     const songs = (m.songs || []).map(s => `<li>${esc(s)}</li>`).join('');
+    const DP = (window.LLL_MUSICAL_DEEP || {})[m.id];
+    const deepHTML = DP ? `<h3>Act by act</h3>${(DP.acts || []).map(x => `<h4 class="mu-act">${esc(x[0])}</h4><p>${esc(x[1])}</p>`).join('')}`
+      + (DP.context ? `<h3>Setting and context</h3><p>${esc(DP.context)}</p>` : '')
+      + ((DP.characters || []).length ? `<h3>Key characters</h3><ul class="mu-chars">${DP.characters.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : '')
+      + (DP.numbers && Object.keys(DP.numbers).length ? `<details class="mu-numbers"><summary>Musical numbers by act</summary>${Object.keys(DP.numbers).map(k => `<h4 class="mu-act">${esc(k)}</h4><ol>${DP.numbers[k].map(s => `<li>${esc(s)}</li>`).join('')}</ol>`).join('')}</details>` : '')
+      + (DP.legacy ? `<h3>Legacy and impact</h3><p>${esc(DP.legacy)}</p>` : '')
+      + `<p class="mu-note">Dossier written from the English Wikipedia article on ${T && T.url ? `<a href="${esc(T.url)}" target="_blank" rel="noopener noreferrer">${esc(m.title)}</a>` : esc(m.title)}, read 21 December 2026.</p>` : '';
     overlay = document.createElement('div');
     overlay.className = 'mu-screen-wrap'; overlay.setAttribute('role', 'dialog'); overlay.setAttribute('aria-modal', 'true'); overlay.setAttribute('aria-label', m.title + ' synopsis');
     overlay.innerHTML = `
@@ -50,6 +57,7 @@
               <p class="mu-src"><b>Based on:</b> ${esc(m.source)}</p>
               <h3>Synopsis</h3><p>${esc(m.synopsis)}</p>
               <h3>About the show</h3><p>${esc(m.history)}</p>
+              ${deepHTML}
               <h3>Major award wins in our records</h3>${awHTML}<p class="mu-note">Wins only, from our <a href="awards.html">Awards wing</a>. Nominations are not listed in this room.</p>
               <h3>Notable original / iconic cast</h3><ul class="mu-cast">${notable}</ul>
               ${songs ? `<h3>Songs often associated</h3><ul class="mu-songs">${songs}</ul>` : ''}

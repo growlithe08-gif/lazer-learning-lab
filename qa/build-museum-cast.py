@@ -54,6 +54,7 @@ R=[
  (r'cricket','Cricket Umpire','white coat, cap and bat','cap','#f4f2eb','#1e4d8c','bat'),
  (r'mlb|nfl|nba|premier|la-liga|bundesliga|serie-a|ligue|efl|fifa|sports|venues|classic-lab|efl','Head Coach','club jacket, whistle and clipboard','cap','#0f3d2e','#ffd24a','whistle'),
  (r'mythology','Lorekeeper','hooded robe with laurel wreath','laurel','#4a2a6a','#d4af37','scroll'),
+ (r'conqueror','Campaign Historian','navy field coat with brass buttons and a campaign map','beret','#1f2d4a','#d8b46a','map'),  # T29: Conquerors, Empires & Great Campaigns
  (r'time-machine|newtons|chronicle|history','Time Keeper','time-traveller frock coat and pocket hourglass','tophat','#5a3a22','#c89b4a','hourglass'),
  (r'architecture|city|expedition-route','Architect','hard hat and rolled plans','hardhat','#d35400','#fff','blueprint'),
  (r'countries|research-log|map|passport|global|atlas|continental|field-notes|immersive|discovery','Cartographer','trench coat and brass compass','safari','#7a6a4a','#f0e6c8','compass'),

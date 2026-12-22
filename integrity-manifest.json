@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1271,
+"count": 1277,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -299,8 +299,8 @@
 "sha256": "30a00091965c917f796125908eb09a25185beadeecd001fe68b98cb7491e1514"
 },
 "athlete-expanded.js": {
-"bytes": 11289,
-"sha256": "0b0789c1bfb13bca6f5faf3edf46831eb8259f2c21f4b8fe0c7c86d561038c09"
+"bytes": 11346,
+"sha256": "d4acb21685a56451b0cf4f57dbbd1379dea8b2614f5da84fa3809c7dd406486d"
 },
 "athletes.js": {
 "bytes": 65144,
@@ -347,8 +347,8 @@
 "sha256": "c92db8d4c7a6c72381e51f37d60ba0b55d1674398ac3f03cdd4cdc89730a0f82"
 },
 "atrium-wings-data.js": {
-"bytes": 6301,
-"sha256": "34563488bd2c29f43b54e805360d7943548270fd607995c52184badc6caf4f63"
+"bytes": 6348,
+"sha256": "fadb969617187f1e058d399b2b9d67a45cc84771d14f38865de662a4b62f955c"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -1090,6 +1090,22 @@
 "bytes": 4714,
 "sha256": "27817927d175976bd4009cadc12e5cae9e7c76ad532240812981dcb156f70ee4"
 },
+"conquerors-data.js": {
+"bytes": 67776,
+"sha256": "00b1a55b78cf78b48761da2a44a303d115568f67a917083df5145adb0d7c806e"
+},
+"conquerors.css": {
+"bytes": 8922,
+"sha256": "26d55021dea58c4b456e1573eb69b061778563bc72850e72868929539454df92"
+},
+"conquerors.html": {
+"bytes": 11018,
+"sha256": "8dbee343c1e40478eb32b4f9f3ef2711957dded84b8b1c4fed0f3de0871ebc2a"
+},
+"conquerors.js": {
+"bytes": 11858,
+"sha256": "18c58644cbd549eb1863bcaae29b59a9254ca59b22e9ecd1a3973e347ea18ebb"
+},
 "constellation-data.js": {
 "bytes": 9292,
 "sha256": "f036843df810e28547c7111c0e544f3e55b97b508dfca5d93bb9b2a243ed1fb4"
@@ -1263,8 +1279,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 725369,
-"sha256": "9f87019a9d37df8b769399cf8b4689ae473e5c9ece29ff996335913dbc8ba031"
+"bytes": 727000,
+"sha256": "0dbfc2fc8fb21bcab9180548d7d12dfd5fd153c02fdc38cceb69da6b35f4ea45"
 },
 "departures.html": {
 "bytes": 8035,
@@ -1474,6 +1490,10 @@
 "bytes": 3020,
 "sha256": "61137a0522c862de2aa6b2e0a3b837c76495603fd8c529fd589d7102dbc18ba2"
 },
+"f1-circuit-layouts.js": {
+"bytes": 10225,
+"sha256": "f67c0e74116be541300a3415bc7726e613d897440c7d3c5cdeec4a7af04bc90b"
+},
 "f1-circuit-maps-t25.css": {
 "bytes": 1832,
 "sha256": "f5daf3dd9f55144895b47d04377ec646ed4f3efbc782e18fa594f62b8fbfdb2a"
@@ -1508,7 +1528,7 @@
 },
 "f1-driver-years.js": {
 "bytes": 101428,
-"sha256": "17d1035aab5ab7975d1200425e8ffee4b02149acbe952a16544c8102f4a4be49"
+"sha256": "1ad37fd16eb34cabc002e9ff016d517143fc94f1a4c94e50efe3aaec43bbc696"
 },
 "f1-drivers.js": {
 "bytes": 565207,
@@ -1603,8 +1623,8 @@
 "sha256": "62a0159ce46daa44a8ba9f1f0b89e39bbc27f1d4d13d7ad7992c8e8ecefc2f3c"
 },
 "f1.html": {
-"bytes": 19829,
-"sha256": "f542f4c951725ac0e4d4debd08b655dad1201ecc6423c3f82762119dd3dbdade"
+"bytes": 19874,
+"sha256": "a237d72c4303678739b6e73cce63a62c770e3fe30091de572443318198641a20"
 },
 "fact-or-fiction-bank.js": {
 "bytes": 2278,
@@ -1671,8 +1691,8 @@
 "sha256": "77626713ff619b3f07fce615861b3efd1acd0b9033e263d7f3b93c9924746250"
 },
 "fifa-world-cup.html": {
-"bytes": 15266,
-"sha256": "d1d766df8caf98667287eba9cca028602290b07b5e6bf9ca8b6a2fb670bc36af"
+"bytes": 15318,
+"sha256": "76de34e296ecdad70a3a0bb29f9fad64b2ce892b0b0bb2b196a55e7c82b89453"
 },
 "figure-bios.js": {
 "bytes": 29443,
@@ -2031,8 +2051,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 13665,
-"sha256": "4ee0a2157621e631fd149104d920102834df8a3e1bd0ef5dec7edcccbd14eefe"
+"bytes": 13753,
+"sha256": "3c6aa86706dc9df0579c8b48a760dbc40dc277a1200154a64772609a6a92c486"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2168,7 +2188,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "5dbf7dd10255b394581652e6213bb499ba71082689d50bd75e983c32d0fbccd8"
+"sha256": "b2e2380484032b702ec3cf6de125a7d00a988b4e7bbe2822321e5da85e285a59"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2251,8 +2271,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 80709,
-"sha256": "48260bbbb4be9669690be4c8a5e57cbd0a6f3edcf5495e5e76d2a92168e15235"
+"bytes": 80818,
+"sha256": "3244a3e793003cbaa4e012661bce50203540f25a2ffa7cc105e266f4a1150fcb"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -2827,8 +2847,8 @@
 "sha256": "b91199401b3736dfa5d8c3812e9f5ca1e5ff6f3ef6a3b3e5d26f0a9dc1bffde9"
 },
 "museum-cast-data.js": {
-"bytes": 52979,
-"sha256": "1a11fdfe2ff6a509ef932db75549413d312d5b28913ff9730ebdb0893a862691"
+"bytes": 53418,
+"sha256": "2611e0cd3ac2486f4a7f5fd56cf1ed1abc0e804671128423c8117cdc24382c26"
 },
 "museum-cast.css": {
 "bytes": 8929,
@@ -2939,8 +2959,8 @@
 "sha256": "44ea14485c3b26745de5fb23282d10a775185e02123d378052e14ca6611b2a0d"
 },
 "museum-room-index.js": {
-"bytes": 43688,
-"sha256": "6aa1f154399aa23665724d41d8781d35737b603d57c76ff7f7377adc17548504"
+"bytes": 44083,
+"sha256": "5ba3947ae87ceeb3f1c24fec8795689dd696c08a799c272967a3eb548f848a1c"
 },
 "musicals-awards-data.js": {
 "bytes": 9642,
@@ -2949,6 +2969,10 @@
 "musicals-data.js": {
 "bytes": 8826,
 "sha256": "1ed5b69d429f686d315ce43d9ad07f5653b388666b7619898dc8ccd57fecbfa9"
+},
+"musicals-deep-data.js": {
+"bytes": 177309,
+"sha256": "e7d7950b57ad5539d64cf24c6b4f7475c7cf2144893de44bfd708a6f6bbf8cd5"
 },
 "musicals-dossier-data.js": {
 "bytes": 6617,
@@ -2979,16 +3003,16 @@
 "sha256": "f0a338baaa70d34d157557225526b4c728bdf40a671e464b18cd3f95ec111269"
 },
 "musicals.css": {
-"bytes": 7057,
-"sha256": "fd771430e079170456a1f7b1dd6d07f868366db053c2a84a3d4fd67b1a96faae"
+"bytes": 7749,
+"sha256": "a1445f121301d635d347be752965d2597341ec2725e11d2eac245e495f40c4e4"
 },
 "musicals.html": {
-"bytes": 6516,
-"sha256": "925749785aab63933aeb6f6b067287b3462aafd7b9cc031e81582b2fa6885d85"
+"bytes": 6561,
+"sha256": "523a7c10b50be1b74913989f67fc7f6620fc12654b98158c111d2cc53bb1cf7c"
 },
 "musicals.js": {
-"bytes": 7381,
-"sha256": "2892a171d9b7157d1f5e44c66b15488335a5aaf933922417d677c9c7c75d1379"
+"bytes": 8448,
+"sha256": "090a9975373508671ea9eeb41cc03b6cc5ea7ba568d71013f7dda14e28942c01"
 },
 "mythology-archive-data.js": {
 "bytes": 33453,
@@ -3867,8 +3891,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 72226,
-"sha256": "6cb6037279246546a7dbcdb7cf9dfee40bcc93cb51b859dffdd93903647c33fb"
+"bytes": 73040,
+"sha256": "421614f1cf13d90ae57c0cf2efaeb22df89630f162e5dde8aa8c54ce7195d944"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -3995,8 +4019,8 @@
 "sha256": "fa69df48cdda537665a09b65e13575408e2d456c93cabf8a60180370ecb4f6d6"
 },
 "people.html": {
-"bytes": 5390,
-"sha256": "c22c84085f47b93e7cacf81a32ffb3c6bcad97bc6b1101ef4be8218888e9542a"
+"bytes": 5593,
+"sha256": "c27987309b0c98c9856da43f78a652dc978bc1f0a517a09843a22da7ca0467c9"
 },
 "people.js": {
 "bytes": 12049,
@@ -4015,8 +4039,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 8188326,
-"sha256": "1abcc3a51c135c4c8498be2fa8620eaff28b4d8a57cb7b62abf753626286e7d3"
+"bytes": 8403666,
+"sha256": "a409fdf596fb13c40e865101ffa46c38c16d69b19d2939c80a0748839099cb93"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -4059,8 +4083,8 @@
 "sha256": "c8f9c3a1b18415933e6919be36ac3d4a091ca9e7974aca82e3e731b5bba64004"
 },
 "policy.html": {
-"bytes": 31802,
-"sha256": "d1b3e9d003af025ed748cf47343676a0fa8241096621d53fdca8a738e84cbb1b"
+"bytes": 32874,
+"sha256": "3ade4f89c8b83eefe8b70e2994d8e7a6e37edbd86c025852923a84e23a7d3cb0"
 },
 "premier-league.html": {
 "bytes": 15339,
@@ -4131,8 +4155,8 @@
 "sha256": "180c57de3649e32cdba08f2b516ed847679376497988d814a49fa621af5e05af"
 },
 "room-descriptions.js": {
-"bytes": 15782,
-"sha256": "02f4adb01be28a3b30af4fef8e1fd9b1fc12e086c111dafe4ed29eca9ad202b8"
+"bytes": 16214,
+"sha256": "0e9a4e378a7e4e5e212a6f4f0f65bec42b010aea60e177fdff8afd7eb8191920"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -4155,8 +4179,8 @@
 "sha256": "41a40250ed419f03ad93d7a09b13acb58d0c1727f0d9b12bdd5c31b89e1b14fe"
 },
 "script.js": {
-"bytes": 188965,
-"sha256": "0a0ccdb48fe1855c9facdf5bd1eb95c978dfcaca3bab4aa014dd225d608ff29c"
+"bytes": 185325,
+"sha256": "53e82cead0676ab28b640efc75062852da75249d872f41d3f245bb7967138db7"
 },
 "serie-a.html": {
 "bytes": 15182,
@@ -4167,8 +4191,8 @@
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 33190,
-"sha256": "ccead76fbb969eb439a4e26757e007d0f3b77182c84a570496057d759010b8ea"
+"bytes": 33399,
+"sha256": "2d339b2b93c1b6bb6d4adbcc841912e7ead00bf03365fa0aa4f926ee09075a5e"
 },
 "solar-system.html": {
 "bytes": 7560,
@@ -4259,8 +4283,8 @@
 "sha256": "6070a06eecb49d4dbb6924b575c0f1e27044ba9880a3de086a0c004cbfc61409"
 },
 "sports-data.js": {
-"bytes": 150136,
-"sha256": "88ca505b52bad1f822a422a25a33ffe89a733cc428d41329efff861712865d0f"
+"bytes": 150183,
+"sha256": "92ed6d9f0e4327031acd9e424b9a2e9e5d702e1e49462c71dd4316355fb18234"
 },
 "sports-deeplink.js": {
 "bytes": 3222,
@@ -4511,8 +4535,8 @@
 "sha256": "497ae88af5dbb56ddabf2696ddf4629dafd693d13a7f8e0913b61abd8dd6f766"
 },
 "syllabus-index.js": {
-"bytes": 50038,
-"sha256": "3ef2b69d75ec772eb182b99cc692f30a1dbfdcaa994d4ecf404d38e14f939a98"
+"bytes": 50534,
+"sha256": "263acb4f05262493ffd8164571f8a2bc01da05dd324c66cb6298e2555cefa5ce"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -4607,8 +4631,8 @@
 "sha256": "487fe3f6b477dfcc0ace10e1307b952b4a4b7383e1528d1b787b3011056fedd5"
 },
 "time-machine.html": {
-"bytes": 14985,
-"sha256": "0ec1b42b16380cae926ce8acb9faf4200f182dbc904bc7bf946579bfa694de8e"
+"bytes": 15188,
+"sha256": "87308aecb44db50bb19c64a1f8617d2af947c3c1cb4024f55eb9961c5cb950ad"
 },
 "time-orchard.css": {
 "bytes": 5865,
@@ -4687,8 +4711,8 @@
 "sha256": "3fe0fef2a096af497d55ba2808e48a6db5e0d877172065983ceb617d6df715b3"
 },
 "venue-profile.js": {
-"bytes": 8339,
-"sha256": "30f5d2ec26ace529cd4f3fefef80637c6ec387aa2cbd478859de1db05b0b80c9"
+"bytes": 9039,
+"sha256": "d72cd39f121ecf5c813929934fca67346a8194d4c4a389f0d853a0f82a9769c4"
 },
 "venues-atlas.html": {
 "bytes": 6294,

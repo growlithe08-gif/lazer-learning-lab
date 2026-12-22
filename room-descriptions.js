@@ -155,6 +155,11 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Slide a window across more than four millennia. Every stop comes from the Time Machine’s existing catalogue — compare two moments and see the span between them.",
     youWill: ["Move the corridor window through time", "Compare two historical stops", "Open source-backed event notes"]
   },
+  "conquerors.html": {
+    wing: 2, title: "Conquerors, Empires & Great Campaigns",
+    summary: "Twenty-eight rulers and commanders on one world map, with their peak territory, armies, funding, death tolls, reforms, harms, falls and deaths, all from cited sources.",
+    youWill: ["Compare empires at their peak in km² and square miles", "Read the 60-battle ledger with strengths and losses", "Set two leaders side by side"]
+  },
   "lost-worlds.html": {
     wing: 2, title: "Lost Worlds",
     summary: "Dossiers of places that thrived, transformed, or vanished from everyday maps — cities, civilisations and landscapes held as field notes, not empty shells.",
