@@ -87,6 +87,9 @@ HOOKS = {
  'culture-culinary': 'Chilli peppers, tomatoes and potatoes all come from the Americas. How did the world\'s cuisines meet?',
  # 10 Earth, Oceans & Climate
  'astral': 'Earth\'s seasons come from its tilted axis, not from its distance to the Sun. How does the planet move through a year?',
+ 'earth-summits-8000': 'Every summit on Earth higher than 8,000 metres stands in the Himalaya or the Karakoram of Asia. How do they compare?',
+ 'earth-islands': 'Greenland is almost three times the size of New Guinea, the next largest island. Where does your nearest big island rank?',
+ 'earth-rivers': 'The Amazon carries more water to the sea than any other river, yet the Nile is usually measured as the longer one. Which rivers run farthest?',
  # 11 Human Body, Mind & Medicine
  'anatomy': 'An adult human skeleton has 206 bones, and a newborn has more. Where do the extra bones go?',
  'conditions': 'Some conditions are named after the doctors who first described them. How are diseases told apart?',

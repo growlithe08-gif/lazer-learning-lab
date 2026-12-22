@@ -169,7 +169,7 @@ ROOMS = {
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam',
     9: 'michelin flavour-lab culture-culinary',
-    10: 'astral',
+    10: 'astral earth-summits-8000 earth-islands earth-rivers',
     11: 'anatomy conditions psychology-lab',
     12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',
     13: 'time-machine chronicle-corridor history-periods',

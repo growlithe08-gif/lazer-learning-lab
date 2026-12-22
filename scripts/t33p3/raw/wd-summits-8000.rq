@@ -1,0 +1,7 @@
+SELECT ?m ?mLabel (MAX(?elev) AS ?e) (SAMPLE(?promv) AS ?prom) (SAMPLE(?rangeL) AS ?range) (GROUP_CONCAT(DISTINCT ?cL; separator=", ") AS ?countries) (SAMPLE(?art) AS ?wp) WHERE {
+  ?m wdt:P31 wd:Q8502; p:P2044 ?st. ?st a wikibase:BestRank; psn:P2044/wikibase:quantityAmount ?elev. FILTER(?elev >= 8000)
+  OPTIONAL { ?m p:P2660 ?ps. ?ps a wikibase:BestRank; psn:P2660/wikibase:quantityAmount ?promv }
+  OPTIONAL { ?m wdt:P4552 ?r. ?r rdfs:label ?rangeL. FILTER(LANG(?rangeL)="en") }
+  OPTIONAL { ?m wdt:P17 ?c. ?c rdfs:label ?cL. FILTER(LANG(?cL)="en") }
+  OPTIONAL { ?art schema:about ?m; schema:isPartOf <https://en.wikipedia.org/> }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } GROUP BY ?m ?mLabel ORDER BY DESC(?e)

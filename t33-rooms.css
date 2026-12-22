@@ -59,3 +59,7 @@
 .rm-links .btn,.rm-links a{min-height:44px;display:inline-flex;align-items:center}
 .rm-th button{min-height:44px}
 .rm-tablewrap:focus-visible{outline:2px solid var(--g,#d8b46a);outline-offset:2px}
+/* T33-P3 table rooms */
+.rm-cap{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rm-sources{font-size:.85rem;color:var(--dim)}.rm-sources li{margin:.2rem 0}
+.rm-tablewrap .lll-tablewrap .rm-table,.rm-tablewrap>.rm-table{min-width:620px}

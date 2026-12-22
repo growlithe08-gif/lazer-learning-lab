@@ -1,0 +1,188 @@
+{
+ "slug": "earth-summits-8000",
+ "wing": 10,
+ "title": "Summits Above 8,000 Metres",
+ "desc": "Every mountain summit higher than 8,000 metres, with its height, prominence, range and countries, from Wikidata.",
+ "read": "22 December 2026",
+ "lede": "All 15 summits above 8,000 metres stand in the Himalaya and Karakoram of Asia. This room lists each one with its height, its prominence (how far it rises above the lowest ground linking it to a higher peak), its range and the countries it stands in. Lhotse Shar rises only 86 metres above the saddle that joins it to a higher neighbour, so it is usually counted as a subsidiary summit rather than one of the fourteen “eight-thousanders”.",
+ "notice": "Every figure comes from Wikidata, read on 22 December 2026: the best-ranked statement for each value, converted by Wikidata to metric units. Names link to each entry’s English Wikipedia article. Where Wikidata gives no value the cell is left empty.",
+ "tables": [
+  {
+   "id": "tr-summits",
+   "heading": "Summits above 8,000 metres",
+   "note": "Tap a column heading to sort. Heights and prominence are in metres.",
+   "sort": "elev",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Summit",
+     "link": "wp"
+    },
+    {
+     "k": "elev",
+     "label": "Height (m)",
+     "num": true,
+     "best": "max",
+     "dec": 2
+    },
+    {
+     "k": "prom",
+     "label": "Prominence (m)",
+     "num": true,
+     "best": "max",
+     "dec": 2
+    },
+    {
+     "k": "range",
+     "label": "Range"
+    },
+    {
+     "k": "countries",
+     "label": "Countries"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Mount Everest",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Everest",
+     "elev": 8848.86,
+     "prom": 8848.86,
+     "range": "Mahalangur Himal",
+     "countries": "China, Nepal"
+    },
+    {
+     "name": "K2",
+     "wp": "https://en.wikipedia.org/wiki/K2",
+     "elev": 8611,
+     "prom": 4020.0,
+     "range": "Baltoro Muztagh",
+     "countries": "Pakistan"
+    },
+    {
+     "name": "Kanchenjunga",
+     "wp": "https://en.wikipedia.org/wiki/Kangchenjunga",
+     "elev": 8586,
+     "prom": 3922.0,
+     "range": "Himalayas",
+     "countries": "India, Nepal"
+    },
+    {
+     "name": "Lhotse",
+     "wp": "https://en.wikipedia.org/wiki/Lhotse",
+     "elev": 8516,
+     "prom": 610.0,
+     "range": "Mahalangur Himal",
+     "countries": "China, Nepal"
+    },
+    {
+     "name": "Makalu",
+     "wp": "https://en.wikipedia.org/wiki/Makalu",
+     "elev": 8485,
+     "prom": 2378.0,
+     "range": "Mahalangur Himal",
+     "countries": "China, Nepal"
+    },
+    {
+     "name": "Lhotse Shar",
+     "wp": "https://en.wikipedia.org/wiki/Lhotse_Shar",
+     "elev": 8383,
+     "prom": 86.0,
+     "range": "Mahalangur Himal",
+     "countries": "China, Nepal"
+    },
+    {
+     "name": "Cho Oyu",
+     "wp": "https://en.wikipedia.org/wiki/Cho_Oyu",
+     "elev": 8188,
+     "prom": 2344.0,
+     "range": "Mahalangur Himal",
+     "countries": "China, Nepal"
+    },
+    {
+     "name": "Dhaulagiri",
+     "wp": "https://en.wikipedia.org/wiki/Dhaulagiri",
+     "elev": 8167,
+     "prom": 3357.0,
+     "range": "Himalayas",
+     "countries": "Nepal"
+    },
+    {
+     "name": "Manaslu",
+     "wp": "https://en.wikipedia.org/wiki/Manaslu",
+     "elev": 8163,
+     "prom": 3092.0,
+     "range": "Mansiri Himal",
+     "countries": "Nepal"
+    },
+    {
+     "name": "Nanga Parbat",
+     "wp": "https://en.wikipedia.org/wiki/Nanga_Parbat",
+     "elev": 8126,
+     "prom": 4608.0,
+     "range": "Himalayas",
+     "countries": "Pakistan"
+    },
+    {
+     "name": "Annapurna I",
+     "wp": "https://en.wikipedia.org/wiki/Annapurna",
+     "elev": 8091,
+     "prom": 2984.0,
+     "range": "Annapurna",
+     "countries": "Nepal"
+    },
+    {
+     "name": "Gasherbrum I",
+     "wp": "https://en.wikipedia.org/wiki/Gasherbrum_I",
+     "elev": 8080,
+     "prom": 2155.0,
+     "range": "Gasherbrum",
+     "countries": "China, Pakistan"
+    },
+    {
+     "name": "Broad Peak",
+     "wp": "https://en.wikipedia.org/wiki/Broad_Peak",
+     "elev": 8051,
+     "prom": 1701.0,
+     "range": "Gasherbrum",
+     "countries": "China, Pakistan"
+    },
+    {
+     "name": "Gasherbrum II",
+     "wp": "https://en.wikipedia.org/wiki/Gasherbrum_II",
+     "elev": 8034,
+     "prom": 1524.0,
+     "range": "Gasherbrum",
+     "countries": "China, Pakistan"
+    },
+    {
+     "name": "Shishapangma",
+     "wp": "https://en.wikipedia.org/wiki/Shishapangma",
+     "elev": 8027,
+     "prom": 2897.0,
+     "range": "Jugal Himal",
+     "countries": "China"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "astral.html",
+   "Astral Earth"
+  ],
+  [
+   "wonders.html",
+   "World Wonders"
+  ]
+ ],
+ "sources": [
+  [
+   "Wikidata Query Service (query saved in the project as scripts/t33p3/raw/wd-summits-8000.rq)",
+   "https://query.wikidata.org/"
+  ],
+  [
+   "English Wikipedia: Eight-thousander",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ]
+ ]
+}
