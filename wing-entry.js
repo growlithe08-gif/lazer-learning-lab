@@ -11,6 +11,8 @@
   var w = null; C.wings.forEach(function (x) { if (x.n === E.n) w = x; });
   if (!w) { unhide(); return; }
   var dist = C.districts[w.district - 1];
+  /* T33-P3 council default: page chips and accents follow the district colour */
+  d.style.setProperty('--lll-dist', dist.color);
   var page = decodeURIComponent(location.pathname.split('/').pop() || 'index.html');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var pad = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -45,7 +47,13 @@
     '<div class="lll-hook-dir"><img alt="" width="30" height="54" loading="lazy" decoding="async" src="assets/t21/portrait/wing-' + w.n + '.webp">' +
     '<p><b>' + esc(w.director.name) + '</b> <small>Wing Director · ' + esc(w.director.role) + (entrance ? ' · District Dean ' + esc(dist.dean.name) : '') + '</small></p>' +
     '<details class="lll-hook-rooms"' + (entrance ? ' open' : '') + '><summary>All ' + rooms.length + ' room' + (rooms.length === 1 ? '' : 's') + ' in Wing ' + pad(w.n) + '</summary><ol>' +
-    rooms.map(function (r) { return '<li><a href="' + esc(r[1]) + '"' + (r[1] === page ? ' aria-current="page"' : '') + '>' + esc(r[0]) + '</a></li>'; }).join('') +
+    (function () {
+      var li = function (r) { return '<li><a href="' + esc(r[1]) + '"' + (r[1] === page ? ' aria-current="page"' : '') + '>' + esc(r[0]) + '</a></li>'; };
+      if (!w.groups || !w.groups.length) return rooms.map(li).join('');
+      /* T33-P3 council default: a big wing's rooms grouped by sport */
+      var byFile = {}; rooms.forEach(function (r) { byFile[r[1]] = r; });
+      return w.groups.map(function (g) { return '<li class="lll-hook-group"><span>' + esc(g[0]) + '</span><ol>' + g[1].filter(function (f) { return byFile[f]; }).map(function (f) { return li(byFile[f]); }).join('') + '</ol></li>'; }).join('');
+    })() +
     '</ol></details></div>' + (function () {
       /* T33-P2 council: position cue and previous / next room inside the wing */
       var i = -1; rooms.forEach(function (r, k) { if (r[1] === page) i = k; });
@@ -55,6 +63,17 @@
         (rooms.length > 1 ? '<nav class="lll-hook-nav" aria-label="Rooms in this wing"><a href="' + esc(prev[1]) + '" rel="prev">‹ ' + esc(prev[0]) + '</a><a href="' + esc(next[1]) + '" rel="next">' + esc(next[0]) + ' ›</a><a href="' + esc(w.entrance) + '">Wing ' + pad(w.n) + ' entrance</a></nav>' : '');
     })();
   var img = band.querySelector('img'); img.addEventListener('error', function () { img.remove(); });
+  /* T33-P3 council defaults: on phones the hook comes before the diorama band; the band's title is dropped
+     when it only repeats the page's H1, so each room has one headline */
+  var phone = window.matchMedia && window.matchMedia('(max-width: 600px)');
+  function tidy() {
+    var lx = document.querySelector('.lx-band');
+    if (lx && phone && phone.matches && lx.parentNode === band.parentNode && (lx.compareDocumentPosition(band) & 4)) lx.parentNode.insertBefore(band, lx);
+    var t = lx && lx.querySelector('.lx-title'), h = document.querySelector('main h1');
+    if (t && h && t.textContent.trim().toLowerCase() === h.textContent.trim().toLowerCase()) t.classList.add('lx-title-dup');
+  }
+  try { var mo = new MutationObserver(tidy); mo.observe(document.body, { childList: true, subtree: true }); setTimeout(function () { mo.disconnect(); }, 5000); } catch (e) {}
+  addEventListener('load', tidy);
   var intro = entrance && document.getElementById('wing-intro');
   var main = document.querySelector('main');
   if (intro && intro.parentNode) intro.parentNode.insertBefore(band, intro.nextSibling);

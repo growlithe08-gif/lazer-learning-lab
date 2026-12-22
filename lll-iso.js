@@ -1,4 +1,4 @@
-/* Shared 2.5D drawing helpers (ground shadows, shaded walls with a side face, layered trees) so Airport, City Walk and the Zoo share the Floating Island look. */
+/* Shared 2.5D drawing helpers (ground shadows, shaded walls with a side face, layered trees) so Airport, Campus Walk and the Zoo share the Floating Island look. */
 (function () {
   'use strict';
   function shade(hex, k) {

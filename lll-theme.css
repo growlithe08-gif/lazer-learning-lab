@@ -396,3 +396,6 @@ a.door:hover .door-plaque,a.door:focus-visible .door-plaque,.portal-attractions-
 .ally-chip:not(.plain):focus-visible,button.wc-player:focus-visible{outline:2px solid #ffb347;outline-offset:3px;border-radius:4px}
 .ally-chip:not(.plain) em{color:#d9c8a8;text-shadow:none}
 @media(prefers-reduced-motion:reduce){.ally-chip:not(.plain){transition:none}}
+/* T33-P3 council default: "On this page" chips take the district colour on wing pages, gold elsewhere (no stray sky blue) */
+.lll-toc a{border-color:color-mix(in srgb,var(--lll-dist,#d8b46a) 45%,transparent);color:var(--lll-dist,#d8b46a)!important;min-height:36px;display:inline-flex;align-items:center}
+.lll-toc a:hover,.lll-toc a.on{background:var(--lll-dist,#d8b46a);color:#0b1122!important}

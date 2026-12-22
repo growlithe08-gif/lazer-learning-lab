@@ -88,7 +88,7 @@
   const results=node('div','museum-compass-results');dialog.append(results);
   const more=node('button','museum-compass-more','Show more rooms');more.type='button';dialog.append(more);
   const footer=node('div','museum-compass-footer');
-  footer.append(anchor('Grand Atrium','index.html'),anchor('All rooms directory','site-directory.html'),anchor('City Walk','city-walk.html'));
+  footer.append(anchor('Grand Atrium','index.html'),anchor('All rooms directory','site-directory.html'),anchor('Campus Walk','city-walk.html'));
   const hint=node('span','','Alt+W to open · Esc to close');footer.append(hint);
   dialog.append(footer);
   container.append(button,dialog);

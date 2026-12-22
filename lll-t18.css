@@ -111,3 +111,11 @@ body:has(.cast-hi) .lab-assist-bubble{display:none!important}
 
 /* City map: the exhibit band and the jump bar share the page's side margins on phones. */
 @media (max-width:640px){#city > .lx-band{margin-inline:12px}#city3d-help.lllx-bar{padding-inline:12px;flex-wrap:wrap;gap:8px}}
+/* T33-P3 council default: the campus trail keeps every level, Grand Atrium › District › Wing › Room */
+html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-sep,html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-district{display:inline-flex!important;align-items:center}
+html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-wing-pill{display:inline-flex!important}
+html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-wing:not(.lll-strip-dupe){display:inline-flex!important}
+html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-room-number-badge{display:none!important}
+html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-sep{color:rgba(216,180,106,.7)}
+html .lab-wing-trail[data-campus]:not(#lll-no-id) a,html .lab-wing-trail[data-campus]:not(#lll-no-id) .lab-current{min-height:32px;display:inline-flex;align-items:center}
+@media(max-width:640px){html .lab-wing-trail[data-campus]:not(#lll-no-id)>*{order:0!important}html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-all-rooms{order:9!important}html .lab-wing-trail[data-campus]:not(#lll-no-id)>.lab-trail-wing-pill{flex:0 1 auto!important}}

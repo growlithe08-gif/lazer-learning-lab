@@ -126,6 +126,9 @@ for f in sorted(glob.glob('*.html') + glob.glob('*.js')):
         GN = 'World Museum of Antiquities, Sculptures &amp; Masterworks' if f.endswith('.html') else 'World Museum of Antiquities, Sculptures & Masterworks'
         t = re.sub(r'(?<!Sketch, )\bThe Gallery\b(?! Restaurant)', GN, t)
         t = t.replace('the World Museum of Antiquities, Sculptures', 'the World Museum of Antiquities, Sculptures')
+    # T33-P3 council default: the walkable campus is called the Campus Walk everywhere (file name stays city-walk.html)
+    if not f.startswith(('data.js', 'npc-dialogue-data', 'curator-cvs')):
+        t = t.replace('City Walk', 'Campus Walk').replace('City Map', 'Campus Map')
     # T33-P2 council: the wings directory is 21 wings now
     t = t.replace('Nine Wing Directory', '21-Wing Directory').replace('Explore the eight themed wings', 'Explore the 21 themed wings')
     if t != s: wr(f, t); note(f, 1)

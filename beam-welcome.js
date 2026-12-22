@@ -39,14 +39,13 @@
   var dlg;
   function build() {
     css(); dlg = d.createElement('dialog'); dlg.className = 'bw'; dlg.setAttribute('aria-labelledby', 'bw-title');
-    var opts = WINGS.map(function (w) { return '<option value="' + w[0] + '">Wing 0' + w[0] + ' · ' + w[1].replace(/&/g, '&amp;') + '</option>'; }).join('');
+    var opts = WINGS.map(function (w) { return '<option value="' + w[0] + '">Wing ' + (w[0] < 10 ? '0' : '') + w[0] + ' · ' + w[1].replace(/&/g, '&amp;') + '</option>'; }).join('');
     var atrium = /(^|\/)(index\.html)?$/.test(location.pathname);
     dlg.innerHTML = '<div class="bw-in"><button class="bw-x" type="button" aria-label="Close the welcome">×</button>' +
       '<div class="bw-beam"><img src="assets/t16/cast/beam-portrait.webp" alt="Beam, the Lab’s guide robot, stepping forward to greet you" width="132" height="260"><span class="bw-seal" aria-hidden="true">LAB<br>ENROLLED</span></div>' +
       '<div><p class="bw-eye">Lab Induction</p><h2 id="bw-title">Welcome, new student. You’re enrolled.</h2>' +
-      '<p>I’m Beam, the guide at the information desk. Your enrolment is complete: there is nothing to sign and nothing to pay.</p>' +
-      '<p>All 21 wings are 100% free and open to visitors of every age, from the planets in Wing 01 to the kitchens of Wing 09.</p>' +
-      '<p>Ask me anything as you go. I remember what we were just talking about, so “tell me more” or “when was he born?” works, and I can compare records across wings: a lion’s bite against a tiger’s, two F1 champions, or what happens when two elements meet on the Mixing Bench.</p></div>' +
+      '<p>I’m Beam, the guide at the information desk. All 21 wings in five districts are free and open to every age: nothing to sign, nothing to pay.</p>' +
+      '<p>Ask me anything as you go; I remember what we just talked about and can compare records across wings.</p></div>' +
       '<div class="bw-acts"><a class="bw-go" href="' + (atrium ? '#hall-of-doors' : 'index.html#hall-of-doors') + '" data-bw-close>Enter the Grand Atrium</a>' +
       '<a class="bw-ghost" href="index.html#plan-visit" data-bw-close>Take the guided tour</a>' +
       '<button class="bw-ghost" type="button" data-bw-ask>Ask Beam a question</button>' +

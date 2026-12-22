@@ -33,3 +33,13 @@ input[type=range]{accent-color:#d8b46a}
 .lll-hook-nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 .85rem;border:1px solid color-mix(in srgb,var(--wc,#d8b46a) 45%,transparent);border-radius:999px;color:#f4ecd8;text-decoration:none;font-size:.86rem}
 .lll-hook-nav a:hover,.lll-hook-nav a:focus-visible{border-color:var(--wc,#d8b46a)}
 .lll-hook-where a{display:inline-block;padding:10px 2px}
+/* T33-P3 council defaults: one headline per room */
+.lx-band .lx-title.lx-title-dup{display:none!important}
+html body main h1.lll-imm-hero{font-size:clamp(2rem,4.4vw,3.4rem)!important;line-height:1.08!important}
+@media (max-width:600px){.lll-hook{margin-top:.4rem}}
+html:has(.lab-wing-trail[data-campus]) .lll-hook-where{display:none}
+.lll-hook-rooms .lll-hook-group{list-style:none;margin:.5rem 0 .2rem}
+.lll-hook-rooms .lll-hook-group>span{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--wc,#d8b46a);margin:0 0 .2rem}
+.lll-hook-rooms .lll-hook-group>ol{padding-left:1.1rem}
+.lll-hook-rooms ol:has(>.lll-hook-group){padding-left:0;list-style:none}
+.lll-hook-rooms .lll-hook-group>ol{columns:auto;margin:0}

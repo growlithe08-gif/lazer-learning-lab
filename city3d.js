@@ -1,4 +1,4 @@
-/* T10: the Mini City Map as a walkable 3D city (lll3d.js, Blender models).
+/* T10: the Mini Campus Map as a walkable 3D city (lll3d.js, Blender models).
    Nine blocks, one per wing, each with its landmark, a guide at the door and townhouses around it; cars and a bus loop the streets
    and townsfolk stroll the pavements. The 2D SVG map stays as the fallback when WebGL is not available. */
 (function () {

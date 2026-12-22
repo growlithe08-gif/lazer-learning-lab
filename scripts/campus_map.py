@@ -189,3 +189,23 @@ ROOM_WING = {f + '.html': w for w, s in ROOMS.items() for f in s.split()}
 assert len(ROOM_WING) == sum(len(s.split()) for s in ROOMS.values()), 'a room is listed in two wings'
 # Where the old nine-wing numbers move when a link is not a room of its own (query links, landmark visits).
 OLD_TO_NEW = {0: 0, 1: 1, 2: 13, 3: 15, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9}
+
+# T33-P3 council defaults
+# Short names used in navigation (breadcrumb, hook room lists, campus map); each page keeps its full title.
+NAV_NAMES = {'gallery.html': 'Masterworks Gallery'}
+# Wing 06 room list grouped by sport (every Wing 06 room appears in exactly one group).
+GROUPS = {6: [
+    ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall'),
+    ('Olympics', 'olympics'),
+    ('Football: clubs', 'premier-league la-liga serie-a bundesliga ligue-1 efl champions-league europa-league conference-league copa-libertadores afc-champions-league caf-champions-league'),
+    ('Football: national teams', 'fifa-world-cup euro copa-america afcon asian-cup'),
+    ('Basketball', 'nba wnba euroleague'),
+    ('North American leagues', 'mlb nfl nhl'),
+    ('Racket, bat and stick', 'tennis cricket field-hockey'),
+    ('Combat sports', 'boxing-championship wrestling ufc'),
+    ('Mind sports', 'chess'),
+]}
+for _w, _g in GROUPS.items():
+    _flat = [f + '.html' for _, s in _g for f in s.split()]
+    _own = [f + '.html' for f in ROOMS[_w].split()]
+    assert sorted(_flat) == sorted(_own), 'wing %d groups do not match its rooms' % _w

@@ -11,6 +11,13 @@
       var badge=document.querySelector('.lab-room-number-badge');
       if(!trail||!label||!badge)return false;
       if(label.parentElement===trail&&badge.parentElement===trail){return true;}
+      /* T33-P3: the campus trail already reads Atrium › District › Wing › Room; the wing pill takes the wing link's place */
+      if(trail.dataset.campus){
+        var wl=trail.querySelector('.lab-trail-wing');
+        if(wl){label.classList.add('lab-trail-wing-pill');trail.insertBefore(label,wl);wl.classList.add('lll-strip-dupe');}
+        var cur=trail.querySelector('.lab-current');trail.insertBefore(badge,cur?cur.nextSibling:trail.querySelector('.lab-all-rooms'));
+        document.documentElement.classList.add('lll-t8dp-strip');return true;
+      }
       var kids=[].slice.call(trail.children),dupe=null,i;
       for(i=0;i<kids.length;i++){
         var t=(kids[i].textContent||'').trim();
