@@ -119,6 +119,10 @@ HOOKS = {
  'time-machine': 'Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. Which other dates surprise you?',
  'chronicle-corridor': 'History is written from records that survived. What did each age leave behind?',
  'history-periods': 'While the Western Roman Empire fell, the Gupta Empire flourished in India. What else was happening at the same time?',
+ 'time-oldest-cities': 'The oldest date in the list of continuously inhabited cities is c. 8000 BC, for Diyarbakır in Turkey. Which cities come next?',
+ 'time-oldest-universities': 'Teaching began in Bologna around 1088. Which other universities founded by 1500 are still running?',
+ 'time-largest-cities': 'In 7000 BC the largest settlement held about 1,000 to 2,000 people; in AD 2000 it was Tokyo, with 26 million. Which cities led in between?',
+ 'time-far-future': 'Around 4200 CE, Gamma Cephei will replace Polaris as the northern pole star. What else lies ahead?',
  # 14 Visual Arts & World Museum of Antiquities
  'gallery': 'Many ancient Greek marble statues were once brightly painted. What did the masterworks look like when they were new?',
  'art-paintings-prices': 'A painting attributed to Leonardo da Vinci sold for $450.3 million in 2017. Which other paintings have sold for record sums?',

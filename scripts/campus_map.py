@@ -172,7 +172,7 @@ ROOMS = {
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death',
     12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',
-    13: 'time-machine chronicle-corridor history-periods',
+    13: 'time-machine chronicle-corridor history-periods time-oldest-cities time-oldest-universities time-largest-cities time-far-future',
     14: 'gallery art-paintings-prices art-museums-visited art-museums-largest art-statues-tallest art-sculpture-prices art-photo-prices art-stolen-paintings art-monoliths art-egypt-pyramids',
     15: ('awards oscars-ledger screen-archive awards-ceremonies awards-30-master awards-eight-rooms awards-eight-histories awards-research-overview '
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '

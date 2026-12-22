@@ -1,0 +1,2491 @@
+{
+ "slug": "time-oldest-universities",
+ "wing": 13,
+ "title": "The Oldest Universities",
+ "desc": "The 35 universities founded by 1500 that are still running, from the English Wikipedia list of oldest universities in continuous operation, and the oldest university the list gives for each country or region (208 entries).",
+ "read": "22 December 2026",
+ "lede": "The English Wikipedia list names 35 universities that historians recognise as universities by 1500 and that still operate. The University of Bologna heads it: teaching began there around 1088, and it was organised into a university in the late 12th century (the list dates it 1180–1190). Italy has more of these 35 universities than any other present-day country, with 11.",
+ "notice": "Every row comes from the English Wikipedia article List of oldest universities in continuous operation (revision of 1 December 2026), read on 22 December 2026. The article counts only institutions of the medieval European university type that have kept institutional continuity; older centres of learning that it says historians do not generally recognise as universities, such as al-Qarawiyyin, Ez-Zitouna and Al-Azhar, are left out, as are universities that closed, such as the medieval University of Paris. Where a year is a range, the room sorts by its first year.",
+ "tables": [
+  {
+   "id": "tr-medieval",
+   "heading": "Universities founded by 1500",
+   "note": "In the order of the year they became universities. Type a city or a country in the filter box.",
+   "sort": "year",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "yk"
+    },
+    {
+     "k": "name",
+     "label": "University",
+     "link": "wp"
+    },
+    {
+     "k": "was",
+     "label": "Original location"
+    },
+    {
+     "k": "now",
+     "label": "Location today"
+    },
+    {
+     "k": "notes",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "year": "1180–1190",
+     "yk": 1180.0,
+     "name": "University of Bologna",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Bologna",
+     "was": "Kingdom of Italy,, Holy Roman Empire",
+     "now": "Bologna, Italy",
+     "notes": "Law schools existed in Bologna from the second half of the 12th century, with 1088 often considered to be the date on which teaching outside of ecclesiastical schools began. In 1158, petitions by Bolognese doctors of law led to Emperor Barbarossa granting the \"Authentic Habita \", which granted various rights to students and masters but did not name Bologna or any other particular place of study. However, it is unlikely that the university had become organised by the 1150s, and this may have been as late as the 1180s. The law schools appear to have remained independent, private entities until around 1180, but became organised over the following decade. In 1189 the masters made an agreement with the commune not to transfer the studium to another town, while the Lombard students were organised into a \" nation \" by 1191."
+    },
+    {
+     "year": "1200–1214",
+     "yk": 1200.0,
+     "name": "University of Oxford",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Oxford",
+     "was": "Kingdom of England",
+     "now": "Oxford, United Kingdom",
+     "notes": "Teaching existed in Oxford from the late 11th century, with the university giving the date of 1096 for the earliest classes. However, it was not until the early 13th century that the schools in Oxford took on an organised character. In 1201 a papal letter described John Grimm as magister scolarum Oxonie. In 1209 the masters suspended their teaching in Oxford and moved to other towns (including Cambridge, leading to the foundation of the university there), returning after a bull issued on 20 June 1214 by the papal legate, Niccolò de Romanis, that granted a number of rights to the university and established the office of chancellor. Both Oxford and Cambridge were granted rights of discipline over students and of fixing rents in letters issued by King Henry III in 1231. A royal charter, sometimes referred to as the Magna Carta of the university, was granted in 1244, awarding further rights to the university. The university received a papal bull Querentes in agro in 1254, with a first version issued on 27 September and a second version on 6 October. The first version followed the common form of privileges granted to monastic houses, confirming the liberties and immunities granted to the university and placing the members of the university under papal protection, but the second version (which was the version recorded in the papal register) explicitly recognised and approved the existence of the university as a scholarly community and confirmed its \"liberties, ancient customs and approved statutes\"."
+    },
+    {
+     "year": "1209–1225",
+     "yk": 1209.0,
+     "name": "University of Cambridge",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Cambridge",
+     "was": "Kingdom of England",
+     "now": "Cambridge, United Kingdom",
+     "notes": "Founded by scholars leaving Oxford after a dispute caused by the execution of three scholars in 1209. The university was organised under a chancellor by 1225. The university takes 1209 as its official founding year. Along with Oxford, Cambridge was granted rights of discipline over its students and of fixing rents in letters issued by King Henry III in 1231. It received papal recognition as an academic corporation via an indult granted by Pope Gregory IX in 1233 and was named as a studium generale in the papal bull Inter singula in 1318. The traditional view was that this raised it to a studium generale but more recent scholarship (which is now generally, although not universally, accepted) sees the bull as confirming, rather than conferring, this status."
+    },
+    {
+     "year": "1218–1219",
+     "yk": 1218.0,
+     "name": "University of Salamanca",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Salamanca",
+     "was": "Kingdom of León",
+     "now": "Salamanca, Spain",
+     "notes": "The oldest extant university in the Hispanic world, The University of Salamanca was founded by Alfonso IX of León in 1218 and recognised by a papal bull from Pope Alexander IV in 1255."
+    },
+    {
+     "year": "1222",
+     "yk": 1222.0,
+     "name": "University of Padua",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Padua",
+     "was": "Medieval commune of Padua",
+     "now": "Padua, Italy",
+     "notes": "Founded by scholars and professors after leaving Bologna. Awarded the first degree in the world to be conferred on a woman, Elena Cornaro Piscopia, in 1678."
+    },
+    {
+     "year": "1224",
+     "yk": 1224.0,
+     "name": "University of Naples Federico II",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Naples_Federico_II",
+     "was": "Kingdom of Sicily",
+     "now": "Naples, Italy",
+     "notes": "It is the world's oldest state-funded university in continuous operation, and one of the first to be founded by a head of state, Frederick II, Holy Roman Emperor and king of Sicily. Refounded in 1234, 1239 and 1465, and closed 1490–1507."
+    },
+    {
+     "year": "1290",
+     "yk": 1290.0,
+     "name": "University of Coimbra",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Coimbra",
+     "was": "Kingdom of Portugal",
+     "now": "Coimbra, Portugal",
+     "notes": "Originally established in Lisbon but relocated to Coimbra from 1308 to 1338 and again from 1354 to 1377, before finally moving permanently to Coimbra in 1537."
+    },
+    {
+     "year": "1241 (Papal recognition 1346)",
+     "yk": 1241.0,
+     "name": "University of Valladolid",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Valladolid",
+     "was": "Crown of Castile",
+     "now": "Valladolid, Spain",
+     "notes": "Founded in the late 13th century, probably by the city, with the first documented reference dating from 1241."
+    },
+    {
+     "year": "1308",
+     "yk": 1308.0,
+     "name": "University of Perugia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Perugia",
+     "was": "Papal States",
+     "now": "Perugia, Italy",
+     "notes": "The university traces its history back to 1276 and statutes were granted in 1306 prior to the bull of Pope Clement V of 8 September 1308."
+    },
+    {
+     "year": "1348",
+     "yk": 1348.0,
+     "name": "Charles University",
+     "wp": "https://en.wikipedia.org/wiki/Charles_University",
+     "was": "Kingdom of Bohemia,, Holy Roman Empire",
+     "now": "Prague, Czech Republic",
+     "notes": "Faculties of theology, law and medicine closed during the Bohemian Reformation, leaving only the faculty of liberal arts. Became Charles-Ferdinand University after the Thirty Years' War, with all four faculties restored. Split into German and Czech parts in 1882; the Czech branch restored the name Charles University after independence in 1918 and closed briefly during Nazi occupation (1939–1945) while the German branch closed permanently in 1945."
+    },
+    {
+     "year": "1357 (originally 1246–1252)",
+     "yk": 1357.0,
+     "name": "University of Siena",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Siena",
+     "was": "Republic of Siena",
+     "now": "Siena, Italy",
+     "notes": "Claims to have been founded in 1240 by the Commune of Siena, although Rashdall dates the proclamation of the Studium to 1246, when Frederick II tried to place a ban on scholars travelling to Bologna, the date also given by Verger. Was granted some exemptions from taxes by Pope Innocent II in 1252, but closed shortly after when the scholars returned to Bologna. Attempted revivals in 1275 and (fed by further short-lived migrations of scholars from Bologna) in 1321 and 1338 were unsuccessful. Gained an Imperial Bull in 1357 \"granting it de novo the 'privileges of a Studium Generale. ' \", but was not firmly established until \"[i]n 1408 a fresh grant of privileges was obtained from Pope Gregory XII \". Closed temporarily in 1808–1815 when Napoleonic forces occupied Tuscany."
+    },
+    {
+     "year": "1361",
+     "yk": 1361.0,
+     "name": "University of Pavia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Pavia",
+     "was": "Domain of the House of Visconti",
+     "now": "Pavia, Italy",
+     "notes": "Transferred to Piacenza 1398–1412. Closed for short periods during the Italian Wars, Napoleonic wars, and Revolutions of 1848."
+    },
+    {
+     "year": "1364",
+     "yk": 1364.0,
+     "name": "Jagiellonian University",
+     "wp": "https://en.wikipedia.org/wiki/Jagiellonian_University",
+     "was": "Kingdom of Poland",
+     "now": "Kraków, Poland",
+     "notes": "Founded by King Casimir the Great as a studium generale in 1364. After the death of Casimir the Great in 1370, the development of the university stalled, with lectures being held in various places across the city, including several churches and the Wawel cathedral school and eventually coming to a pause. The faculty of theology was re-opened in 1397 by Queen Jadwiga who later left a large endowment to the university upon her death in 1399. The university was formally re-established on 26 July 1400 by King Władysław Jagiełło. After Kraków was incorporated into the Austrian Empire, the university was merged with Lwów University from 1805 to 1809. The university was forcibly shut down during the German Occupation of Poland (1939–1945). The staff was deported to German- Nazi concentration camps, and many of its collections were deliberately destroyed by the occupying German authorities. Underground lectures continued for around 800 students during this period and the university formally reopened in 1945."
+    },
+    {
+     "year": "1365",
+     "yk": 1365.0,
+     "name": "University of Vienna",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Vienna",
+     "was": "Duchy of Austria,, Holy Roman Empire",
+     "now": "Vienna, Austria",
+     "notes": "Founded by Rudolf IV, Duke of Austria, granted papal assent in 1384 by Pope Urban VI. The oldest university in the contemporary German-speaking world; it remains a question of definition whether Charles University in Prague was also German-speaking when founded. Due to its strong association with the Catholic Church, the university suffered setbacks during the Reformation, but never ceased operation."
+    },
+    {
+     "year": "1385",
+     "yk": 1385.0,
+     "name": "Ruprecht Karl University of Heidelberg",
+     "wp": "https://en.wikipedia.org/wiki/Ruprecht_Karl_University_of_Heidelberg",
+     "was": "Electoral Palatinate,, Holy Roman Empire",
+     "now": "Heidelberg, Germany",
+     "notes": "Oldest university in Germany. Pope Urban VI granted permission for the founding of a university in October 1385 to Rupert I, Elector Palatine; teaching began in June 1386. Gradually declined during the 17th and 18th centuries until re-established as a state-owned institution by Karl Friedrich, Grand Duke of Baden in 1803."
+    },
+    {
+     "year": "c. 1400 (originally 1343 to c. 1360)",
+     "yk": 1400.0,
+     "name": "University of Pisa",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Pisa",
+     "was": "Republic of Pisa",
+     "now": "Pisa, Italy",
+     "notes": "Established 1343 but closed around 1360; refounded at the start of the 15th century. Formally founded on 3 September 1343 by a bull of Pope Clement VI, although according to the university \"a number of scholars claim its origin dates back to the 11th century\". Transferred to Pistoia, Prato and Florence between 1494 and 1543."
+    },
+    {
+     "year": "1404",
+     "yk": 1404.0,
+     "name": "University of Turin",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Turin",
+     "was": "Duchy of Savoy",
+     "now": "Turin, Italy",
+     "notes": ""
+    },
+    {
+     "year": "1409",
+     "yk": 1409.0,
+     "name": "University of Leipzig",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Leipzig",
+     "was": "Holy Roman Empire",
+     "now": "Leipzig, Germany",
+     "notes": ""
+    },
+    {
+     "year": "1410–1413",
+     "yk": 1410.0,
+     "name": "University of St. Andrews",
+     "wp": "https://en.wikipedia.org/wiki/University_of_St_Andrews",
+     "was": "Kingdom of Scotland",
+     "now": "St. Andrews, United Kingdom",
+     "notes": "A school of higher studies was founded at St Andrews in 1410 by a group of Augustinian clergy, driven from the University of Paris by the Avignon schism and from the universities of Oxford and Cambridge by the Anglo-Scottish Wars. St Andrews was the obvious choice for such a school in Scotland — \"for centuries, it was the heart of the Scottish church and political activities\" and \"the seat of the greatest bishopric in Scotland and location of a monastery noted as a centre for learning\". A charter of incorporation and privileges was granted on 28 February 1412 by the Bishop of St Andrews, Henry Wardlaw. He petitioned Antipope Benedict XIII to grant the school university status, which was conferred by a series of papal bulls on 28 August 1413. King James I of Scotland confirmed the charter of the university in 1432. Subsequent kings supported the university, with King James V of Scotland \"confirming privileges of the university\" in 1532."
+    },
+    {
+     "year": "1419",
+     "yk": 1419.0,
+     "name": "University of Rostock",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Rostock",
+     "was": "Holy Roman Empire",
+     "now": "Rostock, Germany",
+     "notes": "Continuous operation during the Reformation is disputed. Some sources state that \"the Catholic university of Rostock closed altogether and the closure was long enough to make the refounded body feel a new institution\" and that the university fell into complete decay after the beginning of the Reformation in (1523) when the university revenues were lost and matriculations ceased\". However, Johann Oldendorp is reported by several sources as having held a professorship at the university from 1526 to 1534, although this is not proven beyond doubt, and other historians refer to \"the remaining university lecturers\" as supporting plans to restore the university revenues in 1532 (which was eventually accomplished via the Rostock Formula concordiae in 1563). There are records of a number of professors being appointed in 1551, including Johannes Aurifaber, David Chytraeus, and Johann Draconites."
+    },
+    {
+     "year": "1430 (originally 1391–1394)",
+     "yk": 1430.0,
+     "name": "University of Ferrara",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ferrara",
+     "was": "House of Este",
+     "now": "Ferrara, Italy",
+     "notes": ""
+    },
+    {
+     "year": "1431 (originally 1303 to c. 1400)",
+     "yk": 1431.0,
+     "name": "Sapienza University of Rome",
+     "wp": "https://en.wikipedia.org/wiki/Sapienza_University_of_Rome",
+     "was": "Papal States",
+     "now": "Rome, Italy",
+     "notes": "Founded in 1303 but closed at the end of the 14th century; refounded 1431."
+    },
+    {
+     "year": "1444",
+     "yk": 1444.0,
+     "name": "University of Catania",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Catania",
+     "was": "Kingdom of Sicily",
+     "now": "Catania, Italy",
+     "notes": "Oldest university in Sicily. Founded in 1434 when King Alfonso I of Sicily, authorized the creation of a Studium Generale with the power to grant official academic degrees. However, it was not until 1444 that Pope Eugene IV issued the official founding bull for the Siculorum Gymnasium."
+    },
+    {
+     "year": "1450",
+     "yk": 1450.0,
+     "name": "University of Barcelona",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Barcelona",
+     "was": "Crown of Aragon",
+     "now": "Barcelona, Spain",
+     "notes": "Founded by Alfonso V of Aragon on 3 September 1450 as the Estudi General de Barcelona. From 1401 the city had a medical school founded by King Martin of Aragon (the Estudi General de Medecina de Barcelona), to which a faculty of arts was added in 1402. Before this, there were chairs of higher education (associated with the cathedral, the Dominican Convent of Santa Carolina, and the escoles majors supported by the city's governing council) from the 13th century."
+    },
+    {
+     "year": "1451",
+     "yk": 1451.0,
+     "name": "University of Glasgow",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Glasgow",
+     "was": "Kingdom of Scotland",
+     "now": "Glasgow, United Kingdom",
+     "notes": "Founded by papal bull in 1451, it is the fourth-oldest university in the English-speaking world and one of Scotland's four ancient universities. Along with the universities of Edinburgh, Aberdeen, and St Andrews, the university was part of the Scottish Enlightenment during the 18th century."
+    },
+    {
+     "year": "1456",
+     "yk": 1456.0,
+     "name": "University of Greifswald",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Greifswald",
+     "was": "Holy Roman Empire",
+     "now": "Greifswald, Germany",
+     "notes": "Some professors from Rostock taught temporarily in Greifswald between 1437 and 1443 due to unrest in Rostock. The university was founded in 1456 by Duke Wartislaw IX with the approval of Pope Callixtus III on the initiative of Heinrich Rubenow, Lord Mayor of Greifswald (and first rector). Teaching paused temporarily during the Protestant Reformation (1527–39)."
+    },
+    {
+     "year": "1457",
+     "yk": 1457.0,
+     "name": "Albert Ludwigs University of Freiburg",
+     "wp": "https://en.wikipedia.org/wiki/Albert_Ludwigs_University_of_Freiburg",
+     "was": "Holy Roman Empire",
+     "now": "Freiburg, Germany",
+     "notes": "A papal bull of 1455 authorised the Bishop of Constance to establish a university, and in 1457 a ducal charter from Albert VI, Archduke of Austria founded the university."
+    },
+    {
+     "year": "1459",
+     "yk": 1459.0,
+     "name": "University of Basel",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Basel",
+     "was": "Holy Roman Empire",
+     "now": "Basel, Switzerland",
+     "notes": ""
+    },
+    {
+     "year": "1459–1472",
+     "yk": 1459.0,
+     "name": "LMU Munich",
+     "wp": "https://en.wikipedia.org/wiki/LMU_Munich",
+     "was": "Holy Roman Empire",
+     "now": "Munich, Germany",
+     "notes": "Papal bull obtained in 1459 from Pope Pius II by Louis the Rich but opening delayed by war. Opened in Ingolstadt in 1479. Transferred to Landshut in 1800 and then to Munich in 1826."
+    },
+    {
+     "year": "1475–1479",
+     "yk": 1475.0,
+     "name": "University of Copenhagen",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Copenhagen",
+     "was": "Kingdom of Denmark within the, Kalmar Union",
+     "now": "Copenhagen, Denmark",
+     "notes": "Founded by papal bull in 1475 and royal decree in 1478, opening in 1479."
+    },
+    {
+     "year": "1476",
+     "yk": 1476.0,
+     "name": "Eberhard Karls University of Tübingen",
+     "wp": "https://en.wikipedia.org/wiki/Eberhard_Karls_University_of_T%C3%BCbingen",
+     "was": "Holy Roman Empire",
+     "now": "Tübingen, Germany",
+     "notes": ""
+    },
+    {
+     "year": "1477",
+     "yk": 1477.0,
+     "name": "Uppsala University",
+     "wp": "https://en.wikipedia.org/wiki/Uppsala_University",
+     "was": "Kingdom of Sweden within the, Kalmar Union",
+     "now": "Uppsala, Sweden",
+     "notes": "Established in 1477 by the Catholic Archbishop Jakob Ulvsson. Decayed due to political unrest in the first decade of the 16th century and then the Reformation in the 1520s and 30s, remaining \"only an idea without real content\" until re-chartered in 1595."
+    },
+    {
+     "year": "1495",
+     "yk": 1495.0,
+     "name": "University of Aberdeen",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Aberdeen",
+     "was": "Kingdom of Scotland",
+     "now": "Aberdeen, United Kingdom",
+     "notes": "King's College was founded by a papal bull in 1495 and then Marischal College in 1593; they merged in 1860."
+    },
+    {
+     "year": "1499",
+     "yk": 1499.0,
+     "name": "Complutense University of Madrid",
+     "wp": "https://en.wikipedia.org/wiki/Complutense_University_of_Madrid",
+     "was": "Crown of Castile",
+     "now": "Madrid, Spain",
+     "notes": "A studium generale was founded by Sancho IV of Castile in 1293 in Alcalá de Henares. Very little is known of this institution over the next two centuries. In 1499 a papal bull was granted by Pope Alexander VI authorising Archbishop Cisneros to establish a Colegio Mayor in Alcalá with the same powers as the universities of Salamanca and Valladolid, from which date Verger considers it a university. The new university opened in 1509. The university was moved to Madrid in 1836 by royal decree."
+    },
+    {
+     "year": "1500",
+     "yk": 1500.0,
+     "name": "University of Valencia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Valencia",
+     "was": "Crown of Aragon",
+     "now": "Valencia, Spain",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "tr-bycountry",
+   "heading": "The oldest university in each country",
+   "note": "Grouped by continent as the article gives them. Tap Year to see the oldest first.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "cont",
+     "label": "Continent"
+    },
+    {
+     "k": "now",
+     "label": "Location today"
+    },
+    {
+     "k": "was",
+     "label": "Location when founded"
+    },
+    {
+     "k": "name",
+     "label": "University",
+     "link": "wp"
+    },
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "yk"
+    },
+    {
+     "k": "notes",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "cont": "Africa",
+     "now": "Algeria (Algiers)",
+     "was": "French Algeria (Algiers)",
+     "name": "University of Algiers",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Algiers",
+     "year": "1909",
+     "yk": 1909.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Angola (Luanda)",
+     "was": "Portuguese Angola (Luanda)",
+     "name": "Agostinho Neto University",
+     "wp": "https://en.wikipedia.org/wiki/Agostinho_Neto_University",
+     "year": "1962",
+     "yk": 1962.0,
+     "notes": "Founded as Estudos Gerais Universitários de Angola. Was renamed Universidade de Luanda (University of Luanda) in 1968. After Angolan independence from Portugal in 1975, the institution was renamed the University of Angola (Universidade de Angola). In 1985 it was renamed Agostinho Neto University, in honour of Agostinho Neto, the first President of Angola."
+    },
+    {
+     "cont": "Africa",
+     "now": "Benin (Abomey-Calavi)",
+     "was": "Republic of Dahomey (Abomey-Calavi)",
+     "name": "University of Abomey-Calavi",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Abomey-Calavi",
+     "year": "1970",
+     "yk": 1970.0,
+     "notes": "Originally the University of Dahomey. Renamed the National University of Benin in 1975 and took its current name in 2001."
+    },
+    {
+     "cont": "Africa",
+     "now": "Botswana (Gaborone, Francistown, Maun)",
+     "was": "Botswana (Gaborone, Francistown, Maun)",
+     "name": "University of Botswana",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Botswana",
+     "year": "1964 (as part of the University of Botswana, Lesotho and Swaziland; university 1982)",
+     "yk": 1964.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Burkina Faso (Ouagadougou)",
+     "was": "Republic of Upper Volta (Ouagadougou)",
+     "name": "University of Ouagadougou",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ouagadougou",
+     "year": "1974",
+     "yk": 1974.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Burundi (Bujumbura)",
+     "was": "Kingdom of Burundi (Bujumbura)",
+     "name": "University of Burundi",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Burundi",
+     "year": "1964",
+     "yk": 1964.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Cameroon (Yaoundé)",
+     "was": "Federal Republic of Cameroon (Yaoundé)",
+     "name": "University of Yaoundé",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Yaound%C3%A9",
+     "year": "1962",
+     "yk": 1962.0,
+     "notes": "In 1993 following a university reform the University of Yaounde was split into two (University of Yaoundé I and University of Yaoundé II) following the university branch-model pioneered by the University of Paris."
+    },
+    {
+     "cont": "Africa",
+     "now": "Cape Verde (Praia)",
+     "was": "Cape Verde (Praia)",
+     "name": "Jean Piaget University of Cape Verde",
+     "wp": "https://en.wikipedia.org/wiki/Jean_Piaget_University_of_Cape_Verde",
+     "year": "2001",
+     "yk": 2001.0,
+     "notes": "As a result of the merger of the two previously existing higher education establishments (ISE and ISECMAR)"
+    },
+    {
+     "cont": "Africa",
+     "now": "Central African Republic (Bangui)",
+     "was": "Central African Republic (Bangui)",
+     "name": "University of Bangui",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Bangui",
+     "year": "1969",
+     "yk": 1969.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Chad (N'Djamena)",
+     "was": "Chad (N'Djamena)",
+     "name": "University of N'Djamena",
+     "wp": "https://en.wikipedia.org/wiki/University_of_N'Djamena",
+     "year": "1971",
+     "yk": 1971.0,
+     "notes": "Originally the University of Chad, renamed the University of N'Djamena 1994."
+    },
+    {
+     "cont": "Africa",
+     "now": "Comoros (Moroni)",
+     "was": "Comoros (Moroni)",
+     "name": "University of the Comoros",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_Comoros",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "DR Congo (Kinshasa)",
+     "was": "Belgian Congo (Kinshasa)",
+     "name": "University of Kinshasa",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Kinshasa",
+     "year": "1954",
+     "yk": 1954.0,
+     "notes": "Originator established as the Lovanium University, affiliated to the Catholic University of Leuven. Merged into the National University of Zaire in 1971 then demerged under its current name in 1981."
+    },
+    {
+     "cont": "Africa",
+     "now": "Congo (Brazzaville)",
+     "was": "People's Republic of the Congo (Brazzaville)",
+     "name": "Marien Ngouabi University",
+     "wp": "https://en.wikipedia.org/wiki/Marien_Ngouabi_University",
+     "year": "1971",
+     "yk": 1971.0,
+     "notes": "Founded as the University of Brazzaville in 1971, changed to current name in 1977."
+    },
+    {
+     "cont": "Africa",
+     "now": "Djibouti (Djibouti City)",
+     "was": "Djibouti (Djibouti City)",
+     "name": "University of Djibouti",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Djibouti",
+     "year": "2006",
+     "yk": 2006.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Egypt (Giza)",
+     "was": "Khedivate of Egypt (Cairo)",
+     "name": "Cairo University",
+     "wp": "https://en.wikipedia.org/wiki/Cairo_University",
+     "year": "1908",
+     "yk": 1908.0,
+     "notes": "The oldest university in Egypt and second oldest higher education institution (after Al-Azhar University, which was founded as a madrasa c. 970 and became a university in 1962)"
+    },
+    {
+     "cont": "Africa",
+     "now": "Equatorial Guinea (Malabo)",
+     "was": "Equatorial Guinea (Malabo)",
+     "name": "National University of Equatorial Guinea",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Equatorial_Guinea",
+     "year": "1995",
+     "yk": 1995.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Eritrea (Mai Nefhi)",
+     "was": "Eritrea (Mai Nefhi)",
+     "name": "Eritrea Institute of Technology",
+     "wp": "https://en.wikipedia.org/wiki/Eritrea_Institute_of_Technology",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": "Founded following the closure of the University of Asmara, which had been established as a college in 1958"
+    },
+    {
+     "cont": "Africa",
+     "now": "Eswatini (Kwaluseni)",
+     "was": "Swaziland (Kwaluseni)",
+     "name": "University of Eswatini",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Eswatini",
+     "year": "1964 (as part of the University of Botswana, Lesotho and Swaziland; university 1982)",
+     "yk": 1964.0,
+     "notes": "Originally established as the University of Swaziland, changed to current name in 2018"
+    },
+    {
+     "cont": "Africa",
+     "now": "Ethiopia (Addis Ababa)",
+     "was": "Ethiopian Empire (Addis Ababa)",
+     "name": "University of Addis Ababa",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Addis_Ababa",
+     "year": "1950 (as college offering degree courses; university 1962)",
+     "yk": 1950.0,
+     "notes": "The university was originally called the University College of Addis Ababa in 1950, offering courses leading to degrees of the University of London. It became Haile Selassie I University in 1962, named after the Ethiopian Emperor Haile Selassie I. The institution received its current name in 1975."
+    },
+    {
+     "cont": "Africa",
+     "now": "Gabon (Libreville)",
+     "was": "Gabon (Libreville)",
+     "name": "Omar Bongo University",
+     "wp": "https://en.wikipedia.org/wiki/Omar_Bongo_University",
+     "year": "1970",
+     "yk": 1970.0,
+     "notes": "Founded as the National University of Gabon and took current name in 1978"
+    },
+    {
+     "cont": "Africa",
+     "now": "Gambia (Serekunda)",
+     "was": "Gambia (Serekunda)",
+     "name": "University of the Gambia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_Gambia",
+     "year": "1999",
+     "yk": 1999.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Ghana (Accra)",
+     "was": "Gold Coast (Accra)",
+     "name": "University of Ghana",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ghana",
+     "year": "1948 (as affiliate college of the University of London; university 1961)",
+     "yk": 1948.0,
+     "notes": "Founded as the University College of the Gold Coast, an affiliate college of the University of London which supervised its academic programmes and awarded the degrees. It gained full university status in 1961."
+    },
+    {
+     "cont": "Africa",
+     "now": "Guinea (Conakry)",
+     "was": "Guinea (Conakry)",
+     "name": "Gamal Abdel Nasser University of Conakry",
+     "wp": "https://en.wikipedia.org/wiki/Gamal_Abdel_Nasser_University_of_Conakry",
+     "year": "1962",
+     "yk": 1962.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Guinea-Bissau (Bissau)",
+     "was": "Guinea-Bissau (Bissau)",
+     "name": "Universidade Colinas de Boé",
+     "wp": "https://en.wikipedia.org/wiki/Universidade_Colinas_de_Bo%C3%A9",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Guinea-Bissau (Bissau)",
+     "was": "Guinea-Bissau (Bissau)",
+     "name": "Universidade Amílcar Cabral",
+     "wp": "https://en.wikipedia.org/wiki/Universidade_Am%C3%ADlcar_Cabral",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Ivory Coast (Abidjan)",
+     "was": "Ivory Coast (Abidjan)",
+     "name": "Université Félix Houphouët-Boigny",
+     "wp": "https://en.wikipedia.org/wiki/Universit%C3%A9_F%C3%A9lix_Houphou%C3%ABt-Boigny",
+     "year": "1964 (as main campus of the University of Abidjan; university 1996)",
+     "yk": 1964.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Kenya (Nairobi)",
+     "was": "Colony and Protectorate of Kenya (Nairobi)",
+     "name": "University of Nairobi",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Nairobi",
+     "year": "1961 (as affiliate college of the University of London; college 1956; university 1970)",
+     "yk": 1961.0,
+     "notes": "Oldest in Kenya. Established 1956 as the Royal Technical College. Renamed the Royal College of Nairobi when it became affiliated to the University of London in 1961. On 20 May 1964, was renamed University College Nairobi when it was admitted as a constituent college of inter-territorial University of East Africa. In 1970, it transformed into the first national university in Kenya and was renamed the University of Nairobi."
+    },
+    {
+     "cont": "Africa",
+     "now": "Lesotho (Roma)",
+     "was": "Lesotho (Roma)",
+     "name": "National University of Lesotho",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Lesotho",
+     "year": "1964 (as part of the University of Botswana, Lesotho and Swaziland; college 1945; university 1975",
+     "yk": 1964.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Liberia (Monrovia)",
+     "was": "Liberia (Monrovia)",
+     "name": "University of Liberia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Liberia",
+     "year": "1951 (college 1863)",
+     "yk": 1951.0,
+     "notes": "Building on Liberia College founded in 1863"
+    },
+    {
+     "cont": "Africa",
+     "now": "Libya (Benghazi & Tripoli)",
+     "was": "Kingdom of Libya (Benghazi)",
+     "name": "University of Libya",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Libya",
+     "year": "1956",
+     "yk": 1956.0,
+     "notes": "A royal decree was issued on 15 December 1955 for the founding of the university. The first faculty to be formed was the Faculty of Literature in Benghazi, and the royal palace \"Al Manar\", from which King Idris I of Libya declared its independence on 24 December 1951, was assigned to be the campus. Later divided to University of Benghazi and University of Tripoli, the names were changed again during Gaddafi's era, but now they have reinstated their original names."
+    },
+    {
+     "cont": "Africa",
+     "now": "Madagascar (Antananarivo)",
+     "was": "Colony of Madagascar and Dependencies (Antananarivo)",
+     "name": "University of Antananarivo",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Antananarivo",
+     "year": "1961 (as university; institute for advanced studies 1955)",
+     "yk": 1961.0,
+     "notes": "Founded December 1955 as the Institute for Advanced Studies in Antananarivo. Renamed the University of Madagascar in 1961."
+    },
+    {
+     "cont": "Africa",
+     "now": "Malawi (Zomba, Blantyre & Lilongwe)",
+     "was": "Malawi (Zomba, Blantyre & Lilongwe)",
+     "name": "University of Malawi",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Malawi",
+     "year": "1965",
+     "yk": 1965.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Mali (Bamako)",
+     "was": "Mali (Bamako)",
+     "name": "University of Bamako",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Bamako",
+     "year": "1996",
+     "yk": 1996.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Mauritania (Nouakchott)",
+     "was": "Mauritania (Nouakchott)",
+     "name": "University of Nouakchott Al Aasriya",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Nouakchott_Al_Aasriya",
+     "year": "1981",
+     "yk": 1981.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Mauritius (Moka)",
+     "was": "British Mauritius (Moka)",
+     "name": "University of Mauritius",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Mauritius",
+     "year": "1965",
+     "yk": 1965.0,
+     "notes": "The Faculty of Agriculture is the oldest faculty of the university. It was founded in 1914 as the School of Agriculture in 1914, and in 1966 it was incorporated into the newly established University of Mauritius."
+    },
+    {
+     "cont": "Africa",
+     "now": "Morocco (Fez)",
+     "was": "Idrisid dynasty (Fez)",
+     "name": "University of Al Quaraouiyine",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Al_Quaraouiyine",
+     "year": "1965 (as university; madrasa 859)",
+     "yk": 1965.0,
+     "notes": "Traces its origins back to the al-Qarawiyyin mosque and associated madrasa founded by Fatima al-Fihri in 859, and was named a university in 1965. Considered by some the oldest continuously operating institution of higher learning in the world, though only became an official university in 1965."
+    },
+    {
+     "cont": "Africa",
+     "now": "Morocco (Rabat)",
+     "was": "Morocco (Rabat)",
+     "name": "Mohammed V University",
+     "wp": "https://en.wikipedia.org/wiki/Mohammed_V_University",
+     "year": "1957",
+     "yk": 1957.0,
+     "notes": "Founded as University of Rabat"
+    },
+    {
+     "cont": "Africa",
+     "now": "Mozambique (Maputo)",
+     "was": "Portuguese Mozambique (Lourenço Marques)",
+     "name": "Eduardo Mondlane University",
+     "wp": "https://en.wikipedia.org/wiki/Eduardo_Mondlane_University",
+     "year": "1962",
+     "yk": 1962.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Namibia (Windhoek)",
+     "was": "Namibia (Windhoek)",
+     "name": "University of Namibia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Namibia",
+     "year": "1992",
+     "yk": 1992.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Niger (Niamey)",
+     "was": "Niger (Niamey)",
+     "name": "Abdou Moumouni University",
+     "wp": "https://en.wikipedia.org/wiki/Abdou_Moumouni_University",
+     "year": "1974",
+     "yk": 1974.0,
+     "notes": "Originally the University of Niamey"
+    },
+    {
+     "cont": "Africa",
+     "now": "Nigeria (Ibadan)",
+     "was": "Colony and Protectorate of Nigeria (Yaba, Lagos)",
+     "name": "University of Ibadan",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ibadan",
+     "year": "1949 (as affiliated college of the University of London; college 1932; university 1962)",
+     "yk": 1949.0,
+     "notes": "Founded as Yaba College in 1932 in Yaba, Lagos, as the first tertiary educational institute in Nigeria. Yaba College was transferred to Ibadan, becoming the University College of Ibadan, in 1948 and was a university college associated with the University of London. Independent university since 1962."
+    },
+    {
+     "cont": "Africa",
+     "now": "Nigeria (Nsukka)",
+     "was": "Federation of Nigeria (Nsukka)",
+     "name": "University of Nigeria, Nsukka",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Nigeria,_Nsukka",
+     "year": "1960",
+     "yk": 1960.0,
+     "notes": "First university in Nigeria."
+    },
+    {
+     "cont": "Africa",
+     "now": "Rwanda (Kigali)",
+     "was": "Rwanda (Kigali)",
+     "name": "University of Rwanda",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Rwanda",
+     "year": "1963",
+     "yk": 1963.0,
+     "notes": "Founded as the National University of Rwanda in Butare in 1963; incorporated into the University of Rwanda 2013"
+    },
+    {
+     "cont": "Africa",
+     "now": "São Tomé and Príncipe (São Tomé)",
+     "was": "São Tomé and Príncipe (São Tomé)",
+     "name": "University of São Tomé and Príncipe",
+     "wp": "https://en.wikipedia.org/wiki/University_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+     "year": "2014 (as university; polytechnic school 1996)",
+     "yk": 2014.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Sahrawi Arab Democratic Republic (Tifariti)",
+     "was": "Sahrawi Arab Democratic Republic (Tifariti)",
+     "name": "University of Tifariti",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tifariti",
+     "year": "2013",
+     "yk": 2013.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Senegal (Dakar)",
+     "was": "French Senegal (Dakar)",
+     "name": "Cheikh Anta Diop University",
+     "wp": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop_University",
+     "year": "1957",
+     "yk": 1957.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Seychelles (Anse Royale)",
+     "was": "Seychelles (Anse Royale)",
+     "name": "University of Seychelles",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Seychelles",
+     "year": "2009",
+     "yk": 2009.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Sierra Leone (Freetown)",
+     "was": "Sierra Leone Colony and Protectorate (Freetown)",
+     "name": "Fourah Bay College",
+     "wp": "https://en.wikipedia.org/wiki/Fourah_Bay_College",
+     "year": "1876 (as affiliated college of Durham University; college 1827; part of University of Sierra Leone 1967)",
+     "yk": 1876.0,
+     "notes": "Oldest university-level institution in Africa. Founded as a missionary school to train teachers in 1827. Became an affiliated college of Durham University in 1876 and awarded first degrees in West Africa in 1878. Became part of the federal University of Sierra Leone in 1967."
+    },
+    {
+     "cont": "Africa",
+     "now": "Somalia (Mogadishu)",
+     "was": "Trust Territory of Somaliland (Mogadishu)",
+     "name": "Somali National University",
+     "wp": "https://en.wikipedia.org/wiki/Somali_National_University",
+     "year": "1954",
+     "yk": 1954.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "South Africa (Pretoria)",
+     "was": "Cape Colony (Cape Town)",
+     "name": "University of South Africa",
+     "wp": "https://en.wikipedia.org/wiki/University_of_South_Africa",
+     "year": "1873",
+     "yk": 1873.0,
+     "notes": "Originally founded as the University of the Cape of Good Hope in 1916 it was transformed into the federal University of South Africa (Unisa) and relocated to Pretoria."
+    },
+    {
+     "cont": "Africa",
+     "now": "South Sudan (Juba)",
+     "was": "Democratic Republic of the Sudan (Juba)",
+     "name": "University of Juba",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Juba",
+     "year": "1975",
+     "yk": 1975.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Sudan (Khartoum)",
+     "was": "Republic of the Sudan (Khartoum)",
+     "name": "University of Khartoum",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Khartoum",
+     "year": "1956 (as university; college 1902)",
+     "yk": 1956.0,
+     "notes": "Renamed from Gordon Memorial College, founded 1902, when it gained full university status in 1956"
+    },
+    {
+     "cont": "Africa",
+     "now": "Tanzania (Dar es Salaam)",
+     "was": "Tanganyika Territory (Dar es Salaam)",
+     "name": "University of Dar es Salaam",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Dar_es_Salaam",
+     "year": "1961 (as affiliated college of the University of London; part of the University of East Africa 1963; university 1970)",
+     "yk": 1961.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Togo (Lomé)",
+     "was": "Togo (Lomé)",
+     "name": "University of Lomé",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Lom%C3%A9",
+     "year": "1970",
+     "yk": 1970.0,
+     "notes": "Originally the University of Benin, changed to current name in 2001"
+    },
+    {
+     "cont": "Africa",
+     "now": "Tunisia (Tunis)",
+     "was": "Tunisia (Tunis)",
+     "name": "University of Ez-Zitouna",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ez-Zitouna",
+     "year": "2012 (as independent university; mosque c. 737)",
+     "yk": 2012.0,
+     "notes": "The oldest higher education institution in Tunisia, it traces its origins back to the Al-Zaytuna Mosque founded around 737 and became an important higher education institution under the Hafsid dynasty in the 13th to 16th century. It was ransacked by the Spanish during their occupation of Tunis in the mid 16th century but was restored in the 17th century. It became part of the University of Tunis (established 1960) in 1965. It was re-founded as an independent institution in 2012."
+    },
+    {
+     "cont": "Africa",
+     "now": "Tunisia (Tunis)",
+     "was": "Tunisia (Tunis)",
+     "name": "University of Tunis",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tunis",
+     "year": "1960",
+     "yk": 1960.0,
+     "notes": "Established in 1960 following Tunisia's independence."
+    },
+    {
+     "cont": "Africa",
+     "now": "Uganda (Kampala)",
+     "was": "British Protectorate of Uganda (Kampala)",
+     "name": "Makerere University",
+     "wp": "https://en.wikipedia.org/wiki/Makerere_University",
+     "year": "1949 (as affiliated college of the University of London; part of University of East Africa 1963; university 1970)",
+     "yk": 1949.0,
+     "notes": "Started as a technical college in 1922. Then became an affiliate college of the University of London; part of the University of East Africa 1963. It would become an independent University 1970."
+    },
+    {
+     "cont": "Africa",
+     "now": "Zambia (Lusaka)",
+     "was": "Zambia (Lusaka)",
+     "name": "University of Zambia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Zambia",
+     "year": "1966",
+     "yk": 1966.0,
+     "notes": ""
+    },
+    {
+     "cont": "Africa",
+     "now": "Zimbabwe (Harare)",
+     "was": "Southern Rhodesia (Salisbury)",
+     "name": "University of Zimbabwe",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Zimbabwe",
+     "year": "1952 (as affiliated college of the University of London; university 1970)",
+     "yk": 1952.0,
+     "notes": "Founded in 1952 as University College of Rhodesia and Nyasaland. University of Rhodesia from 1970 and University of Zimbabwe from 1980"
+    },
+    {
+     "cont": "Asia",
+     "now": "Afghanistan (Kabul)",
+     "was": "Kingdom of Afghanistan (Kabul)",
+     "name": "Kabul University",
+     "wp": "https://en.wikipedia.org/wiki/Kabul_University",
+     "year": "1931",
+     "yk": 1931.0,
+     "notes": "Founded in 1931, formally opened 1932."
+    },
+    {
+     "cont": "Asia",
+     "now": "Azerbaijan (Baku)",
+     "was": "Azerbaijan Democratic Republic (Baku)",
+     "name": "Baku State University",
+     "wp": "https://en.wikipedia.org/wiki/Baku_State_University",
+     "year": "1919",
+     "yk": 1919.0,
+     "notes": "In 1930, the government ordered the university shut down in accordance with a reorganization of higher education, and the university was replaced with the Supreme Pedagogical Institute. In 1934 the university was reestablished."
+    },
+    {
+     "cont": "Asia",
+     "now": "Bahrain (Sakhir, Isa Town)",
+     "was": "Bahrain (Sakhir, Isa Town)",
+     "name": "University of Bahrain",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Bahrain",
+     "year": "1986",
+     "yk": 1986.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Bangladesh (Dhaka)",
+     "was": "India (Dacca, Bengal Presidency)",
+     "name": "University of Dhaka",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Dhaka",
+     "year": "1921",
+     "yk": 1921.0,
+     "notes": "First university in Bangladesh, opened 1 July 1921."
+    },
+    {
+     "cont": "Asia",
+     "now": "Bhutan (Thimphu)",
+     "was": "Bhutan (Thimphu)",
+     "name": "Royal University of Bhutan",
+     "wp": "https://en.wikipedia.org/wiki/Royal_University_of_Bhutan",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Brunei (Bandar Seri Begawan)",
+     "was": "Brunei (Bandar Seri Begawan)",
+     "name": "University of Brunei Darussalam",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Brunei_Darussalam",
+     "year": "1985",
+     "yk": 1985.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Cambodia (Phnom Penh)",
+     "was": "French Protectorate of Cambodia (Phnom Penh)",
+     "name": "Royal University of Fine Arts",
+     "wp": "https://en.wikipedia.org/wiki/Royal_University_of_Fine_Arts",
+     "year": "1917",
+     "yk": 1917.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "China",
+     "was": "Qing Empire",
+     "name": "Tianjin University",
+     "wp": "https://en.wikipedia.org/wiki/Tianjin_University",
+     "year": "1895",
+     "yk": 1895.0,
+     "notes": "The first higher education institution in China, established in 1895 as National Peiyang University (国立北洋大学). Restructured in 1951 and renamed Tianjin University."
+    },
+    {
+     "cont": "Asia",
+     "now": "China",
+     "was": "Qing Empire",
+     "name": "Nanyang Public School and Jiaotong University",
+     "wp": "https://en.wikipedia.org/wiki/Nanyang_Public_School",
+     "year": "1896",
+     "yk": 1896.0,
+     "notes": "Both universities were founded in 1896 and later merged and restructured several times. The most notable of their five modern successors is Shanghai Jiao Tong University."
+    },
+    {
+     "cont": "Asia",
+     "now": "China",
+     "was": "Qing Empire",
+     "name": "Peking University",
+     "wp": "https://en.wikipedia.org/wiki/Peking_University",
+     "year": "1898",
+     "yk": 1898.0,
+     "notes": "Originally named Jingshi Daxuetang (Chinese: 京師大學堂; lit. ' Capital Grand Study Hall '), then National Beijing University (Chinese: 國立北京大學; pinyin: Guólì Běijīng Dàxué)."
+    },
+    {
+     "cont": "Asia",
+     "now": "Timor-Leste",
+     "was": "Timor-Leste",
+     "name": "National University of East Timor",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_East_Timor",
+     "year": "2000",
+     "yk": 2000.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Hong Kong",
+     "was": "Hong Kong",
+     "name": "The University of Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/The_University_of_Hong_Kong",
+     "year": "1911 (as university; college 1887)",
+     "yk": 1911.0,
+     "notes": "Founded as the Hong Kong College of Medicine for Chinese in 1887, incorporated as a university in 1911"
+    },
+    {
+     "cont": "Asia",
+     "now": "India (Serampore)",
+     "was": "Danish India (Frederiknagore)",
+     "name": "Serampore College",
+     "wp": "https://en.wikipedia.org/wiki/Serampore_College",
+     "year": "1827 (as university; college 1818)",
+     "yk": 1827.0,
+     "notes": "Incorporated and granted university status and the right to award degrees by royal charter of Frederick VI of Denmark on 23 February 1827, endorsed by the Bengal Government Act 1918."
+    },
+    {
+     "cont": "Asia",
+     "now": "Indonesia",
+     "was": "Dutch East Indies",
+     "name": "Bandung Institute of Technology",
+     "wp": "https://en.wikipedia.org/wiki/Bandung_Institute_of_Technology",
+     "year": "1920",
+     "yk": 1920.0,
+     "notes": "Founded as Technische Hogeschool. Renamed in 1959."
+    },
+    {
+     "cont": "Asia",
+     "now": "Indonesia",
+     "was": "Dutch East Indies",
+     "name": "University of Indonesia",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Indonesia",
+     "year": "1947 (as university; medical school 1851; Hogeschool 1927)",
+     "yk": 1947.0,
+     "notes": "Incorporates the medical school founded as the Dokter-Djawa School Batavia in 1851, which became the Geneeskundige Hogeschool in 1927 and the Rechts Hogeschool founded in 1924."
+    },
+    {
+     "cont": "Asia",
+     "now": "Iran",
+     "was": "Imperial State of Persia",
+     "name": "University of Tehran",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tehran",
+     "year": "1934",
+     "yk": 1934.0,
+     "notes": "Founded by Rezā Shāh, incorporating portions of the Dar ul-Funun Polytechnic Institute (1851) and the Tehran School of Political Sciences (1899)"
+    },
+    {
+     "cont": "Asia",
+     "now": "Iran",
+     "was": "Sublime State of Persia",
+     "name": "Kharazmi University",
+     "wp": "https://en.wikipedia.org/wiki/Kharazmi_University",
+     "year": "1974 (as university; institute 1919)",
+     "yk": 1974.0,
+     "notes": "Named after Khwarizmi (c. 780 –850), Persian mathematician, astronomer and geographer. It was established in 1919 as the Central Teachers' Institute and gained university status as Tarbiat Moallem University of Tehran in 1974. It changed its name to Kharazmi University on January 31, 2012."
+    },
+    {
+     "cont": "Asia",
+     "now": "Iraq",
+     "was": "Kingdom of Iraq",
+     "name": "University of Baghdad",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Baghdad",
+     "year": "1956",
+     "yk": 1956.0,
+     "notes": "The Iraqi Royal College of Medicine was established in 1928"
+    },
+    {
+     "cont": "Asia",
+     "now": "Israel",
+     "was": "Ottoman Empire (Beirut vilayet)",
+     "name": "Technion – Israel Institute of Technology",
+     "wp": "https://en.wikipedia.org/wiki/Technion_%E2%80%93_Israel_Institute_of_Technology",
+     "year": "1912 (opened 1924)",
+     "yk": 1912.0,
+     "notes": "Founded in 1912 (cornerstone laid), but formal teaching began in 1924"
+    },
+    {
+     "cont": "Asia",
+     "now": "Israel",
+     "was": "Occupied Enemy Territory Administration",
+     "name": "Hebrew University of Jerusalem",
+     "wp": "https://en.wikipedia.org/wiki/Hebrew_University_of_Jerusalem",
+     "year": "1918",
+     "yk": 1918.0,
+     "notes": "Founded in 1918, but formal teaching began in 1925"
+    },
+    {
+     "cont": "Asia",
+     "now": "Japan",
+     "was": "Japan",
+     "name": "University of Tokyo",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tokyo",
+     "year": "1877 (as a university; earliest predecessor 1630)",
+     "yk": 1877.0,
+     "notes": "Previous names are University of Tokyo (1877–1886), Imperial University (1886–1897), and Tokyo Imperial University (1897–1947). Its origins include a private college of Confucian studies founded by Hayashi Razan in 1630, Tenmonkata (The Observatory, 1684) and Shutōsho (Smallpox Vaccination Centre, 1849)., The university was established in 1877 by the merger of three institutions: Shoheiko (Japanese and Chinese Literature, established 1789), Yogakusho (Occidental Studies, established 1855) and Shutosho (Vaccinations, established 1860), originally as Tokyo University before becoming the Imperial University and then Tokyo Imperial University before reverting to its original name after World War II."
+    },
+    {
+     "cont": "Asia",
+     "now": "Japan",
+     "was": "Japan",
+     "name": "Keio University",
+     "wp": "https://en.wikipedia.org/wiki/Keio_University",
+     "year": "1920 (as university; school for Dutch studies 1858)",
+     "yk": 1920.0,
+     "notes": "Founded as a \"school for Dutch studies \" in 1858. College with three university departments (literature, law and economics) established 1890. Accredited as a university by the Japanese government in 1920."
+    },
+    {
+     "cont": "Asia",
+     "now": "Japan",
+     "was": "Japan",
+     "name": "Ryukoku University",
+     "wp": "https://en.wikipedia.org/wiki/Ryukoku_University",
+     "year": "1922 (as \"Daikyoko (Great School)\" 1876; school 1639)",
+     "yk": 1922.0,
+     "notes": "Traces its origins to a school for Buddhist monks of the Nishi Hongan-ji denomination founded in 1639. Assumed its current name and became a university under the University Ordinance in 1922."
+    },
+    {
+     "cont": "Asia",
+     "now": "Jordan",
+     "was": "Jordan",
+     "name": "University of Jordan",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Jordan",
+     "year": "1962",
+     "yk": 1962.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Kazakhstan",
+     "was": "Soviet Union (Kazakh Autonomous Socialist Soviet Republic)",
+     "name": "Al-Farabi Kazakh National University",
+     "wp": "https://en.wikipedia.org/wiki/Al-Farabi_Kazakh_National_University",
+     "year": "1933",
+     "yk": 1933.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Kuwait",
+     "was": "Kuwait",
+     "name": "University of Kuwait",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Kuwait",
+     "year": "1966",
+     "yk": 1966.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Kyrgyzstan",
+     "was": "Soviet Union (Kirghiz SSR)",
+     "name": "Kyrgyz National University",
+     "wp": "https://en.wikipedia.org/wiki/Kyrgyz_National_University",
+     "year": "1951 (as university; institute of education 1925)",
+     "yk": 1951.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Laos",
+     "was": "Laos",
+     "name": "National University of Laos",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Laos",
+     "year": "1996",
+     "yk": 1996.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Lebanon",
+     "was": "Ottoman Empire (Syria vilayet)",
+     "name": "American University of Beirut",
+     "wp": "https://en.wikipedia.org/wiki/American_University_of_Beirut",
+     "year": "1920 (as degree-awarding college 1866)",
+     "yk": 1920.0,
+     "notes": "Originally Syrian Protestant College, chartered by the State of New York, took current name in 1920"
+    },
+    {
+     "cont": "Asia",
+     "now": "Lebanon",
+     "was": "Ottoman Empire (Syria vilayet)",
+     "name": "Saint Joseph University",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Joseph_University",
+     "year": "1872",
+     "yk": 1872.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Pakistan",
+     "was": "India (Punjab)",
+     "name": "University of the Punjab",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_Punjab",
+     "year": "1882",
+     "yk": 1882.0,
+     "notes": "Established by British colonial authorities in 1863 as Lahore University College and later given the university charter in 1882 as the first university in what would become Pakistan."
+    },
+    {
+     "cont": "Asia",
+     "now": "Macau",
+     "was": "Macau",
+     "name": "University of Macau",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Macau",
+     "year": "1981",
+     "yk": 1981.0,
+     "notes": "Established as University of East Asia in 1981, renamed 1991"
+    },
+    {
+     "cont": "Asia",
+     "now": "Malaysia",
+     "was": "British Malaya",
+     "name": "University of Malaya",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Malaya",
+     "year": "1905",
+     "yk": 1905.0,
+     "notes": "Established as Straits Settlements and Federated Malay States Government Medical School on 13 July 1905 in Singapore"
+    },
+    {
+     "cont": "Asia",
+     "now": "Maldives",
+     "was": "Maldives",
+     "name": "Maldives National University",
+     "wp": "https://en.wikipedia.org/wiki/Maldives_National_University",
+     "year": "1998 (as degree awarding college; university 2011)",
+     "yk": 1998.0,
+     "notes": "Established in 1998 as the Maldives College of Higher Education, establishing its first degree course in 2000. Became the Maldives National University in 2011."
+    },
+    {
+     "cont": "Asia",
+     "now": "Mongolia",
+     "was": "Mongolian People's Republic",
+     "name": "National University of Mongolia",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Mongolia",
+     "year": "1942",
+     "yk": 1942.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Myanmar",
+     "was": "Burma",
+     "name": "Rangoon University",
+     "wp": "https://en.wikipedia.org/wiki/Rangoon_University",
+     "year": "1878",
+     "yk": 1878.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Nepal",
+     "was": "Nepal",
+     "name": "Tribhuvan University",
+     "wp": "https://en.wikipedia.org/wiki/Tribhuvan_University",
+     "year": "1959",
+     "yk": 1959.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "North Korea",
+     "was": "Provisional People's Committee for North Korea",
+     "name": "Kim Il-sung University",
+     "wp": "https://en.wikipedia.org/wiki/Kim_Il-sung_University",
+     "year": "1946",
+     "yk": 1946.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Oman",
+     "was": "Oman",
+     "name": "Sultan Qaboos University",
+     "wp": "https://en.wikipedia.org/wiki/Sultan_Qaboos_University",
+     "year": "1986",
+     "yk": 1986.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Palestine",
+     "was": "Israeli Military Governorate",
+     "name": "Bethlehem University",
+     "wp": "https://en.wikipedia.org/wiki/Bethlehem_University",
+     "year": "1973",
+     "yk": 1973.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Philippines",
+     "was": "Captaincy General of the Philippines",
+     "name": "University of Santo Tomas",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Santo_Tomas",
+     "year": "1645 (college 1611)",
+     "yk": 1645.0,
+     "notes": "Founded on 28 April 1611 by the Order of Preachers and raised to university status by Pope Innocent X in 1645. The National Historical Commission of the Philippines recognizes it as the oldest university in Asia."
+    },
+    {
+     "cont": "Asia",
+     "now": "Qatar",
+     "was": "Qatar",
+     "name": "Qatar University",
+     "wp": "https://en.wikipedia.org/wiki/Qatar_University",
+     "year": "1977",
+     "yk": 1977.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Saudi Arabia",
+     "was": "Saudi Arabia",
+     "name": "King Saud University",
+     "wp": "https://en.wikipedia.org/wiki/King_Saud_University",
+     "year": "1957",
+     "yk": 1957.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Singapore",
+     "was": "Straits Settlements",
+     "name": "National University of Singapore",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Singapore",
+     "year": "1905",
+     "yk": 1905.0,
+     "notes": "Founded as Straits and Federated Malay States Government Medical School"
+    },
+    {
+     "cont": "Asia",
+     "now": "South Korea",
+     "was": "Korea",
+     "name": "Sungkyunkwan University",
+     "wp": "https://en.wikipedia.org/wiki/Sungkyunkwan_University",
+     "year": "1946 (as university; royal institution 1398; university 1895; closed 1910–1945)",
+     "yk": 1946.0,
+     "notes": "Sŏnggyun'gwan was established in 1398 as the highest educational institution of the Joseon Dynasty. In 1895, Sungkyunkwan was reformed into a modern three-year university. It was closed in 1910 during the Japanese occupation of Korea. It was refounded as Sungkyunkwan University in 1946."
+    },
+    {
+     "cont": "Asia",
+     "now": "South Korea",
+     "was": "Korea",
+     "name": "Ewha Womans University",
+     "wp": "https://en.wikipedia.org/wiki/Ewha_Womans_University",
+     "year": "1946 (as university; school 1886)",
+     "yk": 1946.0,
+     "notes": "Established in 1886 as the Ewha Haktang mission school for girls, started higher education in 1910, and was reorganized as Ewha Womans University in 1946."
+    },
+    {
+     "cont": "Asia",
+     "now": "Sri Lanka",
+     "was": "Ceylon",
+     "name": "University of Colombo",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Colombo",
+     "year": "1942",
+     "yk": 1942.0,
+     "notes": "Formed in 1942 as the University of Ceylon by the amalgamation of University College Colombo (established 1921) and Ceylon Medical College (established in 1870). Was part of the University of Sri Lanka 1972–1978."
+    },
+    {
+     "cont": "Asia",
+     "now": "Syria",
+     "was": "State of Damascus",
+     "name": "University of Damascus",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Damascus",
+     "year": "1923",
+     "yk": 1923.0,
+     "notes": "Founded in 1923 through the merger of the School of Medicine (established 1903) and the Institute of Law (established 1913)"
+    },
+    {
+     "cont": "Asia",
+     "now": "Taiwan",
+     "was": "Japanese Taiwan",
+     "name": "National Taiwan University",
+     "wp": "https://en.wikipedia.org/wiki/National_Taiwan_University",
+     "year": "1928",
+     "yk": 1928.0,
+     "notes": "Founded as Taihoku (Taipei) Imperial University"
+    },
+    {
+     "cont": "Asia",
+     "now": "Tajikistan",
+     "was": "Soviet Union (Tajik SSR)",
+     "name": "Tajik National University",
+     "wp": "https://en.wikipedia.org/wiki/Tajik_National_University",
+     "year": "1947",
+     "yk": 1947.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Turkmenistan (Ashgabat)",
+     "was": "Soviet Union (Turkmen SSR)",
+     "name": "Turkmen State University",
+     "wp": "https://en.wikipedia.org/wiki/Turkmen_State_University",
+     "year": "1950 (as university; pedagogical institute 1931)",
+     "yk": 1950.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Thailand",
+     "was": "Rattanakosin Kingdom",
+     "name": "Chulalongkorn University",
+     "wp": "https://en.wikipedia.org/wiki/Chulalongkorn_University",
+     "year": "1917 (as university; college 1899)",
+     "yk": 1917.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "United Arab Emirates",
+     "was": "United Arab Emirates",
+     "name": "United Arab Emirates University",
+     "wp": "https://en.wikipedia.org/wiki/United_Arab_Emirates_University",
+     "year": "1976",
+     "yk": 1976.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Vietnam",
+     "was": "French Indochina",
+     "name": "Hanoi Medical University",
+     "wp": "https://en.wikipedia.org/wiki/Hanoi_Medical_University",
+     "year": "1902",
+     "yk": 1902.0,
+     "notes": ""
+    },
+    {
+     "cont": "Asia",
+     "now": "Vietnam",
+     "was": "French Indochina",
+     "name": "Vietnam National University, Hanoi",
+     "wp": "https://en.wikipedia.org/wiki/Vietnam_National_University,_Hanoi",
+     "year": "1904",
+     "yk": 1904.0,
+     "notes": "Originally the University of Indochina, first full subject university in Vietnam."
+    },
+    {
+     "cont": "Asia",
+     "now": "Yemen",
+     "was": "Yemen Arab Republic",
+     "name": "Sanaa University",
+     "wp": "https://en.wikipedia.org/wiki/Sanaa_University",
+     "year": "1970",
+     "yk": 1970.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Albania (Tirana)",
+     "was": "People's Socialist Republic of Albania (Tirana)",
+     "name": "University of Tirana",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tirana",
+     "year": "1957",
+     "yk": 1957.0,
+     "notes": "Originally established in 1957 as the State University of Tirana through merging of six existing institutes of higher education."
+    },
+    {
+     "cont": "Europe",
+     "now": "Armenia (Yerevan)",
+     "was": "First Republic of Armenia (Alexandropol)",
+     "name": "Yerevan State University",
+     "wp": "https://en.wikipedia.org/wiki/Yerevan_State_University",
+     "year": "1919",
+     "yk": 1919.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Austria (Graz)",
+     "was": "Archduchy of Austria,, Holy Roman Empire (Graz)",
+     "name": "University of Graz",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Graz",
+     "year": "1827 (originally 1585)",
+     "yk": 1827.0,
+     "notes": "Founded in 1585 by Archduke Charles II of Austria. Downgraded to a lyceum 1782–1827. Restored to being a university 1827."
+    },
+    {
+     "cont": "Europe",
+     "now": "Austria (Innsbruck)",
+     "was": "Archduchy of Austria,, Holy Roman Empire (Innsbruck)",
+     "name": "University of Innsbruck",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Innsbruck",
+     "year": "1826 (originally 1669)",
+     "yk": 1826.0,
+     "notes": "Established as a Jesuit school in 1562 before becoming a university in 1669. Downgraded to a lyceum 1781–1792. Restored 1792 but then closed 1810 following the Tyrolean Rebellion. Restored 1826."
+    },
+    {
+     "cont": "Europe",
+     "now": "Belgium (Flemish Region) (Ghent)",
+     "was": "United Kingdom of the Netherlands (Ghent)",
+     "name": "Ghent University",
+     "wp": "https://en.wikipedia.org/wiki/Ghent_University",
+     "year": "1817",
+     "yk": 1817.0,
+     "notes": "Established in 1817 by William I of the Netherlands"
+    },
+    {
+     "cont": "Europe",
+     "now": "Belgium (Wallonia) (Liège)",
+     "was": "United Kingdom of the Netherlands (Liège)",
+     "name": "University of Liège",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Li%C3%A8ge",
+     "year": "1817",
+     "yk": 1817.0,
+     "notes": "Established in 1817 by William I of the Netherlands"
+    },
+    {
+     "cont": "Europe",
+     "now": "Bosnia and Herzegovina (Sarajevo)",
+     "was": "Yugoslavia (Sarajevo)",
+     "name": "University of Sarajevo",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Sarajevo",
+     "year": "1949",
+     "yk": 1949.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Bulgaria (Sofia)",
+     "was": "Principality of Bulgaria (Sofia)",
+     "name": "Sofia University",
+     "wp": "https://en.wikipedia.org/wiki/Sofia_University",
+     "year": "1904 (\"higher pedagogical course\" from 1888)",
+     "yk": 1904.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Croatia (Zagreb)",
+     "was": "Kingdom of Croatia (Habsburg) (Zagreb)",
+     "name": "University of Zagreb",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Zagreb",
+     "year": "1669",
+     "yk": 1669.0,
+     "notes": "History of the university began on 23 September 1669, when the Holy Roman Emperor Leopold I issued a decree granting the establishment of the Jesuit Academy of the Royal Free City of Zagreb. Decree was accepted at the Council of the Croatian Kingdom on 3 November 1671."
+    },
+    {
+     "cont": "Europe",
+     "now": "Czech Republic (Olomouc)",
+     "was": "Bohemian crown lands,, Holy Roman Empire (Olomouc)",
+     "name": "Palacký University",
+     "wp": "https://en.wikipedia.org/wiki/Palack%C3%BD_University",
+     "year": "1573",
+     "yk": 1573.0,
+     "notes": "Originally known as Olomouc Jesuit University."
+    },
+    {
+     "cont": "Europe",
+     "now": "Denmark (Copenhagen)",
+     "was": "Denmark",
+     "name": "Technical University of Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Technical_University_of_Denmark",
+     "year": "1829",
+     "yk": 1829.0,
+     "notes": "Was founded in 1829 as the College of Advanced Technology"
+    },
+    {
+     "cont": "Europe",
+     "now": "Estonia (Tartu)",
+     "was": "Kingdom of Sweden (Dorpat)",
+     "name": "University of Tartu",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Tartu",
+     "year": "1632 (continuous operation since 1802)",
+     "yk": 1632.0,
+     "notes": "Founded as Academia Gustaviana in the then Swedish province of Livonia. It was closed by the Russian Government from 1710 to 1802."
+    },
+    {
+     "cont": "Europe",
+     "now": "Finland (Helsinki)",
+     "was": "Kingdom of Sweden (Åbo)",
+     "name": "University of Helsinki",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Helsinki",
+     "year": "1640",
+     "yk": 1640.0,
+     "notes": "Founded as the Royal Academy of Turku (Swedish: Kungliga Akademin i Åbo). It was shut down by the Great Fire of Turku in 1827. The University of Helsinki was founded the next year, in 1828, and it started operating in 1829. The University of Helsinki sees itself as continuation of the Royal Academy of Turku."
+    },
+    {
+     "cont": "Europe",
+     "now": "France (Paris)",
+     "was": "Kingdom of France (Paris)",
+     "name": "Multiple successor institutions of the University of Paris",
+     "wp": null,
+     "year": "1896 (originally early 13th century)",
+     "yk": 1896.0,
+     "notes": "Emerged around 1150 as a corporation associated with the cathedral school of Notre Dame de Paris, it was considered the second-oldest university in Europe. Officially chartered in 1200 by Philip II of France and recognised in 1215 by Pope Innocent III, it was often nicknamed after its theology collegiate institution, College of Sorbonne, founded about 1257 by Robert de Sorbon and charted by Louis IX of France. It was abolished in 1793 by the French Revolution, and was replaced by Napoleon on 1 May 1806 by the University of France system. In 1896 the Louis Liard law allowed the founding of a new University of Paris. In 1970, it split into 13 separate universities and numerous specialised institutions of higher education. In 2018, Sorbonne University was formed from the Paris-Sorbonne University (created from the faculty of humanities of the University of Paris) and Pierre and Marie Curie University (created from the faculty of science and medicine of the University of Paris)."
+    },
+    {
+     "cont": "Europe",
+     "now": "France (Occitanie)",
+     "was": "County of Toulouse (Toulouse)",
+     "name": "Université fédérale de Toulouse Midi-Pyrénées",
+     "wp": "https://en.wikipedia.org/wiki/Universit%C3%A9_f%C3%A9d%C3%A9rale_de_Toulouse_Midi-Pyr%C3%A9n%C3%A9es",
+     "year": "1896 (originally 1229)",
+     "yk": 1896.0,
+     "notes": "Founded by papal bull in 1229 as the University of Toulouse. It closed in 1793 due to the French Revolution, and reopened in 1896. In 1969, it split into three separate universities and numerous specialised institutions of higher education. It no longer represents a single university, as it is now the collective entity which federates the universities and specialised institutions of higher education in the region."
+    },
+    {
+     "cont": "Europe",
+     "now": "France (Montpellier)",
+     "was": "Kingdom of Majorca (Montpellier)",
+     "name": "University of Montpellier, Paul Valéry University Montpellier 3",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Montpellier",
+     "year": "1896 (originally 1289)",
+     "yk": 1896.0,
+     "notes": "The world's oldest medicine faculty was established before 1137 and operated continuously until the French Revolution. University by papal bull in 1289. It closed in 1793 due to the French Revolution, and reopened in 1896. The university of Montpellier was officially re-organised in 1969 after a students' revolt. It was split into its successor institutions the University of Montpellier 1 (comprising the former faculties of medicine, law, and economy), Montpellier 2 (science and technology) and Montpellier 3 (social sciences, humanities and liberal arts). On 1 January 2015, the University of Montpellier 1 and the University of Montpellier 2 merged to form the newly recreated University of Montpellier. Meanwhile, the Paul Valéry University Montpellier 3 remains a separate institution."
+    },
+    {
+     "cont": "Europe",
+     "now": "France (Aix-en-Provence,, Marseille)",
+     "was": "County of Provence,, Holy Roman Empire (Aix)",
+     "name": "Aix-Marseille University",
+     "wp": "https://en.wikipedia.org/wiki/Aix-Marseille_University",
+     "year": "1896 (originally 1409)",
+     "yk": 1896.0,
+     "notes": "Founded in 1409 as the University of Provence, and in 1792, dissolved, along with twenty-one other universities. In 1896 it was reformed as the University of Aix-Marseille, one of 17 self-governing regional universities financed by the state. In 1968 it was divided into two institutions, the University of Provence (Aix-Marseille I) as a school of languages and letters, and the University of Aix-Marseille (Aix-Marseille II) as primarily a school of medicine and sciences. In 1973 the University of Law, Economics and Science (Aix-Marseille III) was added. In 2012 the three universities merged and was renamed Aix-Marseille University."
+    },
+    {
+     "cont": "Europe",
+     "now": "Germany (Wittenberg, Halle)",
+     "was": "Holy Roman Empire (Wittenberg)",
+     "name": "Martin Luther University of Halle-Wittenberg",
+     "wp": "https://en.wikipedia.org/wiki/Martin_Luther_University_of_Halle-Wittenberg",
+     "year": "1502",
+     "yk": 1502.0,
+     "notes": "Established in 1502 as the University of Wittenberg. Merged with University of Halle (founded 1691) in 1817."
+    },
+    {
+     "cont": "Europe",
+     "now": "Georgia (Tbilisi)",
+     "was": "Democratic Republic of Georgia (Tbilisi)",
+     "name": "Tbilisi State University",
+     "wp": "https://en.wikipedia.org/wiki/Tbilisi_State_University",
+     "year": "1918",
+     "yk": 1918.0,
+     "notes": "Founded in 1918 as Tbilisi State University"
+    },
+    {
+     "cont": "Europe",
+     "now": "Gibraltar",
+     "was": "Gibraltar",
+     "name": "University of Gibraltar",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Gibraltar",
+     "year": "2015",
+     "yk": 2015.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Greece (Athens)",
+     "was": "Kingdom of Greece (Athens)",
+     "name": "National and Kapodistrian University of Athens",
+     "wp": "https://en.wikipedia.org/wiki/National_and_Kapodistrian_University_of_Athens",
+     "year": "1837",
+     "yk": 1837.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Hungary (Budapest)",
+     "was": "Kingdom of Hungary (Nagyszombat)",
+     "name": "Eötvös Loránd University",
+     "wp": "https://en.wikipedia.org/wiki/E%C3%B6tv%C3%B6s_Lor%C3%A1nd_University",
+     "year": "1635",
+     "yk": 1635.0,
+     "notes": "Founded in 1635 by the archbishop and theologian Péter Pázmány as the University of Nagyszombat, it was renamed the Royal Hungarian University of Sciences in 1769. The university was moved to Buda (today part of Budapest) in 1777. The university relocated to its final location in Pest (now also part of Budapest) in 1784 and was renamed Royal University of Pest. Since then, the institution has undergone three name changes: it became the University of Budapest (1873–1921), followed by the Hungarian Royal Pázmány Péter University (1921–1950). Finally, in 1950–1951, the Faculties of Medicine and Theology became independent institutions, and the university adopted its present name, Eötvös Loránd University. Other medieval universities founded before 1500 that did not retain continuous operation include the University of Pécs (1367), which ceased functioning in the late 14th century."
+    },
+    {
+     "cont": "Europe",
+     "now": "Iceland (Reykjavík)",
+     "was": "Denmark (Reykjavík)",
+     "name": "University of Iceland",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Iceland",
+     "year": "1911",
+     "yk": 1911.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Ireland (Dublin)",
+     "was": "Kingdom of Ireland (Dublin)",
+     "name": "University of Dublin",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Dublin",
+     "year": "1592",
+     "yk": 1592.0,
+     "notes": "Founded by Queen Elizabeth I and modelled after the collegiate universities of Oxford and Cambridge. Only one college was ever established, Trinity College Dublin, making the two designations effectively synonymous."
+    },
+    {
+     "cont": "Europe",
+     "now": "Italy (Urbino)",
+     "was": "Kingdom of Italy,, Holy Roman Empire (Urbino)",
+     "name": "University of Urbino",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Urbino",
+     "year": "1506",
+     "yk": 1506.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Kosovo (Pristina)",
+     "was": "Yugoslavia (Pristina)",
+     "name": "University of Pristina",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Pristina",
+     "year": "1969",
+     "yk": 1969.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Latvia (Riga)",
+     "was": "Russian Empire (Riga)",
+     "name": "Riga Technical University",
+     "wp": "https://en.wikipedia.org/wiki/Riga_Technical_University",
+     "year": "1862",
+     "yk": 1862.0,
+     "notes": "First established as Riga Polytechnicum in 1862"
+    },
+    {
+     "cont": "Europe",
+     "now": "Liechtenstein (Vaduz)",
+     "was": "Liechtenstein (Vaduz)",
+     "name": "University of Liechtenstein",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Liechtenstein",
+     "year": "1961",
+     "yk": 1961.0,
+     "notes": "Successor to the Abendtechnikum Vaduz in 1992"
+    },
+    {
+     "cont": "Europe",
+     "now": "Lithuania (Vilnius)",
+     "was": "Grand Duchy of Lithuania, Polish-Lithuanian Commonwealth (Vilnius)",
+     "name": "Vilnius University",
+     "wp": "https://en.wikipedia.org/wiki/Vilnius_University",
+     "year": "1579 (continuous operation since 1919)",
+     "yk": 1579.0,
+     "notes": "Founded as the Jesuit Academy of Vilnius; the university was closed in 1832–1919 and again in 1943–44"
+    },
+    {
+     "cont": "Europe",
+     "now": "Luxembourg (Esch-sur-Alzette)",
+     "was": "Luxembourg (Esch-sur-Alzette)",
+     "name": "University of Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Luxembourg",
+     "year": "2003",
+     "yk": 2003.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Malta (Msida)",
+     "was": "Hospitaller Malta (Valletta)",
+     "name": "University of Malta",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Malta",
+     "year": "1769",
+     "yk": 1769.0,
+     "notes": "First established as the Collegium Melitense by the Jesuits in 1592"
+    },
+    {
+     "cont": "Europe",
+     "now": "Netherlands (Leiden)",
+     "was": "Dutch Republic (Leiden)",
+     "name": "Leiden University",
+     "wp": "https://en.wikipedia.org/wiki/Leiden_University",
+     "year": "1575",
+     "yk": 1575.0,
+     "notes": "Although formally still part of the Habsburg Netherlands, Leiden sided with the Dutch Revolt in 1572"
+    },
+    {
+     "cont": "Europe",
+     "now": "North Macedonia (Skopje)",
+     "was": "Socialist Federal Republic of Yugoslavia (Skopje)",
+     "name": "Ss. Cyril and Methodius University of Skopje",
+     "wp": "https://en.wikipedia.org/wiki/Ss._Cyril_and_Methodius_University_of_Skopje",
+     "year": "1946",
+     "yk": 1946.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Norway (Oslo)",
+     "was": "Denmark–Norway (Christiania)",
+     "name": "University of Oslo",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Oslo",
+     "year": "1811",
+     "yk": 1811.0,
+     "notes": "Founded as The Royal Frederik's University"
+    },
+    {
+     "cont": "Europe",
+     "now": "Poland (Wrocław)",
+     "was": "Bohemian crown lands,, Holy Roman Empire (Breslau)",
+     "name": "University of Wrocław",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Wroc%C5%82aw",
+     "year": "1702",
+     "yk": 1702.0,
+     "notes": "Founded in 1702 by Leopold I, Holy Roman Emperor as the university Leopoldina. It has been renamed five times since then: Universitas Literarum Vratislaviensis in 1742 by King Frederick II of Prussia, Silesian Friedrich Wilhelm University in Breslau in 1811, University of Breslau in the second half of the 19th century, Bolesław Bierut university between 1952 and 1989, and since 1989, University of Wrocław."
+    },
+    {
+     "cont": "Europe",
+     "now": "Poland (Warsaw)",
+     "was": "Kingdom of Poland,, Russian Empire",
+     "name": "University of Warsaw",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Warsaw",
+     "year": "1816",
+     "yk": 1816.0,
+     "notes": "Founded as a Royal University on 19 November 1816, when the Partitions of Poland separated Warsaw from the older University of Kraków (founded in 1364)."
+    },
+    {
+     "cont": "Europe",
+     "now": "Portugal (Porto)",
+     "was": "Kingdom of Portugal (Porto)",
+     "name": "University of Porto",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Porto",
+     "year": "1836 (university 1911)",
+     "yk": 1836.0,
+     "notes": "First established as Polytechnic University of Porto and Medical-Surgical School of Porto since 1836"
+    },
+    {
+     "cont": "Europe",
+     "now": "Portugal (Lisbon)",
+     "was": "Portuguese Republic (Lisbon)",
+     "name": "University of Lisbon",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Lisbon",
+     "year": "1911",
+     "yk": 1911.0,
+     "notes": "Successor to the Lisbon General Study, 1290"
+    },
+    {
+     "cont": "Europe",
+     "now": "Romania (Iași)",
+     "was": "United Principalities (Iași)",
+     "name": "Alexandru Ioan Cuza University",
+     "wp": "https://en.wikipedia.org/wiki/Alexandru_Ioan_Cuza_University",
+     "year": "1860",
+     "yk": 1860.0,
+     "notes": "Successor to the Princely Academy from Iaşi, 1642, and Academia Mihăileană, 1835"
+    },
+    {
+     "cont": "Europe",
+     "now": "Russia (Moscow)",
+     "was": "Russian Empire (Moscow)",
+     "name": "Moscow State University",
+     "wp": "https://en.wikipedia.org/wiki/Moscow_State_University",
+     "year": "1755",
+     "yk": 1755.0,
+     "notes": "Founded in 1755 as Imperial Moscow University"
+    },
+    {
+     "cont": "Europe",
+     "now": "San Marino (City of San Marino)",
+     "was": "San Marino (City of San Marino)",
+     "name": "University of the Republic of San Marino",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_Republic_of_San_Marino",
+     "year": "1985",
+     "yk": 1985.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Serbia (Belgrade)",
+     "was": "Revolutionary Serbia (Belgrade)",
+     "name": "University of Belgrade",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Belgrade",
+     "year": "1808",
+     "yk": 1808.0,
+     "notes": "Founded in 1808 as the Belgrade Higher School, by 1838 it merged with the Kragujevac-based departments into a single university, under current name from 1905; Orthodox Christian Lyceum in 1794; Teacher's college in 1778."
+    },
+    {
+     "cont": "Europe",
+     "now": "Czech Republic (Brno)",
+     "was": "Czechoslovakia (Brno)",
+     "name": "Masaryk University",
+     "wp": "https://en.wikipedia.org/wiki/Masaryk_University",
+     "year": "1919",
+     "yk": 1919.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Slovakia (Bratislava)",
+     "was": "Czechoslovakia (Bratislava)",
+     "name": "Comenius University",
+     "wp": "https://en.wikipedia.org/wiki/Comenius_University",
+     "year": "1919",
+     "yk": 1919.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Slovenia (Ljubljana)",
+     "was": "Kingdom of Serbs, Croats and Slovenes (Ljubljana)",
+     "name": "University of Ljubljana",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Ljubljana",
+     "year": "1919",
+     "yk": 1919.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Spain (Seville)",
+     "was": "Spanish Empire (Seville)",
+     "name": "University of Seville",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Seville",
+     "year": "1505",
+     "yk": 1505.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Kingdom of Sweden (Lund)",
+     "was": "Kingdom of Sweden (Lund)",
+     "name": "Lund University",
+     "wp": "https://en.wikipedia.org/wiki/Lund_University",
+     "year": "1666",
+     "yk": 1666.0,
+     "notes": "A Franciscan Studium Generale was founded in Lund in 1425, as the first university in Northern Europe, but as a result of the Protestant Reformation the operations of the catholic university were suspended."
+    },
+    {
+     "cont": "Europe",
+     "now": "Switzerland (Lausanne)",
+     "was": "Old Swiss Confederacy (Lausanne)",
+     "name": "University of Lausanne",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Lausanne",
+     "year": "1537",
+     "yk": 1537.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "Switzerland (Zürich)",
+     "was": "Swiss Confederation",
+     "name": "University of Zurich",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Zurich",
+     "year": "1833 (incorporating colleges dating to 1525)",
+     "yk": 1833.0,
+     "notes": "University established in 1833, taking in the Carolinum theology college, dating to 1525, and colleges of law and medicine."
+    },
+    {
+     "cont": "Europe",
+     "now": "Turkey (Istanbul)",
+     "was": "Ottoman Empire (Constantinople)",
+     "name": "Istanbul Technical University",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_Technical_University",
+     "year": "1928 (as university; school 1773)",
+     "yk": 1928.0,
+     "notes": "Founded in 1773 as Imperial School of Naval Engineering by the Ottoman Sultan Mustafa III, but became a state university in 1928."
+    },
+    {
+     "cont": "Europe",
+     "now": "Turkey (Istanbul)",
+     "was": "Ottoman Empire (Constantinople)",
+     "name": "Istanbul University",
+     "wp": "https://en.wikipedia.org/wiki/Istanbul_University",
+     "year": "1933 (as university; madrasa 1453)",
+     "yk": 1933.0,
+     "notes": "Its ultimate origins lie in a madrasa and institute of higher education founded by the Ottoman Sultan Mehmed II in 1453; was reformed to a Western style of education with multiple faculties of sciences in 1846; gained university status in 1933."
+    },
+    {
+     "cont": "Europe",
+     "now": "Ukraine (Kharkiv)",
+     "was": "Russian Empire (Kharkiv)",
+     "name": "V. N. Karazin Kharkiv National University",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_Kharkiv",
+     "year": "1804",
+     "yk": 1804.0,
+     "notes": ""
+    },
+    {
+     "cont": "Europe",
+     "now": "United Kingdom (Scotland) (Edinburgh)",
+     "was": "Kingdom of Scotland (Edinburgh)",
+     "name": "University of Edinburgh",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Edinburgh",
+     "year": "1582–3",
+     "yk": 1582.0,
+     "notes": "Formally established as the Tounis College (Town's College) under the authority of a royal charter granted to the Town of Edinburgh by King James VI of Scotland on 14 April 1582. It opened its doors to students in October 1583."
+    },
+    {
+     "cont": "Europe",
+     "now": "United Kingdom (England, Wales and Northern Ireland) (Durham)",
+     "was": "United Kingdom of Great Britain and Ireland",
+     "name": "Durham University",
+     "wp": "https://en.wikipedia.org/wiki/Durham_University",
+     "year": "1832",
+     "yk": 1832.0,
+     "notes": "Third-oldest university in England following accepted historical practice, and listed by Rüegg in A History of the University in Europe as meeting standard criteria for a university from 1832. Established under the authority of the University of Durham Act 1832. Recognised as a university in the Municipal Corporations Act 1835 and the Established Church Act 1836. Incorporated and confirmed by royal charter in 1837 and degrees granted equal privileges with those of Oxford and Cambridge by the Attorneys and Solicitors Act 1837."
+    },
+    {
+     "cont": "South America",
+     "now": "Argentina",
+     "was": "Spain (Peru) (Río de la Plata) (Córdoba)",
+     "name": "National University of Córdoba",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_C%C3%B3rdoba",
+     "year": "1613",
+     "yk": 1613.0,
+     "notes": "It is the third-oldest university in the Americas and oldest university in Argentina."
+    },
+    {
+     "cont": "South America",
+     "now": "Bolivia",
+     "was": "Spain (Peru) (Charcas) (La Plata)",
+     "name": "University of Saint Francis Xavier",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Saint_Francis_Xavier",
+     "year": "1624",
+     "yk": 1624.0,
+     "notes": "Founded in 1624 by order of King Philip IV, and with the support of Pope Innocent XII. Full name is The Royal and Pontificial Major University of Saint Francis Xavier of Chuquisaca"
+    },
+    {
+     "cont": "South America",
+     "now": "Brazil",
+     "was": "Brazil",
+     "name": "Federal University of Rio de Janeiro",
+     "wp": "https://en.wikipedia.org/wiki/Federal_University_of_Rio_de_Janeiro",
+     "year": "1920 (precursors trace back to 1792)",
+     "yk": 1920.0,
+     "notes": "Created in 1920 as University of Rio de Janeiro. Has precursors the Polytechnic School (founded as Royal Academy of Artillery, Fortification and Design in 1792), the National College of Medicine (founded as Academy of Medicine and Surgery in 1808) and by the National College of Law (founded in 1891)."
+    },
+    {
+     "cont": "South America",
+     "now": "Chile",
+     "was": "Chile",
+     "name": "Universidad de Chile",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_Chile_(university)",
+     "year": "1842",
+     "yk": 1842.0,
+     "notes": "Successor to the Real Universidad de San Felipe, created in 1738. Oldest university in Chile."
+    },
+    {
+     "cont": "South America",
+     "now": "Colombia",
+     "was": "Spain (Peru) (New Granada) (Santa Fe de Bogotá)",
+     "name": "Saint Thomas Aquinas University",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Thomas_Aquinas_University",
+     "year": "1580",
+     "yk": 1580.0,
+     "notes": "Founded in 1580 by the Dominican Order. It is the second-oldest university in the Americas."
+    },
+    {
+     "cont": "South America",
+     "now": "Ecuador",
+     "was": "Republic of Colombia (Gran Colombia) (Quito)",
+     "name": "Central University of Ecuador",
+     "wp": "https://en.wikipedia.org/wiki/Central_University_of_Ecuador",
+     "year": "1826",
+     "yk": 1826.0,
+     "notes": ""
+    },
+    {
+     "cont": "South America",
+     "now": "Guyana",
+     "was": "British Guiana",
+     "name": "University of Guyana",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Guyana",
+     "year": "1963",
+     "yk": 1963.0,
+     "notes": ""
+    },
+    {
+     "cont": "South America",
+     "now": "Paraguay",
+     "was": "Paraguay",
+     "name": "Universidad Nacional de Asunción",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_Nacional_de_Asunci%C3%B3n",
+     "year": "1889",
+     "yk": 1889.0,
+     "notes": ""
+    },
+    {
+     "cont": "South America",
+     "now": "Peru",
+     "was": "Spain (Peru) (Peru) (Lima)",
+     "name": "National University of San Marcos",
+     "wp": "https://en.wikipedia.org/wiki/National_University_of_San_Marcos",
+     "year": "1551",
+     "yk": 1551.0,
+     "notes": "Also known as the \"Dean university of the Americas\"; It is the first officially established (privilege by Charles V, Holy Roman Emperor) and the longest continuously operating university in the Americas."
+    },
+    {
+     "cont": "South America",
+     "now": "Suriname",
+     "was": "Kingdom of the Netherlands",
+     "name": "Anton de Kom University",
+     "wp": "https://en.wikipedia.org/wiki/Anton_de_Kom_University",
+     "year": "1968",
+     "yk": 1968.0,
+     "notes": ""
+    },
+    {
+     "cont": "South America",
+     "now": "Uruguay",
+     "was": "Uruguay",
+     "name": "Universidad de la República",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_la_Rep%C3%BAblica",
+     "year": "1849",
+     "yk": 1849.0,
+     "notes": ""
+    },
+    {
+     "cont": "South America",
+     "now": "Venezuela",
+     "was": "Spain (Peru) (Venezuela) (Caracas)",
+     "name": "Central University of Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Central_University_of_Venezuela",
+     "year": "1721",
+     "yk": 1721.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Anguilla, Antigua and Barbuda, Bahamas, Barbados, Belize, British Virgin Islands, Cayman Islands, Dominica, Grenada, Jamaica, Montserrat, St. Kitts and Nevis, St. Lucia, St. Vincent and the Grenadines, Trinidad and Tobago, Turks and Caicos",
+     "was": "Jamaica (Kingston)",
+     "name": "University of the West Indies",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_West_Indies",
+     "year": "1948 (as affiliated college of the University of London; university 1962)",
+     "yk": 1948.0,
+     "notes": "First campus opened in Jamaica as the University College of the West Indies associated with the University of London in 1948. Gained independent university status in 1962."
+    },
+    {
+     "cont": "North America",
+     "now": "Belize",
+     "was": "Belize",
+     "name": "University of Belize",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Belize",
+     "year": "2000",
+     "yk": 2000.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Bermuda",
+     "was": "",
+     "name": "University of the West Indies",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_West_Indies",
+     "year": "2009 (Bermudian membership)",
+     "yk": 2009.0,
+     "notes": "First campus opened in Jamaica as the University College of the West Indies associated with the University of London in 1948. Gained independent university status in 1962. Bermuda joined the university in 2009. Bermuda has also had a community college, Bermuda College, since 1974."
+    },
+    {
+     "cont": "North America",
+     "now": "Canada (Halifax, Nova Scotia)",
+     "was": "Nova Scotia (Windsor)",
+     "name": "University of King's College",
+     "wp": "https://en.wikipedia.org/wiki/University_of_King's_College",
+     "year": "1802 (as university; collegiate school 1789)",
+     "yk": 1802.0,
+     "notes": "Following the American Revolution, Loyalists who had fled to Windsor, Nova Scotia, established the King's Collegiate School in 1789. It received a royal charter in 1802 establishing it (using the same language as in the charter of Trinity College Dublin) as \"The Mother of a University\", making it the oldest chartered university in Canada. A fire destroyed the original university in 1920, and the institution relocated to Halifax. Claims of links between this King's College and King's College in New York City, with which some of the early staff had been associated, were not made before the 20th century."
+    },
+    {
+     "cont": "North America",
+     "now": "Costa Rica",
+     "was": "",
+     "name": "University of Costa Rica",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Costa_Rica",
+     "year": "1940",
+     "yk": 1940.0,
+     "notes": "The first institution dedicated to higher education in Costa Rica was the University of Saint Thomas (Universidad de Santo Tomás), which was established in 1843. That institution maintained close ties with the Catholic Church and was closed in 1888 by the progressive and anti-clerical government of President Bernardo Soto Alfaro as part of a campaign to modernize public education. The schools of law, agronomy, fine arts, and pharmacy continued to operate independently. In 1940, those four schools were re-united to establish the modern UCR, during the reformist administration of President Rafael Ángel Calderón Guardia."
+    },
+    {
+     "cont": "North America",
+     "now": "Cuba",
+     "was": "Spain (New Spain) (Cuba) (Havana)",
+     "name": "Universidad de La Habana",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_La_Habana",
+     "year": "1728",
+     "yk": 1728.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Dominica",
+     "was": "",
+     "name": "Ross University School of Medicine",
+     "wp": "https://en.wikipedia.org/wiki/Ross_University_School_of_Medicine",
+     "year": "1978",
+     "yk": 1978.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Dominican Republic",
+     "was": "",
+     "name": "Universidad Autónoma de Santo Domingo",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_Aut%C3%B3noma_de_Santo_Domingo",
+     "year": "1914",
+     "yk": 1914.0,
+     "notes": "Successor to the Universidad Santo Tomás de Aquino (founded by papal bull in 1538, royal charter in 1558) which closed in 1823."
+    },
+    {
+     "cont": "North America",
+     "now": "El Salvador",
+     "was": "El Salvador",
+     "name": "Universidad de El Salvador",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_El_Salvador",
+     "year": "1841",
+     "yk": 1841.0,
+     "notes": "Founded on 16 February 1841 by President Juan Lindo."
+    },
+    {
+     "cont": "North America",
+     "now": "Greenland (Nuuk)",
+     "was": "Greenland (Nuuk)",
+     "name": "University of Greenland",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Greenland",
+     "year": "1989 (as university; college 1983)",
+     "yk": 1989.0,
+     "notes": "Established 1983, took name University of Greenland 1987, formal university status by legislation since 1 September 1989."
+    },
+    {
+     "cont": "North America",
+     "now": "Grenada",
+     "was": "",
+     "name": "St. George's University",
+     "wp": "https://en.wikipedia.org/wiki/St._George's_University",
+     "year": "1976",
+     "yk": 1976.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Guatemala",
+     "was": "Spain (New Spain) (Guatemala) (Guatemala)",
+     "name": "Universidad de San Carlos de Guatemala",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_San_Carlos_de_Guatemala",
+     "year": "1676 (as colegio in 1562)",
+     "yk": 1676.0,
+     "notes": "The San Carlos University was the fourth university founded in the Americas, when Guatemala was part of the Viceroyalty of New Spain. It had five major transformations but never ceased teaching. It grew out of the Colegio de Santo Tomas de Aquino (a high school), founded in 1562 by Bishop Francisco Marroquín. The university's founder was King Charles II of Spain and it was consecrated by Pope Innocent XI in 1687. Activities were interrupted after the Act of Independence of Central America in 1821."
+    },
+    {
+     "cont": "North America",
+     "now": "Haiti",
+     "was": "",
+     "name": "State University of Haiti",
+     "wp": "https://en.wikipedia.org/wiki/State_University_of_Haiti",
+     "year": "1944",
+     "yk": 1944.0,
+     "notes": "School of Law established 1860; School of Medicine 1861; Faculty of Science 1902. These were united in the University of Haiti, established 1944, which became the State University of Haiti in 1960."
+    },
+    {
+     "cont": "North America",
+     "now": "Honduras",
+     "was": "",
+     "name": "Universidad Nacional Autónoma de Honduras",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_Nacional_Aut%C3%B3noma_de_Honduras",
+     "year": "1847",
+     "yk": 1847.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Mexico",
+     "was": "",
+     "name": "Universidad Nacional Autónoma de México",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_Nacional_Aut%C3%B3noma_de_M%C3%A9xico",
+     "year": "1910",
+     "yk": 1910.0,
+     "notes": "Traces its origins back to Real y Pontificia Universidad de México (1551–1865) but no institutional continuity."
+    },
+    {
+     "cont": "North America",
+     "now": "Mexico",
+     "was": "",
+     "name": "Universidad Michoacana de San Nicolás de Hidalgo",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_Michoacana_de_San_Nicol%C3%A1s_de_Hidalgo",
+     "year": "1540 (as college; university 1917)",
+     "yk": 1540.0,
+     "notes": "Founded in 1540 as Colegio de San Nicolás Obispo (St. Nicholas Bishop College) and later in 1543 was appointed Real Colegio de San Nicolás Obispo (Royal St. Nicholas Bishop College) by King Carlos I of Spain; it was converted into a university on 15 October 1917."
+    },
+    {
+     "cont": "North America",
+     "now": "Panama",
+     "was": "",
+     "name": "Universidad de Panamá",
+     "wp": "https://en.wikipedia.org/wiki/Universidad_de_Panam%C3%A1",
+     "year": "1935",
+     "yk": 1935.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "Puerto Rico",
+     "was": "",
+     "name": "University of Puerto Rico, Rio Piedras",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Puerto_Rico,_Rio_Piedras",
+     "year": "1903",
+     "yk": 1903.0,
+     "notes": "Original campus of the University of Puerto Rico"
+    },
+    {
+     "cont": "North America",
+     "now": "Saint Pierre and Miquelon",
+     "was": "Saint Pierre and Miquelon",
+     "name": "Institut Frecker",
+     "wp": null,
+     "year": "1975 (part of Memorial University of Newfoundland)",
+     "yk": 1975.0,
+     "notes": ""
+    },
+    {
+     "cont": "North America",
+     "now": "United States (Cambridge, Massachusetts)",
+     "was": "Massachusetts Bay Colony",
+     "name": "Harvard University",
+     "wp": "https://en.wikipedia.org/wiki/Harvard_University",
+     "year": "1636",
+     "yk": 1636.0,
+     "notes": "Founded in 1636, named Harvard College in 1639, chartered in 1650. Oldest institution of higher education in the United States. Officially recognised as a university by the Massachusetts Constitution of 1780."
+    },
+    {
+     "cont": "North America",
+     "now": "United States (Philadelphia, Pennsylvania)",
+     "was": "Province of Pennsylvania",
+     "name": "University of Pennsylvania",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Pennsylvania",
+     "year": "1755",
+     "yk": 1755.0,
+     "notes": "Traces its roots to a charity school founded in 1740. Collegiate charter 1755. Claims to be \"the first American institution of higher education to be named a university\" (in 1779)."
+    },
+    {
+     "cont": "North America",
+     "now": "United States Virgin Islands",
+     "was": "",
+     "name": "University of the Virgin Islands",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_Virgin_Islands",
+     "year": "1967 (degree awarding; college 1962; university 1986)",
+     "yk": 1967.0,
+     "notes": "Established by act of legislature in 1962. Opened in 1963 as the College of the Virgin Islands, offering only associate degrees. First bachelor's degree programmes 1967. Became the University of the Virgin Islands in 1986."
+    },
+    {
+     "cont": "Oceania",
+     "now": "Australia (New South Wales)",
+     "was": "New South Wales",
+     "name": "University of Sydney",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Sydney",
+     "year": "1850",
+     "yk": 1850.0,
+     "notes": "Oldest in New South Wales, Australia and Oceania."
+    },
+    {
+     "cont": "Oceania",
+     "now": "Cook Islands, Fiji, Kiribati, Marshall Islands, Nauru, Niue, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, Vanuatu",
+     "was": "Colony of Fiji",
+     "name": "University of the South Pacific",
+     "wp": "https://en.wikipedia.org/wiki/University_of_the_South_Pacific",
+     "year": "1968",
+     "yk": 1968.0,
+     "notes": "Regional university, operating in (and owned by the governments of) 12 Pacific island nations. Main campus in Fiji."
+    },
+    {
+     "cont": "Oceania",
+     "now": "Guam",
+     "was": "Trust Territory of the Pacific Islands",
+     "name": "University of Guam",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Guam",
+     "year": "1965 (degree granting; college 1952; university 1968)",
+     "yk": 1965.0,
+     "notes": ""
+    },
+    {
+     "cont": "Oceania",
+     "now": "Papua New Guinea",
+     "was": "Papua New Guinea",
+     "name": "University of Papua New Guinea",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Papua_New_Guinea",
+     "year": "1965",
+     "yk": 1965.0,
+     "notes": "First university in Papua New Guinea."
+    },
+    {
+     "cont": "Oceania",
+     "now": "New Zealand (Otago)",
+     "was": "New Zealand (Dunedin)",
+     "name": "University of Otago",
+     "wp": "https://en.wikipedia.org/wiki/University_of_Otago",
+     "year": "1869",
+     "yk": 1869.0,
+     "notes": "Oldest in New Zealand."
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "time-oldest-cities.html",
+   "The Oldest Cities"
+  ],
+  [
+   "time-machine.html",
+   "Time Machine"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of oldest universities in continuous operation",
+   "https://en.wikipedia.org/wiki/List_of_oldest_universities_in_continuous_operation"
+  ]
+ ]
+}

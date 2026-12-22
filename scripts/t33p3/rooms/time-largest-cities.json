@@ -1,0 +1,2368 @@
+{
+ "slug": "time-largest-cities",
+ "wing": 13,
+ "title": "The Largest Cities in History",
+ "desc": "The largest settlement in the world at 165 points in time from 7000 BC to AD 2000, as estimated by three historians in the English Wikipedia list of largest cities throughout history, and the 67 cities they name.",
+ "read": "22 December 2026",
+ "lede": "The English Wikipedia list follows the largest human settlement from 7000 BC, when it was a proto-city of about 1,000 to 2,000 people, to AD 2000, when it was Tokyo with 26 million. It sets the estimates of three historians side by side: Ian Morris (2010), George Modelski (2003) and Tertius Chandler (1987). Of the 67 cities they name, Constantinople and Beijing are each named in 18 of the 165 years listed, more than any other city.",
+ "notice": "Every row comes from the table in the English Wikipedia article List of largest cities throughout history (revision of 3 November 2026), read on 22 December 2026. A blank cell means that historian gives no estimate for that year; where one historian names two cities for the same year, both are shown, separated by a slash. The article warns that pre-19th-century figures are uncertain, especially in ancient times. Cities are counted under the names the table uses, so a city the historians name differently in different eras is counted under each name. The second table counts, for each city, the listed years in which at least one of the three historians names it as the largest.",
+ "tables": [
+  {
+   "id": "tr-largest",
+   "heading": "The largest city, year by year",
+   "note": "Oldest first. Populations are each historian’s estimate.",
+   "sort": "year",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year",
+     "sortk": "yk"
+    },
+    {
+     "k": "mo",
+     "label": "Morris (2010)",
+     "link": "mowp"
+    },
+    {
+     "k": "mop",
+     "label": "Population",
+     "sortk": "mok"
+    },
+    {
+     "k": "md",
+     "label": "Modelski (2003)",
+     "link": "mdwp"
+    },
+    {
+     "k": "mdp",
+     "label": "Population",
+     "sortk": "mdk"
+    },
+    {
+     "k": "ch",
+     "label": "Chandler (1987)",
+     "link": "chwp"
+    },
+    {
+     "k": "chp",
+     "label": "Population",
+     "sortk": "chk"
+    }
+   ],
+   "rows": [
+    {
+     "year": "7000 BC",
+     "yk": -7000,
+     "mo": "Beidha / Basta / Çatalhöyük",
+     "mop": "1,000",
+     "mok": 1000.0,
+     "md": "Jericho",
+     "mdp": "1,000–2,000",
+     "mdk": 1000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Jericho"
+    },
+    {
+     "year": "6500 BC",
+     "yk": -6500,
+     "md": "Çatalhöyük",
+     "mdp": "5,000–10,000",
+     "mdk": 5000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+    },
+    {
+     "year": "6000 BC",
+     "yk": -6000,
+     "mo": "Çatalhöyük",
+     "mop": "3,000",
+     "mok": 3000.0,
+     "mowp": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+    },
+    {
+     "year": "4000 BC",
+     "yk": -4000,
+     "mo": "Uruk / Tell Brak",
+     "mop": "5,000",
+     "mok": 5000.0,
+     "md": "Eridu",
+     "mdp": "4,000",
+     "mdk": 4000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Eridu"
+    },
+    {
+     "year": "3800 BC",
+     "yk": -3800,
+     "md": "Dobrovody",
+     "mdp": "< 10,000",
+     "mdk": 10000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Dobrovody"
+    },
+    {
+     "year": "3700 BC",
+     "yk": -3700,
+     "md": "Eridu",
+     "mdp": "6,000–10,000",
+     "mdk": 6000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Eridu"
+    },
+    {
+     "year": "3600 BC",
+     "yk": -3600,
+     "md": "Maydanets / Talianki",
+     "mdp": "< 10,000",
+     "mdk": 10000.0
+    },
+    {
+     "year": "3500 BC",
+     "yk": -3500,
+     "md": "Uruk",
+     "mdp": "14,000",
+     "mdk": 14000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Uruk"
+    },
+    {
+     "year": "3300 BC",
+     "yk": -3300,
+     "md": "Uruk",
+     "mdp": "40,000",
+     "mdk": 40000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Uruk"
+    },
+    {
+     "year": "3200 BC",
+     "yk": -3200,
+     "ch": "Abydos",
+     "chp": "20,000",
+     "chk": 20000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Abydos,_Egypt"
+    },
+    {
+     "year": "3100 BC",
+     "yk": -3100,
+     "ch": "Memphis",
+     "chp": "20,000",
+     "chk": 20000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "3000 BC",
+     "yk": -3000,
+     "mo": "Uruk",
+     "mop": "45,000",
+     "mok": 45000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Uruk",
+     "md": "Uruk",
+     "mdp": "40,000",
+     "mdk": 40000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Uruk",
+     "ch": "Memphis",
+     "chp": "30,000",
+     "chk": 30000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2800 BC",
+     "yk": -2800,
+     "md": "Uruk",
+     "mdp": "80,000",
+     "mdk": 80000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Uruk",
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2500 BC",
+     "yk": -2500,
+     "md": "Lagash / Nippur",
+     "mdp": "60,000 / 20,000",
+     "mdk": 60000.0,
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2400 BC",
+     "yk": -2400,
+     "md": "Mari / Umma / Girsu / Mohenjo-daro",
+     "mdp": "50,000 / 40,000",
+     "mdk": 50000.0,
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2300 BC",
+     "yk": -2300,
+     "md": "Girsu / Mari",
+     "mdp": "80,000 / 50,000",
+     "mdk": 80000.0,
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2250 BC",
+     "yk": -2250,
+     "ch": "Memphis",
+     "chp": "> 30,000",
+     "chk": 30000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "2240 BC",
+     "yk": -2240,
+     "ch": "Akkad",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Akkad_(city)"
+    },
+    {
+     "year": "2200 BC",
+     "yk": -2200,
+     "md": "Girsu",
+     "mdp": "50,000",
+     "mdk": 50000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Girsu",
+     "ch": "Akkad",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Akkad_(city)"
+    },
+    {
+     "year": "2100 BC",
+     "yk": -2100,
+     "md": "Ur",
+     "mdp": "100,000",
+     "mdk": 100000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Ur",
+     "ch": "Akkad",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Akkad_(city)"
+    },
+    {
+     "year": "2075 BC",
+     "yk": -2075,
+     "ch": "Girsu",
+     "chp": "50,000",
+     "chk": 50000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Girsu"
+    },
+    {
+     "year": "2059 BC",
+     "yk": -2059,
+     "ch": "Girsu",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Girsu"
+    },
+    {
+     "year": "2030 BC",
+     "yk": -2030,
+     "ch": "Ur",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Ur"
+    },
+    {
+     "year": "2000 BC",
+     "yk": -2000,
+     "mo": "Memphis",
+     "mop": "60,000",
+     "mok": 60000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+     "md": "Isin / Larsa / Girsu",
+     "mdp": "40,000",
+     "mdk": 40000.0,
+     "ch": "Ur",
+     "chp": "65,000",
+     "chk": 65000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Ur"
+    },
+    {
+     "year": "1991 BC",
+     "yk": -1991,
+     "ch": "Ur",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Ur"
+    },
+    {
+     "year": "1980 BC",
+     "yk": -1980,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1900 BC",
+     "yk": -1900,
+     "md": "Isin / Larsa",
+     "mdp": "40,000",
+     "mdk": 40000.0,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1800 BC",
+     "yk": -1800,
+     "md": "Mari",
+     "mdp": "60,000",
+     "mdk": 60000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Mari,_Syria",
+     "ch": "Thebes",
+     "chp": "> 25,000",
+     "chk": 25000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1770 BC",
+     "yk": -1770,
+     "ch": "Babylon",
+     "chp": "60,000",
+     "chk": 60000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "1700 BC",
+     "yk": -1700,
+     "md": "Babylon",
+     "mdp": "60,000",
+     "mdk": 60000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Babylon",
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "1670 BC",
+     "yk": -1670,
+     "ch": "Avaris",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Avaris"
+    },
+    {
+     "year": "1650 BC",
+     "yk": -1650,
+     "ch": "Avaris",
+     "chp": "100,000",
+     "chk": 100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Avaris"
+    },
+    {
+     "year": "1600 BC",
+     "yk": -1600,
+     "md": "Avaris",
+     "mdp": "50,000–100,000",
+     "mdk": 50000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Avaris",
+     "ch": "Avaris",
+     "chp": "100,000",
+     "chk": 100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Avaris"
+    },
+    {
+     "year": "1595 BC",
+     "yk": -1595,
+     "ch": "Avaris",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Avaris"
+    },
+    {
+     "year": "1580 BC",
+     "yk": -1580,
+     "ch": "Avaris",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Avaris"
+    },
+    {
+     "year": "1557 BC",
+     "yk": -1557,
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "1500 BC",
+     "yk": -1500,
+     "mo": "Uruk / Thebes",
+     "mop": "75,000",
+     "mok": 75000.0,
+     "md": "Thebes",
+     "mdp": "60,000",
+     "mdk": 60000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "1400 BC",
+     "yk": -1400,
+     "md": "Thebes",
+     "mdp": "80,000",
+     "mdk": 80000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1375 BC",
+     "yk": -1375,
+     "ch": "Thebes",
+     "chp": "100,000",
+     "chk": 100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1360 BC",
+     "yk": -1360,
+     "ch": "Thebes",
+     "chp": "80,000",
+     "chk": 80000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1350 BC",
+     "yk": -1350,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1300 BC",
+     "yk": -1300,
+     "md": "Yinxu (Anyang)",
+     "mdp": "-",
+     "mdk": null,
+     "mdwp": "https://en.wikipedia.org/wiki/Yinxu",
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1205 BC",
+     "yk": -1205,
+     "ch": "Memphis",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "1200 BC",
+     "yk": -1200,
+     "mo": "Babylon / Thebes",
+     "mop": "80,000",
+     "mok": 80000.0,
+     "md": "Pi-Ramses",
+     "mdp": "160,000",
+     "mdk": 160000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+     "ch": "Memphis",
+     "chp": "50,000",
+     "chk": 50000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Memphis,_Egypt"
+    },
+    {
+     "year": "1188 BC",
+     "yk": -1188,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1184 BC",
+     "yk": -1184,
+     "ch": "Thebes",
+     "chp": "120,000",
+     "chk": 120000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1100 BC",
+     "yk": -1100,
+     "md": "Pi-Ramses",
+     "mdp": "120,000",
+     "mdk": 120000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "1000 BC",
+     "yk": -1000,
+     "mo": "Qiyi (Qi)",
+     "mop": "35,000",
+     "mok": 35000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Qishan_County",
+     "md": "Thebes / Haojing (Xi'an) / Memphis / Babylon",
+     "mdp": "120,000 / 100,000",
+     "mdk": 120000.0,
+     "ch": "Thebes / Haojing (Xi'an) / Chengzhou (Luoyang) / Chengzhou (Luoyang)",
+     "chp": "> 50,000 / 50,000 / 100,000",
+     "chk": 50000.0
+    },
+    {
+     "year": "900 BC",
+     "yk": -900,
+     "md": "Haojing",
+     "mdp": "120,000",
+     "mdk": 120000.0,
+     "mdwp": null,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "800 BC",
+     "yk": -800,
+     "mo": "Nimrud/Kalhu",
+     "mop": "75,000",
+     "mok": 75000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Nimrud",
+     "md": "Haojing",
+     "mdp": "125,000",
+     "mdk": 125000.0,
+     "mdwp": null,
+     "ch": "Thebes",
+     "chp": "> 50,000",
+     "chk": 50000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "700 BC",
+     "yk": -700,
+     "md": "Thebes / Memphis / Nineveh / Babylon / Luoyi (Luoyang) / Linzi",
+     "mdp": "100,000",
+     "mdk": 100000.0,
+     "ch": "Thebes",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Thebes,_Egypt"
+    },
+    {
+     "year": "668 BC",
+     "yk": -668,
+     "ch": "Nineveh",
+     "chp": "100,000",
+     "chk": 100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Nineveh"
+    },
+    {
+     "year": "650 BC",
+     "yk": -650,
+     "ch": "Nineveh",
+     "chp": "120,000",
+     "chk": 120000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Nineveh"
+    },
+    {
+     "year": "612 BC",
+     "yk": -612,
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "600 BC",
+     "yk": -600,
+     "md": "Babylon / Luoyi",
+     "mdp": "200,000",
+     "mdk": 200000.0,
+     "ch": "Babylon",
+     "chp": "100,000",
+     "chk": 100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "562 BC",
+     "yk": -562,
+     "ch": "Babylon",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "500 BC",
+     "yk": -500,
+     "mo": "Babylon",
+     "mop": "150,000",
+     "mok": 150000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Babylon",
+     "md": "Babylon / Luoyi / Linzi",
+     "mdp": "200,000",
+     "mdk": 200000.0,
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "479 BC",
+     "yk": -479,
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "460 BC",
+     "yk": -460,
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "440 BC",
+     "yk": -440,
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "430 BC",
+     "yk": -430,
+     "ch": "Babylon",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "400 BC",
+     "yk": -400,
+     "md": "Xiadu",
+     "mdp": "320,000",
+     "mdk": 320000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Xiadu",
+     "ch": "Babylon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Babylon"
+    },
+    {
+     "year": "320 BC",
+     "yk": -320,
+     "ch": "Alexandria",
+     "chp": "> 300,000",
+     "chk": 300000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Alexandria"
+    },
+    {
+     "year": "300 BC",
+     "yk": -300,
+     "md": "Carthage",
+     "mdp": "500,000",
+     "mdk": 500000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Carthage",
+     "ch": "Pataliputra (Patna)",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Pataliputra"
+    },
+    {
+     "year": "220 BC",
+     "yk": -220,
+     "ch": "Pataliputra",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "206 BC",
+     "yk": -206,
+     "ch": "Pataliputra",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "200 BC",
+     "yk": -200,
+     "mo": "Alexandria",
+     "mop": "300,000",
+     "mok": 300000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Alexandria",
+     "md": "Alexandria",
+     "mdp": "600,000",
+     "mdk": 600000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Alexandria",
+     "ch": "Pataliputra / Chang'an (Xi'an)",
+     "chp": "350,000 / 400,000",
+     "chk": 350000.0
+    },
+    {
+     "year": "195 BC",
+     "yk": -195,
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "190 BC",
+     "yk": -190,
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "170 BC",
+     "yk": -170,
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "160 BC",
+     "yk": -160,
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "100 BC",
+     "yk": -100,
+     "md": "Alexandria",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Alexandria",
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "25 BC",
+     "yk": -25,
+     "ch": "Rome",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 1",
+     "yk": 1,
+     "mo": "Rome",
+     "mop": "1,000,000",
+     "mok": 1000000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Rome",
+     "md": "Rome",
+     "mdp": "800,000",
+     "mdk": 800000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Rome",
+     "ch": "Rome",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 100",
+     "yk": 100,
+     "md": "Rome",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Rome",
+     "ch": "Rome",
+     "chp": "450,000",
+     "chk": 450000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 180",
+     "yk": 180,
+     "ch": "Rome",
+     "chp": "600,000",
+     "chk": 600000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 200",
+     "yk": 200,
+     "mo": "Rome",
+     "mop": "800,000",
+     "mok": 800000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Rome",
+     "md": "Rome",
+     "mdp": "1,200,000",
+     "mdk": 1200000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Rome",
+     "ch": "Rome",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 280",
+     "yk": 280,
+     "ch": "Rome",
+     "chp": "500,000",
+     "chk": 500000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 300",
+     "yk": 300,
+     "md": "Rome",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Rome",
+     "ch": "Rome",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Rome"
+    },
+    {
+     "year": "AD 340",
+     "yk": 340,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 350",
+     "yk": 350,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 361",
+     "yk": 361,
+     "ch": "Constantinople",
+     "chp": "300,000",
+     "chk": 300000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 400",
+     "yk": 400,
+     "mo": "Rome",
+     "mop": "500,000",
+     "mok": 500000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Rome",
+     "md": "Rome",
+     "mdp": "800,000",
+     "mdk": 800000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Rome",
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 410",
+     "yk": 410,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 450",
+     "yk": 450,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 500",
+     "yk": 500,
+     "md": "Constantinople / Jiankang (Nanjing) / Luoyang",
+     "mdp": "500,000",
+     "mdk": 500000.0,
+     "ch": "Constantinople",
+     "chp": "400,000",
+     "chk": 400000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 570",
+     "yk": 570,
+     "ch": "Ctesiphon",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Ctesiphon"
+    },
+    {
+     "year": "AD 575",
+     "yk": 575,
+     "ch": "Ctesiphon",
+     "chp": "500,000",
+     "chk": 500000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Ctesiphon"
+    },
+    {
+     "year": "AD 600",
+     "yk": 600,
+     "mo": "Daxing (Chang'an)",
+     "mop": "600,000",
+     "mok": 600000.0,
+     "mowp": null,
+     "md": "Constantinople",
+     "mdp": "600,000",
+     "mdk": 600000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Constantinople",
+     "ch": "Ctesiphon",
+     "chp": "500,000",
+     "chk": 500000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Ctesiphon"
+    },
+    {
+     "year": "AD 622",
+     "yk": 622,
+     "ch": "Ctesiphon",
+     "chp": "500,000",
+     "chk": 500000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Ctesiphon"
+    },
+    {
+     "year": "AD 637",
+     "yk": 637,
+     "ch": "Chang'an",
+     "chp": "400,000",
+     "chk": 400000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 650",
+     "yk": 650,
+     "ch": "Chang'an",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "AD 700",
+     "yk": 700,
+     "md": "Chang'an",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": null,
+     "ch": "Chang'an",
+     "chp": "800,000",
+     "chk": 800000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 750",
+     "yk": 750,
+     "ch": "Chang'an",
+     "chp": "800,000",
+     "chk": 800000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 775",
+     "yk": 775,
+     "ch": "Baghdad",
+     "chp": "600,000",
+     "chk": 600000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 800",
+     "yk": 800,
+     "mo": "Chang'an",
+     "mop": "1,000,000",
+     "mok": 1000000.0,
+     "mowp": null,
+     "md": "Chang'an",
+     "mdp": "800,000",
+     "mdk": 800000.0,
+     "mdwp": null,
+     "ch": "Baghdad",
+     "chp": "700,000",
+     "chk": 700000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 833",
+     "yk": 833,
+     "ch": "Baghdad",
+     "chp": "900,000",
+     "chk": 900000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 900",
+     "yk": 900,
+     "mo": "Chang'an",
+     "mop": "750,000",
+     "mok": 750000.0,
+     "mowp": null,
+     "md": "Baghdad",
+     "mdp": "900,000",
+     "mdk": 900000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Baghdad",
+     "ch": "Baghdad",
+     "chp": "900,000",
+     "chk": 900000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 925",
+     "yk": 925,
+     "ch": "Baghdad",
+     "chp": "1,100,000",
+     "chk": 1100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 932",
+     "yk": 932,
+     "ch": "Baghdad",
+     "chp": "1,100,000",
+     "chk": 1100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Baghdad"
+    },
+    {
+     "year": "AD 935",
+     "yk": 935,
+     "ch": "Cordoba",
+     "chp": "350,000",
+     "chk": 350000.0,
+     "chwp": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain"
+    },
+    {
+     "year": "AD 1000",
+     "yk": 1000,
+     "mo": "Kaifeng",
+     "mop": "1,000,000",
+     "mok": 1000000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Kaifeng",
+     "md": "Baghdad",
+     "mdp": "1,200,000",
+     "mdk": 1200000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Baghdad",
+     "ch": "Cordoba",
+     "chp": "350,000",
+     "chk": 350000.0,
+     "chwp": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain"
+    },
+    {
+     "year": "AD 1013",
+     "yk": 1013,
+     "ch": "Kaifeng",
+     "chp": "400,000",
+     "chk": 400000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1050",
+     "yk": 1050,
+     "ch": "Kaifeng",
+     "chp": "400,000",
+     "chk": 400000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1071",
+     "yk": 1071,
+     "ch": "Kaifeng",
+     "chp": "400,000",
+     "chk": 400000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1100",
+     "yk": 1100,
+     "md": "Baghdad",
+     "mdp": "1,200,000",
+     "mdk": 1200000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Baghdad",
+     "ch": "Kaifeng",
+     "chp": "442,000",
+     "chk": 442000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1102",
+     "yk": 1102,
+     "ch": "Kaifeng",
+     "chp": "442,000",
+     "chk": 442000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1126",
+     "yk": 1126,
+     "ch": "Kaifeng",
+     "chp": "420,000",
+     "chk": 420000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Kaifeng"
+    },
+    {
+     "year": "AD 1127",
+     "yk": 1127,
+     "ch": "Constantinople",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1145",
+     "yk": 1145,
+     "ch": "Merv",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Merv"
+    },
+    {
+     "year": "AD 1150",
+     "yk": 1150,
+     "ch": "Merv",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Merv"
+    },
+    {
+     "year": "AD 1153",
+     "yk": 1153,
+     "ch": "Constantinople",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1160",
+     "yk": 1160,
+     "ch": "Constantinople",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1170",
+     "yk": 1170,
+     "ch": "Fez",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Fez,_Morocco"
+    },
+    {
+     "year": "AD 1180",
+     "yk": 1180,
+     "ch": "Hangzhou",
+     "chp": "200,000",
+     "chk": 200000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1200",
+     "yk": 1200,
+     "mo": "Hangzhou",
+     "mop": "1,000,000",
+     "mok": 1000000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Hangzhou",
+     "md": "Baghdad / Hangzhou / Kaifeng",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "ch": "Hangzhou",
+     "chp": "255,000",
+     "chk": 255000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1210",
+     "yk": 1210,
+     "ch": "Hangzhou",
+     "chp": "260,000",
+     "chk": 260000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1250",
+     "yk": 1250,
+     "ch": "Hangzhou",
+     "chp": "320,000",
+     "chk": 320000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1273",
+     "yk": 1273,
+     "ch": "Hangzhou",
+     "chp": "432,000",
+     "chk": 432000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1300",
+     "yk": 1300,
+     "md": "Hangzhou",
+     "mdp": "1,500,000",
+     "mdk": 1500000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Hangzhou",
+     "ch": "Hangzhou",
+     "chp": "432,000",
+     "chk": 432000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1315",
+     "yk": 1315,
+     "ch": "Cairo",
+     "chp": "432,000",
+     "chk": 432000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Cairo"
+    },
+    {
+     "year": "AD 1325",
+     "yk": 1325,
+     "ch": "Cairo",
+     "chp": "500,000",
+     "chk": 500000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Cairo"
+    },
+    {
+     "year": "AD 1348",
+     "yk": 1348,
+     "ch": "Hangzhou",
+     "chp": "432,000",
+     "chk": 432000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1350",
+     "yk": 1350,
+     "ch": "Hangzhou",
+     "chp": "432,000",
+     "chk": 432000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    {
+     "year": "AD 1358",
+     "yk": 1358,
+     "ch": "Jiankang (Nanjing)",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Jiankang"
+    },
+    {
+     "year": "AD 1391",
+     "yk": 1391,
+     "ch": "Yingtian (Nanjing)",
+     "chp": "473,000",
+     "chk": 473000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Yingtian_(Nanjing)"
+    },
+    {
+     "year": "AD 1400",
+     "yk": 1400,
+     "mo": "Yingtian (Nanjing)",
+     "mop": "500,000",
+     "mok": 500000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Yingtian_(Nanjing)",
+     "md": "Yingtian (Nanjing)",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Yingtian_(Nanjing)",
+     "ch": "Yingtian",
+     "chp": "487,000",
+     "chk": 487000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1420",
+     "yk": 1420,
+     "ch": "Yingtian",
+     "chp": "",
+     "chk": null,
+     "chwp": null
+    },
+    {
+     "year": "AD 1425",
+     "yk": 1425,
+     "ch": "Beijing",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1450",
+     "yk": 1450,
+     "ch": "Beijing",
+     "chp": "600,000",
+     "chk": 600000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1492",
+     "yk": 1492,
+     "ch": "Beijing",
+     "chp": "669,000",
+     "chk": 669000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1500",
+     "yk": 1500,
+     "mo": "Beijing",
+     "mop": "600,000",
+     "mok": 600000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Beijing",
+     "md": "Beijing",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Beijing",
+     "ch": "Beijing",
+     "chp": "672,000",
+     "chk": 672000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1550",
+     "yk": 1550,
+     "ch": "Beijing",
+     "chp": "690,000",
+     "chk": 690000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1575",
+     "yk": 1575,
+     "ch": "Beijing",
+     "chp": "706,000",
+     "chk": 706000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1579",
+     "yk": 1579,
+     "ch": "Beijing",
+     "chp": "706,000",
+     "chk": 706000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1600",
+     "yk": 1600,
+     "mo": "Beijing",
+     "mop": "700,000",
+     "mok": 700000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Beijing",
+     "md": "Beijing",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Beijing",
+     "ch": "Beijing",
+     "chp": "706,000",
+     "chk": 706000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1635",
+     "yk": 1635,
+     "ch": "Beijing",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1637",
+     "yk": 1637,
+     "ch": "Beijing",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1650",
+     "yk": 1650,
+     "ch": "Constantinople",
+     "chp": "700,000",
+     "chk": 700000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1670",
+     "yk": 1670,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1675",
+     "yk": 1675,
+     "ch": "Constantinople",
+     "chp": "750,000",
+     "chk": 750000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1684",
+     "yk": 1684,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1685",
+     "yk": 1685,
+     "ch": "Constantinople",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1690",
+     "yk": 1690,
+     "ch": "Constantinople",
+     "chp": "700–800,000",
+     "chk": 700.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1700",
+     "yk": 1700,
+     "mo": "Beijing",
+     "mop": "650,000",
+     "mok": 650000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Beijing",
+     "md": "Ayutthaya",
+     "mdp": "1,000,000",
+     "mdk": 1000000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Ayutthaya_(city)",
+     "ch": "Constantinople",
+     "chp": "700,000",
+     "chk": 700000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Constantinople"
+    },
+    {
+     "year": "AD 1710",
+     "yk": 1710,
+     "ch": "Beijing",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1720",
+     "yk": 1720,
+     "mo": "Edo",
+     "mop": "",
+     "mok": null,
+     "mowp": "https://en.wikipedia.org/wiki/Edo",
+     "ch": "Beijing",
+     "chp": "",
+     "chk": null,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1750",
+     "yk": 1750,
+     "ch": "Beijing",
+     "chp": "900,000",
+     "chk": 900000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1775",
+     "yk": 1775,
+     "ch": "Beijing",
+     "chp": "1,000,000",
+     "chk": 1000000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1800",
+     "yk": 1800,
+     "mo": "Beijing",
+     "mop": "1,100,000",
+     "mok": 1100000.0,
+     "mowp": "https://en.wikipedia.org/wiki/Beijing",
+     "md": "Beijing",
+     "mdp": "1,100,000",
+     "mdk": 1100000.0,
+     "mdwp": "https://en.wikipedia.org/wiki/Beijing",
+     "ch": "Beijing",
+     "chp": "1,100,000",
+     "chk": 1100000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1821",
+     "yk": 1821,
+     "ch": "Beijing",
+     "chp": "1,300,000",
+     "chk": 1300000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Beijing"
+    },
+    {
+     "year": "AD 1825",
+     "yk": 1825,
+     "ch": "Beijing / London (urban area)",
+     "chp": "1,350,000 / 1,335,000",
+     "chk": 1350000.0
+    },
+    {
+     "year": "AD 1841",
+     "yk": 1841,
+     "ch": "London",
+     "chp": "1,948,000",
+     "chk": 1948000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1850",
+     "yk": 1850,
+     "ch": "London",
+     "chp": "2,320,000",
+     "chk": 2320000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1851",
+     "yk": 1851,
+     "ch": "London",
+     "chp": "2,362,000",
+     "chk": 2362000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1861",
+     "yk": 1861,
+     "ch": "London",
+     "chp": "2,803,000",
+     "chk": 2803000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1875",
+     "yk": 1875,
+     "ch": "London",
+     "chp": "4,241,000",
+     "chk": 4241000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1900",
+     "yk": 1900,
+     "mo": "London",
+     "mop": "6,600,000",
+     "mok": 6600000.0,
+     "mowp": null,
+     "md": "London",
+     "mdp": "6,500,000",
+     "mdk": 6500000.0,
+     "mdwp": null,
+     "ch": "London",
+     "chp": "6,480,000",
+     "chk": 6480000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1914",
+     "yk": 1914,
+     "ch": "London",
+     "chp": "7,419,000",
+     "chk": 7419000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1925",
+     "yk": 1925,
+     "ch": "New York (urban area)",
+     "chp": "7,774,000",
+     "chk": 7774000.0,
+     "chwp": "https://en.wikipedia.org/wiki/New_York_metropolitan_area"
+    },
+    {
+     "year": "AD 1936",
+     "yk": 1936,
+     "ch": "New York",
+     "chp": "10,150,000",
+     "chk": 10150000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1950",
+     "yk": 1950,
+     "ch": "New York",
+     "chp": "12,463,000",
+     "chk": 12463000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 1965",
+     "yk": 1965,
+     "ch": "Tokyo (urban area)",
+     "chp": "15,000,000",
+     "chk": 15000000.0,
+     "chwp": "https://en.wikipedia.org/wiki/Greater_Tokyo_Area"
+    },
+    {
+     "year": "AD 1975",
+     "yk": 1975,
+     "ch": "Tokyo",
+     "chp": "20,500,000",
+     "chk": 20500000.0,
+     "chwp": null
+    },
+    {
+     "year": "AD 2000",
+     "yk": 2000,
+     "mo": "Tokyo",
+     "mop": "26,400,000",
+     "mok": 26400000.0,
+     "mowp": null
+    }
+   ]
+  },
+  {
+   "id": "tr-tally",
+   "heading": "Cities that were once the largest",
+   "note": "Counted from the table above: the years in which at least one historian names the city.",
+   "sort": "n",
+   "dir": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "City",
+     "link": "wp"
+    },
+    {
+     "k": "where",
+     "label": "Present location"
+    },
+    {
+     "k": "n",
+     "label": "Years named",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "first",
+     "label": "First named",
+     "sortk": "fk"
+    },
+    {
+     "k": "last",
+     "label": "Last named",
+     "sortk": "lk"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Constantinople",
+     "wp": "https://en.wikipedia.org/wiki/Constantinople",
+     "where": "Turkey",
+     "n": 18,
+     "first": "AD 340",
+     "fk": 340,
+     "last": "AD 1700",
+     "lk": 1700
+    },
+    {
+     "name": "Beijing",
+     "wp": "https://en.wikipedia.org/wiki/Beijing",
+     "where": "China",
+     "n": 18,
+     "first": "AD 1425",
+     "fk": 1425,
+     "last": "AD 1825",
+     "lk": 1825
+    },
+    {
+     "name": "Thebes",
+     "wp": "https://en.wikipedia.org/wiki/Thebes,_Egypt",
+     "where": "Egypt",
+     "n": 17,
+     "first": "1980 BC",
+     "fk": -1980,
+     "last": "700 BC",
+     "lk": -700
+    },
+    {
+     "name": "Memphis",
+     "wp": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+     "where": "Egypt",
+     "n": 14,
+     "first": "3100 BC",
+     "fk": -3100,
+     "last": "700 BC",
+     "lk": -700
+    },
+    {
+     "name": "Babylon",
+     "wp": "https://en.wikipedia.org/wiki/Babylon",
+     "where": "Iraq",
+     "n": 14,
+     "first": "1770 BC",
+     "fk": -1770,
+     "last": "400 BC",
+     "lk": -400
+    },
+    {
+     "name": "Chang'an",
+     "wp": null,
+     "where": "China",
+     "n": 11,
+     "first": "195 BC",
+     "fk": -195,
+     "last": "AD 900",
+     "lk": 900
+    },
+    {
+     "name": "Baghdad",
+     "wp": "https://en.wikipedia.org/wiki/Baghdad",
+     "where": "Iraq",
+     "n": 9,
+     "first": "AD 775",
+     "fk": 775,
+     "last": "AD 1200",
+     "lk": 1200
+    },
+    {
+     "name": "Rome",
+     "wp": "https://en.wikipedia.org/wiki/Rome",
+     "where": "Italy",
+     "n": 8,
+     "first": "25 BC",
+     "fk": -25,
+     "last": "AD 400",
+     "lk": 400
+    },
+    {
+     "name": "Kaifeng",
+     "wp": "https://en.wikipedia.org/wiki/Kaifeng",
+     "where": "China",
+     "n": 8,
+     "first": "AD 1000",
+     "fk": 1000,
+     "last": "AD 1200",
+     "lk": 1200
+    },
+    {
+     "name": "Hangzhou",
+     "wp": "https://en.wikipedia.org/wiki/Hangzhou",
+     "where": "China",
+     "n": 8,
+     "first": "AD 1180",
+     "fk": 1180,
+     "last": "AD 1350",
+     "lk": 1350
+    },
+    {
+     "name": "London",
+     "wp": null,
+     "where": "United Kingdom",
+     "n": 7,
+     "first": "AD 1841",
+     "fk": 1841,
+     "last": "AD 1914",
+     "lk": 1914
+    },
+    {
+     "name": "Uruk",
+     "wp": "https://en.wikipedia.org/wiki/Uruk",
+     "where": "Iraq",
+     "n": 6,
+     "first": "4000 BC",
+     "fk": -4000,
+     "last": "1500 BC",
+     "lk": -1500
+    },
+    {
+     "name": "Girsu",
+     "wp": "https://en.wikipedia.org/wiki/Girsu",
+     "where": "Iraq",
+     "n": 6,
+     "first": "2400 BC",
+     "fk": -2400,
+     "last": "2000 BC",
+     "lk": -2000
+    },
+    {
+     "name": "Avaris",
+     "wp": "https://en.wikipedia.org/wiki/Avaris",
+     "where": "Egypt",
+     "n": 5,
+     "first": "1670 BC",
+     "fk": -1670,
+     "last": "1580 BC",
+     "lk": -1580
+    },
+    {
+     "name": "Ur",
+     "wp": "https://en.wikipedia.org/wiki/Ur",
+     "where": "Iraq",
+     "n": 4,
+     "first": "2100 BC",
+     "fk": -2100,
+     "last": "1991 BC",
+     "lk": -1991
+    },
+    {
+     "name": "Ctesiphon",
+     "wp": "https://en.wikipedia.org/wiki/Ctesiphon",
+     "where": "Iraq",
+     "n": 4,
+     "first": "AD 570",
+     "fk": 570,
+     "last": "AD 622",
+     "lk": 622
+    },
+    {
+     "name": "Çatalhöyük",
+     "wp": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "where": "Turkey",
+     "n": 3,
+     "first": "7000 BC",
+     "fk": -7000,
+     "last": "6000 BC",
+     "lk": -6000
+    },
+    {
+     "name": "Mari",
+     "wp": "https://en.wikipedia.org/wiki/Mari,_Syria",
+     "where": "Syria",
+     "n": 3,
+     "first": "2400 BC",
+     "fk": -2400,
+     "last": "1800 BC",
+     "lk": -1800
+    },
+    {
+     "name": "Akkad",
+     "wp": "https://en.wikipedia.org/wiki/Akkad_(city)",
+     "where": "Iraq",
+     "n": 3,
+     "first": "2240 BC",
+     "fk": -2240,
+     "last": "2100 BC",
+     "lk": -2100
+    },
+    {
+     "name": "Nineveh",
+     "wp": "https://en.wikipedia.org/wiki/Nineveh",
+     "where": "Iraq",
+     "n": 3,
+     "first": "700 BC",
+     "fk": -700,
+     "last": "650 BC",
+     "lk": -650
+    },
+    {
+     "name": "Alexandria",
+     "wp": "https://en.wikipedia.org/wiki/Alexandria",
+     "where": "Egypt",
+     "n": 3,
+     "first": "320 BC",
+     "fk": -320,
+     "last": "100 BC",
+     "lk": -100
+    },
+    {
+     "name": "Pataliputra",
+     "wp": null,
+     "where": "India",
+     "n": 3,
+     "first": "220 BC",
+     "fk": -220,
+     "last": "200 BC",
+     "lk": -200
+    },
+    {
+     "name": "Eridu",
+     "wp": "https://en.wikipedia.org/wiki/Eridu",
+     "where": "Iraq",
+     "n": 2,
+     "first": "4000 BC",
+     "fk": -4000,
+     "last": "3700 BC",
+     "lk": -3700
+    },
+    {
+     "name": "Isin",
+     "wp": "https://en.wikipedia.org/wiki/Isin",
+     "where": "Iraq",
+     "n": 2,
+     "first": "2000 BC",
+     "fk": -2000,
+     "last": "1900 BC",
+     "lk": -1900
+    },
+    {
+     "name": "Larsa",
+     "wp": "https://en.wikipedia.org/wiki/Larsa",
+     "where": "Iraq",
+     "n": 2,
+     "first": "2000 BC",
+     "fk": -2000,
+     "last": "1900 BC",
+     "lk": -1900
+    },
+    {
+     "name": "Pi-Ramses",
+     "wp": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+     "where": "Egypt",
+     "n": 2,
+     "first": "1200 BC",
+     "fk": -1200,
+     "last": "1100 BC",
+     "lk": -1100
+    },
+    {
+     "name": "Haojing",
+     "wp": null,
+     "where": "China",
+     "n": 2,
+     "first": "900 BC",
+     "fk": -900,
+     "last": "800 BC",
+     "lk": -800
+    },
+    {
+     "name": "Linzi",
+     "wp": "https://en.wikipedia.org/wiki/Ancient_Linzi",
+     "where": "China",
+     "n": 2,
+     "first": "700 BC",
+     "fk": -700,
+     "last": "500 BC",
+     "lk": -500
+    },
+    {
+     "name": "Luoyi",
+     "wp": null,
+     "where": "China",
+     "n": 2,
+     "first": "600 BC",
+     "fk": -600,
+     "last": "500 BC",
+     "lk": -500
+    },
+    {
+     "name": "Jiankang (Nanjing)",
+     "wp": "https://en.wikipedia.org/wiki/Jiankang",
+     "where": "China",
+     "n": 2,
+     "first": "AD 500",
+     "fk": 500,
+     "last": "AD 1358",
+     "lk": 1358
+    },
+    {
+     "name": "Cordoba",
+     "wp": "https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain",
+     "where": "Spain",
+     "n": 2,
+     "first": "AD 935",
+     "fk": 935,
+     "last": "AD 1000",
+     "lk": 1000
+    },
+    {
+     "name": "Merv",
+     "wp": "https://en.wikipedia.org/wiki/Merv",
+     "where": "Turkmenistan",
+     "n": 2,
+     "first": "AD 1145",
+     "fk": 1145,
+     "last": "AD 1150",
+     "lk": 1150
+    },
+    {
+     "name": "Cairo",
+     "wp": "https://en.wikipedia.org/wiki/Cairo",
+     "where": "Egypt",
+     "n": 2,
+     "first": "AD 1315",
+     "fk": 1315,
+     "last": "AD 1325",
+     "lk": 1325
+    },
+    {
+     "name": "Yingtian (Nanjing)",
+     "wp": "https://en.wikipedia.org/wiki/Yingtian_(Nanjing)",
+     "where": "China",
+     "n": 2,
+     "first": "AD 1391",
+     "fk": 1391,
+     "last": "AD 1400",
+     "lk": 1400
+    },
+    {
+     "name": "Yingtian",
+     "wp": null,
+     "where": "China",
+     "n": 2,
+     "first": "AD 1400",
+     "fk": 1400,
+     "last": "AD 1420",
+     "lk": 1420
+    },
+    {
+     "name": "New York",
+     "wp": null,
+     "where": "United States",
+     "n": 2,
+     "first": "AD 1936",
+     "fk": 1936,
+     "last": "AD 1950",
+     "lk": 1950
+    },
+    {
+     "name": "Tokyo",
+     "wp": null,
+     "where": "Japan",
+     "n": 2,
+     "first": "AD 1975",
+     "fk": 1975,
+     "last": "AD 2000",
+     "lk": 2000
+    },
+    {
+     "name": "Beidha",
+     "wp": "https://en.wikipedia.org/wiki/Beidha_(archaeological_site)",
+     "where": "Jordan",
+     "n": 1,
+     "first": "7000 BC",
+     "fk": -7000,
+     "last": "7000 BC",
+     "lk": -7000
+    },
+    {
+     "name": "Basta",
+     "wp": "https://en.wikipedia.org/wiki/Basta_(archaeological_site)",
+     "where": "Jordan",
+     "n": 1,
+     "first": "7000 BC",
+     "fk": -7000,
+     "last": "7000 BC",
+     "lk": -7000
+    },
+    {
+     "name": "Jericho",
+     "wp": "https://en.wikipedia.org/wiki/Jericho",
+     "where": "Palestine",
+     "n": 1,
+     "first": "7000 BC",
+     "fk": -7000,
+     "last": "7000 BC",
+     "lk": -7000
+    },
+    {
+     "name": "Tell Brak",
+     "wp": "https://en.wikipedia.org/wiki/Tell_Brak",
+     "where": "Syria",
+     "n": 1,
+     "first": "4000 BC",
+     "fk": -4000,
+     "last": "4000 BC",
+     "lk": -4000
+    },
+    {
+     "name": "Dobrovody",
+     "wp": "https://en.wikipedia.org/wiki/Dobrovody",
+     "where": "Ukraine",
+     "n": 1,
+     "first": "3800 BC",
+     "fk": -3800,
+     "last": "3800 BC",
+     "lk": -3800
+    },
+    {
+     "name": "Maydanets",
+     "wp": "https://en.wikipedia.org/wiki/Maydanets",
+     "where": "Ukraine",
+     "n": 1,
+     "first": "3600 BC",
+     "fk": -3600,
+     "last": "3600 BC",
+     "lk": -3600
+    },
+    {
+     "name": "Talianki",
+     "wp": "https://en.wikipedia.org/wiki/Talianki_(archaeological_site)",
+     "where": "Ukraine",
+     "n": 1,
+     "first": "3600 BC",
+     "fk": -3600,
+     "last": "3600 BC",
+     "lk": -3600
+    },
+    {
+     "name": "Abydos",
+     "wp": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+     "where": "Egypt",
+     "n": 1,
+     "first": "3200 BC",
+     "fk": -3200,
+     "last": "3200 BC",
+     "lk": -3200
+    },
+    {
+     "name": "Lagash",
+     "wp": "https://en.wikipedia.org/wiki/Lagash",
+     "where": "Iraq",
+     "n": 1,
+     "first": "2500 BC",
+     "fk": -2500,
+     "last": "2500 BC",
+     "lk": -2500
+    },
+    {
+     "name": "Nippur",
+     "wp": "https://en.wikipedia.org/wiki/Nippur",
+     "where": "Iraq",
+     "n": 1,
+     "first": "2500 BC",
+     "fk": -2500,
+     "last": "2500 BC",
+     "lk": -2500
+    },
+    {
+     "name": "Umma",
+     "wp": "https://en.wikipedia.org/wiki/Umma",
+     "where": "Iraq",
+     "n": 1,
+     "first": "2400 BC",
+     "fk": -2400,
+     "last": "2400 BC",
+     "lk": -2400
+    },
+    {
+     "name": "Mohenjo-daro",
+     "wp": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+     "where": "Pakistan",
+     "n": 1,
+     "first": "2400 BC",
+     "fk": -2400,
+     "last": "2400 BC",
+     "lk": -2400
+    },
+    {
+     "name": "Yinxu (Anyang)",
+     "wp": "https://en.wikipedia.org/wiki/Yinxu",
+     "where": "China",
+     "n": 1,
+     "first": "1300 BC",
+     "fk": -1300,
+     "last": "1300 BC",
+     "lk": -1300
+    },
+    {
+     "name": "Qiyi (Qi)",
+     "wp": "https://en.wikipedia.org/wiki/Qishan_County",
+     "where": "China",
+     "n": 1,
+     "first": "1000 BC",
+     "fk": -1000,
+     "last": "1000 BC",
+     "lk": -1000
+    },
+    {
+     "name": "Haojing (Xi'an)",
+     "wp": "https://en.wikipedia.org/wiki/Haojing",
+     "where": "China",
+     "n": 1,
+     "first": "1000 BC",
+     "fk": -1000,
+     "last": "1000 BC",
+     "lk": -1000
+    },
+    {
+     "name": "Chengzhou (Luoyang)",
+     "wp": "https://en.wikipedia.org/wiki/Luoyang",
+     "where": "China",
+     "n": 1,
+     "first": "1000 BC",
+     "fk": -1000,
+     "last": "1000 BC",
+     "lk": -1000
+    },
+    {
+     "name": "Nimrud/Kalhu",
+     "wp": "https://en.wikipedia.org/wiki/Nimrud",
+     "where": "Iraq",
+     "n": 1,
+     "first": "800 BC",
+     "fk": -800,
+     "last": "800 BC",
+     "lk": -800
+    },
+    {
+     "name": "Luoyi (Luoyang)",
+     "wp": "https://en.wikipedia.org/wiki/Luoyang",
+     "where": "China",
+     "n": 1,
+     "first": "700 BC",
+     "fk": -700,
+     "last": "700 BC",
+     "lk": -700
+    },
+    {
+     "name": "Xiadu",
+     "wp": "https://en.wikipedia.org/wiki/Xiadu",
+     "where": "China",
+     "n": 1,
+     "first": "400 BC",
+     "fk": -400,
+     "last": "400 BC",
+     "lk": -400
+    },
+    {
+     "name": "Carthage",
+     "wp": "https://en.wikipedia.org/wiki/Carthage",
+     "where": "Tunisia",
+     "n": 1,
+     "first": "300 BC",
+     "fk": -300,
+     "last": "300 BC",
+     "lk": -300
+    },
+    {
+     "name": "Pataliputra (Patna)",
+     "wp": "https://en.wikipedia.org/wiki/Pataliputra",
+     "where": "India",
+     "n": 1,
+     "first": "300 BC",
+     "fk": -300,
+     "last": "300 BC",
+     "lk": -300
+    },
+    {
+     "name": "Chang'an (Xi'an)",
+     "wp": "https://en.wikipedia.org/wiki/Chang'an",
+     "where": "China",
+     "n": 1,
+     "first": "200 BC",
+     "fk": -200,
+     "last": "200 BC",
+     "lk": -200
+    },
+    {
+     "name": "Luoyang",
+     "wp": null,
+     "where": "China",
+     "n": 1,
+     "first": "AD 500",
+     "fk": 500,
+     "last": "AD 500",
+     "lk": 500
+    },
+    {
+     "name": "Daxing (Chang'an)",
+     "wp": null,
+     "where": "China",
+     "n": 1,
+     "first": "AD 600",
+     "fk": 600,
+     "last": "AD 600",
+     "lk": 600
+    },
+    {
+     "name": "Fez",
+     "wp": "https://en.wikipedia.org/wiki/Fez,_Morocco",
+     "where": "Morocco",
+     "n": 1,
+     "first": "AD 1170",
+     "fk": 1170,
+     "last": "AD 1170",
+     "lk": 1170
+    },
+    {
+     "name": "Ayutthaya",
+     "wp": "https://en.wikipedia.org/wiki/Ayutthaya_(city)",
+     "where": "Thailand",
+     "n": 1,
+     "first": "AD 1700",
+     "fk": 1700,
+     "last": "AD 1700",
+     "lk": 1700
+    },
+    {
+     "name": "Edo",
+     "wp": "https://en.wikipedia.org/wiki/Edo",
+     "where": "Japan",
+     "n": 1,
+     "first": "AD 1720",
+     "fk": 1720,
+     "last": "AD 1720",
+     "lk": 1720
+    },
+    {
+     "name": "London (urban area)",
+     "wp": "https://en.wikipedia.org/wiki/Greater_London",
+     "where": "United Kingdom",
+     "n": 1,
+     "first": "AD 1825",
+     "fk": 1825,
+     "last": "AD 1825",
+     "lk": 1825
+    },
+    {
+     "name": "New York (urban area)",
+     "wp": "https://en.wikipedia.org/wiki/New_York_metropolitan_area",
+     "where": "United States",
+     "n": 1,
+     "first": "AD 1925",
+     "fk": 1925,
+     "last": "AD 1925",
+     "lk": 1925
+    },
+    {
+     "name": "Tokyo (urban area)",
+     "wp": "https://en.wikipedia.org/wiki/Greater_Tokyo_Area",
+     "where": "Japan",
+     "n": 1,
+     "first": "AD 1965",
+     "fk": 1965,
+     "last": "AD 1965",
+     "lk": 1965
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "time-oldest-cities.html",
+   "The Oldest Cities"
+  ],
+  [
+   "history-periods.html",
+   "History Periods"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest cities throughout history",
+   "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history"
+  ]
+ ]
+}
