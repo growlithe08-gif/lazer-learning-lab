@@ -1,0 +1,459 @@
+{
+ "slug": "people-apollo-astronauts",
+ "wing": 7,
+ "title": "The Moonwalkers",
+ "desc": "The twelve astronauts who walked on the Moon and the twelve who flew to it without landing, with missions, dates, time on the surface and service, from the English Wikipedia list of Apollo astronauts.",
+ "read": "22 December 2026",
+ "lede": "Twelve men walked on the Moon, on six Apollo missions from July 1969 to December 1972, according to the English Wikipedia article List of Apollo astronauts. Neil Armstrong was the first, on Apollo 11. The youngest moonwalker was Charles Duke, at 36 years, 201 days on his first step, and the oldest Alan Shepard, at 47 years, 79 days. Eugene Cernan and Harrison Schmitt of Apollo 17 stayed longest on the surface, 3 days 3 hours 0 minutes. When the article was read, 4 of the twelve were alive: Buzz Aldrin, David Scott, Charles Duke and Harrison Schmitt. The article adds that apart from the Apollo crews and the four people on the Artemis II flyby in 2026, no one has gone beyond low Earth orbit.",
+ "notice": "Every row comes from the first two tables in the English Wikipedia article List of Apollo astronauts (revision of 19 December 2026), read on 22 December 2026. Dates are written as the article writes them, in the American order; landing times are in UTC. Ages at first step and times on the surface are the article’s.",
+ "tables": [
+  {
+   "id": "tr-moonwalkers",
+   "heading": "The twelve who walked on the Moon",
+   "note": "In order of first step. Tap a column to sort.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "no",
+     "label": "No.",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Astronaut",
+     "link": "wp"
+    },
+    {
+     "k": "mis",
+     "label": "Mission"
+    },
+    {
+     "k": "land",
+     "label": "Landing (UTC)"
+    },
+    {
+     "k": "age",
+     "label": "Age at first step",
+     "sortk": "ak"
+    },
+    {
+     "k": "surf",
+     "label": "Time on the surface",
+     "sortk": "sk"
+    },
+    {
+     "k": "evas",
+     "label": "Moonwalks",
+     "num": true
+    },
+    {
+     "k": "eva",
+     "label": "Time outside",
+     "sortk": "ek"
+    },
+    {
+     "k": "born",
+     "label": "Born"
+    },
+    {
+     "k": "died",
+     "label": "Died"
+    },
+    {
+     "k": "mil",
+     "label": "Service"
+    }
+   ],
+   "rows": [
+    {
+     "no": 1,
+     "name": "Neil Armstrong",
+     "wp": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+     "group": "NASA Astronaut Group 2",
+     "born": "August 5, 1930",
+     "died": "August 25, 2012 (aged 82)",
+     "age": "38 years, 349 days",
+     "ak": 38349,
+     "mis": "Apollo 11",
+     "land": "July 20, 1969 at 20:17",
+     "surf": "21 hours 37 minutes",
+     "sk": 1297,
+     "evas": 1,
+     "eva": "2 hours 31 minutes",
+     "ek": 151,
+     "mil": "Civilian (Navy veteran)"
+    },
+    {
+     "no": 2,
+     "name": "Buzz Aldrin",
+     "wp": "https://en.wikipedia.org/wiki/Buzz_Aldrin",
+     "group": "NASA Astronaut Group 3",
+     "born": "January 20, 1930",
+     "died": "",
+     "age": "39 years, 181 days",
+     "ak": 39181,
+     "mis": "Apollo 11",
+     "land": "July 20, 1969 at 20:17",
+     "surf": "21 hours 37 minutes",
+     "sk": 1297,
+     "evas": 1,
+     "eva": "2 hours 31 minutes",
+     "ek": 151,
+     "mil": "Air Force"
+    },
+    {
+     "no": 3,
+     "name": "Pete Conrad",
+     "wp": "https://en.wikipedia.org/wiki/Pete_Conrad",
+     "group": "NASA Astronaut Group 2",
+     "born": "June 2, 1930",
+     "died": "July 8, 1999 (aged 69)",
+     "age": "39 years, 170 days",
+     "ak": 39170,
+     "mis": "Apollo 12",
+     "land": "November 19, 1969 at 6:54",
+     "surf": "1 day 7 hours 31 minutes",
+     "sk": 1891,
+     "evas": 2,
+     "eva": "7 hours 45 minutes",
+     "ek": 465,
+     "mil": "Navy"
+    },
+    {
+     "no": 4,
+     "name": "Alan Bean",
+     "wp": "https://en.wikipedia.org/wiki/Alan_Bean",
+     "group": "NASA Astronaut Group 3",
+     "born": "March 15, 1932",
+     "died": "May 26, 2018 (aged 86)",
+     "age": "37 years, 249 days",
+     "ak": 37249,
+     "mis": "Apollo 12",
+     "land": "November 19, 1969 at 6:54",
+     "surf": "1 day 7 hours 31 minutes",
+     "sk": 1891,
+     "evas": 2,
+     "eva": "7 hours 45 minutes",
+     "ek": 465,
+     "mil": "Navy"
+    },
+    {
+     "no": 5,
+     "name": "Alan Shepard",
+     "wp": "https://en.wikipedia.org/wiki/Alan_Shepard",
+     "group": "Mercury Seven",
+     "born": "November 18, 1923",
+     "died": "July 21, 1998 (aged 74)",
+     "age": "47 years, 79 days",
+     "ak": 47079,
+     "mis": "Apollo 14",
+     "land": "February 5, 1971 at 9:18",
+     "surf": "1 day 9 hours 30 minutes",
+     "sk": 2010,
+     "evas": 2,
+     "eva": "9 hours 22 minutes",
+     "ek": 562,
+     "mil": "Navy"
+    },
+    {
+     "no": 6,
+     "name": "Edgar Mitchell",
+     "wp": "https://en.wikipedia.org/wiki/Edgar_Mitchell",
+     "group": "NASA Astronaut Group 5",
+     "born": "September 17, 1930",
+     "died": "February 4, 2016 (aged 85)",
+     "age": "40 years, 141 days",
+     "ak": 40141,
+     "mis": "Apollo 14",
+     "land": "February 5, 1971 at 9:18",
+     "surf": "1 day 9 hours 30 minutes",
+     "sk": 2010,
+     "evas": 2,
+     "eva": "9 hours 22 minutes",
+     "ek": 562,
+     "mil": "Navy"
+    },
+    {
+     "no": 7,
+     "name": "David Scott",
+     "wp": "https://en.wikipedia.org/wiki/David_Scott",
+     "group": "NASA Astronaut Group 3",
+     "born": "June 6, 1932",
+     "died": "",
+     "age": "39 years, 55 days",
+     "ak": 39055,
+     "mis": "Apollo 15",
+     "land": "July 30, 1971 at 22:16",
+     "surf": "2 days 18 hours 55 minutes",
+     "sk": 4015,
+     "evas": 3,
+     "eva": "18 hours 34 minutes",
+     "ek": 1114,
+     "mil": "Air Force"
+    },
+    {
+     "no": 8,
+     "name": "James Irwin",
+     "wp": "https://en.wikipedia.org/wiki/James_Irwin",
+     "group": "NASA Astronaut Group 5",
+     "born": "March 17, 1930",
+     "died": "August 8, 1991 (aged 61)",
+     "age": "41 years, 136 days",
+     "ak": 41136,
+     "mis": "Apollo 15",
+     "land": "July 30, 1971 at 22:16",
+     "surf": "2 days 18 hours 55 minutes",
+     "sk": 4015,
+     "evas": 3,
+     "eva": "18 hours 34 minutes",
+     "ek": 1114,
+     "mil": "Air Force"
+    },
+    {
+     "no": 9,
+     "name": "John Young",
+     "wp": "https://en.wikipedia.org/wiki/John_Young_(astronaut)",
+     "group": "NASA Astronaut Group 2",
+     "born": "September 24, 1930",
+     "died": "January 5, 2018 (aged 87)",
+     "age": "41 years, 210 days",
+     "ak": 41210,
+     "mis": "Apollo 16",
+     "land": "April 21, 1972 at 2:23",
+     "surf": "2 days 23 hours 2 minutes",
+     "sk": 4262,
+     "evas": 3,
+     "eva": "20 hours 14 minutes",
+     "ek": 1214,
+     "mil": "Navy"
+    },
+    {
+     "no": 10,
+     "name": "Charles Duke",
+     "wp": "https://en.wikipedia.org/wiki/Charles_Duke",
+     "group": "NASA Astronaut Group 5",
+     "born": "October 3, 1935",
+     "died": "",
+     "age": "36 years, 201 days",
+     "ak": 36201,
+     "mis": "Apollo 16",
+     "land": "April 21, 1972 at 2:23",
+     "surf": "2 days 23 hours 2 minutes",
+     "sk": 4262,
+     "evas": 3,
+     "eva": "20 hours 14 minutes",
+     "ek": 1214,
+     "mil": "Air Force"
+    },
+    {
+     "no": 11,
+     "name": "Eugene Cernan",
+     "wp": "https://en.wikipedia.org/wiki/Eugene_Cernan",
+     "group": "NASA Astronaut Group 3",
+     "born": "March 14, 1934",
+     "died": "January 16, 2017 (aged 82)",
+     "age": "38 years, 272 days",
+     "ak": 38272,
+     "mis": "Apollo 17",
+     "land": "December 11, 1972 at 19:54",
+     "surf": "3 days 3 hours 0 minutes",
+     "sk": 4500,
+     "evas": 3,
+     "eva": "22 hours 3 minutes",
+     "ek": 1323,
+     "mil": "Navy"
+    },
+    {
+     "no": 12,
+     "name": "Harrison Schmitt",
+     "wp": "https://en.wikipedia.org/wiki/Harrison_Schmitt",
+     "group": "NASA Astronaut Group 4",
+     "born": "July 3, 1935",
+     "died": "",
+     "age": "37 years, 161 days",
+     "ak": 37161,
+     "mis": "Apollo 17",
+     "land": "December 11, 1972 at 19:54",
+     "surf": "3 days 3 hours 0 minutes",
+     "sk": 4500,
+     "evas": 3,
+     "eva": "22 hours 3 minutes",
+     "ek": 1323,
+     "mil": "Civilian"
+    }
+   ]
+  },
+  {
+   "id": "tr-moon-flyers",
+   "heading": "Flew to the Moon without landing",
+   "note": "As the article orders them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "no",
+     "label": "No.",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Astronaut",
+     "link": "wp"
+    },
+    {
+     "k": "mis",
+     "label": "Mission"
+    },
+    {
+     "k": "born",
+     "label": "Born"
+    },
+    {
+     "k": "died",
+     "label": "Died"
+    },
+    {
+     "k": "mil",
+     "label": "Service"
+    }
+   ],
+   "rows": [
+    {
+     "no": 1,
+     "name": "Frank Borman",
+     "wp": "https://en.wikipedia.org/wiki/Frank_Borman",
+     "group": "NASA Astronaut Group 2",
+     "born": "March 14, 1928",
+     "died": "November 7, 2023 (aged 95)",
+     "mis": "Apollo 8, December 21–27, 1968",
+     "mil": "Air Force"
+    },
+    {
+     "no": 2,
+     "name": "Jim Lovell",
+     "wp": "https://en.wikipedia.org/wiki/Jim_Lovell",
+     "group": "NASA Astronaut Group 2",
+     "born": "March 25, 1928",
+     "died": "August 7, 2025 (aged 97)",
+     "mis": "Apollo 8, December 21–27, 1968, Apollo 13, April 11–17, 1970",
+     "mil": "Navy"
+    },
+    {
+     "no": 3,
+     "name": "Bill Anders",
+     "wp": "https://en.wikipedia.org/wiki/Bill_Anders",
+     "group": "NASA Astronaut Group 3",
+     "born": "October 17, 1933",
+     "died": "June 7, 2024 (aged 90)",
+     "mis": "Apollo 8, December 21–27, 1968",
+     "mil": "Air Force"
+    },
+    {
+     "no": 4,
+     "name": "Tom Stafford",
+     "wp": "https://en.wikipedia.org/wiki/Thomas_P._Stafford",
+     "group": "NASA Astronaut Group 2",
+     "born": "September 17, 1930",
+     "died": "March 18, 2024 (aged 93)",
+     "mis": "Apollo 10, May 18–26, 1969",
+     "mil": "Air Force"
+    },
+    {
+     "no": 5,
+     "name": "Michael Collins",
+     "wp": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+     "group": "NASA Astronaut Group 3",
+     "born": "October 31, 1930",
+     "died": "April 28, 2021 (aged 90)",
+     "mis": "Apollo 11, July 16–24, 1969",
+     "mil": "Air Force"
+    },
+    {
+     "no": 6,
+     "name": "Dick Gordon",
+     "wp": "https://en.wikipedia.org/wiki/Richard_F._Gordon_Jr.",
+     "group": "NASA Astronaut Group 3",
+     "born": "October 5, 1929",
+     "died": "November 6, 2017 (aged 88)",
+     "mis": "Apollo 12, November 14–24, 1969",
+     "mil": "Navy"
+    },
+    {
+     "no": 7,
+     "name": "Jack Swigert",
+     "wp": "https://en.wikipedia.org/wiki/Jack_Swigert",
+     "group": "NASA Astronaut Group 5",
+     "born": "August 30, 1931",
+     "died": "December 27, 1982 (aged 51)",
+     "mis": "Apollo 13, April 11–17, 1970",
+     "mil": "Air Force"
+    },
+    {
+     "no": 8,
+     "name": "Fred Haise",
+     "wp": "https://en.wikipedia.org/wiki/Fred_Haise",
+     "group": "NASA Astronaut Group 5",
+     "born": "November 14, 1933",
+     "died": "",
+     "mis": "Apollo 13, April 11–17, 1970",
+     "mil": "Marines, Air Force"
+    },
+    {
+     "no": 9,
+     "name": "Stuart Roosa",
+     "wp": "https://en.wikipedia.org/wiki/Stuart_Roosa",
+     "group": "NASA Astronaut Group 5",
+     "born": "August 16, 1933",
+     "died": "December 12, 1994 (aged 61)",
+     "mis": "Apollo 14, January 31 – February 9, 1971",
+     "mil": "Air Force"
+    },
+    {
+     "no": 10,
+     "name": "Alfred Worden",
+     "wp": "https://en.wikipedia.org/wiki/Alfred_Worden",
+     "group": "NASA Astronaut Group 5",
+     "born": "February 7, 1932",
+     "died": "March 18, 2020 (aged 88)",
+     "mis": "Apollo 15, July 26 – August 7, 1971",
+     "mil": "Air Force"
+    },
+    {
+     "no": 11,
+     "name": "Ken Mattingly",
+     "wp": "https://en.wikipedia.org/wiki/Ken_Mattingly",
+     "group": "NASA Astronaut Group 5",
+     "born": "March 17, 1936",
+     "died": "October 31, 2023 (aged 87)",
+     "mis": "Apollo 16, April 16–27, 1972",
+     "mil": "Navy"
+    },
+    {
+     "no": 12,
+     "name": "Ronald Evans",
+     "wp": "https://en.wikipedia.org/wiki/Ronald_Evans_(astronaut)",
+     "group": "NASA Astronaut Group 5",
+     "born": "November 10, 1933",
+     "died": "April 7, 1990 (aged 56)",
+     "mis": "Apollo 17, December 7–19, 1972",
+     "mil": "Navy"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "cosmos-space-telescopes.html",
+   "Space Telescopes"
+  ],
+  [
+   "people.html",
+   "People"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of Apollo astronauts",
+   "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
+  ]
+ ]
+}

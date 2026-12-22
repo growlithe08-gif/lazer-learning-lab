@@ -166,7 +166,7 @@ ROOMS = {
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
-    7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab',
+    7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab people-oldest-verified people-apollo-astronauts people-time-person',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam',
     9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes',
@@ -178,7 +178,7 @@ ROOMS = {
          'awards-2026-primary-editions awards-active-categories awards-categories awards-gap-ledger awards-actors-critics-2025-2026 awards-owner-64 '
          'awards-coverage-desk awards-inventory awards-quality awards-booker-ledger awards-international-booker-chronicle awards-globes-2024-2026 '
          'awards-2024-2025-film-source-check awards-pritzker-chronicle'),
-    16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending',
+    16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending war-aircraft-carriers war-nuclear-arsenals war-arms-trade',
     17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies econ-oldest-companies econ-valuable-brands econ-largest-companies',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations travel-tourist-arrivals travel-museums travel-city-visitors',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',

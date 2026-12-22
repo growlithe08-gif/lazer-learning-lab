@@ -89,6 +89,9 @@ HOOKS = {
  'moments': 'Some days change everything that comes after them. Which moments mattered most?',
  'makers-and-moments-week': 'What were the makers and moments of this week in history?',
  'accessibility-lab': 'More than 300 sign languages are used around the world. How do people communicate across differences?',
+ 'people-oldest-verified': 'Jeanne Calment lived to 122 years and 164 days, the greatest age ever verified. Who else reached 110?',
+ 'people-apollo-astronauts': 'Twelve men walked on the Moon between 1969 and 1972. How long did each one stay?',
+ 'people-time-person': 'Time named Charles Lindbergh its first Man of the Year, in 1927. Who has been chosen since?',
  # 08 Library, Language & Connections
  'library': 'The Library of Alexandria was one of the largest libraries of the ancient world. Which books would you shelve first?',
  'dictionary': 'English borrowed "algebra" from Arabic and "shampoo" from Hindi. Where did the words you use every day come from?',
@@ -186,6 +189,9 @@ HOOKS = {
  'war-armed-forces': 'More than two million people serve full-time in China\u2019s armed forces. How do other countries compare?',
  'war-battles-casualties': 'Operation Barbarossa in 1941 carries the highest casualty figure in the list, 5,318,000 to 8,050,000. Which battles and sieges come next?',
  'war-military-spending': 'The United States spent US$954 billion on its military in 2025, a third of the world\u2019s total. Who spends the most for the size of their economy?',
+ 'war-aircraft-carriers': 'The United States has 20 of the 53 aircraft carriers in commission. Which other navies fly them?',
+ 'war-nuclear-arsenals': 'Russia has an estimated 4,400 nuclear warheads. How many do the other eight nuclear-armed states hold?',
+ 'war-arms-trade': 'The United States made 42% of the world\u2019s arms exports in 2021\u20132025. Who buys the most?',
  # 17 Global Brands & Industry
  'global-companies': 'Some of the world\'s oldest companies have traded for more than a thousand years. Which firms became global icons?',
  'economic-ideas': 'The Nobel memorial prize in economics was first awarded in 1969. Which ideas has it honoured?',
