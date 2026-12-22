@@ -1,0 +1,1859 @@
+{
+ "slug": "law-security-council",
+ "wing": 21,
+ "title": "The UN Security Council",
+ "desc": "The 15 members of the United Nations Security Council today, all 140 countries that have ever sat on it ranked by years served, and the 60 UN members that never have, from the English Wikipedia list.",
+ "read": "22 December 2026",
+ "lede": "The United Nations Security Council has five permanent members and ten elected members, each elected for two years by a two-thirds vote of the General Assembly, according to the English Wikipedia article List of members of the United Nations Security Council. 140 countries have sat on the council. France, the United Kingdom and the United States have each served 81 years, from 1945 to 2026; among elected members Japan has served longest, 24 years. 60 UN members have never had a seat.",
+ "notice": "Every row comes from the tables “Current membership”, “List by number of years as Security Council member” and “UN members that have never been Security Council members” in the English Wikipedia article List of members of the United Nations Security Council (revision of 21 November 2026), read on 22 December 2026. Regional groups are written as the article writes them in each table. States that no longer exist, such as the Soviet Union and Yugoslavia, keep their own rows.",
+ "tables": [
+  {
+   "id": "tr-unsc-now",
+   "heading": "The council today",
+   "note": "As listed in the article: the five permanent members, then the ten elected members.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country",
+     "link": "wp"
+    },
+    {
+     "k": "kind",
+     "label": "Seat"
+    },
+    {
+     "k": "group",
+     "label": "Regional group"
+    },
+    {
+     "k": "since",
+     "label": "Member since or term began"
+    },
+    {
+     "k": "ends",
+     "label": "Term ends"
+    }
+   ],
+   "rows": [
+    {
+     "name": "China",
+     "wp": "https://en.wikipedia.org/wiki/China",
+     "kind": "Permanent",
+     "group": "Asia-Pacific Group",
+     "since": "25 October 1971, replaced the Republic of China",
+     "ends": ""
+    },
+    {
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "kind": "Permanent",
+     "group": "Western European and Others Group",
+     "since": "24 October 1945",
+     "ends": ""
+    },
+    {
+     "name": "Russia",
+     "wp": "https://en.wikipedia.org/wiki/Russia",
+     "kind": "Permanent",
+     "group": "Eastern European Group",
+     "since": "26 December 1991, replaced the Soviet Union",
+     "ends": ""
+    },
+    {
+     "name": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/United_Kingdom",
+     "kind": "Permanent",
+     "group": "Western European and Others Group",
+     "since": "24 October 1945",
+     "ends": ""
+    },
+    {
+     "name": "United States",
+     "wp": "https://en.wikipedia.org/wiki/United_States",
+     "kind": "Permanent",
+     "group": "Western European and Others Group",
+     "since": "24 October 1945",
+     "ends": ""
+    },
+    {
+     "name": "Bahrain",
+     "wp": "https://en.wikipedia.org/wiki/Bahrain",
+     "kind": "Elected",
+     "group": "Asia-Pacific Group (Arab)",
+     "since": "2026",
+     "ends": "2027"
+    },
+    {
+     "name": "Colombia",
+     "wp": "https://en.wikipedia.org/wiki/Colombia",
+     "kind": "Elected",
+     "group": "Latin American and Caribbean Group (GRULAC)",
+     "since": "2026",
+     "ends": "2027"
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+     "kind": "Elected",
+     "group": "African Group",
+     "since": "2026",
+     "ends": "2027"
+    },
+    {
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Denmark",
+     "kind": "Elected",
+     "group": "Western European and Others Group (WEOG)",
+     "since": "2025",
+     "ends": "2026"
+    },
+    {
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Greece",
+     "kind": "Elected",
+     "group": "Western European and Others Group (WEOG)",
+     "since": "2025",
+     "ends": "2026"
+    },
+    {
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Latvia",
+     "kind": "Elected",
+     "group": "Eastern European Group (EEG)",
+     "since": "2026",
+     "ends": "2027"
+    },
+    {
+     "name": "Liberia",
+     "wp": "https://en.wikipedia.org/wiki/Liberia",
+     "kind": "Elected",
+     "group": "African Group",
+     "since": "2026",
+     "ends": "2027"
+    },
+    {
+     "name": "Pakistan",
+     "wp": "https://en.wikipedia.org/wiki/Pakistan",
+     "kind": "Elected",
+     "group": "Asia-Pacific Group",
+     "since": "2025",
+     "ends": "2026"
+    },
+    {
+     "name": "Panama",
+     "wp": "https://en.wikipedia.org/wiki/Panama",
+     "kind": "Elected",
+     "group": "Latin American and Caribbean Group (GRULAC)",
+     "since": "2025",
+     "ends": "2026"
+    },
+    {
+     "name": "Somalia",
+     "wp": "https://en.wikipedia.org/wiki/Somalia",
+     "kind": "Elected",
+     "group": "African Group",
+     "since": "2025",
+     "ends": "2026"
+    }
+   ]
+  },
+  {
+   "id": "tr-unsc-years",
+   "heading": "Every member by years on the council",
+   "note": "Ranked by years served, as in the article. Tap a column to sort by it.",
+   "sort": "yrs",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country",
+     "link": "wp"
+    },
+    {
+     "k": "yrs",
+     "label": "Years",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "first",
+     "label": "First year"
+    },
+    {
+     "k": "last",
+     "label": "Most recent year"
+    },
+    {
+     "k": "group",
+     "label": "Regional group"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "yrs": 81,
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "first": 1945,
+     "last": 2026,
+     "group": "WEOG",
+     "note": "Permanent member"
+    },
+    {
+     "yrs": 81,
+     "name": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/United_Kingdom",
+     "first": 1945,
+     "last": 2026,
+     "group": "WEOG",
+     "note": "Permanent member"
+    },
+    {
+     "yrs": 81,
+     "name": "United States",
+     "wp": "https://en.wikipedia.org/wiki/United_States",
+     "first": 1945,
+     "last": 2026,
+     "group": "WEOG",
+     "note": "Permanent member"
+    },
+    {
+     "yrs": 55,
+     "name": "China",
+     "wp": "https://en.wikipedia.org/wiki/China",
+     "first": 1971,
+     "last": 2026,
+     "group": "Asia-Pacific",
+     "note": "Permanent member"
+    },
+    {
+     "yrs": 46,
+     "name": "Union of Soviet Socialist Republics",
+     "wp": "https://en.wikipedia.org/wiki/Soviet_Union",
+     "first": 1945,
+     "last": 1991,
+     "group": "E. European",
+     "note": "Former permanent member, replaced by the Russian Federation"
+    },
+    {
+     "yrs": 35,
+     "name": "Russia",
+     "wp": "https://en.wikipedia.org/wiki/Russia",
+     "first": 1991,
+     "last": 2026,
+     "group": "E. European",
+     "note": "Permanent member"
+    },
+    {
+     "yrs": 26,
+     "name": "Republic of China",
+     "wp": "https://en.wikipedia.org/wiki/Taiwan",
+     "first": 1945,
+     "last": 1971,
+     "group": "None",
+     "note": "Former permanent member, replaced by the People's Republic of China"
+    },
+    {
+     "yrs": 24,
+     "name": "Japan",
+     "wp": "https://en.wikipedia.org/wiki/Japan",
+     "first": 1958,
+     "last": 2024,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 22,
+     "name": "Brazil",
+     "wp": "https://en.wikipedia.org/wiki/Brazil",
+     "first": 1946,
+     "last": 2023,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 18,
+     "name": "Argentina",
+     "wp": "https://en.wikipedia.org/wiki/Argentina",
+     "first": 1948,
+     "last": 2014,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 16,
+     "name": "India",
+     "wp": "https://en.wikipedia.org/wiki/India",
+     "first": 1950,
+     "last": 2022,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 16,
+     "name": "Pakistan",
+     "wp": "https://en.wikipedia.org/wiki/Pakistan",
+     "first": 1952,
+     "last": 2026,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 15,
+     "name": "Colombia",
+     "wp": "https://en.wikipedia.org/wiki/Colombia",
+     "first": 1947,
+     "last": 2026,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 13,
+     "name": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Italy",
+     "first": 1959,
+     "last": 2017,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 12,
+     "name": "Belgium",
+     "wp": "https://en.wikipedia.org/wiki/Belgium",
+     "first": 1947,
+     "last": 2020,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 12,
+     "name": "Canada",
+     "wp": "https://en.wikipedia.org/wiki/Canada",
+     "first": 1948,
+     "last": 2000,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 12,
+     "name": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Germany",
+     "first": 1977,
+     "last": 2020,
+     "group": "WEOG",
+     "note": "Includes 4 years when the Federal Republic of Germany consisted only of West Germany (but does not include East Germany 's 2 years, listed separately below)."
+    },
+    {
+     "yrs": 12,
+     "name": "Panama",
+     "wp": "https://en.wikipedia.org/wiki/Panama",
+     "first": 1958,
+     "last": 2026,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 11,
+     "name": "Poland",
+     "wp": "https://en.wikipedia.org/wiki/Poland",
+     "first": 1946,
+     "last": 2019,
+     "group": "E. European",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Australia",
+     "wp": "https://en.wikipedia.org/wiki/Australia",
+     "first": 1946,
+     "last": 2014,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Denmark",
+     "first": 1953,
+     "last": 2026,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Chile",
+     "wp": "https://en.wikipedia.org/wiki/Chile",
+     "first": 1952,
+     "last": 2015,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Netherlands",
+     "wp": "https://en.wikipedia.org/wiki/Netherlands",
+     "first": 1946,
+     "last": 2018,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Nigeria",
+     "wp": "https://en.wikipedia.org/wiki/Nigeria",
+     "first": 1966,
+     "last": 2015,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Norway",
+     "wp": "https://en.wikipedia.org/wiki/Norway",
+     "first": 1949,
+     "last": 2022,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Peru",
+     "wp": "https://en.wikipedia.org/wiki/Peru",
+     "first": 1955,
+     "last": 2019,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Spain",
+     "wp": "https://en.wikipedia.org/wiki/Spain",
+     "first": 1969,
+     "last": 2016,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 10,
+     "name": "Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Venezuela",
+     "first": 1962,
+     "last": 2016,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 9,
+     "name": "Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Egypt",
+     "first": 1946,
+     "last": 2017,
+     "group": "African (Arab)",
+     "note": "Excludes 2 years with the seat held in the name of the United Arab Republic, of which for more than 15 months UAR served as the name of modern-day Egypt"
+    },
+    {
+     "yrs": 9,
+     "name": "Mexico",
+     "wp": "https://en.wikipedia.org/wiki/Mexico",
+     "first": 1946,
+     "last": 2022,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Algeria",
+     "wp": "https://en.wikipedia.org/wiki/Algeria",
+     "first": 1968,
+     "last": 2025,
+     "group": "African (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Ecuador",
+     "wp": "https://en.wikipedia.org/wiki/Ecuador",
+     "first": 1950,
+     "last": 2024,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Gabon",
+     "wp": "https://en.wikipedia.org/wiki/Gabon",
+     "first": 1978,
+     "last": 2023,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Ghana",
+     "wp": "https://en.wikipedia.org/wiki/Ghana",
+     "first": 1962,
+     "last": 2023,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Indonesia",
+     "wp": "https://en.wikipedia.org/wiki/Indonesia",
+     "first": 1973,
+     "last": 2020,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Sweden",
+     "wp": "https://en.wikipedia.org/wiki/Sweden",
+     "first": 1957,
+     "last": 2018,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 8,
+     "name": "Ukraine",
+     "wp": "https://en.wikipedia.org/wiki/Ukraine",
+     "first": 1948,
+     "last": 2017,
+     "group": "E. European",
+     "note": "Includes 4 years of membership under the name of the Ukrainian Soviet Socialist Republic; the Ukrainian SSR held its own seat in the General Assembly while being part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 8,
+     "name": "Tunisia",
+     "wp": "https://en.wikipedia.org/wiki/Tunisia",
+     "first": 1959,
+     "last": 2021,
+     "group": "African (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+     "first": 1962,
+     "last": 2022,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "Malaysia",
+     "wp": "https://en.wikipedia.org/wiki/Malaysia",
+     "first": 1965,
+     "last": 2016,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "New Zealand",
+     "wp": "https://en.wikipedia.org/wiki/New_Zealand",
+     "first": 1954,
+     "last": 2016,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "Romania",
+     "wp": "https://en.wikipedia.org/wiki/Romania",
+     "first": 1962,
+     "last": 2005,
+     "group": "E. European",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "Turkey",
+     "wp": "https://en.wikipedia.org/wiki/Turkey",
+     "first": 1951,
+     "last": 2010,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 7,
+     "name": "Yugoslavia",
+     "wp": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia",
+     "first": 1950,
+     "last": 1989,
+     "group": "E. European",
+     "note": "Predecessor of Bosnia and Herzegovina, Croatia, Montenegro, North Macedonia, Serbia, and Slovenia"
+    },
+    {
+     "yrs": 6,
+     "name": "Austria",
+     "wp": "https://en.wikipedia.org/wiki/Austria",
+     "first": 1973,
+     "last": 2010,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Bolivia",
+     "wp": "https://en.wikipedia.org/wiki/Bolivia",
+     "first": 1964,
+     "last": 2018,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Bulgaria",
+     "wp": "https://en.wikipedia.org/wiki/Bulgaria",
+     "first": 1966,
+     "last": 2003,
+     "group": "E. European",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Costa Rica",
+     "wp": "https://en.wikipedia.org/wiki/Costa_Rica",
+     "first": 1974,
+     "last": 2009,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Ivory Coast",
+     "wp": "https://en.wikipedia.org/wiki/Ivory_Coast",
+     "first": 1964,
+     "last": 2019,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Cuba",
+     "wp": "https://en.wikipedia.org/wiki/Cuba",
+     "first": 1949,
+     "last": 1991,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Ethiopia",
+     "wp": "https://en.wikipedia.org/wiki/Ethiopia",
+     "first": 1967,
+     "last": 2018,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Greece",
+     "first": 1952,
+     "last": 2026,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Guyana",
+     "wp": "https://en.wikipedia.org/wiki/Guyana",
+     "first": 1975,
+     "last": 2025,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Jordan",
+     "wp": "https://en.wikipedia.org/wiki/Jordan",
+     "first": 1965,
+     "last": 2015,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Kenya",
+     "wp": "https://en.wikipedia.org/wiki/Kenya",
+     "first": 1973,
+     "last": 2022,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "South Korea",
+     "wp": "https://en.wikipedia.org/wiki/South_Korea",
+     "first": 1996,
+     "last": 2025,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Morocco",
+     "wp": "https://en.wikipedia.org/wiki/Morocco",
+     "first": 1963,
+     "last": 2013,
+     "group": "African (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Philippines",
+     "wp": "https://en.wikipedia.org/wiki/Philippines",
+     "first": 1957,
+     "last": 2005,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Portugal",
+     "wp": "https://en.wikipedia.org/wiki/Portugal",
+     "first": 1979,
+     "last": 2012,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Senegal",
+     "wp": "https://en.wikipedia.org/wiki/Senegal",
+     "first": 1968,
+     "last": 2017,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "South Africa",
+     "wp": "https://en.wikipedia.org/wiki/South_Africa",
+     "first": 2007,
+     "last": 2020,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 6,
+     "name": "Syria",
+     "wp": "https://en.wikipedia.org/wiki/Syria",
+     "first": 1947,
+     "last": 2003,
+     "group": "Asia-Pacific (Arab)",
+     "note": "Excludes one year (1961) during which the United Arab Republic was a member, for the greater part of which Syria was a member of that union"
+    },
+    {
+     "yrs": 6,
+     "name": "Zambia",
+     "wp": "https://en.wikipedia.org/wiki/Zambia",
+     "first": 1969,
+     "last": 1988,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 5,
+     "name": "Democratic Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+     "first": 1982,
+     "last": 2026,
+     "group": "African",
+     "note": "Previously known as Zaire during its 4 years of Security Council membership"
+    },
+    {
+     "yrs": 5,
+     "name": "Uganda",
+     "wp": "https://en.wikipedia.org/wiki/Uganda",
+     "first": 1966,
+     "last": 2010,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Angola",
+     "wp": "https://en.wikipedia.org/wiki/Angola",
+     "first": 2003,
+     "last": 2016,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Bangladesh",
+     "wp": "https://en.wikipedia.org/wiki/Bangladesh",
+     "first": 1979,
+     "last": 2001,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Benin",
+     "wp": "https://en.wikipedia.org/wiki/Benin",
+     "first": 1976,
+     "last": 2005,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Burkina Faso",
+     "wp": "https://en.wikipedia.org/wiki/Burkina_Faso",
+     "first": 1984,
+     "last": 2009,
+     "group": "African",
+     "note": "For the first 7 months of membership of the Security Council in 1984 was known as Upper Volta."
+    },
+    {
+     "yrs": 4,
+     "name": "Cameroon",
+     "wp": "https://en.wikipedia.org/wiki/Cameroon",
+     "first": 1974,
+     "last": 2003,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Congo",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+     "first": 1986,
+     "last": 2007,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Finland",
+     "wp": "https://en.wikipedia.org/wiki/Finland",
+     "first": 1969,
+     "last": 1990,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Guinea",
+     "first": 1972,
+     "last": 2003,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Hungary",
+     "first": 1968,
+     "last": 1993,
+     "group": "E. European",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Iraq",
+     "wp": "https://en.wikipedia.org/wiki/Iraq",
+     "first": 1957,
+     "last": 1975,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Jamaica",
+     "wp": "https://en.wikipedia.org/wiki/Jamaica",
+     "first": 1979,
+     "last": 2001,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Kuwait",
+     "wp": "https://en.wikipedia.org/wiki/Kuwait",
+     "first": 1978,
+     "last": 2019,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Lebanon",
+     "wp": "https://en.wikipedia.org/wiki/Lebanon",
+     "first": 1953,
+     "last": 2011,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Libya",
+     "wp": "https://en.wikipedia.org/wiki/Libya",
+     "first": 1976,
+     "last": 2009,
+     "group": "African (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Mali",
+     "wp": "https://en.wikipedia.org/wiki/Mali",
+     "first": 1966,
+     "last": 2001,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Malta",
+     "wp": "https://en.wikipedia.org/wiki/Malta",
+     "first": 1983,
+     "last": 2024,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Mauritius",
+     "wp": "https://en.wikipedia.org/wiki/Mauritius",
+     "first": 1977,
+     "last": 2002,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Nepal",
+     "wp": "https://en.wikipedia.org/wiki/Nepal",
+     "first": 1969,
+     "last": 1989,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Nicaragua",
+     "wp": "https://en.wikipedia.org/wiki/Nicaragua",
+     "first": 1970,
+     "last": 1984,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Niger",
+     "wp": "https://en.wikipedia.org/wiki/Niger",
+     "first": 1980,
+     "last": 2021,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Rwanda",
+     "wp": "https://en.wikipedia.org/wiki/Rwanda",
+     "first": 1994,
+     "last": 2014,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Sierra Leone",
+     "wp": "https://en.wikipedia.org/wiki/Sierra_Leone",
+     "first": 1970,
+     "last": 2025,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Slovenia",
+     "wp": "https://en.wikipedia.org/wiki/Slovenia",
+     "first": 1998,
+     "last": 2025,
+     "group": "E. European",
+     "note": "Was part of Yugoslavia during its 7 years of Security Council membership"
+    },
+    {
+     "yrs": 4,
+     "name": "Somalia",
+     "wp": "https://en.wikipedia.org/wiki/Somalia",
+     "first": 1971,
+     "last": 2026,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Tanzania",
+     "wp": "https://en.wikipedia.org/wiki/Tanzania",
+     "first": 1975,
+     "last": 2006,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Togo",
+     "wp": "https://en.wikipedia.org/wiki/Togo",
+     "first": 1982,
+     "last": 2013,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "United Arab Emirates",
+     "wp": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+     "first": 1986,
+     "last": 2023,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Uruguay",
+     "wp": "https://en.wikipedia.org/wiki/Uruguay",
+     "first": 1965,
+     "last": 2017,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Vietnam",
+     "wp": "https://en.wikipedia.org/wiki/Vietnam",
+     "first": 2008,
+     "last": 2021,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 4,
+     "name": "Zimbabwe",
+     "wp": "https://en.wikipedia.org/wiki/Zimbabwe",
+     "first": 1983,
+     "last": 1992,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 3,
+     "name": "Bahrain",
+     "wp": "https://en.wikipedia.org/wiki/Bahrain",
+     "first": 1998,
+     "last": 2026,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 3,
+     "name": "Czechoslovakia",
+     "wp": "https://en.wikipedia.org/wiki/Czechoslovakia",
+     "first": 1964,
+     "last": 1979,
+     "group": "E. European",
+     "note": "Predecessor of the Czech Republic and Slovakia"
+    },
+    {
+     "yrs": 2,
+     "name": "Albania",
+     "wp": "https://en.wikipedia.org/wiki/Albania",
+     "first": 2022,
+     "last": 2023,
+     "group": "E. European",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Azerbaijan",
+     "wp": "https://en.wikipedia.org/wiki/Azerbaijan",
+     "first": 2012,
+     "last": 2013,
+     "group": "E. European",
+     "note": "Was part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Bosnia and Herzegovina",
+     "wp": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+     "first": 2010,
+     "last": 2011,
+     "group": "E. European",
+     "note": "Was part of Yugoslavia during its 7 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Botswana",
+     "wp": "https://en.wikipedia.org/wiki/Botswana",
+     "first": 1995,
+     "last": 1996,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Burundi",
+     "wp": "https://en.wikipedia.org/wiki/Burundi",
+     "first": 1970,
+     "last": 1971,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Byelorussian Soviet Socialist Republic",
+     "wp": "https://en.wikipedia.org/wiki/Byelorussian_Soviet_Socialist_Republic",
+     "first": 1974,
+     "last": 1975,
+     "group": "E. European",
+     "note": "Now known as Belarus; the Byelorussian Soviet Socialist Republic held its own seat in the General Assembly while being part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Cape Verde",
+     "wp": "https://en.wikipedia.org/wiki/Cape_Verde",
+     "first": 1992,
+     "last": 1993,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Ceylon",
+     "wp": "https://en.wikipedia.org/wiki/Dominion_of_Ceylon",
+     "first": 1960,
+     "last": 1961,
+     "group": "Asia-Pacific",
+     "note": "Now known as Sri Lanka"
+    },
+    {
+     "yrs": 2,
+     "name": "Chad",
+     "wp": "https://en.wikipedia.org/wiki/Chad",
+     "first": 2014,
+     "last": 2015,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Croatia",
+     "wp": "https://en.wikipedia.org/wiki/Croatia",
+     "first": 2008,
+     "last": 2009,
+     "group": "E. European",
+     "note": "Was part of Yugoslavia during its 7 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Czech Republic",
+     "wp": "https://en.wikipedia.org/wiki/Czech_Republic",
+     "first": 1994,
+     "last": 1995,
+     "group": "E. European",
+     "note": "Was part of Czechoslovakia during its 3 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Djibouti",
+     "wp": "https://en.wikipedia.org/wiki/Djibouti",
+     "first": 1993,
+     "last": 1994,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Dominican Republic",
+     "wp": "https://en.wikipedia.org/wiki/Dominican_Republic",
+     "first": 2019,
+     "last": 2020,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "East Germany",
+     "wp": "https://en.wikipedia.org/wiki/East_Germany",
+     "first": 1980,
+     "last": 1981,
+     "group": "E. European",
+     "note": "Now subsumed into Germany, which has 8 years of Security Council membership since it has included the former territory of East Germany"
+    },
+    {
+     "yrs": 2,
+     "name": "Estonia",
+     "wp": "https://en.wikipedia.org/wiki/Estonia",
+     "first": 2020,
+     "last": 2021,
+     "group": "E. European",
+     "note": "Was part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Equatorial Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+     "first": 2018,
+     "last": 2019,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Gambia",
+     "wp": "https://en.wikipedia.org/wiki/The_Gambia",
+     "first": 1998,
+     "last": 1999,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Guatemala",
+     "wp": "https://en.wikipedia.org/wiki/Guatemala",
+     "first": 2012,
+     "last": 2013,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Guinea-Bissau",
+     "wp": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+     "first": 1996,
+     "last": 1997,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Honduras",
+     "wp": "https://en.wikipedia.org/wiki/Honduras",
+     "first": 1995,
+     "last": 1996,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Iran",
+     "wp": "https://en.wikipedia.org/wiki/Iran",
+     "first": 1955,
+     "last": 1956,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Kazakhstan",
+     "wp": "https://en.wikipedia.org/wiki/Kazakhstan",
+     "first": 2017,
+     "last": 2018,
+     "group": "Asia-Pacific",
+     "note": "Was part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Liberia",
+     "wp": "https://en.wikipedia.org/wiki/Liberia",
+     "first": 1961,
+     "last": 2026,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Lithuania",
+     "wp": "https://en.wikipedia.org/wiki/Lithuania",
+     "first": 2014,
+     "last": 2015,
+     "group": "E. European",
+     "note": "Was part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/Luxembourg",
+     "first": 2013,
+     "last": 2014,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Madagascar",
+     "wp": "https://en.wikipedia.org/wiki/Democratic_Republic_of_Madagascar",
+     "first": 1985,
+     "last": 1986,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Mauritania",
+     "wp": "https://en.wikipedia.org/wiki/Mauritania",
+     "first": 1974,
+     "last": 1975,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Mozambique",
+     "wp": "https://en.wikipedia.org/wiki/Mozambique",
+     "first": 2023,
+     "last": 2024,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Namibia",
+     "wp": "https://en.wikipedia.org/wiki/Namibia",
+     "first": 1999,
+     "last": 2000,
+     "group": "African",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Oman",
+     "wp": "https://en.wikipedia.org/wiki/Oman",
+     "first": 1994,
+     "last": 1995,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Paraguay",
+     "wp": "https://en.wikipedia.org/wiki/Dictatorship_of_Alfredo_Stroessner",
+     "first": 1968,
+     "last": 1969,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Qatar",
+     "wp": "https://en.wikipedia.org/wiki/Qatar",
+     "first": 2006,
+     "last": 2007,
+     "group": "Asia-Pacific (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Saint Vincent and the Grenadines",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+     "first": 2020,
+     "last": 2021,
+     "group": "GRULAC",
+     "note": "Smallest nation to have held a place on the Security Council"
+    },
+    {
+     "yrs": 2,
+     "name": "Singapore",
+     "wp": "https://en.wikipedia.org/wiki/Singapore",
+     "first": 2001,
+     "last": 2002,
+     "group": "Asia-Pacific",
+     "note": "Was part of Malaysia for 8 months in 1965 during its membership of the Security Council"
+    },
+    {
+     "yrs": 2,
+     "name": "Slovakia",
+     "wp": "https://en.wikipedia.org/wiki/Slovakia",
+     "first": 2006,
+     "last": 2007,
+     "group": "E. European",
+     "note": "Was part of Czechoslovakia during its 3 years of Security Council membership"
+    },
+    {
+     "yrs": 2,
+     "name": "Sudan",
+     "wp": "https://en.wikipedia.org/wiki/Sudan",
+     "first": 1972,
+     "last": 1973,
+     "group": "African (Arab)",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Switzerland",
+     "wp": "https://en.wikipedia.org/wiki/Switzerland",
+     "first": 2023,
+     "last": 2024,
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Thailand",
+     "wp": "https://en.wikipedia.org/wiki/Thailand",
+     "first": 1985,
+     "last": 1986,
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "Trinidad and Tobago",
+     "wp": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+     "first": 1985,
+     "last": 1986,
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "yrs": 2,
+     "name": "United Arab Republic",
+     "wp": "https://en.wikipedia.org/wiki/United_Arab_Republic",
+     "first": 1961,
+     "last": 1962,
+     "group": "Middle East",
+     "note": "Union of Syria and Egypt"
+    },
+    {
+     "yrs": 1,
+     "name": "Democratic Yemen",
+     "wp": "https://en.wikipedia.org/wiki/South_Yemen",
+     "first": 1990,
+     "last": 1990,
+     "group": "Asian (Arab)",
+     "note": "Held the Security Council seat for the first five months of membership, then unified with Yemen (i.e., North Yemen) and passed the seat to Yemen."
+    },
+    {
+     "yrs": 1,
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Latvia",
+     "first": 2026,
+     "last": 2026,
+     "group": "E. European",
+     "note": "Was part of the Union of Soviet Socialist Republics during its 46 years of Security Council membership"
+    },
+    {
+     "yrs": 1,
+     "name": "Yemen",
+     "wp": "https://en.wikipedia.org/wiki/Yemen",
+     "first": 1990,
+     "last": 1991,
+     "group": "Asia-Pacific (Arab)",
+     "note": "Inherited the seat from Democratic Yemen; served the remaining of the term, for one year and seven months."
+    }
+   ]
+  },
+  {
+   "id": "tr-unsc-never",
+   "heading": "UN members that have never served",
+   "note": "In alphabetical order, with the article’s notes.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Member state",
+     "link": "wp"
+    },
+    {
+     "k": "group",
+     "label": "Regional group"
+    },
+    {
+     "k": "note",
+     "label": "Notes"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Afghanistan",
+     "wp": "https://en.wikipedia.org/wiki/Islamic_Republic_of_Afghanistan",
+     "group": "Asia-Pacific",
+     "note": ""
+    },
+    {
+     "name": "Andorra",
+     "wp": "https://en.wikipedia.org/wiki/Andorra",
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "name": "Antigua and Barbuda",
+     "wp": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+     "group": "GRULAC",
+     "note": "Was a crown colony, then an associated state of the United Kingdom of Great Britain and Northern Ireland during its 36 years of Security Council membership until 1 November 1981"
+    },
+    {
+     "name": "Armenia",
+     "wp": "https://en.wikipedia.org/wiki/Armenia",
+     "group": "E. European",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 45 years of Security Council membership until 23 September 1991"
+    },
+    {
+     "name": "Bahamas",
+     "wp": "https://en.wikipedia.org/wiki/The_Bahamas",
+     "group": "GRULAC",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 27 years of Security Council membership until 10 July 1973"
+    },
+    {
+     "name": "Barbados",
+     "wp": "https://en.wikipedia.org/wiki/Barbados",
+     "group": "GRULAC",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 21 years of Security Council membership until 30 November 1966"
+    },
+    {
+     "name": "Belize",
+     "wp": "https://en.wikipedia.org/wiki/Belize",
+     "group": "GRULAC",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 35 years of Security Council membership until 21 September 1981"
+    },
+    {
+     "name": "Bhutan",
+     "wp": "https://en.wikipedia.org/wiki/Bhutan",
+     "group": "Asia-Pacific",
+     "note": "Was a protected state of the United Kingdom of Great Britain and Northern Ireland during its 1 year of Security Council membership until 1947"
+    },
+    {
+     "name": "Brunei",
+     "wp": "https://en.wikipedia.org/wiki/Brunei",
+     "group": "Asia-Pacific",
+     "note": "Was a protectorate of the United Kingdom of Great Britain and Northern Ireland during its 38 years of Security Council membership until 1 January 1984"
+    },
+    {
+     "name": "Cambodia",
+     "wp": "https://en.wikipedia.org/wiki/Cambodia",
+     "group": "Asia-Pacific",
+     "note": "Was a protectorate of France during its 8 years of Security Council membership until 9 November 1953"
+    },
+    {
+     "name": "Central African Republic",
+     "wp": "https://en.wikipedia.org/wiki/Central_African_Republic",
+     "group": "African",
+     "note": "Was a colony of France during its 14 years of Security Council membership until 13 August 1960"
+    },
+    {
+     "name": "Comoros",
+     "wp": "https://en.wikipedia.org/wiki/Comoros",
+     "group": "African",
+     "note": "Was an overseas territory of France during its 29 years of Security Council membership until 6 July 1975"
+    },
+    {
+     "name": "Cyprus",
+     "wp": "https://en.wikipedia.org/wiki/Cyprus",
+     "group": "Asia-Pacific",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 14 years of Security Council membership until 16 August 1960"
+    },
+    {
+     "name": "Dominica",
+     "wp": "https://en.wikipedia.org/wiki/Dominica",
+     "group": "GRULAC",
+     "note": "Was a crown colony, then an associated state of the United Kingdom of Great Britain and Northern Ireland during its 33 years of Security Council membership until 3 November 1978"
+    },
+    {
+     "name": "East Timor",
+     "wp": "https://en.wikipedia.org/wiki/Timor-Leste",
+     "group": "Asia-Pacific",
+     "note": "Was a province of Indonesia (de facto) during its 2 years of Security Council membership and an overseas province of Portugal (de jure) during its 4 years of Security Council membership until 25 October 1999"
+    },
+    {
+     "name": "El Salvador",
+     "wp": "https://en.wikipedia.org/wiki/El_Salvador",
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "name": "Eritrea",
+     "wp": "https://en.wikipedia.org/wiki/Eritrea",
+     "group": "African",
+     "note": "Was under military administration of the United Kingdom of Great Britain and Northern Ireland until 15 September 1952, then an autonomous region and then a province of Ethiopia during its 10 years of Security Council membership until 24 May 1993"
+    },
+    {
+     "name": "Eswatini",
+     "wp": "https://en.wikipedia.org/wiki/Eswatini",
+     "group": "African",
+     "note": "Was a protectorate of the United Kingdom of Great Britain and Northern Ireland during its 22 years of Security Council membership until 6 September 1968"
+    },
+    {
+     "name": "Fiji",
+     "wp": "https://en.wikipedia.org/wiki/Fiji",
+     "group": "Asia-Pacific",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 24 years of Security Council membership until 10 October 1970"
+    },
+    {
+     "name": "Georgia",
+     "wp": "https://en.wikipedia.org/wiki/Georgia_(country)",
+     "group": "E. European",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 45 years of Security Council membership until 9 April 1991"
+    },
+    {
+     "name": "Grenada",
+     "wp": "https://en.wikipedia.org/wiki/Grenada",
+     "group": "GRULAC",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 28 years of Security Council membership until 7 February 1974"
+    },
+    {
+     "name": "Haiti",
+     "wp": "https://en.wikipedia.org/wiki/Haiti",
+     "group": "GRULAC",
+     "note": ""
+    },
+    {
+     "name": "Iceland",
+     "wp": "https://en.wikipedia.org/wiki/Iceland",
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "name": "Israel",
+     "wp": "https://en.wikipedia.org/wiki/Israel",
+     "group": "None / WEOG",
+     "note": "Part of a League of Nations mandate under administration of the United Kingdom of Great Britain and Northern Ireland during its 2 years of Security Council membership until 14 May 1948"
+    },
+    {
+     "name": "Kiribati",
+     "wp": "https://en.wikipedia.org/wiki/Kiribati",
+     "group": "None / Asia-Pacific",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 33 years of Security Council membership until 12 July 1979"
+    },
+    {
+     "name": "Kyrgyzstan",
+     "wp": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+     "group": "Asia-Pacific",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 46 years of Security Council membership until 31 August 1991"
+    },
+    {
+     "name": "Laos",
+     "wp": "https://en.wikipedia.org/wiki/Laos",
+     "group": "Asia-Pacific",
+     "note": "Was a protectorate of France during its 7 years of Security Council membership until 22 October 1953"
+    },
+    {
+     "name": "Lesotho",
+     "wp": "https://en.wikipedia.org/wiki/Lesotho",
+     "group": "African",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 20 years of Security Council until 4 October 1966"
+    },
+    {
+     "name": "Liechtenstein",
+     "wp": "https://en.wikipedia.org/wiki/Liechtenstein",
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "name": "Malawi",
+     "wp": "https://en.wikipedia.org/wiki/Malawi",
+     "group": "African",
+     "note": "Was a protectorate of the United Kingdom of Great Britain and Northern Ireland during its 18 years of Security Council membership until 6 July 1964"
+    },
+    {
+     "name": "Maldives",
+     "wp": "https://en.wikipedia.org/wiki/Maldives",
+     "group": "Asia-Pacific",
+     "note": "Was a protected state of the United Kingdom of Great Britain and Northern Ireland during its 19 years of Security Council membership until 26 July 1965"
+    },
+    {
+     "name": "Marshall Islands",
+     "wp": "https://en.wikipedia.org/wiki/Marshall_Islands",
+     "group": "Asia-Pacific",
+     "note": "Was a district of the Trust Territory of the Pacific Islands under the administration of the United States of America during its 40 years of Security Council membership until 21 October 1986"
+    },
+    {
+     "name": "Federated States of Micronesia",
+     "wp": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+     "group": "Asia-Pacific",
+     "note": "Was a district of the Trust Territory of the Pacific Islands under the administration of the United States of America during its 41 years of Security Council membership until 3 November 1986"
+    },
+    {
+     "name": "Moldova",
+     "wp": "https://en.wikipedia.org/wiki/Moldova",
+     "group": "E. European",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 45 years of Security Council membership until 27 August 1991"
+    },
+    {
+     "name": "Monaco",
+     "wp": "https://en.wikipedia.org/wiki/Monaco",
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "name": "Mongolia",
+     "wp": "https://en.wikipedia.org/wiki/Mongolia",
+     "group": "Asia-Pacific",
+     "note": "Was a Region of the Republic of China during its 4 months of Security Council membership until 5 January 1946"
+    },
+    {
+     "name": "Montenegro",
+     "wp": "https://en.wikipedia.org/wiki/Montenegro",
+     "group": "E. European",
+     "note": "Was a republic of Yugoslavia during its 7 years of Security Council membership until 27 April 1992"
+    },
+    {
+     "name": "Myanmar",
+     "wp": "https://en.wikipedia.org/wiki/Myanmar",
+     "group": "Asia-Pacific",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 2 years of Security Council membership until 4 January 1948"
+    },
+    {
+     "name": "Nauru",
+     "wp": "https://en.wikipedia.org/wiki/Nauru",
+     "group": "Asia-Pacific",
+     "note": "Was a United Nations trust territory administered by the United Kingdom of Great Britain and Northern Ireland during its 22 years of Security Council membership, Australia during its 4 years of Security Council membership, and New Zealand during its 3 years of Security Council membership until 31 January 1968"
+    },
+    {
+     "name": "North Korea",
+     "wp": "https://en.wikipedia.org/wiki/North_Korea",
+     "group": "Asia-Pacific",
+     "note": "Was under military occupation of the Union of Soviet Socialist Republics during its 2 years of Security Council membership until 9 September 1948"
+    },
+    {
+     "name": "North Macedonia",
+     "wp": "https://en.wikipedia.org/wiki/North_Macedonia",
+     "group": "E. European",
+     "note": "Was a republic of Yugoslavia during its 7 years of Security Council membership until 8 September 1991"
+    },
+    {
+     "name": "Palau",
+     "wp": "https://en.wikipedia.org/wiki/Palau",
+     "group": "Asia-Pacific",
+     "note": "Was a district of the Trust Territory of the Pacific Islands under the administration of the United States of America during its 48 years of Security Council membership until 1 October 1994"
+    },
+    {
+     "name": "Papua New Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+     "group": "Asia-Pacific",
+     "note": "Was an external territory of Australia in the case of the Territory of Papua and a League of Nations mandate (later a United Nations trust territory during its union with Papua) in the case of the Territory of New Guinea during its 2 years of Security Council membership until 1 July 1949, then the unified Territory of Papua and New Guinea in Australia during its 4 years of Security Council membership until 16 September 1975"
+    },
+    {
+     "name": "Saint Kitts and Nevis",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+     "group": "GRULAC",
+     "note": "Was a crown colony, then an associated state of the United Kingdom of Great Britain and Northern Ireland during its 37 years of Security Council membership until 19 September 1983"
+    },
+    {
+     "name": "Saint Lucia",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Lucia",
+     "group": "GRULAC",
+     "note": "Was a crown colony, then an associated state of the United Kingdom of Great Britain and Northern Ireland during its 33 years of Security Council membership until 22 February 1979"
+    },
+    {
+     "name": "Samoa",
+     "wp": "https://en.wikipedia.org/wiki/Samoa",
+     "group": "Asia-Pacific",
+     "note": "Was a League of Nations mandate, then a United Nations trust territory, under the administration of New Zealand during its 2 years of Security Council membership until 1 January 1962"
+    },
+    {
+     "name": "San Marino",
+     "wp": "https://en.wikipedia.org/wiki/San_Marino",
+     "group": "WEOG",
+     "note": ""
+    },
+    {
+     "name": "São Tomé and Príncipe",
+     "wp": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+     "group": "African",
+     "note": ""
+    },
+    {
+     "name": "Saudi Arabia",
+     "wp": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+     "group": "Asia-Pacific",
+     "note": "Saudi Arabia was elected in the 2013 election, but declined the seat."
+    },
+    {
+     "name": "Serbia",
+     "wp": "https://en.wikipedia.org/wiki/Serbia",
+     "group": "E. European",
+     "note": "Was a republic of Yugoslavia during its 7 years of Security Council membership until 27 April 1992"
+    },
+    {
+     "name": "Seychelles",
+     "wp": "https://en.wikipedia.org/wiki/Seychelles",
+     "group": "African",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 30 years of Security Council membership until 29 July 1976"
+    },
+    {
+     "name": "Solomon Islands",
+     "wp": "https://en.wikipedia.org/wiki/Solomon_Islands",
+     "group": "Asia-Pacific",
+     "note": "Was a protectorate of the United Kingdom of Great Britain and Northern Ireland during its 32 years of Security Council membership until 7 July 1978"
+    },
+    {
+     "name": "South Sudan",
+     "wp": "https://en.wikipedia.org/wiki/South_Sudan",
+     "group": "African",
+     "note": "Was a condominium of the United Kingdom of Great Britain and Northern Ireland and Egypt during its 10 years and 3 years of Security Council membership until 1 January 1956, then part of Sudan during its 2 years of Security Council membership until 9 July 2011"
+    },
+    {
+     "name": "Suriname",
+     "wp": "https://en.wikipedia.org/wiki/Suriname",
+     "group": "GRULAC",
+     "note": "Was a colony, then a constituent country of the Kingdom of the Netherlands during its 5 years of Security Council membership until 25 November 1975"
+    },
+    {
+     "name": "Tajikistan",
+     "wp": "https://en.wikipedia.org/wiki/Tajikistan",
+     "group": "Asia-Pacific",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 45 years of Security Council membership until 9 September 1991"
+    },
+    {
+     "name": "Tonga",
+     "wp": "https://en.wikipedia.org/wiki/Tonga",
+     "group": "Asia-Pacific",
+     "note": "Was a protected state of the United Kingdom of Great Britain and Northern Ireland during its 24 years of Security Council membership until 4 June 1970"
+    },
+    {
+     "name": "Turkmenistan",
+     "wp": "https://en.wikipedia.org/wiki/Turkmenistan",
+     "group": "Asia-Pacific",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 46 years of Security Council membership until 27 October 1991"
+    },
+    {
+     "name": "Tuvalu",
+     "wp": "https://en.wikipedia.org/wiki/Tuvalu",
+     "group": "Asia-Pacific",
+     "note": "Was a crown colony of the United Kingdom of Great Britain and Northern Ireland during its 32 years of Security Council membership until 1 October 1978"
+    },
+    {
+     "name": "Uzbekistan",
+     "wp": "https://en.wikipedia.org/wiki/Uzbekistan",
+     "group": "Asia-Pacific",
+     "note": "Was a union republic of the Union of Soviet Socialist Republics during its 45 years of Security Council membership until 31 August 1991"
+    },
+    {
+     "name": "Vanuatu",
+     "wp": "https://en.wikipedia.org/wiki/Vanuatu",
+     "group": "Asia-Pacific",
+     "note": "Was a condominium under joint sovereignty of the United Kingdom of Great Britain and Northern Ireland and France during its 34 years of Security Council membership until 30 July 1980"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "law-un-members.html",
+   "Members of the United Nations"
+  ],
+  [
+   "law-rome-statute.html",
+   "The Rome Statute"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of members of the United Nations Security Council",
+   "https://en.wikipedia.org/wiki/List_of_members_of_the_United_Nations_Security_Council"
+  ]
+ ]
+}

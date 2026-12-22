@@ -1,0 +1,1499 @@
+{
+ "slug": "law-rome-statute",
+ "wing": 21,
+ "title": "The Rome Statute",
+ "desc": "The 125 states parties to the Rome Statute, the treaty that set up the International Criminal Court, with the dates each signed, ratified and came under it; the regional groups; and every withdrawal, from the English Wikipedia article.",
+ "read": "22 December 2026",
+ "lede": "As of September 2026 there are 125 states parties to the Rome Statute, the treaty that established the International Criminal Court, according to the English Wikipedia article States parties to the Rome Statute. The African Group is the largest regional group, with 33. Burundi and the Philippines have left the court, 7 more states have notified withdrawals that take effect in 2027, and 3 states withdrew their notices.",
+ "notice": "Every row comes from the tables “States parties”, “Regional groups” and “Withdrawal” in the English Wikipedia article States parties to the Rome Statute of the International Criminal Court (revision of 14 December 2026), read on 22 December 2026. A dash means the article gives no date, for instance where a state acceded without signing first. The Status column takes the article’s own headings in the withdrawal table.",
+ "tables": [
+  {
+   "id": "tr-rome-parties",
+   "heading": "The 125 states parties",
+   "note": "In alphabetical order. Tap a date to sort by it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "State party",
+     "link": "wp"
+    },
+    {
+     "k": "signed",
+     "label": "Signed",
+     "sortk": "sk"
+    },
+    {
+     "k": "ratified",
+     "label": "Ratified or acceded",
+     "sortk": "rk"
+    },
+    {
+     "k": "force",
+     "label": "Entry into force",
+     "sortk": "fk"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Afghanistan",
+     "wp": "https://en.wikipedia.org/wiki/Afghanistan",
+     "signed": "—",
+     "sk": null,
+     "ratified": "10 February 2003",
+     "rk": 20030210,
+     "force": "1 May 2003",
+     "fk": 20030501
+    },
+    {
+     "name": "Albania",
+     "wp": "https://en.wikipedia.org/wiki/Albania",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "31 January 2003",
+     "rk": 20030131,
+     "force": "1 May 2003",
+     "fk": 20030501
+    },
+    {
+     "name": "Andorra",
+     "wp": "https://en.wikipedia.org/wiki/Andorra",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "30 April 2001",
+     "rk": 20010430,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Antigua and Barbuda",
+     "wp": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+     "signed": "23 October 1998",
+     "sk": 19981023,
+     "ratified": "18 June 2001",
+     "rk": 20010618,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Argentina",
+     "wp": "https://en.wikipedia.org/wiki/Argentina",
+     "signed": "8 January 1999",
+     "sk": 19990108,
+     "ratified": "8 February 2001",
+     "rk": 20010208,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Armenia",
+     "wp": "https://en.wikipedia.org/wiki/Armenia",
+     "signed": "1 October 1999",
+     "sk": 19991001,
+     "ratified": "14 November 2023",
+     "rk": 20231114,
+     "force": "1 February 2024",
+     "fk": 20240201
+    },
+    {
+     "name": "Australia",
+     "wp": "https://en.wikipedia.org/wiki/Australia",
+     "signed": "9 December 1998",
+     "sk": 19981209,
+     "ratified": "1 July 2002",
+     "rk": 20020701,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Austria",
+     "wp": "https://en.wikipedia.org/wiki/Austria",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "28 December 2000",
+     "rk": 20001228,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Bangladesh",
+     "wp": "https://en.wikipedia.org/wiki/Bangladesh",
+     "signed": "16 September 1999",
+     "sk": 19990916,
+     "ratified": "23 March 2010",
+     "rk": 20100323,
+     "force": "1 June 2010",
+     "fk": 20100601
+    },
+    {
+     "name": "Barbados",
+     "wp": "https://en.wikipedia.org/wiki/Barbados",
+     "signed": "8 September 2000",
+     "sk": 20000908,
+     "ratified": "10 December 2002",
+     "rk": 20021210,
+     "force": "1 March 2003",
+     "fk": 20030301
+    },
+    {
+     "name": "Belgium",
+     "wp": "https://en.wikipedia.org/wiki/Belgium",
+     "signed": "10 September 1998",
+     "sk": 19980910,
+     "ratified": "28 June 2000",
+     "rk": 20000628,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Belize",
+     "wp": "https://en.wikipedia.org/wiki/Belize",
+     "signed": "5 April 2000",
+     "sk": 20000405,
+     "ratified": "5 April 2000",
+     "rk": 20000405,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Benin",
+     "wp": "https://en.wikipedia.org/wiki/Benin",
+     "signed": "24 September 1999",
+     "sk": 19990924,
+     "ratified": "22 January 2002",
+     "rk": 20020122,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Bolivia",
+     "wp": "https://en.wikipedia.org/wiki/Bolivia",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "27 June 2002",
+     "rk": 20020627,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "wp": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Botswana",
+     "wp": "https://en.wikipedia.org/wiki/Botswana",
+     "signed": "8 September 2000",
+     "sk": 20000908,
+     "ratified": "8 September 2000",
+     "rk": 20000908,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Brazil",
+     "wp": "https://en.wikipedia.org/wiki/Brazil",
+     "signed": "7 February 2000",
+     "sk": 20000207,
+     "ratified": "20 June 2002",
+     "rk": 20020620,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Bulgaria",
+     "wp": "https://en.wikipedia.org/wiki/Bulgaria",
+     "signed": "11 February 1999",
+     "sk": 19990211,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Burkina Faso",
+     "wp": "https://en.wikipedia.org/wiki/Burkina_Faso",
+     "signed": "30 November 1998",
+     "sk": 19981130,
+     "ratified": "16 April 2004",
+     "rk": 20040416,
+     "force": "1 July 2004",
+     "fk": 20040701
+    },
+    {
+     "name": "Cambodia",
+     "wp": "https://en.wikipedia.org/wiki/Cambodia",
+     "signed": "23 October 2000",
+     "sk": 20001023,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Canada",
+     "wp": "https://en.wikipedia.org/wiki/Canada",
+     "signed": "18 December 1998",
+     "sk": 19981218,
+     "ratified": "7 July 2000",
+     "rk": 20000707,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Cape Verde",
+     "wp": "https://en.wikipedia.org/wiki/Cape_Verde",
+     "signed": "28 December 2000",
+     "sk": 20001228,
+     "ratified": "10 October 2011",
+     "rk": 20111010,
+     "force": "1 January 2012",
+     "fk": 20120101
+    },
+    {
+     "name": "Central African Republic",
+     "wp": "https://en.wikipedia.org/wiki/Central_African_Republic",
+     "signed": "12 December 1999",
+     "sk": 19991212,
+     "ratified": "3 October 2001",
+     "rk": 20011003,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Chad",
+     "wp": "https://en.wikipedia.org/wiki/Chad",
+     "signed": "20 October 1999",
+     "sk": 19991020,
+     "ratified": "1 November 2006",
+     "rk": 20061101,
+     "force": "1 January 2007",
+     "fk": 20070101
+    },
+    {
+     "name": "Chile",
+     "wp": "https://en.wikipedia.org/wiki/Chile",
+     "signed": "11 September 1998",
+     "sk": 19980911,
+     "ratified": "29 June 2009",
+     "rk": 20090629,
+     "force": "1 September 2009",
+     "fk": 20090901
+    },
+    {
+     "name": "Colombia",
+     "wp": "https://en.wikipedia.org/wiki/Colombia",
+     "signed": "10 December 1998",
+     "sk": 19981210,
+     "ratified": "5 August 2002",
+     "rk": 20020805,
+     "force": "1 November 2002",
+     "fk": 20021101
+    },
+    {
+     "name": "Comoros",
+     "wp": "https://en.wikipedia.org/wiki/Comoros",
+     "signed": "22 September 2000",
+     "sk": 20000922,
+     "ratified": "18 August 2006",
+     "rk": 20060818,
+     "force": "1 November 2006",
+     "fk": 20061101
+    },
+    {
+     "name": "Congo, Democratic Republic of the",
+     "wp": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+     "signed": "8 September 2000",
+     "sk": 20000908,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Congo, Republic of the",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "3 May 2004",
+     "rk": 20040503,
+     "force": "1 August 2004",
+     "fk": 20040801
+    },
+    {
+     "name": "Cook Islands",
+     "wp": "https://en.wikipedia.org/wiki/Cook_Islands",
+     "signed": "—",
+     "sk": null,
+     "ratified": "18 July 2008",
+     "rk": 20080718,
+     "force": "1 October 2008",
+     "fk": 20081001
+    },
+    {
+     "name": "Costa Rica",
+     "wp": "https://en.wikipedia.org/wiki/Costa_Rica",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "7 June 2001",
+     "rk": 20010607,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Côte d'Ivoire",
+     "wp": "https://en.wikipedia.org/wiki/Ivory_Coast",
+     "signed": "30 November 1998",
+     "sk": 19981130,
+     "ratified": "15 February 2013",
+     "rk": 20130215,
+     "force": "1 May 2013",
+     "fk": 20130501
+    },
+    {
+     "name": "Croatia",
+     "wp": "https://en.wikipedia.org/wiki/Croatia",
+     "signed": "12 October 1998",
+     "sk": 19981012,
+     "ratified": "21 May 2001",
+     "rk": 20010521,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Cyprus",
+     "wp": "https://en.wikipedia.org/wiki/Cyprus",
+     "signed": "15 October 1998",
+     "sk": 19981015,
+     "ratified": "7 March 2002",
+     "rk": 20020307,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Czech Republic",
+     "wp": "https://en.wikipedia.org/wiki/Czech_Republic",
+     "signed": "13 April 1999",
+     "sk": 19990413,
+     "ratified": "21 July 2009",
+     "rk": 20090721,
+     "force": "1 October 2009",
+     "fk": 20091001
+    },
+    {
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Denmark",
+     "signed": "25 September 1998",
+     "sk": 19980925,
+     "ratified": "21 June 2001",
+     "rk": 20010621,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Djibouti",
+     "wp": "https://en.wikipedia.org/wiki/Djibouti",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "5 November 2002",
+     "rk": 20021105,
+     "force": "1 February 2003",
+     "fk": 20030201
+    },
+    {
+     "name": "Dominica",
+     "wp": "https://en.wikipedia.org/wiki/Dominica",
+     "signed": "—",
+     "sk": null,
+     "ratified": "12 February 2001",
+     "rk": 20010212,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Dominican Republic",
+     "wp": "https://en.wikipedia.org/wiki/Dominican_Republic",
+     "signed": "8 September 2000",
+     "sk": 20000908,
+     "ratified": "12 May 2005",
+     "rk": 20050512,
+     "force": "1 August 2005",
+     "fk": 20050801
+    },
+    {
+     "name": "Ecuador",
+     "wp": "https://en.wikipedia.org/wiki/Ecuador",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "5 February 2002",
+     "rk": 20020205,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "El Salvador",
+     "wp": "https://en.wikipedia.org/wiki/El_Salvador",
+     "signed": "—",
+     "sk": null,
+     "ratified": "3 March 2016",
+     "rk": 20160303,
+     "force": "1 June 2016",
+     "fk": 20160601
+    },
+    {
+     "name": "Estonia",
+     "wp": "https://en.wikipedia.org/wiki/Estonia",
+     "signed": "27 December 1999",
+     "sk": 19991227,
+     "ratified": "30 January 2002",
+     "rk": 20020130,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Fiji",
+     "wp": "https://en.wikipedia.org/wiki/Fiji",
+     "signed": "29 November 1999",
+     "sk": 19991129,
+     "ratified": "29 November 1999",
+     "rk": 19991129,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Finland",
+     "wp": "https://en.wikipedia.org/wiki/Finland",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "29 December 2000",
+     "rk": 20001229,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "9 June 2000",
+     "rk": 20000609,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Gabon",
+     "wp": "https://en.wikipedia.org/wiki/Gabon",
+     "signed": "22 December 1998",
+     "sk": 19981222,
+     "ratified": "20 September 2000",
+     "rk": 20000920,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Gambia, The",
+     "wp": "https://en.wikipedia.org/wiki/The_Gambia",
+     "signed": "4 December 1998",
+     "sk": 19981204,
+     "ratified": "28 June 2002",
+     "rk": 20020628,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Georgia",
+     "wp": "https://en.wikipedia.org/wiki/Georgia_(country)",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "5 September 2003",
+     "rk": 20030905,
+     "force": "1 December 2003",
+     "fk": 20031201
+    },
+    {
+     "name": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Germany",
+     "signed": "10 December 1998",
+     "sk": 19981210,
+     "ratified": "11 December 2000",
+     "rk": 20001211,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Ghana",
+     "wp": "https://en.wikipedia.org/wiki/Ghana",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "20 December 1999",
+     "rk": 19991220,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Greece",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "15 May 2002",
+     "rk": 20020515,
+     "force": "1 August 2002",
+     "fk": 20020801
+    },
+    {
+     "name": "Grenada",
+     "wp": "https://en.wikipedia.org/wiki/Grenada",
+     "signed": "—",
+     "sk": null,
+     "ratified": "19 May 2011",
+     "rk": 20110519,
+     "force": "1 August 2011",
+     "fk": 20110801
+    },
+    {
+     "name": "Guatemala",
+     "wp": "https://en.wikipedia.org/wiki/Guatemala",
+     "signed": "—",
+     "sk": null,
+     "ratified": "2 April 2012",
+     "rk": 20120402,
+     "force": "1 July 2012",
+     "fk": 20120701
+    },
+    {
+     "name": "Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Guinea",
+     "signed": "7 September 2000",
+     "sk": 20000907,
+     "ratified": "14 July 2003",
+     "rk": 20030714,
+     "force": "1 October 2003",
+     "fk": 20031001
+    },
+    {
+     "name": "Guyana",
+     "wp": "https://en.wikipedia.org/wiki/Guyana",
+     "signed": "28 December 2000",
+     "sk": 20001228,
+     "ratified": "24 September 2004",
+     "rk": 20040924,
+     "force": "1 December 2004",
+     "fk": 20041201
+    },
+    {
+     "name": "Honduras",
+     "wp": "https://en.wikipedia.org/wiki/Honduras",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "1 July 2002",
+     "rk": 20020701,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Hungary",
+     "signed": "15 January 1999",
+     "sk": 19990115,
+     "ratified": "30 November 2001",
+     "rk": 20011130,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Iceland",
+     "wp": "https://en.wikipedia.org/wiki/Iceland",
+     "signed": "26 August 1998",
+     "sk": 19980826,
+     "ratified": "25 May 2000",
+     "rk": 20000525,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Italy",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "26 July 1999",
+     "rk": 19990726,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Japan",
+     "wp": "https://en.wikipedia.org/wiki/Japan",
+     "signed": "—",
+     "sk": null,
+     "ratified": "17 July 2007",
+     "rk": 20070717,
+     "force": "1 October 2007",
+     "fk": 20071001
+    },
+    {
+     "name": "Jordan",
+     "wp": "https://en.wikipedia.org/wiki/Jordan",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Kiribati",
+     "wp": "https://en.wikipedia.org/wiki/Kiribati",
+     "signed": "—",
+     "sk": null,
+     "ratified": "26 November 2019",
+     "rk": 20191126,
+     "force": "1 February 2020",
+     "fk": 20200201
+    },
+    {
+     "name": "Kenya",
+     "wp": "https://en.wikipedia.org/wiki/Kenya",
+     "signed": "11 August 1999",
+     "sk": 19990811,
+     "ratified": "15 March 2005",
+     "rk": 20050315,
+     "force": "1 June 2005",
+     "fk": 20050601
+    },
+    {
+     "name": "Korea, South",
+     "wp": "https://en.wikipedia.org/wiki/South_Korea",
+     "signed": "8 March 2000",
+     "sk": 20000308,
+     "ratified": "13 November 2002",
+     "rk": 20021113,
+     "force": "1 February 2003",
+     "fk": 20030201
+    },
+    {
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Latvia",
+     "signed": "22 April 1999",
+     "sk": 19990422,
+     "ratified": "28 June 2002",
+     "rk": 20020628,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Lesotho",
+     "wp": "https://en.wikipedia.org/wiki/Lesotho",
+     "signed": "30 November 1998",
+     "sk": 19981130,
+     "ratified": "6 September 2000",
+     "rk": 20000906,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Liberia",
+     "wp": "https://en.wikipedia.org/wiki/Liberia",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "22 September 2004",
+     "rk": 20040922,
+     "force": "1 December 2004",
+     "fk": 20041201
+    },
+    {
+     "name": "Liechtenstein",
+     "wp": "https://en.wikipedia.org/wiki/Liechtenstein",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "2 October 2001",
+     "rk": 20011002,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Lithuania",
+     "wp": "https://en.wikipedia.org/wiki/Lithuania",
+     "signed": "10 December 1998",
+     "sk": 19981210,
+     "ratified": "12 May 2003",
+     "rk": 20030512,
+     "force": "1 August 2003",
+     "fk": 20030801
+    },
+    {
+     "name": "Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/Luxembourg",
+     "signed": "13 October 1998",
+     "sk": 19981013,
+     "ratified": "8 September 2000",
+     "rk": 20000908,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Madagascar",
+     "wp": "https://en.wikipedia.org/wiki/Madagascar",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "14 March 2008",
+     "rk": 20080314,
+     "force": "1 June 2008",
+     "fk": 20080601
+    },
+    {
+     "name": "Malawi",
+     "wp": "https://en.wikipedia.org/wiki/Malawi",
+     "signed": "2 March 1999",
+     "sk": 19990302,
+     "ratified": "19 September 2002",
+     "rk": 20020919,
+     "force": "1 December 2002",
+     "fk": 20021201
+    },
+    {
+     "name": "Maldives",
+     "wp": "https://en.wikipedia.org/wiki/Maldives",
+     "signed": "—",
+     "sk": null,
+     "ratified": "21 September 2011",
+     "rk": 20110921,
+     "force": "1 December 2011",
+     "fk": 20111201
+    },
+    {
+     "name": "Mali",
+     "wp": "https://en.wikipedia.org/wiki/Mali",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "16 August 2000",
+     "rk": 20000816,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Malta",
+     "wp": "https://en.wikipedia.org/wiki/Malta",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "29 November 2002",
+     "rk": 20021129,
+     "force": "1 February 2003",
+     "fk": 20030201
+    },
+    {
+     "name": "Marshall Islands",
+     "wp": "https://en.wikipedia.org/wiki/Marshall_Islands",
+     "signed": "6 September 2000",
+     "sk": 20000906,
+     "ratified": "7 December 2000",
+     "rk": 20001207,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Mauritius",
+     "wp": "https://en.wikipedia.org/wiki/Mauritius",
+     "signed": "11 November 1998",
+     "sk": 19981111,
+     "ratified": "5 March 2002",
+     "rk": 20020305,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Mexico",
+     "wp": "https://en.wikipedia.org/wiki/Mexico",
+     "signed": "7 September 2000",
+     "sk": 20000907,
+     "ratified": "28 October 2005",
+     "rk": 20051028,
+     "force": "1 January 2006",
+     "fk": 20060101
+    },
+    {
+     "name": "Moldova",
+     "wp": "https://en.wikipedia.org/wiki/Moldova",
+     "signed": "8 September 2000",
+     "sk": 20000908,
+     "ratified": "12 October 2010",
+     "rk": 20101012,
+     "force": "1 January 2011",
+     "fk": 20110101
+    },
+    {
+     "name": "Mongolia",
+     "wp": "https://en.wikipedia.org/wiki/Mongolia",
+     "signed": "29 December 2000",
+     "sk": 20001229,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Montenegro",
+     "wp": "https://en.wikipedia.org/wiki/Montenegro",
+     "signed": "—",
+     "sk": null,
+     "ratified": "23 October 2006",
+     "rk": 20061023,
+     "force": "3 June 2006",
+     "fk": 20060603
+    },
+    {
+     "name": "Namibia",
+     "wp": "https://en.wikipedia.org/wiki/Namibia",
+     "signed": "27 October 1998",
+     "sk": 19981027,
+     "ratified": "25 June 2002",
+     "rk": 20020625,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Nauru",
+     "wp": "https://en.wikipedia.org/wiki/Nauru",
+     "signed": "13 December 2000",
+     "sk": 20001213,
+     "ratified": "12 November 2001",
+     "rk": 20011112,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Netherlands",
+     "wp": "https://en.wikipedia.org/wiki/Kingdom_of_the_Netherlands",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "17 July 2001",
+     "rk": 20010717,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "New Zealand",
+     "wp": "https://en.wikipedia.org/wiki/New_Zealand",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "7 September 2000",
+     "rk": 20000907,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Niger",
+     "wp": "https://en.wikipedia.org/wiki/Niger",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Nigeria",
+     "wp": "https://en.wikipedia.org/wiki/Nigeria",
+     "signed": "1 June 2000",
+     "sk": 20000601,
+     "ratified": "27 September 2001",
+     "rk": 20010927,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "North Macedonia",
+     "wp": "https://en.wikipedia.org/wiki/North_Macedonia",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "6 March 2002",
+     "rk": 20020306,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Norway",
+     "wp": "https://en.wikipedia.org/wiki/Norway",
+     "signed": "28 August 1998",
+     "sk": 19980828,
+     "ratified": "16 February 2000",
+     "rk": 20000216,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Palestine",
+     "wp": "https://en.wikipedia.org/wiki/Palestine",
+     "signed": "—",
+     "sk": null,
+     "ratified": "2 January 2015",
+     "rk": 20150102,
+     "force": "1 April 2015",
+     "fk": 20150401
+    },
+    {
+     "name": "Panama",
+     "wp": "https://en.wikipedia.org/wiki/Panama",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "21 March 2002",
+     "rk": 20020321,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Paraguay",
+     "wp": "https://en.wikipedia.org/wiki/Paraguay",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "14 May 2001",
+     "rk": 20010514,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Peru",
+     "wp": "https://en.wikipedia.org/wiki/Peru",
+     "signed": "7 December 2000",
+     "sk": 20001207,
+     "ratified": "10 November 2001",
+     "rk": 20011110,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Poland",
+     "wp": "https://en.wikipedia.org/wiki/Poland",
+     "signed": "9 April 1999",
+     "sk": 19990409,
+     "ratified": "12 November 2001",
+     "rk": 20011112,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Portugal",
+     "wp": "https://en.wikipedia.org/wiki/Portugal",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "5 February 2002",
+     "rk": 20020205,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Romania",
+     "wp": "https://en.wikipedia.org/wiki/Romania",
+     "signed": "7 July 1999",
+     "sk": 19990707,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Saint Kitts and Nevis",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+     "signed": "—",
+     "sk": null,
+     "ratified": "22 August 2006",
+     "rk": 20060822,
+     "force": "1 November 2006",
+     "fk": 20061101
+    },
+    {
+     "name": "Saint Lucia",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Lucia",
+     "signed": "27 August 1999",
+     "sk": 19990827,
+     "ratified": "18 August 2010",
+     "rk": 20100818,
+     "force": "1 November 2010",
+     "fk": 20101101
+    },
+    {
+     "name": "Saint Vincent and the Grenadines",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+     "signed": "—",
+     "sk": null,
+     "ratified": "3 December 2002",
+     "rk": 20021203,
+     "force": "1 March 2003",
+     "fk": 20030301
+    },
+    {
+     "name": "Samoa",
+     "wp": "https://en.wikipedia.org/wiki/Samoa",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "16 September 2002",
+     "rk": 20020916,
+     "force": "1 December 2002",
+     "fk": 20021201
+    },
+    {
+     "name": "San Marino",
+     "wp": "https://en.wikipedia.org/wiki/San_Marino",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "13 May 1999",
+     "rk": 19990513,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Senegal",
+     "wp": "https://en.wikipedia.org/wiki/Senegal",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "2 February 1999",
+     "rk": 19990202,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Serbia",
+     "wp": "https://en.wikipedia.org/wiki/Serbia",
+     "signed": "19 December 2000",
+     "sk": 20001219,
+     "ratified": "6 September 2001",
+     "rk": 20010906,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Seychelles",
+     "wp": "https://en.wikipedia.org/wiki/Seychelles",
+     "signed": "28 December 2000",
+     "sk": 20001228,
+     "ratified": "10 August 2010",
+     "rk": 20100810,
+     "force": "1 November 2010",
+     "fk": 20101101
+    },
+    {
+     "name": "Sierra Leone",
+     "wp": "https://en.wikipedia.org/wiki/Sierra_Leone",
+     "signed": "17 October 1998",
+     "sk": 19981017,
+     "ratified": "15 September 2000",
+     "rk": 20000915,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Slovakia",
+     "wp": "https://en.wikipedia.org/wiki/Slovakia",
+     "signed": "23 December 1998",
+     "sk": 19981223,
+     "ratified": "11 April 2002",
+     "rk": 20020411,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Slovenia",
+     "wp": "https://en.wikipedia.org/wiki/Slovenia",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "31 December 2001",
+     "rk": 20011231,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "South Africa",
+     "wp": "https://en.wikipedia.org/wiki/South_Africa",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "27 November 2000",
+     "rk": 20001127,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Spain",
+     "wp": "https://en.wikipedia.org/wiki/Spain",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "24 October 2000",
+     "rk": 20001024,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Suriname",
+     "wp": "https://en.wikipedia.org/wiki/Suriname",
+     "signed": "—",
+     "sk": null,
+     "ratified": "15 July 2008",
+     "rk": 20080715,
+     "force": "1 October 2008",
+     "fk": 20081001
+    },
+    {
+     "name": "Sweden",
+     "wp": "https://en.wikipedia.org/wiki/Sweden",
+     "signed": "7 October 1998",
+     "sk": 19981007,
+     "ratified": "28 June 2001",
+     "rk": 20010628,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Switzerland",
+     "wp": "https://en.wikipedia.org/wiki/Switzerland",
+     "signed": "18 July 1998",
+     "sk": 19980718,
+     "ratified": "12 October 2001",
+     "rk": 20011012,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Tajikistan",
+     "wp": "https://en.wikipedia.org/wiki/Tajikistan",
+     "signed": "30 November 1998",
+     "sk": 19981130,
+     "ratified": "5 May 2000",
+     "rk": 20000505,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Tanzania",
+     "wp": "https://en.wikipedia.org/wiki/Tanzania",
+     "signed": "29 December 2000",
+     "sk": 20001229,
+     "ratified": "20 August 2002",
+     "rk": 20020820,
+     "force": "1 November 2002",
+     "fk": 20021101
+    },
+    {
+     "name": "Timor-Leste",
+     "wp": "https://en.wikipedia.org/wiki/Timor-Leste",
+     "signed": "—",
+     "sk": null,
+     "ratified": "6 September 2002",
+     "rk": 20020906,
+     "force": "1 December 2002",
+     "fk": 20021201
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "wp": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+     "signed": "23 March 1999",
+     "sk": 19990323,
+     "ratified": "6 April 1999",
+     "rk": 19990406,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Tunisia",
+     "wp": "https://en.wikipedia.org/wiki/Tunisia",
+     "signed": "—",
+     "sk": null,
+     "ratified": "24 June 2011",
+     "rk": 20110624,
+     "force": "1 September 2011",
+     "fk": 20110901
+    },
+    {
+     "name": "Uganda",
+     "wp": "https://en.wikipedia.org/wiki/Uganda",
+     "signed": "17 March 1999",
+     "sk": 19990317,
+     "ratified": "14 June 2002",
+     "rk": 20020614,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Ukraine",
+     "wp": "https://en.wikipedia.org/wiki/Ukraine",
+     "signed": "20 January 2000",
+     "sk": 20000120,
+     "ratified": "25 October 2024",
+     "rk": 20241025,
+     "force": "1 January 2025",
+     "fk": 20250101
+    },
+    {
+     "name": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/United_Kingdom",
+     "signed": "30 November 1998",
+     "sk": 19981130,
+     "ratified": "4 October 2001",
+     "rk": 20011004,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Uruguay",
+     "wp": "https://en.wikipedia.org/wiki/Uruguay",
+     "signed": "19 December 2000",
+     "sk": 20001219,
+     "ratified": "28 June 2002",
+     "rk": 20020628,
+     "force": "1 September 2002",
+     "fk": 20020901
+    },
+    {
+     "name": "Vanuatu",
+     "wp": "https://en.wikipedia.org/wiki/Vanuatu",
+     "signed": "—",
+     "sk": null,
+     "ratified": "2 December 2011",
+     "rk": 20111202,
+     "force": "1 February 2012",
+     "fk": 20120201
+    },
+    {
+     "name": "Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Venezuela",
+     "signed": "14 October 1998",
+     "sk": 19981014,
+     "ratified": "7 June 2000",
+     "rk": 20000607,
+     "force": "1 July 2002",
+     "fk": 20020701
+    },
+    {
+     "name": "Zambia",
+     "wp": "https://en.wikipedia.org/wiki/Zambia",
+     "signed": "17 July 1998",
+     "sk": 19980717,
+     "ratified": "13 November 2002",
+     "rk": 20021113,
+     "force": "1 February 2003",
+     "fk": 20030201
+    }
+   ]
+  },
+  {
+   "id": "tr-rome-groups",
+   "heading": "States parties by regional group",
+   "note": "As the article gives them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "group",
+     "label": "Regional group"
+    },
+    {
+     "k": "n",
+     "label": "States parties",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "group": "African Group",
+     "n": 33
+    },
+    {
+     "group": "Asia–Pacific Group",
+     "n": 19
+    },
+    {
+     "group": "Eastern European Group",
+     "n": 20
+    },
+    {
+     "group": "Latin American and Caribbean Group",
+     "n": 28
+    },
+    {
+     "group": "Western European and Others Group",
+     "n": 25
+    }
+   ]
+  },
+  {
+   "id": "tr-rome-withdrawals",
+   "heading": "Withdrawals",
+   "note": "Grouped as in the article.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "State",
+     "link": "wp"
+    },
+    {
+     "k": "status",
+     "label": "Status"
+    },
+    {
+     "k": "notified",
+     "label": "Withdrawal notified",
+     "sortk": "nk"
+    },
+    {
+     "k": "effective",
+     "label": "Withdrawal effective"
+    },
+    {
+     "k": "rescinded",
+     "label": "Withdrawal rescinded"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Burundi",
+     "wp": "https://en.wikipedia.org/wiki/Burundi",
+     "status": "Withdrawn",
+     "ratified": "21 September 2004",
+     "notified": "27 October 2016",
+     "nk": 20161027,
+     "effective": "27 October 2017",
+     "rescinded": "—"
+    },
+    {
+     "name": "Philippines",
+     "wp": "https://en.wikipedia.org/wiki/Philippines",
+     "status": "Withdrawn",
+     "ratified": "30 August 2011",
+     "notified": "17 March 2018",
+     "nk": 20180317,
+     "effective": "17 March 2019",
+     "rescinded": "—"
+    },
+    {
+     "name": "Niger",
+     "wp": "https://en.wikipedia.org/wiki/Niger",
+     "status": "Withdrawal pending",
+     "ratified": "11 April 2002",
+     "notified": "18 June 2026",
+     "nk": 20260618,
+     "effective": "18 June 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Burkina Faso",
+     "wp": "https://en.wikipedia.org/wiki/Burkina_Faso",
+     "status": "Withdrawal pending",
+     "ratified": "16 April 2004",
+     "notified": "24 June 2026",
+     "nk": 20260624,
+     "effective": "24 June 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Mali",
+     "wp": "https://en.wikipedia.org/wiki/Mali",
+     "status": "Withdrawal pending",
+     "ratified": "16 August 2000",
+     "notified": "24 June 2026",
+     "nk": 20260624,
+     "effective": "24 June 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Venezuela",
+     "status": "Withdrawal pending",
+     "ratified": "7 June 2000",
+     "notified": "24 July 2026",
+     "nk": 20260724,
+     "effective": "24 July 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Chad",
+     "wp": "https://en.wikipedia.org/wiki/Chad",
+     "status": "Withdrawal pending",
+     "ratified": "1 November 2006",
+     "notified": "27 July 2026",
+     "nk": 20260727,
+     "effective": "27 July 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Nauru",
+     "wp": "https://en.wikipedia.org/wiki/Nauru",
+     "status": "Withdrawal pending",
+     "ratified": "12 November 2001",
+     "notified": "23 September 2026",
+     "nk": 20260923,
+     "effective": "23 September 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Tajikistan",
+     "wp": "https://en.wikipedia.org/wiki/Tajikistan",
+     "status": "Withdrawal pending",
+     "ratified": "5 May 2000",
+     "notified": "20 November 2026",
+     "nk": 20261120,
+     "effective": "20 November 2027",
+     "rescinded": "—"
+    },
+    {
+     "name": "Gambia, The",
+     "wp": "https://en.wikipedia.org/wiki/The_Gambia",
+     "status": "Withdrawal rescinded",
+     "ratified": "28 June 2002",
+     "notified": "10 November 2016",
+     "nk": 20161110,
+     "effective": "—",
+     "rescinded": "10 February 2017"
+    },
+    {
+     "name": "South Africa",
+     "wp": "https://en.wikipedia.org/wiki/South_Africa",
+     "status": "Withdrawal rescinded",
+     "ratified": "27 November 2000",
+     "notified": "19 October 2016",
+     "nk": 20161019,
+     "effective": "—",
+     "rescinded": "7 March 2017"
+    },
+    {
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Hungary",
+     "status": "Withdrawal rescinded",
+     "ratified": "30 November 2001",
+     "notified": "2 June 2025",
+     "nk": 20250602,
+     "effective": "—",
+     "rescinded": "29 May 2026"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "law-international-courts.html",
+   "International Courts"
+  ],
+  [
+   "law-un-members.html",
+   "Members of the United Nations"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: States parties to the Rome Statute of the International Criminal Court",
+   "https://en.wikipedia.org/wiki/States_parties_to_the_Rome_Statute_of_the_International_Criminal_Court"
+  ]
+ ]
+}

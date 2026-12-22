@@ -170,7 +170,7 @@ ROOMS = {
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam',
     9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes',
-    11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death',
+    11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death med-life-expectancy med-child-mortality med-doctors',
     12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures',
     13: 'time-machine chronicle-corridor history-periods time-oldest-cities time-oldest-universities time-largest-cities time-far-future',
     14: 'gallery art-paintings-prices art-museums-visited art-museums-largest art-statues-tallest art-sculpture-prices art-photo-prices art-stolen-paintings art-monoliths art-egypt-pyramids',
@@ -183,7 +183,7 @@ ROOMS = {
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
     20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours',
-    21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts',
+    21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts law-un-members law-rome-statute law-security-council',
 }
 ROOM_WING = {f + '.html': w for w, s in ROOMS.items() for f in s.split()}
 assert len(ROOM_WING) == sum(len(s.split()) for s in ROOMS.values()), 'a room is listed in two wings'
