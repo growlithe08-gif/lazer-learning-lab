@@ -1,4 +1,4 @@
-/* Observatory roll-out: Atrium, Nine Wings and wing pages (20 Nov 2026).
+/* Observatory roll-out: Atrium, 21 Wings and wing pages (20 Nov 2026).
    Merges the stacked "what next?" boxes into one syllabus card and removes picker duplicates. */
 (function(){
   'use strict';
@@ -24,7 +24,7 @@
       var any=olds.filter(Boolean);
       if(!any.length||$('.syl-continue'))return;
       var card=document.createElement('section');card.className='syl-card syl-continue';card.setAttribute('aria-labelledby','syl-cont-t');
-      var links=[['index.html','Observatory','Grand Atrium'],['wings.html','Curriculum','Nine Wings'],['site-directory.html','Syllabus','All rooms'],['immersive-questboard.html','Questboard','Nine-wing quests'],['global-journeys.html','Journeys','Global learning'],['passport.html','Field Notes','My passport'],['discovery-passport.html','Discovery Passport','Cross-wing trails'],['city-walk.html','City Walk','Street level'],['city-isometric.html','City Map','Isometric view']].filter(function(l){return l[0]!==page});
+      var links=[['index.html','Observatory','Grand Atrium'],['wings.html','Curriculum','21 Wings'],['site-directory.html','Syllabus','All rooms'],['immersive-questboard.html','Questboard','Nine-wing quests'],['global-journeys.html','Journeys','Global learning'],['passport.html','Field Notes','My passport'],['discovery-passport.html','Discovery Passport','Cross-wing trails'],['city-walk.html','City Walk','Street level'],['city-isometric.html','City Map','Isometric view']].filter(function(l){return l[0]!==page});
       card.innerHTML='<p class="eyebrow">Continue the curriculum</p><h2 id="syl-cont-t">One laboratory, nine connected worlds</h2><p>Move to another wing or return to the observatory. Each path opens the real archive.</p><nav aria-label="Continue">'+links.map(function(l){return '<a href="'+l[0]+'">'+l[1]+'<small>'+l[2]+'</small></a>'}).join('')+'</nav>';
       var first=any[0];first.parentNode.insertBefore(card,first);
       any.forEach(gone);

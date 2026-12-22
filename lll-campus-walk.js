@@ -1,4 +1,4 @@
-/* T21 campus walk: the nine-wing university campus as a walkable toy diorama.
+/* T21 campus walk: the 21-wing university campus as a walkable toy diorama.
    Every solid thing on screen is a Blender clay render: the campus (assets/t21/campus/campus-*.webp), the Atrium hall
    layer for depth sorting, the Explorer, the Wing Directors and Room Curators (assets/t21/cast) and the clouds.
    The page paints only light and air on top: a twilight sky dome, twinkling stars, a horizon glow and lamp glows.
@@ -10,7 +10,7 @@
   'use strict';
   var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var BASE = 'assets/t21/campus/';
-  var WN = ['', 'Cosmos', 'Time & Civilisations', 'Arts & Entertainment', 'Discovery & Innovation', 'World & Cultures', 'Sports & Champions', 'People & Legacies', 'Library & Connections', 'At the Table'];
+  var WN = ["", "Cosmos & Astronomy", "Matter, Physics & Chemistry", "Wildlife, Fossils & Natural History", "Discovery, Computing & Innovation", "World & Cultures: 195 Nations", "Sports & Champions", "People & Legacies", "Library, Language & Connections", "At the Table", "Earth, Oceans & Climate", "Human Body, Mind & Medicine", "Engineering, Aviation & Megastructures", "Time Machine & Chronicles", "Visual Arts & World Museum of Antiquities", "Screen, Awards & Prizes", "Conquerors, Empires & Military History", "Global Brands & Industry", "Destinations & Journeys", "Motorsport, Cycling & Endurance", "Music, Theatre & Performing Arts", "Laws, Treaties & World Order"];
   var SIGNS = {
     birthday: ['Birthday Time Capsule', 'birthday.html'], languages: ['World Scripts', 'languages.html'], myth: ['Myth & Legend', 'mythology.html'],
     musicals: ['Notable Musicals', 'musicals.html'], aviation: ['Aircraft & Airlines', 'aircraft-airlines.html'], companies: ['Iconic Global Companies', 'global-companies.html'],
@@ -70,6 +70,9 @@
     places.push({ k: 'door', n: 'The Grand Atrium', x: 0, y: -.85, href: 'index.html', r: .6 });
     places.push({ k: 'door', n: 'Your Study Room', x: J.cottage[0] + .25, y: J.cottage[1] - .75, href: 'study-room.html', r: .6 });
     places.push({ k: 'door', n: 'Departures', x: J.gate[0], y: J.gate[1] - .25, href: 'departures.html', r: .7 });
+    var DN = (window.LLL_CAMPUS && window.LLL_CAMPUS.districts) || [];
+    Object.keys(J.districts || {}).forEach(function (k) { var d = J.districts[k], m = DN.filter(function (x) { return String(x.n) === String(k); })[0];
+      places.push({ k: 'sign', n: 'District ' + ['I', 'II', 'III', 'IV', 'V'][k - 1] + (m ? ' · ' + m.name : ''), x: d[0], y: d[1] - .3, href: 'index.html#district-' + k, r: .5 }); });
     Object.keys(J.signs).forEach(function (k) { var s = J.signs[k], m = SIGNS[k]; if (m) places.push({ k: 'sign', n: m[0], x: s[0], y: s[1] - .3, href: m[1], r: .45 }); });
 
     /* ---------- the Explorer ---------- */

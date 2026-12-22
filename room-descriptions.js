@@ -2,7 +2,7 @@
    Used by wing directories and optional per-page intros. */
 window.LLL_ROOM_DESCRIPTIONS = {
   "astral.html": {
-    wing: 1, title: "Astral Earth",
+    wing: 10, title: "Astral Earth",
     summary: "Planet Earth and near-Earth space: interior, atmosphere layers, tilt and seasons, Moon phases and orbits.",
     youWill: ["Use the interactive controls", "Read the plain-language notes"]
   },
@@ -17,7 +17,7 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Pick a sport from the tabs", "Race a Formula 1 circuit in a kart", "Play chess against the arena computer"]
   },
   "f1.html": {
-    wing: 6, title: "Formula 1",
+    wing: 19, title: "Formula 1",
     summary: "Everything Formula 1: all circuits since 1950 with their winners, maps of the 23 circuits of 2026, teams, drivers, standings, the 2026 results by round and head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
@@ -77,7 +77,7 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Read the 2026–27 standings", "Open any of the 32 franchises", "Compare two teams head to head"]
   },
   "motogp.html": {
-    wing: 6, title: "MotoGP World Championship",
+    wing: 19, title: "MotoGP World Championship",
     summary: "Every MotoGP and 500cc world champion, the 2026 season and the race teams.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
@@ -97,12 +97,12 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
   "world-rally.html": {
-    wing: 6, title: "World Rally Championship",
+    wing: 19, title: "World Rally Championship",
     summary: "Every drivers' champion of the World Rally Championship, with head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
   "tour-de-france.html": {
-    wing: 6, title: "Tour de France",
+    wing: 19, title: "Tour de France",
     summary: "Every winner of the Tour de France, with head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
@@ -112,7 +112,7 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Climb the weight ladder from Strawweight to Heavyweight","Open a boxer profile for each listed champion or interim holder","Compare two boxers or two divisions in boxing-only compare mode"]
   },
   "musicals.html": {
-    wing: 3, title: "Notable Musicals",
+    wing: 20, title: "Notable Musicals",
     summary: "History, synopsis and signature performances for landmark stage musicals — not full casts, only names that defined a role for many audiences.",
     youWill: ["Browse the musical grid", "Open history and synopsis cards", "Read notable performances such as Paige’s Grizabella or Menzel’s Elphaba"]
   },
@@ -122,14 +122,14 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Drag the scale slider", "Compare each step to human height", "Read honest caveats on theoretical vs measured scales"]
   },
   "awards-active-categories.html": {
-    wing: 3, title: "Active Award Categories",
+    wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",
     youWill: ["Scan programmes and category chips", "Cross-check the historical completeness audit"]
   },
 
-  // Wing 01 · Cosmos
+  // (wing numbers follow scripts/campus_map.py)
   "map.html": {
-    wing: 1, title: "Astral View · Earth, Solar System & Galaxy",
+    wing: 5, title: "Astral View · Earth, Solar System & Galaxy",
     summary: "Three-dimensional Earth and orbital models powered by the shared celestial catalogue — switch between globe, solar system and Milky Way schematic.",
     youWill: ["Spin and explore interactive Earth", "Trace planetary orbits", "Open an illustrative Milky Way view"]
   },
@@ -144,14 +144,14 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Aim the telescope and open a constellation card", "Turn the planetarium dome by hemisphere and season", "Read the brightest stars and a Messier selection"]
   },
 
-  // Wing 02 · Time & Civilisations
+  // (wing numbers follow scripts/campus_map.py)
   "time-machine.html": {
-    wing: 2, title: "The Time Machine",
+    wing: 13, title: "The Time Machine",
     summary: "The historical observatory: pick a year and move through documented events drawn from the Lab’s event catalogue.",
     youWill: ["Choose years and read milestone cards", "Follow links into the Chronicle Corridor", "Treat dates as teaching anchors, not exhaustive chronicles"]
   },
   "chronicle-corridor.html": {
-    wing: 2, title: "The Chronicle Corridor",
+    wing: 13, title: "The Chronicle Corridor",
     summary: "Slide a window across more than four millennia. Every stop comes from the Time Machine’s existing catalogue — compare two moments and see the span between them.",
     youWill: ["Move the corridor window through time", "Compare two historical stops", "Open source-backed event notes"]
   },
@@ -235,38 +235,38 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["See every final since 1958", "Find each Final Four MVP and champion coach", "Compare titles by domestic league"]
   },
   "giro-d-italia.html": {
-    wing: 6, title: "Giro d'Italia",
+    wing: 19, title: "Giro d'Italia",
     summary: "Every Giro d'Italia general classification winner since 1909 with the team, distance, winning time and margin, multiple winners, wins by country and the race format.",
     youWill: ["See every pink-jersey winner since 1909", "Find the riders with five wins", "Learn how the classifications work"]
   },
   "vuelta.html": {
-    wing: 6, title: "Vuelta a España",
+    wing: 19, title: "Vuelta a España",
     summary: "Every Vuelta a España general classification winner since 1935 with the team, distance, winning time and margin, multiple winners, wins by country and the race format.",
     youWill: ["See every winner since 1935", "Find the riders with four wins", "Learn what each jersey means"]
   },
 
   "conquerors.html": {
-    wing: 2, title: "Conquerors, Empires & Great Campaigns",
+    wing: 16, title: "Conquerors, Empires & Great Campaigns",
     summary: "Twenty-eight rulers and commanders on one world map, with their peak territory, armies, funding, death tolls, reforms, harms, falls and deaths, all from cited sources.",
     youWill: ["Compare empires at their peak in km² and square miles", "Read the 60-battle ledger with strengths and losses", "Set two leaders side by side"]
   },
   "lost-worlds.html": {
-    wing: 2, title: "Lost Worlds",
+    wing: 3, title: "Lost Worlds",
     summary: "Dossiers of places that thrived, transformed, or vanished from everyday maps — cities, civilisations and landscapes held as field notes, not empty shells.",
     youWill: ["Browse vanished-place cards", "Follow related Time Machine stops", "Cross into Fossils or Architecture when the story connects"]
   },
   "history-periods.html": {
-    wing: 2, title: "Parallel Histories",
+    wing: 13, title: "Parallel Histories",
     summary: "Broad, sometimes overlapping eras across regions. Ranges are approximate teaching labels so different parts of the world can be compared without forcing one timeline.",
     youWill: ["Search eras and themes", "See how transitions differed by region", "Enter the Time Machine for dated events"]
   },
   "fossils.html": {
-    wing: 2, title: "Fossil Files",
+    wing: 3, title: "Fossil Files",
     summary: "Extinct creatures with discovery and naming credits — who found the remains, where, and when the science named them.",
     youWill: ["Open creature field notes", "See discoverer vs naming credit", "Link out to map context where available"]
   },
   "architecture.html": {
-    wing: 2, title: "Architecture Archive",
+    wing: 12, title: "Architecture Archive",
     summary: "An atelier of buildings, geometry and the people who imagined them — compare how architects describe space, then step into landmark stories.",
     youWill: ["Browse landmark and design cards", "Compare descriptive approaches", "Continue into immersive heritage visits"]
   },
@@ -276,24 +276,24 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Choose a destination", "Move room by room with clear stop labels", "Open the official venue resource when offered"]
   },
 
-  // Wing 03 · Arts
+  // (wing numbers follow scripts/campus_map.py)
   "awards.html": {
-    wing: 3, title: "Awards Wing",
+    wing: 15, title: "Awards Wing",
     summary: "Ceremony galleries, category search and verified winner ledgers across major arts awards — research rooms with source discipline.",
     youWill: ["Enter ceremony and category rooms", "Audit coverage desks", "Follow historical ledgers"]
   },
   "gallery.html": {
-    wing: 3, title: "Gallery",
-    summary: "Art and image exhibits curated for the Lab — pair with Screen Archive and Awards when a work connects to film or prizes.",
+    wing: 14, title: "World Museum of Antiquities, Sculptures & Masterworks",
+    summary: "Ancient objects, famous sculptures and painted masterworks, with where each one is kept today. Pair it with Screen Archive and Awards when a work connects to film or prizes.",
     youWill: ["Browse exhibit cards", "Move into awards or screen rooms"]
   },
   "screen-archive.html": {
-    wing: 3, title: "Screen Archive",
+    wing: 15, title: "Screen Archive",
     summary: "Film and screen culture notes held as archive cards, linked to awards research where titles overlap.",
     youWill: ["Search screen exhibits", "Cross-reference awards rooms"]
   },
 
-  // Wing 04 · Discovery
+  // (wing numbers follow scripts/campus_map.py)
   "fact-or-fiction.html": {
     wing: 4, title: "Fact or Fiction",
     summary: "Claim cards you can test — each statement carries a clear verdict and a short explanation so curiosity stays honest.",
@@ -301,16 +301,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "innovation.html": {
     wing: 4, title: "Innovation",
-    summary: "Discovery & Innovation wing floor for ideas, experiments and how knowledge moves from lab to world.",
+    summary: "Discovery, Computing & Innovation wing floor for ideas, experiments and how knowledge moves from lab to world.",
     youWill: ["Browse innovation exhibits", "Link into anatomy, elements and field notes"]
   },
   "anatomy.html": {
-    wing: 4, title: "Anatomy",
+    wing: 11, title: "Anatomy",
     summary: "Body systems and structures as teachable exhibits — pair with 3D assets where the Lab provides them.",
     youWill: ["Explore system cards", "Open deeper diagrams when available"]
   },
 
-  // Wing 05 · World & Cultures
+  // (wing numbers follow scripts/campus_map.py)
   "countries.html": {
     wing: 5, title: "Countries & Cultures",
     summary: "Country dossiers with capitals, regions and cultural entry points — the front door to the atlas.",
@@ -322,33 +322,33 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Pick two countries", "Read metric-by-metric comparison", "Save pairs when the lab supports it"]
   },
   "animals.html": {
-    wing: 5, title: "Animals",
+    wing: 3, title: "Animals",
     summary: "Species log with field-note cards — names, habitats and exhibit photographs where the photo register has them.",
     youWill: ["Browse species cards", "Check photo readiness via the checker"]
   },
   "passport.html": {
-    wing: 5, title: "Field Notes · Your Passport",
+    wing: 18, title: "Field Notes · Your Passport",
     summary: "Your personal passport: stamps collect automatically as you open country field notes, and you can check where your passport can travel.",
     youWill: ["Customise your passport", "See every country you have stamped", "Check visa-free destinations"]
   },
 
-  // Wing 06 · Sports
+  // (wing numbers follow scripts/campus_map.py)
 
-  // Wing 07 · People
+  // (wing numbers follow scripts/campus_map.py)
   "makers.html": {
     wing: 7, title: "Makers & Legacies",
     summary: "People who shaped tools, culture and ideas — portrait cards and legacy notes.",
     youWill: ["Browse maker dossiers", "Follow related wing links"]
   },
 
-  // Wing 08 · Library
+  // (wing numbers follow scripts/campus_map.py)
   "library.html": {
     wing: 8, title: "The Great Library",
     summary: "Shelves of stories and public-domain reading paths — pull a book, read the note, open full text when a public edition exists.",
     youWill: ["Search the collection", "Open shelf rooms", "Follow reading links"]
   },
 
-  // Wing 09 · At the Table
+  // (wing numbers follow scripts/campus_map.py)
   "michelin.html": {
     wing: 9, title: "Michelin · At the Table",
     summary: "Global guide editions, restaurant cards and the Chef Hall — athlete-style dossiers with culinary data only, not limited to one city.",

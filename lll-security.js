@@ -12,7 +12,7 @@
     try {
       var u = new URL(location.href), changed = false;
       Object.keys(PARAMS).forEach(function (k) { if (u.searchParams.has(k)) { var v = u.searchParams.get(k), n = clean(v, PARAMS[k]); if (n !== v) { n ? u.searchParams.set(k, n) : u.searchParams.delete(k); changed = true; } } });
-      if (u.searchParams.has('wing')) { var w = u.searchParams.get('wing'); if (!/^[1-9]$/.test(w)) { u.searchParams.delete('wing'); changed = true; } }
+      if (u.searchParams.has('wing')) { var w = u.searchParams.get('wing'); if (!/^([1-9]|1\d|2[01])$/.test(w)) { u.searchParams.delete('wing'); changed = true; } }
       if (changed && history.replaceState) history.replaceState(null, '', u.pathname + u.search + u.hash);
     } catch (e) {}
   }

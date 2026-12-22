@@ -1,6 +1,6 @@
 /* Lazer Learning Lab · Museum Compass
  * High 14: replaces the broken legacy wing switcher with a searchable 103-room,
- * nine-wing navigator. Uses only the release's real page and wing registry.
+ * 21-wing navigator. Uses only the release's real page and wing registry.
  * The five dedicated immersive environments keep their own scene navigation.
  */
 (function () {
@@ -14,7 +14,7 @@
   const currentFile = document.documentElement.getAttribute('data-lab-page') || decodeURIComponent((window.location.pathname.split('/').pop() || 'index.html'));
   const currentRoom = rooms.find(room => room.file === currentFile);
   const currentWing = currentRoom ? currentRoom.wing : 0;
-  const accents = {0:'#8dd8d3',1:'#65d7f0',2:'#f5b66b',3:'#efa5d1',4:'#96e9b1',5:'#b4d88a',6:'#fed583',7:'#d5c5ff',8:'#9edcf8',9:'#eac88c'};
+  const accents = {0:'#8dd8d3',1:'#7fc6f5',2:'#86d4ea',3:'#7fd6dc',4:'#96ecb9',5:'#b9d690',6:'#ffd48a',7:'#d5c2f0',8:'#ebb6c8',9:'#f3c98a',10:'#6fa8e8',11:'#8fe3c8',12:'#a2e6a8',13:'#d3d58f',14:'#eeb0a6',15:'#ecb2d2',16:'#9fc48c',17:'#ecd57f',18:'#f6df9a',19:'#ffc674',20:'#e2a6be',21:'#c4d9a6'};
   const accent = accents[currentWing] || accents[0];
   document.body.dataset.museumWing = String(currentWing);
   document.documentElement.style.setProperty('--museum-wing-accent',accent);

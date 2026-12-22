@@ -2,7 +2,7 @@
    LLL_SYLLABUS_FIND(query) -> [{s,title,wing,href,why}] (every href is a real room / wing entrance / topic link). */
 (function () {
   'use strict';
-  var WINGS = [[1,'Cosmos'],[2,'Time & Civilisations'],[3,'Arts & Entertainment'],[4,'Discovery & Innovation'],[5,'World & Cultures'],[6,'Sports & Champions'],[7,'People & Legacies'],[8,'Library & Connections'],[9,'At the Table']];
+  var WINGS = [[1,"Cosmos & Astronomy"],[2,"Matter, Physics & Chemistry"],[3,"Wildlife, Fossils & Natural History"],[4,"Discovery, Computing & Innovation"],[5,"World & Cultures: 195 Nations"],[6,"Sports & Champions"],[7,"People & Legacies"],[8,"Library, Language & Connections"],[9,"At the Table"],[10,"Earth, Oceans & Climate"],[11,"Human Body, Mind & Medicine"],[12,"Engineering, Aviation & Megastructures"],[13,"Time Machine & Chronicles"],[14,"Visual Arts & World Museum of Antiquities"],[15,"Screen, Awards & Prizes"],[16,"Conquerors, Empires & Military History"],[17,"Global Brands & Industry"],[18,"Destinations & Journeys"],[19,"Motorsport, Cycling & Endurance"],[20,"Music, Theatre & Performing Arts"],[21,"Laws, Treaties & World Order"]];
   var fold = function (s) { s = String(s || ''); try { s = s.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) {} return s.toLowerCase().replace(/[^a-z0-9&.+ ]+/g, ' ').replace(/\s+/g, ' ').trim(); };
   var frag = function (t) { return '#:~:text=' + encodeURIComponent(t.slice(0, 60)); };
   var ALIAS = { 'zoo': 'animals.html#station-zoo zoo aquarium species animals walk tram enclosure', 'f1': 'f1.html formula 1 grand prix', 'hangar': 'hangar.html hangar aerospace', 'awards': 'awards.html awards', 'michelin': 'michelin.html michelin', 'animals': 'animals.html animals', 'nobel': 'nobel-science-history.html nobel prize hall' };

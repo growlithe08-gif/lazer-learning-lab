@@ -45,7 +45,7 @@
   });
   var cx = M + B + ROAD / 2, cy = M + B + ROAD / 2;
   npcs.push({ id: 'beam', name: 'Beam', role: 'Guide', x: W / 2 + 40, y: bx(1) - ROAD / 2 + 20, look: { skin: 5, hair: 'none', hairColor: 0, hat: 'none', outfit: 'labcoat', color: 0, badge: 'goggles' }, tree: { start: 'a', nodes: {
-    a: { text: 'Hi, I am Beam. This little city has one block for each of the nine wings. Walk to any front door and press E to go in.', choices: [{ t: 'Take me to the Floating Island', href: 'city-walk.html' }, { t: 'Open the Visitor Manual', href: 'manual.html' }, { t: 'Goodbye', end: true }] } } } });
+    a: { text: 'Hi, I am Beam. This little city has one block for each wing. Walk to any front door and press E to go in.', choices: [{ t: 'Take me to the Floating Island', href: 'city-walk.html' }, { t: 'Open the Visitor Manual', href: 'manual.html' }, { t: 'Goodbye', end: true }] } } } });
   function inside(x, y) { return x > 30 && x < W - 30 && y > 30 && y < H - 30; }
 
   async function scene3d(k) {

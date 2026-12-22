@@ -14,3 +14,7 @@
 .cw-places ul{columns:2 260px;margin:0;padding-left:1.2rem;line-height:1.9}
 .cw-places a{color:#f0d9a6}
 @media (max-width:640px){.cw-stage{height:62vh;min-height:380px;border-radius:16px}.cw-places ul{columns:1}}
+/* T33-P2 council: the Jump-to select never runs past its bar on a phone */
+.cw-bar label{min-width:0;max-width:100%}
+.cw-bar select{min-width:0;max-width:100%;box-sizing:border-box}
+@media (max-width:520px){.cw-bar label{display:flex;flex-direction:column;align-items:stretch;width:100%}.cw-bar select{width:100%}}

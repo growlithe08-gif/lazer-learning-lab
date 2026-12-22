@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T8cn: builds museum-cast-data.js, the cast of Beam, the 9 Wing Directors and one Room Curator per room.
+"""T8cn: builds museum-cast-data.js, the cast of Beam, the 5 District Deans, 21 Wing Directors and one Room Curator per room.
 Outfits are chosen by room theme; names are fictional and deterministic. Sprites are drawn in code by museum-cast.js."""
 import json,re,os,hashlib
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -9,23 +9,10 @@ sd=open('site-directory.html',encoding='utf8').read()
 wing={}
 for m in re.finditer(r'<section class="dir-wing" data-group="[^"]+" id="wing-directory-(\d+)">(.*?)</section>',sd,re.S):
     for h in re.findall(r'<a class="dir-link"[^>]*href="([^"#?]+)',m.group(2)): wing.setdefault(h,int(m.group(1)))
+import sys; sys.path.insert(0,'scripts'); import campus_map as CM  # T33-P2: 5 districts, 21 wings
 def wing_of(f):
-    if re.match(r'(michelin|culture-culinary|flavour-lab)',f): return 9
-    if re.match(r'(f1|pit-stop|circuit|sports|venues-atlas|classic-lab|motogp|world-rally|tour-de|mexico-city-2026)',f): return 6
-    if f.startswith('awards') or f.startswith('latin-grammy'): return 3
-    if f.startswith('makers') or f.startswith('people'): return 7
-    return wing.get(f,0)
-WINGS=[
- (1,'Cosmos','Atacama Radio Astronomer','Dr. Vesper Orrin','star-chart coat and brass astrolabe','cap-astro','#16224a','#d4af37','astrolabe','Every light you see tonight left its star long before you arrived. I will help you read the sky.'),
- (2,'Time & Civilisations','Field Paleontologist','Ilyas Marrow','time-traveller frock coat and pocket hourglass','tophat','#5a3a22','#c89b4a','hourglass','Step this way: the Time Machine, the dig-site and the lost worlds are all on my route.'),
- (3,'Arts & Entertainment','West End Stage Manager','Maestra Seraphine Vale','evening tuxedo, beret and conductor\'s baton','beret','#15151c','#e8e0cf','baton','Lights down, curtain up. Galleries, screens, stages and the great prizes are all in my wing.'),
- (4,'Discovery & Innovation','Supersonic Test Pilot','Chief Orville Brass','flight jacket, goggles and drafting compass','pilot','#6b4a2b','#c9c9c9','compass','Every invention began as a rough sketch. Bring a question and we will take it apart.'),
- (5,'World & Cultures','Diplomatic Cartographer','Marguerite Tolliver','explorer trench coat and brass compass','safari','#7a6a4a','#f0e6c8','compass','Pick any country on the globe and I will show you the road in.'),
- (6,'Sports & Champions','F1 Telemetry Engineer','Coach Dani Rowe','team blazer, whistle and stopwatch','cap','#0f3d2e','#ffd24a','stopwatch','Records are made to be studied. Warm up, and let me walk you through the champions.'),
- (7,'People & Legacies','Rare-Book Conservator','Archivist Percival Quill','velvet curator waistcoat and quill','none','#4a1530','#d4af37','quill','Behind every date is a person. I keep their stories in order.'),
- (8,'Library & Connections','Particle-Accelerator Researcher','Librarian Odalys Finch','cardigan, half-moon spectacles and library ladder badge','glasses','#3b4b5a','#e8d8b0','book','Words, quotations and quiet corners: ask me where any idea connects.'),
- (9,'At the Table','Culinary Chronicler','Chef Aurelie Fontaine','double-breasted chef\'s jacket and tall toque','toque','#f4f2eb','#c0392b','ladle','A country is best understood at its table. Tie your apron, we are about to taste the world.'),
-]
+    return CM.ROOM_WING.get(f, 0)
+WINGS=[(w[0],w[1])+(w[9][1],w[9][0])+tuple(w[9][2:]) for w in CM.WINGS]
 ROLE_FIX={'animal-atlas.html':'Zoo & A–Z Guide'}
 NAME_FIX={'sports-sim.html':'Ottilie Brannagh'}  # T25: the Arena Referee keeps the name her sprite and dialogue were made for
 # theme rules: (regex on file+title, role, outfit, hat, coat, trim, prop)
@@ -86,7 +73,7 @@ R=[
 ]
 FN='Ada Bruno Celeste Dmitri Elio Farah Gwen Hiro Ines Jonas Kaia Leif Mira Noor Otis Priya Quinn Rafa Sana Tomas Uma Viktor Wren Xavi Yara Zane Amara Bastien Cleo Dara Emil Freya Gabriel Hana Ivo Jun Kofi Lena Matteo Nia Oren Pia Remy Sofia Theo Una Vera Wes Yusuf Zoe'.split()
 LN='Abernathy Bellweather Castellan Draycott Everhart Falkner Greystone Holloway Ironwood Jessamine Kestrel Lindqvist Marlowe Northcott Oakhurst Pemberton Quillfeather Rosewood Sinclair Thornbury Underhill Vandermeer Whitlock Yarrow Zephyrine Ashgrove Brightwater Copperfield Dunmore Eldridge Fairweather Gallagher Hawthorne Inglewood Kingsley Lockhart Mortimer Nightingale Ormsby Prescott Ravenscroft Stonebridge Tennant Upton Valentine Winterbourne'.split()
-used=set(n[3] for n in WINGS)
+used=set(n[3] for n in WINGS)|set(d[1] for d in CM.DEANS)
 def pick(f):
     h=int(hashlib.md5(f.encode()).hexdigest(),16)
     for k in range(200):
@@ -109,8 +96,9 @@ for p in pages:
     role=ROLE_FIX.get(f,role)  # T23: a few masters carry a more exact title
     rooms.append([f,title,w,nm,role,outfit,hat,coat,trim,prop,desc[:240]])
 rooms.sort(key=lambda r:(r[2],r[1]))
-hdr='/* GENERATED by qa/build-museum-cast.py (T8cn): Beam, 9 Wing Directors and one Room Curator per room. Names are fictional characters; outfits follow each room\'s theme; sprites are drawn in code. */\n'
+hdr='/* GENERATED by qa/build-museum-cast.py (T8cn): Beam, 5 District Deans, 21 Wing Directors and one Room Curator per room. Names are fictional characters; outfits follow each room\'s theme; sprites are drawn in code. */\n'
 js=hdr+'window.LLL_CAST='+json.dumps({'beam':{'name':'Beam','role':'Chief Guide of the Grand Atrium','outfit':'a glowing robot body with a laser-eyed visor face, a teal antenna and a pink bulb','line':'Welcome to the Lazer Learning Lab. Tell me what you are curious about and I will point you to the right room, or take you to the Wing Director who knows it best.'},
+ 'districts':[{'n':d[0],'name':d[1],'tagline':d[2],'color':d[3],'wings':d[4],'dean':{'name':CM.DEANS[d[0]-1][1],'role':CM.DEANS[d[0]-1][2],'outfit':CM.DEANS[d[0]-1][3],'hat':CM.DEANS[d[0]-1][4],'coat':CM.DEANS[d[0]-1][5],'trim':CM.DEANS[d[0]-1][6],'prop':CM.DEANS[d[0]-1][7],'line':CM.DEANS[d[0]-1][8]}} for d in CM.DISTRICTS],
  'wings':[{'n':w[0],'wing':w[1],'role':w[2],'name':w[3],'outfit':w[4],'hat':w[5],'coat':w[6],'trim':w[7],'prop':w[8],'line':w[9]} for w in WINGS],
  'rooms':[{'f':r[0],'t':r[1],'w':r[2],'name':r[3],'role':r[4],'outfit':r[5],'hat':r[6],'coat':r[7],'trim':r[8],'prop':r[9],'d':r[10]} for r in rooms]},ensure_ascii=False,separators=(',',':'))+';\n'
 open('museum-cast-data.js','w',encoding='utf8').write(js)

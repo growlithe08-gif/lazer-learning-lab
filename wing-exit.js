@@ -2,8 +2,8 @@
 (function () {
   'use strict';
   const n = +(new URLSearchParams(location.search).get('wing')) || 0;
-  const W = ['Cosmos', 'Time & Civilisations', 'Arts & Entertainment', 'Discovery & Innovation', 'World & Cultures', 'Sports & Champions', 'People & Legacies', 'Library & Connections'];
-  const C = ['#67d7f0', '#f5b66b', '#efa5d1', '#96e9b1', '#b4d88a', '#fed583', '#d5c5ff', '#9edcf8'];
+  const W = ["Cosmos & Astronomy", "Matter, Physics & Chemistry", "Wildlife, Fossils & Natural History", "Discovery, Computing & Innovation", "World & Cultures: 195 Nations", "Sports & Champions", "People & Legacies", "Library, Language & Connections", "At the Table", "Earth, Oceans & Climate", "Human Body, Mind & Medicine", "Engineering, Aviation & Megastructures", "Time Machine & Chronicles", "Visual Arts & World Museum of Antiquities", "Screen, Awards & Prizes", "Conquerors, Empires & Military History", "Global Brands & Industry", "Destinations & Journeys", "Motorsport, Cycling & Endurance", "Music, Theatre & Performing Arts", "Laws, Treaties & World Order"];
+  const C = ["#7fc6f5", "#86d4ea", "#7fd6dc", "#96ecb9", "#b9d690", "#ffd48a", "#d5c2f0", "#ebb6c8", "#f3c98a", "#6fa8e8", "#8fe3c8", "#a2e6a8", "#d3d58f", "#eeb0a6", "#ecb2d2", "#9fc48c", "#ecd57f", "#f6df9a", "#ffc674", "#e2a6be", "#c4d9a6"];
   const bar = document.createElement('nav'); bar.className = 'wing-exit'; bar.setAttribute('aria-label', 'Leave this wing');
   bar.innerHTML = '<a class="we-walk" href="city-walk.html' + (n ? '?from=' + n : '') + '">Leave the wing · walk the city</a><label>Teleport to <select class="we-tp" aria-label="Teleport to another wing"><option value="">another wing…</option>' + W.map((w, i) => '<option value="' + (i + 1) + '"' + (i + 1 === n ? ' disabled' : '') + '>' + (i + 1) + '. ' + w + '</option>').join('') + '</select></label>';
   const css = document.createElement('style');

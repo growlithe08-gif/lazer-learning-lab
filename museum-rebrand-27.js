@@ -24,7 +24,7 @@ function init(){
  inner.append(locationBox,el('div','museum27-spacer'));
  const actions=el('nav','museum27-actions');actions.setAttribute('aria-label','Museum-wide navigation');
  const nav2=(label,sub,href)=>{const a=el('a','museum27-nav2');a.href=href;a.append(el('span','',label),el('small','',sub));if(href.split('#')[0]===file)a.setAttribute('aria-current','page');return a};
- actions.append(nav2('Observatory','Atrium','index.html'),nav2('Curriculum','Nine Wings','wings.html'),nav2('Lexicon','Dictionary','dictionary.html'),nav2('Archives',"What's New",'updates.html'),nav2('Field Notes','Passport','passport.html'));
+ actions.append(nav2('Observatory','Atrium','index.html'),nav2('Curriculum','21 Wings','wings.html'),nav2('Lexicon','Dictionary','dictionary.html'),nav2('Archives',"What's New",'updates.html'),nav2('Field Notes','Passport','passport.html'));
  const details=el('details','museum27-menu');const summary=el('summary','museum27-nav2');summary.append(el('span','','Syllabus ☰'),el('small','','All rooms'));details.append(summary);
  const panel=el('div','museum27-panel');const intro=el('div','museum27-panel-intro');intro.append(el('h2','','Explore the Museum'),el('span','',`${rooms.length||103} rooms`));panel.append(intro);
  const search=el('input','museum27-search');search.type='search';search.placeholder='Search galleries, people, awards, sports…';search.setAttribute('aria-label','Search museum rooms');panel.append(search);

@@ -1,4 +1,4 @@
-/* The Gallery: each painting is in exactly one hall, with an accurately labelled frame. */
+/* World Museum of Antiquities, Sculptures & Masterworks: each painting is in exactly one hall, with an accurately labelled frame. */
 (()=>{
  'use strict';
  const section=document.getElementById('museum-promenade');if(!section)return;

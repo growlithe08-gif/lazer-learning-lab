@@ -1,4 +1,4 @@
-/* T25: Interdisciplinary Lab, rebuilt. A cross-wing explorer (nine wings on a ring, chords where a trail links two wings;
+/* T25: Interdisciplinary Lab, rebuilt. A cross-wing explorer (21 wings on a ring, chords where a trail links two wings;
    pick one or two wings to see the trails and rooms that bridge them) and a mission guide (each trail is a three-stop
    mission with saved progress). Trail text comes from phase3-global-data.js; rooms and wings from museum-room-index.js. */
 (function () {
@@ -12,15 +12,15 @@
   var SHORT = { 1: 'Cosmos', 2: 'Time', 3: 'Arts', 4: 'Discovery', 5: 'World', 6: 'Sports', 7: 'People', 8: 'Library', 9: 'Table' };
   var ICON = { 1: '🔭', 2: '⏳', 3: '🎭', 4: '💡', 5: '🌍', 6: '🏆', 7: '🧑‍🔬', 8: '📚', 9: '🍽️' };
   var roomByFile = {}; M.rooms.forEach(function (r) { roomByFile[r.file] = r; });
-  function wingOf(link) { var m = /wing=(\d)/.exec(link); if (m) return +m[1]; var r = roomByFile[link.split('#')[0].split('?')[0]]; return r ? r.wing : 0; }
-  function titleOf(link) { var m = /wing=(\d)/.exec(link); if (m) { var w = WINGS.filter(function (x) { return x.number === +m[1]; })[0]; return w ? 'Wing ' + m[1] + ' · ' + w.name : link; } var r = roomByFile[link.split('#')[0].split('?')[0]]; return r ? r.title : link.replace(/\.html.*/, '').replace(/-/g, ' '); }
+  function wingOf(link) { var m = /wing=(\d+)/.exec(link); if (m) return +m[1]; var r = roomByFile[link.split('#')[0].split('?')[0]]; return r ? r.wing : 0; }
+  function titleOf(link) { var m = /wing=(\d+)/.exec(link); if (m) { var w = WINGS.filter(function (x) { return x.number === +m[1]; })[0]; return w ? 'Wing ' + m[1] + ' · ' + w.name : link; } var r = roomByFile[link.split('#')[0].split('?')[0]]; return r ? r.title : link.replace(/\.html.*/, '').replace(/-/g, ' '); }
   var trails = D.trails.map(function (t, i) { var ws = []; t.links.forEach(function (l) { var w = wingOf(l); if (w && ws.indexOf(w) < 0) ws.push(w); }); return { i: i, t: t, wings: ws }; });
   /* chords: pairs of wings sharing a trail */
   var pair = {}; trails.forEach(function (x) { for (var a = 0; a < x.wings.length; a++) for (var b = a + 1; b < x.wings.length; b++) { var k = Math.min(x.wings[a], x.wings[b]) + '-' + Math.max(x.wings[a], x.wings[b]); (pair[k] = pair[k] || []).push(x.i); } });
 
   root.innerHTML =
     '<section class="ix-sec" aria-labelledby="ix-x-h"><div class="ix-head"><span class="ix-eyebrow">Cross-wing explorer</span><h2 id="ix-x-h">Pick two wings and see what joins them</h2><p>Gold threads run between wings that share a trail. Choose one wing to see every trail through it, or a second wing to see only the bridges between the two.</p></div>' +
-    '<div class="ix-x"><div class="ix-ring" role="group" aria-label="The nine wings"><svg class="ix-chords" viewBox="0 0 100 100" aria-hidden="true"></svg>' +
+    '<div class="ix-x"><div class="ix-ring" role="group" aria-label="The 21 wings"><svg class="ix-chords" viewBox="0 0 100 100" aria-hidden="true"></svg>' +
     WINGS.map(function (w, k) { var a = -Math.PI / 2 + k * 2 * Math.PI / WINGS.length; return '<button type="button" class="ix-wing" data-w="' + w.number + '" aria-label="Wing ' + w.number + ', ' + esc(w.name) + '" aria-pressed="false" style="left:' + (50 + 41 * Math.cos(a)).toFixed(2) + '%;top:' + (50 + 41 * Math.sin(a)).toFixed(2) + '%"><span aria-hidden="true">' + ICON[w.number] + '</span><b>' + w.number + '</b><small>' + SHORT[w.number] + '</small></button>'; }).join('') +
     '<div class="ix-core" aria-hidden="true"><b>Wing 04</b><span>Interdisciplinary Lab</span></div></div>' +
     '<div class="ix-panel" aria-live="polite"></div></div></section>' +
@@ -39,7 +39,7 @@
   function renderPanel() {
     btns.forEach(function (b) { var on = sel.indexOf(+b.dataset.w) >= 0; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
     drawChords();
-    if (!sel.length) { panel.innerHTML = '<p class="ix-hint">Select a wing on the ring to begin. The thicker the thread, the more trails it carries.</p><p class="ix-stat"><b>' + trails.length + '</b> trails · <b>' + Object.keys(pair).length + '</b> wing-to-wing bridges · <b>' + M.rooms.filter(function (r) { return r.wing >= 1 && r.wing <= 9; }).length + '</b> rooms</p>'; return; }
+    if (!sel.length) { panel.innerHTML = '<p class="ix-hint">Select a wing on the ring to begin. The thicker the thread, the more trails it carries.</p><p class="ix-stat"><b>' + trails.length + '</b> trails · <b>' + Object.keys(pair).length + '</b> wing-to-wing bridges · <b>' + M.rooms.filter(function (r) { return r.wing >= 1 && r.wing <= 21; }).length + '</b> rooms</p>'; return; }
     var wn = function (n) { return WINGS.filter(function (w) { return w.number === n; })[0]; };
     var hits = trails.filter(function (x) { return sel.every(function (s) { return x.wings.indexOf(s) >= 0; }); });
     var h = '<h3>' + sel.map(function (n) { return ICON[n] + ' Wing ' + n + ' · ' + esc(wn(n).name); }).join(' <span class="ix-amp">and</span> ') + '</h3>';

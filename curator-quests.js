@@ -12,13 +12,13 @@
       regionStep('jp', 'Japan'),
       { wing: 'Sports & Champions', link: ['f1.html#vh-f1', 'Open the Circuit Drive'], q: 'Which of these Formula 1 circuits is in Japan?', a: 'Suzuka Circuit', o: ['Suzuka Circuit', 'Autodromo Nazionale Monza', 'Silverstone Circuit', 'Circuit de Spa-Francorchamps'] },
       { wing: 'Awards', link: ['awards.html', 'Open Awards, then Nobel'], q: 'Which Japanese writer won the Nobel Prize in Literature in 1968?', a: 'Yasunari Kawabata', o: ['Yasunari Kawabata', 'Pablo Neruda', 'Samuel Beckett', 'Harold Pinter'] },
-      { wing: 'Arts & Entertainment', link: ['awards.html', 'Open Awards, then Oscars'], q: 'Which Japanese film is listed as the International Feature (Foreign Language) Oscar winner under 2009?', a: 'Departures', o: ['Departures', 'The Counterfeiters', 'The Secret in Their Eyes', 'Tsotsi'] }
+      { wing: 'Screen, Awards & Prizes', link: ['awards.html', 'Open Awards, then Oscars'], q: 'Which Japanese film is listed as the International Feature (Foreign Language) Oscar winner under 2009?', a: 'Departures', o: ['Departures', 'The Counterfeiters', 'The Secret in Their Eyes', 'Tsotsi'] }
     ] },
     { id: 'austria', title: 'Alpine Route', icon: '🏔️', blurb: 'Country → F1 circuit → Nobel laureate → film award.', steps: [
       regionStep('at', 'Austria'),
       { wing: 'Sports & Champions', link: ['f1.html#vh-f1', 'Open the Circuit Drive'], q: 'Which of these Formula 1 circuits is in Austria?', a: 'Red Bull Ring', o: ['Red Bull Ring', 'Suzuka Circuit', 'Autódromo José Carlos Pace', 'Albert Park Circuit'] },
       { wing: 'Awards', link: ['awards.html', 'Open Awards, then Nobel'], q: 'Which Austrian writer won the Nobel Prize in Literature in 2004?', a: 'Elfriede Jelinek', o: ['Elfriede Jelinek', 'Orhan Pamuk', 'J. M. Coetzee', 'Harold Pinter'] },
-      { wing: 'Arts & Entertainment', link: ['awards.html', 'Open Awards, then Oscars'], q: 'Which Austrian film is listed as the International Feature (Foreign Language) Oscar winner under 2008?', a: 'The Counterfeiters', o: ['The Counterfeiters', 'Departures', 'The Lives of Others', 'Tsotsi'] }
+      { wing: 'Screen, Awards & Prizes', link: ['awards.html', 'Open Awards, then Oscars'], q: 'Which Austrian film is listed as the International Feature (Foreign Language) Oscar winner under 2008?', a: 'The Counterfeiters', o: ['The Counterfeiters', 'Departures', 'The Lives of Others', 'Tsotsi'] }
     ] },
     { id: 'singapore', title: 'Lion City Route', icon: '🦁', blurb: 'Country → F1 circuit → flight to Changi → Duty-Free keepsake.', steps: [
       regionStep('sg', 'Singapore'),

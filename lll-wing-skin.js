@@ -1,10 +1,10 @@
 /* Wing skin: each wing's pages carry the accent, roof colour and building emblem of that wing's building on the Floating Island map. */
 (function () {
   'use strict';
-  var P = { 1: ['#79dcf7', '#143858', '☀'], 2: ['#f1b978', '#593922', '⌛'], 3: ['#f1a4d9', '#582846', '◇'], 4: ['#96ecb9', '#193b36', '⚛'], 5: ['#a6de92', '#324526', '◎'], 6: ['#ffd48a', '#574423', '★'], 7: ['#d0baff', '#44355f', '❋'], 8: ['#a0dbfb', '#233956', '▤'], 9: ['#eac88c', '#503625', '✧'] };
+  var P = { 1: ['#7fc6f5', '#1a3547', '☀'], 2: ['#86d4ea', '#1e3b43', '⚛'], 3: ['#7fd6dc', '#213e40', '❦'], 4: ['#96ecb9', '#1e432d', '⌘'], 5: ['#b9d690', '#333d24', '◎'], 6: ['#ffd48a', '#4b3816', '★'], 7: ['#d5c2f0', '#2e2041', '❋'], 8: ['#ebb6c8', '#40212c', '▤'], 9: ['#f3c98a', '#46351b', '✧'], 10: ['#6fa8e8', '#1d2f44', '◍'], 11: ['#8fe3c8', '#204036', '✚'], 12: ['#a2e6a8', '#214024', '⛭'], 13: ['#d3d58f', '#3c3d24', '⌛'], 14: ['#eeb0a6', '#43231e', '◇'], 15: ['#ecb2d2', '#412032', '✪'], 16: ['#9fc48c', '#2e3928', '⚔'], 17: ['#ecd57f', '#443c1d', '◆'], 18: ['#f6df9a', '#473c1a', '✈'], 19: ['#ffc674', '#4b3516', '⚑'], 20: ['#e2a6be', '#3e232e', '♪'], 21: ['#c4d9a6', '#323b26', '⚖'] };
   function mix(hex, k) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; function f(v) { return Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k); } return 'rgb(' + f(r) + ',' + f(g) + ',' + f(b) + ')'; }
   var w = parseInt(document.documentElement.getAttribute('data-lab-wing'), 10);
-  if (!w) { var m = /[?&]wing=(\d)/.exec(location.search); if (m) w = +m[1]; }
+  if (!w) { var m = /[?&]wing=(\d+)/.exec(location.search); if (m) w = +m[1]; }
   if (!w || !P[w]) return;
   var c = P[w][0], s = P[w][1], sym = P[w][2];
   var root = document.documentElement; root.style.setProperty('--wing-color', c); root.style.setProperty('--wing-shade', s); root.style.setProperty('--wing-roof', mix(c, .3)); root.style.setProperty('--wing-wall', mix(s, .22)); root.style.setProperty('--wing-side', mix(s, -.25)); root.classList.add('lll-wing-skin');

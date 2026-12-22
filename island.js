@@ -1,4 +1,4 @@
-/* Floating Island hub: nine wings, residents with branching tips and lore, Departures pier, Study Room cottage. */
+/* Floating Island hub: 21 wings, residents with branching tips and lore, Departures pier, Study Room cottage. */
 (function () {
   'use strict';
   var X = window.LLLX, G = window.LLLGFX, WX = window.LLL_WING_EXPERIENCES || [];
@@ -31,7 +31,7 @@
   var plaza = { x: C.x, y: C.y }, pier = { x: 1500, y: 740 }, cottage = { x: 215, y: 735 };
   npcs.push({ id: 'beam', name: 'Beam', role: 'Guide', x: plaza.x + 70, y: plaza.y + 40, look: { skin: 5, hair: 'none', hairColor: 0, hat: 'none', outfit: 'labcoat', color: 0, badge: 'goggles' }, tree: { start: 'a', nodes: {
     a: { text: 'Hi, I am Beam. I only guide you around this site, so I will never make up facts. Where to?', choices: [{ t: 'Curator Quests', href: 'immersive-questboard.html#curator' }, { t: 'How do I play?', next: 'how' }, { t: 'Open the Visitor Manual', href: 'manual.html' }, { t: 'Goodbye', end: true }] },
-    how: { text: 'Walk with the arrow keys or W A S D, or tap. Doors open the nine wings. Fly from the east pier, collect a free Duty-Free keepsake at the airport, and your Study Room shelf fills up.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } } });
+    how: { text: 'Walk with the arrow keys or W A S D, or tap. Doors open all 21 wings. Fly from the east pier, collect a free Duty-Free keepsake at the airport, and your Study Room shelf fills up.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } } });
   npcs.push({ id: 'pilot', name: 'Captain Wren', role: 'Departures', x: pier.x - 70, y: pier.y + 70, look: { skin: 2, hair: 'short', hairColor: 0, hat: 'cap', outfit: 'jacket', color: 6, badge: 'star' }, face: 1, tree: { start: 'a', nodes: {
     a: { text: 'Pick a country, get your boarding pass, answer the in-flight trivia, then roam the airport you land at. Every landing earns a one-of-a-kind chop in your Passport.', choices: [{ t: 'Go to Departures', href: 'departures.html' }, { t: 'Fly straight to Singapore Changi', href: 'departures.html?to=sg' }, { t: 'Goodbye', end: true }] } } } });
   npcs.push({ id: 'keeper', name: 'Curio', role: 'Study Room keeper', x: cottage.x + 90, y: cottage.y + 70, look: { skin: 1, hair: 'curly', hairColor: 2, hat: 'none', outfit: 'hoodie', color: 2, badge: 'scarf' }, tree: function () {

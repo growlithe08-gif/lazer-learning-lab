@@ -5,7 +5,7 @@ function init(){
  const registry=window.LLL_MUSEUM_ROOMS;
  const room=registry?.rooms?.find(r=>r.file===file);
  const selected=file==='wing-experiences.html'?Number(new URLSearchParams(location.search).get('wing')):null;
- const n=selected>=1&&selected<=9?selected:room?.wing;
+ const n=selected>=1&&selected<=21?selected:room?.wing;
  const wing=registry?.wings?.find(w=>Number(w.number)===n);
  if(n>0&&wing){
   const num=String(n).padStart(2,'0');document.body.dataset.museumWing=String(n);

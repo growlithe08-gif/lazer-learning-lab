@@ -8,7 +8,7 @@ from flatten import flat, unprefixed   # every .jpg lives in the site root: nest
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(root)
 m=json.load(open('photo-checker-manifest.json'))
-rows=[r for r in m['rows'] if r['section'] not in('Gallery','Musical posters','Library covers') and not re.match(r'^(country-)?[a-z]{2}-cover\.jpg$',os.path.basename(r['path']))]   # country *-cover.jpg slots are not rendered on any page, so they are not tracked
+rows=[r for r in m['rows'] if r['section'] not in('Gallery','Musical posters','Library covers','makers.html','moments.html') and not re.match(r'^(country-)?[a-z]{2}-cover\.jpg$',os.path.basename(r['path']))]   # country *-cover.jpg slots are not rendered on any page, so they are not tracked   # T33-P2: makers.html and moments.html carry no photo slots
 # Research Logs follow significant historical figures only: event photo slots are not tracked, figure slots are
 _fs=json.loads(subprocess.check_output(['node','qa/figure-slots.js']))
 _drop=set(_fs['drop'])

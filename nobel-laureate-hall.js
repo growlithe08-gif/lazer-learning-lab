@@ -8,7 +8,7 @@
     ['physics', 'Physics', 'nobel-nobel-prize-in-physics', 'nphysics', 'solar-system.html', 'The Solar System'],
     ['chemistry', 'Chemistry', 'nobel-nobel-prize-in-chemistry', 'nchemistry', 'periodic-table.html', 'Periodic Table'],
     ['medicine', 'Medicine', 'nobel-nobel-prize-in-physiology-or-medicine', 'nmedicine', 'anatomy.html', 'Human Anatomy'],
-    ['literature', 'Literature', 'nobel-nobel-prize-in-literature', 'nliterature', 'library.html', 'Library & Connections'],
+    ['literature', 'Literature', 'nobel-nobel-prize-in-literature', 'nliterature', 'library.html', 'Library, Language & Connections'],
     ['peace', 'Peace', 'nobel-nobel-peace-prize', 'npeace', 'nobel-peace-history.html', 'Nobel Peace History'],
     ['economics', 'Economic Sciences', 'nobel-sveriges-riksbank-prize-in-economic-sciences-in-memory-of-alfred-nobel', 'neconomics', 'economic-ideas.html', 'Economic Ideas']
   ];

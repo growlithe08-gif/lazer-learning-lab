@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var KEY = 'lll-induction-v1', d = document;
-  var WINGS = [[1, 'Cosmos'], [2, 'Time & Civilisations'], [3, 'Arts & Entertainment'], [4, 'Discovery & Innovation'], [5, 'World & Cultures'], [6, 'Sports & Champions'], [7, 'People & Legacies'], [8, 'Library & Connections'], [9, 'At the Table']];
+  var WINGS = [[1, "Cosmos & Astronomy"], [2, "Matter, Physics & Chemistry"], [3, "Wildlife, Fossils & Natural History"], [4, "Discovery, Computing & Innovation"], [5, "World & Cultures: 195 Nations"], [6, "Sports & Champions"], [7, "People & Legacies"], [8, "Library, Language & Connections"], [9, "At the Table"], [10, "Earth, Oceans & Climate"], [11, "Human Body, Mind & Medicine"], [12, "Engineering, Aviation & Megastructures"], [13, "Time Machine & Chronicles"], [14, "Visual Arts & World Museum of Antiquities"], [15, "Screen, Awards & Prizes"], [16, "Conquerors, Empires & Military History"], [17, "Global Brands & Industry"], [18, "Destinations & Journeys"], [19, "Motorsport, Cycling & Endurance"], [20, "Music, Theatre & Performing Arts"], [21, "Laws, Treaties & World Order"]];
   function seen() { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return true; } }
   function mark() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
   function css() {
@@ -45,7 +45,7 @@
       '<div class="bw-beam"><img src="assets/t16/cast/beam-portrait.webp" alt="Beam, the Lab’s guide robot, stepping forward to greet you" width="132" height="260"><span class="bw-seal" aria-hidden="true">LAB<br>ENROLLED</span></div>' +
       '<div><p class="bw-eye">Lab Induction</p><h2 id="bw-title">Welcome, new student. You’re enrolled.</h2>' +
       '<p>I’m Beam, the guide at the information desk. Your enrolment is complete: there is nothing to sign and nothing to pay.</p>' +
-      '<p>All nine wings are 100% free and open to visitors of every age, from the planets in Wing 01 to the kitchens of Wing 09.</p>' +
+      '<p>All 21 wings are 100% free and open to visitors of every age, from the planets in Wing 01 to the kitchens of Wing 09.</p>' +
       '<p>Ask me anything as you go. I remember what we were just talking about, so “tell me more” or “when was he born?” works, and I can compare records across wings: a lion’s bite against a tiger’s, two F1 champions, or what happens when two elements meet on the Mixing Bench.</p></div>' +
       '<div class="bw-acts"><a class="bw-go" href="' + (atrium ? '#hall-of-doors' : 'index.html#hall-of-doors') + '" data-bw-close>Enter the Grand Atrium</a>' +
       '<a class="bw-ghost" href="index.html#plan-visit" data-bw-close>Take the guided tour</a>' +

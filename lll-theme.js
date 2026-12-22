@@ -4,7 +4,7 @@
   try {
     if (document.querySelector('.lll-uhead')) return;
     const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
-    const MAIN = [['Grand Atrium', 'index.html'], ['Nine Wings', 'wings.html'], ['All rooms', 'site-directory.html'], ['Dictionary', 'dictionary.html'], ["What's New", 'updates.html'], ['My Passport', 'passport.html']];
+    const MAIN = [['Grand Atrium', 'index.html'], ['21 Wings', 'wings.html'], ['All rooms', 'site-directory.html'], ['Dictionary', 'dictionary.html'], ["What's New", 'updates.html'], ['My Passport', 'passport.html']];
     const main = new Set(MAIN.map(m => m[1]));
     const old = [...document.querySelectorAll('body > header.site-head, body > header.top, body > header.head, body > div > header.site-head')].find(h => !h.closest('main') && !h.querySelector('button[id], input, select'));
     const sub = [];

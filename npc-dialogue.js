@@ -8,7 +8,7 @@
   if (window.LLL_NPC_TALK) return;
   var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var WN = ['Grand Atrium', 'Cosmos', 'Time & Civilisations', 'Arts & Entertainment', 'Discovery & Innovation', 'World & Cultures', 'Sports & Champions', 'People & Legacies', 'Library & Connections', 'At the Table'];
+  var WN = ["Grand Atrium", "Cosmos & Astronomy", "Matter, Physics & Chemistry", "Wildlife, Fossils & Natural History", "Discovery, Computing & Innovation", "World & Cultures: 195 Nations", "Sports & Champions", "People & Legacies", "Library, Language & Connections", "At the Table", "Earth, Oceans & Climate", "Human Body, Mind & Medicine", "Engineering, Aviation & Megastructures", "Time Machine & Chronicles", "Visual Arts & World Museum of Antiquities", "Screen, Awards & Prizes", "Conquerors, Empires & Military History", "Global Brands & Industry", "Destinations & Journeys", "Motorsport, Cycling & Endurance", "Music, Theatre & Performing Arts", "Laws, Treaties & World Order"];
   var STUDY = 'study-room.html';
   var box, last, state;
   function need(src, test, cb) { if (test()) return cb(); var s = document.createElement('script'); s.src = src; s.onload = cb; s.onerror = cb; document.head.appendChild(s); }

@@ -2,13 +2,13 @@
 (()=>{'use strict';function init(){const intro=document.querySelector('main .intro'),doors=[...document.querySelectorAll('.door-row .door')];if(!intro||doors.length!==9)return;
  const W=[
   ['Cosmos','✧','Travel from our Solar System to the Milky Way.','solar-system.html','Explore the Solar System'],
-  ['Time & Civilisations','⌛','Enter the Chronicle Chamber, Ancient Worlds and architectural histories.','time-machine.html','Enter the Time Machine'],
-  ['Arts & Entertainment','◈','Step into the Louvre-inspired Gallery, cinema archive and awards halls.','gallery.html','Visit the Gallery'],
-  ['Discovery & Innovation','⚙','Enter the laboratory workshops and explore inventions and experiments.','innovation.html','Visit Innovation'],
+  ['Time Machine & Chronicles','⌛','Enter the Chronicle Chamber, Ancient Worlds and architectural histories.','time-machine.html','Enter the Time Machine'],
+  ['Screen, Awards & Prizes','◈','Step into the Louvre-inspired Gallery, cinema archive and awards halls.','gallery.html','Visit the Gallery'],
+  ['Discovery, Computing & Innovation','⚙','Enter the laboratory workshops and explore inventions and experiments.','innovation.html','Visit Innovation'],
   ['World & Cultures','◎','Explore 195 country Research Logs and their cultures.','countries.html','Open Country Research Logs'],
   ['Sports & Champions','★','Experience the stadium and discover athlete and team histories.','wing-experiences.html?wing=6','Enter Championship Pavilion'],
   ['People & Legacies','❋','Follow the people, ideas and legacies behind historical moments.','makers-and-moments-2026.html','Explore Makers & Moments'],
-  ['Library & Connections','▤','Read in the Admont Abbey-inspired library and connect discoveries.','library.html','Enter the Great Library'],
+  ['Library, Language & Connections','▤','Read in the Admont Abbey-inspired library and connect discoveries.','library.html','Enter the Great Library'],
   ['At the Table','✧','Enter a worldwide restaurant guide and meet renowned chefs.','michelin.html','Explore the Michelin Guide']
  ];
  const station=document.createElement('section');station.className='atrium-guide';station.id='beam-welcome-desk';station.setAttribute('aria-labelledby','atrium-guide-title');station.innerHTML=`<div class="atrium-guide-head"><div class="atrium-beam-avatar" aria-hidden="true"><i></i></div><div><span class="atrium-guide-kicker">BEAM · YOUR WING GUIDE</span><h2 id="atrium-guide-title">Where shall we explore?</h2><p>Choose a wing and I’ll show you an actual entrance. You can also ask me about exhibits anywhere in the Lab.</p></div></div><div class="atrium-guide-body"><div class="atrium-guide-chooser" aria-label="Choose a wing"></div><div class="atrium-guide-detail" aria-live="polite"></div></div>`;

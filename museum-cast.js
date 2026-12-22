@@ -155,7 +155,7 @@
   var dlg, last;
   function card(kind, ref) {
     css(); var C = window.LLL_CAST, who, sub, body = '', links = '', sp, opt = {};
-    if (kind === 'beam') { who = C.beam; sp = { name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', hat: 'none', prop: 'map' }; opt.beam = 1; sub = 'Beam · ' + who.role; body = '<p class="cast-line">“' + esc(who.line) + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('beam', 'beam'); links = '<button type="button" data-beam>Ask Beam a question</button><a href="wings.html">All nine wings</a>'; }
+    if (kind === 'beam') { who = C.beam; sp = { name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', hat: 'none', prop: 'map' }; opt.beam = 1; sub = 'Beam · ' + who.role; body = '<p class="cast-line">“' + esc(who.line) + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('beam', 'beam'); links = '<button type="button" data-beam>Ask Beam a question</button><a href="wings.html">All 21 wings</a>'; }
     else if (kind === 'wing') { who = C.wings[ref - 1]; sp = who; sub = 'Wing ' + ('0' + who.n).slice(-2) + ' · ' + who.wing + ' · ' + who.role; body = '<p class="cast-line">“' + esc(who.line) + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives(who.n, 'w' + who.n); links = '<a href="' + wingRoom(who.n) + '">Enter ' + esc(who.wing) + '</a><a href="curators.html?wing=' + who.n + '">Rooms in this wing</a>'; }
     else { who = ref; sp = who; var W = who.w ? C.wings[who.w - 1] : null; sub = (W ? 'Wing ' + ('0' + W.n).slice(-2) + ' · ' + W.wing : 'Grand Atrium') + ' · ' + who.role; body = '<p class="cast-line">“Welcome to ' + esc(who.t) + '. I am ' + esc(who.name) + ', the ' + esc(who.role) + ' here. ' + esc(who.d ? 'Here is what you will find: ' + who.d : 'Look around, every corner has something to read or play.') + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('', cvKey('room', who)); links = '<a href="' + esc(who.f) + '">Visit ' + esc(who.t) + '</a>' + (W ? '<button type="button" data-wing="' + W.n + '">Meet the Wing Director, ' + esc(W.name) + '</button>' : '') + '<button type="button" data-beam-card>Meet Beam</button>'; var sibs = C.rooms.filter(function (x) { return x.w === who.w && x.f !== who.f; }).slice(0, 4); if (sibs.length) body += '<div class="cast-next"><b>I suggest next, in the same wing:</b> ' + sibs.map(function (x) { return '<a href="' + esc(x.f) + '">' + esc(x.t) + '</a>'; }).join(' · ') + '</div>'; }
     if (!dlg) { dlg = document.createElement('div'); dlg.className = 'cast-modal'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-labelledby', 'cast-title'); document.body.appendChild(dlg);
@@ -172,7 +172,7 @@
     if (document.querySelector('.cast-chip') || /masters\.html$/.test(file)) return;
     ready(function () {
       var C = window.LLL_CAST, r = lookup(file) || lookup('index.html'); if (!r) return; css();
-      var wn = r.w, qw = +(new URLSearchParams(location.search).get('wing')) || 0; if (/^wing-experiences\.html$/.test(file) && qw >= 1 && qw <= 9) wn = qw;
+      var wn = r.w, qw = +(new URLSearchParams(location.search).get('wing')) || 0; if (/^wing-experiences\.html$/.test(file) && qw >= 1 && qw <= 21) wn = qw;
       var W = wn ? C.wings[wn - 1] : null;
       function mk(kind, who, cls, label, role) {
         var b = document.createElement('button'); b.type = 'button'; b.className = 'cast-chip ' + cls; b.setAttribute('aria-label', 'Meet ' + who.name + ', ' + label + ' of ' + (kind === 'wing' ? who.wing : r.t));
@@ -190,6 +190,8 @@
   function greet(r, W, anchor) {
     var k = 'lll_cast_hi_wing_' + (W && W.n != null ? W.n : file), seen = false; /* T12: greet once per wing per visit, not on every page */ try { seen = sessionStorage.getItem(k) === '1'; } catch (e) {}
     if (seen || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches && false)) return;
+    /* T33-P2 council: no automatic greeting on phones; the curator chip and the wing hook panel already introduce the room */
+    if (window.matchMedia && window.matchMedia('(max-width: 600px)').matches) return;
     setTimeout(function () {
       if (document.querySelector('.cast-modal:not([hidden])')) return;
       try { sessionStorage.setItem(k, '1'); } catch (e) {}
@@ -210,7 +212,7 @@
       var sec = document.createElement('section'); sec.id = 'meet-curators'; sec.className = 'cast-show'; sec.setAttribute('aria-labelledby', 'meet-curators-h');
       var tiles = '<button type="button" class="cast-tile" data-k="beam"><span class="cast-t-art">' + sprite({ name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', prop: 'map' }, 84, { beam: 1, alt: '' }) + '</span><b>Beam</b><small>Chief Guide · Grand Atrium</small></button>';
       C.wings.forEach(function (w) { tiles += '<button type="button" class="cast-tile" data-k="wing" data-n="' + w.n + '"><span class="cast-t-art">' + sprite(w, 84, { alt: '' }) + '</span><b>' + esc(w.name) + '</b><small>Wing ' + ('0' + w.n).slice(-2) + ' · ' + esc(w.role) + '</small></button>'; });
-      sec.innerHTML = '<div class="cast-wrap"><span class="cast-kick">THE MUSEUM CAST</span><h2 id="meet-curators-h">Meet the Curators</h2><p>Beam welcomes you in the Atrium. Each of the nine wings has a Wing Director, and every room has its own Room Curator in outfits that match the exhibit. Tap anyone to hear their welcome.</p><div class="cast-grid">' + tiles + '</div><p><a class="cast-all" href="curators.html">Meet all ' + C.rooms.length + ' Room Curators →</a></p></div>';
+      sec.innerHTML = '<div class="cast-wrap"><span class="cast-kick">THE MUSEUM CAST</span><h2 id="meet-curators-h">Meet the Curators</h2><p>Beam welcomes you in the Atrium. Each of all 21 wings has a Wing Director, and every room has its own Room Curator in outfits that match the exhibit. Tap anyone to hear their welcome.</p><div class="cast-grid">' + tiles + '</div><p><a class="cast-all" href="curators.html">Meet all ' + C.rooms.length + ' Room Curators →</a></p></div>';
       sec.addEventListener('click', function (e) { var t = e.target.closest('.cast-tile'); if (!t) return; if (t.dataset.k === 'beam') card('beam'); else card('wing', +t.dataset.n); });
       var anchor = document.querySelector('footer.lll-site-footer') || document.body.lastElementChild; anchor.parentNode.insertBefore(sec, document.querySelector('footer.lll-site-footer'));
     });

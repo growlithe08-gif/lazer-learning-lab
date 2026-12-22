@@ -141,7 +141,7 @@
       var links = (res.links || []); var m = null;
       for (var i = 0; i < links.length && !m; i++) {
         var u = links[i].url || '', f = fileOf(u).toLowerCase();
-        if (f === 'wing-experiences.html') { var w = +(/wing=(\d)/.exec(u) || [])[1]; if (w >= 1 && w <= 9) m = { kind: 'wing', ref: w, who: C.wings[w - 1] }; }
+        if (f === 'wing-experiences.html') { var w = +(/wing=(\d+)/.exec(u) || [])[1]; if (w >= 1 && w <= 21) m = { kind: 'wing', ref: w, who: C.wings[w - 1] }; }
         else { var r = C.rooms.filter(function (x) { return x.f === f; })[0]; if (r && r.f !== 'index.html') m = { kind: 'room', ref: r, who: r }; }
       }
       if (!m) return null;

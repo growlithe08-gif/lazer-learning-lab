@@ -12,8 +12,8 @@
   if (here === 'index.html' || window.__LLL_EXHIBIT__) return;
   window.__LLL_EXHIBIT__ = 1;
   var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var ACC = { 0: '#d8b46a', 1: '#67d7f0', 2: '#f5b66b', 3: '#efa5d1', 4: '#96e9b1', 5: '#b4d88a', 6: '#fed583', 7: '#d5c5ff', 8: '#9edcf8', 9: '#eac88c' };
-  var WN = { 0: 'Atrium & Visitor Services', 1: 'Cosmos', 2: 'Time & Civilisations', 3: 'Arts & Entertainment', 4: 'Discovery & Innovation', 5: 'World & Cultures', 6: 'Sports & Champions', 7: 'People & Legacies', 8: 'Library & Connections', 9: 'At the Table' };
+  var ACC = {"0": "#d8b46a", "1": "#7fc6f5", "2": "#86d4ea", "3": "#7fd6dc", "4": "#96ecb9", "5": "#b9d690", "6": "#ffd48a", "7": "#d5c2f0", "8": "#ebb6c8", "9": "#f3c98a", "10": "#6fa8e8", "11": "#8fe3c8", "12": "#a2e6a8", "13": "#d3d58f", "14": "#eeb0a6", "15": "#ecb2d2", "16": "#9fc48c", "17": "#ecd57f", "18": "#f6df9a", "19": "#ffc674", "20": "#e2a6be", "21": "#c4d9a6"};
+  var WN = {"0": "Atrium & Visitor Services", "1": "Cosmos & Astronomy", "2": "Matter, Physics & Chemistry", "3": "Wildlife, Fossils & Natural History", "4": "Discovery, Computing & Innovation", "5": "World & Cultures: 195 Nations", "6": "Sports & Champions", "7": "People & Legacies", "8": "Library, Language & Connections", "9": "At the Table", "10": "Earth, Oceans & Climate", "11": "Human Body, Mind & Medicine", "12": "Engineering, Aviation & Megastructures", "13": "Time Machine & Chronicles", "14": "Visual Arts & World Museum of Antiquities", "15": "Screen, Awards & Prizes", "16": "Conquerors, Empires & Military History", "17": "Global Brands & Industry", "18": "Destinations & Journeys", "19": "Motorsport, Cycling & Endurance", "20": "Music, Theatre & Performing Arts", "21": "Laws, Treaties & World Order"};
   function hsh(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function tint(hex, deg) {
@@ -31,7 +31,7 @@
     var qs = new URLSearchParams(location.search), wq = +qs.get('wing');
     var room = C.rooms.filter(function (r) { return r.f === here; })[0];
     var w = room ? room.w : 0;
-    if (here === 'wing-experiences.html' && wq >= 1 && wq <= 9) w = wq;
+    if (here === 'wing-experiences.html' && wq >= 1 && wq <= 21) w = wq;
     var wing = w ? C.wings[w - 1] : null;
     if (!room && !wing) return;
     var mates = C.rooms.filter(function (r) { return r.w === w; });
