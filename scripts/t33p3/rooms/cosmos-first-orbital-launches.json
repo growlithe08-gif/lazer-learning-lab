@@ -1,0 +1,309 @@
+{
+ "slug": "cosmos-first-orbital-launches",
+ "wing": 1,
+ "title": "First into Orbit",
+ "desc": "Every country that has put a satellite into orbit on a rocket of its own, from Sputnik 1 in 1957 to Germany in 2026, with satellites, rockets, launch sites and dates, from the English Wikipedia timeline of first orbital launches by country.",
+ "read": "22 December 2026",
+ "lede": "The Soviet Union put the first satellite into orbit, Sputnik 1, on 4 October 1957; the United States followed with Explorer 1 on 1 February 1958, according to the English Wikipedia timeline of first orbital launches by country. The article counts fourteen countries and one inter-governmental organization, the European Space Agency, with a proven capability to launch into orbit as of September 2026. France launched its first from Algeria and the United Kingdom its first and only one from Australia. The two most recent firsts came from private companies: New Zealand’s in 2018 and Germany’s on 5 September 2026.",
+ "notice": "Every row comes from the first two tables in the English Wikipedia article Timeline of first orbital launches by country (revision of 11 December 2026), read on 22 December 2026. Rows without a number are the European Space Agency, and Ukraine and Russia, which the article says inherited the capability of the Soviet Union when it was dissolved in 1991. The article also counts the Soviet Union and the United Kingdom as having once had an independent capability that they no longer have. Dates are in UTC.",
+ "tables": [
+  {
+   "id": "tr-first-orbit",
+   "heading": "First orbital launches by country",
+   "note": "In order of date. Tap a column to sort.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "no",
+     "label": "Order",
+     "sortk": "nk"
+    },
+    {
+     "k": "who",
+     "label": "Country",
+     "link": "wp"
+    },
+    {
+     "k": "sector",
+     "label": "Sector"
+    },
+    {
+     "k": "sat",
+     "label": "Satellite"
+    },
+    {
+     "k": "rocket",
+     "label": "Rocket"
+    },
+    {
+     "k": "site",
+     "label": "Launch site"
+    },
+    {
+     "k": "date",
+     "label": "Date (UTC)",
+     "sortk": "dk"
+    }
+   ],
+   "rows": [
+    {
+     "no": "1",
+     "nk": 1,
+     "who": "Soviet Union",
+     "wp": "https://en.wikipedia.org/wiki/Soviet_Union",
+     "sector": "Governmental",
+     "sat": "Sputnik 1",
+     "rocket": "Sputnik-PS",
+     "site": "Baikonur, Soviet Union (today Kazakhstan)",
+     "date": "4 October 1957",
+     "dk": 19571004
+    },
+    {
+     "no": "2",
+     "nk": 2,
+     "who": "United States",
+     "wp": "https://en.wikipedia.org/wiki/United_States",
+     "sector": "Governmental",
+     "sat": "Explorer 1",
+     "rocket": "Juno I",
+     "site": "Cape Canaveral, United States",
+     "date": "1 February 1958",
+     "dk": 19580201
+    },
+    {
+     "no": "3",
+     "nk": 3,
+     "who": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "sector": "Governmental",
+     "sat": "Astérix",
+     "rocket": "Diamant A",
+     "site": "CIEES / Hammaguir, Algeria",
+     "date": "26 November 1965",
+     "dk": 19651126
+    },
+    {
+     "no": "4",
+     "nk": 4,
+     "who": "Japan",
+     "wp": "https://en.wikipedia.org/wiki/Japan",
+     "sector": "Governmental",
+     "sat": "Ohsumi",
+     "rocket": "Lambda-4S",
+     "site": "Uchinoura, Japan",
+     "date": "11 February 1970",
+     "dk": 19700211
+    },
+    {
+     "no": "5",
+     "nk": 5,
+     "who": "China",
+     "wp": "https://en.wikipedia.org/wiki/China",
+     "sector": "Governmental",
+     "sat": "Dong Fang Hong 1",
+     "rocket": "Long March 1",
+     "site": "Jiuquan, China",
+     "date": "24 April 1970",
+     "dk": 19700424
+    },
+    {
+     "no": "6",
+     "nk": 6,
+     "who": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/United_Kingdom",
+     "sector": "Governmental",
+     "sat": "Prospero",
+     "rocket": "Black Arrow",
+     "site": "Woomera, Australia",
+     "date": "28 October 1971",
+     "dk": 19711028
+    },
+    {
+     "no": "",
+     "nk": null,
+     "who": "European Space Agency",
+     "wp": "https://en.wikipedia.org/wiki/European_Space_Agency",
+     "sector": "Governmental",
+     "sat": "CAT-1 (Obélix)",
+     "rocket": "Ariane 1",
+     "site": "Kourou, French Guiana",
+     "date": "24 December 1979",
+     "dk": 19791224
+    },
+    {
+     "no": "7",
+     "nk": 7,
+     "who": "India",
+     "wp": "https://en.wikipedia.org/wiki/India",
+     "sector": "Governmental",
+     "sat": "Rohini 1 (RS1)",
+     "rocket": "SLV",
+     "site": "Sriharikota, India",
+     "date": "18 July 1980",
+     "dk": 19800718
+    },
+    {
+     "no": "8",
+     "nk": 8,
+     "who": "Israel",
+     "wp": "https://en.wikipedia.org/wiki/Israel",
+     "sector": "Governmental",
+     "sat": "Ofeq 1",
+     "rocket": "Shavit",
+     "site": "Palmachim, Israel",
+     "date": "19 September 1988",
+     "dk": 19880919
+    },
+    {
+     "no": "",
+     "nk": null,
+     "who": "Ukraine",
+     "wp": "https://en.wikipedia.org/wiki/Ukraine",
+     "sector": "Governmental",
+     "sat": "Strela-3 (x6, Russian)",
+     "rocket": "Tsyklon-3",
+     "site": "Plesetsk, Soviet Union (today Russia)",
+     "date": "28 September 1991",
+     "dk": 19910928
+    },
+    {
+     "no": "",
+     "nk": null,
+     "who": "Russia",
+     "wp": "https://en.wikipedia.org/wiki/Russia",
+     "sector": "Governmental",
+     "sat": "Kosmos 2175",
+     "rocket": "Soyuz-U",
+     "site": "Plesetsk, Russia",
+     "date": "21 January 1992",
+     "dk": 19920121
+    },
+    {
+     "no": "9",
+     "nk": 9,
+     "who": "Iran",
+     "wp": "https://en.wikipedia.org/wiki/Iran",
+     "sector": "Governmental",
+     "sat": "Omid",
+     "rocket": "Safir-1A",
+     "site": "Semnan, Iran",
+     "date": "2 February 2009",
+     "dk": 20090202
+    },
+    {
+     "no": "10",
+     "nk": 10,
+     "who": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Italy",
+     "sector": "Governmental",
+     "sat": "LARES, ALMASat-1, Xatcobeo, UniCubeSat-GG, Robusta, e-st@r, Goliat, PW-Sat, MaSat-1",
+     "rocket": "Vega",
+     "site": "Kourou, French Guiana",
+     "date": "3 February 2012",
+     "dk": 20120203
+    },
+    {
+     "no": "11",
+     "nk": 11,
+     "who": "North Korea",
+     "wp": "https://en.wikipedia.org/wiki/North_Korea",
+     "sector": "Governmental",
+     "sat": "Kwangmyŏngsŏng-3 Unit 2",
+     "rocket": "Unha-3",
+     "site": "Sohae, North Korea",
+     "date": "12 December 2012",
+     "dk": 20121212
+    },
+    {
+     "no": "12",
+     "nk": 12,
+     "who": "South Korea",
+     "wp": "https://en.wikipedia.org/wiki/South_Korea",
+     "sector": "Governmental",
+     "sat": "STSat-2C",
+     "rocket": "Naro-1",
+     "site": "Goheung, South Korea",
+     "date": "30 January 2013",
+     "dk": 20130130
+    },
+    {
+     "no": "13",
+     "nk": 13,
+     "who": "New Zealand",
+     "wp": "https://en.wikipedia.org/wiki/New_Zealand",
+     "sector": "Private",
+     "sat": "Humanity Star",
+     "rocket": "Electron",
+     "site": "Mahia LC-1A, New Zealand",
+     "date": "21 January 2018",
+     "dk": 20180121
+    },
+    {
+     "no": "14",
+     "nk": 14,
+     "who": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Germany",
+     "sector": "Private",
+     "sat": "CyBEEsat, TriSat-S, Platform 6, FramSat-1, SpaceTeamSat1, Let It Go",
+     "rocket": "Spectrum (rocket)",
+     "site": "Andøya Space",
+     "date": "5 September 2026",
+     "dk": 20260905
+    }
+   ]
+  },
+  {
+   "id": "tr-first-orbit-partial",
+   "heading": "A partial contribution",
+   "note": "The article’s note: Italy had contributed to an orbital launch system before its own launch in 2012.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "who",
+     "label": "Country"
+    },
+    {
+     "k": "sat",
+     "label": "Satellite"
+    },
+    {
+     "k": "rocket",
+     "label": "Rocket"
+    },
+    {
+     "k": "site",
+     "label": "Launch site"
+    },
+    {
+     "k": "date",
+     "label": "Date (UTC)"
+    }
+   ],
+   "rows": [
+    {
+     "who": "Italy",
+     "sat": "San Marco 1",
+     "rocket": "Scout-X4",
+     "site": "San Marco platform, Kenya",
+     "date": "15 December 1964"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "cosmos-space-telescopes.html",
+   "Space Telescopes"
+  ],
+  [
+   "solar-system.html",
+   "The Solar System"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Timeline of first orbital launches by country",
+   "https://en.wikipedia.org/wiki/Timeline_of_first_orbital_launches_by_country"
+  ]
+ ]
+}

@@ -10,6 +10,8 @@ HOOKS = {
  'cosmos-impact-craters': 'Vredefort in South Africa is about 160 km across and about 2,023 million years old. Where did the other rocks from space land?',
  'cosmos-space-telescopes': 'The first telescope in this list went into space in July 1965. How many are still working?',
  'cosmos-largest-stars': 'The biggest radius in the Milky Way list is about 1,840 times the Sun\u2019s. Which stars come close?',
+ 'cosmos-brightest-stars': 'Sirius shines at magnitude \u22121.46, the brightest star in the night sky. Which 93 stars follow it?',
+ 'cosmos-first-orbital-launches': 'Sputnik 1 reached orbit on 4 October 1957. Which countries followed on rockets of their own?',
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',
  'nobel-science-history': 'Marie Curie is the only person to win Nobel Prizes in two different sciences. Who else has won the prize twice?',
@@ -101,6 +103,8 @@ HOOKS = {
  'connections': 'Ideas link people who never met. How is a fact connected to everything around it?',
  'discovery-crossroads': 'Some places sit where trade, languages and ideas cross. Which crossroads changed the world?',
  'exam': 'Testing yourself is one of the best-studied ways to remember what you learn. How much do you know?',
+ 'lib-best-selling-books': 'A Tale of Two Cities has sold more than 200 million copies. Which other books passed 100 million?',
+ 'lang-most-spoken': 'About 1,493 million people speak English, most of them as a second language. Which languages come next?',
  # 09 At the Table
  'michelin': 'The first Michelin Guide, in 1900, was a free booklet for French motorists. How did it become the world\'s best-known restaurant guide?',
  'flavour-lab': 'Most of what we call flavour comes from smell, not taste. How do flavours combine?',
