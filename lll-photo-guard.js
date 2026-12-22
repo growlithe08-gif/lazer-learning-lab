@@ -68,7 +68,8 @@
     var fig=img.closest&&img.closest('figure.hl-photo-slot');
     img.classList.remove('lll-awaiting','lll-noslot'); img.hidden=false; img.__lllFired=0; img.alt=img.dataset.lllAlt||''; delete img.dataset.lllMissing;
     img.removeAttribute('width'); img.removeAttribute('height'); rawSet(img,url);
-    if(fig&&fig.parentNode){ img.classList.add('hl-photo'); fig.parentNode.replaceChild(img,fig); }
+    /* 23 Dec 2026: the photo stays inside its figure, so the figure (not the card around it) is the photo's frame */
+    if(fig&&fig.parentNode){ img.classList.add('hl-photo'); fig.classList.remove('hl-photo-slot'); fig.classList.add('hl-photo-frame'); fig.removeAttribute('data-slot'); }
     else { var n=img.nextElementSibling; if(n&&/awaiting verified photo/i.test(n.textContent||'')&&n.tagName!=='IMG')n.remove(); }
     [].slice.call((img.parentNode||document).querySelectorAll('figcaption')).forEach(function(c){ if(/^awaiting verified photo/i.test((c.textContent||'').trim()))c.remove(); });
   }

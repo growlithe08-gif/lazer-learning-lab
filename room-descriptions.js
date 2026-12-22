@@ -155,6 +155,21 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Slide a window across more than four millennia. Every stop comes from the Time Machine’s existing catalogue — compare two moments and see the span between them.",
     youWill: ["Move the corridor window through time", "Compare two historical stops", "Open source-backed event notes"]
   },
+  "wrestling.html": {
+    wing: 6, title: "Professional Wrestling Hall",
+    summary: "The roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
+    youWill: ["Search more than 5,700 wrestlers and see every title they held", "Read the WWE Hall of Fame class by class", "Learn the rules of 30 match types, each with a checked notable match"]
+  },
+  "ufc.html": {
+    wing: 6, title: "UFC Championship Room",
+    summary: "Every Ultimate Fighting Championship belt: today's champions, each division's full lineage with reign lengths and defences, and the records of Makhachev, Khabib, Cormier and McGregor.",
+    youWill: ["See who holds every UFC belt today", "Follow each division from its first champion", "Compare the records of four great champions"]
+  },
+  "athlete-registry.html": {
+    wing: 6, title: "Athlete Registry",
+    summary: "A registry of more than 280,000 athletes from published datasets: Wikidata, the Chadwick Baseball Bureau register and F1DB, one sport and one letter at a time.",
+    youWill: ["Browse sixteen lists, from MLB to Olympic medallists, one letter at a time", "See every MLB player and Formula One driver", "Follow a name to its Wikipedia, Wikidata or People registry entry"]
+  },
   "conquerors.html": {
     wing: 2, title: "Conquerors, Empires & Great Campaigns",
     summary: "Twenty-eight rulers and commanders on one world map, with their peak territory, armies, funding, death tolls, reforms, harms, falls and deaths, all from cited sources.",

@@ -89,3 +89,13 @@
 @media (max-width:640px){.cq-m-two{grid-template-columns:1fr}.cq-main select{min-width:0;width:100%}.cq-compare-pick label{flex:1 1 100%}.cq-cmp tbody th{width:28%}.cq-cmp th,.cq-cmp td{padding:.55rem .5rem;font-size:.86rem}}
 @media (prefers-reduced-motion:reduce){.cq-card,.cq-chip,.cq-pick,.cq-modal-card,.cq-dot{transition:none}}
 .cq-main .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 23 Dec 2026: lands ruled by the selected leader */
+.cq-map .cq-terr{fill:rgba(216,180,106,.34);stroke:#d8b46a;stroke-width:.7;stroke-linejoin:round;pointer-events:none;animation:cqTerr .35s ease-out}
+@keyframes cqTerr{from{opacity:0}to{opacity:1}}
+.cq-terr-note{margin:.6rem 0 0;font-size:.92rem;line-height:1.5;color:#cfd6e4}.cq-terr-note small{display:block;color:#9aa6bb;margin-top:.2rem}
+.cq-terr-note a{color:#d8b46a}.cq-swatch{display:inline-block;width:.9em;height:.9em;margin-right:.4em;vertical-align:-.1em;background:rgba(216,180,106,.5);border:1px solid #d8b46a;border-radius:2px}
+@media (prefers-reduced-motion:reduce){.cq-map .cq-terr{animation:none}}
+/* while a leader is selected, the other circles step back so the shaded lands read */
+.cq-map.has-sel .cq-dot:not(.is-on){fill:rgba(216,180,106,.06);stroke-opacity:.45}
+.cq-map.has-sel .cq-dot.is-on{fill:rgba(216,180,106,.12)}

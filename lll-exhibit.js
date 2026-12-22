@@ -1,7 +1,7 @@
 /* T16 exhibit layer: every room opens like its own exhibit inside the shared toy-diorama museum.
    - An entrance band with the room's Blender diorama, a wall label (wing, exhibit number, masters)
      and the wing's own pattern and accent, tinted per room.
-   - T21: the Room Master and the Wing Master stand on the entrance's Welcome Plinth; tap either to talk (NPC dialogue).
+   - T21: the Room Curator and the Wing Director stand on the entrance's Welcome Plinth; tap either to talk (NPC dialogue).
    - A short "now entering" card the first time a room is opened in a visit (skipped for reduced motion).
    Loaded by museum-cast.js; the frozen pages are left alone. */
 (function () {
@@ -48,15 +48,15 @@
     sec.className = 'lx-band'; sec.setAttribute('aria-label', 'Exhibit entrance'); sec.setAttribute('data-wing', w);
     sec.style.setProperty('--lx-a', acc);
     var masters = [];
-    if (room && here !== 'wing-experiences.html') masters.push({ kind: 'room', who: room, slug: slugOf(room.f), label: room.name + ', Room Master' });
-    if (wing) masters.push({ kind: 'wing', who: wing, slug: 'wing-' + wing.n, label: wing.name + ', Wing Master' });
+    if (room && here !== 'wing-experiences.html') masters.push({ kind: 'room', who: room, slug: slugOf(room.f), label: room.name + ', Room Curator' });
+    if (wing) masters.push({ kind: 'wing', who: wing, slug: 'wing-' + wing.n, label: wing.name + ', Wing Director' });
     /* T24: Atrium and Visitor Services rooms (no wing) and the default wing-experiences page get Beam, the Chief Guide */
     if (!wing && C.beam) masters.push({ kind: 'beam', who: { name: 'Beam' }, slug: 'beam', label: 'Beam, Chief Guide' });
     sec.innerHTML = '<div class="lx-stage"><div class="lx-motif" aria-hidden="true"></div>' +
       '<img class="lx-diorama" data-no-reveal src="' + art + '" alt="" width="720" height="480" decoding="async">' +
       '<div class="lx-plaque"><p class="lx-kick"><img class="lx-crest" data-no-reveal src="assets/t16/icon/wing-' + w + '.webp" alt="" width="28" height="28">' + (w ? 'Wing ' + ('0' + w).slice(-2) + ' · ' + esc(WN[w]) : esc(WN[0])) + (no ? ' <span>Room ' + ('0' + no).slice(-2) + ' of ' + of + '</span>' : '') + '</p>' +
       '<p class="lx-title">' + esc(title) + '</p>' +
-      '<p class="lx-who">' + masters.map(function (m) { return '<button type="button" class="lx-meet" data-i="' + masters.indexOf(m) + '">Talk to ' + esc(m.who.name) + '<small>' + (m.kind === 'room' ? 'Room Master' : m.kind === 'beam' ? 'Chief Guide' : 'Wing Master') + '</small></button>'; }).join('') + '</p></div>' +
+      '<p class="lx-who">' + masters.map(function (m) { return '<button type="button" class="lx-meet" data-i="' + masters.indexOf(m) + '">Talk to ' + esc(m.who.name) + '<small>' + (m.kind === 'room' ? 'Room Curator' : m.kind === 'beam' ? 'Chief Guide' : 'Wing Director') + '</small></button>'; }).join('') + '</p></div>' +
       '<div class="lx-floor"></div></div>';
     var host = document.querySelector('main') || document.body;
     var anchor = host === document.body ? (document.querySelector('body > header') || null) : null;
@@ -86,7 +86,7 @@
      A room whose page now redirects into a section of another room keeps its master: the master stands on a small
      plinth at that section. animal-atlas.html redirects to the Field Guide Zoo's A–Z view (animals.html#az), so
      Gwen Ormsby greets visitors just above the zoo, with a link into the A–Z directory. */
-  var GUIDES = { 'animals.html': [{ room: 'animal-atlas.html', at: '#zoo500', title: 'Zoo A–Z directory', role: 'Room Master · Zoo & A–Z Guide', href: '#az', go: 'Open the Zoo A–Z' }] };
+  var GUIDES = { 'animals.html': [{ room: 'animal-atlas.html', at: '#zoo500', title: 'Zoo A–Z directory', role: 'Room Curator · Zoo & A–Z Guide', href: '#az', go: 'Open the Zoo A–Z' }] };
   function guides() {
     var C = window.LLL_CAST, list = GUIDES[here] || [];
     list.forEach(function (g) {
@@ -105,7 +105,7 @@
   }
 
   /* ---------- T21: masters on the Welcome Plinth ----------
-     The Room Master and the Wing Master stand together on the entrance plinth instead of pacing across the text.
+     The Room Curator and the Wing Director stand together on the entrance plinth instead of pacing across the text.
      Illusion of Life: idle breathing (CSS), blinking, a friendly wave with anticipation and follow-through,
      and now and then a squash-and-stretch step in place. Reduced motion: a still standing pose. */
   var T21 = 'assets/t21/cast/', FR = { idle: 0, blink: 1, wave: 2, a: 3, b: 4 };

@@ -43,3 +43,13 @@ body.bx-open{overflow:hidden}
 .bx-reigns{margin:0;padding:0;list-style:none;columns:2 260px;column-gap:1.5rem}.bx-reigns li{break-inside:avoid;padding:.2rem 0;color:#eaf5fc}.bx-reigns small{color:#aec5d4}.bx-ry{display:inline-block;min-width:6.4em;color:#e8c56a;font-variant-numeric:tabular-nums}
 .ath-reigns{padding-left:1.1rem;line-height:1.7}
 @media(max-width:560px){.bx-yearrow{grid-template-columns:1fr}}
+/* 23 Dec 2026: world champions of every belt */
+.bb-wrap{overflow-x:auto;border:1px solid rgba(216,180,106,.25);border-radius:12px;margin-top:.6rem}
+.bb-table{width:100%;border-collapse:collapse;font-size:.93rem}
+.bb-table th,.bb-table td{text-align:left;padding:.5rem .65rem;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+.bb-table th{font-size:.84rem;opacity:.8}
+.bb-table a{color:#d8b46a}
+.bb-belt{display:inline-block;margin:0 .2rem .2rem 0;padding:.08rem .5rem;border-radius:999px;border:1px solid rgba(216,180,106,.5);font-size:.78rem;white-space:nowrap}
+.bb-more{margin-top:.7rem;min-height:44px;padding:.45rem 1rem;border-radius:10px;border:1px solid #d8b46a;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.bb-more:active{transform:scale(.97)}
+.bb-src{font-size:.85rem;opacity:.8}

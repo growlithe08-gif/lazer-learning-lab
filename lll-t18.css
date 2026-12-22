@@ -73,7 +73,7 @@ html.t18-has-band .lll-wing-label{display:none!important}
 .cast-hi{max-width:min(360px,calc(100vw - 24px))!important;padding:10px 12px!important;font-size:.84rem!important;border-color:rgba(216,180,106,.4)!important;background:var(--t18-surface)!important}
 .cast-hi .cast-hi-a{display:flex;flex-wrap:wrap;gap:6px}
 .cast-hi .cast-hi-a button{font-size:.78rem!important;padding:5px 10px!important;min-height:32px}
-/* Only one guide speaks at a time: Beam's tip waits while a Room Master says hello. */
+/* Only one guide speaks at a time: Beam's tip waits while a Room Curator says hello. */
 body:has(.cast-hi) .lab-assist-bubble{display:none!important}
 .lab-assist-bubble{max-width:min(260px,calc(100vw - 120px))}
 

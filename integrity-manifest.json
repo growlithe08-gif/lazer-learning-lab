@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1277,
+"count": 1289,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -15,8 +15,8 @@
 "sha256": "be7b766e38f85a3884f6cbec88191ad22ce979b1ea94bfd04c051987d4b8d2b6"
 },
 "about.html": {
-"bytes": 12122,
-"sha256": "0c43cea735e56f1b9503d878eff464ccbc89ae852d1b2c218470fe575395989a"
+"bytes": 12123,
+"sha256": "7e754fb65fc29bf077175c1ee102846375fe5a9ef837a58407203474d9a006ef"
 },
 "accessibility-lab.css": {
 "bytes": 9211,
@@ -302,6 +302,14 @@
 "bytes": 11346,
 "sha256": "d4acb21685a56451b0cf4f57dbbd1379dea8b2614f5da84fa3809c7dd406486d"
 },
+"athlete-registry.html": {
+"bytes": 10070,
+"sha256": "3b532be9ff312306f485f7850ef632efad2c9ef135fe201f2331c4ad2619eae8"
+},
+"athlete-registry.js": {
+"bytes": 7239,
+"sha256": "ee44e075bcf005d27d279fe9694d3b4c7be4091be8ec0d6d7b62865e74171993"
+},
 "athletes.js": {
 "bytes": 65144,
 "sha256": "fc781b1ebf9ab7acb673035a3ae580b0a2bcfdabb452e3bd8fe3a607746c51dc"
@@ -347,8 +355,8 @@
 "sha256": "c92db8d4c7a6c72381e51f37d60ba0b55d1674398ac3f03cdd4cdc89730a0f82"
 },
 "atrium-wings-data.js": {
-"bytes": 6348,
-"sha256": "fadb969617187f1e058d399b2b9d67a45cc84771d14f38865de662a4b62f955c"
+"bytes": 6491,
+"sha256": "e5a9a190a4356fca7e639ff673dc914695066e8992a5881e23e0bfb13ccd37d2"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -779,8 +787,8 @@
 "sha256": "73017322e233f5263aea878010519d3c2dc8f867eb79fca5e2385d6fc8128884"
 },
 "beam-brain.js": {
-"bytes": 24964,
-"sha256": "4bf646630a5db734c8965fd30d47f77f1094535f6ca909dcaf305577d5131a71"
+"bytes": 25038,
+"sha256": "92d7c042f267ea09beaae54d87e64f06e42ea7dc5d36325ab183dcbb49664161"
 },
 "beam-config.js": {
 "bytes": 1858,
@@ -789,6 +797,10 @@
 "beam-crosswing-bench.js": {
 "bytes": 364563,
 "sha256": "097809ba4abeb7d675a3bf6e045055505c6aa48dc7b3895039f6b992484cd1c9"
+},
+"beam-crosswing-circuits.js": {
+"bytes": 13306,
+"sha256": "a1faad3359eca02411d1359babd9297ae65eda849cd308c61be1e5fb19a98b75"
 },
 "beam-crosswing-data.js": {
 "bytes": 192355,
@@ -807,12 +819,12 @@
 "sha256": "70c67b22f3e570a8d88d433410b159e04774873bf8feb220eef4fadf7e65942e"
 },
 "beam-guide.js": {
-"bytes": 77279,
-"sha256": "d1237a6fe835c41ba240607eb54b9e7b49cd79795ade06f763fef320b79bb877"
+"bytes": 79600,
+"sha256": "b649f29363f3bc54fc24c4a108cbfb83a3b6af6bfa9cea3b06082046f9e12772"
 },
 "beam-high19.css": {
-"bytes": 11053,
-"sha256": "11dfe97c6e803313b3b7675007e93179107e02c24925ce45c870d6655153411e"
+"bytes": 11056,
+"sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
 "bytes": 581512,
@@ -879,12 +891,12 @@
 "sha256": "c63891bc229c98580f30cb937e9da04dc668c8760fa9f839a7666ab7360c6201"
 },
 "boxing-championship.css": {
-"bytes": 6630,
-"sha256": "7e7118463411527e78a464774ed167283b87daea2a42c4e8c7fb0ceec95f3b8f"
+"bytes": 7458,
+"sha256": "a3151c4ab5bde4a0b7a172ccc99f098cf25936f8bf19f18c2749071c2cc01366"
 },
 "boxing-championship.html": {
-"bytes": 9753,
-"sha256": "ad13ea734d66fa7afa29197824ecd15c5dfdbea4008a827fc70d3f7f3081e225"
+"bytes": 11393,
+"sha256": "0125f6fc55e33ba8a2903c561edba43c6695be742e6aca5c8d8d025979456c3b"
 },
 "boxing-championship.js": {
 "bytes": 8813,
@@ -893,6 +905,14 @@
 "boxing-data.js": {
 "bytes": 12944,
 "sha256": "a3c50822234e03c5065e47d87bf9592a9f7b3fb411242a75e398a8690de5e1a9"
+},
+"boxing-world-titles-data.js": {
+"bytes": 209482,
+"sha256": "f027913326eba973c47ce568f6def7d5d00af95ff31e32d6aa807a432dcf4032"
+},
+"boxing-world-titles.js": {
+"bytes": 3191,
+"sha256": "ce21c41066508f83c8a09258e3e374f11b36426818c273d383ed383d7e7d9ddf"
 },
 "brackets-data.js": {
 "bytes": 70054,
@@ -915,8 +935,8 @@
 "sha256": "3d8714335948eb594988fda7291b82ae231d2adae3f0db217a1ff844df7e729d"
 },
 "bundesliga.html": {
-"bytes": 15235,
-"sha256": "95b27465386557e7aee3bb45920792300525a154838f05e6d5b805d53f8b29d4"
+"bytes": 15283,
+"sha256": "e3ef7d73128e07a4bafd88d07eefdeeda8dc18353e33a4194eb3ce8f1fd8c7a2"
 },
 "champion-journeys.css": {
 "bytes": 4795,
@@ -939,8 +959,8 @@
 "sha256": "7befc63753fb3e0ad399a74ea9ec5ce325227e7d71d89811595cf44c94b1ed96"
 },
 "chess.html": {
-"bytes": 14486,
-"sha256": "ab0917f4f3a71e0561f3b7ba9eaff38cbb48da4341daf16d9e9c5dc66dc0ef2e"
+"bytes": 14534,
+"sha256": "87d15110db08852c2f2732ad2cc7468ea33adf2c90f80328f7233a61bda4c240"
 },
 "chronicle-chamber.css": {
 "bytes": 5074,
@@ -1031,16 +1051,16 @@
 "sha256": "ebab2b36004b4cdcb2705872d773bd8d6f966a345c5f679570137f456f2ace5a"
 },
 "city-isometric.html": {
-"bytes": 9450,
-"sha256": "3c0f669e391f172a1996f05c7de80b0dac77221bc97ea37753ffbc4eb51fd5a1"
+"bytes": 9456,
+"sha256": "29bc769c885a234308de3f0de7af7fcb88965aaecc37d81d85549d9a555c8a30"
 },
 "city-walk.css": {
 "bytes": 3045,
 "sha256": "594188cdd9d41d3146a6ac7e7b65469b3e2c14850a03532b418f82fe818f200d"
 },
 "city-walk.html": {
-"bytes": 6806,
-"sha256": "181ba81471f709ccfb19f9f1be6930ebdf948a57ba0a9916121f7ee364f12a06"
+"bytes": 6812,
+"sha256": "3cf8cbf88cceeaf254f3ab8690b860b769eeaa922f37d529817c3204f43d94cc"
 },
 "city3d.js": {
 "bytes": 13519,
@@ -1094,17 +1114,21 @@
 "bytes": 67776,
 "sha256": "00b1a55b78cf78b48761da2a44a303d115568f67a917083df5145adb0d7c806e"
 },
+"conquerors-territories.js": {
+"bytes": 91293,
+"sha256": "8a03c41bf81da438a6b31fd0ffaa49f3f7ec91c026270562a0bb6c532ec6bce0"
+},
 "conquerors.css": {
-"bytes": 8922,
-"sha256": "26d55021dea58c4b456e1573eb69b061778563bc72850e72868929539454df92"
+"bytes": 9819,
+"sha256": "c66e57ed5f479605d7e966efc586570ca5067d485ae42b86431b2074b9920c7b"
 },
 "conquerors.html": {
-"bytes": 11018,
-"sha256": "8dbee343c1e40478eb32b4f9f3ef2711957dded84b8b1c4fed0f3de0871ebc2a"
+"bytes": 11107,
+"sha256": "2ad0580a9ebfc55905f7e9a8288c5f7e3dbef5bad4284530525359d5131b6def"
 },
 "conquerors.js": {
-"bytes": 11858,
-"sha256": "18c58644cbd549eb1863bcaae29b59a9254ca59b22e9ecd1a3973e347ea18ebb"
+"bytes": 13645,
+"sha256": "7d0b4dbd7623edad655d4414c21221d94b8bb489bca5580f9052933660ed12ef"
 },
 "constellation-data.js": {
 "bytes": 9292,
@@ -1223,8 +1247,8 @@
 "sha256": "21035512362b149d33dd3f8e982611b55373cc0e039ae910ac2570df47070c9e"
 },
 "cricket.html": {
-"bytes": 15117,
-"sha256": "57e59c4c0d5bd6c8ec32a5448ad204961bbd7b0c10a36095d325204df3070247"
+"bytes": 15165,
+"sha256": "0142fb41bd17fcbc942a12bd8556cc85c16dc0871fb070ec4cee986867caf867"
 },
 "cross-wing-rebrand.css": {
 "bytes": 883,
@@ -1243,8 +1267,8 @@
 "sha256": "0234b9386f0fe3dfe6b8c99eb53fbf1c82e9a81454b620fbeb5fa82bb18b4e69"
 },
 "curator-cvs-data.js": {
-"bytes": 138130,
-"sha256": "2d4c16873c2bd233c49e0c0261d1a175a3c798cca141c6a1f3c2f87abf415211"
+"bytes": 138140,
+"sha256": "fe3a8963c2b077e49d252cef86bfcad0e18d0c4cf8cf317de8459a0e29db5aa0"
 },
 "curator-placards-data.js": {
 "bytes": 43415,
@@ -1263,12 +1287,12 @@
 "sha256": "f419f7b72c98224c58261b7e21263da49ec74fd54a0ba341b8dd2730aaf527d3"
 },
 "curators-data.js": {
-"bytes": 4695,
-"sha256": "0747714664a372693d1d5d050057b5afee493e10ed781cbe4e00d1f8b1f2b9d0"
+"bytes": 4696,
+"sha256": "d6f4450952aea5aa637add6a61db78d4b38ed02ea19b18c19fa0c7292066e52c"
 },
 "curators.html": {
-"bytes": 5175,
-"sha256": "c713e36a217a2f9f971070ed78cf25364059683afe7911b611a97d1fdafd0b6d"
+"bytes": 5178,
+"sha256": "7b83d235705f9c83203779df51b125aa070164bb04598d50916daa235bf43f1f"
 },
 "curriculum.css": {
 "bytes": 2820,
@@ -1279,8 +1303,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 727000,
-"sha256": "0dbfc2fc8fb21bcab9180548d7d12dfd5fd153c02fdc38cceb69da6b35f4ea45"
+"bytes": 730107,
+"sha256": "e44e3b22dea3773a534f581672a4241129b90ca70d9946a7088ef1d880c6c6a2"
 },
 "departures.html": {
 "bytes": 8035,
@@ -1391,8 +1415,8 @@
 "sha256": "59ba1442950efeb4048076a072295c62d363038310c7b4126eb140eeff2b3bc5"
 },
 "efl.html": {
-"bytes": 8407,
-"sha256": "422fb583ec30b0508e7bc9b2e482e53e4d106e059506150662e5b7186a773f18"
+"bytes": 8455,
+"sha256": "3287675f890400837e9a729c2b056f9feb35e7ec37a73042b91738f41bdd46b4"
 },
 "element-discoverers-data.js": {
 "bytes": 12483,
@@ -1512,7 +1536,7 @@
 },
 "f1-circuits-alltime.js": {
 "bytes": 9094,
-"sha256": "f79cecd023406652c05ce177a7976f92f6a777870daf206eeaae3d1378f219b4"
+"sha256": "8da4e5169e4231ff6658a89969bc8a48cc808ab94adb14952d5eaa6bac13ccea"
 },
 "f1-databank-data.js": {
 "bytes": 463349,
@@ -1691,8 +1715,8 @@
 "sha256": "77626713ff619b3f07fce615861b3efd1acd0b9033e263d7f3b93c9924746250"
 },
 "fifa-world-cup.html": {
-"bytes": 15318,
-"sha256": "76de34e296ecdad70a3a0bb29f9fad64b2ce892b0b0bb2b196a55e7c82b89453"
+"bytes": 15353,
+"sha256": "921cbf1ce085687375b51fea8d9c211483acee01d8385c086a85fd113042d586"
 },
 "figure-bios.js": {
 "bytes": 29443,
@@ -1979,8 +2003,8 @@
 "sha256": "8e5bec8c656b2f030e0839bd841ef41864ecb5b98bb6194c3ebf15ea65a2b641"
 },
 "index.html": {
-"bytes": 23522,
-"sha256": "09f7951bc885aaca3d8f6f3264bc2a6faf7edab989f1533f3edf7bfc0a9853a3"
+"bytes": 23547,
+"sha256": "4077587df926d75ee79a845d80b1764d3f4ab7053c4e6f92c205bbc77a6027fa"
 },
 "innovation-workshop.css": {
 "bytes": 3438,
@@ -2027,8 +2051,8 @@
 "sha256": "a13baba87e8b5bb01d45945bcb3f55f2443adb39bd8d73bb089dd20962f97c9e"
 },
 "la-liga.html": {
-"bytes": 15279,
-"sha256": "0770a7f4fa4b88cfeac96c9ad0775b672c891530ca65b176c0ecb79ceb98885f"
+"bytes": 15327,
+"sha256": "595fb35f448629ead20802bee3ec12eb70f61bb26c7c63c92463ffffcce92466"
 },
 "lab-assistant.js": {
 "bytes": 63574,
@@ -2051,8 +2075,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 13753,
-"sha256": "3c6aa86706dc9df0579c8b48a760dbc40dc277a1200154a64772609a6a92c486"
+"bytes": 14042,
+"sha256": "e810a5552343fb13b15fcd77989b82f0a754737e271802320c287f8b5a48bb4c"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2147,8 +2171,12 @@
 "sha256": "f7683dc3de9dceb7ca2fc513b58f70fa48063f9392404a7132213300061af360"
 },
 "ligue-1.html": {
-"bytes": 15186,
-"sha256": "1f7cd38424732eebf3ef6644d2d971aec03d9ff5e4d91ef4de78567ba95c2d48"
+"bytes": 15234,
+"sha256": "3a9ad82348f4e4b08eca5a656c119a25cb6aed90700f93a233a01f1dd101fbe4"
+},
+"lll-arena.css": {
+"bytes": 6203,
+"sha256": "82fbd769331e46c5547fc8140ebfa1a586f3216b1521a26461aeb5d535e7561e"
 },
 "lll-athlete-links.js": {
 "bytes": 4396,
@@ -2167,8 +2195,8 @@
 "sha256": "37c7081d33b5c730dc3d571b7debddf0ada07b040d92deeafa120bb4653f79b3"
 },
 "lll-campus-walk.js": {
-"bytes": 27906,
-"sha256": "8658e20baa3d165399912f246eec6c2e25daa099b94e6647f428a73e3ce1e6c6"
+"bytes": 27919,
+"sha256": "8b1d0db6bf785a7f75b7bb25643e51cf33f9728b70c8ecbf9389fb609b124dde"
 },
 "lll-campus.css": {
 "bytes": 6854,
@@ -2188,7 +2216,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "b2e2380484032b702ec3cf6de125a7d00a988b4e7bbe2822321e5da85e285a59"
+"sha256": "0fcc1d0ba473dc8317635bb5ca3c47a99e618372ec34495010e425089c1f5c31"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2247,8 +2275,8 @@
 "sha256": "2a9cdb3c0dee266c7c37c924c4639cfc41b9fbaa058f84f82ffcfa95e7d4d28a"
 },
 "lll-exhibit.js": {
-"bytes": 19014,
-"sha256": "e747b860a1f4d580db31c30b301282e4a6eefcac532b5775798ac593857c77f6"
+"bytes": 19027,
+"sha256": "3787cd19eeacde1e96c09108de2dd50521a2148231493d291fedd3f37b899f9e"
 },
 "lll-extra-awards.js": {
 "bytes": 8362,
@@ -2271,8 +2299,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 80818,
-"sha256": "3244a3e793003cbaa4e012661bce50203540f25a2ffa7cc105e266f4a1150fcb"
+"bytes": 81139,
+"sha256": "7d461e719d036765db21d1648c3524c863bd3b015ab8482141ef291d8d968086"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -2303,8 +2331,8 @@
 "sha256": "b363825ccb9c99c5ec09c4beba0404ca16b1aad71c0333d3600d4ce8cd737b08"
 },
 "lll-masterchef.css": {
-"bytes": 1241,
-"sha256": "e3fb0927e318ebe441cc0aff257d45f1d8a7cad444873dd65e8f0a5440af4974"
+"bytes": 1231,
+"sha256": "864da604ecc1e8a5d8420db56b991e4ad274d855112ef2e86aa94ad20d5c05b7"
 },
 "lll-masterchef.js": {
 "bytes": 4484,
@@ -2323,8 +2351,8 @@
 "sha256": "d40451b5a0c6e3ffb16d3efbb467955bef209411c281d8e3c3c44517241b1ec8"
 },
 "lll-photo-guard.js": {
-"bytes": 15350,
-"sha256": "6d67e70372fdd70e3fadf0a64bc23798a18a5616f2b6520ab598b3c50916d7c4"
+"bytes": 15540,
+"sha256": "d6fedfe21db7eeccea3ec4eead4d527df673d6fee1a98caf2c82f090adfb2e87"
 },
 "lll-polish.js": {
 "bytes": 4830,
@@ -2363,8 +2391,8 @@
 "sha256": "24eeeb67435b92867bed39839b2ad0f15f5e554ca20d6f8dd4e6c326100a2fbd"
 },
 "lll-smart-fit.js": {
-"bytes": 11073,
-"sha256": "8bea372ace8f2e7d3accbad8a4b70ec3dde7179eb93402340032cd389a4473cb"
+"bytes": 11407,
+"sha256": "f13ec65f23e2c230cee660c7d419f7e2d3eb2aa34ced6c5192145944854ecadd"
 },
 "lll-sprites.js": {
 "bytes": 63900,
@@ -2379,8 +2407,8 @@
 "sha256": "b1d50d056ca01d501e8f3115d98331372346eca1d05fce8d94ec110b509532db"
 },
 "lll-t18.css": {
-"bytes": 7986,
-"sha256": "2e93d225f18a65f4261857195e0728c9b21f0084254fb6b4f928c36a15e5fb91"
+"bytes": 7987,
+"sha256": "bf98a6a9c6f245658a85fe9a170d5cd7313597da8a8ad8541fb872fc5b737963"
 },
 "lll-t18.js": {
 "bytes": 3494,
@@ -2391,8 +2419,8 @@
 "sha256": "50c9acedd1ba5c6b63dc557ebabcb5c4a0c2bf2d58026f39efe4158a768f6ccb"
 },
 "lll-t8dp-polish.css": {
-"bytes": 48279,
-"sha256": "05b82f1aa694a52e69a569205f9069b688d5b68d0439f17443903b2a9b99557b"
+"bytes": 48982,
+"sha256": "22bb7ed5dbf4e87db0b34b737e9de936a2b00f6eb6f468b91a2839641857ee75"
 },
 "lll-t8ds-edges.js": {
 "bytes": 1290,
@@ -2547,8 +2575,8 @@
 "sha256": "c8a9872b8546078b127320de9405cfaa35f959fd68da382be832c595ca765b96"
 },
 "masters.html": {
-"bytes": 928,
-"sha256": "344b46b853270b1cafe101f8d6785712f4dd882cd15538763499b147600e1e5d"
+"bytes": 934,
+"sha256": "b1362e819a5ac76f383d67bfd7152b4b6988db6be762eea2a3b9cbb8d2dcd3ce"
 },
 "mega-institute.css": {
 "bytes": 8646,
@@ -2807,8 +2835,8 @@
 "sha256": "6e12e0e2d61f8eda7aa9a59f19b21d22ab84e5f5c699bf91502687cf00825430"
 },
 "mlb.html": {
-"bytes": 14823,
-"sha256": "e95379844cf77215a0f9db3061c91142c3dad05702e5045cc92676e1b756d7bf"
+"bytes": 14871,
+"sha256": "cdf466cd2b79a5fd01c154b6fc60afaeb36d23aacfe7ad079a3539514204d005"
 },
 "moments.html": {
 "bytes": 8468,
@@ -2843,20 +2871,20 @@
 "sha256": "54f5ab66cbb6925f32a9e41de0d716ae3c02aad891104f7f3c049f17f9467bbc"
 },
 "motogp.html": {
-"bytes": 15508,
-"sha256": "b91199401b3736dfa5d8c3812e9f5ca1e5ff6f3ef6a3b3e5d26f0a9dc1bffde9"
+"bytes": 15556,
+"sha256": "111c360179e5111b7f8a195352ae0e5971da491ce6448e7a06840c08473e9b85"
 },
 "museum-cast-data.js": {
-"bytes": 53418,
-"sha256": "2611e0cd3ac2486f4a7f5fd56cf1ed1abc0e804671128423c8117cdc24382c26"
+"bytes": 54685,
+"sha256": "96e72f263ad2b10438c5c01883c5a769e119511bb4013eca661110ab79fbb8ac"
 },
 "museum-cast.css": {
-"bytes": 8929,
-"sha256": "d53b0196f82983477d0346561c693a265e3319e88074f3c62dfad86d04fa50ec"
+"bytes": 8931,
+"sha256": "d8057d5fa58ae9934d124de54cacb6319ebfb98fab0e8d8e7507c04882dcb3ac"
 },
 "museum-cast.js": {
-"bytes": 35243,
-"sha256": "b31e2082963908eb8ef06db7eeb3100528b017e853a582f105d5b7e3f635db5e"
+"bytes": 35259,
+"sha256": "44c9cc8cef8091f7acb68cfc924563402a193ad5952e9d1c5309ce89e1ea91f1"
 },
 "museum-compass.css": {
 "bytes": 9460,
@@ -2959,8 +2987,8 @@
 "sha256": "44ea14485c3b26745de5fb23282d10a775185e02123d378052e14ca6611b2a0d"
 },
 "museum-room-index.js": {
-"bytes": 44083,
-"sha256": "5ba3947ae87ceeb3f1c24fec8795689dd696c08a799c272967a3eb548f848a1c"
+"bytes": 45002,
+"sha256": "03e480b4cfa4d5a8a187b524f869567f6efed5de3533a485650b89d9c70797d9"
 },
 "musicals-awards-data.js": {
 "bytes": 9642,
@@ -3043,12 +3071,12 @@
 "sha256": "2f2cc01a7c2f28506b747cfa91616a56c0ca3b742db5e629e6e91fa458fdf620"
 },
 "nba.html": {
-"bytes": 15112,
-"sha256": "607948210a9566929c84494a94d14cd664b550caea6a2eab90d6d962d56164fe"
+"bytes": 15160,
+"sha256": "6c5e55d2f808b4d214f7d0ca0cb2ab3244a0378d9e45f844f743ebef8955bd5b"
 },
 "nfl.html": {
-"bytes": 14967,
-"sha256": "0acfee5f60a2992972008c99d18004318ca05db3c42c30b4b221ad43b8861fa5"
+"bytes": 15015,
+"sha256": "9672956c60953acb1db2fde61e5c41b9858226e639412e9f8de9a2886fa21f98"
 },
 "nhl-data.js": {
 "bytes": 18479,
@@ -3063,8 +3091,8 @@
 "sha256": "7a086d074cdf734aac8ed728c5872b35099b5a9ce508a474c6b3c568f5b16ec9"
 },
 "nhl.html": {
-"bytes": 12608,
-"sha256": "de9c4cf5675e6fc9578b32f51b1e589bd66ee908af0c673d1bea5258a7b2fdc9"
+"bytes": 12656,
+"sha256": "cc85747c2865f999cc0f835c3f70b4e21ff11af47c6cbc29d016db01b71746b0"
 },
 "nobel-hall.css": {
 "bytes": 1632,
@@ -3891,16 +3919,16 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 73040,
-"sha256": "421614f1cf13d90ae57c0cf2efaeb22df89630f162e5dde8aa8c54ce7195d944"
+"bytes": 75450,
+"sha256": "da81204421ee163cb0b6e7972a778fc8e31c7d9e783aeda7859e7a7cc4725498"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
 "sha256": "f116cae471a446fdf29d852f878fa73aa2edf7dc0f3643fb489f26b4dbd3a25e"
 },
 "npc-dialogue.js": {
-"bytes": 15021,
-"sha256": "b68b62a34d78f5c6aaab0024eb897e8624e3163051d3cf5e0b747fa95c8fa05e"
+"bytes": 15030,
+"sha256": "790b9ca4845d05b09dbd1c6c8ddb3e811332d509087aa8a7f5354bd31c1e8445"
 },
 "observatory.html": {
 "bytes": 8027,
@@ -3959,8 +3987,8 @@
 "sha256": "23838bc74527a45bd35da6c2a79749d577f839c33abba7e3c2c1f102c25b9d86"
 },
 "olympics.html": {
-"bytes": 14373,
-"sha256": "ac9e25cd3a1b9c5107cb6b21c874ad8a4cb1fb7769b4f62bca0bafe4ad8b3e94"
+"bytes": 14421,
+"sha256": "f4ea294dbd8611077d4ae51004a11d4172dfd04d2ddc59e14554a5112154c432"
 },
 "on-this-day.css": {
 "bytes": 2492,
@@ -4039,8 +4067,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 8403666,
-"sha256": "a409fdf596fb13c40e865101ffa46c38c16d69b19d2939c80a0748839099cb93"
+"bytes": 8565173,
+"sha256": "4f4317db6e7955397489c341528b9c151210897e0d8a483afed86b119cc9fdec"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -4083,12 +4111,12 @@
 "sha256": "c8f9c3a1b18415933e6919be36ac3d4a091ca9e7974aca82e3e731b5bba64004"
 },
 "policy.html": {
-"bytes": 32874,
-"sha256": "3ade4f89c8b83eefe8b70e2994d8e7a6e37edbd86c025852923a84e23a7d3cb0"
+"bytes": 33652,
+"sha256": "519d4a29dd00b6ce4e8e8e5dbf44164c482c4e296d4b260b95db20afd13e5490"
 },
 "premier-league.html": {
-"bytes": 15339,
-"sha256": "d51f48f6f3d4b194c3a9d80e60b6c0b44098ce6003939116298e610d9bf0fd90"
+"bytes": 15387,
+"sha256": "4c40cf25bfee1d5ae7274ed39ebaf6145204313242d07d1446935a22b9c6330d"
 },
 "privacy.html": {
 "bytes": 13355,
@@ -4155,8 +4183,8 @@
 "sha256": "180c57de3649e32cdba08f2b516ed847679376497988d814a49fa621af5e05af"
 },
 "room-descriptions.js": {
-"bytes": 16214,
-"sha256": "0e9a4e378a7e4e5e212a6f4f0f65bec42b010aea60e177fdff8afd7eb8191920"
+"bytes": 17578,
+"sha256": "f1c2eb869d24536e3aa737fbd0f0010928f8429f780a40f91e50ad647a5c5a55"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -4183,16 +4211,16 @@
 "sha256": "53e82cead0676ab28b640efc75062852da75249d872f41d3f245bb7967138db7"
 },
 "serie-a.html": {
-"bytes": 15182,
-"sha256": "73dba224c86865d6376f4c545d8b1d78b4067f3683f59ae3d1c7e26ea3def3ab"
+"bytes": 15230,
+"sha256": "d50ccbcd9c3908227ded749b44dfcb11bd5e9576e275f167e83031d59c8de685"
 },
 "session10-accessibility.css": {
 "bytes": 2077,
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 33399,
-"sha256": "2d339b2b93c1b6bb6d4adbcc841912e7ead00bf03365fa0aa4f926ee09075a5e"
+"bytes": 33866,
+"sha256": "9acdcaca17d2650ee3992f0516d83d0f22963f6117c27b70c1610a5b659d8415"
 },
 "solar-system.html": {
 "bytes": 7560,
@@ -4284,7 +4312,7 @@
 },
 "sports-data.js": {
 "bytes": 150183,
-"sha256": "92ed6d9f0e4327031acd9e424b9a2e9e5d702e1e49462c71dd4316355fb18234"
+"sha256": "358cc7aaa84862d2db6fbdd5b7e039e8fc857d6c32201d3f711b0e3cfc48c722"
 },
 "sports-deeplink.js": {
 "bytes": 3222,
@@ -4401,6 +4429,10 @@
 "sports-room.js": {
 "bytes": 2256,
 "sha256": "a807220bf825e252091603f51631d024196171d2b92ea423ba44ee79dba1864f"
+},
+"sports-rulebook.js": {
+"bytes": 4499,
+"sha256": "084bd73fa759b200d2663a8540f55eb8bc1057a100e2392aaf7f1150079bb75b"
 },
 "sports-sim-chess.js": {
 "bytes": 11000,
@@ -4535,8 +4567,8 @@
 "sha256": "497ae88af5dbb56ddabf2696ddf4629dafd693d13a7f8e0913b61abd8dd6f766"
 },
 "syllabus-index.js": {
-"bytes": 50534,
-"sha256": "263acb4f05262493ffd8164571f8a2bc01da05dd324c66cb6298e2555cefa5ce"
+"bytes": 51912,
+"sha256": "91f318c67bbc92755a0e5003317ed5e57031e79366f6d2fa8f765722e2cf212a"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -4551,8 +4583,8 @@
 "sha256": "3f1179f4b6320507296dbd760ca2437f2461e2d9a07b9bea5d1d69f4fde2d266"
 },
 "tennis.html": {
-"bytes": 15587,
-"sha256": "0d5931f6ac55ee1591612dccd2985ca1b96f36d42302f10b8a5640f82b99d617"
+"bytes": 15635,
+"sha256": "1618525328f86f7413877ca1be4a114e55dbd07cc058b4839205f5f621b4773e"
 },
 "terms.html": {
 "bytes": 13588,
@@ -4675,8 +4707,16 @@
 "sha256": "9022959bf91b51422964c9301e4910b91154e58d3641a673c42fd07aa975ab07"
 },
 "tour-de-france.html": {
-"bytes": 14337,
-"sha256": "d51ce756a8f048c6e1fc663859cc6fd9d5fb5d9de48f84796daf11b9f024d7ac"
+"bytes": 14385,
+"sha256": "deca2b86ed69995ca85ec46c9632d05b2a43cf3483b6ddfa06cd7e29511b9ad8"
+},
+"ufc.html": {
+"bytes": 8656,
+"sha256": "fe88e87591624bef6d6a7d189c1d8646dea204196f214f0a7791318eacfaa35b"
+},
+"ufc.js": {
+"bytes": 5031,
+"sha256": "b02d854bf2686c331072da1861638c4f314ad504b537601729d7f041e69cdb9c"
 },
 "un-observances-data.js": {
 "bytes": 39652,
@@ -5077,6 +5117,14 @@
 "world-venue-expansion.js": {
 "bytes": 5841,
 "sha256": "9d7096c082084c3f3a346f7cdb1c0b23fd81c6c7709a2bba89d81c3801f8b18b"
+},
+"wrestling.html": {
+"bytes": 12562,
+"sha256": "3d2d81e452a6ffa026cb574970d0e9c243d285cf35eb05db21828143cbf612eb"
+},
+"wrestling.js": {
+"bytes": 13211,
+"sha256": "0acfe2fa214ad6a9282aac17c396d407cdaebeaf54e7285c9a559b9e278c14c1"
 },
 "wto.html": {
 "bytes": 9926,

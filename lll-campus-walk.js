@@ -1,6 +1,6 @@
 /* T21 campus walk: the nine-wing university campus as a walkable toy diorama.
    Every solid thing on screen is a Blender clay render: the campus (assets/t21/campus/campus-*.webp), the Atrium hall
-   layer for depth sorting, the Explorer, the Wing and Room Masters (assets/t21/cast) and the clouds.
+   layer for depth sorting, the Explorer, the Wing Directors and Room Curators (assets/t21/cast) and the clouds.
    The page paints only light and air on top: a twilight sky dome, twinkling stars, a horizon glow and lamp glows.
    LLLCampusWalk.mount(stage, { view: 'walk' | 'map' })
    - walk: arrow keys or W A S D to walk, E or Enter to talk or go in, tap a spot or a person to walk there.
@@ -55,7 +55,7 @@
     C.wings.forEach(function (w) {
       var d = J.doors[w.n]; if (!d) return;
       var vx = J.walk.cx - d[0], vy = J.walk.cy - d[1], L = Math.hypot(vx, vy) || 1;
-      addNpc({ kind: 'wing', ref: w.n, name: w.name, role: 'Wing Master · ' + WN[w.n], x: d[0] + vx / L * .55 + vy / L * .42, y: d[1] + vy / L * .55 - vx / L * .42, src: 'assets/t21/cast/wing-' + w.n + '.webp', frames: 5 });
+      addNpc({ kind: 'wing', ref: w.n, name: w.name, role: 'Wing Director · ' + WN[w.n], x: d[0] + vx / L * .55 + vy / L * .42, y: d[1] + vy / L * .55 - vx / L * .42, src: 'assets/t21/cast/wing-' + w.n + '.webp', frames: 5 });
     });
     function room(f) { return C.rooms.filter(function (r) { return r.f === f; })[0]; }
     var doc = room('index.html'), keep = room('study-room.html'), dep = room('departures.html');

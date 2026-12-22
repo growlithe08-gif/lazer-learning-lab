@@ -19,7 +19,7 @@
     for(var lon=-150;lon<=150;lon+=30){var x=(lon+180)/360*1000; s+='<path class="grat" d="M'+x+' 0V500"/>';}
     for(var lat=-60;lat<=60;lat+=30){var y=(90-lat)/180*500; s+='<path class="grat" d="M0 '+y+'H1000"/>';}
     if(W&&W.c){for(var k in W.c){ if(W.c[k].p) s+='<path class="land" d="'+W.c[k].p+'"/>'; }}
-    s+='</g><g id="cq-dots">';
+    s+='</g><g id="cq-terr" aria-hidden="true"></g><g id="cq-dots">';
     L.slice().sort(function(a,b){return (b.area||0)-(a.area||0)}).forEach(function(l){
       var p=proj(l.cap[0],l.cap[1]), r=l.area?Math.max(4,Math.sqrt(l.area/maxA)*62):4;
       s+='<circle class="cq-dot'+(l.capApprox?' approx':'')+'" data-id="'+l.id+'" cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+r.toFixed(1)+'"><title>'+esc(l.name+' · '+l.polity)+'</title></circle>';
@@ -48,6 +48,7 @@
   }
   function select(id){
     cur=id; var l=byId[id];
+    terr(id);
     [].forEach.call(document.querySelectorAll('.cq-dot'),function(d){d.classList.toggle('is-on',d.getAttribute('data-id')===id)});
     [].forEach.call(document.querySelectorAll('.cq-pick'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-id')===id))});
     $('cq-panel').innerHTML='<h3>'+esc(l.name)+'</h3><p class="role">'+esc(l.role)+' · '+esc(l.polity)+'</p><dl class="cq-stats">'+
@@ -60,6 +61,23 @@
       (l.areaNote?'<p class="note">'+esc(l.areaNote)+'</p>':'')+(l.capApprox?'<p class="note">The circle is placed at an approximate capital location.</p>':'')+
       '<button type="button" class="btn open" data-open="'+l.id+'">Open the full profile →</button>';
   }
+  /* 23 Dec 2026: the lands each leader ruled, from the historical-basemaps world map of the nearest year (conquerors-territories.js, loaded on first use) */
+  var T=null, tWait=[];
+  function loadT(cb){ if(T) return cb(T); tWait.push(cb); if(tWait.length>1) return;
+    var sc=document.createElement('script'); sc.src='conquerors-territories.js'; sc.async=true;
+    sc.onload=function(){ T=window.LLL_CQ_TERR||{}; tWait.splice(0).forEach(function(f){f(T)}); };
+    sc.onerror=function(){ T={}; tWait.splice(0).forEach(function(f){f(T)}); };
+    document.head.appendChild(sc); }
+  function yr(y){ return y<0?(-y)+' BC':(y<1000?'AD '+y:String(y)); }
+  function terr(id){
+    loadT(function(TT){ if(cur!==id) return; var g=document.getElementById('cq-terr'), t=TT[id], n=document.getElementById('cq-terr-note');
+      if(g) g.innerHTML=t&&t.d?'<path class="cq-terr" d="'+t.d+'"/>':''; $('cq-map').classList.toggle('has-sel',!!(t&&t.d));
+      if(!n){ n=document.createElement('p'); n.id='cq-terr-note'; n.className='cq-terr-note'; var wr=$('cq-map').parentNode; wr.parentNode.insertBefore(n, wr.nextSibling); }
+      var l=byId[id];
+      n.innerHTML=t&&t.d?'<span class="cq-swatch" aria-hidden="true"></span><b>'+esc(l.name)+':</b> '+esc(t.n)+' shaded. '+esc(t.note)+' <small>Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener noreferrer">historical-basemaps</a> world map for '+yr(t.y)+'.</small>'
+        :'<b>'+esc(l.name)+':</b> the open border maps have no layer for the '+esc(l.polity)+', so only the capital circle shows.';
+    }); }
+  if('requestIdleCallback' in window) requestIdleCallback(function(){loadT(function(){})}); else setTimeout(function(){loadT(function(){})},1500);
   $('cq-panel').addEventListener('click',function(e){var b=e.target.closest('[data-open]'); if(b) openModal(b.getAttribute('data-open'),b);});
 
   /* ---------- cards + modal ---------- */

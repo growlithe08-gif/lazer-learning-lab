@@ -3,7 +3,7 @@ import os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 s=open('curators.html',encoding='utf8').read()
 s=s.replace('data-lab-page="curators.html"','data-lab-page="oscars-ledger.html"').replace('Meet the Curators · Lazer Learning Lab','Academy Awards Complete Ledger · Lazer Learning Lab')
-s=s.replace('content="Beam, the nine Wing Curators and a Room Curator for every room, each in an outfit that matches the exhibit."','content="Every Academy Award nomination and winner from the 1st ceremony to the 98th: search and filter by film, nominee, category and year, with every result clickable."')
+s=s.replace('content="Beam, the nine Wing Directors and a Room Curator for every room, each in an outfit that matches the exhibit."','content="Every Academy Award nomination and winner from the 1st ceremony to the 98th: search and filter by film, nominee, category and year, with every result clickable."')
 s=s.replace('lazer-learning-lab.netlify.app/curators.html','lazer-learning-lab.netlify.app/oscars-ledger.html')
 s=s.replace('data-lab-wing="00"','data-lab-wing="03"')
 s=s.replace('<link href="museum-cast.css" rel="stylesheet"/>','<link href="museum-cast.css" rel="stylesheet"/><link href="oscars-ledger.css" rel="stylesheet"/>')

@@ -1,5 +1,5 @@
-/* T8cn: The Museum Cast. Beam (Local Guide), 9 Wing Curators and one Room Curator per room, each in a themed outfit.
-   - a small Room Curator chip on every room page opens a welcome card (room lore, Wing Curator, Beam)
+/* T8cn: The Museum Cast. Beam (Local Guide), 9 Wing Directors and one Room Curator per room, each in a themed outfit.
+   - a small Room Curator chip on every room page opens a welcome card (room lore, Wing Director, Beam)
    - the Grand Atrium shows "Meet the Curators"; curators.html lists everybody.
    Sprites are drawn in code (SVG). Characters are fictional. */
 (function () {
@@ -157,7 +157,7 @@
     css(); var C = window.LLL_CAST, who, sub, body = '', links = '', sp, opt = {};
     if (kind === 'beam') { who = C.beam; sp = { name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', hat: 'none', prop: 'map' }; opt.beam = 1; sub = 'Beam · ' + who.role; body = '<p class="cast-line">“' + esc(who.line) + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('beam', 'beam'); links = '<button type="button" data-beam>Ask Beam a question</button><a href="wings.html">All nine wings</a>'; }
     else if (kind === 'wing') { who = C.wings[ref - 1]; sp = who; sub = 'Wing ' + ('0' + who.n).slice(-2) + ' · ' + who.wing + ' · ' + who.role; body = '<p class="cast-line">“' + esc(who.line) + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives(who.n, 'w' + who.n); links = '<a href="' + wingRoom(who.n) + '">Enter ' + esc(who.wing) + '</a><a href="curators.html?wing=' + who.n + '">Rooms in this wing</a>'; }
-    else { who = ref; sp = who; var W = who.w ? C.wings[who.w - 1] : null; sub = (W ? 'Wing ' + ('0' + W.n).slice(-2) + ' · ' + W.wing : 'Grand Atrium') + ' · ' + who.role; body = '<p class="cast-line">“Welcome to ' + esc(who.t) + '. I am ' + esc(who.name) + ', the ' + esc(who.role) + ' here. ' + esc(who.d ? 'Here is what you will find: ' + who.d : 'Look around, every corner has something to read or play.') + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('', cvKey('room', who)); links = '<a href="' + esc(who.f) + '">Visit ' + esc(who.t) + '</a>' + (W ? '<button type="button" data-wing="' + W.n + '">Meet the Wing Master, ' + esc(W.name) + '</button>' : '') + '<button type="button" data-beam-card>Meet Beam</button>'; var sibs = C.rooms.filter(function (x) { return x.w === who.w && x.f !== who.f; }).slice(0, 4); if (sibs.length) body += '<div class="cast-next"><b>I suggest next, in the same wing:</b> ' + sibs.map(function (x) { return '<a href="' + esc(x.f) + '">' + esc(x.t) + '</a>'; }).join(' · ') + '</div>'; }
+    else { who = ref; sp = who; var W = who.w ? C.wings[who.w - 1] : null; sub = (W ? 'Wing ' + ('0' + W.n).slice(-2) + ' · ' + W.wing : 'Grand Atrium') + ' · ' + who.role; body = '<p class="cast-line">“Welcome to ' + esc(who.t) + '. I am ' + esc(who.name) + ', the ' + esc(who.role) + ' here. ' + esc(who.d ? 'Here is what you will find: ' + who.d : 'Look around, every corner has something to read or play.') + '”</p><p class="cast-fit">Outfit: ' + esc(who.outfit) + '.</p>' + lives('', cvKey('room', who)); links = '<a href="' + esc(who.f) + '">Visit ' + esc(who.t) + '</a>' + (W ? '<button type="button" data-wing="' + W.n + '">Meet the Wing Director, ' + esc(W.name) + '</button>' : '') + '<button type="button" data-beam-card>Meet Beam</button>'; var sibs = C.rooms.filter(function (x) { return x.w === who.w && x.f !== who.f; }).slice(0, 4); if (sibs.length) body += '<div class="cast-next"><b>I suggest next, in the same wing:</b> ' + sibs.map(function (x) { return '<a href="' + esc(x.f) + '">' + esc(x.t) + '</a>'; }).join(' · ') + '</div>'; }
     if (!dlg) { dlg = document.createElement('div'); dlg.className = 'cast-modal'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-labelledby', 'cast-title'); document.body.appendChild(dlg);
       dlg.addEventListener('click', function (e) { var t = e.target; if (t === dlg || t.closest('[data-x]')) return close(); var w = t.closest('[data-wing]'); if (w) return card('wing', +w.getAttribute('data-wing')); if (t.closest('[data-beam-card]')) return card('beam'); if (t.closest('[data-beam]')) { close(); var b = document.querySelector('.lab-assist-fab'); if (b) b.click(); } });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !dlg.hidden) close(); }); }
@@ -179,12 +179,12 @@
         b.innerHTML = sprite(who, 44, { alt: '' }) + '<span class="cast-chip-t"><b>' + esc(who.name) + '</b><small>' + esc(role) + '</small></span>';
         b.addEventListener('click', function () { hideHi(); if (kind === 'wing') talk('wing', who.n); else talk('room', r); }); document.body.appendChild(b); return b;
       }
-      var rc = mk('room', r, 'cast-chip-room', 'Room Master', 'Room Master');
-      if (W) mk('wing', W, 'cast-chip-wing', 'Wing Master', 'Wing Master · ' + W.wing);
+      var rc = mk('room', r, 'cast-chip-room', 'Room Curator', 'Room Curator');
+      if (W) mk('wing', W, 'cast-chip-wing', 'Wing Director', 'Wing Director · ' + W.wing);
       greet(r, W, rc);
     });
   }
-  /* the Room Master speaks first, once per room per visit, so the masters are in use rather than hidden behind a button */
+  /* the Room Curator speaks first, once per room per visit, so the masters are in use rather than hidden behind a button */
   var hi;
   function hideHi() { if (hi) { hi.remove(); hi = null; } }
   function greet(r, W, anchor) {
@@ -194,7 +194,7 @@
       if (document.querySelector('.cast-modal:not([hidden])')) return;
       try { sessionStorage.setItem(k, '1'); } catch (e) {}
       hi = document.createElement('div'); hi.className = 'cast-hi'; hi.setAttribute('role', 'status');
-      hi.innerHTML = '<button type="button" class="cast-hi-x" aria-label="Dismiss greeting">×</button><p><b>' + esc(r.name) + '</b> · Room Master<br>Welcome to ' + esc(r.t) + '.</p><div class="cast-hi-a"><button type="button" data-more>Meet me</button>' + (W ? '<button type="button" data-w>Ask the Wing Master</button>' : '') + '<button type="button" data-b>Ask Beam</button></div>';
+      hi.innerHTML = '<button type="button" class="cast-hi-x" aria-label="Dismiss greeting">×</button><p><b>' + esc(r.name) + '</b> · Room Curator<br>Welcome to ' + esc(r.t) + '.</p><div class="cast-hi-a"><button type="button" data-more>Meet me</button>' + (W ? '<button type="button" data-w>Ask the Wing Director</button>' : '') + '<button type="button" data-b>Ask Beam</button></div>';
       hi.addEventListener('click', function (e) { var t = e.target; if (t.closest('.cast-hi-x')) return hideHi(); if (t.closest('[data-more]')) { hideHi(); return talk('room', r); } if (t.closest('[data-w]')) { hideHi(); return talk('wing', W.n); } if (t.closest('[data-b]')) { hideHi(); var f = document.querySelector('.lab-assist-fab'); if (f) f.click(); } });
       document.body.appendChild(hi); setTimeout(hideHi, 8300);
       /* T11: the greeting is a short hello by the guide's portrait; the room's description is one tap away in Meet me. */
@@ -210,7 +210,7 @@
       var sec = document.createElement('section'); sec.id = 'meet-curators'; sec.className = 'cast-show'; sec.setAttribute('aria-labelledby', 'meet-curators-h');
       var tiles = '<button type="button" class="cast-tile" data-k="beam"><span class="cast-t-art">' + sprite({ name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', prop: 'map' }, 84, { beam: 1, alt: '' }) + '</span><b>Beam</b><small>Chief Guide · Grand Atrium</small></button>';
       C.wings.forEach(function (w) { tiles += '<button type="button" class="cast-tile" data-k="wing" data-n="' + w.n + '"><span class="cast-t-art">' + sprite(w, 84, { alt: '' }) + '</span><b>' + esc(w.name) + '</b><small>Wing ' + ('0' + w.n).slice(-2) + ' · ' + esc(w.role) + '</small></button>'; });
-      sec.innerHTML = '<div class="cast-wrap"><span class="cast-kick">THE MUSEUM CAST</span><h2 id="meet-curators-h">Meet the Curators</h2><p>Beam welcomes you in the Atrium. Each of the nine wings has a Wing Curator, and every room has its own Room Curator in outfits that match the exhibit. Tap anyone to hear their welcome.</p><div class="cast-grid">' + tiles + '</div><p><a class="cast-all" href="curators.html">Meet all ' + C.rooms.length + ' Room Curators →</a></p></div>';
+      sec.innerHTML = '<div class="cast-wrap"><span class="cast-kick">THE MUSEUM CAST</span><h2 id="meet-curators-h">Meet the Curators</h2><p>Beam welcomes you in the Atrium. Each of the nine wings has a Wing Director, and every room has its own Room Curator in outfits that match the exhibit. Tap anyone to hear their welcome.</p><div class="cast-grid">' + tiles + '</div><p><a class="cast-all" href="curators.html">Meet all ' + C.rooms.length + ' Room Curators →</a></p></div>';
       sec.addEventListener('click', function (e) { var t = e.target.closest('.cast-tile'); if (!t) return; if (t.dataset.k === 'beam') card('beam'); else card('wing', +t.dataset.n); });
       var anchor = document.querySelector('footer.lll-site-footer') || document.body.lastElementChild; anchor.parentNode.insertBefore(sec, document.querySelector('footer.lll-site-footer'));
     });
@@ -226,7 +226,7 @@
       chips.innerHTML = opts.map(function (o) { return '<button type="button" data-w="' + o[0] + '"' + (o[0] === wf ? ' aria-pressed="true"' : ' aria-pressed="false"') + '>' + esc(o[1]) + '</button>'; }).join('');
       function draw() {
         var items = [{ k: 'beam', name: 'Beam', role: 'Chief Guide · Grand Atrium', w: -1, sp: { name: 'Beam', coat: '#1f3a5f', trim: '#7fffe0', prop: 'map' } }];
-        C.wings.forEach(function (w) { items.push({ k: 'wing', n: w.n, name: w.name, role: 'Wing Curator · ' + w.role, w: w.n, sp: w }); });
+        C.wings.forEach(function (w) { items.push({ k: 'wing', n: w.n, name: w.name, role: 'Wing Director · ' + w.role, w: w.n, sp: w }); });
         C.rooms.forEach(function (r) { items.push({ k: 'room', r: r, name: r.name, role: r.role + ' · ' + r.t, w: r.w, sp: r }); });
         var ql = q.toLowerCase(); items = items.filter(function (i) { return (!wf || i.w === wf || (i.k === 'beam' && !wf)) && (!ql || (i.name + ' ' + i.role + ' ' + cvText(i.k === 'beam' ? 'beam' : i.k === 'wing' ? 'w' + i.n : cvKey('room', i.r))).toLowerCase().indexOf(ql) >= 0); });
         var flagLine = function (i) { var V = (window.LLL_CURATOR_CV || {})[i.k === 'beam' ? 'beam' : i.k === 'wing' ? 'w' + i.n : cvKey('room', i.r)]; return V ? '<small class="cv-tag"><span aria-hidden="true">' + V.flag + '</span> ' + esc(V.country) + '</small>' : ''; };

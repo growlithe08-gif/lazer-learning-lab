@@ -3,7 +3,7 @@ import os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 s=open('curators.html',encoding='utf8').read()
 s=s.replace('data-lab-page="curators.html"','data-lab-page="people.html"').replace('Meet the Curators · Lazer Learning Lab','People Registry · Lazer Learning Lab')
-s=s.replace('content="Beam, the nine Wing Curators and a Room Curator for every room, each in an outfit that matches the exhibit."','content="One page for every person in the Lab: drivers, athletes, chefs, Nobel laureates, Oscar nominees and the 2026 In Memoriam list, merged and searchable."')
+s=s.replace('content="Beam, the nine Wing Directors and a Room Curator for every room, each in an outfit that matches the exhibit."','content="One page for every person in the Lab: drivers, athletes, chefs, Nobel laureates, Oscar nominees and the 2026 In Memoriam list, merged and searchable."')
 s=s.replace('lazer-learning-lab.netlify.app/curators.html','lazer-learning-lab.netlify.app/people.html')
 s=s.replace('data-lab-wing="00"','data-lab-wing="07"')
 s=s.replace('<link href="museum-cast.css" rel="stylesheet"/>','<link href="museum-cast.css" rel="stylesheet"/><link href="people.css" rel="stylesheet"/>')

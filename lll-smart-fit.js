@@ -8,7 +8,9 @@
    other cards (a grid or flex row) gets one uniform compact frame (--lll-sf-h, 200px; 170px on phones), whatever the
    photo's own resolution, so every card in a row lines up at the same height.
    T26: every slot in a room (row or alone, loaded or awaiting) now shares ONE box: the same width and the same 4:3 shape.
-   The frame no longer follows the photo; the photo scales down or up inside it, whole, with object-fit: contain. */
+   The frame no longer follows the photo; the photo scales down or up inside it, whole, with object-fit: contain.
+   23 December 2026: the shared box is a normal reading size, up to 480px wide (4:3, so 360px tall) and never taller than 60% of
+   the screen; room thumbnails are 160px. */
 (function () {
   'use strict';
   var JPG = /\.jpe?g(\?|#|$)/i;
@@ -25,6 +27,8 @@
   function frameOf(i) {
     var p = i.parentElement;
     if (!p || p === document.body) return null;
+    /* club and sponsor logos inside filter chips are icons, not photo slots (23 Dec 2026) */
+    if (p.closest && p.closest('.ally-chip')) return null;
     if (p.tagName === 'A' && p.children.length === 1 && p.parentElement) {
       /* a link wrapping only the photo: size the link's frame instead when the link itself is inline */
       if (getComputedStyle(p).display === 'inline') p = p.parentElement;
@@ -87,7 +91,7 @@
     f.classList.add('lll-sf-frame', 'lll-room-box');
     ['margin-left', 'margin-right', 'max-height'].forEach(function (k) { f.style.removeProperty(k); });
     set(f, 'aspect-ratio', f.classList.contains('lll-room-thumb') ? '1 / 1' : ratio());
-    set(f, 'height', 'auto'); set(f, 'max-height', 'none'); set(f, 'min-height', '0');
+    set(f, 'height', 'auto'); set(f, 'max-height', '60vh'); set(f, 'min-height', '0');
     set(f, 'width', f.classList.contains('lll-room-thumb') ? 'min(100%, var(--lll-thumb-w))' : 'min(100%, var(--lll-room-w))');
     set(f, 'max-width', '100%'); set(f, 'margin-inline', 'auto'); set(f, 'flex', 'none'); set(f, 'overflow', 'hidden');
     set(f, 'background', 'var(--lll-sf-ground)'); set(f, 'padding', '0');
@@ -146,7 +150,7 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   try {
     var s = document.createElement('style'); s.id = 'lll-smart-fit';
-    s.textContent = '.lll-sf-frame .lll-ph-gone,.lll-sf-frame::before,.lll-sf-frame::after{display:none!important;content:none!important}.lll-sf-frame{box-shadow:none}:root{--lll-room-cap:360px;--lll-room-w:360px;--lll-thumb-w:120px;--lll-sf-ground:radial-gradient(120% 90% at 50% 40%,#13223a 0%,#0b1626 70%)}.lll-room-box{box-sizing:border-box;position:relative;border-radius:inherit}.lll-room-box>img.lll-sf,.lll-room-box>img.lll-awaiting,.lll-room-box>a>img.lll-sf{width:100%!important;height:100%!important;object-fit:contain!important;max-width:none!important;max-height:none!important}';
+    s.textContent = '.lll-sf-frame .lll-ph-gone,.lll-sf-frame::before,.lll-sf-frame::after{display:none!important;content:none!important}.lll-sf-frame{box-shadow:none}:root{--lll-room-cap:480px;--lll-room-w:min(480px,80vh);--lll-thumb-w:160px;--lll-sf-ground:radial-gradient(120% 90% at 50% 40%,#13223a 0%,#0b1626 70%)}.lll-room-box{box-sizing:border-box;position:relative;border-radius:inherit}.lll-room-box>img.lll-sf,.lll-room-box>img.lll-awaiting,.lll-room-box>a>img.lll-sf{width:100%!important;height:100%!important;object-fit:contain!important;max-width:none!important;max-height:none!important}';
     (document.head || document.documentElement).appendChild(s);
   } catch (e) { }
   window.lllSmartFit = { fit: fit, refit: refit, measure: measure };

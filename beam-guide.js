@@ -48,7 +48,7 @@
   function where(r) {
     var w = r.w || 0, wn = WINGS[w] || '';
     var how = w ? 'From the Grand Atrium, go through Door ' + w + ' (' + wn + '), then choose “' + r.t + '” from that wing’s rooms.' : 'It is part of Atrium & Visitor Services, so you can reach it from the Syllabus menu or the All Rooms directory.';
-    return '“' + r.t + '” is in ' + (w ? 'Wing ' + w + ', ' + wn : wn) + '. ' + how + (r.master ? ' Its Room Master is ' + r.master + (r.role ? ' (' + r.role + ')' : '') + '.' : '');
+    return '“' + r.t + '” is in ' + (w ? 'Wing ' + w + ', ' + wn : wn) + '. ' + how + (r.master ? ' Its Room Curator is ' + r.master + (r.role ? ' (' + r.role + ')' : '') + '.' : '');
   }
 
   /* ---------- scope: what Beam will not do ---------- */
@@ -82,14 +82,14 @@
       /* 3. where am I */
       if (/\bwhere am i\b|\b(this|current) (room|page|exhibit)\b|\bwhat is (this|here)\b/i.test(q)) {
         if (here === 'index.html' || here === '') return { answer: 'You are in the Grand Atrium, the Lab’s welcome hall. Nine doors lead to the nine wings; pick one, or ask me where a subject lives.', links: [{ title: 'Choose a wing door', url: 'index.html#hall-of-doors' }, { title: 'All rooms by wing', url: 'site-directory.html' }], sugg: ['Where should I start?', 'What is in Wing 1?'], guide: 'here' };
-        if (cur) return { answer: 'You are in “' + cur.t + '”, ' + (cur.w ? 'Wing ' + cur.w + ', ' + WINGS[cur.w] : WINGS[0]) + '. ' + (cur.d ? cur.d + ' ' : '') + (cur.master ? 'Your Room Master here is ' + cur.master + '.' : ''), links: [{ title: 'Back to the wing entrance', url: wingHome(cur.w || 0) }, { title: 'Grand Atrium', url: 'index.html' }], sugg: ['What else is in this wing?', 'Where should I go next?'], guide: 'here' };
+        if (cur) return { answer: 'You are in “' + cur.t + '”, ' + (cur.w ? 'Wing ' + cur.w + ', ' + WINGS[cur.w] : WINGS[0]) + '. ' + (cur.d ? cur.d + ' ' : '') + (cur.master ? 'Your Room Curator here is ' + cur.master + '.' : ''), links: [{ title: 'Back to the wing entrance', url: wingHome(cur.w || 0) }, { title: 'Grand Atrium', url: 'index.html' }], sugg: ['What else is in this wing?', 'Where should I go next?'], guide: 'here' };
       }
       /* 4. a starter tour */
       if (/\bwhere (should|do|can) i (start|begin)\b|\b(i'?m|i am) new\b|\brecommend\b|\bsuggest (a|some)\b|\btour\b|\bfirst visit\b|\bwhere should i go( next)?\b|\bfor (kids|children|my class)\b|\bminutes\b/i.test(q)) {
         var pickf = function (f) { return rooms.filter(function (r) { return r.f === f; })[0]; };
         var tour = ['solar-system.html', 'time-machine.html', 'animals.html', 'city-walk.html', 'gallery.html'].map(pickf).filter(Boolean);
         if (cur && cur.w) { var same = rooms.filter(function (r) { return r.w === cur.w && r.f !== cur.f; }).slice(0, 2); tour = same.concat(tour.filter(function (r) { return r.w !== cur.w; })).slice(0, 4); }
-        return { answer: (cur && cur.w ? 'Since you are in ' + WINGS[cur.w] + ', here is a short route: two neighbouring rooms in this wing, then a change of scene.' : 'A good first visit takes about twenty minutes: the Solar System for scale, the Time Machine for history, the Zoo for animals, then the Floating Island to walk around in 3D.') + ' Every room has a Room Master you can tap for a hint.', links: tour.slice(0, 4).map(link), sugg: ['What is in Wing 2?', 'Where am I?'], guide: 'tour' };
+        return { answer: (cur && cur.w ? 'Since you are in ' + WINGS[cur.w] + ', here is a short route: two neighbouring rooms in this wing, then a change of scene.' : 'A good first visit takes about twenty minutes: the Solar System for scale, the Time Machine for history, the Zoo for animals, then the Floating Island to walk around in 3D.') + ' Every room has a Room Curator you can tap for a hint.', links: tour.slice(0, 4).map(link), sugg: ['What is in Wing 2?', 'Where am I?'], guide: 'tour' };
       }
       /* 5. counts */
       if (/\bhow many (rooms|exhibits|wings|pages)\b/i.test(q) && !/\bwing\s*\d|\bin (the )?\w+ wing\b/i.test(q)) {
@@ -197,6 +197,28 @@
   var X = function () { return need('beam-crosswing-data.js', function () { return window.LLL_BEAM_X; }).then(function () { return window.LLL_BEAM_X || null; }); };
   var XB = function () { return need('beam-crosswing-bench.js', function () { return window.LLL_BEAM_X_BENCH; }).then(function () { return window.LLL_BEAM_X_BENCH || null; }); };
   var XF = function () { return need('beam-crosswing-f1.js', function () { return window.LLL_BEAM_X_F1; }).then(function () { return window.LLL_BEAM_X_F1 || null; }); };
+  var XC = function () { return need('beam-crosswing-circuits.js', function () { return window.LLL_BEAM_X_CIRC; }).then(function () { return window.LLL_BEAM_X_CIRC || null; }); };
+  /* "who has the most wins at Abu Dhabi?", "Monaco record", "most successful team at Monza" */
+  var CIRC_Q = /\b(most wins|most victories|won (the )?most|most successful|record holder|who has won|winningest|most times)\b/;
+  function circuitAnswer(q) {
+    var f = fold(q);
+    if (!CIRC_Q.test(f) || /\bmoto ?gp\b/.test(f) || /\b(19[5-9]\d|20[0-2]\d)\b/.test(f)) return null;
+    var f1ish = /\b(grand prix|gp|circuit|f1|formula (1|one)|race|races|track|driver|constructor|team)\b/.test(f);
+    return XC().then(function (C) {
+      if (!C) return null;
+      var best = null;
+      C.c.forEach(function (r) {
+        var names = f1ish ? [r[1], r[2], r[0].replace(/-/g, ' ')].concat(r[9].map(function (g) { return g + ' grand prix'; }), r[9]) : [r[1], r[2]];
+        names.forEach(function (nm) { var k = fold(nm).trim(); if (k.length > 3 && has(f, k) && (!best || k.length > best.k.length || (k.length === best.k.length && r[6] > best.r[6]))) best = { r: r, k: k }; });
+      });
+      if (!best) return null;
+      var r = best.r, link = { title: r[1] + ' in the F1 circuit explorer', url: 'f1.html#f1-circuits' }, span = r[5] === r[6] ? String(r[5]) : r[5] + ' to ' + r[6];
+      var head = r[1] + ' (' + r[2] + ', ' + r[3] + ') hosted ' + r[4] + (r[4] === 1 ? ' World Championship Grand Prix, ' : ' World Championship Grands Prix, ') + span + '. ';
+      var body = r[11] ? 'It was raced once: ' + r[10][1] + ' won for ' + r[10][2] + ' in ' + r[10][0] + '.' :
+        'Most wins by a driver: ' + r[7][0] + ' (' + r[7][1] + '). Most wins by a constructor: ' + r[8][0] + ' (' + r[8][1] + '). Latest winner: ' + r[10][1] + ' for ' + r[10][2] + ' in ' + r[10][0] + '.';
+      return { answer: head + body + ' (F1DB, results through the ' + C.through.replace(/\s*\(.*\)$/, '') + '.)', links: [link], guide: 'cross', attr: 'f1circuit', subj: { name: r[7] ? r[7][0] : r[10][1], kind: 'driver', room: 'f1.html', he: true } };
+    });
+  }
   function n(v) { return typeof v === 'number' ? v.toLocaleString('en-GB') : v; }
   function pick(a, i) { return a[(i == null ? Math.floor(Math.random() * a.length) : i) % a.length]; }
   function has(f, phrase) { return f.indexOf(' ' + phrase + ' ') >= 0; }
@@ -479,6 +501,10 @@
   }
   function cross(q, m) {
     var f = fold(q);
+    if (CIRC_Q.test(f)) { var ca = circuitAnswer(q); if (ca) return ca.then(function (res) { return res || crossMain(q, m, f); }); }
+    return crossMain(q, m, f);
+  }
+  function crossMain(q, m, f) {
     var wantF1 = /\b(f1|formula|grand prix|gp|driver|drivers|pole|podium|constructor|champion|hamilton|verstappen|schumacher|senna|born|died|older|younger|wins|won)\b/.test(f) || /\b(19[5-9]\d|20[0-2]\d)\b/.test(f);
     return Promise.all([X(), wantF1 ? XF() : Promise.resolve(null)]).then(function (xs) {
       var x = xs[0], f1 = xs[1]; if (!x) return null;
@@ -651,7 +677,7 @@
       /* tell me more */
       if (/^\s*(tell me more|more|more please|more info|go on|keep going|and\??|what else|anything else|continue|tell me more about (it|that|him|her|them)|more about (it|that|him|her|them))\s*[.!?]*\s*$/i.test(t)) {
         if (!s) return { res: { answer: 'More about what? Ask me about something first (a dinosaur, an element, a driver) and I\u2019ll keep going.', links: [], guide: 'banter' }, q: t };
-        if (s.kind === 'room') { var rr = rooms.filter(function (r) { return r.f === s.room.split('#')[0]; })[0]; return { res: { answer: rr ? '\u201c' + rr.t + '\u201d' + (rr.w ? ' is in Wing ' + rr.w + ', ' + WINGS[rr.w] : '') + '. ' + (rr.d || '') + (rr.master ? ' Its Room Master is ' + rr.master + '.' : '') + ' Say \u201ctake me there\u201d to open it.' : 'That\u2019s everything I have on \u201c' + s.name + '\u201d. Say \u201ctake me there\u201d to open it.', links: [{ title: s.name, url: s.room }], subj: s, guide: 'cross' }, q: t }; }
+        if (s.kind === 'room') { var rr = rooms.filter(function (r) { return r.f === s.room.split('#')[0]; })[0]; return { res: { answer: rr ? '\u201c' + rr.t + '\u201d' + (rr.w ? ' is in Wing ' + rr.w + ', ' + WINGS[rr.w] : '') + '. ' + (rr.d || '') + (rr.master ? ' Its Room Curator is ' + rr.master + '.' : '') + ' Say \u201ctake me there\u201d to open it.' : 'That\u2019s everything I have on \u201c' + s.name + '\u201d. Say \u201ctake me there\u201d to open it.', links: [{ title: s.name, url: s.room }], subj: s, guide: 'cross' }, q: t }; }
         return (s.kind === 'driver' || s.kind === 'team' ? XF() : Promise.resolve(f1)).then(function (F) {
           var p = profile(x, F, s), at = (m.facet || 0) + 2;
           m.facet = at; keep(m);

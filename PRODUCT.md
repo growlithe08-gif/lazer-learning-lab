@@ -26,9 +26,9 @@ A museum you walk through, written in the Lab's own words, that says "Not yet so
 
 - Nine wings plus the Grand Atrium; 131 rooms and 195 Country Research Logs.
 - Walkable rooms: an avatar moves with WASD, arrow keys, click or tap, and talks to characters with E, Enter or Space.
-- Beam (the Chief Guide), Wing Curators and Room Masters are fictional characters.
+- Staff titles, four tiers: Beam (Chief Guide), District Deans (five, from the campus phase), Wing Directors, Room Curators. All are fictional characters.
 - The Lab becomes a read-only archive in 2027.
-- Wing 05 country pages (research-log, countries, wonders, alliances, passport) and visa.js / visa-data.js are frozen byte-for-byte.
+- The Wing 05 file freeze is permanently lifted (23 December 2026): passport.html, countries.html, wonders.html, alliances.html, research-log.html, visa.js and visa-data.js are open to edits. The neutral, respectful tone across all 195 nations stays. qa/wing05-baseline.sha records their 23 December 2026 hashes as a reference, not a lock.
 - Photos are .jpg files kept out of the deploy zip; photo slots stay empty until a real photo is saved.
 - What's New is logged by week, every week dated by the Wednesday it starts on.
 

@@ -1,4 +1,4 @@
-/* T21: NPC dialogue box for Wing Masters and Room Masters.
+/* T21: NPC dialogue box for Wing Directors and Room Curators.
    window.LLL_NPC_TALK(kind, ref)  kind 'room' (ref = cast room record or file name) | 'wing' (ref = wing number)
    Each master talks only about their own room or wing. The Study Room is the exception: its master chats about any wing.
    Lines come from npc-dialogue-data.js (quoted from the Lab's own room descriptions and pages) and museum-cast-data.js.
@@ -26,9 +26,9 @@
   /* ---------- the conversation tree ---------- */
   function who(kind, ref) {
     var C = window.LLL_CAST, L = window.LLL_NPC_LINES;
-    if (kind === 'wing') { var w = C.wings[+ref - 1]; return { kind: 'wing', n: w.n, rec: w, name: w.name, role: 'Wing Master · Wing ' + ('0' + w.n).slice(-2) + ' ' + w.wing, slug: 'wing-' + w.n, lines: L.wings[w.n] || { rooms: [], facts: [] } }; }
+    if (kind === 'wing') { var w = C.wings[+ref - 1]; return { kind: 'wing', n: w.n, rec: w, name: w.name, role: 'Wing Director · Wing ' + ('0' + w.n).slice(-2) + ' ' + w.wing, slug: 'wing-' + w.n, lines: L.wings[w.n] || { rooms: [], facts: [] } }; }
     var r = typeof ref === 'string' ? C.rooms.filter(function (x) { return x.f === ref; })[0] : ref; if (!r) return null;
-    return { kind: 'room', f: r.f, rec: r, w: r.w, name: r.name, role: 'Room Master · ' + r.role, slug: slug(r.f), lines: L.rooms[r.f] || {}, study: r.f === STUDY };
+    return { kind: 'room', f: r.f, rec: r, w: r.w, name: r.name, role: 'Room Curator · ' + r.role, slug: slug(r.f), lines: L.rooms[r.f] || {}, study: r.f === STUDY };
   }
   function greeting(p) {
     if (p.study) return 'Welcome to the Study Room. This is the one room where we can talk about anything in the Lab: pick a wing, or let us compare notes across all nine.';
@@ -53,7 +53,7 @@
     }
     if (id === 'fact') {
       if (p.kind === 'wing') {
-        var F = ln.facts || []; if (!F.length) return { say: 'Every room in this wing has its own wall label; open one and its Room Master will tell you more.', opts: back };
+        var F = ln.facts || []; if (!F.length) return { say: 'Every room in this wing has its own wall label; open one and its Room Curator will tell you more.', opts: back };
         state.fi = ((state.fi == null ? -1 : state.fi) + 1) % F.length; var fx = F[state.fi];
         return { say: 'From ' + title(fx[0]) + ': ' + fx[1], links: [fx[0]], opts: [['fact', F.length > 1 ? 'Another one from this wing' : 'Tell me again'], ['next', 'Recommend what to explore next'], ['menu', 'Ask something else']] };
       }
@@ -70,7 +70,7 @@
       return { say: 'Of course. What would you like to ask?', opts: o };
     }
     if (id === 'how') { var you = (ln.you || []).filter(Boolean); return { say: you.length ? 'Here is how this room works:' : 'Scroll down from the wall label: every exhibit opens with a click or a tap, and the controls each have a label.', list: you.length ? you : null, opts: back }; }
-    if (id === 'who') return { say: p.name + ', ' + (p.kind === 'wing' ? 'Wing Master of ' + p.rec.wing + '. ' + p.rec.role + '.' : p.rec.role + ' of ' + title(p.f) + '.') + ' My full file, with my career before the Lab, is on my card. (Characters in the Lab are fictional.)', opts: [['card', 'Open my card'], ['menu', 'Ask something else']] };
+    if (id === 'who') return { say: p.name + ', ' + (p.kind === 'wing' ? 'Wing Director of ' + p.rec.wing + '. ' + p.rec.role + '.' : p.rec.role + ' of ' + title(p.f) + '.') + ' My full file, with my career before the Lab, is on my card. (Characters in the Lab are fictional.)', opts: [['card', 'Open my card'], ['menu', 'Ask something else']] };
     if (id === 'card') { close(); if (window.LLL_CAST_OPEN) window.LLL_CAST_OPEN(p.kind, p.kind === 'wing' ? p.n : p.rec); return null; }
     if (id === 'beam') { close(); var f = document.querySelector('.lab-assist-fab'); if (f) f.click(); return null; }
     /* ---- Study Room only ---- */

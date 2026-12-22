@@ -124,7 +124,7 @@
 .lab-assist-chip{font:inherit;font-size:.82rem;padding:5px 11px;border-radius:999px;border:1px solid #D4AF37;background:transparent;color:#f4e3a0;cursor:pointer}
 .lab-assist-chip:hover,.lab-assist-chip:focus-visible{background:#D4AF37;color:#0B1021;outline:none}
 
-/* T8dj: Beam hands the visitor to the Room Master / Wing Master of the room it just pointed to */
+/* T8dj: Beam hands the visitor to the Room Curator / Wing Director of the room it just pointed to */
 .lab-assist-master{display:flex;align-items:center;gap:8px;margin:8px 0 0 38px;padding:4px 12px 4px 6px;border-radius:12px;border:1px solid #D4AF37;background:#141A2E;color:#fff;cursor:pointer;text-align:left;font:inherit}
 .lab-assist-master:hover,.lab-assist-master:focus-visible{background:#1d2747;outline:2px solid #D4AF3788}
 .lab-assist-master svg{flex:none;height:42px;width:auto;margin:-8px 0 -2px}

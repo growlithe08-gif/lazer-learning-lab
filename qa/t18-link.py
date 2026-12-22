@@ -1,6 +1,6 @@
-"""Link the T18 presentation layer (lll-t18.css/js) on every page except the frozen Wing 05 files. Idempotent."""
+"""Link the T18 presentation layer (lll-t18.css/js) on every page. Idempotent. (The Wing 05 freeze was lifted on 23 December 2026.)"""
 import glob, hashlib, sys
-FROZEN = {'passport.html', 'countries.html', 'wonders.html', 'alliances.html', 'research-log.html'}
+FROZEN = set()  # Wing 05 freeze lifted 23 December 2026
 TAG = '<link rel="stylesheet" href="lll-t18.css">\n<script defer src="lll-t18.js"></script>\n'
 n = 0
 for f in sorted(glob.glob('*.html')):

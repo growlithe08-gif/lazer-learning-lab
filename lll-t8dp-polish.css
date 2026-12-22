@@ -207,7 +207,7 @@ html body .intro .welcome-actions a:not(:first-child){background:rgba(12,18,36,.
 /* 7. Floating guides stay out of the reading column. */
 /* Beam's speech bubble opens to the left of Beam, so it never lands on the Explore button above. */
 @media (min-width:600px){.lab-assist .lab-assist-bubble{bottom:4px!important;right:calc(100% + 12px)!important;width:240px;max-width:240px}}
-/* The Room Master's greeting: a short hello by the guide's portrait, not a paragraph over the page. */
+/* The Room Curator's greeting: a short hello by the guide's portrait, not a paragraph over the page. */
 .cast-hi{max-width:min(300px,calc(100vw - 96px))!important;font-size:.84rem!important;padding:10px 12px 9px!important;bottom:76px!important;border-color:rgba(224,181,74,.75)!important}
 .cast-hi p{margin:0 18px 8px 0!important}
 .cast-hi .cast-hi-a{display:flex;flex-wrap:wrap;gap:6px}
@@ -387,7 +387,7 @@ html img.is-loaded.is-loaded.is-loaded.is-loaded.is-loaded:is([src*="airline-tai
 html body:has(.legacy-page-main) .hero::after{content:none!important;display:none!important}
 
 /* ===== T13: one docked rail at every width =====
-   The Room/Wing Master chips (left) and Explore the Lab + Ask Beam (right) sit inside a solid bar at the bottom,
+   The Room/Wing Director chips (left) and Explore the Lab + Ask Beam (right) sit inside a solid bar at the bottom,
    so they never float over cards. Pages reserve the bar's height at their end. */
 :root{--lll-rail:64px}
 html::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(var(--lll-rail) + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,rgba(13,20,36,.96),rgba(8,13,24,.98));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid rgba(216,180,106,.34);box-shadow:0 -10px 30px rgba(0,0,0,.35);z-index:870;pointer-events:none}
@@ -448,7 +448,15 @@ html body .mu-poster:has(> img.is-loaded),html body .hg-plate:has(> img.is-loade
 
 /* T26 one box per room: every .jpg slot in a room shares the same frame (width and 4:3 shape set by lll-smart-fit.js),
    and the photo is scaled down or up to sit whole inside it: object-fit contain, never cropped, never stretched. */
-html .lll-room-box.lll-room-box{aspect-ratio:4/3;width:min(100%,var(--lll-room-w,360px));height:auto;max-width:100%;margin-inline:auto;overflow:hidden;background:var(--lll-sf-ground,#0b1626);padding:0;box-sizing:border-box}
-html .lll-room-box.lll-room-thumb{aspect-ratio:1/1;width:min(100%,var(--lll-thumb-w,120px))}
+html .lll-room-box.lll-room-box{aspect-ratio:4/3;width:min(100%,var(--lll-room-w,480px));height:auto;max-height:60vh;max-width:100%;margin-inline:auto;overflow:hidden;background:var(--lll-sf-ground,#0b1626);padding:0;box-sizing:border-box}
+html .lll-room-box.lll-room-thumb{aspect-ratio:1/1;width:min(100%,var(--lll-thumb-w,160px))}
 html .lll-room-box img.lll-sf,html .lll-room-box img.is-loaded,html .lll-room-box img.lll-awaiting{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;display:block!important;position:static;transform:none}
 html img.lll-sf{object-fit:contain!important}
+/* 23 Dec 2026: Rulebook dossier groups */
+.rb-section .rb-group{margin:1.1rem 0 0}.rb-section .rb-group h3{font-size:1.05rem;color:#d8b46a;letter-spacing:.02em;margin:0 0 .45rem}
+.rb-section .rb-item p{line-height:1.6}.rb-section .rb-item p a{color:#d8b46a}
+/* 23 Dec 2026 jpg sweep: frames that came out under 200px wide */
+.pid-body{grid-template-columns:minmax(200px,240px) 1fr!important}
+.passport-photo{width:100%!important;min-width:200px;height:auto!important;aspect-ratio:4/5}
+@media (max-width:560px){.pid-body{grid-template-columns:1fr!important}.passport-photo{max-width:260px}}
+.archive-grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))!important}

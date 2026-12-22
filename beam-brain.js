@@ -2,7 +2,7 @@
    It adds what a proper assistant needs on top of the keyword index:
    - conversation memory (last topic, a short facet cycle for "tell me more", the visitor's first name for this visit)
    - structured answers composed from data: Empires & Conquerors dossiers, Time Machine plaques, the museum cast
-   - hand-offs to the Room Master and Wing Master of whatever room the answer points to
+   - hand-offs to the Room Curator and Wing Director of whatever room the answer points to
    - a "did you mean" rescue so a miss never ends in a dead end.
    It never invents a fact: where a field is missing it says so. */
 (function () {
@@ -146,24 +146,24 @@
       }
       if (!m) return null;
       var sp = window.LLL_CAST_SPRITE ? window.LLL_CAST_SPRITE(m.who, 34, { alt: '' }) : '';
-      return { kind: m.kind, ref: m.ref, name: m.who.name, role: m.kind === 'wing' ? 'Wing Master' : 'Room Master', svg: sp };
+      return { kind: m.kind, ref: m.ref, name: m.who.name, role: m.kind === 'wing' ? 'Wing Director' : 'Room Curator', svg: sp };
     });
   }
   /* ---------- small talk and identity ---------- */
   function chat(q, raw) {
     var r = raw.trim(), nm = /\b(?:my name is|i am|i m|call me)\s+([a-z]{2,16})\b/.exec(r);
     if (nm && !/^(a|an|the|looking|trying|here|new|not|just|so|very|curious|interested|wondering)$/.test(nm[1])) { M.name = nm[1][0].toUpperCase() + nm[1].slice(1); save(); return { answer: 'Nice to meet you, ' + M.name + '. I will use your name for this visit only; it is kept in this tab and never sent anywhere. What are you curious about?', links: [], sugg: ['Give me a tour', 'Which empire was largest?', 'Where are the Formula 1 teams?'] }; }
-    if (/^(hi|hello|hey|hiya|howdy|good (morning|afternoon|evening)|greetings|yo)\b/.test(r) && r.split(' ').length <= 4) return { answer: (M.name ? 'Welcome back, ' + M.name + '. ' : 'Hello! ') + 'I can find a room, explain how something works, answer from the Lab’s own data (empires, Time Machine plaques, Hangar, regulations, champions) or introduce you to the curators. Where shall we start?', links: [], sugg: ['Give me a tour', 'Who is the Room Master here?', 'Which empire was largest?'] };
+    if (/^(hi|hello|hey|hiya|howdy|good (morning|afternoon|evening)|greetings|yo)\b/.test(r) && r.split(' ').length <= 4) return { answer: (M.name ? 'Welcome back, ' + M.name + '. ' : 'Hello! ') + 'I can find a room, explain how something works, answer from the Lab’s own data (empires, Time Machine plaques, Hangar, regulations, champions) or introduce you to the curators. Where shall we start?', links: [], sugg: ['Give me a tour', 'Who is the Room Curator here?', 'Which empire was largest?'] };
     if (/^(thanks|thank you|thx|cheers|great|perfect|awesome|nice|cool|ok thanks)\b/.test(r) && r.split(' ').length <= 5) return { answer: pick(['You are welcome' + (M.name ? ', ' + M.name : '') + '. Ask me anything else, or say “tell me more” to go deeper on the last topic.', 'Glad that helped. Want a related room, or shall I compare two things?']), links: [], sugg: M.last && M.last.k === 'empire' ? ['Tell me more', 'Compare with another empire'] : ['Give me a tour'] };
     if (/^(bye|goodbye|see you|good night|later)\b/.test(r)) return { answer: 'Goodbye' + (M.name ? ', ' + M.name : '') + '. The curators will be here when you come back.', links: [] };
-    if (/\b(are you|r u)\b.*\b(ai|bot|robot|chatgpt|gpt|claude|human|real|llm|language model|alive)\b/.test(r) || /^(who|what) are you\b/.test(r) || /\bwhat can you do\b/.test(r) || /\bhow do you work\b/.test(r)) return { answer: 'I am Beam, the Lab’s guide. I run inside your browser: no live language model, no account, nothing sent to a server. I reason over the Lab’s own indexes and data: I remember this conversation, compose answers from structured data, and hand you to the Room Master or Wing Master who knows the room. If something is not in the Lab I say so rather than guess.', links: [{ url: 'masters.html', title: 'Meet the Masters' }], sugg: ['Which empire was largest?', 'Who is the Room Master here?', 'Give me a tour'] };
+    if (/\b(are you|r u)\b.*\b(ai|bot|robot|chatgpt|gpt|claude|human|real|llm|language model|alive)\b/.test(r) || /^(who|what) are you\b/.test(r) || /\bwhat can you do\b/.test(r) || /\bhow do you work\b/.test(r)) return { answer: 'I am Beam, the Lab’s guide. I run inside your browser: no live language model, no account, nothing sent to a server. I reason over the Lab’s own indexes and data: I remember this conversation, compose answers from structured data, and hand you to the Room Curator or Wing Director who knows the room. If something is not in the Lab I say so rather than guess.', links: [{ url: 'masters.html', title: 'Meet the Masters' }], sugg: ['Which empire was largest?', 'Who is the Room Curator here?', 'Give me a tour'] };
     return null;
   }
   function selfRoom() {
     return cast().then(function (C) {
       var r = C.rooms.filter(function (x) { return x.f === here; })[0] || C.rooms.filter(function (x) { return x.f === 'index.html'; })[0]; if (!r) return null;
       var qw = +(new URLSearchParams(location.search).get('wing')) || 0, w = (here === 'wing-experiences.html' && qw) ? qw : r.w, W = w ? C.wings[w - 1] : null;
-      return { answer: 'You are in ' + r.t + '. Its Room Master is ' + r.name + ', ' + r.role + '.' + (W ? ' The Wing Master of ' + W.wing + ' is ' + W.name + ', ' + W.role + '.' : '') + ' Use the two buttons at the lower left to meet them, or tap one below.', links: [{ url: r.f, title: r.t }].concat(W ? [{ url: 'wing-experiences.html?wing=' + W.n, title: 'Wing ' + W.n + ' · ' + W.wing }] : []), sugg: ['Give me a tour'] };
+      return { answer: 'You are in ' + r.t + '. Its Room Curator is ' + r.name + ', ' + r.role + '.' + (W ? ' The Wing Director of ' + W.wing + ' is ' + W.name + ', ' + W.role + '.' : '') + ' Use the two buttons at the lower left to meet them, or tap one below.', links: [{ url: r.f, title: r.t }].concat(W ? [{ url: 'wing-experiences.html?wing=' + W.n, title: 'Wing ' + W.n + ' · ' + W.wing }] : []), sugg: ['Give me a tour'] };
     });
   }
   function castIntent2(q, raw, f) {
@@ -171,10 +171,10 @@
     return cast().then(function (C) {
       if (!C) return null;
       var wi = C.wings.filter(function (w) { return f.indexOf(fold(w.wing)) >= 0; })[0], room = C.rooms.filter(function (r) { var t = fold(r.t); return t.trim().length > 4 && f.indexOf(t) >= 0; }).sort(function (a, b) { return b.t.length - a.t.length; })[0];
-      if (room) { var W = room.w ? C.wings[room.w - 1] : null; return { answer: room.t + ' is looked after by its Room Master, ' + room.name + ' (' + room.role + ')' + (W ? ', under Wing Master ' + W.name + ' of ' + W.wing : '') + '. Open the room and the Master greets you, or meet them here.', links: [{ url: room.f, title: room.t }] }; }
-      if (wi) return { answer: 'The Wing Master of ' + wi.wing + ' is ' + wi.name + ', ' + wi.role + '. “' + wi.line + '”', links: [{ url: 'wing-experiences.html?wing=' + wi.n, title: 'Wing ' + wi.n + ' · ' + wi.wing }, { url: 'curators.html?wing=' + wi.n, title: 'Rooms and Room Masters in this wing' }], sugg: ['Who is the Room Master here?'] };
-      if (/\b(this|here|current|my)\b/.test(raw) || /\broom master\b|\bwing master\b/.test(raw)) return selfRoom();
-      return { answer: 'The museum has Beam as Chief Guide, nine Wing Masters (one per wing) and a Room Master in every room. Each Room Master greets you when you enter and suggests what to see next in the same wing.', links: [{ url: 'masters.html', title: 'Meet the Masters' }, { url: 'curators.html', title: 'All Room Masters' }], sugg: ['Who is the Room Master here?'] };
+      if (room) { var W = room.w ? C.wings[room.w - 1] : null; return { answer: room.t + ' is looked after by its Room Curator, ' + room.name + ' (' + room.role + ')' + (W ? ', under Wing Director ' + W.name + ' of ' + W.wing : '') + '. Open the room and the Master greets you, or meet them here.', links: [{ url: room.f, title: room.t }] }; }
+      if (wi) return { answer: 'The Wing Director of ' + wi.wing + ' is ' + wi.name + ', ' + wi.role + '. “' + wi.line + '”', links: [{ url: 'wing-experiences.html?wing=' + wi.n, title: 'Wing ' + wi.n + ' · ' + wi.wing }, { url: 'curators.html?wing=' + wi.n, title: 'Rooms and Room Curators in this wing' }], sugg: ['Who is the Room Curator here?'] };
+      if (/\b(this|here|current|my)\b/.test(raw) || /\broom (master|curator)\b|\bwing (master|director|curator)\b|\bdistrict dean\b/.test(raw)) return selfRoom();
+      return { answer: 'The museum has Beam as Chief Guide, nine Wing Directors (one per wing) and a Room Curator in every room. Each Room Curator greets you when you enter and suggests what to see next in the same wing.', links: [{ url: 'masters.html', title: 'Meet the Masters' }, { url: 'curators.html', title: 'All Room Curators' }], sugg: ['Who is the Room Curator here?'] };
     });
   }
 

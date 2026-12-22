@@ -66,7 +66,7 @@ open('hangar-data.js','w',encoding='utf8').write(hdr+'window.LLL_HANGAR='+json.d
 # page
 s=open('curators.html',encoding='utf8').read()
 s=s.replace('data-lab-page="curators.html"','data-lab-page="hangar.html"').replace('Meet the Curators · Lazer Learning Lab','The Hangar · Lazer Learning Lab')
-s=s.replace('content="Beam, the nine Wing Curators and a Room Curator for every room, each in an outfit that matches the exhibit."','content="An interactive aerospace and armoured hangar: airliners, retired icons, fighters, bombers, tanks and warships, each with an engineering dossier, plus a side-by-side comparison tool."')
+s=s.replace('content="Beam, the nine Wing Directors and a Room Curator for every room, each in an outfit that matches the exhibit."','content="An interactive aerospace and armoured hangar: airliners, retired icons, fighters, bombers, tanks and warships, each with an engineering dossier, plus a side-by-side comparison tool."')
 s=s.replace('lazer-learning-lab.netlify.app/curators.html','lazer-learning-lab.netlify.app/hangar.html')
 s=s.replace('data-lab-wing="00"','data-lab-wing="04"')
 s=s.replace('<link href="museum-cast.css" rel="stylesheet"/>','<link href="museum-cast.css" rel="stylesheet"/><link href="hangar.css" rel="stylesheet"/>')
