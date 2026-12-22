@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1328,
+"count": 1327,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -219,12 +219,12 @@
 "sha256": "ada1cb590aeea5c9bc4ba71ca2d642d9c83a1009d365def2bdff97c8fc0ae18a"
 },
 "arcade-classics-data.js": {
-"bytes": 9710,
-"sha256": "b5c7b09a41109e868e6edb7e1152c70ba4ee956884ab9550a1e84471545514ec"
+"bytes": 10526,
+"sha256": "177c46a04b0f87fe745589ba3815ffccfe4da295a859a40f31bec9c3346b5342"
 },
 "arcade-classics.html": {
 "bytes": 7489,
-"sha256": "48360e0f8005daeaa0a86c44cb86dc3bc312fa6e50f910b5fbb8be27a26c2ec3"
+"sha256": "e0ac5e5ac19131bde433cbcb6860e742cf3bdcd7b06a383f9f1c05271366dc0f"
 },
 "arcade-classics.js": {
 "bytes": 2296,
@@ -373,10 +373,6 @@
 "atrium-wayfinder.css": {
 "bytes": 3320,
 "sha256": "dc1eca4845c96cf4f77c50f47dee2b11f0ef4fb0b75f1a101791a0515d429b7c"
-},
-"atrium-wayfinder.js": {
-"bytes": 4247,
-"sha256": "0a17b7ce77df514c7ab90aabe4f13ad6798957f2155bf2b95152b59407db1ae2"
 },
 "atrium-wings-data.js": {
 "bytes": 21711,
@@ -1375,8 +1371,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 734012,
-"sha256": "fd8e1388895a41c7a162f5aaebc3c0710a2c78195fe3172abb8ef6d2250cb4ed"
+"bytes": 734011,
+"sha256": "ece7c7b488b52d44bc088f5ed832ce607cd2844514c2bb06da51873f5ece5e48"
 },
 "departures.html": {
 "bytes": 8247,
@@ -2115,8 +2111,8 @@
 "sha256": "8f213c615cc4fe9658da33e5df320f9c4b222ef8a7ce8fba82d3d11e88ae8737"
 },
 "index.html": {
-"bytes": 32247,
-"sha256": "c9788b78cca32ced8b3913eccb1e65266f28c90e8fd3e35a5259e8d77b3b40cc"
+"bytes": 32198,
+"sha256": "4549544a37463a98dc9859798ec02655ec22e908ec196abe36ec9a4e2ade027e"
 },
 "innovation-workshop.css": {
 "bytes": 3438,
@@ -2328,7 +2324,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "2da42e7de82123533936cbd10e23a0d0fd3a93e2595354c064f3a7368f6c2d52"
+"sha256": "ead949774ea707d90557ba2345147beb3eb6906b3c432ad1a67258eb5aaa37a9"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -4179,8 +4175,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 9246682,
-"sha256": "7ad7f34bc8cd774780300fa8300370eede900f9a3ca1cd811b3d6ff7f2ebe616"
+"bytes": 9408187,
+"sha256": "cf305c6fca54daa2b599ae23d81222090c2e6b2c945bf1e0660512a390a393be"
 },
 "photo-checker-status.js": {
 "bytes": 214,

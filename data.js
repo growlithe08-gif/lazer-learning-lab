@@ -3645,7 +3645,7 @@ const PATCH_NOTES = [
       "The fifteen competition rooms in Wing 06 and the Sports Simulation Arena show their dioramas on a clear background instead of a black box, and the welcome plinth is navy instead of violet.",
       "Entering any wing now plays that wing's own entrance scene, which fades into the room's colours instead of cutting to them.",
       "New room in Wing 11: Psychology & Cognitive Illusions Lab. Nine classic illusions drawn live on the page, each with a “Show the truth” button that lays guide lines over it, plus a timed Stroop test against neutral XXXX strings and three cards on attention and perception.",
-      "New room in Wing 04: Arcade & Fighting Game Classics Hall. Twenty-four arcade games from Pong (1972) to Soulcalibur and Marvel vs. Capcom (1998), with each one's year and maker from its Wikipedia article.",
+      "New room in Wing 04: Arcade & Fighting Game Classics Hall. Twenty-six arcade games from Pong (1972) to Soulcalibur and Marvel vs. Capcom (1998), with each one's year and maker from its Wikipedia article.",
       "New room in Wing 17: Global Brands. Fifty companies from Ravensburger and Grand Seiko to BYD and Yash Raj Films, with founding year, headquarters and parent company; every outside link opens in a new tab.",
       "New room in Wing 18: Destinations. Five resort chains, 11 theme parks, 14 aquariums, 15 zoos and 10 cruise lines in sortable tables; gold marks only the best measurable figure in each column.",
       "The Gallery is now the World Museum of Antiquities, Sculptures & Masterworks, with a new section of 13 ancient objects, from the Venus of Willendorf to Laocoön and His Sons.",

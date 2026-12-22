@@ -11,6 +11,7 @@ def sents(e, n=2):
 OVR = {  # facts stated in the article's own lead where the opening sentence has another shape
     'Yie_Ar_Kung-Fu': dict(year=1984, maker='Konami', genre='fighting', name='Yie Ar Kung-Fu'),
     'Darkstalkers': dict(year=1994, maker='Capcom', genre='fighting', name='Darkstalkers: The Night Warriors'),
+    'Defender_(1981_video_game)': dict(year=1981, maker='Williams Electronics', genre='horizontally scrolling shooter', name='Defender'),
 }
 games, miss = [], []
 for t, ty in GAMES:
