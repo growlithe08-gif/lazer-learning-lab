@@ -1,0 +1,345 @@
+{
+ "slug": "phys-particles",
+ "wing": 2,
+ "title": "The Particle Zoo",
+ "desc": "The 17 elementary particles of the Standard Model: six quarks, six leptons and five bosons, with their spin, charge and mass.",
+ "read": "22 December 2026",
+ "lede": "Everything around you is built from a handful of elementary particles. The Standard Model of particle physics counts six quarks, six leptons and five bosons. The heaviest of them, the top quark, has a mass of 172570±290 MeV/c², more than 300,000 times that of the electron.",
+ "notice": "All three tables come from the English Wikipedia list of particles (revision of 18 November 2026), read on 22 December 2026. Masses are given as that list gives them, with their uncertainty; for neutrinos only an upper limit is known. In print an antiparticle that shares its particle’s letter is written with a bar over it, shown here as a line above the letter.",
+ "tables": [
+  {
+   "id": "tr-quarks",
+   "heading": "Quarks",
+   "note": "The six quarks, in three generations.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Particle",
+     "link": "wp"
+    },
+    {
+     "k": "gen",
+     "label": "Generation",
+     "num": true
+    },
+    {
+     "k": "sym",
+     "label": "Symbol"
+    },
+    {
+     "k": "anti",
+     "label": "Antiparticle"
+    },
+    {
+     "k": "spin",
+     "label": "Spin (ħ)"
+    },
+    {
+     "k": "charge",
+     "label": "Charge (e)"
+    },
+    {
+     "k": "mass",
+     "label": "Mass (MeV/c²)",
+     "sortk": "ms"
+    }
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "name": "up",
+     "wp": "https://en.wikipedia.org/wiki/Up_quark",
+     "sym": "u",
+     "anti": "ū",
+     "spin": "1/2",
+     "charge": "+2/3",
+     "mass": "2.16±0.07",
+     "ms": 2.16
+    },
+    {
+     "gen": 1,
+     "name": "down",
+     "wp": "https://en.wikipedia.org/wiki/Down_quark",
+     "sym": "d",
+     "anti": "d̄",
+     "spin": "1/2",
+     "charge": "−1/3",
+     "mass": "4.70±0.07",
+     "ms": 4.7
+    },
+    {
+     "gen": 2,
+     "name": "charm",
+     "wp": "https://en.wikipedia.org/wiki/Charm_quark",
+     "sym": "c",
+     "anti": "c̄",
+     "spin": "1/2",
+     "charge": "+2/3",
+     "mass": "1273.0±4.6",
+     "ms": 1273.0
+    },
+    {
+     "gen": 2,
+     "name": "strange",
+     "wp": "https://en.wikipedia.org/wiki/Strange_quark",
+     "sym": "s",
+     "anti": "s̄",
+     "spin": "1/2",
+     "charge": "−1/3",
+     "mass": "93.5±0.8",
+     "ms": 93.5
+    },
+    {
+     "gen": 3,
+     "name": "top",
+     "wp": "https://en.wikipedia.org/wiki/Top_quark",
+     "sym": "t",
+     "anti": "t̄",
+     "spin": "1/2",
+     "charge": "+2/3",
+     "mass": "172570±290",
+     "ms": 172570.0
+    },
+    {
+     "gen": 3,
+     "name": "bottom",
+     "wp": "https://en.wikipedia.org/wiki/Bottom_quark",
+     "sym": "b",
+     "anti": "b̄",
+     "spin": "1/2",
+     "charge": "−1/3",
+     "mass": "4183±7",
+     "ms": 4183.0
+    }
+   ]
+  },
+  {
+   "id": "tr-leptons",
+   "heading": "Leptons",
+   "note": "The electron, its two heavier cousins and their three neutrinos.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Particle",
+     "link": "wp"
+    },
+    {
+     "k": "gen",
+     "label": "Generation",
+     "num": true
+    },
+    {
+     "k": "sym",
+     "label": "Symbol"
+    },
+    {
+     "k": "anti",
+     "label": "Antiparticle"
+    },
+    {
+     "k": "spin",
+     "label": "Spin (ħ)"
+    },
+    {
+     "k": "charge",
+     "label": "Charge (e)"
+    },
+    {
+     "k": "mass",
+     "label": "Mass (MeV/c²)",
+     "sortk": "ms"
+    }
+   ],
+   "rows": [
+    {
+     "gen": 1,
+     "name": "electron",
+     "wp": "https://en.wikipedia.org/wiki/Electron",
+     "sym": "e−",
+     "anti": "e+",
+     "spin": "1/2",
+     "charge": "−1",
+     "mass": "0.511",
+     "ms": 0.511
+    },
+    {
+     "gen": 1,
+     "name": "electron neutrino",
+     "wp": "https://en.wikipedia.org/wiki/Electron_neutrino",
+     "sym": "νe",
+     "anti": "ν̄e",
+     "spin": "1/2",
+     "charge": "0",
+     "mass": "< 0.0000022",
+     "ms": 2.2e-06
+    },
+    {
+     "gen": 2,
+     "name": "muon",
+     "wp": "https://en.wikipedia.org/wiki/Muon",
+     "sym": "μ−",
+     "anti": "μ+",
+     "spin": "1/2",
+     "charge": "−1",
+     "mass": "105.7",
+     "ms": 105.7
+    },
+    {
+     "gen": 2,
+     "name": "muon neutrino",
+     "wp": "https://en.wikipedia.org/wiki/Muon_neutrino",
+     "sym": "νμ",
+     "anti": "ν̄μ",
+     "spin": "1/2",
+     "charge": "0",
+     "mass": "< 0.170",
+     "ms": 0.17
+    },
+    {
+     "gen": 3,
+     "name": "tau",
+     "wp": "https://en.wikipedia.org/wiki/Tau_(particle)",
+     "sym": "τ−",
+     "anti": "τ+",
+     "spin": "1/2",
+     "charge": "−1",
+     "mass": "1776.86±0.12",
+     "ms": 1776.86
+    },
+    {
+     "gen": 3,
+     "name": "tau neutrino",
+     "wp": "https://en.wikipedia.org/wiki/Tau_neutrino",
+     "sym": "ντ",
+     "anti": "ν̄τ",
+     "spin": "1/2",
+     "charge": "0",
+     "mass": "< 15.5",
+     "ms": 15.5
+    }
+   ]
+  },
+  {
+   "id": "tr-bosons",
+   "heading": "Bosons",
+   "note": "The particles that carry the forces, and the Higgs boson. Masses here are in GeV/c².",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Particle",
+     "link": "wp"
+    },
+    {
+     "k": "sym",
+     "label": "Symbol"
+    },
+    {
+     "k": "anti",
+     "label": "Antiparticle"
+    },
+    {
+     "k": "spin",
+     "label": "Spin (ħ)"
+    },
+    {
+     "k": "charge",
+     "label": "Charge (e)"
+    },
+    {
+     "k": "mass",
+     "label": "Mass (GeV/c²)",
+     "sortk": "ms"
+    },
+    {
+     "k": "force",
+     "label": "Interaction"
+    },
+    {
+     "k": "seen",
+     "label": "Observed"
+    }
+   ],
+   "rows": [
+    {
+     "name": "photon",
+     "wp": "https://en.wikipedia.org/wiki/Photon",
+     "sym": "γ",
+     "anti": "self",
+     "spin": "1",
+     "charge": "0",
+     "mass": "0",
+     "ms": 0.0,
+     "force": "electromagnetism",
+     "seen": "yes"
+    },
+    {
+     "name": "W boson",
+     "wp": "https://en.wikipedia.org/wiki/W_and_Z_bosons",
+     "sym": "W−",
+     "anti": "W+",
+     "spin": "1",
+     "charge": "±1",
+     "mass": "80.385±0.015",
+     "ms": 80.385,
+     "force": "weak interaction",
+     "seen": "yes"
+    },
+    {
+     "name": "Z boson",
+     "wp": "https://en.wikipedia.org/wiki/W_and_Z_bosons",
+     "sym": "Z",
+     "anti": "self",
+     "spin": "1",
+     "charge": "0",
+     "mass": "91.1875±0.0021",
+     "ms": 91.1875,
+     "force": "weak interaction",
+     "seen": "yes"
+    },
+    {
+     "name": "gluon",
+     "wp": "https://en.wikipedia.org/wiki/Gluon",
+     "sym": "g",
+     "anti": "self",
+     "spin": "1",
+     "charge": "0",
+     "mass": "0",
+     "ms": 0.0,
+     "force": "strong interaction",
+     "seen": "yes"
+    },
+    {
+     "name": "Higgs boson",
+     "wp": "https://en.wikipedia.org/wiki/Higgs_boson",
+     "sym": "H⁰",
+     "anti": "self",
+     "spin": "0",
+     "charge": "0",
+     "mass": "125.09±0.24",
+     "ms": 125.09,
+     "force": "mass",
+     "seen": "yes"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "phys-lasers.html",
+   "Lasers of Every Kind"
+  ],
+  [
+   "periodic-table.html",
+   "Periodic Table"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of particles",
+   "https://en.wikipedia.org/wiki/List_of_particles"
+  ]
+ ]
+}

@@ -9,6 +9,10 @@ HOOKS = {
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',
  'nobel-science-history': 'Marie Curie is the only person to win Nobel Prizes in two different sciences. Who else has won the prize twice?',
+ 'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
+ 'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
+ 'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',
+ 'phys-si-units': 'The speed of light is exactly 299,792,458 metres per second, because the metre is defined by it. Which other constants fix our units?',
  # 03 Wildlife, Fossils & Natural History
  'animals': 'The blue whale is the largest animal alive today. Which animals hold the other records for size, speed and bite?',
  'animals-az': 'Scientists have formally described more than a million animal species, most of them insects. How many can you name from A to Z?',

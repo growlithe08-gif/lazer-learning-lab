@@ -159,7 +159,7 @@ WINGS = [
 # Every room's wing. Pages not listed stay in Wing 0 (Atrium & Visitor Services).
 ROOMS = {
     1: 'solar-system milky-way observatory cosmic-scale-universe',
-    2: 'periodic-table nobel-science-history',
+    2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units',
     3: 'animals animals-az animal-atlas animal fossils lost-worlds',
     4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge',

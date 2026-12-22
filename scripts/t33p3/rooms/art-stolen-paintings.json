@@ -12,7 +12,7 @@
    "heading": "Still missing",
    "note": "Paintings stolen and never recovered.",
    "sort": "when",
-   "dir": 1,
+   "dir": "asc",
    "cols": [
     {
      "k": "name",
@@ -189,7 +189,7 @@
    "heading": "Feared destroyed or lost",
    "note": "Paintings reported destroyed after the theft, or lost without trace.",
    "sort": "when",
-   "dir": 1,
+   "dir": "asc",
    "cols": [
     {
      "k": "name",
@@ -306,7 +306,7 @@
    "heading": "Plundered by the Nazis",
    "note": "Paintings seized by the Nazis, with what became of them.",
    "sort": "when",
-   "dir": 1,
+   "dir": "asc",
    "cols": [
     {
      "k": "name",
@@ -402,7 +402,7 @@
    "heading": "Found again",
    "note": "Stolen paintings that were later recovered.",
    "sort": "when",
-   "dir": 1,
+   "dir": "asc",
    "cols": [
     {
      "k": "name",
