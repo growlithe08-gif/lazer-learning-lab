@@ -57,6 +57,8 @@ window.LLL_ROOM_HOOKS = {
 "caf-champions-league.html": "Africa's club championship began in 1964. Which club has won it most often?",
 "champions-league.html": "The European Cup began in 1955 and became the Champions League in 1992. Which club has lifted it most often?",
 "chess.html": "The first official World Chess Championship match was played in 1886. Who has held the title since?",
+"christmas-characters.html": "In 1823 Santa’s last two reindeer were called Dunder and Blixem. What are they called now?",
+"christmas-songs.html": "“We Wish You a Merry Christmas” was unknown outside England’s West Country until one arranger took it up. Who was the arranger?",
 "chronicle-corridor.html": "History is written from records that survived. What did each age leave behind?",
 "conditions.html": "Some conditions are named after the doctors who first described them. How are diseases told apart?",
 "conference-league.html": "UEFA's third club competition was first played in 2021–22. Who has won it so far?",

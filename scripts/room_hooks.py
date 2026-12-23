@@ -243,6 +243,8 @@ HOOKS = {
  'law-rome-statute': 'There are 125 states parties to the treaty behind the International Criminal Court. Which ones have left?',
  'law-security-council': 'Japan has sat on the Security Council for 24 years without a permanent seat. Which countries never have?',
  'law-eu-members': 'Ten countries joined the European Union on one day in 2004. Which were they?',
+ 'christmas-characters': 'In 1823 Santa\u2019s last two reindeer were called Dunder and Blixem. What are they called now?',
+ 'christmas-songs': '\u201cWe Wish You a Merry Christmas\u201d was unknown outside England\u2019s West Country until one arranger took it up. Who was the arranger?',
  'earth-volcanic-eruptions': 'Lake Toba erupted 74,000 years ago and threw out at least 2,800 cubic kilometres of rock. Which eruptions were bigger?',
  'eng-tallest-dams': 'A landslide left a natural dam 567 metres high in Tajikistan. How tall is the tallest dam people have built?',
  'art-vermeer-paintings': 'Vermeer was once credited with 74 pictures. How many are firmly his today?',

@@ -278,6 +278,8 @@ window.LLL_IMAGE_INDEX=new Set([
 "assets/t16/room/caf-champions-league.webp",
 "assets/t16/room/champions-league.webp",
 "assets/t16/room/chess.webp",
+"assets/t16/room/christmas-characters.webp",
+"assets/t16/room/christmas-songs.webp",
 "assets/t16/room/chronicle-corridor.webp",
 "assets/t16/room/city-isometric.webp",
 "assets/t16/room/city-walk.webp",

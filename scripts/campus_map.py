@@ -167,7 +167,7 @@ ROOMS = {
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab people-oldest-verified people-apollo-astronauts people-time-person',
-    8: 'library dictionary languages mythology quotes connections discovery-crossroads exam lib-best-selling-books lang-most-spoken',
+    8: 'library dictionary languages mythology quotes connections discovery-crossroads exam lib-best-selling-books lang-most-spoken christmas-characters',
     9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production food-scoville',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes earth-volcanic-eruptions',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death med-life-expectancy med-child-mortality med-doctors med-largest-hospitals',
@@ -182,7 +182,7 @@ ROOMS = {
     17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies econ-oldest-companies econ-valuable-brands econ-largest-companies econ-trillion-dollar-companies',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations travel-tourist-arrivals travel-museums travel-city-visitors travel-heritage-in-danger',
     19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
-    20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours music-best-selling-artists stage-longest-broadway',
+    20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours music-best-selling-artists stage-longest-broadway christmas-songs',
     21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts law-un-members law-rome-statute law-security-council law-eu-members',
 }
 ROOM_WING = {f + '.html': w for w, s in ROOMS.items() for f in s.split()}
