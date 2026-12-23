@@ -1,0 +1,1306 @@
+{
+ "slug": "travel-heritage-in-danger",
+ "wing": 18,
+ "title": "World Heritage in Danger",
+ "desc": "The 58 World Heritage Sites on UNESCO’s List of World Heritage in Danger in the English Wikipedia table, and 45 sites that were on it and came off, with the threats the article records.",
+ "read": "23 December 2026",
+ "lede": "UNESCO keeps a List of World Heritage in Danger for World Heritage Sites under threat whose care needs major help. The English Wikipedia table lists 58 sites on it now, 44 cultural and 14 natural; Syria has 6, more than any other country. Its text, dated May 2026, gives 53 sites, 14 natural and 39 cultural, so the table has five more cultural sites than the text. A second table lists 45 sites that were in danger and came off the list, among them the Galápagos Islands and Yellowstone National Park, which was in danger from 1995 to 2003. The Everglades National Park came off in 2007 and went back on in 2010.",
+ "notice": "Every row comes from the two tables in the English Wikipedia article List of World Heritage in Danger (revision of 18 December 2026), read on 23 December 2026. The article gives a region, not a country, for each site, so countries come from Wikidata (the country property of each site’s item, read on the same day); a site in two countries is counted once for each. Years in danger are written as the article writes them; an open range such as 1992– means the site is still listed. Natural or cultural comes from the UNESCO data column.",
+ "tables": [
+  {
+   "id": "tr-danger-now",
+   "heading": "Sites in danger now",
+   "note": "In the article’s order.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "site",
+     "label": "Site",
+     "link": "wp"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "loc",
+     "label": "Region"
+    },
+    {
+     "k": "kind",
+     "label": "Kind"
+    },
+    {
+     "k": "listed",
+     "label": "World Heritage since",
+     "num": true,
+     "plain": true
+    },
+    {
+     "k": "since",
+     "label": "In danger since",
+     "num": true,
+     "plain": true
+    },
+    {
+     "k": "why",
+     "label": "Threat"
+    }
+   ],
+   "rows": [
+    {
+     "site": "Air and Ténéré Natural Reserves",
+     "wp": "https://en.wikipedia.org/wiki/A%C3%AFr_and_T%C3%A9n%C3%A9r%C3%A9_National_Nature_Reserve",
+     "country": "Niger",
+     "loc": "Arlit Department",
+     "listed": 1991,
+     "yrs": "1992–",
+     "kind": "Natural",
+     "since": 1992,
+     "why": "Jihadist insurgency and civil disturbance in the region as well as illegal grazing and poaching."
+    },
+    {
+     "site": "Ancient City of Aleppo",
+     "wp": "https://en.wikipedia.org/wiki/Old_City_of_Aleppo",
+     "country": "Syria",
+     "loc": "Aleppo Governorate",
+     "listed": 1986,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "Syrian civil war, captured by rebels in December 2024."
+    },
+    {
+     "site": "Ancient City of Bosra",
+     "wp": "https://en.wikipedia.org/wiki/Ancient_City_of_Bosra",
+     "country": "Syria",
+     "loc": "Daraa Governorate",
+     "listed": 1980,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "Syrian civil war, captured by rebels in December 2024."
+    },
+    {
+     "site": "Ancient City of Damascus",
+     "wp": "https://en.wikipedia.org/wiki/Ancient_City_of_Damascus",
+     "country": "Syria",
+     "loc": "Damascus Governorate",
+     "listed": 1979,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "Syrian civil war, captured by rebels in December 2024."
+    },
+    {
+     "site": "Boma - Badingilo Migratory Landscape",
+     "wp": "https://en.wikipedia.org/wiki/Boma_National_Park",
+     "country": "South Sudan",
+     "loc": "South Sudan",
+     "listed": 2026,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "—"
+    },
+    {
+     "site": "Ancient City of Tauric Chersonese and its Chora",
+     "wp": "https://en.wikipedia.org/wiki/Chersonesus",
+     "country": "Ukraine",
+     "loc": "Sevastopol, AR Crimea",
+     "listed": 2013,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "—"
+    },
+    {
+     "site": "Ancient Villages of Northern Syria",
+     "wp": "https://en.wikipedia.org/wiki/Dead_Cities",
+     "country": "Syria",
+     "loc": "Syria",
+     "listed": 2011,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "—"
+    },
+    {
+     "site": "Archaeological Site of Cyrene",
+     "wp": "https://en.wikipedia.org/wiki/Cyrene,_Libya",
+     "country": "Libya",
+     "loc": "Jebel Akhdar",
+     "listed": 1982,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Libyan Civil War, presence of armed groups, already incurred and potential further damage."
+    },
+    {
+     "site": "Archaeological Site of Leptis Magna",
+     "wp": "https://en.wikipedia.org/wiki/Leptis_Magna",
+     "country": "Libya",
+     "loc": "Khoms",
+     "listed": 1982,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Libyan Civil War, presence of armed groups, already incurred and potential further damage."
+    },
+    {
+     "site": "Archaeological Site of Sabratha",
+     "wp": "https://en.wikipedia.org/wiki/Sabratha",
+     "country": "Libya",
+     "loc": "Sabratha",
+     "listed": 1982,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Libyan Civil War, presence of armed groups, already incurred and potential further damage."
+    },
+    {
+     "site": "Ashur (Qal'at Sherqat)",
+     "wp": "https://en.wikipedia.org/wiki/Assur",
+     "country": "Iraq",
+     "loc": "Salah ad Din",
+     "listed": 2003,
+     "yrs": "2003–",
+     "kind": "Cultural",
+     "since": 2003,
+     "why": "A planned reservoir that would have partially flooded the site was suspended in the wake of the Iraq War by the new administration; lack of adequate protection."
+    },
+    {
+     "site": "Chan Chan Archaeological Zone",
+     "wp": "https://en.wikipedia.org/wiki/Chan_Chan_Archaeological_Zone",
+     "country": "Peru",
+     "loc": "La Libertad",
+     "listed": 1986,
+     "yrs": "1986–",
+     "kind": "Cultural",
+     "since": 1986,
+     "why": "Natural erosion."
+    },
+    {
+     "site": "City of Potosí",
+     "wp": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+     "country": "Bolivia",
+     "loc": "Potosí",
+     "listed": 1987,
+     "yrs": "2014–",
+     "kind": "Cultural",
+     "since": 2014,
+     "why": "Continued mining has left the mountain porous and unstable, causing portions of the summit to collapse; the target of future mining by the Bolivian Mining Corp. Recommendations to preserve the site have not been followed through."
+    },
+    {
+     "site": "Coro and its Port",
+     "wp": "https://en.wikipedia.org/wiki/Coro_and_its_Port",
+     "country": "Venezuela",
+     "loc": "Falcón",
+     "listed": 1993,
+     "yrs": "2005–",
+     "kind": "Cultural",
+     "since": 2005,
+     "why": "Damage to a great number of structures due to heavy rain between November 2004 and February 2005 as well as the construction of a new monument, a beach walkway and an entrance gate to the city in the buffer zone which could have considerable impact on the value of the site."
+    },
+    {
+     "site": "Crac des Chevaliers and Qal'at Salah El-Din",
+     "wp": "https://en.wikipedia.org/wiki/Krak_des_Chevaliers",
+     "country": "Syria",
+     "loc": "Homs and Latakia Governorates",
+     "listed": 2006,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "Syrian civil war, captured by rebels in December 2024"
+    },
+    {
+     "site": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley",
+     "wp": "https://en.wikipedia.org/wiki/Cultural_Landscape_and_Archaeological_Remains_of_the_Bamiyan_Valley",
+     "country": "Afghanistan",
+     "loc": "Bamyan Province",
+     "listed": 2003,
+     "yrs": "2003–",
+     "kind": "Cultural",
+     "since": 2003,
+     "why": "Fragile conservation state due to abandonment, military action and dynamite explosions; causing dangers such as risk of collapse of Buddha niches, further deterioration of cave murals, looting and illicit excavations."
+    },
+    {
+     "site": "East Rennell",
+     "wp": "https://en.wikipedia.org/wiki/East_Rennell",
+     "country": "Solomon Islands",
+     "loc": "Rennell and Bellona Province",
+     "listed": 1998,
+     "yrs": "2013–",
+     "kind": "Natural",
+     "since": 2013,
+     "why": "Damage to the site due to logging and its effect on the local ecosystem."
+    },
+    {
+     "site": "Everglades National Park",
+     "wp": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+     "country": "United States",
+     "loc": "Florida",
+     "listed": 1979,
+     "yrs": "1993–2007, 2010–",
+     "kind": "Natural",
+     "since": 2010,
+     "why": "Damage due to Hurricane Andrew and deterioration of water flow and quality due to agricultural and urban development (1993); continued degradation of the site resulting in a loss of marine habitat and decline in marine species (2010)"
+    },
+    {
+     "site": "Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo",
+     "wp": "https://en.wikipedia.org/wiki/Fortifications_on_the_Caribbean_Side_of_Panama:_Portobelo-San_Lorenzo",
+     "country": "Panama",
+     "loc": "Colón Province",
+     "listed": 1980,
+     "yrs": "2012–",
+     "kind": "Cultural",
+     "since": 2012,
+     "why": "Environmental factors, lack of maintenance and urban development."
+    },
+    {
+     "site": "Garamba National Park",
+     "wp": "https://en.wikipedia.org/wiki/Garamba_National_Park",
+     "country": "Democratic Republic of the Congo",
+     "loc": "Orientale",
+     "listed": 1980,
+     "yrs": "1984–1992, 1996–",
+     "kind": "Natural",
+     "since": 1996,
+     "why": "Reduction of northern white rhinoceros population (1984); poaching of two white rhinos, killing of three rangers and no plan for corrective measures by the authorities (1996)"
+    },
+    {
+     "site": "Hatra",
+     "wp": "https://en.wikipedia.org/wiki/Hatra",
+     "country": "Iraq",
+     "loc": "Ninawa Governorate",
+     "listed": 1985,
+     "yrs": "2015–",
+     "kind": "Cultural",
+     "since": 2015,
+     "why": "Damage inflicted to the property by the Islamic State."
+    },
+    {
+     "site": "Historic Inner City of Paramaribo",
+     "wp": "https://en.wikipedia.org/wiki/Paramaribo",
+     "country": "Suriname",
+     "loc": "Paramaribo District",
+     "listed": 2002,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "—"
+    },
+    {
+     "site": "Hebron/Al-Khalil Old Town",
+     "wp": "https://en.wikipedia.org/wiki/Old_City_of_Hebron",
+     "country": "Palestine",
+     "loc": "Hebron Governorate",
+     "listed": 2017,
+     "yrs": "2017–",
+     "kind": "Cultural",
+     "since": 2017,
+     "why": "—"
+    },
+    {
+     "site": "Historic Centre of Odesa",
+     "wp": "https://en.wikipedia.org/wiki/Historic_Centre_of_Odesa",
+     "country": "Ukraine",
+     "loc": "Odesa",
+     "listed": 2023,
+     "yrs": "2023–",
+     "kind": "Cultural",
+     "since": 2023,
+     "why": "Russo-Ukrainian War"
+    },
+    {
+     "site": "Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv Pechersk Lavra",
+     "wp": "https://en.wikipedia.org/wiki/Kyiv",
+     "country": "Ukraine",
+     "loc": "Kyiv",
+     "listed": 1990,
+     "yrs": "2023–",
+     "kind": "Cultural",
+     "since": 2023,
+     "why": "Russo-Ukrainian War"
+    },
+    {
+     "site": "L'viv – the Ensemble of the Historic Centre",
+     "wp": "https://en.wikipedia.org/wiki/Old_Town_(Lviv)",
+     "country": "Ukraine",
+     "loc": "Lviv",
+     "listed": 1998,
+     "yrs": "2023–",
+     "kind": "Cultural",
+     "since": 2023,
+     "why": "Russo-Ukrainian War"
+    },
+    {
+     "site": "Historic Centre of Shakhrisyabz",
+     "wp": "https://en.wikipedia.org/wiki/Shahrisabz",
+     "country": "Uzbekistan",
+     "loc": "Qashqadaryo Region",
+     "listed": 2000,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Destruction of buildings in its medieval neighbourhoods and continuing urban development."
+    },
+    {
+     "site": "Historic Town of Zabīd",
+     "wp": "https://en.wikipedia.org/wiki/Zab%C4%ABd",
+     "country": "Yemen",
+     "loc": "Al Hudaydah",
+     "listed": 1993,
+     "yrs": "2000–",
+     "kind": "Cultural",
+     "since": 2000,
+     "why": "Deteriorating state of historic buildings, inscribed on request of the State Party."
+    },
+    {
+     "site": "Islands and Protected Areas of the Gulf of California",
+     "wp": "https://en.wikipedia.org/wiki/Gulf_of_California",
+     "country": "Mexico",
+     "loc": "Baja California, Baja California Sur, Sonora, Sinaloa, and Nayarit",
+     "listed": 2005,
+     "yrs": "2019–",
+     "kind": "Natural",
+     "since": 2019,
+     "why": "Imminent extinction of the vaquita, an endemic porpoise in the gulf."
+    },
+    {
+     "site": "Kahuzi-Biega National Park",
+     "wp": "https://en.wikipedia.org/wiki/Kahuzi-Biega_National_Park",
+     "country": "Democratic Republic of the Congo",
+     "loc": "South Kivu and Maniema",
+     "listed": 1980,
+     "yrs": "1997–",
+     "kind": "Natural",
+     "since": 1997,
+     "why": "Deforestation, hunting as well as war and civil strife."
+    },
+    {
+     "site": "Lake Turkana National Parks",
+     "wp": "https://en.wikipedia.org/wiki/Lake_Turkana_National_Parks",
+     "country": "Kenya",
+     "loc": "Kenya",
+     "listed": 1997,
+     "yrs": "2018–",
+     "kind": "Natural",
+     "since": 2018,
+     "why": "Impact of Ethiopia's Gilgel Gibe III Dam on the lake's flow and ecosystem."
+    },
+    {
+     "site": "Landmarks of Ancient Kingdom of Saba",
+     "wp": "https://en.wikipedia.org/wiki/Sabaeans",
+     "country": "Yemen",
+     "loc": "Marib",
+     "listed": 2023,
+     "yrs": "2023–",
+     "kind": "Cultural",
+     "since": 2023,
+     "why": "Threats of destruction caused by the Yemeni Civil War."
+    },
+    {
+     "site": "Manovo-Gounda St Floris National Park",
+     "wp": "https://en.wikipedia.org/wiki/Manovo-Gounda_St_Floris_National_Park",
+     "country": "Central African Republic",
+     "loc": "Bamingui-Bangoran",
+     "listed": 1988,
+     "yrs": "1997–",
+     "kind": "Natural",
+     "since": 1997,
+     "why": "Illegal grazing and poaching, deteriorating security situation."
+    },
+    {
+     "site": "Minaret and Archaeological Remains of Jam",
+     "wp": "https://en.wikipedia.org/wiki/Minaret_and_Archaeological_Remains_of_Jam",
+     "country": "Afghanistan",
+     "loc": "Ghōr",
+     "listed": 2002,
+     "yrs": "2002–",
+     "kind": "Cultural",
+     "since": 2002,
+     "why": "Lack of legal protection, lack of protection measure or management plan, and poor condition of the site."
+    },
+    {
+     "site": "Medieval Monuments in Kosovo",
+     "wp": "https://en.wikipedia.org/wiki/Medieval_Monuments_in_Kosovo",
+     "country": "Serbia",
+     "loc": "Kosovo",
+     "listed": 2004,
+     "yrs": "2006–",
+     "kind": "Cultural",
+     "since": 2006,
+     "why": "March Pogrom, lack of legal protection and management; political instability and insecurity."
+    },
+    {
+     "site": "Mount Amel Castles",
+     "wp": "https://en.wikipedia.org/wiki/Jabal_Amil",
+     "country": "Lebanon",
+     "loc": "South Governorate",
+     "listed": 2026,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "—"
+    },
+    {
+     "site": "Mount Nimba Strict Nature Reserve",
+     "wp": "https://en.wikipedia.org/wiki/Mount_Nimba_Strict_Nature_Reserve",
+     "country": "Guinea / Ivory Coast",
+     "loc": "Lola Prefecture",
+     "listed": 1981,
+     "yrs": "1992–",
+     "kind": "Natural",
+     "since": 1992,
+     "why": "Iron ore mining concession on part of the World Heritage Site and influx of large number of refugees on the Guinean part of the site."
+    },
+    {
+     "site": "Nan Madol: Ceremonial Centre of Eastern Micronesia",
+     "wp": "https://en.wikipedia.org/wiki/Nan_Madol",
+     "country": "Federated States of Micronesia",
+     "loc": "Temwen Island",
+     "listed": 2016,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Continuing siltation of waterways contributing to overgrowth and undermining existing structures."
+    },
+    {
+     "site": "Okapi Wildlife Reserve",
+     "wp": "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve",
+     "country": "Democratic Republic of the Congo",
+     "loc": "Orientale",
+     "listed": 1996,
+     "yrs": "1997–",
+     "kind": "Natural",
+     "since": 1997,
+     "why": "Looting of park facilities and killing of elephants as a result of an armed conflict in the area."
+    },
+    {
+     "site": "Old City of Jerusalem and its Walls",
+     "wp": "https://en.wikipedia.org/wiki/Old_City_of_Jerusalem_and_its_Walls",
+     "country": "Israel",
+     "loc": "Jerusalem",
+     "listed": 1981,
+     "yrs": "1982–",
+     "kind": "Cultural",
+     "since": 1982,
+     "why": "Uncontrolled urban development, general deterioration of the state of conservation due to tourism and lack of maintenance."
+    },
+    {
+     "site": "Old City of Sana'a",
+     "wp": "https://en.wikipedia.org/wiki/Sana'a",
+     "country": "Yemen",
+     "loc": "Sana'a Governorate",
+     "listed": 1986,
+     "yrs": "2015–",
+     "kind": "Cultural",
+     "since": 2015,
+     "why": "Yemeni Civil War"
+    },
+    {
+     "site": "Old Towns of Djenné",
+     "wp": "https://en.wikipedia.org/wiki/Djenn%C3%A9",
+     "country": "Mali",
+     "loc": "Djenné",
+     "listed": 1988,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Regional insecurity, deteriorating state of the historic town, urbanization and erosion."
+    },
+    {
+     "site": "Palestine: Land of Olives and Vines – Cultural Landscape of Southern Jerusalem, Battir",
+     "wp": "https://en.wikipedia.org/wiki/Battir",
+     "country": "Palestine",
+     "loc": "Battir",
+     "listed": 2014,
+     "yrs": "2014–",
+     "kind": "Cultural",
+     "since": 2014,
+     "why": "The Israeli West Bank barrier \"may isolate farmers from fields they have cultivated for centuries\"."
+    },
+    {
+     "site": "Old Walled City of Shibam",
+     "wp": "https://en.wikipedia.org/wiki/Shibam",
+     "country": "Yemen",
+     "loc": "Hadhramaut Governorate",
+     "listed": 1982,
+     "yrs": "2015–",
+     "kind": "Cultural",
+     "since": 2015,
+     "why": "Potential threat from the armed conflict, compounding safeguarding and management problems already observed at the site."
+    },
+    {
+     "site": "Rachid Karami International Fair",
+     "wp": "https://en.wikipedia.org/wiki/Rachid_Karami_International_Fair",
+     "country": "Lebanon",
+     "loc": "Tripoli",
+     "listed": 2023,
+     "yrs": "2023–",
+     "kind": "Cultural",
+     "since": 2023,
+     "why": "Threatened by lack of funds for maintenance due to the Lebanese liquidity crisis, urban development, and \"its alarming state of conservation\"."
+    },
+    {
+     "site": "Río Plátano Biosphere Reserve",
+     "wp": "https://en.wikipedia.org/wiki/R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve",
+     "country": "Honduras",
+     "loc": "La Mosquitia",
+     "listed": 1982,
+     "yrs": "1996–2007, 2011–",
+     "kind": "Natural",
+     "since": 2011,
+     "why": "Logging, fishing and land occupation; poaching and the reduced capacity of the state to manage the site; largely due to the deterioration of law and to the presence of drug traffickers."
+    },
+    {
+     "site": "Rock-Art Sites of Tadrart Acacus",
+     "wp": "https://en.wikipedia.org/wiki/Tadrart_Acacus",
+     "country": "Libya",
+     "loc": "Fezzan",
+     "listed": 1985,
+     "yrs": "2016–",
+     "kind": "Cultural",
+     "since": 2016,
+     "why": "Libyan Civil War, presence of armed groups, already incurred and potential further damage."
+    },
+    {
+     "site": "Saint Hilarion Monastery / Tell Umm Amer",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Hilarion_Monastery",
+     "country": "Palestine",
+     "loc": "Deir al-Balah Governorate",
+     "listed": 2024,
+     "yrs": "2024–",
+     "kind": "Cultural",
+     "since": 2024,
+     "why": "Gaza war."
+    },
+    {
+     "site": "Samarra Archaeological City",
+     "wp": "https://en.wikipedia.org/wiki/Samarra_Archaeological_City",
+     "country": "Iraq",
+     "loc": "Salah ad Din",
+     "listed": 2007,
+     "yrs": "2007–",
+     "kind": "Cultural",
+     "since": 2007,
+     "why": "Security situation following the Iraq War and lack of state control for protection or management of the site."
+    },
+    {
+     "site": "Sebastia",
+     "wp": "https://en.wikipedia.org/wiki/Sebastia,_Nablus",
+     "country": "Palestine",
+     "loc": "Nablus Governorate",
+     "listed": 2026,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "Gaza war."
+    },
+    {
+     "site": "Selous Game Reserve",
+     "wp": "https://en.wikipedia.org/wiki/Selous_Game_Reserve",
+     "country": "Tanzania",
+     "loc": "Coast, Morogoro, Lindi, Mtwara and Ruvuma Regions",
+     "listed": 1982,
+     "yrs": "2014–",
+     "kind": "Natural",
+     "since": 2014,
+     "why": "Exploration and extraction of minerals, large infrastructure projects"
+    },
+    {
+     "site": "Site of Palmyra",
+     "wp": "https://en.wikipedia.org/wiki/Site_of_Palmyra",
+     "country": "Syria",
+     "loc": "Homs Governorate",
+     "listed": 1980,
+     "yrs": "2013–",
+     "kind": "Cultural",
+     "since": 2013,
+     "why": "Syrian civil war, captured by rebels in December 2024"
+    },
+    {
+     "site": "Timbuktu",
+     "wp": "https://en.wikipedia.org/wiki/Timbuktu",
+     "country": "Mali",
+     "loc": "Timbuktu, Timbuktu Region",
+     "listed": 1988,
+     "yrs": "2012–",
+     "kind": "Cultural",
+     "since": 2012,
+     "why": "Threat of destruction by Islamist groups like Al-Qaeda in Islamic Maghreb, Ansar Dine and Boko Haram. Some monuments are now pillaged and destroyed."
+    },
+    {
+     "site": "Tomb of Askia",
+     "wp": "https://en.wikipedia.org/wiki/Tomb_of_Askia",
+     "country": "Mali",
+     "loc": "Gao, Gao Region",
+     "listed": 2004,
+     "yrs": "2012–",
+     "kind": "Cultural",
+     "since": 2012,
+     "why": "Damaged by Islamist groups like Al-Qaeda in Islamic Maghreb and Ansar Dine. Reported destroyed by Ansar Dine when they captured Timbuktu."
+    },
+    {
+     "site": "Tropical Rainforest Heritage of Sumatra",
+     "wp": "https://en.wikipedia.org/wiki/Tropical_Rainforest_Heritage_of_Sumatra",
+     "country": "Indonesia",
+     "loc": "Sumatra",
+     "listed": 2004,
+     "yrs": "2011",
+     "kind": "Natural",
+     "since": 2011,
+     "why": "Poaching, illegal logging, agricultural encroachment, and plans to build roads through the site."
+    },
+    {
+     "site": "Tyre",
+     "wp": "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+     "country": "Lebanon",
+     "loc": "South Lebanon Governorate",
+     "listed": 1984,
+     "yrs": "2026–",
+     "kind": "Cultural",
+     "since": 2026,
+     "why": "—"
+    },
+    {
+     "site": "Virunga National Park",
+     "wp": "https://en.wikipedia.org/wiki/Virunga_National_Park",
+     "country": "Democratic Republic of the Congo",
+     "loc": "North Kivu and Orientale",
+     "listed": 1979,
+     "yrs": "1994–",
+     "kind": "Natural",
+     "since": 1994,
+     "why": "Deforestation and poaching as a result of the influx of refugees due to the Rwandan Civil War."
+    },
+    {
+     "site": "Roșia Montană Mining Landscape",
+     "wp": "https://en.wikipedia.org/wiki/Ro%C8%99ia_Montan%C4%83",
+     "country": "Romania",
+     "loc": "Alba County, Romania",
+     "listed": 2021,
+     "yrs": "2021–",
+     "kind": "Cultural",
+     "since": 2021,
+     "why": "Threats posed by plans to resume mining which would damage a major part of the inscribed Mining Landscape."
+    }
+   ]
+  },
+  {
+   "id": "tr-danger-before",
+   "heading": "Sites that came off the list",
+   "note": "In the article’s order.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "site",
+     "label": "Site",
+     "link": "wp"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "loc",
+     "label": "Region"
+    },
+    {
+     "k": "kind",
+     "label": "Kind"
+    },
+    {
+     "k": "listed",
+     "label": "World Heritage since",
+     "num": true,
+     "plain": true
+    },
+    {
+     "k": "yrs",
+     "label": "Years in danger"
+    }
+   ],
+   "rows": [
+    {
+     "site": "Abu Mena",
+     "wp": "https://en.wikipedia.org/wiki/Abu_Mena",
+     "country": "Egypt",
+     "loc": "Abusir",
+     "listed": 1979,
+     "yrs": "2001–2025",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Angkor",
+     "wp": "https://en.wikipedia.org/wiki/Angkor",
+     "country": "Cambodia",
+     "loc": "Siem Reap Province",
+     "listed": 1992,
+     "yrs": "1992–2004",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Bagrati Cathedral and Gelati Monastery",
+     "wp": "https://en.wikipedia.org/wiki/Bagrati_Cathedral",
+     "country": "Georgia",
+     "loc": "Imereti",
+     "listed": 1994,
+     "yrs": "2010–2017",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Bahla Fort",
+     "wp": "https://en.wikipedia.org/wiki/Bahla_Fort",
+     "country": "Oman",
+     "loc": "Bahla",
+     "listed": 1987,
+     "yrs": "1988–2004",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Bam and its Cultural Landscape",
+     "wp": "https://en.wikipedia.org/wiki/Bam_and_its_Cultural_Landscape",
+     "country": "Iran",
+     "loc": "Kerman",
+     "listed": 2004,
+     "yrs": "2004–2013",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Belize Barrier Reef Reserve System",
+     "wp": "https://en.wikipedia.org/wiki/Belize_Barrier_Reef_Reserve_System",
+     "country": "Belize",
+     "loc": "Belize, Stann Creek and Toledo Districts",
+     "listed": 1996,
+     "yrs": "2009–2018",
+     "kind": "Natural"
+    },
+    {
+     "site": "Birthplace of Jesus: Church of the Nativity and the Pilgrimage Route, Bethlehem",
+     "wp": "https://en.wikipedia.org/wiki/Church_of_the_Nativity",
+     "country": "Palestine",
+     "loc": "Bethlehem",
+     "listed": 2012,
+     "yrs": "2012–2019",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Butrint",
+     "wp": "https://en.wikipedia.org/wiki/Butrint",
+     "country": "Albania",
+     "loc": "Sarandë District",
+     "listed": 1992,
+     "yrs": "1997–2005",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Cologne Cathedral",
+     "wp": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+     "country": "Germany",
+     "loc": "North Rhine-Westphalia",
+     "listed": 1996,
+     "yrs": "2004–2006",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Comoé National Park",
+     "wp": "https://en.wikipedia.org/wiki/Como%C3%A9_National_Park",
+     "country": "Ivory Coast",
+     "loc": "Zanzan",
+     "listed": 1983,
+     "yrs": "2003–2017",
+     "kind": "Natural"
+    },
+    {
+     "site": "Djoudj National Bird Sanctuary",
+     "wp": "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+     "country": "Senegal",
+     "loc": "Biffeche",
+     "listed": 1981,
+     "yrs": "1984–1988, 2000–2006",
+     "kind": "Natural"
+    },
+    {
+     "site": "Dresden Elbe Valley",
+     "wp": "https://en.wikipedia.org/wiki/Dresden_Elbe_Valley",
+     "country": "Germany",
+     "loc": "Saxony",
+     "listed": 2004,
+     "yrs": "2006–2009",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Dubrovnik",
+     "wp": "https://en.wikipedia.org/wiki/Dubrovnik",
+     "country": "Croatia",
+     "loc": "Dubrovnik-Neretva County",
+     "listed": 1979,
+     "yrs": "1991–1998",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Fort and Shalamar Gardens in Lahore",
+     "wp": "https://en.wikipedia.org/wiki/Lahore_Fort",
+     "country": "Pakistan",
+     "loc": "Punjab",
+     "listed": 1981,
+     "yrs": "2000–2012",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Galápagos Islands",
+     "wp": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+     "country": "Ecuador",
+     "loc": "Galápagos Province",
+     "listed": 1978,
+     "yrs": "2007–2010",
+     "kind": "Natural"
+    },
+    {
+     "site": "Group of Monuments at Hampi",
+     "wp": "https://en.wikipedia.org/wiki/Hampi",
+     "country": "India",
+     "loc": "Bellary district",
+     "listed": 1986,
+     "yrs": "1999–2006",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Historic Centre of Vienna",
+     "wp": "https://en.wikipedia.org/wiki/Vienna",
+     "country": "Austria",
+     "loc": "Vienna",
+     "listed": 2001,
+     "yrs": "2017–2026",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Historical Monuments of Mtskheta",
+     "wp": "https://en.wikipedia.org/wiki/Historical_Monuments_of_Mtskheta",
+     "country": "Georgia",
+     "loc": "Mtskheta-Mtianeti",
+     "listed": 1994,
+     "yrs": "2009–2016",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Humberstone and Santa Laura Saltpeter Works",
+     "wp": "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works",
+     "country": "Chile",
+     "loc": "Tarapacá",
+     "listed": 2005,
+     "yrs": "2005–2019",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Ichkeul National Park",
+     "wp": "https://en.wikipedia.org/wiki/Ichkeul_National_Park",
+     "country": "Tunisia",
+     "loc": "Bizerta",
+     "listed": 1980,
+     "yrs": "1996–2006",
+     "kind": "Natural"
+    },
+    {
+     "site": "Iguaçu National Park",
+     "wp": "https://en.wikipedia.org/wiki/Igua%C3%A7u_National_Park",
+     "country": "Brazil",
+     "loc": "Paraná State",
+     "listed": 1986,
+     "yrs": "1999–2001",
+     "kind": "Natural"
+    },
+    {
+     "site": "Kathmandu Valley",
+     "wp": "https://en.wikipedia.org/wiki/Kathmandu_Valley",
+     "country": "Nepal",
+     "loc": "Kathmandu Valley",
+     "listed": 1979,
+     "yrs": "2003–2007",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Liverpool – Maritime Mercantile City",
+     "wp": "https://en.wikipedia.org/wiki/Liverpool_%E2%80%93_Maritime_Mercantile_City",
+     "country": "United Kingdom",
+     "loc": "England",
+     "listed": 2004,
+     "yrs": "2012–2021",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Los Katíos National Park",
+     "wp": "https://en.wikipedia.org/wiki/Los_Kat%C3%ADos_National_Park",
+     "country": "Colombia",
+     "loc": "Antioquia and Chocó Departments",
+     "listed": 1994,
+     "yrs": "2009–2015",
+     "kind": "Natural"
+    },
+    {
+     "site": "Manas Wildlife Sanctuary",
+     "wp": "https://en.wikipedia.org/wiki/Manas_Wildlife_Sanctuary",
+     "country": "India",
+     "loc": "Assam",
+     "listed": 1985,
+     "yrs": "1992–2011",
+     "kind": "Natural"
+    },
+    {
+     "site": "Natural and Culturo-Historical Region of Kotor",
+     "wp": "https://en.wikipedia.org/wiki/Natural_and_Culturo-Historical_Region_of_Kotor",
+     "country": "Montenegro",
+     "loc": "Bay of Kotor, Kotor and surrounding territory",
+     "listed": 1979,
+     "yrs": "1979–2003",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Ngorongoro Conservation Area",
+     "wp": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+     "country": "Tanzania",
+     "loc": "Arusha Region",
+     "listed": 1978,
+     "yrs": "1984–1989",
+     "kind": "Natural"
+    },
+    {
+     "site": "Niokolo-Koba National Park",
+     "wp": "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+     "country": "Senegal",
+     "loc": "Tambacounda Region and Kédougou Region",
+     "listed": 1981,
+     "yrs": "2007–2024",
+     "kind": "Natural"
+    },
+    {
+     "site": "Old Town of Ghadamès",
+     "wp": "https://en.wikipedia.org/wiki/Ghadames",
+     "country": "Libya",
+     "loc": "Ghadames",
+     "listed": 1986,
+     "yrs": "2016–2025",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Plitvice Lakes National Park",
+     "wp": "https://en.wikipedia.org/wiki/Plitvice_Lakes",
+     "country": "Croatia",
+     "loc": "Lika-Senj County",
+     "listed": 1979,
+     "yrs": "1992–1997",
+     "kind": "Natural"
+    },
+    {
+     "site": "Rainforests of the Atsinanana",
+     "wp": "https://en.wikipedia.org/wiki/Rainforests_of_the_Atsinanana",
+     "country": "Madagascar",
+     "loc": "Eastern Madagascar",
+     "listed": 2007,
+     "yrs": "2010–2025",
+     "kind": "Natural"
+    },
+    {
+     "site": "Rice Terraces of the Philippine Cordilleras",
+     "wp": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+     "country": "Philippines",
+     "loc": "Ifugao",
+     "listed": 1995,
+     "yrs": "2001–2012",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Royal Palaces of Abomey",
+     "wp": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+     "country": "Benin",
+     "loc": "Zou Department",
+     "listed": 1985,
+     "yrs": "1985–2007",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+     "wp": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+     "country": "Tanzania",
+     "loc": "Kilwa District",
+     "listed": 1981,
+     "yrs": "2004–2014",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Rwenzori Mountains National Park",
+     "wp": "https://en.wikipedia.org/wiki/Rwenzori_Mountains_National_Park",
+     "country": "Uganda",
+     "loc": "Bundibugyo, Kabarole and Kasese Districts",
+     "listed": 1994,
+     "yrs": "1999–2004",
+     "kind": "Natural"
+    },
+    {
+     "site": "Salonga National Park",
+     "wp": "https://en.wikipedia.org/wiki/Salonga_National_Park",
+     "country": "Democratic Republic of the Congo",
+     "loc": "Équateur and Bandundu provinces",
+     "listed": 1984,
+     "yrs": "1999–2021",
+     "kind": "Natural"
+    },
+    {
+     "site": "Sangay National Park",
+     "wp": "https://en.wikipedia.org/wiki/Sangay_National_Park",
+     "country": "Ecuador",
+     "loc": "Chimborazo, Morona-Santiago and Tungurahua Provinces",
+     "listed": 1983,
+     "yrs": "1992–2005",
+     "kind": "Natural"
+    },
+    {
+     "site": "Simien National Park",
+     "wp": "https://en.wikipedia.org/wiki/Semien_Mountains_National_Park",
+     "country": "Ethiopia",
+     "loc": "Amhara Region",
+     "listed": 1978,
+     "yrs": "1996–2017",
+     "kind": "Natural"
+    },
+    {
+     "site": "Srebarna Nature Reserve",
+     "wp": "https://en.wikipedia.org/wiki/Srebarna_Nature_Reserve",
+     "country": "Bulgaria",
+     "loc": "Silistra Province",
+     "listed": 1983,
+     "yrs": "1992–2003",
+     "kind": "Natural"
+    },
+    {
+     "site": "Timbuktu",
+     "wp": "https://en.wikipedia.org/wiki/Timbuktu",
+     "country": "Mali",
+     "loc": "Circle and Tombouctou regions",
+     "listed": 1988,
+     "yrs": "1990–2005",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Tipasa",
+     "wp": "https://en.wikipedia.org/wiki/Tipasa",
+     "country": "Algeria",
+     "loc": "Tipaza Province",
+     "listed": 1982,
+     "yrs": "2002–2006",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Tombs of Buganda Kings at Kasubi",
+     "wp": "https://en.wikipedia.org/wiki/Tombs_of_Buganda_Kings_at_Kasubi",
+     "country": "Uganda",
+     "loc": "Kampala District",
+     "listed": 2001,
+     "yrs": "2010–2023",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Walled City of Baku with Shirvanshah's Palace and Maiden Tower",
+     "wp": "https://en.wikipedia.org/wiki/Old_City_(Baku)",
+     "country": "Azerbaijan",
+     "loc": "Baku",
+     "listed": 2000,
+     "yrs": "2003–2009",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Wieliczka Salt Mine",
+     "wp": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine",
+     "country": "Poland",
+     "loc": "Lesser Poland Voivodeship",
+     "listed": 1978,
+     "yrs": "1989–1998",
+     "kind": "Cultural"
+    },
+    {
+     "site": "Yellowstone National Park",
+     "wp": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+     "country": "United States",
+     "loc": "Wyoming, Montana, and Idaho",
+     "listed": 1978,
+     "yrs": "1995–2003",
+     "kind": "Natural"
+    }
+   ]
+  },
+  {
+   "id": "tr-danger-country",
+   "heading": "Sites in danger by country",
+   "note": "Counted from the first table.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country"
+    },
+    {
+     "k": "n",
+     "label": "Sites in danger",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Syria",
+     "n": 6
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "n": 4
+    },
+    {
+     "name": "Libya",
+     "n": 4
+    },
+    {
+     "name": "Palestine",
+     "n": 4
+    },
+    {
+     "name": "Ukraine",
+     "n": 4
+    },
+    {
+     "name": "Yemen",
+     "n": 4
+    },
+    {
+     "name": "Iraq",
+     "n": 3
+    },
+    {
+     "name": "Lebanon",
+     "n": 3
+    },
+    {
+     "name": "Mali",
+     "n": 3
+    },
+    {
+     "name": "Afghanistan",
+     "n": 2
+    },
+    {
+     "name": "Bolivia",
+     "n": 1
+    },
+    {
+     "name": "Central African Republic",
+     "n": 1
+    },
+    {
+     "name": "Federated States of Micronesia",
+     "n": 1
+    },
+    {
+     "name": "Guinea",
+     "n": 1
+    },
+    {
+     "name": "Honduras",
+     "n": 1
+    },
+    {
+     "name": "Indonesia",
+     "n": 1
+    },
+    {
+     "name": "Israel",
+     "n": 1
+    },
+    {
+     "name": "Ivory Coast",
+     "n": 1
+    },
+    {
+     "name": "Kenya",
+     "n": 1
+    },
+    {
+     "name": "Mexico",
+     "n": 1
+    },
+    {
+     "name": "Niger",
+     "n": 1
+    },
+    {
+     "name": "Panama",
+     "n": 1
+    },
+    {
+     "name": "Peru",
+     "n": 1
+    },
+    {
+     "name": "Romania",
+     "n": 1
+    },
+    {
+     "name": "Serbia",
+     "n": 1
+    },
+    {
+     "name": "Solomon Islands",
+     "n": 1
+    },
+    {
+     "name": "South Sudan",
+     "n": 1
+    },
+    {
+     "name": "Suriname",
+     "n": 1
+    },
+    {
+     "name": "Tanzania",
+     "n": 1
+    },
+    {
+     "name": "United States",
+     "n": 1
+    },
+    {
+     "name": "Uzbekistan",
+     "n": 1
+    },
+    {
+     "name": "Venezuela",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "travel-tourist-arrivals.html",
+   "The Most Visited Countries"
+  ],
+  [
+   "travel-city-visitors.html",
+   "The Most Visited Cities"
+  ],
+  [
+   "time-oldest-buildings.html",
+   "The Oldest Buildings"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of World Heritage in Danger",
+   "https://en.wikipedia.org/wiki/List_of_World_Heritage_in_Danger"
+  ],
+  [
+   "Wikidata: country (P17) of each site",
+   "https://www.wikidata.org/wiki/Property:P17"
+  ]
+ ]
+}

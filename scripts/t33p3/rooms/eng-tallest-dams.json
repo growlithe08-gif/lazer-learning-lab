@@ -1,0 +1,2656 @@
+{
+ "slug": "eng-tallest-dams",
+ "wing": 12,
+ "title": "The Tallest Dams",
+ "desc": "The 202 dams more than 150 metres high in the English Wikipedia list of tallest dams, from Shuangjiangkou in China to the natural Usoi Dam, with the 18 tall dams still being built.",
+ "read": "23 December 2026",
+ "lede": "The tallest dam in the English Wikipedia list of tallest dams is the Shuangjiangkou Dam in China, a rock-fill embankment dam 312 metres high completed in 2026. The article’s introduction still names the Jinping-I Dam, a 305-metre arch dam also in China, as the tallest dam people have built, and the Nurek Dam in Tajikistan, 300 metres, as the tallest embankment dam; its table now ranks both below Shuangjiangkou. The Grande Dixence Dam in Switzerland, 285 metres, is the tallest gravity dam. Nature built higher still: the Usoi Dam, left by a landslide in Tajikistan in 1911, stands 567 metres high. The list covers 202 dams taller than 150 metres, 199 of them built by people, and 49 of those built dams are in China.",
+ "notice": "Every row comes from the two tables in the English Wikipedia article List of tallest dams (revision of 9 October 2026), read on 23 December 2026. The article marks itself as an incomplete list, so some dams taller than 150 metres may be missing; its introduction and its table also disagree on the tallest built dam, as the text above explains. Heights are in metres as the article gives them; the completion column is written as the article writes it and sorts by its first year, with years before the Common Era counted as negative. The country table counts the 199 built dams only; the three natural dams (two landslide dams and one lava dam) are left out of it.",
+ "tables": [
+  {
+   "id": "tr-dams",
+   "heading": "Dams taller than 150 metres",
+   "note": "Tallest first, as in the article. Natural dams are marked in the kind column.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Dam",
+     "link": "wp"
+    },
+    {
+     "k": "h",
+     "label": "Height",
+     "num": true,
+     "best": "max",
+     "dec": 1,
+     "unit": "m"
+    },
+    {
+     "k": "type",
+     "label": "Type"
+    },
+    {
+     "k": "kind",
+     "label": "Kind"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "river",
+     "label": "River"
+    },
+    {
+     "k": "done",
+     "label": "Completed",
+     "sortk": "dk"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Usoi Dam",
+     "wp": "https://en.wikipedia.org/wiki/Usoi_Dam",
+     "h": 567.0,
+     "type": "Landslide",
+     "country": "Tajikistan",
+     "river": "Murghab",
+     "done": "1911",
+     "dk": 1911,
+     "kind": "Natural"
+    },
+    {
+     "name": "The Barrier",
+     "wp": "https://en.wikipedia.org/wiki/The_Barrier",
+     "h": 500.0,
+     "type": "Lava",
+     "country": "Canada",
+     "river": "Rubble Creek",
+     "done": "c. 11000 BCE",
+     "dk": -11000,
+     "kind": "Natural"
+    },
+    {
+     "name": "Shuangjiangkou Dam",
+     "wp": "https://en.wikipedia.org/wiki/Shuangjiangkou_Dam",
+     "h": 312.0,
+     "type": "Embankment, rock-fill",
+     "country": "China",
+     "river": "Dadu River",
+     "done": "2026",
+     "dk": 2026,
+     "kind": "Built"
+    },
+    {
+     "name": "Jinping-I Dam",
+     "wp": "https://en.wikipedia.org/wiki/Jinping-I_Dam",
+     "h": 305.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Yalong",
+     "done": "2013",
+     "dk": 2013,
+     "kind": "Built"
+    },
+    {
+     "name": "Nurek Dam",
+     "wp": "https://en.wikipedia.org/wiki/Nurek_Dam",
+     "h": 300.0,
+     "type": "Embankment, earth-fill",
+     "country": "Tajikistan",
+     "river": "Vakhsh",
+     "done": "1980",
+     "dk": 1980,
+     "kind": "Built"
+    },
+    {
+     "name": "Lianghekou Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lianghekou_Dam",
+     "h": 295.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Yalong, Qingda and Xianshui River confluence",
+     "done": "2021",
+     "dk": 2021,
+     "kind": "Built"
+    },
+    {
+     "name": "Xiaowan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Xiaowan_Dam",
+     "h": 292.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Lancang",
+     "done": "2010",
+     "dk": 2010,
+     "kind": "Built"
+    },
+    {
+     "name": "Baihetan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Baihetan_Dam",
+     "h": 289.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2021",
+     "dk": 2021,
+     "kind": "Built"
+    },
+    {
+     "name": "Xiluodu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Xiluodu_Dam",
+     "h": 285.5,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2013",
+     "dk": 2013,
+     "kind": "Built"
+    },
+    {
+     "name": "Grande Dixence Dam",
+     "wp": "https://en.wikipedia.org/wiki/Grande_Dixence_Dam",
+     "h": 285.0,
+     "type": "Concrete gravity",
+     "country": "Switzerland",
+     "river": "Dixence",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Enguri Dam",
+     "wp": "https://en.wikipedia.org/wiki/Enguri_Dam",
+     "h": 271.5,
+     "type": "Concrete arch",
+     "country": "Georgia",
+     "river": "Enguri",
+     "done": "1978",
+     "dk": 1978,
+     "kind": "Built"
+    },
+    {
+     "name": "Yusufeli Dam",
+     "wp": "https://en.wikipedia.org/wiki/Yusufeli_Dam",
+     "h": 270.0,
+     "type": "Concrete arch",
+     "country": "Turkey",
+     "river": "Çoruh River",
+     "done": "2021",
+     "dk": 2021,
+     "kind": "Built"
+    },
+    {
+     "name": "Vajont Dam (disused)",
+     "wp": "https://en.wikipedia.org/wiki/Vajont_Dam",
+     "h": 261.6,
+     "type": "Concrete double-arch",
+     "country": "Italy",
+     "river": "Vajont",
+     "done": "1959",
+     "dk": 1959,
+     "kind": "Built"
+    },
+    {
+     "name": "Nuozhadu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Nuozhadu_Dam",
+     "h": 261.5,
+     "type": "Embankment",
+     "country": "China",
+     "river": "Lancang River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Manuel Moreno Torres (Chicoasén) Dam",
+     "wp": "https://en.wikipedia.org/wiki/Chicoas%C3%A9n_Dam",
+     "h": 261.0,
+     "type": "Embankment, earth-fill",
+     "country": "Mexico",
+     "river": "Grijalva River",
+     "done": "1980",
+     "dk": 1980,
+     "kind": "Built"
+    },
+    {
+     "name": "Tehri Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tehri_Dam",
+     "h": 260.5,
+     "type": "Embankment, earth-fill",
+     "country": "India",
+     "river": "Bhagirathi",
+     "done": "2006",
+     "dk": 2006,
+     "kind": "Built"
+    },
+    {
+     "name": "Mauvoisin Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mauvoisin_Dam",
+     "h": 250.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Dranse de Bagnes",
+     "done": "1957",
+     "dk": 1957,
+     "kind": "Built"
+    },
+    {
+     "name": "Laxiwa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Laxiwa_Dam",
+     "h": 250.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Lake Waikaremoana Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lake_Waikaremoana",
+     "h": 250.0,
+     "type": "Landslide",
+     "country": "New Zealand",
+     "river": "Waikaretāheke",
+     "done": "c. 200 BCE",
+     "dk": -200,
+     "kind": "Natural"
+    },
+    {
+     "name": "Deriner Dam",
+     "wp": "https://en.wikipedia.org/wiki/Deriner_Dam",
+     "h": 249.0,
+     "type": "Concrete double-arch",
+     "country": "Turkey",
+     "river": "Çoruh River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Alberto Lleras (Guavio) Dam",
+     "wp": "https://en.wikipedia.org/wiki/Guavio_Dam",
+     "h": 243.0,
+     "type": "Embankment, rock-fill",
+     "country": "Colombia",
+     "river": "Guavio River",
+     "done": "1989",
+     "dk": 1989,
+     "kind": "Built"
+    },
+    {
+     "name": "Mica Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mica_Dam",
+     "h": 243.0,
+     "type": "Embankment, earth-fill",
+     "country": "Canada",
+     "river": "Columbia River",
+     "done": "1973",
+     "dk": 1973,
+     "kind": "Built"
+    },
+    {
+     "name": "Gilgel Gibe III Dam",
+     "wp": "https://en.wikipedia.org/wiki/Gilgel_Gibe_III_Dam",
+     "h": 243.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Ethiopia",
+     "river": "Omo River",
+     "done": "2015",
+     "dk": 2015,
+     "kind": "Built"
+    },
+    {
+     "name": "Sayano Shushenskaya Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sayano_Shushenskaya_Dam",
+     "h": 242.0,
+     "type": "Concrete arch-gravity",
+     "country": "Russia",
+     "river": "Yenisei River",
+     "done": "1985",
+     "dk": 1985,
+     "kind": "Built"
+    },
+    {
+     "name": "Ertan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ertan_Dam",
+     "h": 240.0,
+     "type": "Concrete arch-gravity",
+     "country": "China",
+     "river": "Yalong River",
+     "done": "1999",
+     "dk": 1999,
+     "kind": "Built"
+    },
+    {
+     "name": "Changheba Dam",
+     "wp": "https://en.wikipedia.org/wiki/Changheba_Dam",
+     "h": 240.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Dadu River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    },
+    {
+     "name": "Wudongde Dam",
+     "wp": "https://en.wikipedia.org/wiki/Wudongde_Dam",
+     "h": 240.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2021",
+     "dk": 2021,
+     "kind": "Built"
+    },
+    {
+     "name": "La Esmeralda Dam",
+     "wp": "https://en.wikipedia.org/wiki/La_Esmeralda_Dam",
+     "h": 237.0,
+     "type": "Embankment, rock-fill",
+     "country": "Colombia",
+     "river": "Bata",
+     "done": "1976",
+     "dk": 1976,
+     "kind": "Built"
+    },
+    {
+     "name": "Oroville Dam",
+     "wp": "https://en.wikipedia.org/wiki/Oroville_Dam",
+     "h": 234.7,
+     "type": "Embankment, earth-fill",
+     "country": "United States",
+     "river": "Feather River",
+     "done": "1968",
+     "dk": 1968,
+     "kind": "Built"
+    },
+    {
+     "name": "El Cajón Dam",
+     "wp": "https://en.wikipedia.org/wiki/El_Caj%C3%B3n_Dam_(Honduras)",
+     "h": 234.0,
+     "type": "Concrete double-arch",
+     "country": "Honduras",
+     "river": "Humuya River",
+     "done": "1985",
+     "dk": 1985,
+     "kind": "Built"
+    },
+    {
+     "name": "Shuibuya Dam",
+     "wp": "https://en.wikipedia.org/wiki/Shuibuya_Dam",
+     "h": 233.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Qingjiang",
+     "done": "2008",
+     "dk": 2008,
+     "kind": "Built"
+    },
+    {
+     "name": "Chirkey Dam",
+     "wp": "https://en.wikipedia.org/wiki/Chirkey_Dam",
+     "h": 232.5,
+     "type": "Concrete arch",
+     "country": "Russia",
+     "river": "Sulak River",
+     "done": "1976",
+     "dk": 1976,
+     "kind": "Built"
+    },
+    {
+     "name": "Goupitan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Goupitan_Dam",
+     "h": 232.5,
+     "type": "Concrete double-arch",
+     "country": "China",
+     "river": "Wu Jiang River",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Karun-4 Dam",
+     "wp": "https://en.wikipedia.org/wiki/Karun-4_Dam",
+     "h": 230.0,
+     "type": "Concrete arch-gravity",
+     "country": "Iran",
+     "river": "Karun",
+     "done": "2010",
+     "dk": 2010,
+     "kind": "Built"
+    },
+    {
+     "name": "Bhakra Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bhakra_Dam",
+     "h": 226.0,
+     "type": "Concrete gravity",
+     "country": "India",
+     "river": "Sutlej",
+     "done": "1963",
+     "dk": 1963,
+     "kind": "Built"
+    },
+    {
+     "name": "Luzzone Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lago_di_Luzzone",
+     "h": 225.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Lago di Luzzone",
+     "done": "1963",
+     "dk": 1963,
+     "kind": "Built"
+    },
+    {
+     "name": "Houziyan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Houziyan_Dam",
+     "h": 223.5,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Dadu River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    },
+    {
+     "name": "Hoover Dam",
+     "wp": "https://en.wikipedia.org/wiki/Hoover_Dam",
+     "h": 221.46,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Colorado River",
+     "done": "1936",
+     "dk": 1936,
+     "kind": "Built"
+    },
+    {
+     "name": "Jiangpinghe Dam",
+     "wp": "https://en.wikipedia.org/wiki/Jiangpinghe_Dam",
+     "h": 221.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Loushui River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Contra Dam",
+     "wp": "https://en.wikipedia.org/wiki/Contra_Dam",
+     "h": 220.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Verzasca River",
+     "done": "1965",
+     "dk": 1965,
+     "kind": "Built"
+    },
+    {
+     "name": "La Yesca Dam",
+     "wp": "https://en.wikipedia.org/wiki/La_Yesca_Dam",
+     "h": 220.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Mexico",
+     "river": "Rio Grande de Santiago",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Mratinje Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mratinje_Dam",
+     "h": 220.0,
+     "type": "Concrete arch-gravity",
+     "country": "Montenegro",
+     "river": "Piva",
+     "done": "1976",
+     "dk": 1976,
+     "kind": "Built"
+    },
+    {
+     "name": "Dworshak Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dworshak_Dam",
+     "h": 218.6,
+     "type": "Concrete gravity",
+     "country": "United States",
+     "river": "NF Clearwater River",
+     "done": "1973",
+     "dk": 1973,
+     "kind": "Built"
+    },
+    {
+     "name": "Longtan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Longtan_Dam",
+     "h": 216.5,
+     "type": "Roller-compacted concrete gravity",
+     "country": "China",
+     "river": "Hongshui River",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Glen Canyon Dam",
+     "wp": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+     "h": 216.4,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Colorado River",
+     "done": "1966",
+     "dk": 1966,
+     "kind": "Built"
+    },
+    {
+     "name": "Toktogul Dam",
+     "wp": "https://en.wikipedia.org/wiki/Toktogul_Dam",
+     "h": 215.0,
+     "type": "Concrete gravity",
+     "country": "Kyrgyzstan",
+     "river": "Naryn",
+     "done": "1974",
+     "dk": 1974,
+     "kind": "Built"
+    },
+    {
+     "name": "Daniel-Johnson Dam",
+     "wp": "https://en.wikipedia.org/wiki/Daniel-Johnson_Dam",
+     "h": 214.0,
+     "type": "Concrete multiple-arch gravity",
+     "country": "Canada",
+     "river": "Manicouagan River",
+     "done": "1970",
+     "dk": 1970,
+     "kind": "Built"
+    },
+    {
+     "name": "Maerdang Dam",
+     "wp": "https://en.wikipedia.org/wiki/Maerdang_Dam",
+     "h": 211.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "2024",
+     "dk": 2024,
+     "kind": "Built"
+    },
+    {
+     "name": "Dagangshan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dagangshan_Dam",
+     "h": 210.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Dadu River",
+     "done": "2015",
+     "dk": 2015,
+     "kind": "Built"
+    },
+    {
+     "name": "Keban Dam",
+     "wp": "https://en.wikipedia.org/wiki/Keban_Dam",
+     "h": 210.0,
+     "type": "Combined: rock-fill and concrete gravity",
+     "country": "Turkey",
+     "river": "Euphrates River",
+     "done": "1974",
+     "dk": 1974,
+     "kind": "Built"
+    },
+    {
+     "name": "Ermenek Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ermenek_Dam",
+     "h": 210.0,
+     "type": "Concrete double-arch",
+     "country": "Turkey",
+     "river": "Göksu",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Irapé Dam",
+     "wp": "https://en.wikipedia.org/wiki/Irap%C3%A9_Dam",
+     "h": 208.0,
+     "type": "Embankment, rock-fill",
+     "country": "Brazil",
+     "river": "Jequitinhonha River",
+     "done": "2006",
+     "dk": 2006,
+     "kind": "Built"
+    },
+    {
+     "name": "Bakun Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bakun_Dam",
+     "h": 205.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Malaysia",
+     "river": "Balui River",
+     "done": "2011",
+     "dk": 2011,
+     "kind": "Built"
+    },
+    {
+     "name": "Karun-3 Dam",
+     "wp": "https://en.wikipedia.org/wiki/Karun-3_Dam",
+     "h": 205.0,
+     "type": "Concrete arch-gravity",
+     "country": "Iran",
+     "river": "Karun River",
+     "done": "2005",
+     "dk": 2005,
+     "kind": "Built"
+    },
+    {
+     "name": "Zimapán Dam",
+     "wp": "https://en.wikipedia.org/wiki/Zimap%C3%A1n_Dam",
+     "h": 203.0,
+     "type": "Concrete arch-gravity",
+     "country": "Mexico",
+     "river": "Moctezuma River",
+     "done": "1993",
+     "dk": 1993,
+     "kind": "Built"
+    },
+    {
+     "name": "Dez Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dez_Dam",
+     "h": 203.0,
+     "type": "Concrete arch-gravity",
+     "country": "Iran",
+     "river": "Dez River",
+     "done": "1963",
+     "dk": 1963,
+     "kind": "Built"
+    },
+    {
+     "name": "Huangdeng Dam",
+     "wp": "https://en.wikipedia.org/wiki/Huangdeng_Dam",
+     "h": 203.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Lancang River",
+     "done": "2018",
+     "dk": 2018,
+     "kind": "Built"
+    },
+    {
+     "name": "Almendra Dam",
+     "wp": "https://en.wikipedia.org/wiki/Almendra_Dam",
+     "h": 202.0,
+     "type": "Concrete arch",
+     "country": "Spain",
+     "river": "Tormes River",
+     "done": "1970",
+     "dk": 1970,
+     "kind": "Built"
+    },
+    {
+     "name": "Campos Novos Dam",
+     "wp": "https://en.wikipedia.org/wiki/Campos_Novos_Dam",
+     "h": 202.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Brazil",
+     "river": "Canoas River",
+     "done": "2006",
+     "dk": 2006,
+     "kind": "Built"
+    },
+    {
+     "name": "Berke Dam",
+     "wp": "https://en.wikipedia.org/wiki/Berke_Dam",
+     "h": 201.0,
+     "type": "Concrete arch-gravity",
+     "country": "Turkey",
+     "river": "Ceyhan River",
+     "done": "2001",
+     "dk": 2001,
+     "kind": "Built"
+    },
+    {
+     "name": "Guangzhao Dam",
+     "wp": "https://en.wikipedia.org/wiki/Guangzhao_Dam",
+     "h": 200.5,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Beipan River",
+     "done": "2008",
+     "dk": 2008,
+     "kind": "Built"
+    },
+    {
+     "name": "Shahid Abbaspour Dam (Karun 1)",
+     "wp": "https://en.wikipedia.org/wiki/Shahid_Abbaspour_Dam",
+     "h": 200.0,
+     "type": "Concrete double-arch",
+     "country": "Iran",
+     "river": "Karun River",
+     "done": "1976",
+     "dk": 1976,
+     "kind": "Built"
+    },
+    {
+     "name": "Kölnbrein Dam",
+     "wp": "https://en.wikipedia.org/wiki/K%C3%B6lnbrein_Dam",
+     "h": 200.0,
+     "type": "Concrete double-arch gravity",
+     "country": "Austria",
+     "river": "Streams in upper Malta",
+     "done": "1977",
+     "dk": 1977,
+     "kind": "Built"
+    },
+    {
+     "name": "San Roque Dam",
+     "wp": "https://en.wikipedia.org/wiki/San_Roque_Dam_(Philippines)",
+     "h": 200.0,
+     "type": "Embankment",
+     "country": "Philippines",
+     "river": "Agno River",
+     "done": "2003",
+     "dk": 2003,
+     "kind": "Built"
+    },
+    {
+     "name": "New Bullards Bar Dam",
+     "wp": "https://en.wikipedia.org/wiki/New_Bullards_Bar_Dam",
+     "h": 196.6,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Yuba River",
+     "done": "1969",
+     "dk": 1969,
+     "kind": "Built"
+    },
+    {
+     "name": "Itaipu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+     "h": 196.0,
+     "type": "Concrete gravity",
+     "country": "Brazil / Paraguay",
+     "river": "Paraná River",
+     "done": "1984",
+     "dk": 1984,
+     "kind": "Built"
+    },
+    {
+     "name": "Altinkaya Dam",
+     "wp": "https://en.wikipedia.org/wiki/Altinkaya_Dam",
+     "h": 195.0,
+     "type": "Embankment, rock-fill",
+     "country": "Turkey",
+     "river": "Kizil Irmak",
+     "done": "1988",
+     "dk": 1988,
+     "kind": "Built"
+    },
+    {
+     "name": "Boyabat Dam",
+     "wp": "https://en.wikipedia.org/wiki/Boyabat_Dam",
+     "h": 195.0,
+     "type": "Concrete gravity",
+     "country": "Turkey",
+     "river": "Kizilirmak River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Kárahnjúkastífla Dam",
+     "wp": "https://en.wikipedia.org/wiki/K%C3%A1rahnj%C3%BAkar_Hydropower_Plant",
+     "h": 193.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Iceland",
+     "river": "Jökulsá",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "New Melones Dam",
+     "wp": "https://en.wikipedia.org/wiki/New_Melones_Dam",
+     "h": 190.5,
+     "type": "Embankment, earth/rock-fill",
+     "country": "United States",
+     "river": "Stanislaus River",
+     "done": "1979",
+     "dk": 1979,
+     "kind": "Built"
+    },
+    {
+     "name": "W.A.C. Bennett Dam",
+     "wp": "https://en.wikipedia.org/wiki/W.A.C._Bennett_Dam",
+     "h": 190.5,
+     "type": "Embankment, earth-fill",
+     "country": "Canada",
+     "river": "Peace River",
+     "done": "1968",
+     "dk": 1968,
+     "kind": "Built"
+    },
+    {
+     "name": "Sogamoso Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sogamoso_Dam",
+     "h": 190.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Colombia",
+     "river": "Sogamoso",
+     "done": "2014",
+     "dk": 2014,
+     "kind": "Built"
+    },
+    {
+     "name": "Arkun Dam",
+     "wp": "https://en.wikipedia.org/wiki/Arkun_Dam",
+     "h": 188.0,
+     "type": "Embankment, earth-fill",
+     "country": "Turkey",
+     "river": "Çoruh River",
+     "done": "2014",
+     "dk": 2014,
+     "kind": "Built"
+    },
+    {
+     "name": "Miel 1 Dam",
+     "wp": "https://en.wikipedia.org/wiki/Miel_1_Dam",
+     "h": 188.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Colombia",
+     "river": "Miel River",
+     "done": "2002",
+     "dk": 2002,
+     "kind": "Built"
+    },
+    {
+     "name": "Aguamilpa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Aguamilpa_Dam",
+     "h": 187.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Mexico",
+     "river": "Rio Grande de Santiago",
+     "done": "1993",
+     "dk": 1993,
+     "kind": "Built"
+    },
+    {
+     "name": "Kurobe Dam",
+     "wp": "https://en.wikipedia.org/wiki/Kurobe_Dam",
+     "h": 186.0,
+     "type": "Concrete arch-gravity",
+     "country": "Japan",
+     "river": "Kurobe River",
+     "done": "1963",
+     "dk": 1963,
+     "kind": "Built"
+    },
+    {
+     "name": "Pubugou Dam",
+     "wp": "https://en.wikipedia.org/wiki/Pubugou_Dam",
+     "h": 186.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Yalong River",
+     "done": "2010",
+     "dk": 2010,
+     "kind": "Built"
+    },
+    {
+     "name": "Zillergründl Dam",
+     "wp": "https://en.wikipedia.org/wiki/Zillergr%C3%BCndl_Dam",
+     "h": 186.0,
+     "type": "Concrete arch",
+     "country": "Austria",
+     "river": "Ziller",
+     "done": "1986",
+     "dk": 1986,
+     "kind": "Built"
+    },
+    {
+     "name": "Sanbanxi Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sanbanxi_Dam",
+     "h": 185.6,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Yuanshui River",
+     "done": "2006",
+     "dk": 2006,
+     "kind": "Built"
+    },
+    {
+     "name": "Oymapinar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Oymapinar_Dam",
+     "h": 185.5,
+     "type": "Concrete arch",
+     "country": "Turkey",
+     "river": "Manavgat River",
+     "done": "1984",
+     "dk": 1984,
+     "kind": "Built"
+    },
+    {
+     "name": "Barra Grande Dam",
+     "wp": "https://en.wikipedia.org/wiki/Barra_Grande_Dam",
+     "h": 185.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Brazil",
+     "river": "Pelotas River",
+     "done": "2005",
+     "dk": 2005,
+     "kind": "Built"
+    },
+    {
+     "name": "Katse Dam",
+     "wp": "https://en.wikipedia.org/wiki/Katse_Dam",
+     "h": 185.0,
+     "type": "Concrete double-arch",
+     "country": "Lesotho",
+     "river": "Malibamatšo River",
+     "done": "1996",
+     "dk": 1996,
+     "kind": "Built"
+    },
+    {
+     "name": "Tekeze Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tekeze_Dam",
+     "h": 189.0,
+     "type": "Concrete double-arch",
+     "country": "Ethiopia",
+     "river": "Tekeze River",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Three Gorges Dam",
+     "wp": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+     "h": 181.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Yangtze River",
+     "done": "2008",
+     "dk": 2008,
+     "kind": "Built"
+    },
+    {
+     "name": "Mossyrock Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mossyrock_Dam",
+     "h": 184.7,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Cowlitz River",
+     "done": "1968",
+     "dk": 1968,
+     "kind": "Built"
+    },
+    {
+     "name": "Shasta Dam",
+     "wp": "https://en.wikipedia.org/wiki/Shasta_Dam",
+     "h": 183.5,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Sacramento River",
+     "done": "1945",
+     "dk": 1945,
+     "kind": "Built"
+    },
+    {
+     "name": "Techi Dam (Deji, Tachian)",
+     "wp": "https://en.wikipedia.org/wiki/Techi_Dam",
+     "h": 181.0,
+     "type": "Concrete arch-gravity",
+     "country": "Taiwan",
+     "river": "Dajia (Tachia)",
+     "done": "1974",
+     "dk": 1974,
+     "kind": "Built"
+    },
+    {
+     "name": "Artvin Dam",
+     "wp": "https://en.wikipedia.org/wiki/Artvin_Dam",
+     "h": 180.0,
+     "type": "Concrete arch-gravity",
+     "country": "Turkey",
+     "river": "Çoruh River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    },
+    {
+     "name": "Tignes Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tignes_Dam",
+     "h": 180.0,
+     "type": "Concrete arch-gravity",
+     "country": "France",
+     "river": "Lac du Chevril",
+     "done": "1952",
+     "dk": 1952,
+     "kind": "Built"
+    },
+    {
+     "name": "Dartmouth Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dartmouth_Dam",
+     "h": 180.0,
+     "type": "Embankment, earth/rock-fill",
+     "country": "Australia",
+     "river": "Mitta Mitta River",
+     "done": "1979",
+     "dk": 1979,
+     "kind": "Built"
+    },
+    {
+     "name": "Emosson Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lac_d'Emosson",
+     "h": 180.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Barberini",
+     "done": "1973",
+     "dk": 1973,
+     "kind": "Built"
+    },
+    {
+     "name": "Amir Kabir Dam",
+     "wp": "https://en.wikipedia.org/wiki/Amir_Kabir_Dam",
+     "h": 180.0,
+     "type": "Concrete arch",
+     "country": "Iran",
+     "river": "Karaj",
+     "done": "1961",
+     "dk": 1961,
+     "kind": "Built"
+    },
+    {
+     "name": "Seimare Dam",
+     "wp": "https://en.wikipedia.org/wiki/Seimare_Dam",
+     "h": 180.0,
+     "type": "Concrete arch, variable-radius",
+     "country": "Iran",
+     "river": "Seimare",
+     "done": "2011",
+     "dk": 2011,
+     "kind": "Built"
+    },
+    {
+     "name": "Piedra del Águila Dam",
+     "wp": "https://en.wikipedia.org/wiki/Piedra_del_%C3%81guila_Dam",
+     "h": 180.0,
+     "type": "Concrete gravity",
+     "country": "Argentina",
+     "river": "Rio Limay",
+     "done": "1993",
+     "dk": 1993,
+     "kind": "Built"
+    },
+    {
+     "name": "Upper Gotvand Dam",
+     "wp": "https://en.wikipedia.org/wiki/Upper_Gotvand_Dam",
+     "h": 180.0,
+     "type": "Embankment, rock-fill",
+     "country": "Iran",
+     "river": "Karun",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Tupalang Dam [ ru ]",
+     "wp": "https://en.wikipedia.org/wiki/Category:Interlanguage_link_template_forcing_interwiki_links",
+     "h": 180.0,
+     "type": "Embankment, rock-fill with clay-core",
+     "country": "Uzbekistan",
+     "river": "Tupalang River [ ru ]",
+     "done": "2023",
+     "dk": 2023,
+     "kind": "Built"
+    },
+    {
+     "name": "Hongjiadu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Hongjiadu_Dam",
+     "h": 179.5,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Liuchong River",
+     "done": "2005",
+     "dk": 2005,
+     "kind": "Built"
+    },
+    {
+     "name": "Longyangxia Dam",
+     "wp": "https://en.wikipedia.org/wiki/Longyangxia_Dam",
+     "h": 178.0,
+     "type": "Concrete arch-gravity",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "1992",
+     "dk": 1992,
+     "kind": "Built"
+    },
+    {
+     "name": "Tianshengqiao Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tianshengqiao",
+     "h": 178.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Nanpan River",
+     "done": "2000",
+     "dk": 2000,
+     "kind": "Built"
+    },
+    {
+     "name": "El Cajón",
+     "wp": "https://en.wikipedia.org/wiki/El_Caj%C3%B3n_Dam_(Mexico)",
+     "h": 178.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Mexico",
+     "river": "Rio Grande de Santiago",
+     "done": "2007",
+     "dk": 2007,
+     "kind": "Built"
+    },
+    {
+     "name": "New Don Pedro Dam",
+     "wp": "https://en.wikipedia.org/wiki/New_Don_Pedro_Dam",
+     "h": 178.0,
+     "type": "Embankment, earth-fill",
+     "country": "United States",
+     "river": "Tuolumne River",
+     "done": "1971",
+     "dk": 1971,
+     "kind": "Built"
+    },
+    {
+     "name": "Danjiangkou Dam",
+     "wp": "https://en.wikipedia.org/wiki/Danjiangkou_Dam",
+     "h": 176.6,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Han River",
+     "done": "1973",
+     "dk": 1973,
+     "kind": "Built"
+    },
+    {
+     "name": "Takase Dam",
+     "wp": "https://en.wikipedia.org/wiki/Takase_Dam",
+     "h": 176.0,
+     "type": "Embankment, rock-fill",
+     "country": "Japan",
+     "river": "Shinano",
+     "done": "1978",
+     "dk": 1978,
+     "kind": "Built"
+    },
+    {
+     "name": "Grand Ethiopian Renaissance Dam",
+     "wp": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
+     "h": 155.0,
+     "type": "Concrete gravity",
+     "country": "Ethiopia",
+     "river": "Blue Nile River",
+     "done": "2024",
+     "dk": 2024,
+     "kind": "Built"
+    },
+    {
+     "name": "Marun Dam",
+     "wp": "https://en.wikipedia.org/wiki/Marun_Dam",
+     "h": 175.0,
+     "type": "Embankment",
+     "country": "Iran",
+     "river": "Marun River",
+     "done": "1998",
+     "dk": 1998,
+     "kind": "Built"
+    },
+    {
+     "name": "Hasan Ugurlu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Hasan_Ugurlu_Dam",
+     "h": 175.0,
+     "type": "Embankment, rock-fill",
+     "country": "Turkey",
+     "river": "Yesilirmak",
+     "done": "1981",
+     "dk": 1981,
+     "kind": "Built"
+    },
+    {
+     "name": "Karakaya Dam",
+     "wp": "https://en.wikipedia.org/wiki/Karakaya_Dam",
+     "h": 173.0,
+     "type": "Concrete arch-gravity",
+     "country": "Turkey",
+     "river": "Euphrates River",
+     "done": "1987",
+     "dk": 1987,
+     "kind": "Built"
+    },
+    {
+     "name": "Alpe Gera Dam",
+     "wp": "https://en.wikipedia.org/wiki/Alpe_Gera_Dam",
+     "h": 174.0,
+     "type": "Concrete gravity",
+     "country": "Italy",
+     "river": "Cormor",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Revelstoke Dam",
+     "wp": "https://en.wikipedia.org/wiki/Revelstoke_Dam",
+     "h": 174.0,
+     "type": "Concrete gravity",
+     "country": "Canada",
+     "river": "Columbia River",
+     "done": "1984",
+     "dk": 1984,
+     "kind": "Built"
+    },
+    {
+     "name": "Thissavros Dam",
+     "wp": "https://en.wikipedia.org/wiki/Thissavros_Dam",
+     "h": 172.0,
+     "type": "Embankment, rock-fill",
+     "country": "Greece",
+     "river": "Nestos",
+     "done": "1996",
+     "dk": 1996,
+     "kind": "Built"
+    },
+    {
+     "name": "Hungry Horse Dam",
+     "wp": "https://en.wikipedia.org/wiki/Hungry_Horse_Dam",
+     "h": 171.9,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Flathead River",
+     "done": "1953",
+     "dk": 1953,
+     "kind": "Built"
+    },
+    {
+     "name": "Cahora Bassa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Cahora_Bassa_Dam",
+     "h": 171.0,
+     "type": "Concrete arch-gravity",
+     "country": "Mozambique",
+     "river": "Zambezi River",
+     "done": "1974",
+     "dk": 1974,
+     "kind": "Built"
+    },
+    {
+     "name": "Denis-Perron Dam",
+     "wp": "https://en.wikipedia.org/wiki/Denis-Perron_Dam",
+     "h": 171.0,
+     "type": "Embankment, rock-fill",
+     "country": "Canada",
+     "river": "Sainte-Marguerite River",
+     "done": "2002",
+     "dk": 2002,
+     "kind": "Built"
+    },
+    {
+     "name": "Kajiwa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Kajiwa_Dam",
+     "h": 171.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Muli River",
+     "done": "2014",
+     "dk": 2014,
+     "kind": "Built"
+    },
+    {
+     "name": "Kığı Dam",
+     "wp": "https://en.wikipedia.org/wiki/K%C4%B1%C4%9F%C4%B1_Dam",
+     "h": 170.0,
+     "type": "Embankment, rock-fill",
+     "country": "Turkey",
+     "river": "Peri River",
+     "done": "2006",
+     "dk": 2006,
+     "kind": "Built"
+    },
+    {
+     "name": "Paute Dam",
+     "wp": "https://en.wikipedia.org/wiki/Paute_Dam",
+     "h": 170.0,
+     "type": "Concrete arch-gravity",
+     "country": "Ecuador",
+     "river": "Paute River",
+     "done": "1983",
+     "dk": 1983,
+     "kind": "Built"
+    },
+    {
+     "name": "Atatürk Dam",
+     "wp": "https://en.wikipedia.org/wiki/Atat%C3%BCrk_Dam",
+     "h": 169.0,
+     "type": "Embankment, rock-fill with clay-core",
+     "country": "Turkey",
+     "river": "Euphrates River",
+     "done": "1992",
+     "dk": 1992,
+     "kind": "Built"
+    },
+    {
+     "name": "Daryan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Daryan_Dam",
+     "h": 169.0,
+     "type": "Embankment, rock-fill",
+     "country": "Iran",
+     "river": "Sirvan River",
+     "done": "2015",
+     "dk": 2015,
+     "kind": "Built"
+    },
+    {
+     "name": "Guandi Dam",
+     "wp": "https://en.wikipedia.org/wiki/Guandi_Dam",
+     "h": 168.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Yalong River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Seven Oaks Dam",
+     "wp": "https://en.wikipedia.org/wiki/Seven_Oaks_Dam",
+     "h": 168.0,
+     "type": "Embankment, earth/rock-fill",
+     "country": "United States",
+     "river": "Santa Ana River",
+     "done": "2000",
+     "dk": 2000,
+     "kind": "Built"
+    },
+    {
+     "name": "Dongfeng Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dongfeng_Dam",
+     "h": 168.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Wu",
+     "done": "1995",
+     "dk": 1995,
+     "kind": "Built"
+    },
+    {
+     "name": "Gura Apelor Dam",
+     "wp": "https://en.wikipedia.org/wiki/Gura_Apelor_Dam",
+     "h": 168.0,
+     "type": "Embankment, rock-fill",
+     "country": "Romania",
+     "river": "Raul Mare",
+     "done": "1986",
+     "dk": 1986,
+     "kind": "Built"
+    },
+    {
+     "name": "Bruno Creek Tailings Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bruno_Creek_Tailings_Dam",
+     "h": 168.0,
+     "type": "Embankment, earth-fill",
+     "country": "United States",
+     "river": "Bruno Creek",
+     "done": "1983",
+     "dk": 1983,
+     "kind": "Built"
+    },
+    {
+     "name": "Idukki Dam",
+     "wp": "https://en.wikipedia.org/wiki/Idukki_Dam",
+     "h": 168.0,
+     "type": "Concrete arch",
+     "country": "India",
+     "river": "Periyar",
+     "done": "1973",
+     "dk": 1973,
+     "kind": "Built"
+    },
+    {
+     "name": "Charvak Dam",
+     "wp": "https://en.wikipedia.org/wiki/Charvak_Lake",
+     "h": 168.0,
+     "type": "Embankment, earth/rock-fill",
+     "country": "Uzbekistan",
+     "river": "Chirchik",
+     "done": "1970",
+     "dk": 1970,
+     "kind": "Built"
+    },
+    {
+     "name": "Grand Coulee Dam",
+     "wp": "https://en.wikipedia.org/wiki/Grand_Coulee_Dam",
+     "h": 167.6,
+     "type": "Concrete gravity",
+     "country": "United States",
+     "river": "Columbia River",
+     "done": "1942",
+     "dk": 1942,
+     "kind": "Built"
+    },
+    {
+     "name": "Koldam Dam",
+     "wp": "https://en.wikipedia.org/wiki/Koldam_Dam",
+     "h": 167.0,
+     "type": "Embankment, rock-fill",
+     "country": "India",
+     "river": "Sutlej",
+     "done": "2015",
+     "dk": 2015,
+     "kind": "Built"
+    },
+    {
+     "name": "Fierza Dam (Fierze)",
+     "wp": "https://en.wikipedia.org/wiki/Fierza_Hydroelectric_Power_Station",
+     "h": 167.0,
+     "type": "Embankment, rock-fill",
+     "country": "Albania",
+     "river": "Drin River",
+     "done": "1978",
+     "dk": 1978,
+     "kind": "Built"
+    },
+    {
+     "name": "Silvan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Silvan_Dam",
+     "h": 166.5,
+     "type": "Embankment, rock-fill",
+     "country": "Turkey",
+     "river": "Batman River",
+     "done": "2022",
+     "dk": 2022,
+     "kind": "Built"
+    },
+    {
+     "name": "Mazar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mazar_Dam",
+     "h": 166.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Ecuador",
+     "river": "Paute River",
+     "done": "2010",
+     "dk": 2010,
+     "kind": "Built"
+    },
+    {
+     "name": "Vidraru Dam",
+     "wp": "https://en.wikipedia.org/wiki/Vidraru_Dam",
+     "h": 166.0,
+     "type": "Concrete arch",
+     "country": "Romania",
+     "river": "Arges",
+     "done": "1966",
+     "dk": 1966,
+     "kind": "Built"
+    },
+    {
+     "name": "Kremasta Dam",
+     "wp": "https://en.wikipedia.org/wiki/Kremasta_Dam",
+     "h": 165.0,
+     "type": "Embankment, earth-fill",
+     "country": "Greece",
+     "river": "Achelous River",
+     "done": "1965",
+     "dk": 1965,
+     "kind": "Built"
+    },
+    {
+     "name": "Thomson Dam",
+     "wp": "https://en.wikipedia.org/wiki/Thomson_Dam",
+     "h": 165.0,
+     "type": "Embankment, earth-fill",
+     "country": "Australia",
+     "river": "Thomson River",
+     "done": "1983",
+     "dk": 1983,
+     "kind": "Built"
+    },
+    {
+     "name": "Wujiangdu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Wujiangdu_Dam",
+     "h": 165.0,
+     "type": "Concrete arch-gravity",
+     "country": "China",
+     "river": "Wujiang River",
+     "done": "1982",
+     "dk": 1982,
+     "kind": "Built"
+    },
+    {
+     "name": "Quxue Dam",
+     "wp": "https://en.wikipedia.org/wiki/Quxue_Dam",
+     "h": 164.2,
+     "type": "Embankment, rock-fill",
+     "country": "China",
+     "river": "Shoqu River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    },
+    {
+     "name": "Trinity Dam",
+     "wp": "https://en.wikipedia.org/wiki/Trinity_Dam",
+     "h": 164.0,
+     "type": "Embankment, earth-fill",
+     "country": "United States",
+     "river": "Trinity River",
+     "done": "1960",
+     "dk": 1960,
+     "kind": "Built"
+    },
+    {
+     "name": "Masjed Soleyman Dam",
+     "wp": "https://en.wikipedia.org/wiki/Masjed_Soleyman_Dam",
+     "h": 164.0,
+     "type": "Embankment, concrete-face rock-fill with clay-core",
+     "country": "Iran",
+     "river": "Karun",
+     "done": "2002",
+     "dk": 2002,
+     "kind": "Built"
+    },
+    {
+     "name": "Sardar Sarovar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sardar_Sarovar_Dam",
+     "h": 163.0,
+     "type": "Concrete gravity",
+     "country": "India",
+     "river": "Narmada",
+     "done": "2017",
+     "dk": 2017,
+     "kind": "Built"
+    },
+    {
+     "name": "Guri Dam",
+     "wp": "https://en.wikipedia.org/wiki/Guri_Dam",
+     "h": 162.0,
+     "type": "Concrete gravity",
+     "country": "Venezuela",
+     "river": "Río Caroní",
+     "done": "1969/1986",
+     "dk": 1969,
+     "kind": "Built"
+    },
+    {
+     "name": "Talbingo Dam",
+     "wp": "https://en.wikipedia.org/wiki/Talbingo_Dam",
+     "h": 162.0,
+     "type": "Embankment, earth-fill",
+     "country": "Australia",
+     "river": "Tumut River",
+     "done": "1971",
+     "dk": 1971,
+     "kind": "Built"
+    },
+    {
+     "name": "Huites Dam",
+     "wp": "https://en.wikipedia.org/wiki/Huites_Dam",
+     "h": 162.0,
+     "type": "Concrete arch-gravity",
+     "country": "Mexico",
+     "river": "Fuerte",
+     "done": "1995",
+     "dk": 1995,
+     "kind": "Built"
+    },
+    {
+     "name": "Robert-Bourassa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Robert-Bourassa_Dam",
+     "h": 162.0,
+     "type": "Embankment, earth-fill",
+     "country": "Canada",
+     "river": "La Grande River",
+     "done": "1979",
+     "dk": 1979,
+     "kind": "Built"
+    },
+    {
+     "name": "Tankeng Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tankeng_Dam",
+     "h": 162.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Ou River",
+     "done": "2008",
+     "dk": 2008,
+     "kind": "Built"
+    },
+    {
+     "name": "Tokuyama Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tokuyama_Dam",
+     "h": 161.0,
+     "type": "Embankment",
+     "country": "Japan",
+     "river": "Ibi River",
+     "done": "2008",
+     "dk": 2008,
+     "kind": "Built"
+    },
+    {
+     "name": "Xiangjiaba Dam",
+     "wp": "https://en.wikipedia.org/wiki/Xiangjiaba_Dam",
+     "h": 161.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2012",
+     "dk": 2012,
+     "kind": "Built"
+    },
+    {
+     "name": "Bento Munhoz da Rocha Netto Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bento_Munhoz_da_Rocha_Netto_Dam",
+     "h": 160.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Brazil",
+     "river": "Iguazu River",
+     "done": "1980",
+     "dk": 1980,
+     "kind": "Built"
+    },
+    {
+     "name": "Grand'Maison Dam",
+     "wp": "https://en.wikipedia.org/wiki/Grand'Maison_Dam",
+     "h": 160.0,
+     "type": "Embankment, rock-fill",
+     "country": "France",
+     "river": "Eau d'Olle",
+     "done": "1985",
+     "dk": 1985,
+     "kind": "Built"
+    },
+    {
+     "name": "Jinanqiao Dam",
+     "wp": "https://en.wikipedia.org/wiki/Jinanqiao_Dam",
+     "h": 160.0,
+     "type": "Concrete gravity",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2010",
+     "dk": 2010,
+     "kind": "Built"
+    },
+    {
+     "name": "Los Leones Dam",
+     "wp": "https://en.wikipedia.org/wiki/Los_Leones_Dam",
+     "h": 160.0,
+     "type": "Embankment, earth-fill",
+     "country": "Chile",
+     "river": "Los Leones",
+     "done": "1999",
+     "dk": 1999,
+     "kind": "Built"
+    },
+    {
+     "name": "Ranjit Sagar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ranjit_Sagar_Dam_Project",
+     "h": 160.0,
+     "type": "Embankment",
+     "country": "India",
+     "river": "Ravi River",
+     "done": "2001",
+     "dk": 2001,
+     "kind": "Built"
+    },
+    {
+     "name": "Ross Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ross_Dam",
+     "h": 160.0,
+     "type": "Concrete thin-arch",
+     "country": "United States",
+     "river": "Skagit River",
+     "done": "1949",
+     "dk": 1949,
+     "kind": "Built"
+    },
+    {
+     "name": "Yellowtail Dam",
+     "wp": "https://en.wikipedia.org/wiki/Yellowtail_Dam",
+     "h": 160.0,
+     "type": "Concrete arch-gravity",
+     "country": "United States",
+     "river": "Bighorn River",
+     "done": "1967",
+     "dk": 1967,
+     "kind": "Built"
+    },
+    {
+     "name": "Guanyinyan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Guanyinyan_Dam",
+     "h": 159.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "2014",
+     "dk": 2014,
+     "kind": "Built"
+    },
+    {
+     "name": "Pai Querê Dam",
+     "wp": null,
+     "h": 158.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Brazil",
+     "river": "Pelotas River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Cougar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Cougar_Dam",
+     "h": 158.0,
+     "type": "Embankment, rock-fill",
+     "country": "United States",
+     "river": "McKenzie River",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Emborcação Dam",
+     "wp": "https://en.wikipedia.org/wiki/Emborca%C3%A7%C3%A3o_Dam",
+     "h": 158.0,
+     "type": "Embankment, earth-fill",
+     "country": "Brazil",
+     "river": "Rio Paranaíba",
+     "done": "1983",
+     "dk": 1983,
+     "kind": "Built"
+    },
+    {
+     "name": "Naramata Dam",
+     "wp": "https://en.wikipedia.org/wiki/Naramata_Dam",
+     "h": 158.0,
+     "type": "Embankment, rock-fill",
+     "country": "Japan",
+     "river": "Naramata",
+     "done": "1990",
+     "dk": 1990,
+     "kind": "Built"
+    },
+    {
+     "name": "Pangduo Dam",
+     "wp": "https://en.wikipedia.org/wiki/Pangduo_Dam",
+     "h": 158.0,
+     "type": "Embankment, rock-fill",
+     "country": "China",
+     "river": "Lhasa River",
+     "done": "2013",
+     "dk": 2013,
+     "kind": "Built"
+    },
+    {
+     "name": "Rudbar Lorestan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Rudbar_Lorestan_Dam",
+     "h": 158.0,
+     "type": "Concrete gravity",
+     "country": "Iran",
+     "river": "Rudbar River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    },
+    {
+     "name": "Geheyan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Geheyan_Dam",
+     "h": 157.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Qingjiang River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Dongjiang Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dongjiang_Dam",
+     "h": 157.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Lishui River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Jilintai I Dam",
+     "wp": "https://en.wikipedia.org/wiki/Jilintai_I_Dam",
+     "h": 157.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Kashi River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Okutadami Dam",
+     "wp": "https://en.wikipedia.org/wiki/Okutadami_Dam",
+     "h": 157.0,
+     "type": "Concrete gravity",
+     "country": "Japan",
+     "river": "Tadami River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Speccheri Dam",
+     "wp": null,
+     "h": 157.0,
+     "type": "Concrete arch",
+     "country": "Italy",
+     "river": "Vallarsa",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Malutang Dam",
+     "wp": "https://en.wikipedia.org/wiki/Malutang_Dam",
+     "h": 156.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Panlong River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Miyagase Dam",
+     "wp": "https://en.wikipedia.org/wiki/Miyagase_Dam",
+     "h": 156.0,
+     "type": "Concrete gravity",
+     "country": "Japan",
+     "river": "Nakatsu River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Shatuo Dam",
+     "wp": "https://en.wikipedia.org/wiki/Shatuo_Dam",
+     "h": 156.0,
+     "type": "Concrete arch",
+     "country": "China",
+     "river": "Wu River",
+     "done": "2009",
+     "dk": 2009,
+     "kind": "Built"
+    },
+    {
+     "name": "Nukui Dam",
+     "wp": "https://en.wikipedia.org/wiki/Nukui_Dam",
+     "h": 156.0,
+     "type": "Concrete arch",
+     "country": "Japan",
+     "river": "Takayama",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Swift Dam",
+     "wp": "https://en.wikipedia.org/wiki/Swift_Dam",
+     "h": 156.0,
+     "type": "Embankment, earth-fill",
+     "country": "United States",
+     "river": "Lewis River",
+     "done": "1958",
+     "dk": 1958,
+     "kind": "Built"
+    },
+    {
+     "name": "Urayama",
+     "wp": "https://en.wikipedia.org/wiki/Urayama",
+     "h": 156.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Japan",
+     "river": "Arakawa River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Zeuzier Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lac_de_Tseuzier",
+     "h": 156.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Lienne",
+     "done": "1957",
+     "dk": 1957,
+     "kind": "Built"
+    },
+    {
+     "name": "Zipingpu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Zipingpu_Dam",
+     "h": 156.0,
+     "type": "Embankment",
+     "country": "China",
+     "river": "Min River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Nagawado Dam (Tepco Upper Azumi)",
+     "wp": "https://en.wikipedia.org/wiki/Nagawado_Dam",
+     "h": 155.5,
+     "type": "Concrete arch",
+     "country": "Japan",
+     "river": "Azumi River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Sakuma Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sakuma_Dam",
+     "h": 155.5,
+     "type": "Concrete gravity",
+     "country": "Japan",
+     "river": "Tenryū River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Bashan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bashan_Dam",
+     "h": 155.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Ren River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Lijiaxia Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lijiaxia_Dam",
+     "h": 155.0,
+     "type": "Concrete arch-gravity",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Göscheneralp Dam",
+     "wp": "https://en.wikipedia.org/wiki/G%C3%B6scheneralpsee",
+     "h": 155.0,
+     "type": "Embankment, earth-fill",
+     "country": "Switzerland",
+     "river": "Göschenerreuss",
+     "done": "1965",
+     "dk": 1965,
+     "kind": "Built"
+    },
+    {
+     "name": "Place Moulin Dam",
+     "wp": "https://en.wikipedia.org/wiki/Place_Moulin_Dam",
+     "h": 155.0,
+     "type": "Concrete arch",
+     "country": "Italy",
+     "river": "Buthier",
+     "done": "1965",
+     "dk": 1965,
+     "kind": "Built"
+    },
+    {
+     "name": "Kenyir Dam",
+     "wp": "https://en.wikipedia.org/wiki/Kenyir_Dam",
+     "h": 155.0,
+     "type": "Embankment",
+     "country": "Malaysia",
+     "river": "Kenyir",
+     "done": "1985",
+     "dk": 1985,
+     "kind": "Built"
+    },
+    {
+     "name": "Ralco Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ralco_Hydroelectric_Plant",
+     "h": 155.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Chile",
+     "river": "Biobío River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Turkwel Dam",
+     "wp": "https://en.wikipedia.org/wiki/Turkwel_Dam",
+     "h": 155.0,
+     "type": "Concrete arch",
+     "country": "Kenya",
+     "river": "Turkwel",
+     "done": "1991",
+     "dk": 1991,
+     "kind": "Built"
+    },
+    {
+     "name": "Liyuan Dam",
+     "wp": "https://en.wikipedia.org/wiki/Liyuan_Dam",
+     "h": 155.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Jinsha River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Bhumibol Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bhumibol_Dam",
+     "h": 154.0,
+     "type": "Concrete arch",
+     "country": "Thailand",
+     "river": "Ping River",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Serra da Mesa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Serra_da_Mesa_Dam",
+     "h": 154.0,
+     "type": "Embankment",
+     "country": "Brazil",
+     "river": "Tocantins",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Xiaolangdi Dam",
+     "wp": "https://en.wikipedia.org/wiki/Xiaolangdi_Dam",
+     "h": 154.0,
+     "type": "Embankment, rock-fill",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Gepatsch Dam",
+     "wp": "https://en.wikipedia.org/wiki/Gepatschspeicher",
+     "h": 153.0,
+     "type": "Embankment, rock-fill",
+     "country": "Austria",
+     "river": "Faggenbach, Inn River",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Curnera Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lai_da_Curnera",
+     "h": 153.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Curnera",
+     "done": "1966",
+     "dk": 1966,
+     "kind": "Built"
+    },
+    {
+     "name": "Santa Giustina Dam",
+     "wp": null,
+     "h": 153.0,
+     "type": "Concrete arch",
+     "country": "Italy",
+     "river": "Noce",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Tedorigawa Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tedorigawa_Dam",
+     "h": 153.0,
+     "type": "Embankment",
+     "country": "Japan",
+     "river": "Tedori",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Flaming Gorge Dam",
+     "wp": "https://en.wikipedia.org/wiki/Flaming_Gorge_Dam",
+     "h": 153.0,
+     "type": "Concrete thin-arch",
+     "country": "United States",
+     "river": "Green River",
+     "done": "1964",
+     "dk": 1964,
+     "kind": "Built"
+    },
+    {
+     "name": "Torul Dam",
+     "wp": "https://en.wikipedia.org/wiki/Torul_Dam",
+     "h": 152.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Turkey",
+     "river": "Harşit River",
+     "done": "2007",
+     "dk": 2007,
+     "kind": "Built"
+    },
+    {
+     "name": "Menzelet Dam",
+     "wp": "https://en.wikipedia.org/wiki/Menzelet_Dam",
+     "h": 151.0,
+     "type": "Embankment",
+     "country": "Turkey",
+     "river": "Ceyhan River",
+     "done": "1989",
+     "dk": 1989,
+     "kind": "Built"
+    },
+    {
+     "name": "Zervreila Dam",
+     "wp": "https://en.wikipedia.org/wiki/Zervreilasee",
+     "h": 151.0,
+     "type": "Concrete arch",
+     "country": "Switzerland",
+     "river": "Valser Rhine",
+     "done": "1957",
+     "dk": 1957,
+     "kind": "Built"
+    },
+    {
+     "name": "Porce III Dam",
+     "wp": "https://en.wikipedia.org/wiki/Porce_III_Dam",
+     "h": 151.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Colombia",
+     "river": "Porce",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "New Exchequer Dam",
+     "wp": "https://en.wikipedia.org/wiki/New_Exchequer_Dam",
+     "h": 150.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "United States",
+     "river": "Merced River",
+     "done": "1967",
+     "dk": 1967,
+     "kind": "Built"
+    },
+    {
+     "name": "Messochora Dam",
+     "wp": "https://en.wikipedia.org/wiki/Messochora_Dam",
+     "h": 150.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Greece",
+     "river": "Achelous River",
+     "done": "2001",
+     "dk": 2001,
+     "kind": "Built"
+    },
+    {
+     "name": "Roselend Dam",
+     "wp": "https://en.wikipedia.org/wiki/Roselend_Dam",
+     "h": 150.0,
+     "type": "Concrete gravity-arch-buttress",
+     "country": "France",
+     "river": "Roselend",
+     "done": "1962",
+     "dk": 1962,
+     "kind": "Built"
+    },
+    {
+     "name": "Canelles Dam",
+     "wp": null,
+     "h": 150.0,
+     "type": "Concrete arch",
+     "country": "Spain",
+     "river": "Noguera Ribagorzana",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Dongjing Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dongjing_Dam",
+     "h": 150.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Beipan River",
+     "done": "",
+     "dk": null,
+     "kind": "Built"
+    },
+    {
+     "name": "Moglicë Dam",
+     "wp": "https://en.wikipedia.org/wiki/Moglic%C3%AB_Dam",
+     "h": 150.0,
+     "type": "Embankment, rock-fill",
+     "country": "Albania",
+     "river": "Devoll",
+     "done": "2019",
+     "dk": 2019,
+     "kind": "Built"
+    },
+    {
+     "name": "Upper Kaleköy Dam",
+     "wp": "https://en.wikipedia.org/wiki/Upper_Kalek%C3%B6y_Dam",
+     "h": 150.0,
+     "type": "Concrete gravity",
+     "country": "Turkey",
+     "river": "Murat River",
+     "done": "2018",
+     "dk": 2018,
+     "kind": "Built"
+    },
+    {
+     "name": "Yangqu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Yangqu_Dam",
+     "h": 150.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "China",
+     "river": "Yellow River",
+     "done": "2016",
+     "dk": 2016,
+     "kind": "Built"
+    }
+   ]
+  },
+  {
+   "id": "tr-dams-building",
+   "heading": "Tall dams under construction",
+   "note": "The article’s second table, tallest first.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Dam",
+     "link": "wp"
+    },
+    {
+     "k": "h",
+     "label": "Height",
+     "num": true,
+     "best": "max",
+     "dec": 1,
+     "unit": "m"
+    },
+    {
+     "k": "type",
+     "label": "Type"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "river",
+     "label": "River"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Rogun Dam",
+     "wp": "https://en.wikipedia.org/wiki/Rogun_Dam",
+     "h": 335.0,
+     "type": "Embankment",
+     "country": "Tajikistan",
+     "river": "Vakhsh River"
+    },
+    {
+     "name": "Bakhtiari Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bakhtiari_Dam",
+     "h": 325.0,
+     "type": "Concrete arch",
+     "country": "Iran",
+     "river": "Bakhtiari River"
+    },
+    {
+     "name": "Brushy Fork Tailings Dam",
+     "wp": "https://en.wikipedia.org/wiki/Brushy_Fork_Tailings_Dam",
+     "h": 290.8,
+     "type": "Embankment",
+     "country": "United States",
+     "river": "Brushy Fork"
+    },
+    {
+     "name": "Dibang Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dibang_Dam",
+     "h": 278.0,
+     "type": "Concrete gravity",
+     "country": "India",
+     "river": "Dibang River"
+    },
+    {
+     "name": "Diamer-Bhasha Dam",
+     "wp": "https://en.wikipedia.org/wiki/Diamer-Bhasha_Dam",
+     "h": 272.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Pakistan",
+     "river": "River Indus"
+    },
+    {
+     "name": "Dasu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Dasu_Dam",
+     "h": 242.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Pakistan",
+     "river": "River Indus"
+    },
+    {
+     "name": "Antamina Tailings Dam",
+     "wp": "https://en.wikipedia.org/wiki/Antamina_Tailings_Dam",
+     "h": 240.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Peru",
+     "river": "Ayash River"
+    },
+    {
+     "name": "Kishau Dam",
+     "wp": "https://en.wikipedia.org/wiki/Kishau_Dam",
+     "h": 236.0,
+     "type": "Concrete gravity",
+     "country": "India",
+     "river": "Tons River"
+    },
+    {
+     "name": "Bekhme Dam",
+     "wp": "https://en.wikipedia.org/wiki/Bekhme_Dam",
+     "h": 230.0,
+     "type": "Embankment, rock-fill",
+     "country": "Iraq",
+     "river": "Great Zab"
+    },
+    {
+     "name": "Tasang Dam",
+     "wp": "https://en.wikipedia.org/wiki/Tasang_Dam",
+     "h": 228.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Myanmar",
+     "river": "Salween River"
+    },
+    {
+     "name": "Ituango Dam",
+     "wp": "https://en.wikipedia.org/wiki/Ituango_Dam",
+     "h": 225.0,
+     "type": "Embankment, earth-fill",
+     "country": "Colombia",
+     "river": "Cauca River"
+    },
+    {
+     "name": "Mohmand Dam",
+     "wp": "https://en.wikipedia.org/wiki/Mohmand_Dam",
+     "h": 213.0,
+     "type": "Embankment, concrete-face rock-fill",
+     "country": "Pakistan",
+     "river": "Swat River"
+    },
+    {
+     "name": "Khersan-3 Dam",
+     "wp": "https://en.wikipedia.org/wiki/Khersan-3_Dam",
+     "h": 195.0,
+     "type": "Concrete arch, variable-radius",
+     "country": "Iran",
+     "river": "Khersan River"
+    },
+    {
+     "name": "Lakhwar Dam",
+     "wp": "https://en.wikipedia.org/wiki/Lakhwar_Dam",
+     "h": 192.0,
+     "type": "Concrete gravity",
+     "country": "India",
+     "river": "Yamuna River"
+    },
+    {
+     "name": "Pskem Dam [ ru ]",
+     "wp": "https://en.wikipedia.org/wiki/Category:Interlanguage_link_template_forcing_interwiki_links",
+     "h": 195.0,
+     "type": "Embankment, rock-fill with concrete-core",
+     "country": "Uzbekistan",
+     "river": "Pskem"
+    },
+    {
+     "name": "Koysha Dam",
+     "wp": "https://en.wikipedia.org/wiki/Koysha_Dam",
+     "h": 180.0,
+     "type": "Roller-compacted concrete gravity",
+     "country": "Ethiopia",
+     "river": "Omo River"
+    },
+    {
+     "name": "Sykia Dam",
+     "wp": "https://en.wikipedia.org/wiki/Sykia_Dam",
+     "h": 170.0,
+     "type": "Embankment, earth-fill",
+     "country": "Greece",
+     "river": "Achelous River"
+    },
+    {
+     "name": "Aksu Dam",
+     "wp": "https://en.wikipedia.org/wiki/Aksu_Dam",
+     "h": 155.0,
+     "type": "Embankment, rock-fill",
+     "country": "Turkey",
+     "river": "Çoruh River"
+    }
+   ]
+  },
+  {
+   "id": "tr-dams-country",
+   "heading": "Built dams by country",
+   "note": "Counted from the first table, natural dams left out.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country"
+    },
+    {
+     "k": "n",
+     "label": "Built dams",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "name": "China",
+     "n": 49
+    },
+    {
+     "name": "United States",
+     "n": 20
+    },
+    {
+     "name": "Turkey",
+     "n": 18
+    },
+    {
+     "name": "Iran",
+     "n": 11
+    },
+    {
+     "name": "Japan",
+     "n": 11
+    },
+    {
+     "name": "Switzerland",
+     "n": 9
+    },
+    {
+     "name": "Brazil",
+     "n": 7
+    },
+    {
+     "name": "Canada",
+     "n": 6
+    },
+    {
+     "name": "India",
+     "n": 6
+    },
+    {
+     "name": "Mexico",
+     "n": 6
+    },
+    {
+     "name": "Colombia",
+     "n": 5
+    },
+    {
+     "name": "Italy",
+     "n": 5
+    },
+    {
+     "name": "Australia",
+     "n": 3
+    },
+    {
+     "name": "Austria",
+     "n": 3
+    },
+    {
+     "name": "Ethiopia",
+     "n": 3
+    },
+    {
+     "name": "France",
+     "n": 3
+    },
+    {
+     "name": "Greece",
+     "n": 3
+    },
+    {
+     "name": "Albania",
+     "n": 2
+    },
+    {
+     "name": "Chile",
+     "n": 2
+    },
+    {
+     "name": "Ecuador",
+     "n": 2
+    },
+    {
+     "name": "Malaysia",
+     "n": 2
+    },
+    {
+     "name": "Romania",
+     "n": 2
+    },
+    {
+     "name": "Russia",
+     "n": 2
+    },
+    {
+     "name": "Spain",
+     "n": 2
+    },
+    {
+     "name": "Uzbekistan",
+     "n": 2
+    },
+    {
+     "name": "Argentina",
+     "n": 1
+    },
+    {
+     "name": "Brazil / Paraguay",
+     "n": 1
+    },
+    {
+     "name": "Georgia",
+     "n": 1
+    },
+    {
+     "name": "Honduras",
+     "n": 1
+    },
+    {
+     "name": "Iceland",
+     "n": 1
+    },
+    {
+     "name": "Kenya",
+     "n": 1
+    },
+    {
+     "name": "Kyrgyzstan",
+     "n": 1
+    },
+    {
+     "name": "Lesotho",
+     "n": 1
+    },
+    {
+     "name": "Montenegro",
+     "n": 1
+    },
+    {
+     "name": "Mozambique",
+     "n": 1
+    },
+    {
+     "name": "Philippines",
+     "n": 1
+    },
+    {
+     "name": "Taiwan",
+     "n": 1
+    },
+    {
+     "name": "Tajikistan",
+     "n": 1
+    },
+    {
+     "name": "Thailand",
+     "n": 1
+    },
+    {
+     "name": "Venezuela",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "eng-tallest-buildings.html",
+   "The Tallest Buildings"
+  ],
+  [
+   "eng-suspension-bridges.html",
+   "The Longest Suspension Bridges"
+  ],
+  [
+   "earth-rivers.html",
+   "The Longest Rivers"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of tallest dams",
+   "https://en.wikipedia.org/wiki/List_of_tallest_dams"
+  ]
+ ]
+}

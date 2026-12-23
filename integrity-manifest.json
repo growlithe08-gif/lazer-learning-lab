@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1538,
+"count": 1546,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -322,6 +322,14 @@
 "bytes": 8808,
 "sha256": "204176f707e5ded63ab38cdc3003b0d6165a6e1b3f3e78d3265bb440e81a0e2c"
 },
+"art-vermeer-paintings-data.js": {
+"bytes": 13094,
+"sha256": "6950041c5fc4c513cba3cd42a32dbff4936b7b79d53f15de62dc8b3b0a627409"
+},
+"art-vermeer-paintings.html": {
+"bytes": 9131,
+"sha256": "4e8ea6980010326f00de3806c761f303785c7e58f842865e3b2e960f6e62c07c"
+},
 "asian-cup.html": {
 "bytes": 8099,
 "sha256": "d4b8b45c3ba7d5728060f51f0d0ca77638a5a0525db03c7b1e8ebeccded74692"
@@ -447,8 +455,8 @@
 "sha256": "dc1eca4845c96cf4f77c50f47dee2b11f0ef4fb0b75f1a101791a0515d429b7c"
 },
 "atrium-wings-data.js": {
-"bytes": 30253,
-"sha256": "a1e1d52fc82902f79b1c8fb2a7cb8dfc25b312b2c821cd6bd390b2bbf266f992"
+"bytes": 30599,
+"sha256": "953f373a980f41dacf40f7881256702e590df1653a8aea6c398e328d28f42ceb"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -919,8 +927,8 @@
 "sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
-"bytes": 593276,
-"sha256": "23d3484d3c2171c1cfdb4e9c6c5421652a69b7850e1ee3ca8a4e43556053c7c8"
+"bytes": 593536,
+"sha256": "b34faebcb7bbfc46584ddfd6c64f28c33d6a598548b911908cabcf64eea74220"
 },
 "beam-index-lazy.js": {
 "bytes": 1490,
@@ -1071,8 +1079,8 @@
 "sha256": "81a542d8af8860f849ea0734a4b543dfc3c0d973d24ee69a7d42f866ba82265f"
 },
 "campus-map.js": {
-"bytes": 31914,
-"sha256": "0dbd0608a97ecddfd45d7cd9b2e2a4134de31fc4ad628f533b93c39c4939efca"
+"bytes": 32146,
+"sha256": "163f606186d1cb549b26c43cb190f4bb91b51d0339c6976a1ab784c78fbead83"
 },
 "champion-journeys.css": {
 "bytes": 4795,
@@ -1507,8 +1515,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 747873,
-"sha256": "39e7fe68d48d16ab390fbccc06b416a8a355989f8dea1711f357df4f3bb9694b"
+"bytes": 748369,
+"sha256": "8985155fcd933f3e9c7a6553c8e499dfc20f248a5a7013ae0adc053a880c7ae4"
 },
 "departures.html": {
 "bytes": 8247,
@@ -1678,6 +1686,14 @@
 "bytes": 8165,
 "sha256": "f5deffffdd8e8b13d6a47fb258c6a10f35e8bb3b1815a0304fd28d41c6ef900d"
 },
+"earth-volcanic-eruptions-data.js": {
+"bytes": 17850,
+"sha256": "6221cea4d8c40ef356c5f4d513741d43bcb9f6055b36ce1e6c954cc30ade2007"
+},
+"earth-volcanic-eruptions.html": {
+"bytes": 9451,
+"sha256": "4f95da998ba73094970fc97e276e5979847400d7770d42615949dfc0c32ea3ff"
+},
 "econ-currencies-data.js": {
 "bytes": 98055,
 "sha256": "d0dabcfee6aebd808c0935d2780f4de7bbae0b83e877dacb10036489dbbdde71"
@@ -1797,6 +1813,14 @@
 "eng-tallest-buildings.html": {
 "bytes": 8709,
 "sha256": "b94dcb851f6fc09a4b2187686c303a98f62c73d944960d8f96078dcfaeb94697"
+},
+"eng-tallest-dams-data.js": {
+"bytes": 45356,
+"sha256": "13d806796ae08055fbdc7e9a653af4e846658da6c0a792ada418d4216770bc1d"
+},
+"eng-tallest-dams.html": {
+"bytes": 9478,
+"sha256": "80660a429a5114746c4be508b9a19dc2305ba48603b3b0bb567a89f22fd4c3c6"
 },
 "euro-squads.js": {
 "bytes": 89952,
@@ -2527,8 +2551,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 33746,
-"sha256": "3cacd09082e0ecf6150bfee7cbdd87ba04e37fbf41c1eab12dae1bf24bb48a4b"
+"bytes": 34241,
+"sha256": "c5253bcc8826bd809f8b86d79ff9d8aef8ef1150f8c996c18946611e3a066f70"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2740,7 +2764,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "76301940356a053fe6383b6c375bebcd7511ba7074c907e6cf5d53e31d8df4d5"
+"sha256": "e220fa7128e7485e1011a4006e2bb0843e11a6ad4e83adeb410f7bfbae643f0d"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2823,8 +2847,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 91290,
-"sha256": "ca6fe41a0d29afe9c0794527b5ba633f22c008f1265dc2fbde3615e027bea2a3"
+"bytes": 91476,
+"sha256": "bad8b613e810527d75c56a984dabb071d54ff8a10ca2ac08fe32ea88d8a3572c"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -3443,8 +3467,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 110140,
-"sha256": "6abf501b0c259c8265354a81c572431127d25b074fd417fdb13c22b84e9d5283"
+"bytes": 111800,
+"sha256": "f3e840eb54007e894d1d089d7b6abe20da3bfc8a90fc325c3b404e1b37a553e2"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -3555,8 +3579,8 @@
 "sha256": "d510cd86c3ae281e68b6be99284efbcadc36ff4b4d68c28729330fc474acba99"
 },
 "museum-room-index.js": {
-"bytes": 87814,
-"sha256": "121bc46ad9d691f8dd66411d74e44822c17cf2b72e9633ec840e797a057b8bdd"
+"bytes": 89115,
+"sha256": "fe141e92e673dac2e719623fb4e441362e7cda2baefc3793e9eb19c99a870736"
 },
 "music-best-selling-albums-data.js": {
 "bytes": 20897,
@@ -4519,8 +4543,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 159967,
-"sha256": "fc233ad713f22471dbc6f5cca0e0434d602fb7017b989939bfc56dd2a6f98fe6"
+"bytes": 162115,
+"sha256": "ad38f7e4f6d0535c1b1a42454630ce1839371f202411372eea4e3e29876c51c0"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -4691,8 +4715,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 12907462,
-"sha256": "47b2e9493497fd2f13767152339a468e0d36187ba1be14342e0e089b49a595f1"
+"bytes": 13015132,
+"sha256": "931c20097723572f6ff39a1a09cf3fb04b3be3bba79efa96affa0422b6f1d655"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -4887,8 +4911,8 @@
 "sha256": "5627d646c5ec5819282c9e34f937c8deed61b7bdd95a5b7d367288a4df96a291"
 },
 "room-hooks.js": {
-"bytes": 32272,
-"sha256": "86626367756e82fae3d1b1e79568b3b1e086c6134e27251cb66f5ef402618b8a"
+"bytes": 32819,
+"sha256": "e87424a1df30ad9708c3784024603e6a31dee43ee4dd42b1a5476c33eb19e84f"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -4923,8 +4947,8 @@
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 62405,
-"sha256": "487c950943debc4b50069692cea3b2b8f8116e43559884faf5b1f48cc22ae325"
+"bytes": 63141,
+"sha256": "8e09c704dbf8e65341aa15b59e71f145c1d079bd5ae88a4481fd8421a6dbc0d7"
 },
 "solar-system.html": {
 "bytes": 7804,
@@ -5279,8 +5303,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 96887,
-"sha256": "55ef4ec056eef6730eeeb5288482699002e814df5524fed67e3aa5b9d4fa0812"
+"bytes": 98566,
+"sha256": "9461ba767bafaee851208df6a746b121813c665bd36868ec95720388fa74e83d"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -5538,6 +5562,14 @@
 "bytes": 9861,
 "sha256": "bc796b29c19cdefdea59607179aee01f89ca5508c85a5aae805caa86efb89b3d"
 },
+"travel-heritage-in-danger-data.js": {
+"bytes": 28342,
+"sha256": "b22119f7f344a274671d36519cbca9e317edc425e3e63df355df14fb26a1d27f"
+},
+"travel-heritage-in-danger.html": {
+"bytes": 9396,
+"sha256": "a1aafcecfecf9be09eeaf7f4f68fffd4d101514da3c107be583b6ba2935b4b48"
+},
 "travel-museums-data.js": {
 "bytes": 14275,
 "sha256": "ebc6fbe3cf8545ca3fe8ee2adebd606b8462e37980cb88ead53c654da7bced4c"
@@ -5743,8 +5775,8 @@
 "sha256": "ec5f8a0722218a7ad45440f6a0dcf9d2a13b5a78a49c7934d09f2dd98472f65d"
 },
 "wing-experiences-data.js": {
-"bytes": 57323,
-"sha256": "8d5162c8a347c1bb7925acab166ed9f7bd48679f400768a6a4fe3185de0d251c"
+"bytes": 58318,
+"sha256": "c77e9953aa6f0ea2589ef824e57c8b523c8adc87ccf362210f826ca993ff564e"
 },
 "wing-experiences.css": {
 "bytes": 4769,

@@ -243,6 +243,10 @@ HOOKS = {
  'law-rome-statute': 'There are 125 states parties to the treaty behind the International Criminal Court. Which ones have left?',
  'law-security-council': 'Japan has sat on the Security Council for 24 years without a permanent seat. Which countries never have?',
  'law-eu-members': 'Ten countries joined the European Union on one day in 2004. Which were they?',
+ 'earth-volcanic-eruptions': 'Lake Toba erupted 74,000 years ago and threw out at least 2,800 cubic kilometres of rock. Which eruptions were bigger?',
+ 'eng-tallest-dams': 'A landslide left a natural dam 567 metres high in Tajikistan. How tall is the tallest dam people have built?',
+ 'art-vermeer-paintings': 'Vermeer was once credited with 74 pictures. How many are firmly his today?',
+ 'travel-heritage-in-danger': 'Syria has six World Heritage Sites in danger, more than any other country. Which other sites are on the list?',
  # T33-P2 new rooms
  'arcade-classics': 'Pong, Atari\'s arcade sports game, came out in 1972; Virtua Fighter, the first arcade fighting game with fully 3D polygon graphics, came out in 1993. What happened in between?',
  'tech-transistors': 'The Intel 4004 of 1971 held 2,250 transistors. How many does a chip hold today?',
