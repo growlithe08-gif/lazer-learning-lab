@@ -4,6 +4,7 @@ window.LLL_ROOM_HOOKS = {
 "afc-champions-league.html": "Asia's top club competition has been played in some form since 1967. Who are its champions?",
 "afcon.html": "The first Africa Cup of Nations, in 1957, had just three teams. Who has won it since?",
 "aircraft-airlines.html": "The Wright brothers' first powered flight in 1903 covered less distance than the wingspan of an Airbus A380. How did aviation grow so fast?",
+"airline-alliances.html": "Star Alliance, founded on 14 May 1997, was the first international airline alliance. Which airlines followed?",
 "airport-terminal.html": "Some airports serve more than 80 million passengers a year. How are terminals designed to move them?",
 "airports-atlas.html": "Every major airport has a three-letter IATA code. Can you guess the airport from its code?",
 "alliances.html": "NATO's founding treaty was signed in 1949 by twelve countries. How do alliances form and grow?",

@@ -171,7 +171,7 @@ ROOMS = {
     9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production food-scoville',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes earth-volcanic-eruptions',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death med-life-expectancy med-child-mortality med-doctors med-largest-hospitals',
-    12: 'hangar hangar-registry aircraft-airlines architecture airport-terminal airports-atlas departures eng-tallest-buildings eng-suspension-bridges eng-longest-tunnels eng-tallest-dams',
+    12: 'hangar hangar-registry aircraft-airlines airline-alliances architecture airport-terminal airports-atlas departures eng-tallest-buildings eng-suspension-bridges eng-longest-tunnels eng-tallest-dams',
     13: 'time-machine chronicle-corridor history-periods time-oldest-cities time-oldest-universities time-largest-cities time-far-future time-longest-reigns time-oldest-buildings time-egyptian-pyramids',
     14: 'gallery art-paintings-prices art-museums-visited art-museums-largest art-statues-tallest art-sculpture-prices art-photo-prices art-stolen-paintings art-monoliths art-egypt-pyramids art-vermeer-paintings',
     15: ('awards oscars-ledger screen-archive awards-ceremonies awards-30-master awards-eight-rooms awards-eight-histories awards-research-overview '

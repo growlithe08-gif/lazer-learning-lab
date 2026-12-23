@@ -1,4 +1,4 @@
-/* Not-exhaustive notice for awards and sports pages, plus a line in every footer. */
+/* Not-exhaustive notice for awards and sports pages, plus two lines in every footer: records are not exhaustive, models are not 1:1. */
 (() => {
   'use strict';
   try {
@@ -16,6 +16,9 @@
       const p = document.createElement('p'); p.className = 'lll-disc-line';
       p.textContent = 'Awards and sports records are as extensive as possible, not exhaustive. Figures we could not confirm say so, in place of a number.';
       foot.appendChild(p);
+      const m = document.createElement('p'); m.className = 'lll-disc-line lll-disc-model';
+      m.textContent = 'Every 3D model, diorama, sprite and animation on this site is an illustration: simplified, not to scale, and not a 1:1 copy of the real thing or how it moves.';
+      foot.appendChild(m);
     }
     if (!kind) return;
     const main = document.querySelector('main'); if (!main || main.querySelector('.lll-disc')) return;

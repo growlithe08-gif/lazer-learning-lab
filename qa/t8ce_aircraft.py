@@ -119,7 +119,7 @@ AL=[
 ("chinasouthern","China Southern Airlines","CZ","CSN","China","Guangzhou",900,"None",1988),
 ("hainan","Hainan Airlines","HU","CHH","China","Haikou",330,"None",1989),
 ("sichuan","Sichuan Airlines","3U","CSC","China","Chengdu",190,"None",1986),
-("shenzhen","Shenzhen Airlines","ZH","CSZ","China","Shenzhen",230,"None",1992),
+("shenzhen","Shenzhen Airlines","ZH","CSZ","China","Shenzhen",230,"Star Alliance",1992),
 ("flydubai","flydubai","FZ","FDB","United Arab Emirates","Dubai",90,"None",2008),
 ("airarabia","Air Arabia","G9","ABY","United Arab Emirates","Sharjah",80,"None",2003),
 ("gulfair","Gulf Air","GF","GFA","Bahrain","Bahrain",40,"None",1950),

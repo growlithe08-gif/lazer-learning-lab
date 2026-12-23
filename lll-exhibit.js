@@ -56,7 +56,7 @@
       '<img class="lx-diorama" data-no-reveal src="' + art + '" alt="" width="720" height="480" decoding="async">' +
       '<div class="lx-plaque"><p class="lx-kick"><img class="lx-crest" data-no-reveal src="assets/t16/icon/wing-' + w + '.webp" alt="" width="28" height="28">' + (w ? 'Wing ' + ('0' + w).slice(-2) + ' · ' + esc(WN[w]) : esc(WN[0])) + (no ? ' <span>Room ' + ('0' + no).slice(-2) + ' of ' + of + '</span>' : '') + '</p>' +
       '<p class="lx-title">' + esc(title) + '</p>' +
-      '<p class="lx-who">' + masters.map(function (m) { return '<button type="button" class="lx-meet" data-i="' + masters.indexOf(m) + '">Talk to ' + esc(m.who.name) + '<small>' + (m.kind === 'room' ? 'Room Curator' : m.kind === 'beam' ? 'Chief Guide' : 'Wing Director') + '</small></button>'; }).join('') + '</p></div>' +
+      '<p class="lx-who">' + masters.map(function (m) { return '<button type="button" class="lx-meet" data-i="' + masters.indexOf(m) + '">Talk to ' + esc(m.who.name) + '<small>' + (m.kind === 'room' ? 'Room Curator' : m.kind === 'beam' ? 'Chief Guide' : 'Wing Director') + '</small></button>'; }).join('') + '</p><p class="lx-scale">Models and animations are illustrations: simplified, not to scale and not 1:1 with real life.</p></div>' +
       '<div class="lx-floor"></div></div>';
     var host = document.querySelector('main') || document.body;
     var anchor = host === document.body ? (document.querySelector('body > header') || null) : null;
