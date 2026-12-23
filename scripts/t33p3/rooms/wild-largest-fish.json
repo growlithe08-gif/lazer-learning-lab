@@ -1,0 +1,219 @@
+{
+ "slug": "wild-largest-fish",
+ "wing": 3,
+ "title": "The Largest Fish",
+ "desc": "The 14 heaviest living fish, from the whale shark to the kaluga sturgeon, with their greatest known mass and length, from the English Wikipedia list of largest fish.",
+ "read": "22 December 2026",
+ "lede": "The whale shark is the largest living fish: the heaviest known weighed 21.5 tonnes and the longest measured 18.8 metres, according to the English Wikipedia list of largest fish. The article says the whale shark and the basking shark exceed all other fish by a considerable margin. Of the 14 heaviest species in its table, 8 are cartilaginous fish such as sharks and rays and 6 are bony fish, including three kinds of sunfish and two sturgeons. The extinct shark Otodus megalodon was larger than any of them.",
+ "notice": "Every row comes from the table of largest extant fish in the English Wikipedia article List of largest fish (revision of 21 December 2026), read on 22 December 2026. Masses and lengths are the known maximums the article gives, written as it writes them; the tiger shark’s figures are marked unconfirmed in the article. The mass and length columns sort by the first figure, in tonnes and metres.",
+ "tables": [
+  {
+   "id": "tr-fish",
+   "heading": "The heaviest living fish",
+   "note": "Ranked by known maximum mass, as in the article.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "rank",
+     "label": "Rank",
+     "num": true
+    },
+    {
+     "k": "name",
+     "label": "Fish",
+     "link": "wp"
+    },
+    {
+     "k": "sci",
+     "label": "Scientific name"
+    },
+    {
+     "k": "cls",
+     "label": "Skeleton"
+    },
+    {
+     "k": "mass",
+     "label": "Greatest known mass",
+     "sortk": "mk"
+    },
+    {
+     "k": "len",
+     "label": "Greatest length",
+     "sortk": "lk"
+    }
+   ],
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Whale shark",
+     "wp": "https://en.wikipedia.org/wiki/Whale_shark",
+     "sci": "Rhincodon typus",
+     "cls": "Cartilaginous",
+     "mass": "21.5 tonnes (47,000 lb)",
+     "mk": 21.5,
+     "len": "18.8 metres (61.7 ft)",
+     "lk": 18.8
+    },
+    {
+     "rank": 2,
+     "name": "Basking shark",
+     "wp": "https://en.wikipedia.org/wiki/Basking_shark",
+     "sci": "Cetorhinus maximus",
+     "cls": "Cartilaginous",
+     "mass": "16 tonnes (35,000 lb)",
+     "mk": 16.0,
+     "len": "14 metres (46 ft)",
+     "lk": 14.0
+    },
+    {
+     "rank": 3,
+     "name": "Great white shark",
+     "wp": "https://en.wikipedia.org/wiki/Great_white_shark",
+     "sci": "Carcharodon carcharias",
+     "cls": "Cartilaginous",
+     "mass": "3.324 tonnes (7,330 lb)",
+     "mk": 3.324,
+     "len": "7 metres (23 ft)",
+     "lk": 7.0
+    },
+    {
+     "rank": 4,
+     "name": "Tiger shark",
+     "wp": "https://en.wikipedia.org/wiki/Tiger_shark",
+     "sci": "Galeocerdo cuvier",
+     "cls": "Cartilaginous",
+     "mass": "3.11 tonnes (6,900 lb), (unconfirmed)",
+     "mk": 3.11,
+     "len": "7.5 metres (25 ft), (unconfirmed)",
+     "lk": 7.5
+    },
+    {
+     "rank": 5,
+     "name": "Giant oceanic manta ray",
+     "wp": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
+     "sci": "Mobula birostris",
+     "cls": "Cartilaginous",
+     "mass": "3 tonnes (6,600 lb)",
+     "mk": 3.0,
+     "len": "5 metres (16 ft)",
+     "lk": 5.0
+    },
+    {
+     "rank": 6,
+     "name": "Giant sunfish",
+     "wp": "https://en.wikipedia.org/wiki/Giant_sunfish",
+     "sci": "Mola alexandrini",
+     "cls": "Bony",
+     "mass": "2.744 tonnes (6,050 lb)",
+     "mk": 2.744,
+     "len": "3.3 metres (11 ft)",
+     "lk": 3.3
+    },
+    {
+     "rank": 7,
+     "name": "Ocean sunfish",
+     "wp": "https://en.wikipedia.org/wiki/Ocean_sunfish",
+     "sci": "Mola mola",
+     "cls": "Bony",
+     "mass": "2.3 tonnes (5,100 lb)",
+     "mk": 2.3,
+     "len": "3.1 metres (10 ft)",
+     "lk": 3.1
+    },
+    {
+     "rank": 8,
+     "name": "Beluga sturgeon",
+     "wp": "https://en.wikipedia.org/wiki/Beluga_sturgeon",
+     "sci": "Huso huso",
+     "cls": "Bony",
+     "mass": "2.072 tonnes (4,570 lb)",
+     "mk": 2.072,
+     "len": "7.2 metres (24 ft)",
+     "lk": 7.2
+    },
+    {
+     "rank": 9,
+     "name": "Sharptail mola",
+     "wp": "https://en.wikipedia.org/wiki/Sharptail_mola",
+     "sci": "Masturus lanceolatus",
+     "cls": "Bony",
+     "mass": "2 tonnes (4,400 lb)",
+     "mk": 2.0,
+     "len": "3.0 metres (9.8 ft)",
+     "lk": 3.0
+    },
+    {
+     "rank": 10,
+     "name": "Hoodwinker sunfish",
+     "wp": "https://en.wikipedia.org/wiki/Hoodwinker_sunfish",
+     "sci": "Mola tecta",
+     "cls": "Bony",
+     "mass": "1.87 tonnes (4,100 lb)",
+     "mk": 1.87,
+     "len": "2.4 metres (7.9 ft)",
+     "lk": 2.4
+    },
+    {
+     "rank": 11,
+     "name": "Reef manta ray",
+     "wp": "https://en.wikipedia.org/wiki/Reef_manta_ray",
+     "sci": "Manta alfredi",
+     "cls": "Cartilaginous",
+     "mass": "1.4 tonnes (3,100 lb)",
+     "mk": 1.4,
+     "len": "5.5 metres (18 ft)",
+     "lk": 5.5
+    },
+    {
+     "rank": 12,
+     "name": "Greenland shark",
+     "wp": "https://en.wikipedia.org/wiki/Greenland_shark",
+     "sci": "Somniosus microcephalus",
+     "cls": "Cartilaginous",
+     "mass": "1.397 tonnes (3,080 lb)",
+     "mk": 1.397,
+     "len": "7.3 metres (24 ft)",
+     "lk": 7.3
+    },
+    {
+     "rank": 13,
+     "name": "Megamouth shark",
+     "wp": "https://en.wikipedia.org/wiki/Megamouth_shark",
+     "sci": "Megachasma pelagios",
+     "cls": "Cartilaginous",
+     "mass": "1.215 tonnes (2,680 lb)",
+     "mk": 1.215,
+     "len": "5.2 metres (17 ft)",
+     "lk": 5.2
+    },
+    {
+     "rank": 14,
+     "name": "Kaluga",
+     "wp": "https://en.wikipedia.org/wiki/Kaluga_(fish)",
+     "sci": "Sinosturio dauricus",
+     "cls": "Bony",
+     "mass": "1.14 tonnes (2,500 lb)",
+     "mk": 1.14,
+     "len": "5.6 metres (18 ft)",
+     "lk": 5.6
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "wild-largest-birds.html",
+   "The Largest Birds"
+  ],
+  [
+   "wild-heaviest-land-mammals.html",
+   "The Heaviest Land Mammals"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest fish",
+   "https://en.wikipedia.org/wiki/List_of_largest_fish"
+  ]
+ ]
+}

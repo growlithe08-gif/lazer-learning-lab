@@ -1,0 +1,993 @@
+{
+ "slug": "econ-trillion-dollar-companies",
+ "wing": 17,
+ "title": "Trillion-Dollar Companies",
+ "desc": "The 20 publicly traded companies that have ever been worth a trillion US dollars, with their peak value and the day each passed every trillion, and the world’s most valuable company at the end of every quarter since 2006, from the English Wikipedia list.",
+ "read": "22 December 2026",
+ "lede": "Twenty companies have been worth a trillion US dollars or more on the stock market, according to the English Wikipedia list of public corporations by market capitalization. Nvidia reached the highest value, $5,777 billion on 6 October 2026, and on 29 October 2025 became the first company to pass five trillion; Apple followed on 28 July 2026. 15 of the 20 are American. Apple was the most valuable listed company at the end of 46 of the 83 quarters from 2006 to the third quarter of 2026, more than any other.",
+ "notice": "Every row comes from the tables in the English Wikipedia article List of public corporations by market capitalization (revision of 19 December 2026), read on 22 December 2026. Values are in billions of US dollars; the inflation-adjusted peak differs from the nominal one only for Saudi Aramco and PetroChina, whose peaks came earliest. A dash means the company has not reached that milestone; the article leaves those cells blank for Anthropic, and its peak shows it has not passed them. The quarterly leaders are the first-ranked company in each year’s table, which the article dates to the end of each quarter, and the count of quarters is added up here; the 2007 table spells PetroChina once as Petrochina, counted together here.",
+ "tables": [
+  {
+   "id": "tr-trillion",
+   "heading": "Every company that passed a trillion dollars",
+   "note": "Highest peak first.",
+   "sort": "nom",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Company",
+     "link": "wp"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "nom",
+     "label": "Peak, US$ billion",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "adj",
+     "label": "Peak adjusted for inflation",
+     "num": true
+    },
+    {
+     "k": "peak",
+     "label": "Peak date"
+    },
+    {
+     "k": "t1",
+     "label": "Passed $1 trillion"
+    },
+    {
+     "k": "t2",
+     "label": "$2 trillion"
+    },
+    {
+     "k": "t3",
+     "label": "$3 trillion"
+    },
+    {
+     "k": "t4",
+     "label": "$4 trillion"
+    },
+    {
+     "k": "t5",
+     "label": "$5 trillion"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Nvidia",
+     "wp": "https://en.wikipedia.org/wiki/Nvidia",
+     "country": "United States",
+     "nom": 5777.0,
+     "adj": 5777.0,
+     "peak": "6 Oct 2026",
+     "t1": "30 May 2023",
+     "t2": "23 Feb 2024",
+     "t3": "5 Jun 2024",
+     "t4": "9 Jul 2025",
+     "t5": "29 Oct 2025"
+    },
+    {
+     "name": "Apple",
+     "wp": "https://en.wikipedia.org/wiki/Apple_Inc.",
+     "country": "United States",
+     "nom": 5177.0,
+     "adj": 5177.0,
+     "peak": "11 Nov 2026",
+     "t1": "2 Aug 2018",
+     "t2": "19 Aug 2020",
+     "t3": "3 Jan 2022",
+     "t4": "28 Oct 2025",
+     "t5": "28 Jul 2026"
+    },
+    {
+     "name": "Alphabet",
+     "wp": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+     "country": "United States",
+     "nom": 4230.0,
+     "adj": 4230.0,
+     "peak": "2 Feb 2026",
+     "t1": "16 Jan 2020",
+     "t2": "8 Nov 2021",
+     "t3": "15 Sep 2025",
+     "t4": "12 Jan 2026",
+     "t5": "—"
+    },
+    {
+     "name": "Microsoft",
+     "wp": "https://en.wikipedia.org/wiki/Microsoft",
+     "country": "United States",
+     "nom": 4190.0,
+     "adj": 4190.0,
+     "peak": "31 Jul 2025",
+     "t1": "25 Apr 2019",
+     "t2": "22 Jun 2021",
+     "t3": "24 Jan 2024",
+     "t4": "31 Jul 2025",
+     "t5": "—"
+    },
+    {
+     "name": "Amazon",
+     "wp": "https://en.wikipedia.org/wiki/Amazon_(company)",
+     "country": "United States",
+     "nom": 3055.0,
+     "adj": 3055.0,
+     "peak": "3 Aug 2026",
+     "t1": "4 Sep 2018",
+     "t2": "26 Jun 2024",
+     "t3": "3 Aug 2026",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Saudi Aramco",
+     "wp": "https://en.wikipedia.org/wiki/Saudi_Aramco",
+     "country": "Saudi Arabia",
+     "nom": 2520.0,
+     "adj": 2754.0,
+     "peak": "10 May 2022",
+     "t1": "12 Dec 2018",
+     "t2": "11 Dec 2019",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "SpaceX",
+     "wp": "https://en.wikipedia.org/wiki/SpaceX",
+     "country": "United States",
+     "nom": 2440.0,
+     "adj": 2440.0,
+     "peak": "19 Jun 2026",
+     "t1": "12 Jun 2026",
+     "t2": "12 Jun 2026",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "TSMC",
+     "wp": "https://en.wikipedia.org/wiki/TSMC",
+     "country": "Taiwan",
+     "nom": 2240.0,
+     "adj": 2240.0,
+     "peak": "17 Aug 2026",
+     "t1": "17 Oct 2024",
+     "t2": "24 Feb 2026",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Meta",
+     "wp": "https://en.wikipedia.org/wiki/Meta_Platforms",
+     "country": "United States",
+     "nom": 2180.0,
+     "adj": 2180.0,
+     "peak": "15 Aug 2025",
+     "t1": "28 Jun 2021",
+     "t2": "15 Aug 2025",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Broadcom",
+     "wp": "https://en.wikipedia.org/wiki/Broadcom",
+     "country": "United States",
+     "nom": 2001.0,
+     "adj": 2001.0,
+     "peak": "25 Apr 2026",
+     "t1": "13 Dec 2024",
+     "t2": "22 Apr 2026",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Anthropic",
+     "wp": "https://en.wikipedia.org/wiki/Anthropic",
+     "country": "United States",
+     "nom": 2070.0,
+     "adj": 2070.0,
+     "peak": "18 Dec 2026",
+     "t1": "19 Nov 2026",
+     "t2": "18 Dec 2026",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Tesla",
+     "wp": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+     "country": "United States",
+     "nom": 1707.0,
+     "adj": 1707.0,
+     "peak": "30 Jan 2026",
+     "t1": "25 Oct 2021",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Samsung",
+     "wp": "https://en.wikipedia.org/wiki/Samsung",
+     "country": "South Korea",
+     "nom": 1520.0,
+     "adj": 1520.0,
+     "peak": "20 Jun 2026",
+     "t1": "26 Feb 2026",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "SK Hynix",
+     "wp": "https://en.wikipedia.org/wiki/SK_Hynix",
+     "country": "South Korea",
+     "nom": 1280.0,
+     "adj": 1280.0,
+     "peak": "20 Jun 2026",
+     "t1": "27 May 2026",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "PetroChina",
+     "wp": "https://en.wikipedia.org/wiki/PetroChina",
+     "country": "China",
+     "nom": 1200.0,
+     "adj": 1792.0,
+     "peak": "5 Nov 2007",
+     "t1": "5 Nov 2007",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Berkshire Hathaway",
+     "wp": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+     "country": "United States",
+     "nom": 1192.0,
+     "adj": 1192.0,
+     "peak": "3 May 2025",
+     "t1": "28 Aug 2024",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Eli Lilly",
+     "wp": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
+     "country": "United States",
+     "nom": 1167.0,
+     "adj": 1167.0,
+     "peak": "5 Feb 2026",
+     "t1": "21 Nov 2025",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Walmart",
+     "wp": "https://en.wikipedia.org/wiki/Walmart",
+     "country": "United States",
+     "nom": 1070.0,
+     "adj": 1070.0,
+     "peak": "19 May 2026",
+     "t1": "3 Feb 2026",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "Micron Technology",
+     "wp": "https://en.wikipedia.org/wiki/Micron_Technology",
+     "country": "United States",
+     "nom": 1020.0,
+     "adj": 1020.0,
+     "peak": "26 May 2026",
+     "t1": "26 May 2026",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    },
+    {
+     "name": "AMD",
+     "wp": "https://en.wikipedia.org/wiki/AMD",
+     "country": "United States",
+     "nom": 1005.0,
+     "adj": 1005.0,
+     "peak": "21 Sep 2026",
+     "t1": "21 Sep 2026",
+     "t2": "—",
+     "t3": "—",
+     "t4": "—",
+     "t5": "—"
+    }
+   ]
+  },
+  {
+   "id": "tr-trillion-leaders",
+   "heading": "The most valuable company each quarter",
+   "note": "Latest first; value in US$ billion as the article gives it.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "year",
+     "label": "Year",
+     "num": true,
+     "plain": true
+    },
+    {
+     "k": "q",
+     "label": "Quarter"
+    },
+    {
+     "k": "name",
+     "label": "Company"
+    },
+    {
+     "k": "v",
+     "label": "Value, US$ billion",
+     "sortk": "vk"
+    }
+   ],
+   "rows": [
+    {
+     "year": 2026,
+     "q": "Q1",
+     "name": "Nvidia",
+     "v": "4,238",
+     "vk": 4238.0
+    },
+    {
+     "year": 2026,
+     "q": "Q2",
+     "name": "Nvidia",
+     "v": "4,846",
+     "vk": 4846.0
+    },
+    {
+     "year": 2026,
+     "q": "Q3",
+     "name": "Nvidia",
+     "v": "5,514",
+     "vk": 5514.0
+    },
+    {
+     "year": 2025,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "3,337",
+     "vk": 3337.0
+    },
+    {
+     "year": 2025,
+     "q": "Q2",
+     "name": "Nvidia",
+     "v": "3,850",
+     "vk": 3850.0
+    },
+    {
+     "year": 2025,
+     "q": "Q3",
+     "name": "Nvidia",
+     "v": "4,542",
+     "vk": 4542.0
+    },
+    {
+     "year": 2025,
+     "q": "Q4",
+     "name": "Nvidia",
+     "v": "4,638",
+     "vk": 4638.0
+    },
+    {
+     "year": 2024,
+     "q": "Q1",
+     "name": "Microsoft",
+     "v": "3,126",
+     "vk": 3126.0
+    },
+    {
+     "year": 2024,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "3,322",
+     "vk": 3322.0
+    },
+    {
+     "year": 2024,
+     "q": "Q3",
+     "name": "Microsoft",
+     "v": "3,543",
+     "vk": 3543.0
+    },
+    {
+     "year": 2024,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "3,785",
+     "vk": 3785.0
+    },
+    {
+     "year": 2023,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "2,609",
+     "vk": 2609.0
+    },
+    {
+     "year": 2023,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "3,050",
+     "vk": 3050.0
+    },
+    {
+     "year": 2023,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "2,677",
+     "vk": 2677.0
+    },
+    {
+     "year": 2023,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "2,994",
+     "vk": 2994.0
+    },
+    {
+     "year": 2022,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "2,850",
+     "vk": 2850.0
+    },
+    {
+     "year": 2022,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "2,212",
+     "vk": 2212.0
+    },
+    {
+     "year": 2022,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "2,221",
+     "vk": 2221.0
+    },
+    {
+     "year": 2022,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "2,066",
+     "vk": 2066.0
+    },
+    {
+     "year": 2021,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "2,050",
+     "vk": 2050.0
+    },
+    {
+     "year": 2021,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "2,286",
+     "vk": 2286.0
+    },
+    {
+     "year": 2021,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "2,339",
+     "vk": 2339.0
+    },
+    {
+     "year": 2021,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "2,913",
+     "vk": 2913.0
+    },
+    {
+     "year": 2020,
+     "q": "Q1",
+     "name": "Microsoft",
+     "v": "1,200",
+     "vk": 1200.0
+    },
+    {
+     "year": 2020,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "1,576",
+     "vk": 1576.0
+    },
+    {
+     "year": 2020,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "1,981",
+     "vk": 1981.0
+    },
+    {
+     "year": 2020,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "2,254",
+     "vk": 2254.0
+    },
+    {
+     "year": 2019,
+     "q": "Q1",
+     "name": "Microsoft",
+     "v": "904.86",
+     "vk": 904.86
+    },
+    {
+     "year": 2019,
+     "q": "Q2",
+     "name": "Microsoft",
+     "v": "1,028",
+     "vk": 1028.0
+    },
+    {
+     "year": 2019,
+     "q": "Q3",
+     "name": "Microsoft",
+     "v": "1,062",
+     "vk": 1062.0
+    },
+    {
+     "year": 2019,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "1,305",
+     "vk": 1305.0
+    },
+    {
+     "year": 2018,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "851.317",
+     "vk": 851.317
+    },
+    {
+     "year": 2018,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "909.84",
+     "vk": 909.84
+    },
+    {
+     "year": 2018,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "1,091",
+     "vk": 1091.0
+    },
+    {
+     "year": 2018,
+     "q": "Q4",
+     "name": "Microsoft",
+     "v": "780.52",
+     "vk": 780.52
+    },
+    {
+     "year": 2017,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "753.718",
+     "vk": 753.718
+    },
+    {
+     "year": 2017,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "749.124",
+     "vk": 749.124
+    },
+    {
+     "year": 2017,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "791.726",
+     "vk": 791.726
+    },
+    {
+     "year": 2017,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "868.88",
+     "vk": 868.88
+    },
+    {
+     "year": 2016,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "607.465",
+     "vk": 607.465
+    },
+    {
+     "year": 2016,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "517.069",
+     "vk": 517.069
+    },
+    {
+     "year": 2016,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "604.475",
+     "vk": 604.475
+    },
+    {
+     "year": 2016,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "617.588",
+     "vk": 617.588
+    },
+    {
+     "year": 2015,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "724.773",
+     "vk": 724.773
+    },
+    {
+     "year": 2015,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "722.577",
+     "vk": 722.577
+    },
+    {
+     "year": 2015,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "621.939",
+     "vk": 621.939
+    },
+    {
+     "year": 2015,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "598.344",
+     "vk": 598.344
+    },
+    {
+     "year": 2014,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "478.766",
+     "vk": 478.766
+    },
+    {
+     "year": 2014,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "560.337",
+     "vk": 560.337
+    },
+    {
+     "year": 2014,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "603.277",
+     "vk": 603.277
+    },
+    {
+     "year": 2014,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "647.361",
+     "vk": 647.361
+    },
+    {
+     "year": 2013,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "415.683",
+     "vk": 415.683
+    },
+    {
+     "year": 2013,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "401.73",
+     "vk": 401.73
+    },
+    {
+     "year": 2013,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "433.1",
+     "vk": 433.1
+    },
+    {
+     "year": 2013,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "504.771",
+     "vk": 504.771
+    },
+    {
+     "year": 2012,
+     "q": "Q1",
+     "name": "Apple",
+     "v": "559.002",
+     "vk": 559.002
+    },
+    {
+     "year": 2012,
+     "q": "Q2",
+     "name": "Apple",
+     "v": "546.076",
+     "vk": 546.076
+    },
+    {
+     "year": 2012,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "625.348",
+     "vk": 625.348
+    },
+    {
+     "year": 2012,
+     "q": "Q4",
+     "name": "Apple",
+     "v": "500.611",
+     "vk": 500.611
+    },
+    {
+     "year": 2011,
+     "q": "Q1",
+     "name": "ExxonMobil",
+     "v": "417.167",
+     "vk": 417.167
+    },
+    {
+     "year": 2011,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "400.885",
+     "vk": 400.885
+    },
+    {
+     "year": 2011,
+     "q": "Q3",
+     "name": "Apple",
+     "v": "353.518",
+     "vk": 353.518
+    },
+    {
+     "year": 2011,
+     "q": "Q4",
+     "name": "ExxonMobil",
+     "v": "406.272",
+     "vk": 406.272
+    },
+    {
+     "year": 2010,
+     "q": "Q1",
+     "name": "PetroChina",
+     "v": "329.26",
+     "vk": 329.26
+    },
+    {
+     "year": 2010,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "291.789",
+     "vk": 291.789
+    },
+    {
+     "year": 2010,
+     "q": "Q3",
+     "name": "ExxonMobil",
+     "v": "314.623",
+     "vk": 314.623
+    },
+    {
+     "year": 2010,
+     "q": "Q4",
+     "name": "ExxonMobil",
+     "v": "368.712",
+     "vk": 368.712
+    },
+    {
+     "year": 2009,
+     "q": "Q1",
+     "name": "ExxonMobil",
+     "v": "336.527",
+     "vk": 336.527
+    },
+    {
+     "year": 2009,
+     "q": "Q2",
+     "name": "PetroChina",
+     "v": "366.663",
+     "vk": 366.663
+    },
+    {
+     "year": 2009,
+     "q": "Q3",
+     "name": "ExxonMobil",
+     "v": "329.725",
+     "vk": 329.725
+    },
+    {
+     "year": 2009,
+     "q": "Q4",
+     "name": "PetroChina",
+     "v": "353.14",
+     "vk": 353.14
+    },
+    {
+     "year": 2008,
+     "q": "Q1",
+     "name": "ExxonMobil",
+     "v": "452.505",
+     "vk": 452.505
+    },
+    {
+     "year": 2008,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "465.652",
+     "vk": 465.652
+    },
+    {
+     "year": 2008,
+     "q": "Q3",
+     "name": "ExxonMobil",
+     "v": "403.366",
+     "vk": 403.366
+    },
+    {
+     "year": 2008,
+     "q": "Q4",
+     "name": "ExxonMobil",
+     "v": "406.067",
+     "vk": 406.067
+    },
+    {
+     "year": 2007,
+     "q": "Q1",
+     "name": "ExxonMobil",
+     "v": "429.567",
+     "vk": 429.567
+    },
+    {
+     "year": 2007,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "472.519",
+     "vk": 472.519
+    },
+    {
+     "year": 2007,
+     "q": "Q3",
+     "name": "ExxonMobil",
+     "v": "513.362",
+     "vk": 513.362
+    },
+    {
+     "year": 2007,
+     "q": "Q4",
+     "name": "PetroChina",
+     "v": "723.952",
+     "vk": 723.952
+    },
+    {
+     "year": 2006,
+     "q": "Q1",
+     "name": "ExxonMobil",
+     "v": "371.631",
+     "vk": 371.631
+    },
+    {
+     "year": 2006,
+     "q": "Q2",
+     "name": "ExxonMobil",
+     "v": "371.187",
+     "vk": 371.187
+    },
+    {
+     "year": 2006,
+     "q": "Q3",
+     "name": "ExxonMobil",
+     "v": "398.906",
+     "vk": 398.906
+    },
+    {
+     "year": 2006,
+     "q": "Q4",
+     "name": "ExxonMobil",
+     "v": "446.943",
+     "vk": 446.943
+    }
+   ]
+  },
+  {
+   "id": "tr-trillion-count",
+   "heading": "Quarters spent at number one",
+   "note": "Counted from the 83 quarters.",
+   "sort": "n",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Company"
+    },
+    {
+     "k": "n",
+     "label": "Quarters",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Apple",
+     "n": 46
+    },
+    {
+     "name": "ExxonMobil",
+     "n": 20
+    },
+    {
+     "name": "Microsoft",
+     "n": 7
+    },
+    {
+     "name": "Nvidia",
+     "n": 6
+    },
+    {
+     "name": "PetroChina",
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "econ-largest-companies.html",
+   "The Largest Companies by Revenue"
+  ],
+  [
+   "econ-stock-exchanges.html",
+   "Stock Exchanges"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of public corporations by market capitalization",
+   "https://en.wikipedia.org/wiki/List_of_public_corporations_by_market_capitalization"
+  ]
+ ]
+}

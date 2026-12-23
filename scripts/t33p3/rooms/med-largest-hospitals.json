@@ -1,0 +1,1070 @@
+{
+ "slug": "med-largest-hospitals",
+ "wing": 11,
+ "title": "The Largest Hospitals",
+ "desc": "The 72 single hospital campuses with more than 1,500 beds, and the 25 with more than 10,000 staff, from the English Wikipedia list of largest hospital campuses.",
+ "read": "22 December 2026",
+ "lede": "The largest hospital campus by beds is the First Affiliated Hospital of Zhengzhou University in China, with 7,000, according to the English Wikipedia list of largest hospital campuses. The list counts 72 campuses with more than 1,500 beds, in 30 countries; India has the most, 16. Ranked by staff instead, the Saint Marys campus of the Mayo Clinic Hospital in Rochester, in the United States, leads with 54,000 people, and 6 of the 25 campuses with more than 10,000 staff are in the United States.",
+ "notice": "Every row comes from the two tables in the English Wikipedia article List of largest hospital campuses (revision of 26 November 2026), read on 22 December 2026. Each campus is counted on its own: hospital networks with several sites are not added together. The article says campuses without reliable sources may be missing, so it is not necessarily a complete list. Where the article gives the year of a figure it is shown; the counts by country are added up here from the rows.",
+ "tables": [
+  {
+   "id": "tr-hosp-beds",
+   "heading": "Campuses with more than 1,500 beds",
+   "note": "Most beds first.",
+   "sort": "beds",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Hospital campus",
+     "link": "wp"
+    },
+    {
+     "k": "city",
+     "label": "Town or city"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "beds",
+     "label": "Beds",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "year",
+     "label": "Year of figure",
+     "plain": true
+    }
+   ],
+   "rows": [
+    {
+     "name": "First Affiliated Hospital of Zhengzhou University",
+     "wp": "https://en.wikipedia.org/wiki/First_Affiliated_Hospital_of_Zhengzhou_University",
+     "city": "Zhengzhou",
+     "country": "China",
+     "beds": 7000.0,
+     "year": ""
+    },
+    {
+     "name": "King George's Medical University",
+     "wp": "https://en.wikipedia.org/wiki/King_George's_Medical_University",
+     "city": "Lucknow, Uttar Pradesh",
+     "country": "India",
+     "beds": 4500.0,
+     "year": ""
+    },
+    {
+     "name": "National Center for Mental Health",
+     "wp": "https://en.wikipedia.org/wiki/National_Center_for_Mental_Health",
+     "city": "Mandaluyong",
+     "country": "Philippines",
+     "beds": 4200.0,
+     "year": ""
+    },
+    {
+     "name": "Ankara Etlik City Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Ankara_Etlik_City_Hospital",
+     "city": "Ankara",
+     "country": "Turkey",
+     "beds": 4050.0,
+     "year": ""
+    },
+    {
+     "name": "Linkou Chang Gung Memorial Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Linkou_Chang_Gung_Memorial_Hospital",
+     "city": "Taoyuan City",
+     "country": "Taiwan",
+     "beds": 4000.0,
+     "year": ""
+    },
+    {
+     "name": "Ankara Bilkent City Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Ankara_Bilkent_City_Hospital",
+     "city": "Ankara",
+     "country": "Turkey",
+     "beds": 3810.0,
+     "year": "2020"
+    },
+    {
+     "name": "National Hospital of Sri Lanka",
+     "wp": "https://en.wikipedia.org/wiki/National_Hospital_of_Sri_Lanka",
+     "city": "Colombo",
+     "country": "Sri Lanka",
+     "beds": 3404.0,
+     "year": ""
+    },
+    {
+     "name": "University Clinical Centre of Serbia",
+     "wp": "https://en.wikipedia.org/wiki/Clinical_Centre_of_Serbia",
+     "city": "Belgrade",
+     "country": "Serbia",
+     "beds": 3205.0,
+     "year": ""
+    },
+    {
+     "name": "Chris Hani Baragwanath Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Chris_Hani_Baragwanath_Hospital",
+     "city": "Johannesburg",
+     "country": "South Africa",
+     "beds": 3200.0,
+     "year": ""
+    },
+    {
+     "name": "Qasr El Eyni Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Qasr_El_Eyni_Hospital",
+     "city": "Cairo",
+     "country": "Egypt",
+     "beds": 3200.0,
+     "year": "2020"
+    },
+    {
+     "name": "Government Medical College, Kozhikode",
+     "wp": "https://en.wikipedia.org/wiki/Government_Medical_College,_Kozhikode",
+     "city": "Kozhikode",
+     "country": "India",
+     "beds": 3025.0,
+     "year": ""
+    },
+    {
+     "name": "Taipei Veterans General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Taipei_Veterans_General_Hospital",
+     "city": "Taipei",
+     "country": "Taiwan",
+     "beds": 3000.0,
+     "year": ""
+    },
+    {
+     "name": "Ahmedabad Civil Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Ahmedabad_Civil_Hospital",
+     "city": "Ahmedabad",
+     "country": "India",
+     "beds": 7000.0,
+     "year": ""
+    },
+    {
+     "name": "Rajiv Gandhi Government General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Government_General_Hospital",
+     "city": "Chennai",
+     "country": "India",
+     "beds": 2722.0,
+     "year": ""
+    },
+    {
+     "name": "Asan Medical Center",
+     "wp": "https://en.wikipedia.org/wiki/Asan_Medical_Center",
+     "city": "Seoul",
+     "country": "South Korea",
+     "beds": 2715.0,
+     "year": ""
+    },
+    {
+     "name": "Istanbul Basaksehir City Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Ba%C5%9Fak%C5%9Fehir_%C3%87am_and_Sakura_City_Hospital",
+     "city": "Istanbul",
+     "country": "Turkey",
+     "beds": 2682.0,
+     "year": ""
+    },
+    {
+     "name": "Amrita Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Amrita_Hospital,_Faridabad",
+     "city": "Faridabad",
+     "country": "India",
+     "beds": 2600.0,
+     "year": ""
+    },
+    {
+     "name": "Government Rajaji Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Government_Rajaji_Hospital",
+     "city": "Madurai",
+     "country": "India",
+     "beds": 2518.0,
+     "year": ""
+    },
+    {
+     "name": "Hospital das Clínicas da Universidade de São Paulo",
+     "wp": "https://en.wikipedia.org/wiki/Hospital_das_Cl%C3%ADnicas_da_Universidade_de_S%C3%A3o_Paulo",
+     "city": "São Paulo",
+     "country": "Brazil",
+     "beds": 2500.0,
+     "year": ""
+    },
+    {
+     "name": "Singapore General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Singapore_General_Hospital",
+     "city": "Outram",
+     "country": "Singapore",
+     "beds": 2440.0,
+     "year": "2023"
+    },
+    {
+     "name": "Severance Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Severance_Hospital",
+     "city": "Seoul",
+     "country": "South Korea",
+     "beds": 2437.0,
+     "year": ""
+    },
+    {
+     "name": "Motol University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Motol_University_Hospital",
+     "city": "Prague",
+     "country": "Czech Republic",
+     "beds": 2410.0,
+     "year": ""
+    },
+    {
+     "name": "National Taiwan University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/National_Taiwan_University_Hospital",
+     "city": "Taipei",
+     "country": "Taiwan",
+     "beds": 2400.0,
+     "year": ""
+    },
+    {
+     "name": "Christian Medical College Vellore",
+     "wp": "https://en.wikipedia.org/wiki/Christian_Medical_College_Vellore",
+     "city": "Vellore",
+     "country": "India",
+     "beds": 2305.0,
+     "year": ""
+    },
+    {
+     "name": "Agostino Gemelli University Policlinic",
+     "wp": "https://en.wikipedia.org/wiki/Agostino_Gemelli_University_Policlinic",
+     "city": "Rome",
+     "country": "Italy",
+     "beds": 2300.0,
+     "year": ""
+    },
+    {
+     "name": "Kuala Lumpur Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Kuala_Lumpur_Hospital",
+     "city": "Kuala Lumpur",
+     "country": "Malaysia",
+     "beds": 2300.0,
+     "year": ""
+    },
+    {
+     "name": "Dhaka Medical College and Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Dhaka_Medical_College_and_Hospital",
+     "city": "Dhaka",
+     "country": "Bangladesh",
+     "beds": 2300.0,
+     "year": ""
+    },
+    {
+     "name": "Jawaharlal Nehru Medical College",
+     "wp": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Medical_College,_Belgaum",
+     "city": "Belagavi",
+     "country": "India",
+     "beds": 2250.0,
+     "year": ""
+    },
+    {
+     "name": "Gandhi Medical College",
+     "wp": "https://en.wikipedia.org/wiki/Gandhi_Medical_College_and_Hospital",
+     "city": "Hyderabad",
+     "country": "India",
+     "beds": 2200.0,
+     "year": ""
+    },
+    {
+     "name": "University Medical Center Freiburg",
+     "wp": "https://en.wikipedia.org/wiki/University_Medical_Center_Freiburg",
+     "city": "Freiburg im Breisgau",
+     "country": "Germany",
+     "beds": 2179.0,
+     "year": ""
+    },
+    {
+     "name": "Government Medical College Hospital, Trivandrum",
+     "wp": "https://en.wikipedia.org/wiki/Government_Medical_College,_Thiruvananthapuram",
+     "city": "Thiruvananthapuram",
+     "country": "India",
+     "beds": 2126.0,
+     "year": "2011"
+    },
+    {
+     "name": "Geneva University Hospitals",
+     "wp": "https://en.wikipedia.org/wiki/Geneva_University_Hospitals",
+     "city": "Geneva",
+     "country": "Switzerland",
+     "beds": 2083.0,
+     "year": ""
+    },
+    {
+     "name": "Ljubljana University Medical Centre",
+     "wp": "https://en.wikipedia.org/wiki/Ljubljana_University_Medical_Centre",
+     "city": "Ljubljana",
+     "country": "Slovenia",
+     "beds": 2138.0,
+     "year": ""
+    },
+    {
+     "name": "Tirunelveli Medical College",
+     "wp": "https://en.wikipedia.org/wiki/Tirunelveli_Medical_College",
+     "city": "Tirunelveli",
+     "country": "India",
+     "beds": 2100.0,
+     "year": ""
+    },
+    {
+     "name": "Mayo Clinic Hospital, Saint Marys Campus",
+     "wp": "https://en.wikipedia.org/wiki/Mayo_Clinic_Hospital,_Saint_Marys_Campus",
+     "city": "Rochester",
+     "country": "United States",
+     "beds": 2059.0,
+     "year": ""
+    },
+    {
+     "name": "University Clinical Centre of Vojvodina",
+     "wp": "https://en.wikipedia.org/wiki/University_Clinical_Centre_of_Vojvodina",
+     "city": "Novi Sad",
+     "country": "Serbia",
+     "beds": 2041.0,
+     "year": ""
+    },
+    {
+     "name": "Dr. Jose N. Rodriguez Memorial Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Dr._Jose_N._Rodriguez_Memorial_Hospital",
+     "city": "Caloocan",
+     "country": "Philippines",
+     "beds": 2000.0,
+     "year": ""
+    },
+    {
+     "name": "UZ Leuven",
+     "wp": "https://en.wikipedia.org/wiki/UZ_Leuven",
+     "city": "Leuven",
+     "country": "Belgium",
+     "beds": 1995.0,
+     "year": ""
+    },
+    {
+     "name": "University Hospital Heidelberg",
+     "wp": "https://en.wikipedia.org/wiki/University_Hospital_Heidelberg",
+     "city": "Heidelberg",
+     "country": "Germany",
+     "beds": 1991.0,
+     "year": "2020"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "wp": "https://en.wikipedia.org/wiki/Samsung_Medical_Center",
+     "city": "Seoul",
+     "country": "South Korea",
+     "beds": 1979.0,
+     "year": "2015"
+    },
+    {
+     "name": "Tuen Mun Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Tuen_Mun_Hospital",
+     "city": "Tuen Mun, Hong Kong",
+     "country": "Hong Kong",
+     "beds": 1935.0,
+     "year": "2017"
+    },
+    {
+     "name": "Oslo University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Oslo_University_Hospital",
+     "city": "Oslo",
+     "country": "Norway",
+     "beds": 1870.0,
+     "year": "2018"
+    },
+    {
+     "name": "Tri-Service General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Tri-Service_General_Hospital",
+     "city": "Taipei",
+     "country": "Taiwan",
+     "beds": 1800.0,
+     "year": ""
+    },
+    {
+     "name": "Kenyatta National Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Kenyatta_National_Hospital",
+     "city": "Nairobi",
+     "country": "Kenya",
+     "beds": 1800.0,
+     "year": ""
+    },
+    {
+     "name": "Lausanne University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Lausanne_University_Hospital",
+     "city": "Lausanne",
+     "country": "Switzerland",
+     "beds": 1548.0,
+     "year": ""
+    },
+    {
+     "name": "University Hospital Graz",
+     "wp": null,
+     "city": "Graz",
+     "country": "Austria",
+     "beds": 1530.0,
+     "year": ""
+    },
+    {
+     "name": "JSS Hospital",
+     "wp": null,
+     "city": "Mysore",
+     "country": "India",
+     "beds": 1800.0,
+     "year": ""
+    },
+    {
+     "name": "Southern Philippines Medical Center",
+     "wp": "https://en.wikipedia.org/wiki/Southern_Philippines_Medical_Center",
+     "city": "Davao City",
+     "country": "Philippines",
+     "beds": 1800.0,
+     "year": "2021"
+    },
+    {
+     "name": "Hospital Bahagia, Ulu Kinta",
+     "wp": null,
+     "city": "Perak",
+     "country": "Malaysia",
+     "beds": 1800.0,
+     "year": ""
+    },
+    {
+     "name": "University Hospital Essen",
+     "wp": "https://en.wikipedia.org/wiki/University_Hospital_Essen",
+     "city": "Essen",
+     "country": "Germany",
+     "beds": 1770.0,
+     "year": "2019"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Seoul_National_University_Hospital",
+     "city": "Seoul",
+     "country": "South Korea",
+     "beds": 1761.0,
+     "year": ""
+    },
+    {
+     "name": "Kaunas Clinics",
+     "wp": "https://en.wikipedia.org/wiki/Kaunas_Clinics",
+     "city": "Kaunas",
+     "country": "Lithuania",
+     "beds": 1760.0,
+     "year": ""
+    },
+    {
+     "name": "Jubilee Mission Medical College & Research Institute",
+     "wp": "https://en.wikipedia.org/wiki/Jubilee_Mission_Medical_College_&_Research_Institute",
+     "city": "Thrissur",
+     "country": "India",
+     "beds": 1750.0,
+     "year": ""
+    },
+    {
+     "name": "Vienna General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Vienna_General_Hospital",
+     "city": "Vienna",
+     "country": "Austria",
+     "beds": 1742.0,
+     "year": "2022"
+    },
+    {
+     "name": "Queen Mary Hospital (Hong Kong)",
+     "wp": "https://en.wikipedia.org/wiki/Queen_Mary_Hospital_(Hong_Kong)",
+     "city": "Hong Kong Island",
+     "country": "Hong Kong",
+     "beds": 1711.0,
+     "year": ""
+    },
+    {
+     "name": "Augsburg Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Augsburg_Hospital",
+     "city": "Augsburg",
+     "country": "Germany",
+     "beds": 1737.0,
+     "year": ""
+    },
+    {
+     "name": "Tan Tock Seng Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Tan_Tock_Seng_Hospital",
+     "city": "Novena",
+     "country": "Singapore",
+     "beds": 1700.0,
+     "year": ""
+    },
+    {
+     "name": "Queen Elizabeth University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Queen_Elizabeth_University_Hospital",
+     "city": "Glasgow",
+     "country": "United Kingdom",
+     "beds": 1677.0,
+     "year": ""
+    },
+    {
+     "name": "Hospital General Universitario Gregorio Marañón",
+     "wp": "https://en.wikipedia.org/wiki/Hospital_General_Universitario_Gregorio_Mara%C3%B1%C3%B3n",
+     "city": "Madrid",
+     "country": "Spain",
+     "beds": 1671.0,
+     "year": "2017"
+    },
+    {
+     "name": "Government Mohan Kumaramangalam Medical College",
+     "wp": "https://en.wikipedia.org/wiki/Government_Mohan_Kumaramangalam_Medical_College",
+     "city": "Salem",
+     "country": "India",
+     "beds": 1642.0,
+     "year": ""
+    },
+    {
+     "name": "Karapitiya Teaching Hospital",
+     "wp": null,
+     "city": "Galle",
+     "country": "Sri Lanka",
+     "beds": 1624.0,
+     "year": ""
+    },
+    {
+     "name": "Edgardo Rebagliati Martins National Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Edgardo_Rebagliati_Martins_National_Hospital",
+     "city": "Lima",
+     "country": "Peru",
+     "beds": 1600.0,
+     "year": "2019"
+    },
+    {
+     "name": "Sheba Medical Center",
+     "wp": "https://en.wikipedia.org/wiki/Sheba_Medical_Center",
+     "city": "Ramat Gan",
+     "country": "Israel",
+     "beds": 1580.0,
+     "year": ""
+    },
+    {
+     "name": "Stanley Medical College",
+     "wp": "https://en.wikipedia.org/wiki/Stanley_Medical_College",
+     "city": "Chennai",
+     "country": "India",
+     "beds": 1580.0,
+     "year": ""
+    },
+    {
+     "name": "Jackson Memorial Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital",
+     "city": "Miami",
+     "country": "United States",
+     "beds": 1547.0,
+     "year": "2021"
+    },
+    {
+     "name": "Yale New Haven Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Yale_New_Haven_Hospital",
+     "city": "New Haven",
+     "country": "United States",
+     "beds": 1541.0,
+     "year": "2021"
+    },
+    {
+     "name": "Safdarjung Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Safdarjung_Hospital",
+     "city": "New Delhi",
+     "country": "India",
+     "beds": 1531.0,
+     "year": ""
+    },
+    {
+     "name": "University Clinical Centre of Niš",
+     "wp": "https://en.wikipedia.org/wiki/University_Clinical_Centre_of_Ni%C5%A1",
+     "city": "Niš",
+     "country": "Serbia",
+     "beds": 1525.0,
+     "year": ""
+    },
+    {
+     "name": "Hannover Medical School",
+     "wp": "https://en.wikipedia.org/wiki/Hannover_Medical_School",
+     "city": "Hanover",
+     "country": "Germany",
+     "beds": 1520.0,
+     "year": ""
+    },
+    {
+     "name": "Policlinico Sant'Orsola-Malpighi",
+     "wp": "https://en.wikipedia.org/wiki/Policlinico_Sant'Orsola-Malpighi",
+     "city": "Bologna",
+     "country": "Italy",
+     "beds": 1515.0,
+     "year": ""
+    },
+    {
+     "name": "University Hospital Cologne",
+     "wp": null,
+     "city": "Cologne",
+     "country": "Germany",
+     "beds": 1509.0,
+     "year": ""
+    },
+    {
+     "name": "University Medical Center Hamburg-Eppendorf",
+     "wp": "https://en.wikipedia.org/wiki/University_Medical_Center_Hamburg-Eppendorf",
+     "city": "Hamburg",
+     "country": "Germany",
+     "beds": 1502.0,
+     "year": ""
+    }
+   ]
+  },
+  {
+   "id": "tr-hosp-staff",
+   "heading": "Campuses with more than 10,000 staff",
+   "note": "Most staff first.",
+   "sort": "staff",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "name",
+     "label": "Hospital",
+     "link": "wp"
+    },
+    {
+     "k": "city",
+     "label": "Town or city"
+    },
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "staff",
+     "label": "Staff",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "year",
+     "label": "Year of figure",
+     "plain": true
+    }
+   ],
+   "rows": [
+    {
+     "name": "Mayo Clinic Hospital, Saint Marys Campus",
+     "wp": "https://en.wikipedia.org/wiki/Mayo_Clinic_Hospital,_Saint_Marys_Campus",
+     "city": "Rochester",
+     "country": "United States",
+     "staff": 54000.0,
+     "year": ""
+    },
+    {
+     "name": "Cleveland Clinic (main campus)",
+     "wp": "https://en.wikipedia.org/wiki/Cleveland_Clinic",
+     "city": "Cleveland",
+     "country": "United States",
+     "staff": 31801.0,
+     "year": "2019"
+    },
+    {
+     "name": "Johns Hopkins Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Johns_Hopkins_Hospital",
+     "city": "Baltimore",
+     "country": "United States",
+     "staff": 30000.0,
+     "year": "2018"
+    },
+    {
+     "name": "Oslo University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Oslo_University_Hospital",
+     "city": "Oslo",
+     "country": "Norway",
+     "staff": 25123.0,
+     "year": "2023"
+    },
+    {
+     "name": "The Ohio State University Wexner Medical Center",
+     "wp": "https://en.wikipedia.org/wiki/Ohio_State_University_Wexner_Medical_Center",
+     "city": "Columbus",
+     "country": "United States",
+     "staff": 25015.0,
+     "year": "2020"
+    },
+    {
+     "name": "Hospital das Clínicas da Universidade de São Paulo",
+     "wp": "https://en.wikipedia.org/wiki/Hospital_das_Cl%C3%ADnicas_da_Universidade_de_S%C3%A3o_Paulo",
+     "city": "São Paulo",
+     "country": "Brazil",
+     "staff": 19000.0,
+     "year": ""
+    },
+    {
+     "name": "Erasmus MC",
+     "wp": "https://en.wikipedia.org/wiki/Erasmus_MC",
+     "city": "Rotterdam",
+     "country": "Netherlands",
+     "staff": 18000.0,
+     "year": "2024"
+    },
+    {
+     "name": "Singapore General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Singapore_General_Hospital",
+     "city": "Outram",
+     "country": "Singapore",
+     "staff": 17661.0,
+     "year": ""
+    },
+    {
+     "name": "Sahlgrenska University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Sahlgrenska_University_Hospital",
+     "city": "Gothenburg",
+     "country": "Sweden",
+     "staff": 17000.0,
+     "year": ""
+    },
+    {
+     "name": "University Medical Center Groningen",
+     "wp": "https://en.wikipedia.org/wiki/University_Medical_Center_Groningen",
+     "city": "Groningen",
+     "country": "Netherlands",
+     "staff": 17000.0,
+     "year": ""
+    },
+    {
+     "name": "Massachusetts General Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Massachusetts_General_Hospital",
+     "city": "Boston",
+     "country": "United States",
+     "staff": 15000.0,
+     "year": ""
+    },
+    {
+     "name": "Helsinki University Central Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Helsinki_University_Central_Hospital",
+     "city": "Helsinki",
+     "country": "Finland",
+     "staff": 13700.0,
+     "year": ""
+    },
+    {
+     "name": "Agostino Gemelli University Policlinic",
+     "wp": "https://en.wikipedia.org/wiki/Agostino_Gemelli_University_Policlinic",
+     "city": "Rome",
+     "country": "Italy",
+     "staff": 13000.0,
+     "year": ""
+    },
+    {
+     "name": "Geneva University Hospitals",
+     "wp": "https://en.wikipedia.org/wiki/Geneva_University_Hospitals",
+     "city": "Geneva",
+     "country": "Switzerland",
+     "staff": 12788.0,
+     "year": ""
+    },
+    {
+     "name": "Lausanne University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Lausanne_University_Hospital",
+     "city": "Lausanne",
+     "country": "Switzerland",
+     "staff": 12436.0,
+     "year": ""
+    },
+    {
+     "name": "Rigshospitalet",
+     "wp": "https://en.wikipedia.org/wiki/Rigshospitalet",
+     "city": "Copenhagen",
+     "country": "Denmark",
+     "staff": 12000.0,
+     "year": ""
+    },
+    {
+     "name": "Yale New Haven Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Yale_New_Haven_Hospital",
+     "city": "New Haven",
+     "country": "United States",
+     "staff": 12000.0,
+     "year": ""
+    },
+    {
+     "name": "John Radcliffe Hospital (including Oxford Children's Hospital and Oxford Eye Hospital)",
+     "wp": "https://en.wikipedia.org/wiki/John_Radcliffe_Hospital",
+     "city": "Oxford",
+     "country": "United Kingdom",
+     "staff": 11904.0,
+     "year": ""
+    },
+    {
+     "name": "Royal Stoke University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Royal_Stoke_University_Hospital",
+     "city": "Hartshill",
+     "country": "United Kingdom",
+     "staff": 11354.0,
+     "year": ""
+    },
+    {
+     "name": "University Hospital Heidelberg",
+     "wp": "https://en.wikipedia.org/wiki/University_Hospital_Heidelberg",
+     "city": "Heidelberg",
+     "country": "Germany",
+     "staff": 11315.0,
+     "year": ""
+    },
+    {
+     "name": "Odense University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Odense_University_Hospital",
+     "city": "Odense",
+     "country": "Denmark",
+     "staff": 11281.0,
+     "year": ""
+    },
+    {
+     "name": "Inselspital",
+     "wp": "https://en.wikipedia.org/wiki/Inselspital",
+     "city": "Bern",
+     "country": "Switzerland",
+     "staff": 11000.0,
+     "year": ""
+    },
+    {
+     "name": "Aarhus University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Aarhus_University_Hospital",
+     "city": "Aarhus",
+     "country": "Denmark",
+     "staff": 10200.0,
+     "year": ""
+    },
+    {
+     "name": "Cambridge Biomedical Campus (Addenbrooke's Hospital and the Rosie Hospital)",
+     "wp": "https://en.wikipedia.org/wiki/Cambridge_Biomedical_Campus",
+     "city": "Cambridge",
+     "country": "United Kingdom",
+     "staff": 10132.0,
+     "year": ""
+    },
+    {
+     "name": "Queen Elizabeth University Hospital",
+     "wp": "https://en.wikipedia.org/wiki/Queen_Elizabeth_University_Hospital",
+     "city": "Glasgow",
+     "country": "United Kingdom",
+     "staff": 10000.0,
+     "year": ""
+    }
+   ]
+  },
+  {
+   "id": "tr-hosp-countries",
+   "heading": "Campuses in each country",
+   "note": "Counted from the two tables.",
+   "sort": "b",
+   "dir": "desc",
+   "cols": [
+    {
+     "k": "country",
+     "label": "Country"
+    },
+    {
+     "k": "b",
+     "label": "Over 1,500 beds",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "s",
+     "label": "Over 10,000 staff",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "country": "Austria",
+     "b": 2,
+     "s": 0
+    },
+    {
+     "country": "Bangladesh",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Belgium",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Brazil",
+     "b": 1,
+     "s": 1
+    },
+    {
+     "country": "China",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Czech Republic",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Denmark",
+     "b": 0,
+     "s": 3
+    },
+    {
+     "country": "Egypt",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Finland",
+     "b": 0,
+     "s": 1
+    },
+    {
+     "country": "Germany",
+     "b": 7,
+     "s": 1
+    },
+    {
+     "country": "Hong Kong",
+     "b": 2,
+     "s": 0
+    },
+    {
+     "country": "India",
+     "b": 16,
+     "s": 0
+    },
+    {
+     "country": "Israel",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Italy",
+     "b": 2,
+     "s": 1
+    },
+    {
+     "country": "Kenya",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Lithuania",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Malaysia",
+     "b": 2,
+     "s": 0
+    },
+    {
+     "country": "Netherlands",
+     "b": 0,
+     "s": 2
+    },
+    {
+     "country": "Norway",
+     "b": 1,
+     "s": 1
+    },
+    {
+     "country": "Peru",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Philippines",
+     "b": 3,
+     "s": 0
+    },
+    {
+     "country": "Serbia",
+     "b": 3,
+     "s": 0
+    },
+    {
+     "country": "Singapore",
+     "b": 2,
+     "s": 1
+    },
+    {
+     "country": "Slovenia",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "South Africa",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "South Korea",
+     "b": 4,
+     "s": 0
+    },
+    {
+     "country": "Spain",
+     "b": 1,
+     "s": 0
+    },
+    {
+     "country": "Sri Lanka",
+     "b": 2,
+     "s": 0
+    },
+    {
+     "country": "Sweden",
+     "b": 0,
+     "s": 1
+    },
+    {
+     "country": "Switzerland",
+     "b": 2,
+     "s": 3
+    },
+    {
+     "country": "Taiwan",
+     "b": 4,
+     "s": 0
+    },
+    {
+     "country": "Turkey",
+     "b": 3,
+     "s": 0
+    },
+    {
+     "country": "United Kingdom",
+     "b": 1,
+     "s": 4
+    },
+    {
+     "country": "United States",
+     "b": 3,
+     "s": 6
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "med-doctors.html",
+   "Doctors per Person"
+  ],
+  [
+   "anatomy.html",
+   "Anatomy"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of largest hospital campuses",
+   "https://en.wikipedia.org/wiki/List_of_largest_hospital_campuses"
+  ]
+ ]
+}

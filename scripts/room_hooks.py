@@ -22,6 +22,7 @@ HOOKS = {
  'phys-refractive-indices': 'Water has a refractive index of 1.333 and diamond 2.417. Which material in the list has the highest?',
  'phys-heat-capacities': 'It takes 4.181 joules to warm a gram of water by one kelvin, and 0.129 for gold. Which substance takes the most?',
  'phys-thermal-conductivity': 'Silver conducts heat better than any other pure metal. Which materials in the list beat it?',
+ 'phys-crust-elements': 'Oxygen makes up 46.1% of Earth\u2019s crust by mass. Which metal is the most common?',
  # 03 Wildlife, Fossils & Natural History
  'animals': 'The blue whale is the largest animal alive today. Which animals hold the other records for size, speed and bite?',
  'animals-az': 'Scientists have formally described more than a million animal species, most of them insects. How many can you name from A to Z?',
@@ -32,6 +33,7 @@ HOOKS = {
  'wild-fastest-animals': 'A cheetah can run at up to 93 to 104 km/h. Which animal is faster still?',
  'wild-heaviest-land-mammals': 'The African bush elephant can weigh up to 10.1 tonnes. Which land mammals come after the elephants?',
  'wild-largest-birds': 'A male ostrich can weigh up to 156.8 kg. How heavy was the extinct elephant bird?',
+ 'wild-largest-fish': 'A whale shark can weigh 21.5 tonnes. Which bony fish comes closest?',
  # 04 Discovery, Computing & Innovation
  'innovation': 'Paper reached Europe more than a thousand years after it was invented in China. How do inventions travel?',
  'interdisciplinary-lab': 'The same mathematics describes waves in the sea, in sound and in light. Where else do the sciences meet?',
@@ -46,6 +48,7 @@ HOOKS = {
  'world-land-borders': 'China and Russia each border 14 countries. How many neighbours does your country have?',
  'world-capitals': 'Beijing has 21,858,000 people in its official capital area. Which capitals come next?',
  'world-elevation-extremes': 'Lesotho\u2019s lowest point is 1,400 metres above the sea. Which country has the lowest high point?',
+ 'world-time-zones': 'France spans 12 time zones, more than any other country. How many does Russia have?',
  # 06 Sports & Champions
  'sports-sim': 'A tennis serve can travel faster than 250 km/h. How would your timing hold up in a simulation?',
  'glossary': 'A "hat-trick" scores three in football, ice hockey and cricket alike. Which sporting words cross between games?',
@@ -115,6 +118,7 @@ HOOKS = {
  'food-cocoa-production': 'Ivory Coast grew 1,890,442 tonnes of cocoa beans in 2024. Which country came second?',
  'food-rice-production': 'India and China grew two thirds of the world\u2019s rice in 2022. Who comes next?',
  'food-potato-production': 'China grows a quarter of the world\u2019s potatoes. Which European country is in the top three?',
+ 'food-scoville': 'Pepper X rates 2,693,000 Scoville heat units. How hot is pure capsaicin?',
  # 10 Earth, Oceans & Climate
  'astral': 'Earth\'s seasons come from its tilted axis, not from its distance to the Sun. How does the planet move through a year?',
  'earth-summits-8000': 'Every summit on Earth higher than 8,000 metres stands in the Himalaya or the Karakoram of Asia. How do they compare?',
@@ -226,6 +230,8 @@ HOOKS = {
  'music-best-selling-albums': 'Thriller is estimated at 70 million copies. Which other albums are claimed to have sold 20 million or more?',
  'music-best-selling-singles': 'Is the best-selling single White Christmas, at over 50 million, or the highest-certified, Shape of You?',
  'music-concert-tours': 'The Eras Tour took over two billion dollars in 149 shows. Which tours come next, and which led each year since 1987?',
+ 'music-best-selling-artists': 'The Beatles are claimed at 600 million records. Which artist has the most certified units?',
+ 'stage-longest-broadway': 'The Phantom of the Opera played 13,981 times on Broadway. Which running show is closest?',
  # 21 Laws, Treaties & World Order
  'alliances': 'NATO\'s founding treaty was signed in 1949 by twelve countries. How do alliances form and grow?',
  'wto': 'The World Trade Organization replaced the GATT in 1995. How are the rules of world trade agreed?',
@@ -236,6 +242,7 @@ HOOKS = {
  'law-un-members': 'Fifty-one countries founded the United Nations in 1945. Which was the 193rd to join?',
  'law-rome-statute': 'There are 125 states parties to the treaty behind the International Criminal Court. Which ones have left?',
  'law-security-council': 'Japan has sat on the Security Council for 24 years without a permanent seat. Which countries never have?',
+ 'law-eu-members': 'Ten countries joined the European Union on one day in 2004. Which were they?',
  # T33-P2 new rooms
  'arcade-classics': 'Pong, Atari\'s arcade sports game, came out in 1972; Virtua Fighter, the first arcade fighting game with fully 3D polygon graphics, came out in 1993. What happened in between?',
  'tech-transistors': 'The Intel 4004 of 1971 held 2,250 transistors. How many does a chip hold today?',
@@ -251,6 +258,7 @@ HOOKS = {
  'med-life-expectancy': 'A baby born in 2023 could expect to live 73.17 years on average. Where is the figure highest, and where lowest?',
  'med-child-mortality': 'In San Marino 1.2 babies in every 1,000 died before their first birthday in 2024. How does that compare with the rest of the world?',
  'med-doctors': 'Cuba has 94.3 doctors for every 10,000 people. How many does your country have?',
+ 'med-largest-hospitals': 'One hospital campus in Zhengzhou has 7,000 beds. Which hospital has 54,000 staff?',
  'brands': 'Ravensburger, the German maker of jigsaw puzzles, was founded in 1883. Which of these fifty brands is the oldest?',
  'econ-stock-exchanges': 'In September 2026 the companies listed on Nasdaq were worth US$36.0 trillion. Which other exchanges pass a trillion?',
  'econ-largest-banks': 'China is home to 21 of the world\u2019s 100 largest banks. Which country comes next?',
@@ -258,6 +266,7 @@ HOOKS = {
  'econ-oldest-companies': 'Kong\u014d Gumi, a Japanese builder, was founded in 578. How many companies still running are older than 1700?',
  'econ-valuable-brands': 'One ranking puts Google first and two put Apple first. Which brands make every top ten?',
  'econ-largest-companies': 'Amazon took in US$717 billion in a year. Which companies employ the most people?',
+ 'econ-trillion-dollar-companies': 'Nvidia has been worth $5,777 billion. Which other companies passed a trillion dollars?',
  'destinations': 'Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?',
  'travel-tourist-arrivals': 'France received 102.0 million international visitors in 2024. Which countries come next?',
  'travel-museums': 'The Palace Museum in Beijing had 19,000,000 visitors in 2025. Which museums draw the biggest crowds?',

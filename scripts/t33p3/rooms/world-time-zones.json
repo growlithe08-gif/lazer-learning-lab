@@ -1,0 +1,1458 @@
+{
+ "slug": "world-time-zones",
+ "wing": 5,
+ "title": "Time Zones by Country",
+ "desc": "How many time zones each of 198 countries and Antarctica has, with every UTC offset used, from the English Wikipedia list of time zones by country.",
+ "read": "22 December 2026",
+ "lede": "France has more time zones than any other country: 12, or 13 counting its claim in Antarctica, because its overseas territories are spread across the world, according to the English Wikipedia list of time zones by country. Russia and the United States come next with 11 each. Of the 199 entries in the list, 176 keep a single time zone. Counted across the list, 38 different UTC offsets are in use, and UTC+01:00 is the most common, used in 43 of them.",
+ "notice": "Every row comes from the table in the English Wikipedia article List of time zones by country (revision of 29 November 2026), read on 22 December 2026. The article counts the time zones of dependent territories with their country, lists Antarctica as its own entry, and leaves out daylight saving time, so the offsets are standard time. The offsets column lists each distinct offset named in the article’s cell; the second table is counted here from those offsets.",
+ "tables": [
+  {
+   "id": "tr-tz",
+   "heading": "Time zones of each country",
+   "note": "Most time zones first, as the article orders them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Country",
+     "link": "wp"
+    },
+    {
+     "k": "n",
+     "label": "Time zones",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "offs",
+     "label": "UTC offsets"
+    }
+   ],
+   "rows": [
+    {
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_France",
+     "n": 12,
+     "offs": "UTC −10:00, UTC −09:30, UTC −09:00, UTC −08:00, UTC −04:00, UTC −03:00, UTC +01:00, UTC +03:00, UTC +04:00, UTC +05:00, UTC +11:00, UTC +12:00"
+    },
+    {
+     "name": "Russia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Russia",
+     "n": 11,
+     "offs": "UTC +02:00, UTC +03:00, UTC +04:00, UTC +05:00, UTC +06:00, UTC +07:00, UTC +08:00, UTC +09:00, UTC +10:00, UTC +11:00, UTC +12:00"
+    },
+    {
+     "name": "United States",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_United_States",
+     "n": 11,
+     "offs": "UTC −12:00, UTC −11:00, UTC −10:00, UTC −09:00, UTC −08:00, UTC −07:00, UTC −06:00, UTC −05:00, UTC −04:00, UTC +10:00, UTC +12:00"
+    },
+    {
+     "name": "Antarctica",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Antarctica",
+     "n": 10,
+     "offs": "UTC −03:00, UTC +00:00, UTC +03:00, UTC +05:00, UTC +06:00, UTC +07:00, UTC +08:00, UTC +10:00, UTC +11:00, UTC +12:00"
+    },
+    {
+     "name": "Australia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Australia",
+     "n": 9,
+     "offs": "UTC +05:00, UTC +06:30, UTC +07:00, UTC +08:00, UTC +08:45, UTC +09:30, UTC +10:00, UTC +10:30, UTC +11:00"
+    },
+    {
+     "name": "United Kingdom",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_United_Kingdom",
+     "n": 9,
+     "offs": "UTC −08:00, UTC −05:00, UTC −04:00, UTC −03:00, UTC −02:00, UTC +00:00, UTC +01:00, UTC +02:00, UTC +06:00"
+    },
+    {
+     "name": "Canada",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Canada",
+     "n": 5,
+     "offs": "UTC −07:00, UTC −06:00, UTC −05:00, UTC −04:00, UTC −03:30"
+    },
+    {
+     "name": "New Zealand",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_New_Zealand",
+     "n": 5,
+     "offs": "UTC −11:00, UTC −10:00, UTC +12:00, UTC +12:45, UTC +13:00"
+    },
+    {
+     "name": "Brazil",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Brazil",
+     "n": 4,
+     "offs": "UTC −05:00, UTC −04:00, UTC −03:00, UTC −02:00"
+    },
+    {
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Denmark",
+     "n": 4,
+     "offs": "UTC −04:00, UTC −02:00, UTC +00:00, UTC +01:00"
+    },
+    {
+     "name": "Mexico",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Mexico",
+     "n": 4,
+     "offs": "UTC −08:00, UTC −07:00, UTC −06:00, UTC −05:00"
+    },
+    {
+     "name": "Chile",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Chile",
+     "n": 3,
+     "offs": "UTC −06:00, UTC −04:00, UTC −03:00"
+    },
+    {
+     "name": "Indonesia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Indonesia",
+     "n": 3,
+     "offs": "UTC +07:00, UTC +08:00, UTC +09:00"
+    },
+    {
+     "name": "Kiribati",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+     "n": 3,
+     "offs": "UTC +12:00, UTC +13:00, UTC +14:00"
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Democratic_Republic_of_the_Congo",
+     "n": 2,
+     "offs": "UTC +01:00, UTC +02:00"
+    },
+    {
+     "name": "Ecuador",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ecuador",
+     "n": 2,
+     "offs": "UTC −06:00, UTC −05:00"
+    },
+    {
+     "name": "Federated States of Micronesia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Federated_States_of_Micronesia",
+     "n": 2,
+     "offs": "UTC +10:00, UTC +11:00"
+    },
+    {
+     "name": "Kingdom of the Netherlands",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Netherlands",
+     "n": 2,
+     "offs": "UTC −04:00, UTC +01:00"
+    },
+    {
+     "name": "Mongolia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Mongolia",
+     "n": 2,
+     "offs": "UTC +07:00, UTC +08:00"
+    },
+    {
+     "name": "Papua New Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Papua_New_Guinea",
+     "n": 2,
+     "offs": "UTC +10:00, UTC +11:00"
+    },
+    {
+     "name": "Portugal",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Portugal",
+     "n": 2,
+     "offs": "UTC −01:00, UTC +00:00"
+    },
+    {
+     "name": "South Africa",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_South_Africa",
+     "n": 2,
+     "offs": "UTC +02:00, UTC +03:00"
+    },
+    {
+     "name": "Spain",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Spain",
+     "n": 2,
+     "offs": "UTC +00:00, UTC +01:00"
+    },
+    {
+     "name": "Afghanistan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Afghanistan",
+     "n": 1,
+     "offs": "UTC +04:30"
+    },
+    {
+     "name": "Albania",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Albania",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Algeria",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Algeria",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Andorra",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Andorra",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Angola",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Angola",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Antigua and Barbuda",
+     "wp": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Argentina",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Argentina",
+     "n": 1,
+     "offs": "UTC −03:00"
+    },
+    {
+     "name": "Armenia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Armenia",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Austria",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Austria",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Azerbaijan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Azerbaijan",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Bahamas",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Bahamas",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Bahrain",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Bahrain",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Bangladesh",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Bangladesh",
+     "n": 1,
+     "offs": "UTC +06:00"
+    },
+    {
+     "name": "Barbados",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Barbados",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Belarus",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Belarus",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Belgium",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Belgium",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Belize",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Belize",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Benin",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Benin",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Bhutan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Bhutan",
+     "n": 1,
+     "offs": "UTC +06:00"
+    },
+    {
+     "name": "Bolivia",
+     "wp": "https://en.wikipedia.org/wiki/Bolivia",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Bosnia_and_Herzegovina",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Botswana",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Botswana",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Brunei",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Brunei",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Bulgaria",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Bulgaria",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Burkina Faso",
+     "wp": "https://en.wikipedia.org/wiki/Burkina_Faso",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Burundi",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Burundi",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Cambodia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Cambodia",
+     "n": 1,
+     "offs": "UTC +07:00"
+    },
+    {
+     "name": "Cameroon",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Cameroon",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Cape Verde",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Cape_Verde",
+     "n": 1,
+     "offs": "UTC −01:00"
+    },
+    {
+     "name": "Central African Republic",
+     "wp": "https://en.wikipedia.org/wiki/Central_African_Republic",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Chad",
+     "wp": "https://en.wikipedia.org/wiki/Chad",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "China",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_China",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Colombia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Colombia",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Comoros",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Comoros",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Republic of the Congo",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Republic_of_the_Congo",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Costa Rica",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Costa_Rica",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Croatia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Croatia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Cuba",
+     "wp": "https://en.wikipedia.org/wiki/Cuba",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Cyprus",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Cyprus",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Czech Republic",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Czech_Republic",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Djibouti",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Djibouti",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Dominica",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Dominica",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Dominican Republic",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Dominican_Republic",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Egypt",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Egypt",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "El Salvador",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_El_Salvador",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Equatorial Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Equatorial_Guinea",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Eritrea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Eritrea",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Estonia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Estonia",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Eswatini",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Eswatini",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Ethiopia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ethiopia",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Fiji",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Fiji",
+     "n": 1,
+     "offs": "UTC +12:00"
+    },
+    {
+     "name": "Finland",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Finland",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Gabon",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Gabon",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Gambia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Gambia",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Georgia",
+     "wp": "https://en.wikipedia.org/wiki/Georgia_Time",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Germany",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Ghana",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ghana",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Greece",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Grenada",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Grenada",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Guatemala",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Grenada",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Guinea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Guinea",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Guinea-Bissau",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Guinea-Bissau",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Guyana",
+     "wp": "https://en.wikipedia.org/wiki/Guyana",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Haiti",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Haiti",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Honduras",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Honduras",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Hong Kong",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Hong_Kong",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Hungary",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Iceland",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Iceland",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "India",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_India",
+     "n": 1,
+     "offs": "UTC +05:30"
+    },
+    {
+     "name": "Iran",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Iran",
+     "n": 1,
+     "offs": "UTC +03:30"
+    },
+    {
+     "name": "Iraq",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Iraq",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ireland",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Israel",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Israel",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Italy",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Ivory Coast",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ivory_Coast",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Jamaica",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Jamaica",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Japan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Japan",
+     "n": 1,
+     "offs": "UTC +09:00"
+    },
+    {
+     "name": "Jordan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Jordan",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Kazakhstan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Kazakhstan",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Kenya",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Kenya",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "North Korea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_North_Korea",
+     "n": 1,
+     "offs": "UTC +09:00"
+    },
+    {
+     "name": "South Korea",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_South_Korea",
+     "n": 1,
+     "offs": "UTC +09:00"
+    },
+    {
+     "name": "Kuwait",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Kuwait",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Kyrgyzstan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Kyrgyzstan",
+     "n": 1,
+     "offs": "UTC +06:00"
+    },
+    {
+     "name": "Laos",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Laos",
+     "n": 1,
+     "offs": "UTC +07:00"
+    },
+    {
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Latvia",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Lebanon",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Lebanon",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Lesotho",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Lesotho",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Liberia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Liberia",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Libya",
+     "wp": "https://en.wikipedia.org/wiki/Libya",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Liechtenstein",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Liechtenstein",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Lithuania",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Lithuania",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Luxembourg",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Macau",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Macau",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Madagascar",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Madagascar",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Malawi",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Malawi",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Malaysia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Malaysia",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Maldives",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Maldives",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Mali",
+     "wp": "https://en.wikipedia.org/wiki/Mali",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Malta",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Malta",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Marshall Islands",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_Marshall_Islands",
+     "n": 1,
+     "offs": "UTC +12:00"
+    },
+    {
+     "name": "Mauritania",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Mauritania",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Mauritius",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Mauritius",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Moldova",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Moldova",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Monaco",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Monaco",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Montenegro",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Montenegro",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Morocco",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Morocco",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Mozambique",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Mozambique",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Myanmar",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Myanmar",
+     "n": 1,
+     "offs": "UTC +06:30"
+    },
+    {
+     "name": "Namibia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Namibia",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Nauru",
+     "wp": "https://en.wikipedia.org/wiki/Nauru",
+     "n": 1,
+     "offs": "UTC +12:00"
+    },
+    {
+     "name": "Nepal",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Nepal",
+     "n": 1,
+     "offs": "UTC +05:45"
+    },
+    {
+     "name": "Nicaragua",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Nicaragua",
+     "n": 1,
+     "offs": "UTC −06:00"
+    },
+    {
+     "name": "Niger",
+     "wp": "https://en.wikipedia.org/wiki/Niger",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Nigeria",
+     "wp": "https://en.wikipedia.org/wiki/Nigeria",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "North Macedonia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_North_Macedonia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Norway",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Norway",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Oman",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Oman",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Pakistan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Pakistan",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Palau",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Palau",
+     "n": 1,
+     "offs": "UTC +09:00"
+    },
+    {
+     "name": "Palestine",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Palestine",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Panama",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Panama",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Paraguay",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Paraguay",
+     "n": 1,
+     "offs": "UTC −03:00"
+    },
+    {
+     "name": "Peru",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Peru",
+     "n": 1,
+     "offs": "UTC −05:00"
+    },
+    {
+     "name": "Philippines",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Philippines",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Poland",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Poland",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Qatar",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Qatar",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Romania",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Romania",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Rwanda",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Rwanda",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Saint Kitts and Nevis",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Saint Lucia",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Lucia",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Saint Vincent and the Grenadines",
+     "wp": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Samoa",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Samoa",
+     "n": 1,
+     "offs": "UTC +13:00"
+    },
+    {
+     "name": "San Marino",
+     "wp": "https://en.wikipedia.org/wiki/San_Marino",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "São Tomé and Príncipe",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Saudi Arabia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Saudi_Arabia",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Senegal",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Senegal",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Serbia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Serbia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Seychelles",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Seychelles",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Sierra Leone",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Sierra_Leone",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Singapore",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Singapore",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Slovakia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Slovakia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Slovenia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Slovenia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Solomon Islands",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Solomon_Islands",
+     "n": 1,
+     "offs": "UTC +11:00"
+    },
+    {
+     "name": "Somalia",
+     "wp": "https://en.wikipedia.org/wiki/Somalia",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "South Sudan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_South_Sudan",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Sri Lanka",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Sri_Lanka",
+     "n": 1,
+     "offs": "UTC +05:30"
+    },
+    {
+     "name": "Sudan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Sudan",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Suriname",
+     "wp": "https://en.wikipedia.org/wiki/Suriname",
+     "n": 1,
+     "offs": "UTC −03:00"
+    },
+    {
+     "name": "Sweden",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Sweden",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Switzerland",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Switzerland",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Syria",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Syria",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Taiwan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Taiwan",
+     "n": 1,
+     "offs": "UTC +08:00"
+    },
+    {
+     "name": "Tajikistan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Tajikistan",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Tanzania",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Tanzania",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Timor-Leste",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Timor-Leste",
+     "n": 1,
+     "offs": "UTC +09:00"
+    },
+    {
+     "name": "Thailand",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Thailand",
+     "n": 1,
+     "offs": "UTC +07:00"
+    },
+    {
+     "name": "Togo",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Togo",
+     "n": 1,
+     "offs": "UTC +00:00"
+    },
+    {
+     "name": "Tonga",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Tonga",
+     "n": 1,
+     "offs": "UTC +13:00"
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Trinidad_and_Tobago",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Tunisia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Tunisia",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Turkey",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Turkey",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Turkmenistan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Turkmenistan",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Tuvalu",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Tuvalu",
+     "n": 1,
+     "offs": "UTC +12:00"
+    },
+    {
+     "name": "Uganda",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Uganda",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Ukraine",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Ukraine",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "United Arab Emirates",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_the_United_Arab_Emirates",
+     "n": 1,
+     "offs": "UTC +04:00"
+    },
+    {
+     "name": "Uruguay",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Uruguay",
+     "n": 1,
+     "offs": "UTC −03:00"
+    },
+    {
+     "name": "Uzbekistan",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Uzbekistan",
+     "n": 1,
+     "offs": "UTC +05:00"
+    },
+    {
+     "name": "Vanuatu",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Vanuatu",
+     "n": 1,
+     "offs": "UTC +11:00"
+    },
+    {
+     "name": "Vatican City",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Vatican_City",
+     "n": 1,
+     "offs": "UTC +01:00"
+    },
+    {
+     "name": "Venezuela",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Venezuela",
+     "n": 1,
+     "offs": "UTC −04:00"
+    },
+    {
+     "name": "Vietnam",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Vietnam",
+     "n": 1,
+     "offs": "UTC +07:00"
+    },
+    {
+     "name": "Yemen",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Yemen",
+     "n": 1,
+     "offs": "UTC +03:00"
+    },
+    {
+     "name": "Zambia",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Zambia",
+     "n": 1,
+     "offs": "UTC +02:00"
+    },
+    {
+     "name": "Zimbabwe",
+     "wp": "https://en.wikipedia.org/wiki/Time_in_Zimbabwe",
+     "n": 1,
+     "offs": "UTC +02:00"
+    }
+   ]
+  },
+  {
+   "id": "tr-tz-offsets",
+   "heading": "How many countries use each offset",
+   "note": "Counted from the 199 entries; a country with several zones counts once for each.",
+   "sort": "k",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "off",
+     "label": "Offset",
+     "sortk": "k"
+    },
+    {
+     "k": "n",
+     "label": "Countries",
+     "num": true,
+     "best": "max"
+    }
+   ],
+   "rows": [
+    {
+     "off": "UTC −12:00",
+     "k": -720,
+     "n": 1
+    },
+    {
+     "off": "UTC −11:00",
+     "k": -660,
+     "n": 2
+    },
+    {
+     "off": "UTC −10:00",
+     "k": -600,
+     "n": 3
+    },
+    {
+     "off": "UTC −09:30",
+     "k": -570,
+     "n": 1
+    },
+    {
+     "off": "UTC −09:00",
+     "k": -540,
+     "n": 2
+    },
+    {
+     "off": "UTC −08:00",
+     "k": -480,
+     "n": 4
+    },
+    {
+     "off": "UTC −07:00",
+     "k": -420,
+     "n": 3
+    },
+    {
+     "off": "UTC −06:00",
+     "k": -360,
+     "n": 11
+    },
+    {
+     "off": "UTC −05:00",
+     "k": -300,
+     "n": 13
+    },
+    {
+     "off": "UTC −04:00",
+     "k": -240,
+     "n": 20
+    },
+    {
+     "off": "UTC −03:30",
+     "k": -210,
+     "n": 1
+    },
+    {
+     "off": "UTC −03:00",
+     "k": -180,
+     "n": 9
+    },
+    {
+     "off": "UTC −02:00",
+     "k": -120,
+     "n": 3
+    },
+    {
+     "off": "UTC −01:00",
+     "k": -60,
+     "n": 2
+    },
+    {
+     "off": "UTC +00:00",
+     "k": 0,
+     "n": 21
+    },
+    {
+     "off": "UTC +01:00",
+     "k": 60,
+     "n": 43
+    },
+    {
+     "off": "UTC +02:00",
+     "k": 120,
+     "n": 31
+    },
+    {
+     "off": "UTC +03:00",
+     "k": 180,
+     "n": 23
+    },
+    {
+     "off": "UTC +03:30",
+     "k": 210,
+     "n": 1
+    },
+    {
+     "off": "UTC +04:00",
+     "k": 240,
+     "n": 9
+    },
+    {
+     "off": "UTC +04:30",
+     "k": 270,
+     "n": 1
+    },
+    {
+     "off": "UTC +05:00",
+     "k": 300,
+     "n": 10
+    },
+    {
+     "off": "UTC +05:30",
+     "k": 330,
+     "n": 2
+    },
+    {
+     "off": "UTC +05:45",
+     "k": 345,
+     "n": 1
+    },
+    {
+     "off": "UTC +06:00",
+     "k": 360,
+     "n": 6
+    },
+    {
+     "off": "UTC +06:30",
+     "k": 390,
+     "n": 2
+    },
+    {
+     "off": "UTC +07:00",
+     "k": 420,
+     "n": 9
+    },
+    {
+     "off": "UTC +08:00",
+     "k": 480,
+     "n": 13
+    },
+    {
+     "off": "UTC +08:45",
+     "k": 525,
+     "n": 1
+    },
+    {
+     "off": "UTC +09:00",
+     "k": 540,
+     "n": 7
+    },
+    {
+     "off": "UTC +09:30",
+     "k": 570,
+     "n": 1
+    },
+    {
+     "off": "UTC +10:00",
+     "k": 600,
+     "n": 6
+    },
+    {
+     "off": "UTC +10:30",
+     "k": 630,
+     "n": 1
+    },
+    {
+     "off": "UTC +11:00",
+     "k": 660,
+     "n": 8
+    },
+    {
+     "off": "UTC +12:00",
+     "k": 720,
+     "n": 10
+    },
+    {
+     "off": "UTC +12:45",
+     "k": 765,
+     "n": 1
+    },
+    {
+     "off": "UTC +13:00",
+     "k": 780,
+     "n": 4
+    },
+    {
+     "off": "UTC +14:00",
+     "k": 840,
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "world-capitals.html",
+   "World Capitals"
+  ],
+  [
+   "countries.html",
+   "Countries"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: List of time zones by country",
+   "https://en.wikipedia.org/wiki/List_of_time_zones_by_country"
+  ]
+ ]
+}

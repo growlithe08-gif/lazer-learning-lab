@@ -1,0 +1,606 @@
+{
+ "slug": "law-eu-members",
+ "wing": 21,
+ "title": "Members of the European Union",
+ "desc": "The 27 member states of the European Union, with when each joined, its population, area, economy, currency, seats in the European Parliament and official languages, from the English Wikipedia article.",
+ "read": "22 December 2026",
+ "lede": "The European Union has 27 member states, according to the English Wikipedia article Member state of the European Union. Six founded its predecessor, the European Communities, in the 1950s: Belgium, France, Italy, Luxembourg, the Netherlands and West Germany. The largest enlargement came on 1 May 2004, when ten countries joined. The United Kingdom, a member since 1973, left on 31 January 2020; no other member state has withdrawn. Added up from the table, the 27 have 448,297,982 people and 720 seats in the European Parliament, and 21 use the euro.",
+ "notice": "Every row comes from the members table in the English Wikipedia article Member state of the European Union (revision of 17 December 2026), read on 22 December 2026. Figures are those in the table, which draws on several sources and years, so the totals added up here are only as current as each row. GDP is in millions of US dollars and GDP per person is at purchasing power parity. The accession column sorts the six founders first.",
+ "tables": [
+  {
+   "id": "tr-eu-members",
+   "heading": "The 27 member states",
+   "note": "In alphabetical order, as the article lists them.",
+   "sort": null,
+   "cols": [
+    {
+     "k": "name",
+     "label": "Member state",
+     "link": "wp"
+    },
+    {
+     "k": "iso",
+     "label": "Code"
+    },
+    {
+     "k": "acc",
+     "label": "Joined",
+     "sortk": "acck"
+    },
+    {
+     "k": "pop",
+     "label": "Population",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "area",
+     "label": "Area, km²",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "city",
+     "label": "Largest city"
+    },
+    {
+     "k": "gdp",
+     "label": "GDP, US$ million",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "ppp",
+     "label": "GDP per person (PPP), US$",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "cur",
+     "label": "Currency"
+    },
+    {
+     "k": "hdi",
+     "label": "HDI",
+     "num": true,
+     "dec": 3,
+     "best": "max"
+    },
+    {
+     "k": "meps",
+     "label": "MEPs",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "lang",
+     "label": "Official languages"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Austria",
+     "wp": "https://en.wikipedia.org/wiki/Austria",
+     "iso": "AT",
+     "acc": "1 January 1995",
+     "acck": 19950101,
+     "pop": 8926000.0,
+     "area": 83855.0,
+     "city": "Vienna",
+     "gdp": 535804.0,
+     "ppp": 73050.0,
+     "cur": "euro",
+     "hdi": 0.93,
+     "meps": 20.0,
+     "lang": "German"
+    },
+    {
+     "name": "Belgium",
+     "wp": "https://en.wikipedia.org/wiki/Belgium",
+     "iso": "BE",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 11566041.0,
+     "area": 30528.0,
+     "city": "Brussels",
+     "gdp": 662183.0,
+     "ppp": 73221.0,
+     "cur": "euro",
+     "hdi": 0.951,
+     "meps": 22.0,
+     "lang": "Dutch French German"
+    },
+    {
+     "name": "Bulgaria",
+     "wp": "https://en.wikipedia.org/wiki/Bulgaria",
+     "iso": "BG",
+     "acc": "1 January 2007",
+     "acck": 20070101,
+     "pop": 6916548.0,
+     "area": 110994.0,
+     "city": "Sofia",
+     "gdp": 66250.0,
+     "ppp": 39185.0,
+     "cur": "euro",
+     "hdi": 0.845,
+     "meps": 17.0,
+     "lang": "Bulgarian"
+    },
+    {
+     "name": "Croatia",
+     "wp": "https://en.wikipedia.org/wiki/Croatia",
+     "iso": "HR",
+     "acc": "1 July 2013",
+     "acck": 20130701,
+     "pop": 4036355.0,
+     "area": 56594.0,
+     "city": "Zagreb",
+     "gdp": 89665.0,
+     "ppp": 48811.0,
+     "cur": "euro",
+     "hdi": 0.878,
+     "meps": 12.0,
+     "lang": "Croatian"
+    },
+    {
+     "name": "Cyprus",
+     "wp": "https://en.wikipedia.org/wiki/Cyprus",
+     "iso": "CY",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 896000.0,
+     "area": 9251.0,
+     "city": "Nicosia",
+     "gdp": 23380.0,
+     "ppp": 59858.0,
+     "cur": "euro",
+     "hdi": 0.913,
+     "meps": 6.0,
+     "lang": "Greek, Turkish"
+    },
+    {
+     "name": "Czech Republic",
+     "wp": "https://en.wikipedia.org/wiki/Czech_Republic",
+     "iso": "CZ",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 10574153.0,
+     "area": 78866.0,
+     "city": "Prague",
+     "gdp": 246953.0,
+     "ppp": 56686.0,
+     "cur": "koruna",
+     "hdi": 0.915,
+     "meps": 21.0,
+     "lang": "Czech"
+    },
+    {
+     "name": "Denmark",
+     "wp": "https://en.wikipedia.org/wiki/Denmark",
+     "iso": "DK",
+     "acc": "1 January 1973",
+     "acck": 19730101,
+     "pop": 5833883.0,
+     "area": 43075.0,
+     "city": "Copenhagen",
+     "gdp": 347176.0,
+     "ppp": 83454.0,
+     "cur": "krone",
+     "hdi": 0.962,
+     "meps": 15.0,
+     "lang": "Danish"
+    },
+    {
+     "name": "Estonia",
+     "wp": "https://en.wikipedia.org/wiki/Estonia",
+     "iso": "EE",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 1330068.0,
+     "area": 45227.0,
+     "city": "Tallinn",
+     "gdp": 43044.0,
+     "ppp": 48008.0,
+     "cur": "euro",
+     "hdi": 0.905,
+     "meps": 7.0,
+     "lang": "Estonian"
+    },
+    {
+     "name": "Finland",
+     "wp": "https://en.wikipedia.org/wiki/Finland",
+     "iso": "FI",
+     "acc": "1 January 1995",
+     "acck": 19950101,
+     "pop": 5527493.0,
+     "area": 338424.0,
+     "city": "Helsinki",
+     "gdp": 306083.0,
+     "ppp": 64657.0,
+     "cur": "euro",
+     "hdi": 0.948,
+     "meps": 15.0,
+     "lang": "Finnish, Swedish"
+    },
+    {
+     "name": "France",
+     "wp": "https://en.wikipedia.org/wiki/France",
+     "iso": "FR",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 67439614.0,
+     "area": 632786.0,
+     "city": "Paris",
+     "gdp": 2707074.0,
+     "ppp": 65940.0,
+     "cur": "euro",
+     "hdi": 0.92,
+     "meps": 81.0,
+     "lang": "French"
+    },
+    {
+     "name": "Germany",
+     "wp": "https://en.wikipedia.org/wiki/Germany",
+     "iso": "DE",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 83120520.0,
+     "area": 357386.0,
+     "city": "Berlin",
+     "gdp": 4710032.0,
+     "ppp": 70930.0,
+     "cur": "euro",
+     "hdi": 0.959,
+     "meps": 96.0,
+     "lang": "German"
+    },
+    {
+     "name": "Greece",
+     "wp": "https://en.wikipedia.org/wiki/Greece",
+     "iso": "GR",
+     "acc": "1 January 1981",
+     "acck": 19810101,
+     "pop": 10380000.0,
+     "area": 131990.0,
+     "city": "Athens",
+     "gdp": 304084.0,
+     "ppp": 46800.0,
+     "cur": "euro",
+     "hdi": 0.908,
+     "meps": 21.0,
+     "lang": "Greek"
+    },
+    {
+     "name": "Hungary",
+     "wp": "https://en.wikipedia.org/wiki/Hungary",
+     "iso": "HU",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 9730772.0,
+     "area": 93030.0,
+     "city": "Budapest",
+     "gdp": 170407.0,
+     "ppp": 46807.0,
+     "cur": "forint",
+     "hdi": 0.87,
+     "meps": 21.0,
+     "lang": "Hungarian"
+    },
+    {
+     "name": "Ireland",
+     "wp": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+     "iso": "IE",
+     "acc": "1 January 1973",
+     "acck": 19730101,
+     "pop": 5006324.0,
+     "area": 70273.0,
+     "city": "Dublin",
+     "gdp": 384940.0,
+     "ppp": 127750.0,
+     "cur": "euro",
+     "hdi": 0.949,
+     "meps": 14.0,
+     "lang": "English, Irish"
+    },
+    {
+     "name": "Italy",
+     "wp": "https://en.wikipedia.org/wiki/Italy",
+     "iso": "IT",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 58968501.0,
+     "area": 301338.0,
+     "city": "Rome",
+     "gdp": 1988636.0,
+     "ppp": 60993.0,
+     "cur": "euro",
+     "hdi": 0.915,
+     "meps": 76.0,
+     "lang": "Italian"
+    },
+    {
+     "name": "Latvia",
+     "wp": "https://en.wikipedia.org/wiki/Latvia",
+     "iso": "LV",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 1862700.0,
+     "area": 64589.0,
+     "city": "Riga",
+     "gdp": 35045.0,
+     "ppp": 43527.0,
+     "cur": "euro",
+     "hdi": 0.889,
+     "meps": 9.0,
+     "lang": "Latvian"
+    },
+    {
+     "name": "Lithuania",
+     "wp": "https://en.wikipedia.org/wiki/Lithuania",
+     "iso": "LT",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 2795680.0,
+     "area": 65200.0,
+     "city": "Vilnius",
+     "gdp": 53641.0,
+     "ppp": 53624.0,
+     "cur": "euro",
+     "hdi": 0.895,
+     "meps": 11.0,
+     "lang": "Lithuanian"
+    },
+    {
+     "name": "Luxembourg",
+     "wp": "https://en.wikipedia.org/wiki/Luxembourg",
+     "iso": "LU",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 633347.0,
+     "area": 2586.4,
+     "city": "Luxembourg",
+     "gdp": 69453.0,
+     "ppp": 151146.0,
+     "cur": "euro",
+     "hdi": 0.922,
+     "meps": 6.0,
+     "lang": "Luxembourgish French German"
+    },
+    {
+     "name": "Malta",
+     "wp": "https://en.wikipedia.org/wiki/Malta",
+     "iso": "MT",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 516100.0,
+     "area": 316.0,
+     "city": "Valletta",
+     "gdp": 14859.0,
+     "ppp": 72942.0,
+     "cur": "euro",
+     "hdi": 0.924,
+     "meps": 6.0,
+     "lang": "Maltese, English"
+    },
+    {
+     "name": "Netherlands",
+     "wp": "https://en.wikipedia.org/wiki/Netherlands",
+     "iso": "NL",
+     "acc": "Founder",
+     "acck": 0,
+     "pop": 17614840.0,
+     "area": 41543.0,
+     "city": "Amsterdam",
+     "gdp": 902355.0,
+     "ppp": 81495.0,
+     "cur": "euro",
+     "hdi": 0.955,
+     "meps": 31.0,
+     "lang": "Dutch"
+    },
+    {
+     "name": "Poland",
+     "wp": "https://en.wikipedia.org/wiki/Poland",
+     "iso": "PL",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 37840001.0,
+     "area": 312685.0,
+     "city": "Warsaw",
+     "gdp": 565854.0,
+     "ppp": 51629.0,
+     "cur": "złoty",
+     "hdi": 0.906,
+     "meps": 53.0,
+     "lang": "Polish"
+    },
+    {
+     "name": "Portugal",
+     "wp": "https://en.wikipedia.org/wiki/Portugal",
+     "iso": "PT",
+     "acc": "1 January 1986",
+     "acck": 19860101,
+     "pop": 10749635.0,
+     "area": 156597.0,
+     "city": "Lisbon",
+     "gdp": 364527.0,
+     "ppp": 51853.0,
+     "cur": "euro",
+     "hdi": 0.89,
+     "meps": 21.0,
+     "lang": "Portuguese"
+    },
+    {
+     "name": "Romania",
+     "wp": "https://en.wikipedia.org/wiki/Romania",
+     "iso": "RO",
+     "acc": "1 January 2007",
+     "acck": 20070101,
+     "pop": 19186201.0,
+     "area": 238391.0,
+     "city": "Bucharest",
+     "gdp": 243698.0,
+     "ppp": 47204.0,
+     "cur": "leu",
+     "hdi": 0.845,
+     "meps": 33.0,
+     "lang": "Romanian"
+    },
+    {
+     "name": "Slovakia",
+     "wp": "https://en.wikipedia.org/wiki/Slovakia",
+     "iso": "SK",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 5422194.0,
+     "area": 49035.0,
+     "city": "Bratislava",
+     "gdp": 106552.0,
+     "ppp": 45632.0,
+     "cur": "euro",
+     "hdi": 0.88,
+     "meps": 15.0,
+     "lang": "Slovak"
+    },
+    {
+     "name": "Slovenia",
+     "wp": "https://en.wikipedia.org/wiki/Slovenia",
+     "iso": "SI",
+     "acc": "1 May 2004",
+     "acck": 20040501,
+     "pop": 2108977.0,
+     "area": 20273.0,
+     "city": "Ljubljana",
+     "gdp": 54154.0,
+     "ppp": 55684.0,
+     "cur": "euro",
+     "hdi": 0.931,
+     "meps": 9.0,
+     "lang": "Slovene"
+    },
+    {
+     "name": "Spain",
+     "wp": "https://en.wikipedia.org/wiki/Spain",
+     "iso": "ES",
+     "acc": "1 January 1986",
+     "acck": 19860101,
+     "pop": 48946035.0,
+     "area": 504030.0,
+     "city": "Madrid",
+     "gdp": 1647114.0,
+     "ppp": 55089.0,
+     "cur": "euro",
+     "hdi": 0.918,
+     "meps": 61.0,
+     "lang": "Spanish"
+    },
+    {
+     "name": "Sweden",
+     "wp": "https://en.wikipedia.org/wiki/Sweden",
+     "iso": "SE",
+     "acc": "1 January 1995",
+     "acck": 19950101,
+     "pop": 10370000.0,
+     "area": 449964.0,
+     "city": "Stockholm",
+     "gdp": 528929.0,
+     "ppp": 71731.0,
+     "cur": "krona",
+     "hdi": 0.959,
+     "meps": 21.0,
+     "lang": "Swedish"
+    }
+   ]
+  },
+  {
+   "id": "tr-eu-enlargements",
+   "heading": "Who joined when",
+   "note": "Counted from the members table.",
+   "sort": "k",
+   "dir": "asc",
+   "cols": [
+    {
+     "k": "when",
+     "label": "Joined",
+     "sortk": "k"
+    },
+    {
+     "k": "n",
+     "label": "Countries",
+     "num": true,
+     "best": "max"
+    },
+    {
+     "k": "who",
+     "label": "Member states"
+    }
+   ],
+   "rows": [
+    {
+     "when": "Founders (1950s)",
+     "k": 0,
+     "n": 6,
+     "who": "Belgium, France, Germany, Italy, Luxembourg, Netherlands"
+    },
+    {
+     "when": "1973",
+     "k": 1973,
+     "n": 2,
+     "who": "Denmark, Ireland"
+    },
+    {
+     "when": "1981",
+     "k": 1981,
+     "n": 1,
+     "who": "Greece"
+    },
+    {
+     "when": "1986",
+     "k": 1986,
+     "n": 2,
+     "who": "Portugal, Spain"
+    },
+    {
+     "when": "1995",
+     "k": 1995,
+     "n": 3,
+     "who": "Austria, Finland, Sweden"
+    },
+    {
+     "when": "2004",
+     "k": 2004,
+     "n": 10,
+     "who": "Cyprus, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia, Slovenia"
+    },
+    {
+     "when": "2007",
+     "k": 2007,
+     "n": 2,
+     "who": "Bulgaria, Romania"
+    },
+    {
+     "when": "2013",
+     "k": 2013,
+     "n": 1,
+     "who": "Croatia"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "law-un-members.html",
+   "Members of the United Nations"
+  ],
+  [
+   "alliances.html",
+   "Alliances"
+  ]
+ ],
+ "sources": [
+  [
+   "English Wikipedia: Member state of the European Union",
+   "https://en.wikipedia.org/wiki/Member_state_of_the_European_Union"
+  ]
+ ]
+}
