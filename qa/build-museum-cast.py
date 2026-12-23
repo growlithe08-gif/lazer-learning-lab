@@ -18,7 +18,7 @@ NAME_FIX={'sports-sim.html':'Ottilie Brannagh'}  # T25: the Arena Referee keeps 
 # theme rules: (regex on file+title, role, outfit, hat, coat, trim, prop)
 R=[
  (r'sports-sim','Arena Referee','striped referee shirt, whistle and stopwatch','cap','#1b1b1f','#f4f2eb','stopwatch'),  # T25: Multi-Sport Simulation Arena
- (r'f1|pit-stop|circuit|motogp','Race Engineer','team polo, headset and tablet','headset','#c0392b','#111','tablet'),
+ (r'f1|pit-stop|circuit|motogp|nascar','Race Engineer','team polo, headset and tablet','headset','#c0392b','#111','tablet'),
  (r'rally|tour-de-france','Stage Marshal','hi-vis vest and flag','cap','#e67e22','#fff','flag'),
  (r'animal-atlas|animals|zoo','Zoo Ranger','ranger shirt, wide hat and binoculars','safari','#6b7f3a','#d8c690','binoculars'),
  (r'fossils|lost-worlds','Dig Boss','khaki field shirt, pith helmet and brush','pith','#8a6d3b','#e6d3a3','brush'),

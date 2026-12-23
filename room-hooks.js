@@ -177,6 +177,7 @@ window.LLL_ROOM_HOOKS = {
 "music-concert-tours.html": "The Eras Tour took over two billion dollars in 149 shows. Which tours come next, and which led each year since 1987?",
 "musicals.html": "The Phantom of the Opera ran on Broadway for 35 years before it closed in 2023. Which other musicals made history?",
 "mythology.html": "Flood stories appear in Mesopotamian, Hebrew, Hindu and many other traditions. What do the world's myths share?",
+"nascar.html": "Of the first 221 Grand National races, 198 were run on dirt. When did the Cup Series race on dirt again?",
 "nba.html": "The NBA three-point line arrived only in 1979. How did it change who wins championships?",
 "nfl.html": "The first Super Bowl was played in January 1967. Which teams have won the most since?",
 "nhl.html": "The Stanley Cup was first awarded in 1893, before the NHL existed. Whose names are engraved on it?",

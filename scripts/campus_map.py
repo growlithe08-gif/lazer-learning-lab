@@ -160,8 +160,8 @@ WINGS = [
 ROOMS = {
     1: 'solar-system milky-way observatory cosmic-scale-universe cosmos-meteor-showers cosmos-impact-craters cosmos-space-telescopes cosmos-largest-stars cosmos-brightest-stars cosmos-first-orbital-launches',
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity phys-crust-elements',
-    3: 'animals animals-az animal-atlas animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds wild-largest-fish',
-    4: 'innovation interdisciplinary-lab fact-or-fiction arcade-classics tech-transistors tech-game-consoles tech-video-games tech-best-selling-phones tech-largest-companies tech-programming-languages',
+    3: 'animals animals-az animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds wild-largest-fish',
+    4: 'innovation fact-or-fiction interdisciplinary-lab arcade-classics tech-transistors tech-game-consoles tech-video-games tech-best-selling-phones tech-largest-companies tech-programming-languages',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes world-time-zones',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
@@ -181,7 +181,7 @@ ROOMS = {
     16: 'conquerors military-vehicles war-largest-empires war-death-toll war-armed-forces war-battles-casualties war-military-spending war-aircraft-carriers war-nuclear-arsenals war-arms-trade',
     17: 'global-companies economic-ideas brands econ-stock-exchanges econ-largest-banks econ-currencies econ-oldest-companies econ-valuable-brands econ-largest-companies econ-trillion-dollar-companies',
     18: 'wonders passport discovery-passport expedition-route-studio global-expeditions global-journeys destinations travel-tourist-arrivals travel-museums travel-city-visitors travel-heritage-in-danger',
-    19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage world-rally tour-de-france giro-d-italia vuelta',
+    19: 'f1 cota mexico-city-2026 pit-stop-challenge motogp motogp-heritage nascar world-rally tour-de-france giro-d-italia vuelta',
     20: 'musicals tony-design-gallery awards-tonys-2025-2026 latin-grammy-2026-categories soundtracks music-best-selling-albums music-best-selling-singles music-concert-tours music-best-selling-artists stage-longest-broadway christmas-songs',
     21: 'alliances wto nobel-peace-history law-independence-days law-constitutions law-international-courts law-un-members law-rome-statute law-security-council law-eu-members',
 }

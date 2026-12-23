@@ -274,6 +274,7 @@ HOOKS = {
  'econ-largest-companies': 'Amazon took in US$717 billion in a year. Which companies employ the most people?',
  'econ-trillion-dollar-companies': 'Nvidia has been worth $5,777 billion. Which other companies passed a trillion dollars?',
  'destinations': 'Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?',
+ 'nascar': 'Of the first 221 Grand National races, 198 were run on dirt. When did the Cup Series race on dirt again?',
  'airline-alliances': 'Star Alliance, founded on 14 May 1997, was the first international airline alliance. Which airlines followed?',
  'travel-tourist-arrivals': 'France received 102.0 million international visitors in 2024. Which countries come next?',
  'travel-museums': 'The Palace Museum in Beijing had 19,000,000 visitors in 2025. Which museums draw the biggest crowds?',
