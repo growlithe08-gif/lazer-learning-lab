@@ -1,0 +1,8 @@
+SELECT ?al ?m ?mLabel ?start ?end ?iata ?icao ?ctryLabel ?iso ?prop WHERE {
+  VALUES ?al { wd:Q189709 wd:Q8787 wd:Q212282 wd:Q24090550 wd:Q22966790 }
+  { ?m p:P114 ?st . ?st ps:P114 ?al . BIND("P114" AS ?prop) } UNION { ?m p:P463 ?st . ?st ps:P463 ?al . BIND("P463" AS ?prop) }
+  OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?st pq:P582 ?end }
+  OPTIONAL { ?m wdt:P229 ?iata } OPTIONAL { ?m wdt:P230 ?icao }
+  OPTIONAL { ?m wdt:P17 ?ctry . OPTIONAL { ?ctry wdt:P297 ?iso } }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". ?m rdfs:label ?mLabel . ?ctry rdfs:label ?ctryLabel . }
+}

@@ -52,6 +52,7 @@ def clean(v):
     v = re.sub(r"\(\s*/[^/()]{1,60}/\s*[,;]?\s*", "(", v)
     v = re.sub(r"\(\s*[,;]\s*", "(", v).replace("()", "")
     v = re.sub(r'\(\s+', '(', v)
+    v = re.sub(r'(\w) -(?=[A-Za-z])', r'\1-', v)  # 'naturalised -French' -> 'naturalised-French'
     v = re.sub(r'\s+', ' ', v).strip()
     v = fixquotes(v)
     return v

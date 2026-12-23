@@ -31,3 +31,8 @@
 .pp-chef-list{margin:0;padding-left:1.1rem;line-height:1.6}
 .pp-chef-list small{color:#98a2ba}
 .pp-dsrc{margin:-.6rem 0 1rem;font-size:.8rem;opacity:.75}
+
+/* Rich profiles (23 December 2026) */
+.pp-desc{font-style:normal;font-size:.82rem;color:#d8c9a0;line-height:1.35}.pp-desc-l{font-size:1rem;margin:.1rem 0 .4rem;max-width:70ch}
+.pp-rich{margin:1rem 0 1.4rem}.pp-rich .myr-sec{max-width:78ch}.pp-rich-wait{opacity:.75}
+.pp-onlab{font-family:"Playfair Display","Playfair Fallback",Georgia,serif;font-size:1.25rem;margin:1.6rem 0 .4rem;color:#f1e3bd}
