@@ -3,6 +3,8 @@
 Updated 24 December 2026, after commit `6d9ab67` (pushed to `main`).
 Read this before anything else in a new session. Overwritten at the end of every response.
 
+**How to continue (the user's rule):** do not rely on compacting. When the context gets long, start a fresh session. It begins by reading `CLAUDE.md` and this file, and carries on from here.
+
 ## Goal
 
 Lazer Learning Lab is a static family museum site in plain HTML/CSS/JS, deployed with Netlify Drop. The repo is `growlithe08-gif/lazer-learning-lab` and the working folder is `/home/user/lazer-learning-lab`.
