@@ -30,25 +30,25 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 
 ## Where we are now
 
-- **Pushed:**
-  - `6d9ab67`: festivals and antiquities.
-  - `ba595d0`: `CLAUDE.md` and `handoff.md`.
-  - Handoff tweak.
-- **Uncommitted, gate running:**
-  - Country outlines.
-  - Australia fix.
-  - Reveal fix.
-  - Photo tool.
-  - Manifest change.
-  - What's New lines.
-  - Autocompact setting.
-- **The gate:** rebuild `--checks`, shape check, fest_check, pw_all and pw_campus. It was still in `check-no-public-slots-dom` (the slow step) when this was written. Results are in the scratchpad under `checks.log`, `shape.log`, `fest3.log`, `pwall.log` and `pwcampus.log`. It writes `allchecks.done` when finished.
-- **After the gate:**
-  - Apply the drafted camera fix and the Photo Checker panel.
-  - Rebuild `lll3d.js`.
-  - Run the gate again.
-  - Commit and push.
-  - Zip.
+- **Pushed to `main`:**
+  - `23472a6`: country outlines, Australia fix, reveal fix, photo tool, autocompact off.
+  - `9f02699`: walk without a click, smooth camera turning, Photo Checker Invalid list.
+- **Both gates were green:**
+  - rebuild `--checks` rc=0;
+  - pw_all 296 pages, 0 problems;
+  - pw_campus 74, 0 bad;
+  - country outlines 32/32 renders (1280 and 375), 0 errors;
+  - festival pages OK.
+- **Walk test with no click:**
+  - airport-terminal (3D): W gives a pixel difference of 27.6 against 0.31 at idle; ← turn 13.6.
+  - animals (3D): W 25.9, turn 21.9.
+  - city-walk (2D campus): keys move it. W from the start is blocked by collision at the spawn point, not by input.
+  - Focus stays on the page body, and the arrows no longer scroll the page.
+- **Zip:** `dist/lazer-learning-lab-T33-P3c.zip` (5,077 files, 96.9 MB). The photo tool is beside it as `dist/add_photos.py`; `tools/` is kept out of the zip.
+- **Room audit:** saved to the scratchpad as `room-audit.json`.
+  - Weakest wings by average depth: Wing 10 (1,428), Wing 2 (1,620), Wing 1 (1,802), Wing 20 (2,014), Wings 17 and 18.
+  - Thinnest real rooms are the table-style ones (370–550 words, no cards): thermal conductivity, 8,000 m peaks, Seven Summits, coffee and wine production, award ceremonies and histories, largest fish, heaviest land mammals, continental hall.
+  - `animal.html`, `research-log.html` and `fact-or-fiction.html` score low only because they are templates or games.
 
 ## Files worked on
 
@@ -88,7 +88,7 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 - `data.js`, top entry Week of December 30: three new lines (outline, Australia, reveal fix).
 - Add lines for the camera fix and the Invalid list once they are verified.
 
-**Drafted, not yet applied** (all in the scratchpad `/tmp/claude-0/s/901649108785/scratchpad/`)
+**Applied in `9f02699`** (formerly drafts in the scratchpad)
 - `keyroute.js`: append to `lll-universal.js`. It routes the keyboard to the on-screen `canvas[data-walk]`.
 - `photo-checker-invalid.js`: copy to the site root and add `<script defer src="photo-checker-invalid.js">` to `photo-checker.html`.
 - `lll3d-src/lll3d.js` (edited, not built). Rebuild with `NODE_PATH=$S/l3d/node_modules $S/l3d/node_modules/.bin/esbuild lll3d-src/lll3d.js --bundle --minify --format=iife --target=es2019 --legal-comments=eof --outfile=lll3d.js`. The edits:
@@ -106,11 +106,13 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 
 ## What failed or is unverified
 
-- **Camera fix:** not yet built or tested in a browser.
-- **Photo Checker Invalid panel:** not yet wired or rendered.
-- **Room audit:** `room_audit.js` in the scratchpad is written but has not run. Run it after the gate to rank 279 rooms by depth.
-- **Sports simulations:** no code yet.
-- **Natural Earth's microstates are crude even at 1:10m.** Vatican City, Monaco, San Marino and Liechtenstein are shown among their neighbours instead. Nauru keeps its simple shape.
+- **The 2D campus walk spawn:** walking up from the start is blocked by the building edge. Consider moving the spawn point slightly south.
+- **Natural Earth microstates are crude even at 1:10m.** They are handled by the neighbour view; Nauru keeps its simple shape.
+- **Not started:**
+  - R1 rendering;
+  - festive environments and Four Seasons;
+  - Sports Arena;
+  - room reform.
 
 ## What comes next
 
