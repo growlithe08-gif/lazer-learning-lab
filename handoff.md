@@ -30,40 +30,64 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 
 ## Where we are now
 
-**R1 rendering, part 1 is done and gated**, in the commit after `9f02699`.
+**Festive scenes: done and gated.** Built on R1 part 1 (`93a4667`).
 
-- **New engine module `lll3d-src/r1.js`**, imported by `lll3d-src/lll3d.js`. Rebuild `lll3d.js` with esbuild; the command is under the drafts below.
-- **Quality tiers:** Low, Balanced and High, picked from the device (High on 8+ core desktops). Visitors switch with the corner "Graphics" button (stored as `lll_gfx`); QA uses `?gfx=` and `?gl=force` (forces 3D in software-WebGL browsers).
-- **Adaptive easing:** if the first 150 frames average slower than about 30 fps, ambient occlusion and render resolution drop by themselves.
-- **Procedural surfaces in the shader,** by material role, on every 3D room:
-  - wood grain, stone and rock, cobbles with grout, roof courses, brushed metal;
-  - texture-splatted grass and soil;
-  - bumped normals.
-  - Characters, glass and water stay clean.
-- **Post-processing:** the toon outline render, GTAO ambient occlusion (High; transparent objects, sprites and particles excluded) and bloom (threshold 0.97) on Balanced and High.
-- **Snow** (outdoor rooms with `opts.weather`, which today means the zoo only): from 1 December to 6 January, or `?season=christmas`.
-  - Falling flakes follow the camera.
-  - Snow settles on upward faces over about 75 s; pine branches hold it on their slopes.
-  - Cold moonlit key light, blue fill and pale snow bounce.
-  - A "Snow" button turns it off (`lll_season=off`).
-- **Zoo aquarium:**
-  - Shallow tanks: animated caustics on the bed (role `aquabed`) and volumetric light shafts.
-  - Deep-sea tanks (detected by species name: anglerfish, lanternfish, jellyfish, squid and so on): a dark abyss bed, bioluminescent plankton and glowing lures under bloom.
-  - Night house: warm glow-worm lights.
-- **Displacement and alpha masks:** zoo boulders are noise-displaced rock geometry, and leafy crowns get alpha-masked leaf cards.
-- **Planar reflections (High):** the zoo fountain's still water, and the polished floor of every indoor museum hall (14% reflection under the floor art).
-- **QA hook:** `window.LLL_ZOO_QA`, only with `?gl=force`, lets tests teleport to a pen. Test scripts are in the scratchpad: `r1shot.js`, `aqua2.js`, `r1gate.sh`.
-- **Gate results:**
+- **New `lll3d-src/festive.js`,** exposed as `LLL3D.festive(canvas, kind)`. Each festival room gets a living 3D diorama on a round museum plinth, drawn with the R1 pipeline:
+
+  | Kind | Pages | Scene |
+  |---|---|---|
+  | christmas | christmas-characters, christmas-songs | Snow village; snow settles as it falls (starts at 35%, full in about 60 s); twinkling tree |
+  | halloween | halloween | Fog, flickering jack-o'-lanterns, orange moon |
+  | lunar | lunar-new-year | Red lantern strings, fireworks |
+  | midautumn | mid-autumn-festival | Full moon, rising lanterns, mirrored pond (High tier) |
+  | holi | holi | Colour powder clouds, petals |
+  | obon | obon | Tōrō nagashi lanterns drifting on a river, yagura with lanterns |
+  | muertos | dia-de-los-muertos | Ofrenda with candles, marigold path, papel picado |
+  | hanukkah | hanukkah | Menorah lit for a random night (candles added from the right, shamash raised), dreidels |
+  | diwali | world-festivals | Diyas, rangoli, fireworks |
+
+- **Page loader `lll-festive.js` and `lll-festive.css`:**
+  - inserts the section after the hero and lazy-loads `lll3d.js`;
+  - Pause button;
+  - "illustrated scene, not to scale" note;
+  - hidden without WebGL.
+  - Both generators (`scripts/t33p3/prep_festivals.py` and `prep_christmas.py`) include it, and both were re-run.
+  - Christmas data changed only by four stray-space-before-hyphen fixes ("novel -styled" → "novel-styled").
+- **Gate:**
   - rebuild rc=0;
-  - pw_all 296 pages, 0 problems;
-  - pw_campus 74, 0 bad;
-  - walk-without-click still passes;
-  - R1 renders on Low, Balanced and High plus the aquarium and the indoor hall, 0 page errors.
-- **Zip:** `dist/lazer-learning-lab-T33-P3d.zip`.
+  - fest3d renders of all 10 pages, 0 page errors (404s are the expected empty photo slots);
+  - fest_check OK;
+  - R1 renders OK;
+  - walk OK;
+  - pw_all 296/0;
+  - pw_campus 74/0.
+- **Zip:** `dist/lazer-learning-lab-T33-P3e.zip`.
 
-**Found along the way:**
-- `city3d.js` and `island.js` are unused leftovers; no page hosts them.
-- The site's only outdoor 3D scene is the zoo; the campus walk is a 2D canvas.
+**R2 inventory (next):**
+- The only walkable 3D pages are these 10. All but the zoo use the flat generic `defaultRoom()`:
+
+  | Page | Room script |
+  |---|---|
+  | airport-terminal.html | airport-terminal.js |
+  | michelin.html | station-michelin.js, station-michelin-hall.js |
+  | gallery.html | station-hall.js |
+  | library.html | station-hall.js |
+  | in-memoriam.html | station-garden.js |
+  | musicals.html | musicals-playbill.js |
+  | study-room.html | study-room.js |
+  | exam.html | (to confirm) |
+  | time-machine.html | station-scale.js, station-timenpc.js |
+
+- Each room names its objects with positions (for example, the airport has shop, desk, booth, gate, exit, board, plaque, landmark and jewel).
+- R2 gives each room an `opts.scene3d(ctx)` builder that models those objects as real 3D in the same places, so gameplay is unchanged and every room is unique:
+  - **Airport:** check-in counters, glowing departure boards, gate seating, an airliner beyond the glass, a baggage carousel.
+  - **Michelin:** a dining room with chandeliers and an open kitchen.
+  - **Gallery:** framed works, plinths, skylights.
+  - **Library:** stacks, green lamps, ladders.
+  - **In Memoriam:** a memorial garden.
+  - **Musicals:** a theatre with a proscenium stage and seats.
+  - **Study room and Exam:** a study hall.
+  - **Time Machine:** a clockwork lab with a portal ring.
 
 ## Files worked on
 
@@ -125,13 +149,14 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 - **Snow is outdoor-only (the zoo).** The 2D campus walk has no snow yet; it needs a 2D snowfall plus a roof and ground accumulation overlay.
 - **Planar reflections on water tanks looked bad,** opaque mirrors hiding the animals, so they were removed. Tanks use caustics instead.
 - **Blender side (AO bake, displacement, procedural materials in the `t16`/`t21` renders):** not started.
-- **Other festivals' environments:** not started (Halloween fog and lanterns, Lunar New Year lanterns, Mid-Autumn moon, Holi powder, Obon lanterns, Día de los Muertos marigolds).
+- **Festive scenes:** each one is a diorama section on its festival page; the 3D walkable rooms get no festival dressing yet (except zoo snow).
 - **Four Seasons room:** not started.
 - **A "Multiple instances of Three.js" console warning** appears on `animals.html`. The bundle holds one copy of three; the warning is harmless and not caused by R1.
 
 ## What comes next
 
 1. Finish this batch: the gate, then apply the drafts, rebuild `lll3d.js`, verify walking with Playwright (key press with no click), run the gate, commit, push, zip, and write a report.
+2. **R2: real 3D builds for every walkable room (user, 24 Dec).** No flat rooms: today every explorer room (the airport, Michelin and others) is the generic `defaultRoom()` in `lll3d-src/lll3d.js`, which lays the room's 2D drawing on the floor and raises a few blocks. Every walkable room must be built as real 3D (architecture, furniture, props and characters), each one unique. The 25 explorer rooms list is in `explorer-roam.js` callers.
 2. **R1 render pipeline, the rest** (part 1 done; see above). Still to do: festive environments for each festival, campus-walk snow in 2D, the Four Seasons room, Blender re-renders. The original R1 list:
    - ambient occlusion (SAO or N8AO pass) and planar reflections (three's Reflector) on floors and water;
    - procedural textures (noise-based wood, stone and fabric generated in the engine) and displacement on terrain and rocks;

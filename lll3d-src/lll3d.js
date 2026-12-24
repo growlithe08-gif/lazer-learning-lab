@@ -8,6 +8,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { OutlineEffect } from 'three/examples/jsm/effects/OutlineEffect.js';
 import { backdrop } from './backdrop.js';
 import * as R1 from './r1.js';
+import { festive } from './festive.js';
 
 const PX = 40;                      // 2D pixels per 3D unit
 const BASE = 'assets/3d/';
@@ -481,4 +482,4 @@ async function defaultRoom(ctx, opts) {
   (opts.spots || []).forEach(sp => { if (sp.noPlinth) return; const p = props.get('plinth'); const v = toV(sp.x, sp.y); p.position.set(v.x, 0, v.z - 0.9); p.scale.setScalar(0.6); scene.add(p); });
 }
 
-window.LLL3D = { supported, roam, kit, paint, toon, label, avatar, THREE, PX, PAL, WING_COLORS };
+window.LLL3D = { supported, roam, kit, paint, toon, label, avatar, THREE, PX, PAL, WING_COLORS, festive: (cv, kind) => festive(cv, kind, { toon, gradient }) };

@@ -341,7 +341,7 @@ def write_room(slug, title, desc, lede, groups, cards, detail, feature, extra_ht
 %s<section class="rm-sec wrap mya" id="%s-archive" aria-label="%s profiles"></section>
 %s<section class="rm-sec wrap" aria-labelledby="fx-src-h"><h2 id="fx-src-h">Sources</h2><ul class="rm-sources">%s</ul></section>
 </main>''' % (WING, esc(WN[WING]), esc(title), esc(lede), READ, lk, feat, slug, esc(title), extra_html, src)
-    write_page(slug, title, desc, ['t33-rooms.css', 'mythology-archive.css'], [slug + '-data.js', 'lll-rich-archive.js'], main)
+    write_page(slug, title, desc, ['t33-rooms.css', 'mythology-archive.css', 'lll-festive.css'], [slug + '-data.js', 'lll-rich-archive.js', 'lll-festive.js'], main)   # T34: festive 3D scene under the hero
     for a in arts:
         m = L.maint(B[a])
         if m:
