@@ -126,7 +126,7 @@
     put(props.get('flowers'), W / 2 - 200, bx(1) - 40, 0, 1, .22);
   }
 
-  var roam = X.Roam.create({ canvas: cv, host: host, world: { w: W, h: H }, start: { x: wings[4].door.x, y: wings[4].door.y + 120 }, bounds: inside, solids: solids, npcs: npcs, spots: spots,
+  var roam = X.Roam.create({ weather: true, canvas: cv, host: host, world: { w: W, h: H }, start: { x: wings[4].door.x, y: wings[4].door.y + 120 }, bounds: inside, solids: solids, npcs: npcs, spots: spots,
     scene3d: scene3d, camDist: 11, camPitch: .55, groundY: function (x, y) { for (var i = 0; i < blocks.length; i++) { var b = blocks[i]; if (x > b.x && x < b.x + B && y > b.y && y < b.y + B) return .22; } return 0; },
     mood: { sky: '#0e1838', horizon: '#6b5446', fog: '#2c3350', fogNear: 50, fogFar: 140, key: '#ffcf92', keyI: 2.5, fill: '#b5c8ff', fillI: 1.05 } });
   var tp = document.getElementById('city3d-tp');

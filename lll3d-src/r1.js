@@ -1,0 +1,291 @@
+/* R1 render pipeline for LLL3D (T34).
+   One module, three quality tiers (low / balanced / high, chosen from the device and kept in localStorage):
+   - surface(): procedural surfaces computed in the shader from world position, so they never stretch on boxes or instances:
+     wood grain, stone and rock with fine detail, cobbled paths, roof courses, brushed metal, and texture-splatted ground
+     (grass and soil blended by a noise mask). Each one also bumps the normal from the same height field, so light catches it.
+   - season snow: falling snow (a particle field that follows the camera) that settles on every upward-facing surface,
+     building up over about a minute, as real snow does; the light turns to a cold low sun with warm windows.
+   - caustics: animated water-light patterns on surfaces under water (aquarium beds and walls).
+   - godRays(): soft volumetric light shafts through water; plankton(): drifting bioluminescent particles that pulse.
+   - glowMat(): emissive materials for bioluminescent creatures and lamps; bloom makes them glow.
+   - rock(): rocks and boulders with real displacement (noise-displaced geometry, not a flat texture).
+   - leafCards(): alpha-masked foliage cards (a cut-out leaf texture with alphaTest).
+   - mirror(): planar reflections (three's Reflector) for still water and polished floors, on the high tier only.
+   - composer(): post-processing: the toon outline render, ambient occlusion (GTAO, high tier) and bloom (balanced and high).
+   Toy-diorama look is kept: detail is subtle, characters (skin, eyes, outfits) stay clean. Reduced motion: snow and
+   caustics stand still, plankton stops drifting. */
+import * as THREE from 'three';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { Pass } from 'three/examples/jsm/postprocessing/Pass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { GTAOPass } from 'three/examples/jsm/postprocessing/GTAOPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { Reflector } from 'three/examples/jsm/objects/Reflector.js';
+
+const RM = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- quality tier ---------- */
+export function tier() {
+  if (tier.v) return tier.v;
+  let t = null;
+  try { const q = new URLSearchParams(location.search).get('gfx'); if (/^(low|balanced|high)$/.test(q || '')) t = q; } catch (e) {}
+  if (!t) try { t = localStorage.getItem('lll_gfx'); } catch (e) {}
+  if (!/^(low|balanced|high)$/.test(t || '')) {
+    const mobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && innerWidth < 900);
+    const cores = navigator.hardwareConcurrency || 4;
+    t = mobile ? (cores >= 8 ? 'balanced' : 'low') : (cores >= 8 ? 'high' : 'balanced');
+  }
+  return (tier.v = t);
+}
+export function setTier(t) { try { localStorage.setItem('lll_gfx', t); } catch (e) {} location.reload(); }
+
+/* ---------- season: Christmas snow from 1 December to 6 January, or ?season=christmas / off ---------- */
+export function season() {
+  if (season.v !== undefined) return season.v;
+  let s = null;
+  try { s = new URLSearchParams(location.search).get('season') || localStorage.getItem('lll_season'); } catch (e) {}
+  if (s === 'off') return (season.v = null);
+  if (s === 'christmas') return (season.v = 'christmas');
+  const d = new Date(), m = d.getMonth(), day = d.getDate();
+  return (season.v = (m === 11 && day >= 1) || (m === 0 && day <= 6) ? 'christmas' : null);
+}
+
+/* ---------- shared uniforms (one set for every patched material) ---------- */
+export const U = { uTime: { value: 0 }, uSnow: { value: 0 }, uCaustic: { value: 1 } };
+
+const NOISE = /* glsl */`
+float r1h(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
+float r1n(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(mix(r1h(i), r1h(i + vec3(1,0,0)), f.x), mix(r1h(i + vec3(0,1,0)), r1h(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(r1h(i + vec3(0,0,1)), r1h(i + vec3(1,0,1)), f.x), mix(r1h(i + vec3(0,1,1)), r1h(i + vec3(1,1,1)), f.x), f.y), f.z); }
+float r1f(vec3 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++) { s += a * r1n(p); p *= 2.03; a *= 0.5; } return s; }
+float r1cell(vec2 p){ vec2 i = floor(p), f = fract(p); float d = 8.0;
+  for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) { vec2 g = vec2(x, y); vec2 o = vec2(r1h(vec3(i + g, 1.7)), r1h(vec3(i + g, 9.1)));
+    d = min(d, length(g + o - f)); } return d; }
+float r1caustic(vec2 p, float t){ float c = 0.0; vec2 q = p;
+  for (int i = 0; i < 3; i++) { q += vec2(sin(q.y * 1.7 + t * 0.9 + float(i)), cos(q.x * 1.3 - t * 0.7 + float(i) * 1.9)) * 0.45;
+    c += pow(abs(sin(q.x * 2.1) * sin(q.y * 2.3)), 6.0); } return c; }
+`;
+
+/* role -> pattern id. 0 = none (characters, glass, water, glow) */
+const PATTERN = { wood: 1, stone: 2, rock: 2, rockDark: 2, roof: 4, path: 3, turf: 5, grass: 5, leaf: 6, leafDark: 6, soil: 5, metal: 7, sand: 5, snow: 2, aquabed: 8, abyss: 2 };   // abyss: deep-sea floor, no sunlight caustics
+
+export function surface(mat, role) {
+  if (tier() === 'low') return mat;
+  const pid = PATTERN[role] || 0;
+  if (!pid || mat.userData.r1) return mat;
+  mat.userData.r1 = true;
+  mat.onBeforeCompile = sh => {
+    sh.uniforms.uTime = U.uTime; sh.uniforms.uSnow = U.uSnow; sh.uniforms.uCaustic = U.uCaustic;
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vR1P; varying vec3 vR1N;')
+      .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
+        vec4 r1w = vec4(transformed, 1.0);
+        #ifdef USE_INSTANCING
+          r1w = instanceMatrix * r1w;
+        #endif
+        r1w = modelMatrix * r1w; vR1P = r1w.xyz;
+        vec3 r1n0 = objectNormal;
+        #ifdef USE_INSTANCING
+          r1n0 = mat3(instanceMatrix) * r1n0;
+        #endif
+        vR1N = normalize(mat3(modelMatrix) * r1n0);`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vR1P; varying vec3 vR1N; uniform float uTime; uniform float uSnow; uniform float uCaustic;\n' + NOISE + `
+        float r1height(vec3 p){
+          #if R1P == 1
+            return 0.5 + 0.5 * sin((p.x + p.z) * 9.0 + r1f(vec3(p.x * 0.7, p.y * 7.0, p.z * 0.7)) * 7.0);
+          #elif R1P == 2
+            return r1f(p * 1.4) * 0.82 + r1f(p * 4.2) * 0.18;
+          #elif R1P == 3
+            return smoothstep(0.05, 0.28, r1cell(p.xz * 2.4)) * (0.8 + 0.2 * r1n(p * 9.0));
+          #elif R1P == 4
+            return smoothstep(0.0, 0.18, fract(p.y * 5.0)) * (0.85 + 0.15 * r1n(p * 6.0));
+          #elif R1P == 5
+            return r1f(p * 3.2);
+          #elif R1P == 6
+            return r1f(p * 1.8);
+          #elif R1P == 7
+            return r1n(vec3(p.x * 40.0, p.y * 2.0, p.z * 40.0));
+          #else
+            return r1f(p * 3.0);
+          #endif
+        }`)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+        {
+          float h = r1height(vR1P);
+          #if R1P == 5
+            float soil = smoothstep(0.56, 0.72, r1f(vR1P * 0.32 + 4.0));          // texture splatting: grass, with soil patches
+            float dry = smoothstep(0.5, 0.8, r1f(vR1P * 0.11 + 9.0));
+            vec3 grass = diffuseColor.rgb * (0.86 + 0.28 * h) * mix(vec3(1.0), vec3(1.08, 1.05, 0.82), dry);
+            vec3 earth = diffuseColor.rgb * vec3(0.78, 0.64, 0.46) * (0.9 + 0.2 * r1n(vR1P * 14.0));
+            diffuseColor.rgb = mix(grass, earth, soil * 0.55);
+          #elif R1P == 6
+            diffuseColor.rgb *= 0.88 + 0.24 * h;
+          #elif R1P == 8
+            diffuseColor.rgb *= 0.9 + 0.2 * h;
+          #else
+            diffuseColor.rgb *= 0.91 + 0.18 * h;
+          #endif
+          #if R1P == 3
+            diffuseColor.rgb *= mix(0.62, 1.0, h);                                // grout between cobbles
+          #endif
+          // settled snow: upward faces whiten as uSnow rises, broken up by noise so it gathers unevenly on ledges and roofs
+          float up = vR1N.y + (r1f(vR1P * 1.4) - 0.5) * 0.38;
+          #if R1P == 6
+            float s0 = smoothstep(0.22, 0.5, up);                                   // conifer branches hold snow on their slopes
+          #else
+            float s0 = smoothstep(0.52, 0.82, up);
+          #endif
+          float s = s0 * smoothstep(0.0, 1.0, uSnow * 1.15 - r1n(vR1P * 0.6) * 0.25);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.92, 0.95, 1.0), clamp(s, 0.0, 1.0));
+          #if R1P == 8
+            float c = r1caustic(vR1P.xz * 1.5, uTime * 1.2) * uCaustic;        // caustics: light focused by the moving water surface
+            diffuseColor.rgb += vec3(0.55, 0.9, 1.0) * c * 0.28;
+          #endif
+        }`)
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+        {
+          float hh = r1height(vR1P);
+          vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition), n0 = normal;
+          vec3 r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
+          vec3 grad = sign(det) * (dFdx(hh) * r1 + dFdy(hh) * r2);
+          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.75' : pid === 7 ? '0.25' : pid === 6 ? '0.3' : '0.45'};
+          normal = normalize(abs(det) * n0 - grad * k);
+        }`);
+    sh.defines = Object.assign(sh.defines || {}, { R1P: pid });
+  };
+  mat.customProgramCacheKey = () => 'r1-' + pid;
+  mat.needsUpdate = true;
+  return mat;
+}
+
+/* ---------- emissive / bioluminescent materials ---------- */
+export function glowMat(color, intensity) {
+  const m = new THREE.MeshStandardMaterial({ color: '#0b1020', emissive: new THREE.Color(color), emissiveIntensity: intensity || 2.2, roughness: 0.6 });
+  m.userData.outlineParameters = { visible: false };
+  return m;
+}
+
+/* ---------- displaced rock ---------- */
+export function rock(radius, seed, detail) {
+  const g = new THREE.IcosahedronGeometry(radius, detail == null ? 3 : detail), p = g.attributes.position, v = new THREE.Vector3();
+  const s = (seed || 1) * 12.9898;
+  const n = (x, y, z) => { const a = Math.sin(x * 1.7 + s) * Math.cos(y * 2.3 - s) + Math.sin(z * 1.9 + y * 0.7 + s * 0.5); return a; };
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const d = v.clone().normalize();
+    const k = 1 + 0.16 * n(d.x * 2.2, d.y * 2.2, d.z * 2.2) + 0.06 * n(d.x * 6, d.y * 6, d.z * 6);
+    v.copy(d).multiplyScalar(radius * k); v.y *= 0.72; p.setXYZ(i, v.x, v.y, v.z);
+  }
+  g.computeVertexNormals(); return g;
+}
+
+/* ---------- alpha-masked foliage cards ---------- */
+let LEAF = null;
+function leafTexture() {
+  if (LEAF) return LEAF;
+  const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
+  for (let i = 0; i < 60; i++) {
+    const a = Math.random() * Math.PI * 2, r = Math.random() * 46, cx = 64 + Math.cos(a) * r, cy = 64 + Math.sin(a) * r * 0.9, L = 10 + Math.random() * 12;
+    x.save(); x.translate(cx, cy); x.rotate(Math.random() * Math.PI * 2);
+    const g = x.createLinearGradient(0, -L, 0, L); g.addColorStop(0, '#9fd27a'); g.addColorStop(1, '#3f7f3a'); x.fillStyle = g;
+    x.beginPath(); x.ellipse(0, 0, L * 0.38, L, 0, 0, Math.PI * 2); x.fill(); x.restore();
+  }
+  LEAF = new THREE.CanvasTexture(c); LEAF.colorSpace = THREE.SRGBColorSpace; return LEAF;
+}
+export function leafCards(size, color) {
+  const m = new THREE.MeshToonMaterial({ map: leafTexture(), color: new THREE.Color(color || '#ffffff'), alphaTest: 0.5, side: THREE.DoubleSide });
+  m.userData.outlineParameters = { visible: false };
+  const g = new THREE.Group();
+  for (let i = 0; i < 3; i++) { const q = new THREE.Mesh(new THREE.PlaneGeometry(size, size), m); q.rotation.y = (i / 3) * Math.PI; q.castShadow = true; g.add(q); }
+  return g;
+}
+
+/* ---------- planar reflection (high tier) ---------- */
+export function mirror(w, d, color, renderer) {
+  if (tier() !== 'high') return null;
+  const px = Math.min(1024, Math.round((renderer ? renderer.domElement.width : 1024) * 0.5));
+  const m = new Reflector(new THREE.PlaneGeometry(w, d), { color: new THREE.Color(color || '#8aa0b8'), textureWidth: px, textureHeight: px, clipBias: 0.003 });
+  m.rotation.x = -Math.PI / 2; return m;
+}
+
+/* ---------- volumetric light shafts through water ---------- */
+const RAY_V = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }';
+const RAY_F = `uniform float uTime; uniform vec3 uColor; uniform float uSeed; varying vec2 vUv;
+  void main(){ float x = vUv.x + sin(vUv.y * 3.0 + uTime * 0.5 + uSeed) * 0.06;
+    float band = smoothstep(0.0, 0.35, x) * smoothstep(1.0, 0.65, x);
+    float streaks = 0.55 + 0.45 * sin(x * 23.0 + uSeed * 4.0 + uTime * 0.3) * sin(x * 7.0 - uTime * 0.2);
+    float a = band * streaks * smoothstep(0.0, 0.25, vUv.y) * (0.55 + 0.45 * vUv.y) * 0.5;
+    gl_FragColor = vec4(uColor * a, a); }`;
+export function godRays(w, h, d, color, count) {
+  const g = new THREE.Group(), n = count || 5;
+  for (let i = 0; i < n; i++) {
+    const mat = new THREE.ShaderMaterial({ uniforms: { uTime: U.uTime, uColor: { value: new THREE.Color(color || '#bfefff') }, uSeed: { value: i * 1.7 } },
+      vertexShader: RAY_V, fragmentShader: RAY_F, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+    mat.userData.outlineParameters = { visible: false };
+    const q = new THREE.Mesh(new THREE.PlaneGeometry(w * (0.25 + Math.random() * 0.2), h), mat);
+    q.position.set((Math.random() - 0.5) * w * 0.8, h / 2, (Math.random() - 0.5) * d * 0.6); q.rotation.y = Math.random() * Math.PI; q.rotation.z = (Math.random() - 0.5) * 0.35;
+    q.renderOrder = 5; g.add(q);
+  }
+  return g;
+}
+
+/* ---------- bioluminescent plankton ---------- */
+const PK_V = `uniform float uTime; attribute float aSeed; varying float vA;
+  void main(){ vec3 p = position; float t = uTime * 0.25 + aSeed * 6.28;
+    p += vec3(sin(t + aSeed * 3.0), sin(t * 0.7 + aSeed) * 0.6, cos(t * 0.8 + aSeed * 2.0)) * 0.25;
+    vA = 0.35 + 0.65 * pow(0.5 + 0.5 * sin(uTime * (0.6 + aSeed) + aSeed * 20.0), 3.0);
+    vec4 mv = modelViewMatrix * vec4(p, 1.0); vA *= smoothstep(0.8, 2.5, -mv.z); gl_PointSize = clamp((2.0 + aSeed * 3.0) * (40.0 / -mv.z), 1.5, 9.0); gl_Position = projectionMatrix * mv; }`;
+const PK_F = `uniform vec3 uColor; varying float vA; void main(){ float d = length(gl_PointCoord - 0.5); float a = smoothstep(0.5, 0.0, d) * vA; gl_FragColor = vec4(uColor * a * 1.6, a); }`;
+export function plankton(w, h, d, color, count) {
+  const n = count || 220, pos = new Float32Array(n * 3), seed = new Float32Array(n);
+  for (let i = 0; i < n; i++) { pos[i * 3] = (Math.random() - 0.5) * w; pos[i * 3 + 1] = Math.random() * h; pos[i * 3 + 2] = (Math.random() - 0.5) * d; seed[i] = Math.random(); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('aSeed', new THREE.BufferAttribute(seed, 1));
+  const m = new THREE.ShaderMaterial({ uniforms: { uTime: U.uTime, uColor: { value: new THREE.Color(color || '#5ff2ff') } }, vertexShader: PK_V, fragmentShader: PK_F, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending });
+  m.userData.outlineParameters = { visible: false };
+  const pts = new THREE.Points(g, m); pts.frustumCulled = false; return pts;
+}
+
+/* ---------- falling snow that follows the camera ---------- */
+const SN_V = `uniform float uTime; uniform vec3 uCam; attribute float aSeed; varying float vA;
+  void main(){ vec3 p = position; float fall = mod(p.y - uTime * (0.9 + aSeed * 0.6), 22.0);
+    vec3 w = vec3(mod(p.x - uCam.x + 20.0 + sin(uTime * 0.4 + aSeed * 9.0) * 0.6, 40.0) - 20.0 + uCam.x, fall - 2.0 + uCam.y * 0.0, mod(p.z - uCam.z + 20.0 + cos(uTime * 0.3 + aSeed * 7.0) * 0.6, 40.0) - 20.0 + uCam.z);
+    vec4 mv = modelViewMatrix * vec4(w, 1.0); float z = -mv.z;
+    vA = smoothstep(40.0, 10.0, z) * smoothstep(1.2, 3.5, z);                 // fade at the far edge and right at the lens
+    gl_PointSize = clamp((1.2 + aSeed * 2.0) * (38.0 / z), 1.0, 7.0); gl_Position = projectionMatrix * mv; }`;
+const SN_F = `varying float vA; void main(){ float d = length(gl_PointCoord - 0.5); float a = smoothstep(0.5, 0.1, d) * vA * 0.75; if (a < 0.02) discard; gl_FragColor = vec4(vec3(0.82, 0.86, 0.92), a); }`;
+export function snowfall(count) {
+  const n = count || (tier() === 'high' ? 5200 : 2800), pos = new Float32Array(n * 3), seed = new Float32Array(n);
+  for (let i = 0; i < n; i++) { pos[i * 3] = Math.random() * 40; pos[i * 3 + 1] = Math.random() * 22; pos[i * 3 + 2] = Math.random() * 40; seed[i] = Math.random(); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('aSeed', new THREE.BufferAttribute(seed, 1));
+  const uCam = { value: new THREE.Vector3() };
+  const m = new THREE.ShaderMaterial({ uniforms: { uTime: U.uTime, uCam }, vertexShader: SN_V, fragmentShader: SN_F, transparent: true, depthWrite: false, fog: false });
+  m.userData.outlineParameters = { visible: false };
+  const pts = new THREE.Points(g, m); pts.frustumCulled = false; pts.userData.uCam = uCam; return pts;
+}
+
+/* ---------- post-processing ---------- */
+class OutlineRender extends Pass {
+  constructor(outline, scene, camera) { super(); this.o = outline; this.s = scene; this.c = camera; this.needsSwap = false; }
+  render(renderer, writeBuffer, readBuffer) { renderer.setRenderTarget(this.renderToScreen ? null : readBuffer); renderer.clear(); this.o.render(this.s, this.c); }
+}
+export function composer(renderer, outline, scene, camera) {
+  const t = tier(); if (t === 'low') return null;
+  const rt = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 });
+  const c = new EffectComposer(renderer, rt);
+  c.addPass(new OutlineRender(outline, scene, camera));
+  let ao = null;
+  if (t === 'high') {
+    ao = new GTAOPass(scene, camera, 1, 1); ao.blendIntensity = 0.85; ao.updateGtaoMaterial({ radius: 0.6, distanceExponent: 1.4, thickness: 1.2, scale: 1 });
+    // occlusion comes only from solid surfaces: glass, water, light shafts, labels, sprites, particles and mirrors are left out of its depth and normals
+    const cache = ao._visibilityCache;
+    ao.overrideVisibility = function () {
+      scene.traverse(o => { cache.set(o, o.visible); const m = o.material;
+        if (o.isPoints || o.isLine || o.isSprite || o.isReflector || (m && (Array.isArray(m) ? m.some(x => x.transparent) : (m.transparent || m.blending === THREE.AdditiveBlending)))) o.visible = false; });
+    };
+    c.addPass(ao);
+  }
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.32, 0.45, 0.97);   // only lamps and emissive materials cross the threshold c.addPass(bloom);
+  c.addPass(new OutputPass());
+  return { c, ao, bloom, size: (w, h, dpr) => { c.setPixelRatio(dpr); c.setSize(w, h); bloom.resolution.set(w / 2, h / 2); }, render: () => c.render() };
+}

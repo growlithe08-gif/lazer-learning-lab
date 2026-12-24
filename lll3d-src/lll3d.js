@@ -7,6 +7,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { OutlineEffect } from 'three/examples/jsm/effects/OutlineEffect.js';
 import { backdrop } from './backdrop.js';
+import * as R1 from './r1.js';
 
 const PX = 40;                      // 2D pixels per 3D unit
 const BASE = 'assets/3d/';
@@ -23,6 +24,7 @@ const WING_COLORS = ['#4fd1f0', '#f3a35c', '#f08ac0', '#6fd6a0', '#a8d870', '#f6
 // those browsers (flagged by failIfMajorPerformanceCaveat or a software renderer name) take the 2D room instead.
 function supported() {
   if (supported.v != null) return supported.v;
+  try { if (/[?&]gl=force\b/.test(location.search)) return (supported.v = true); } catch (e) {}   // QA only: test the 3D rooms in a software-WebGL browser
   try { const c = document.createElement('canvas'); const g = window.WebGL2RenderingContext && c.getContext('webgl2', { failIfMajorPerformanceCaveat: true });
     const x = g && g.getExtension('WEBGL_debug_renderer_info');
     const name = x ? String(g.getParameter(x.UNMASKED_RENDERER_WEBGL)) : '';
@@ -49,6 +51,7 @@ function toon(role, color) {
   else if (role === 'glass') m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient(), transparent: true, opacity: 0.62 });
   else if (role === 'water') m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient(), transparent: true, opacity: 0.86 });
   else m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient() });
+  if (role !== 'glow') R1.surface(m, role);   // R1: procedural surface, bump, settled snow, caustics (by role)
   m.userData.outlineParameters = role === 'glow' || role === 'glass' || role === 'water' ? { visible: false } : { thickness: role === 'eye' ? 0 : 0.0035, color: [0.03, 0.04, 0.09], alpha: 1 };
   matCache.set(key, m);
   return m;
@@ -138,6 +141,21 @@ function roam(opts) {
   const live = document.createElement('div'); live.className = 'lllx-sr'; live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); host.appendChild(live);
   const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'W/S or ↑↓ walk · A/D step aside · ← → or drag to turn · Shift to run · E to talk'; host.appendChild(hint);
   host.classList.add('lll3d-on');
+  {
+    // R1: a quiet graphics chip (Low / Balanced / High) and, in season, a snow switch for outdoor scenes
+    const bar = document.createElement('div'); bar.className = 'lll3d-gfx';
+    const names = { low: 'Low', balanced: 'Balanced', high: 'High' }, order = ['low', 'balanced', 'high'];
+    const gb = document.createElement('button'); gb.type = 'button'; gb.textContent = 'Graphics: ' + names[R1.tier()];
+    gb.setAttribute('aria-label', 'Graphics quality ' + names[R1.tier()] + '. Press to change; the room reloads.');
+    gb.addEventListener('click', () => R1.setTier(order[(order.indexOf(R1.tier()) + 1) % 3])); bar.appendChild(gb);
+    if (opts.weather && R1.season() === 'christmas') {
+      const sb = document.createElement('button'); sb.type = 'button'; sb.textContent = 'Snow: on'; sb.setAttribute('aria-label', 'Turn the falling snow off');
+      sb.addEventListener('click', () => { try { localStorage.setItem('lll_season', 'off'); } catch (e) {} location.reload(); }); bar.appendChild(sb);
+    } else if (opts.weather) {
+      try { if (localStorage.getItem('lll_season') === 'off') { const sb = document.createElement('button'); sb.type = 'button'; sb.textContent = 'Snow: off'; sb.addEventListener('click', () => { try { localStorage.removeItem('lll_season'); } catch (e) {} location.reload(); }); bar.appendChild(sb); } } catch (e) {}
+    }
+    host.appendChild(bar);
+  }
   const solids = opts.solids || [];
   const ground = opts.groundY || (() => 0);
   const toV = (x, y, h) => new THREE.Vector3((x - W / 2) / PX, h == null ? ground(x, y) : h, (y - H / 2) / PX);
@@ -150,6 +168,9 @@ function roam(opts) {
   const outline = new OutlineEffect(renderer, { defaultThickness: 0.0035, defaultColor: [0.03, 0.04, 0.09] });
   const scene = new THREE.Scene();
   const mood = Object.assign({ sky: '#0b1430', horizon: '#26365f', fog: '#141f40', fogNear: 30, fogFar: 95, key: '#ffe2b0', keyI: 2.4, fill: '#8fb0ff', fillI: 0.9, ground: '#3a2c1c', stars: true }, opts.mood || {});
+  const SNOW = !!opts.weather && R1.season() === 'christmas';
+  // R1 winter light: a low, cold moonlit key, a blue sky fill and a pale bounce from the snow on the ground; warm lamps stay warm
+  if (SNOW) Object.assign(mood, { key: '#d6e2ff', keyI: mood.keyI * 0.78, fill: '#9fb6ff', fillI: mood.fillI * 1.05, ground: '#c9d4e6', fog: '#1c2747', fogNear: mood.fogNear * 0.8, horizon: '#34466e' });
   scene.fog = new THREE.Fog(mood.fog, mood.fogNear, mood.fogFar);
   // sky dome: a vertical gradient with stars
   {
@@ -173,11 +194,16 @@ function roam(opts) {
   const rim = new THREE.DirectionalLight('#9ec8ff', 0.6); rim.position.set(20, 14, -25); scene.add(rim);
 
   const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 900);
+  const fx = R1.composer(renderer, outline, scene, camera);   // R1 post-processing (null on the low tier)
+  let snow = null;
+  if (SNOW) { snow = R1.snowfall(); scene.add(snow); R1.U.uSnow.value = RM ? 1 : 0.12; }
   const occRay = new THREE.Raycaster(); var tmpV = new THREE.Vector3();
   const camS = { yaw: opts.camYaw || 0, pitch: opts.camPitch || 0.45, dist: opts.camDist || 7.2, minD: 3.5, maxD: 13 };
   let camPos = null;
 
   const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient };
+  ctx.fx = { tier: R1.tier(), snow: SNOW, U: R1.U, glowMat: R1.glowMat, rock: R1.rock, leafCards: R1.leafCards, godRays: R1.godRays, plankton: R1.plankton,
+    surface: R1.surface, mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
   /* T12 click momentum: balls you can kick by walking into them, or flick by clicking. They roll, slow down and bounce off walls. */
   const balls = [];
   ctx.ball = (x, y, o) => {
@@ -285,12 +311,17 @@ function roam(opts) {
     const w = cv.clientWidth || 800, h = cv.clientHeight || 500;
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, w < 700 ? 1.5 : 1.75));
     renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < 640 ? 58 : 50; camera.updateProjectionMatrix();
+    if (fx) fx.size(w, h, renderer.getPixelRatio());
   }
   const clock = new THREE.Clock();
   function frame() {
     if (!running) return;
     if (document.hidden) { paused = true; return; }
     const dt = Math.min(0.05, clock.getDelta()), t = clock.elapsedTime;
+    if (!RM) R1.U.uTime.value += dt;
+    // R1 adaptive quality: if the first ~150 frames average slower than ~30 fps, drop ambient occlusion and render resolution
+    if (fx && !fx.eased) { fx.n = (fx.n || 0) + 1; fx.sum = (fx.sum || 0) + dt; if (fx.n === 150) { fx.eased = true; if (fx.sum / fx.n > 0.034) { if (fx.ao) fx.ao.enabled = false; renderer.setPixelRatio(1); size(); } } }
+    if (snow) { snow.userData.uCam.value.copy(camera.position); if (!RM && R1.U.uSnow.value < 1) R1.U.uSnow.value = Math.min(1, R1.U.uSnow.value + dt / 75); }   // snow settles over about 75 s
     if (!dlg.isOpen()) stepMove(dt);
     const nr = dlg.isOpen() ? null : nearest();
     if ((nr && nr.e) !== (near && near.e)) {
@@ -327,7 +358,7 @@ function roam(opts) {
     // signs above buildings fade out when the camera is close, so they never fill the screen
     ctx.signs.forEach(sg => { const d = camera.position.distanceTo(sg.getWorldPosition(tmpV)); if (!sg.userData.s0) sg.userData.s0 = sg.scale.clone(); sg.scale.copy(sg.userData.s0).multiplyScalar(Math.max(0.3, Math.min(1, d / 30))); const o = Math.max(0, Math.min(1, (d - 9) / 5)); sg.material.opacity = o; sg.visible = o > 0.02; });
     key.position.set(pv.x - 14, pv.y + 22, pv.z - 8); key.target.position.copy(pv);
-    outline.render(scene, camera);
+    if (fx) fx.render(); else outline.render(scene, camera);
     requestAnimationFrame(frame);
   }
 
@@ -416,6 +447,8 @@ async function defaultRoom(ctx, opts) {
   ctx.backdrop('hall', { w, h, accent: opts.accent3d || '#4fd1f0' });
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshToonMaterial({ map: tex, gradientMap: gradient() }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+  // R1 (high tier): a polished museum floor; a planar reflection sits just under the floor art, which lets 14% of it through
+  { const mr = ctx.fx && ctx.fx.mirror(w, h, '#9aa6c4'); if (mr) { mr.position.y = -0.012; scene.add(mr); floor.material.transparent = true; floor.material.opacity = 0.86; } }
   // the tray the diorama sits in: a deep navy base with a gold rim
   const base = new THREE.Mesh(new THREE.BoxGeometry(w + 1.2, 1.2, h + 1.2), toon('roof', '#1a2342')); base.position.y = -0.62; base.receiveShadow = true; scene.add(base);
   const rimM = toon('gold', '#d4af37');

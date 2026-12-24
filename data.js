@@ -3643,6 +3643,9 @@ const PATCH_NOTES = [
       "Photographs and figures further down a page now appear as you scroll to them; in current browsers they had stayed hidden.",
       "Walkable rooms take the keyboard as soon as they are on screen, with no click needed first. In the 3D rooms W and S (or the up and down arrows) walk, A and D step aside, the left and right arrows (or Q and R) turn the camera smoothly while held, and Shift runs; dragging still looks around.",
       "The Photo Checker gains an Invalid list beside Missing: photos from a curator\u2019s folder that fit no slot, or could not be read, each with the closest slot name to rename it to.",
+      "The 3D rooms have a new lighting and surface pipeline. Stone, wood, roofs, cobbled paths and grass are textured as they are drawn, with relief that catches the light; zoo boulders are real rock shapes and leafy trees have soft cut-out crowns; ambient occlusion and glow shade corners and lamps; and on the High setting museum floors and the zoo fountain reflect like polished stone and still water. A Graphics button (Low, Balanced, High) sits in the corner of every room, and slower devices ease off by themselves.",
+      "Winter has reached the zoo: from 1 December to 6 January snow falls and settles over about a minute on paths, rocks, ledges and the branches of the pines, under a cold moonlit sky. A Snow button turns it off.",
+      "In the zoo\u2019s aquarium, sunlight ripples across the floors of the shallow tanks and soft light shafts fall through the water, while the deep-sea tanks are dark, with drifting bioluminescent plankton and glowing lures; warm glow-worm lights hang in the night house.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."
     ]
   },

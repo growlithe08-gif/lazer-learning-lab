@@ -569,6 +569,8 @@
       /* fountain: basin, column and a soft water disc */
       var fv = toV(FOUNT.x, FOUNT.y), basin = new T.Mesh(new T.CylinderGeometry(2.3, 2.5, .5, 24), stone); basin.position.set(fv.x, .25, fv.z); basin.receiveShadow = true; sc.add(basin);
       var water = new T.Mesh(new T.CylinderGeometry(2.05, 2.05, .06, 24), k.toon('glass', '#4fb7cf')); water.position.set(fv.x, .5, fv.z); sc.add(water);
+      /* R1: the basin's still water mirrors the arch and the sky (planar reflection, high tier); the tinted disc above keeps its colour */
+      if (k.fx) { var fm = k.fx.mirror(3.9, 3.9, '#7fa6bf'); if (fm) { fm.geometry.dispose(); fm.geometry = new T.CircleGeometry(2.0, 40); fm.position.set(fv.x, .5, fv.z); sc.add(fm); water.material = water.material.clone(); water.material.opacity = .35; } }
       var col0 = new T.Mesh(new T.CylinderGeometry(.18, .28, 1.4, 10), stone); col0.position.set(fv.x, 1.1, fv.z); sc.add(col0);
       var bowl = new T.Mesh(new T.SphereGeometry(.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), stone); bowl.rotation.x = Math.PI; bowl.position.set(fv.x, 1.85, fv.z); sc.add(bowl);
       /* kiosks around the plaza as little clay huts with their own boards */
@@ -589,7 +591,9 @@
       var g = new T.Group(), R = rng(hash('pen3d' + p.idx)), th = THEME[p.zone] || THEME[0], kind = p.cat === 3 ? 'glass' : p.cat === 2 ? 'glass' : (BARRIER[p.zone] || 'timber');
       var hw = CW / 2 - .1, hd = CD / 2 - .1, front = p.top ? hd : -hd;   /* local z of the street-side edge */
       /* habitat ground: a darker inset bed with a soft rim */
-      mesh(g, new T.BoxGeometry(CW - .5, .06, CD - .5), k.toon('turf', p.cat === 3 ? '#1d5f78' : p.cat === 2 ? '#262248' : th[0]), 0, FL + .03, 0);
+      /* R1: water tanks get a caustic bed; deep-sea tanks (by species) go dark and glow */
+      var deep = p.cat === 3 && p.sp.some(function (q) { return /angler|lantern|jelly|gulper|viperfish|dragonfish|hatchet|vampire squid|giant squid|colossal squid|firefly squid|siphonophore|comb jelly|cookiecutter|deep|abyss|nautilus/i.test(q.r[1] || ''); });
+      mesh(g, new T.BoxGeometry(CW - .5, .06, CD - .5), k.toon(p.cat === 3 ? (deep ? 'abyss' : 'aquabed') : 'turf', p.cat === 3 ? (deep ? '#0d2a44' : '#1d5f78') : p.cat === 2 ? '#262248' : th[0]), 0, FL + .03, 0);
       /* barrier on all four sides; the street side is lower so the animals stay in view */
       var wood = k.toon('wood', '#6d4c2c'), stone = k.toon('stone', '#9a8f80'), glass = k.toon('glass', '#bfe9ff'), cap = k.toon('gold', '#d4af37');
       [[0, -hd, CW, 0], [0, hd, CW, 0], [-hw, 0, CD, 1], [hw, 0, CD, 1]].forEach(function (s) {
@@ -610,7 +614,15 @@
       /* habitat props at the back half, away from the street */
       var back = -Math.sign(front) || -1, tr = TREE[p.zone] || 'round';
       if (p.cat === 3 || WATER[p.zone]) { var pw = mesh(g, new T.CylinderGeometry(CW * .22, CW * .24, .08, 20), k.toon('glass', p.cat === 3 ? '#2f8fb0' : '#4fb7cf'), (R() - .5) * CW * .3, FL + .07, back * CD * .12); pw.scale.z = .6; pw.castShadow = false; }
-      if (p.cat === 3) { var vol = mesh(g, new T.BoxGeometry(CW - .6, 1.2, CD - .6), k.toon('glass', '#4fb7e0'), 0, FL + .7, 0); vol.material = vol.material.clone(); vol.material.opacity = .22; vol.castShadow = false; }
+      if (p.cat === 3) { var vol = mesh(g, new T.BoxGeometry(CW - .6, 1.2, CD - .6), k.toon('glass', deep ? '#123a6a' : '#4fb7e0'), 0, FL + .7, 0); vol.material = vol.material.clone(); vol.material.opacity = deep ? .4 : .22; vol.castShadow = false; }
+      if (p.cat === 3 && k.fx && k.fx.tier !== 'low') {
+        if (!deep) { var rays = k.fx.godRays(CW - .7, 1.25, CD - .7, '#c4f1ff', 4); rays.position.y = FL + .06; g.add(rays); }   /* volumetric shafts through clear water */
+        else {   /* bioluminescence: drifting plankton and larger lure lights, picked up by the bloom pass */
+          var pk = k.fx.plankton(CW - .8, 1.1, CD - .8, '#5ff2ff', 160); pk.position.y = FL + .12; g.add(pk);
+          var lure = k.fx.plankton(CW - .9, 1.0, CD - .9, '#a7ffcf', 14); lure.position.y = FL + .15; lure.material.uniforms.uColor.value.multiplyScalar(1.8); g.add(lure);
+        }
+      }
+      if (p.cat === 2 && k.fx && k.fx.tier !== 'low') { var ff = k.fx.plankton(CW - .8, 1.3, CD - .8, '#ffd36a', 40); ff.position.y = FL + .2; g.add(ff); }   /* the night house: warm glow-worms and fireflies */
       var leafC = p.cat === 2 ? '#3f3f8a' : p.zone === 1 || p.zone === 9 ? '#7a9a3a' : '#2f7a46';
       for (var i = 0, n = tr === 'none' ? 0 : 2 + Math.floor(R() * 2); i < n; i++) {
         var x = (-.4 + i * .4 + (R() - .5) * .15) * CW, z = back * CD * (.22 + R() * .12), sz = .8 + R() * .5;
@@ -620,9 +632,11 @@
         if (tr === 'pine') mesh(g, new T.ConeGeometry(.45 * sz, 1.3 * sz, 7), k.toon('leaf', '#1f5a46'), x, FL + 1.2 * sz, z);
         else if (tr === 'flat') { var cr = mesh(g, new T.SphereGeometry(.7 * sz, 10, 6), k.toon('leaf', '#7a9a3a'), x, FL + .95 * sz, z); cr.scale.y = .3; }
         else if (tr === 'cycad') for (var f = 0; f < 6; f++) { var fr = mesh(g, new T.BoxGeometry(.7 * sz, .04, .14), k.toon('leaf', '#2f8a3a'), x, FL + .75 * sz, z, f * Math.PI / 3); fr.rotation.z = .35; }
-        else mesh(g, new T.IcosahedronGeometry(.5 * sz, 0), k.toon('leaf', leafC), x, FL + 1 * sz, z);
+        else { mesh(g, new T.IcosahedronGeometry(.5 * sz, 0), k.toon('leaf', leafC), x, FL + 1 * sz, z);
+          if (k.fx && k.fx.tier !== 'low') { var lc = k.fx.leafCards(1.25 * sz, leafC); lc.position.set(x, FL + 1.02 * sz, z); lc.rotation.y = R() * 3; g.add(lc); } }   /* R1: alpha-masked leaf cards soften the crown's outline */
       }
-      for (var b = 0; b < 2 + Math.floor(R() * 2); b++) { var bo = mesh(g, new T.DodecahedronGeometry(.18 + R() * .2, 0), k.toon('stone', p.zone === 5 || p.zone === 18 ? '#a37a4c' : '#7d7a72'), (R() - .5) * CW * .7, FL + .12, back * CD * (.05 + R() * .3)); bo.scale.y = .7; }
+      for (var b = 0; b < 2 + Math.floor(R() * 2); b++) { var br = .18 + R() * .2, bg = k.fx && k.fx.tier !== 'low' ? k.fx.rock(br, p.idx * 7 + b, 2) : new T.DodecahedronGeometry(br, 0);   /* R1: displaced rock geometry */
+        var bo = mesh(g, bg, k.toon('stone', p.zone === 5 || p.zone === 18 ? '#a37a4c' : '#7d7a72'), (R() - .5) * CW * .7, FL + .12, back * CD * (.05 + R() * .3)); if (!(k.fx && k.fx.tier !== 'low')) bo.scale.y = .7; }
       if (p.cat === 1) for (var pp = 0; pp < 2; pp++) { var px0 = (-.25 + pp * .5) * CW; mesh(g, new T.CylinderGeometry(.04, .05, 1.2, 6), k.toon('wood', '#5a3f24'), px0, FL + .6, back * CD * .2); mesh(g, new T.BoxGeometry(.7, .05, .05), k.toon('wood', '#5a3f24'), px0, FL + 1.15, back * CD * .2); }
       /* the enclosure board on the street side */
       var lb = k.label(p.label, { size: 24, scale: .0075 }); lb.position.set(0, FL + 1.3, front); g.add(lb);
@@ -676,6 +690,7 @@
   }
 
   var startP = { x: PLAZA.x + PLAZA.w / 2, y: PLAZA.y + 845 };   /* T25: start just outside the entrance arch, facing it */
-  game = X.Roam.create({ only3d: true, canvas: $('zw-cv'), world: WORLD, bounds: walkable, solids: [], npcs: npcs, spots: spots, drawBack: drawBack, drawFront: drawFront, items: items, start: startP, speed: 215, zoom: 1.05, light: false, scene3d: scene3d, camDist: 8.5, camPitch: .42, mood: { sky: '#1b3a66', horizon: '#8fb4d8', fog: '#56708f', fogNear: 30, fogFar: 110, key: '#ffe9c4', keyI: 2.6, fill: '#cfe2ff', fillI: 1.25, ground: '#6a5a3a', stars: false } });
+  game = X.Roam.create({ only3d: true, weather: true, canvas: $('zw-cv'), world: WORLD, bounds: walkable, solids: [], npcs: npcs, spots: spots, drawBack: drawBack, drawFront: drawFront, items: items, start: startP, speed: 215, zoom: 1.05, light: false, scene3d: scene3d, camDist: 8.5, camPitch: .42, mood: { sky: '#1b3a66', horizon: '#8fb4d8', fog: '#56708f', fogNear: 30, fogFar: 110, key: '#ffe9c4', keyI: 2.6, fill: '#cfe2ff', fillI: 1.25, ground: '#6a5a3a', stars: false } });
+  try { if (/[?&]gl=force\b/.test(location.search)) window.LLL_ZOO_QA = { pens: pens, PW: PW, PH: PH, game: function () { return game; } }; } catch (e) {}   /* QA only: lets the browser checks stand at a given enclosure */
   window.LLL_ZOO_WALK = { species: SP.length, az: { rows: AZ ? AZ.count : 0, own: AZST.own, alias: AZST.alias, covered: AZ ? AZ.rows.filter(function (a) { return AZA[a[0]] && AZA[a[0]].pen; }).length : 0 }, azPlaque: function (slug) { return AZA[slug] && AZA[slug].id; },  pens: pens.length, zones: zones.length, world: WORLD, teleport: function (x, y) { game.teleport(x, y); }, zonePoint: function (i) { return ZP[i]; }, find: function (id) { var s = SPID[id]; if (s) setGuide(s); return !!s; }, inspect: function (id) { var s = SPID[id]; if (s) inspect(s); }, spotOf: function (id) { return SPID[id] && SPID[id].spot; }, state: function () { return { seen: seenCount(), total: SP.length, player: { x: game.player.x, y: game.player.y }, guide: guide && guide.id }; }, game: game, walkable: walkable, ids: SP.map(function (s) { return s.id; }) };
 })();

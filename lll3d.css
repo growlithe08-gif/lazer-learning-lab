@@ -10,3 +10,10 @@
 .lll3d-toggle:hover{background:rgba(212,175,55,.22)}
 .lll3d-toggle:active{transform:scale(.97)}
 .lll3d-toggle:focus-visible{outline:2px solid #d4af37;outline-offset:2px}
+/* R1: graphics quality and snow switches, top left of the room (the 2D/3D toggle keeps the top right) */
+.lll3d-gfx{position:absolute;top:10px;left:10px;z-index:4;display:flex;gap:6px}
+.lll3d-gfx button{padding:6px 11px;border-radius:999px;border:1px solid rgba(212,175,55,.45);background:rgba(7,10,20,.72);color:#e9e4d8;font:600 .74rem/1.1 Inter,system-ui,sans-serif;cursor:pointer;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .2s ease}
+@media (hover:hover) and (pointer:fine){.lll3d-gfx button:hover{background:rgba(212,175,55,.2)}}
+.lll3d-gfx button:active{transform:scale(.97)}
+.lll3d-gfx button:focus-visible{outline:2px solid #d4af37;outline-offset:2px}
+@media (max-width:640px){.lll3d-gfx button{font-size:.68rem;padding:5px 9px}}

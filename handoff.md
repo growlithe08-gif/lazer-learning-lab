@@ -30,25 +30,40 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 
 ## Where we are now
 
-- **Pushed to `main`:**
-  - `23472a6`: country outlines, Australia fix, reveal fix, photo tool, autocompact off.
-  - `9f02699`: walk without a click, smooth camera turning, Photo Checker Invalid list.
-- **Both gates were green:**
-  - rebuild `--checks` rc=0;
+**R1 rendering, part 1 is done and gated**, in the commit after `9f02699`.
+
+- **New engine module `lll3d-src/r1.js`**, imported by `lll3d-src/lll3d.js`. Rebuild `lll3d.js` with esbuild; the command is under the drafts below.
+- **Quality tiers:** Low, Balanced and High, picked from the device (High on 8+ core desktops). Visitors switch with the corner "Graphics" button (stored as `lll_gfx`); QA uses `?gfx=` and `?gl=force` (forces 3D in software-WebGL browsers).
+- **Adaptive easing:** if the first 150 frames average slower than about 30 fps, ambient occlusion and render resolution drop by themselves.
+- **Procedural surfaces in the shader,** by material role, on every 3D room:
+  - wood grain, stone and rock, cobbles with grout, roof courses, brushed metal;
+  - texture-splatted grass and soil;
+  - bumped normals.
+  - Characters, glass and water stay clean.
+- **Post-processing:** the toon outline render, GTAO ambient occlusion (High; transparent objects, sprites and particles excluded) and bloom (threshold 0.97) on Balanced and High.
+- **Snow** (outdoor rooms with `opts.weather`, which today means the zoo only): from 1 December to 6 January, or `?season=christmas`.
+  - Falling flakes follow the camera.
+  - Snow settles on upward faces over about 75 s; pine branches hold it on their slopes.
+  - Cold moonlit key light, blue fill and pale snow bounce.
+  - A "Snow" button turns it off (`lll_season=off`).
+- **Zoo aquarium:**
+  - Shallow tanks: animated caustics on the bed (role `aquabed`) and volumetric light shafts.
+  - Deep-sea tanks (detected by species name: anglerfish, lanternfish, jellyfish, squid and so on): a dark abyss bed, bioluminescent plankton and glowing lures under bloom.
+  - Night house: warm glow-worm lights.
+- **Displacement and alpha masks:** zoo boulders are noise-displaced rock geometry, and leafy crowns get alpha-masked leaf cards.
+- **Planar reflections (High):** the zoo fountain's still water, and the polished floor of every indoor museum hall (14% reflection under the floor art).
+- **QA hook:** `window.LLL_ZOO_QA`, only with `?gl=force`, lets tests teleport to a pen. Test scripts are in the scratchpad: `r1shot.js`, `aqua2.js`, `r1gate.sh`.
+- **Gate results:**
+  - rebuild rc=0;
   - pw_all 296 pages, 0 problems;
   - pw_campus 74, 0 bad;
-  - country outlines 32/32 renders (1280 and 375), 0 errors;
-  - festival pages OK.
-- **Walk test with no click:**
-  - airport-terminal (3D): W gives a pixel difference of 27.6 against 0.31 at idle; ← turn 13.6.
-  - animals (3D): W 25.9, turn 21.9.
-  - city-walk (2D campus): keys move it. W from the start is blocked by collision at the spawn point, not by input.
-  - Focus stays on the page body, and the arrows no longer scroll the page.
-- **Zip:** `dist/lazer-learning-lab-T33-P3c.zip` (5,077 files, 96.9 MB). The photo tool is beside it as `dist/add_photos.py`; `tools/` is kept out of the zip.
-- **Room audit:** saved to the scratchpad as `room-audit.json`.
-  - Weakest wings by average depth: Wing 10 (1,428), Wing 2 (1,620), Wing 1 (1,802), Wing 20 (2,014), Wings 17 and 18.
-  - Thinnest real rooms are the table-style ones (370–550 words, no cards): thermal conductivity, 8,000 m peaks, Seven Summits, coffee and wine production, award ceremonies and histories, largest fish, heaviest land mammals, continental hall.
-  - `animal.html`, `research-log.html` and `fact-or-fiction.html` score low only because they are templates or games.
+  - walk-without-click still passes;
+  - R1 renders on Low, Balanced and High plus the aquarium and the indoor hall, 0 page errors.
+- **Zip:** `dist/lazer-learning-lab-T33-P3d.zip`.
+
+**Found along the way:**
+- `city3d.js` and `island.js` are unused leftovers; no page hosts them.
+- The site's only outdoor 3D scene is the zoo; the campus walk is a 2D canvas.
 
 ## Files worked on
 
@@ -106,18 +121,18 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
 
 ## What failed or is unverified
 
-- **The 2D campus walk spawn:** walking up from the start is blocked by the building edge. Consider moving the spawn point slightly south.
-- **Natural Earth microstates are crude even at 1:10m.** They are handled by the neighbour view; Nauru keeps its simple shape.
-- **Not started:**
-  - R1 rendering;
-  - festive environments and Four Seasons;
-  - Sports Arena;
-  - room reform.
+- **Tested only on a software GPU (SwiftShader).** Real-GPU performance on phones and integrated graphics has not been measured; adaptive easing is the safety net.
+- **Snow is outdoor-only (the zoo).** The 2D campus walk has no snow yet; it needs a 2D snowfall plus a roof and ground accumulation overlay.
+- **Planar reflections on water tanks looked bad,** opaque mirrors hiding the animals, so they were removed. Tanks use caustics instead.
+- **Blender side (AO bake, displacement, procedural materials in the `t16`/`t21` renders):** not started.
+- **Other festivals' environments:** not started (Halloween fog and lanterns, Lunar New Year lanterns, Mid-Autumn moon, Holi powder, Obon lanterns, Día de los Muertos marigolds).
+- **Four Seasons room:** not started.
+- **A "Multiple instances of Three.js" console warning** appears on `animals.html`. The bundle holds one copy of three; the warning is harmless and not caused by R1.
 
 ## What comes next
 
 1. Finish this batch: the gate, then apply the drafts, rebuild `lll3d.js`, verify walking with Playwright (key press with no click), run the gate, commit, push, zip, and write a report.
-2. **R1 render pipeline** in `lll3d-src`:
+2. **R1 render pipeline, the rest** (part 1 done; see above). Still to do: festive environments for each festival, campus-walk snow in 2D, the Four Seasons room, Blender re-renders. The original R1 list:
    - ambient occlusion (SAO or N8AO pass) and planar reflections (three's Reflector) on floors and water;
    - procedural textures (noise-based wood, stone and fabric generated in the engine) and displacement on terrain and rocks;
    - alpha-masked foliage and crowds (alphaTest), and texture-splatted terrain (a blend shader over 3 or 4 materials);
