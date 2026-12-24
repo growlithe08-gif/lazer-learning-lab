@@ -59,7 +59,7 @@
     n: { text: items.length + ' of ' + all.length + ' catalogued books are on these shelves. The full list is in the catalogue below.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } : {
     a: { text: 'Welcome to the wing. Each frame is a work from our catalogue. Stand in front and press E for the card.', choices: [{ t: 'How many works hang here?', next: 'n' }, { t: 'Goodbye', end: true }] },
     n: { text: 'All ' + items.length + ' catalogued works hang in this wing. Each card links to the museum or source we cite.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } };
-  var npcs = [{ id: 'guide', name: lib ? 'Librarian' : 'Curator', role: lib ? 'Reading Hall' : 'Exhibition Wing', x: 120, y: 330, look: { skin: 3, hair: 'bun', hairColor: 0, hat: 'none', outfit: lib ? 'cardigan' : 'jacket', color: lib ? 2 : 5, badge: lib ? 'scarf' : 'star' }, tree: tree }];
+  var npcs = [{ id: 'guide', name: lib ? 'Librarian' : 'Curator', role: lib ? 'Reading Hall' : 'Exhibition Wing', x: lib ? 120 : 84, y: 330, look: { skin: 3, hair: 'bun', hairColor: 0, hat: 'none', outfit: lib ? 'cardigan' : 'jacket', color: lib ? 2 : 5, badge: lib ? 'scarf' : 'star' }, tree: tree }];
   var scene = lib ? (window.LLL_LIB_SCENE ? window.LLL_LIB_SCENE.make({ items: items, sx: sx, W: W, H: H, seen: function () { return S.list(key, 'seen'); } }) : null) : !lib && window.LLL_HALL_SCENE ? window.LLL_HALL_SCENE.make({ items: items, sx: sx, W: W, H: H, seen: function () { return S.list(key, 'seen'); } }) : null;
   function kindOf(i) { return scene && scene.kinds ? scene.kinds[i] : ''; }
   function hue(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360; return h; }
@@ -76,7 +76,14 @@
     });
     c.fillStyle = '#7b1022'; c.fillRect(40, 232, W - 80, 28);
   }
-  var roam = X.Roam.create({ canvas: $('hl-cv'), host: $('hl-stage'), world: { w: W, h: H }, start: { x: 70, y: 240 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 200 && y < 390; }, solids: [], npcs: npcs, spots: spots, drawBack: scene ? scene.back : back, zoom: 1.15 });
+  /* R2: both halls are real 3D rooms (room3d-gallery.js, room3d-library.js) on these same coordinates; without WebGL the 2D hall is used */
+  function room3d() {
+    var R3 = window.LLL_ROOM3D, d = { items: items, sx: sx, W: W, seen: function () { return S.list(key, 'seen'); } }; if (!R3) return {};
+    if (lib && R3.library) return { mood: R3.libraryMood, camPitch: .24, camDist: 8, camBox: [null, null, -2.7, null], start: { x: 230, y: 270 }, bounds3: R3.libraryBounds(W), solids3: R3.librarySolids(W), scene3d: function (k) { return R3.library(k, d); } };
+    if (!lib && R3.gallery) return { mood: R3.galleryMood, camPitch: .2, camDist: 7.4, camBox: [null, null, -2.7, null], start: { x: 210, y: 290 }, bounds3: R3.galleryBounds(W), solids3: R3.gallerySolids, scene3d: function (k) { return R3.gallery(k, d); } };
+    return {};
+  }
+  var roam = X.Roam.create(Object.assign({ canvas: $('hl-cv'), host: $('hl-stage'), world: { w: W, h: H }, start: { x: 70, y: 240 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 200 && y < 390; }, solids: [], npcs: npcs, spots: spots, drawBack: scene ? scene.back : back, zoom: 1.15 }, room3d()));
   /* Walk the explorer to the pedestal of catalogue item i (gallery) and open its card */
   var goTimer = 0;
   function gotoItem(i) {

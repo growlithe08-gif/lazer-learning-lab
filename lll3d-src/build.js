@@ -23,7 +23,8 @@ export function makeBuild(toon, gradient, pal) {
       torus: (R, r, m, x, y, z, o) => add(new THREE.TorusGeometry(R, r, 10, (o && o.seg) || 40, (o && o.arc) || Math.PI * 2), m, x, y, z, o && o.ry, o),
       lathe: (pts, m, x, y, z, seg, o) => add(new THREE.LatheGeometry(pts.map(p => new THREE.Vector2(p[0], p[1])), seg || 32), m, x, y, z, 0, o),
       // an outline in x/y, d deep along z, with a small bevel. holes: list of outlines
-      ext: (pts, d, m, x, y, z, ry, o) => { const s = new THREE.Shape(pts.map(p => new THREE.Vector2(p[0], p[1]))); ((o && o.holes) || []).forEach(h => s.holes.push(new THREE.Path(h.map(p => new THREE.Vector2(p[0], p[1])))));
+      ext: (pts, d, m, x, y, z, ry, o) => { let ar = 0; for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; ar += p[0] * q[1] - q[0] * p[1]; } if (ar < 0) pts = pts.slice().reverse();   // three only corrects the winding of holes when the outline runs anticlockwise
+        const s = new THREE.Shape(pts.map(p => new THREE.Vector2(p[0], p[1]))); ((o && o.holes) || []).forEach(h => s.holes.push(new THREE.Path(h.map(p => new THREE.Vector2(p[0], p[1])))));
         const v = o && o.bevel != null ? o.bevel : 0.03, g = new THREE.ExtrudeGeometry(s, { depth: d - v * 2, bevelEnabled: v > 0, bevelSize: v, bevelThickness: v, bevelSegments: 2, curveSegments: 10 }); g.translate(0, 0, v - d / 2); return add(g, m, x, y, z, ry, o); },
       tube: (pts, r, m, o) => add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p => new THREE.Vector3(p[0], p[1], p[2])), !!(o && o.closed)), (o && o.seg) || 32, r, (o && o.rad) || 8, !!(o && o.closed)), m, 0, 0, 0, 0, o),
       // a height field: y = f(x, z) over a grid

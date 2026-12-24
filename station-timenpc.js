@@ -41,5 +41,6 @@
     c.fillStyle = '#141A2E'; c.fillRect(0, 280, W, 120); c.fillStyle = '#D4AF37'; c.fillRect(0, 276, W, 4);
     names.forEach(function (n, i) { c.fillStyle = '#D4AF37'; c.font = '600 14px system-ui'; c.textAlign = 'center'; c.fillText(n, 130 + i * 250, 80); c.fillStyle = '#1b2440'; c.fillRect(130 + i * 250 - 40, 90, 80, 100); c.strokeStyle = '#D4AF37'; c.strokeRect(130 + i * 250 - 40, 90, 80, 100); });
   }
-  window.LLL_TIME_ROAM = X.Roam.create({ canvas: $('tn-cv'), host: $('tn-stage'), world: { w: W, h: H }, start: { x: 700, y: 340 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 220 && y < 380; }, solids: [], npcs: npcs, spots: [], drawBack: back, zoom: 1.1 });
+  var R3 = window.LLL_ROOM3D, room3d = R3 && R3.timehall ? { mood: R3.timehallMood, camPitch: .22, camDist: 7.8, camBox: [null, null, -.9, null], scene3d: function (k) { return R3.timehall(k, { names: names }); } } : {};   /* R2: room3d-time.js */
+  window.LLL_TIME_ROAM = X.Roam.create(Object.assign({ canvas: $('tn-cv'), host: $('tn-stage'), world: { w: W, h: H }, start: { x: 700, y: 340 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 220 && y < 380; }, solids: [], npcs: npcs, spots: [], drawBack: back, zoom: 1.1 }, room3d));
 })();

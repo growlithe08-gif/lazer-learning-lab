@@ -55,3 +55,6 @@
 .zw-zl{align-self:center;color:#D4AF37;font-weight:700;font-size:.8rem}.zw-ride{background:none;border:0;color:#9cc9ff;text-decoration:underline;cursor:pointer;font:inherit;padding:0}
 .st-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media(max-width:640px){.zw-stage{aspect-ratio:4/3}.zw-stage #zw-mini{width:58px;opacity:.85}}
+/* T35 Memorial Garden and One Second Before */
+.mk-bar{gap:.6rem;flex-wrap:wrap}.mk-bar .mk-find{flex:1 1 220px}.mk-bar .mk-find input{width:100%;min-width:0}.mk-modal .mk-k{color:#d8b46a;margin:0 0 .2rem}.mk-f{display:grid;gap:.35rem;margin:.6rem 0 1rem}.mk-f div{display:grid;grid-template-columns:minmax(8.5rem,auto) 1fr;gap:.8rem}.mk-f dt{color:#a9b8d8}.mk-f dd{margin:0}@media (max-width:480px){.mk-f div{grid-template-columns:1fr;gap:0}}
+.mb-card{background:#121a2e;border:1px solid rgba(216,180,106,.35);border-radius:14px;padding:1rem 1.15rem;margin:.8rem 0;min-height:7rem}.mb-card.after{border-color:rgba(169,228,255,.6)}.mb-card h3{margin:0}.mb-who{color:#d8b46a;margin:.1rem 0 .4rem}.mb-turn{color:#dff3ff}.mb-links .st-btn{margin:.15rem .1rem}.mb-nav{display:flex;flex-wrap:wrap;gap:.4rem}

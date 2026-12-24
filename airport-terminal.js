@@ -218,7 +218,7 @@
     var iata = hub ? hub.iata : (isSG ? 'SIN' : ''), h = X.hash(hub ? hub.iata : code), mood = R3.airportMood(iata, h), spec = HS || {}, routes = (hub && hub.routes) || [];
     var gates = [0, 1, 2, 3, 4, 5].map(function (i) { return HS ? HS.gate(i) : String(i * 2 + 1 + (X.hash(code) % 4)); }), dest = function (i) { return routes.length ? routes[i % routes.length] : ''; };
     var rows = routes.length ? routes.slice(0, 6).map(function (r, i) { return [r, gates[i % 6]]; }) : gates.map(function (g) { return ['Boarding gate', g]; });
-    return { mood: mood, camPitch: .2, camDist: 8.4, solids3: R3.airportSolids(isSG, !!spec.hasLandmark), scene3d: function (k) {
+    return { mood: mood, camPitch: .2, camDist: 8.4, camBox: [null, null, -5.3, null], solids3: R3.airportSolids(isSG, !!spec.hasLandmark), scene3d: function (k) {
       return R3.airport(k, { hub: iata, code: code, isSG: isSG, iata: ap.iata, name: ap.name, city: ap.city || c.name, flag: c.flag, accent: accent, hash: h, mood: mood, roof: spec.roof || ['wave', 'arch', 'glass', 'lattice', 'ribs', 'sails', 'dome'][h % 7], floor: HS ? HS.floor : null, gates: gates, dest: dest, rows: rows }); } };
   }
   var roam = X.Roam.create(Object.assign({ canvas: $('at-canvas'), host: $('at-stage'), world: { w: W, h: H }, start: { x: gate.x + 60, y: gate.y + 20 }, bounds: function (x, y) { return x > 20 && x < W - 20 && y > 210 && y < H - 20; }, solids: solids, npcs: npcs, spots: spots, drawBack: drawBack, items: itemsF }, room3d()));

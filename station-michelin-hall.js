@@ -70,6 +70,6 @@
       c.fillStyle = on ? '#D4AF37' : '#eaf4f8'; c.font = '600 9px system-ui'; c.textAlign = 'center'; var n = t.r.name; c.fillText(n.length > 12 ? n.slice(0, 11) + '…' : n, x, 276); c.fillText(star(t.r.stars), x, 288); });
   }
   /* R2: the banqueting hall is built by room3d-michelin.js on the same coordinates; without WebGL the 2D hall above is used */
-  function room3d() { var R3 = window.LLL_ROOM3D; if (!R3 || !R3.hall) return {}; return { mood: R3.hallMood, camPitch: .26, camDist: 8, start: { x: 150, y: 310 }, solids3: R3.hallSolids(), bounds3: R3.hallBounds, scene3d: function (k) { return R3.hall(k, { zones: ZONES, tables: tables, seen: seen }); } }; }
+  function room3d() { var R3 = window.LLL_ROOM3D; if (!R3 || !R3.hall) return {}; return { mood: R3.hallMood, camPitch: .26, camDist: 8, camBox: [null, null, -.9, null], start: { x: 150, y: 310 }, solids3: R3.hallSolids(), bounds3: R3.hallBounds, scene3d: function (k) { return R3.hall(k, { zones: ZONES, tables: tables, seen: seen }); } }; }
   window.LLL_MICHELIN_HALL = { n: tables.length, roam: X.Roam.create(Object.assign({ canvas: $('mh-cv'), host: $('mh-stage'), world: { w: W, h: H }, start: { x: 60, y: 300 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 285 && y < 325; }, solids: [], npcs: [], spots: spots, drawBack: back, zoom: 1.15 }, room3d())), spots: spots };
 })();

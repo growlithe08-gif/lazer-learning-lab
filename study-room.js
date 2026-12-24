@@ -81,9 +81,11 @@
     out.push({ y: globe.y, draw: function (c) { if (window.LLL_ISO) LLL_ISO.shadow(c, globe.x, globe.y + 4, 30, 9, .4); c.fillStyle = '#5a4322'; c.fillRect(globe.x - 4, globe.y - 18, 8, 22); c.fillStyle = '#1d4f7a'; c.beginPath(); c.arc(globe.x, globe.y - 40, 26, 0, 7); c.fill(); c.strokeStyle = '#3d6b4f'; c.lineWidth = 6; c.beginPath(); c.arc(globe.x - 6, globe.y - 44, 14, 3, 5.5); c.stroke(); } });
     return out;
   }
-  roam = X.Roam.create({ canvas: cv, host: $('sr-stage'), world: { w: W, h: H }, start: { x: 500, y: 470 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 270 && y < H - 20; },
+  /* R2: the attic study is built by room3d-study.js on the same coordinates; without WebGL the 2D room is used */
+  var R3 = window.LLL_ROOM3D, room3d = R3 && R3.study ? { mood: R3.studyMood, camPitch: .24, camDist: 7.6, camBox: [null, null, -1.1, null], solids3: R3.studySolids, scene3d: function (k) { return R3.study(k, { desks: desks, SC: SC, looks: LOOKS, tips: TIPS, globe: globe, trophies: X.trophies }); } } : {};
+  roam = X.Roam.create(Object.assign({ canvas: cv, host: $('sr-stage'), world: { w: W, h: H }, start: { x: 500, y: 470 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 270 && y < H - 20; },
     solids: [{ x: globe.x - 20, y: globe.y - 14, w: 40, h: 18 }].concat(desks.map(function (d) { return { x: d.x, y: d.y, w: d.w, h: 36 }; })), npcs: [{ id: 'keeper', name: 'Curio', role: 'Keeper', x: 800, y: 330, look: { skin: 1, hair: 'curly', hairColor: 2, hat: 'none', outfit: 'hoodie', color: 2, badge: 'scarf' }, face: -1, tree: function () { var n = X.trophies().length; return { start: 'a', nodes: { a: { text: n ? 'Look at that shelf: ' + n + ' item' + (n === 1 ? '' : 's') + '. Each keepsake came from a real airport shop on your travels.' : 'The shelf is waiting. A flight and a Duty-Free stop will fill it fast.', choices: [{ t: 'Plan a flight', href: 'departures.html' }, { t: 'See Curator Quests', href: 'immersive-questboard.html#curator' }, { t: 'Goodbye', end: true }] } } }; } }],
     spots: [{ id: 'shelf', x: shelf.x + shelf.w / 2, y: shelf.y + shelf.h + 40, r: 70, label: 'Look at the trophy shelf', use: function () { $('sr-shelf-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); var f = $('sr-shelf-card').querySelector('.lllx-slot:not(.empty)'); if (f) f.focus({ preventScroll: true }); } },
       { id: 'globe', x: globe.x, y: globe.y + 20, r: 60, label: 'Spin the globe (Departures)', use: function () { location.href = 'departures.html'; } }],
-    drawBack: drawBack, items: items });
+    drawBack: drawBack, items: items }, room3d));
 })();

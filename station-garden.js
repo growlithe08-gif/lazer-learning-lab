@@ -53,5 +53,7 @@
   codes.forEach(function (c, i) { var q = spos(i); solids.push({ x: q.x - 60, y: q.y + 40, w: 120, h: 54 }); });
   P.forEach(function (p, i) { var q = cpos(i); solids.push({ x: q.x - 12, y: q.y + 36, w: 24, h: 18 }); });
   solids.push({ x: GX - 60, y: 90, w: 26, h: 230 }, { x: GX - 60, y: 440, w: 26, h: H - 470 });
-  window.LLL_GARDEN_ROAM = X.Roam.create({ canvas: $('gd-cv'), host: $('gd-stage'), world: { w: W, h: H }, start: { x: 480, y: 360 }, bounds: function (x, y) { return x > 44 && x < W - 40 && y > 110 && y < H - 40; }, solids: solids, npcs: [], spots: spots, drawBack: back, zoom: 1.1 });
+  /* R2: the moonlit 3D garden is built by room3d-garden.js on these same coordinates; without WebGL the 2D garden above is used */
+  function room3d() { var R3 = window.LLL_ROOM3D; if (!R3 || !R3.garden) return {}; return { mood: R3.gardenMood, camPitch: .36, camDist: 8.2, start: { x: 450, y: 400 }, scene3d: function (k) { return R3.garden(k, { people: P, codes: codes, COLS: COLS, spos: spos, cpos: cpos, cname: cname, goods: function (c) { return K[c] || []; }, lit: function () { return S.list('garden', 'lit'); } }); } }; }
+  window.LLL_GARDEN_ROAM = X.Roam.create(Object.assign({ canvas: $('gd-cv'), host: $('gd-stage'), world: { w: W, h: H }, start: { x: 480, y: 360 }, bounds: function (x, y) { return x > 44 && x < W - 40 && y > 110 && y < H - 40; }, solids: solids, npcs: [], spots: spots, drawBack: back, zoom: 1.1 }, room3d()));
 })();

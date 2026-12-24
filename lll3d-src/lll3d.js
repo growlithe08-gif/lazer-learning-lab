@@ -11,6 +11,7 @@ import * as R1 from './r1.js';
 import { festive } from './festive.js';
 import { makeBuild } from './build.js';
 import { creature } from './creature.js';
+import { makeRoom } from './room.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const PX = 40;                      // 2D pixels per 3D unit
@@ -222,6 +223,7 @@ function roam(opts) {
   ctx.cutaways = [];   // R2 enclosed rooms: { o, show(cameraPosition) }: walls and roofs step aside when the camera passes outside them
   ctx.fx = { tier: R1.tier(), snow: SNOW, U: R1.U, glowMat: R1.glowMat, rock: R1.rock, leafCards: R1.leafCards, godRays: R1.godRays, plankton: R1.plankton,
     surface: R1.surface, mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
+  ctx.room = makeRoom(ctx, R1, gradient, lampMat);
   /* T12 click momentum: balls you can kick by walking into them, or flick by clicking. They roll, slow down and bounce off walls. */
   const balls = [];
   ctx.ball = (x, y, o) => {
@@ -265,11 +267,13 @@ function roam(opts) {
       const b = blob(0.4); b.position.set(v.x, v.y + 0.02, v.z); scene.add(b);
       scene.add(a); npcObjs.push({ n, a, phase: Math.random() * 6 });
     });
-    document.addEventListener('lllx:change', () => { const p = player.position.clone(), r = player.rotation.y; scene.remove(player); player = avatar(K, X.getAvatar()); player.scale.setScalar(opts.avatarScale || 1.05); player.position.copy(p); player.rotation.y = r; scene.add(player); });
+    let worn = JSON.stringify(X.getAvatar());
+    document.addEventListener('lllx:change', () => { const now = JSON.stringify(X.getAvatar()); if (now === worn || !running) return; worn = now;   // a new trophy also fires this event: rebuild only when the explorer's look changed
+      const sh = player.userData.blob, p = player.position.clone(), r = player.rotation.y; scene.remove(player); player = avatar(K, X.getAvatar()); player.scale.setScalar(opts.avatarScale || 1.05); player.userData.blob = sh; player.position.copy(p); player.rotation.y = r; scene.add(player); });
     (opts.spots || []).forEach(s => {
       const ring = new THREE.Mesh(new THREE.RingGeometry(0.5, 0.62, 40), new THREE.MeshBasicMaterial({ color: '#d4af37', transparent: true, opacity: 0.0, depthWrite: false }));
       ring.rotation.x = -Math.PI / 2; const v = toV(s.x, s.y); ring.position.set(v.x, v.y + 0.04, v.z); scene.add(ring);
-      const tag = label(s.label || 'Use', { color: '#ffe9a8', size: 26, scale: .0085 }); tag.position.set(v.x, v.y + 1.6, v.z); tag.visible = false; scene.add(tag);
+      const tag = label(s.label || 'Use', { color: '#ffe9a8', size: 26, scale: .0085 }); tag.position.set(v.x, v.y + (s.ly || 1.6), v.z); tag.visible = false; scene.add(tag);
       spotObjs.push({ s, ring, tag });
     });
     if (opts.scene3d) await opts.scene3d(ctx); else await defaultRoom(ctx, opts);
@@ -371,6 +375,12 @@ function roam(opts) {
       const hit = occRay.intersectObjects(ctx.occluders, true)[0];
       if (hit) cp.copy(look).addScaledVector(dir, Math.max(1.6, hit.distance - 0.4));
     }
+    if (opts.camBox) {   // [x0, x1, z0, z1] (null = open): the camera pulls in and rises instead of passing through a solid wall
+      const b = opts.camBox, dx = cp.x - pv.x, dz = cp.z - pv.z; let u = 1;
+      if (b[0] != null && cp.x < b[0] && dx < 0) u = Math.min(u, (b[0] - pv.x) / dx); if (b[1] != null && cp.x > b[1] && dx > 0) u = Math.min(u, (b[1] - pv.x) / dx);
+      if (b[2] != null && cp.z < b[2] && dz < 0) u = Math.min(u, (b[2] - pv.z) / dz); if (b[3] != null && cp.z > b[3] && dz > 0) u = Math.min(u, (b[3] - pv.z) / dz);
+      if (u < 1) { u = Math.max(0.12, u); cp.x = pv.x + dx * u; cp.z = pv.z + dz * u; cp.y = Math.min(cp.y + (1 - u) * 1.1, pv.y + 1.1 + camS.dist * 0.42); }
+    }
     if (!camPos || RM) camPos = cp.clone(); else camPos.lerp(cp, Math.min(1, dt * 6));
     camera.position.copy(camPos); camera.lookAt(look);
     ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
@@ -446,7 +456,7 @@ function roam(opts) {
     talk: id => { const n = (opts.npcs || []).filter(x => x.id === id)[0]; if (n) use({ kind: 'npc', e: n }); },
     teleport: (x, y) => { P.x = x; P.y = y; target = null; pendingUse = null; camPos = null; },
     walkTo: (x, y) => { target = { x, y }; pendingUse = null; },
-    stop: () => { running = false; },
+    stop: () => { running = false; try { renderer.dispose(); renderer.forceContextLoss(); } catch (e) {} },   // a closed room gives its graphics memory back
     say: s => { live.textContent = s; },
     resize: size
   };

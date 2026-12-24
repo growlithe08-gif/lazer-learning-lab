@@ -49,7 +49,8 @@
       { id: 'screen', x: 130, y: 330, r: 80, label: 'Watch the screening-room notes', use: function () { out.innerHTML = '<strong>Synopsis.</strong> ' + esc(m.synopsis || '') + (m.songs && m.songs.length ? '<br><strong>Songs to know:</strong> ' + m.songs.map(esc).join(', ') + '.' : ''); } },
       { id: 'exit', x: 500, y: 520, r: 60, label: 'Leave the foyer', use: close }
     ];
-    roam = X.Roam.create({ canvas: wrap.querySelector('#mu-canvas'), host: wrap.querySelector('#mu-stage'), world: { w: W, h: H }, start: { x: 500, y: 480 }, bounds: function (x, y) { return x > 340 && x < 660 && y > 215 && y < H - 20 || (x > 20 && x < W - 20 && y > 330 && y < H - 20); }, solids: [], npcs: npcs, spots: spots, drawBack: drawBack });
+    var R3 = window.LLL_ROOM3D, room3d = R3 && R3.theatre ? { mood: R3.theatreMood, camPitch: .2, camDist: 7.6, solids3: R3.theatreSolids(), scene3d: function (k) { return R3.theatre(k, { m: m, seed: X.hash(m.id) }); } } : {};   /* R2: room3d-theatre.js */
+    roam = X.Roam.create(Object.assign({ canvas: wrap.querySelector('#mu-canvas'), host: wrap.querySelector('#mu-stage'), world: { w: W, h: H }, start: { x: 500, y: 480 }, bounds: function (x, y) { return x > 340 && x < 660 && y > 215 && y < H - 20 || (x > 20 && x < W - 20 && y > 330 && y < H - 20); }, solids: [], npcs: npcs, spots: spots, drawBack: drawBack }, room3d));
     wrap.querySelector('.mu-pb-x').focus();
   }
   window.LLLPlaybill = { open: open, close: close, get roam() { return roam; } };

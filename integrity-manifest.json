@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1678,
+"count": 1689,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -95,8 +95,8 @@
 "sha256": "8e96d2dff01ec5534f7defd6e309b6b732d1232d9cb91e654ad5a174542989a9"
 },
 "airport-terminal.js": {
-"bytes": 27421,
-"sha256": "271d599bfb78925cb8c5b190db071d98ae256b9aca197ef8b0e96463cf3ba834"
+"bytes": 27455,
+"sha256": "c7f92c7cc6a4e342e00ea4ab3b3e0d064615894984b66a6021a3953166fc4b27"
 },
 "airport-terminals.js": {
 "bytes": 5807,
@@ -1583,8 +1583,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 758520,
-"sha256": "73313ab6c885b4be4cd4a46ebf9268e9e35638763360c45f8f7b6b8ce414c8c2"
+"bytes": 760965,
+"sha256": "c0ab8f71a199302ac7a1530ca473fbca73bff6df0220f60d151c66f3dd2bbfce"
 },
 "departures.html": {
 "bytes": 8247,
@@ -1991,8 +1991,8 @@
 "sha256": "c07184646628fcc6f0051c02b5d5dab3fc40144ba1f55ec731ce7c27151471b6"
 },
 "explorer.css": {
-"bytes": 7262,
-"sha256": "5f73ef3ff268fcd886dad8dd35234db6ecc49571447e017c8da0cc85f793fd8c"
+"bytes": 7366,
+"sha256": "a5fa8df95238dfdf522c7b4d666eb6f3077aa659dff98a3d434dae6b95b080ff"
 },
 "f1-2026-season.css": {
 "bytes": 1448,
@@ -2407,8 +2407,8 @@
 "sha256": "391c6c44eb7a126454a9da62af8ed681b8c8582d5bb7719d1f36e20eba3001c1"
 },
 "gallery.html": {
-"bytes": 13830,
-"sha256": "cf2b4808bba41b00e520e36ad98aa550782bfc23d1d7da1d8c873877374a41b5"
+"bytes": 13877,
+"sha256": "9aaa0bada64e18d90a87bd691cabbd70c52e47c78c029bf9e2017349958fe408"
 },
 "giro-d-italia.html": {
 "bytes": 8258,
@@ -2627,8 +2627,8 @@
 "sha256": "4ce134a600ef916aa025adfcabd73e566868442969c635960ae6e63cad73eab8"
 },
 "in-memoriam.html": {
-"bytes": 9398,
-"sha256": "8f213c615cc4fe9658da33e5df320f9c4b222ef8a7ce8fba82d3d11e88ae8737"
+"bytes": 9444,
+"sha256": "ec99689a58fb529dd14d4ba45ed2f427ca8a6ebdd7cdf613b900d244291d1318"
 },
 "index.html": {
 "bytes": 32146,
@@ -2867,8 +2867,8 @@
 "sha256": "4415d46b8ed4eb8cbb0dab8ce43aedc784f18436879c8f30e53c8348b51f6712"
 },
 "library.html": {
-"bytes": 13185,
-"sha256": "65b668aab9ccb0e66052aa6ba0772666d72973add37725be33ea9de917a5b2a6"
+"bytes": 13232,
+"sha256": "59fe3f08964de109b10879659a6fe067ead7fadd379010bed3cfd5f3fbcbe1a2"
 },
 "ligue-1.html": {
 "bytes": 15446,
@@ -2916,7 +2916,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "b3c0f8abd8cb110996db626b0f3e5c7044dd59f64000823e44559db56598b2df"
+"sha256": "2f07efd9973935e37afbfd451677e80fa3aaf357608127417ed8040416750b89"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3223,8 +3223,8 @@
 "sha256": "477c45ad9328d89e630754ee66f40d592321a2f3e5ce5623dbda21e1e2659185"
 },
 "lll3d.js": {
-"bytes": 868932,
-"sha256": "9900878627cf84b32a0f1c6fe47b8961dad316105d00eb4ed757eb6affdf5694"
+"bytes": 873623,
+"sha256": "d59b073d963f24b83aed2ff16c358ca08c640442234df2676aa4551ac746765e"
 },
 "lost-worlds-explorer.js": {
 "bytes": 2741,
@@ -3299,8 +3299,8 @@
 "sha256": "a2f207b732d7e0da4b4a349d9309a30891e12941dc9a518ae3d5abef3fd5bd99"
 },
 "makers.html": {
-"bytes": 9054,
-"sha256": "634c62baa319120c2b127ad2f8be6857fa7de069ca53ad914a2e8a6325ea2570"
+"bytes": 9495,
+"sha256": "7c7ad421fae23172bdf2273bb5943c90aadb61c67f33b78df09099e701eaf7c8"
 },
 "manual.html": {
 "bytes": 10269,
@@ -3646,9 +3646,13 @@
 "bytes": 15083,
 "sha256": "ae32cb2df02eea5a3e05ccdbf0d53946bee4000da945119b85017807137d3608"
 },
+"moments-before-data.js": {
+"bytes": 11822,
+"sha256": "56527f1a6eb235b1a2e7aa124efdb418b9ecad7a08a4ca1ecf3a237172daf0ac"
+},
 "moments.html": {
-"bytes": 8680,
-"sha256": "2014a22d6b9ced5177734b12d4cfc010ae8ec079123718336df16823a2c3a0f8"
+"bytes": 9175,
+"sha256": "61d6c18fc00d17dc1ec24f3fd9d93647efd080b6d3fb6e0120c848434964a336"
 },
 "motogp-2026-snapshot.js": {
 "bytes": 2274,
@@ -3859,8 +3863,8 @@
 "sha256": "fc04d3f9d2683086bb113b08b20d1326186d2db52ace9b5e4cf1902644520044"
 },
 "musicals-playbill.js": {
-"bytes": 7166,
-"sha256": "a2b59f4037c18b9164674c1208fe1ca09d45a002f2c6392961a413c2b05d734a"
+"bytes": 7446,
+"sha256": "3ed68429b4a9be4ed96a3d362986bdd943900b778ebd97753205ffe62fda4e04"
 },
 "musicals-scenes.js": {
 "bytes": 67959,
@@ -3875,8 +3879,8 @@
 "sha256": "a1445f121301d635d347be752965d2597341ec2725e11d2eac245e495f40c4e4"
 },
 "musicals.html": {
-"bytes": 6798,
-"sha256": "f462840114c18a442bb3a72bde03d0fa6e556fd661e0ee9f784d45d0dfb54521"
+"bytes": 6839,
+"sha256": "e6128b9f5ad510ae0e5c9b2cd6934c18134ffb1ee1cf912cd80c8144b7de658d"
 },
 "musicals.js": {
 "bytes": 8448,
@@ -5211,8 +5215,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 14144081,
-"sha256": "ff53ac259c8ff4a0a7470ce0c3bee2e4b22a29d417a026542a21fe30baa43709"
+"bytes": 14251751,
+"sha256": "dd5dfc8778b7f15522ec89c8a0306c7d5019a778b2f59fbd7674076822d95ece"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5418,9 +5422,41 @@
 "bytes": 52851,
 "sha256": "f20445b4e4205698e6639f1428a1a6ddc7a96768fd5a9b3676a650ab53fae7e3"
 },
+"room3d-gallery.js": {
+"bytes": 31671,
+"sha256": "c07fa4e8b5de3bc1cdd63a020e417c97add0953ac8b9976da9088aaedac6d533"
+},
+"room3d-garden.js": {
+"bytes": 14222,
+"sha256": "e27592a087314123ae78588b06681f5bc5190f7c39bd81161d189af77bee0aaf"
+},
+"room3d-library.js": {
+"bytes": 21552,
+"sha256": "2236eabbb91f850668efcef76142d3062493f901ce332c19a4194a609a237374"
+},
+"room3d-makers.js": {
+"bytes": 14086,
+"sha256": "8724b5ceb62d79e848f00a517df49c7591393d0368eb4726066ac6b0ffb73e40"
+},
 "room3d-michelin.js": {
 "bytes": 36783,
 "sha256": "e6ad5fcd50ab44b5020dc2b08adf91efa4cc43a5c83f79f357e48b103bbd0471"
+},
+"room3d-moments.js": {
+"bytes": 18038,
+"sha256": "00d14fefa31455cde71d77bc19735b93b64dabe7a3140727467397f06d64fb14"
+},
+"room3d-study.js": {
+"bytes": 17842,
+"sha256": "86359fc0c08a37deb10bee0e33e1f58f2c2654767b37550fb113d00224132ec7"
+},
+"room3d-theatre.js": {
+"bytes": 19048,
+"sha256": "697f6288c37c65cf93dbc84679e8938b3acc5dd7b043d4b27e2719361c47fe71"
+},
+"room3d-time.js": {
+"bytes": 34414,
+"sha256": "3de56325eb7caf3460fdb50ed91e406ea9fb686f4a6033618c02bd53cc510125"
 },
 "save-code.js": {
 "bytes": 11480,
@@ -5755,48 +5791,56 @@
 "sha256": "268103f883552241a3069ab4091f8be11cb2e9fcca2cbe2b2d25d0ed0ceb024a"
 },
 "station-garden.js": {
-"bytes": 8124,
-"sha256": "7e5a4594cfede6ec329a2f27d00edd229d3586d0c0a4843bb2893e0df435686b"
+"bytes": 8680,
+"sha256": "93b7f537cc5fec64f3b4f1c6dbce4d1651f0f202126daf73e449fb60b7b7260c"
 },
 "station-hall.js": {
-"bytes": 16002,
-"sha256": "dc51f11eb4bf2d2ebfe7a31ad70713be5476fd5c50b2cccc8345c77e9694e82c"
+"bytes": 16878,
+"sha256": "46379cf8f3caa6485cfaffcb822bbefb1cdb67cda7ed0763094f9f315619e9f7"
+},
+"station-makers.js": {
+"bytes": 9166,
+"sha256": "93ce9033a642e2b290f2f337381835da8db80dc45a0d380aee90cedc94ed0422"
 },
 "station-michelin-hall.js": {
-"bytes": 9101,
-"sha256": "38b044d28a2154d37482cf00f5bac52c8b4f914d3aab676b286deb45d50997bb"
+"bytes": 9134,
+"sha256": "87a0370ffe46aa0d4fea3a327c0814efbb5688fe6d363df219c0dd2c8ee91ed0"
 },
 "station-michelin.js": {
-"bytes": 11716,
-"sha256": "5bca460c208a45a5d4bbb7ac91d89a629ab455f3b6e6bbc68448f7b95b1e75f8"
+"bytes": 11748,
+"sha256": "5a1bec1679510c69f9323cc87f1a0aba624842083f62b88b18484c3d21cec105"
+},
+"station-moments.js": {
+"bytes": 5331,
+"sha256": "9442aef7d41b74ae22f6a25b94d3c6efbbba8218151894d0f0635d528e4d8fdb"
 },
 "station-scale.js": {
-"bytes": 6208,
-"sha256": "b2fd20529978bc630ba9c409ba589577f7acb83600fe219824e85e3ea76a70b0"
+"bytes": 6511,
+"sha256": "4464ff33e59e5d351a8409cb49f5ed729a31df1e7b2ab90b7f473b17716a3dd4"
 },
 "station-telescope.js": {
 "bytes": 8885,
 "sha256": "34bf26608d591a39699585e175c4de133642006edd5b9567fa68961551d5424c"
 },
 "station-timenpc.js": {
-"bytes": 6872,
-"sha256": "290408f858ed241a8fa61cf50a1ec1e724a6ef86572acb9fdffd61463234a616"
+"bytes": 7143,
+"sha256": "70b22b1d354172470545719d827c5dc91f4ba2d648dbf5d4c23d3dd874ea5f11"
 },
 "stations-kit.js": {
 "bytes": 1563,
 "sha256": "28d6407d34a516b4d3cf3973ee7b94c0fe7cbc96a9d9903dfab8ed5886f529ba"
 },
 "stations.css": {
-"bytes": 6381,
-"sha256": "c24d4491d974a5f4bf4c3d72bb8cba2eebfb44ec6e6d4527b2ad45eb471b2e4f"
+"bytes": 7185,
+"sha256": "0c7b713fd8b2daff68756a0d907becea0d4d1346746afcc35886d7a0b23eecbd"
 },
 "study-room.html": {
-"bytes": 8274,
-"sha256": "2df34dae5f9722b8f8d15bead65e6747007d1b875fce93c66666039eb1d9bbdc"
+"bytes": 8354,
+"sha256": "6106f404bb327011a3aacd90817710878a95c121d8d61bf0a83fa25b3e782d4e"
 },
 "study-room.js": {
-"bytes": 12632,
-"sha256": "ccaf05cd5333b2f191981df27f7eab5afade57f689f2601a585297c812c29c03"
+"bytes": 13078,
+"sha256": "387c0cdcce4b0f5b4bbfc8e4992aba5f3421b88a1588f12afc718cdee71facf5"
 },
 "style.css": {
 "bytes": 160375,
@@ -5987,8 +6031,8 @@
 "sha256": "487fe3f6b477dfcc0ace10e1307b952b4a4b7383e1528d1b787b3011056fedd5"
 },
 "time-machine.html": {
-"bytes": 15411,
-"sha256": "a377439795af89b1f60d81579cf3a1763da67cebc8f5b1b64c5c8c3f10906b38"
+"bytes": 15502,
+"sha256": "800d6f93fa17c26c3fd7b936ef9caf659db13b9f0202910ecc6f1d9fe46f4590"
 },
 "time-oldest-buildings-data.js": {
 "bytes": 24341,
