@@ -3638,6 +3638,9 @@ const PATCH_NOTES = [
       "Each festival room has its own Festival Keeper curator and a Blender diorama of its own: a carved jack-o’-lantern, red lanterns, mooncakes beside a full moon, bowls of Holi colour, white Bon lanterns, a calavera on an ofrenda with marigolds, a nine-branched Hanukkah menorah, and a globe for World Festivals.",
       "The Psychology & Cognitive Illusions Lab adds the Ames room, its eleventh illusion: look through the peephole at a small person and a giant, then press “Show the truth” to see the room’s real slanting floor plan and the two people side by side at the same height.",
       "Antiquities & Sculptures in the World Museum gallery grows to 18 objects with the Lion-man of Hohlenstein-Stadel, the Sutton Hoo helmet, the Moai of Rapa Nui and the Benin Bronzes, in the order they were made: the ivory Lion-man, carbon-dated to between 35,000 and 41,000 years old, now opens the gallery.",
+      "Every country\u2019s Research Log now shows, under The Land of \u2026, the country\u2019s own outline as it sits on the map, drawn true to shape at its latitude from Natural Earth, with a scale bar and a small world map marking where it is. The smallest countries, Monaco, Vatican City, San Marino and Liechtenstein, are shown among their neighbours.",
+      "Australia is back on the world maps of the Conquerors room and the animal atlas, and animal ranges name it as Australia: a tiny Australian island territory, Ashmore and Cartier Islands, had been drawn and named in its place.",
+      "Photographs and figures further down a page now appear as you scroll to them; in current browsers they had stayed hidden.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."
     ]
   },

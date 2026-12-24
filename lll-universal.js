@@ -43,7 +43,7 @@
   var css = '.t12-rv{clip-path:inset(0 0 100% 0)}.t12-rv.t12-in{clip-path:inset(0 0 0 0);transition:clip-path .7s cubic-bezier(.77,0,.175,1)}@media print{.t12-rv{clip-path:none!important}}';
   function start() {
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('t12-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px', threshold: 0.12 });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('t12-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -6% 0px', threshold: 0 });   // threshold 0: the figure's own clip-path makes its visible ratio 0, so any higher threshold never fires and the figure stays hidden
     var vh = window.innerHeight || 800;
     [].slice.call(document.querySelectorAll('main img, main figure, main picture')).forEach(function (el) {
       if (el.closest('figure') && el.tagName !== 'FIGURE') return;          // the figure reveals as one piece

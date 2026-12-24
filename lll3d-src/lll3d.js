@@ -136,7 +136,7 @@ function roam(opts) {
   const Dlg = X.Roam.Dialogue, dlg = Dlg(host);
   const prompt = document.createElement('button'); prompt.type = 'button'; prompt.className = 'lllx-prompt'; prompt.hidden = true; host.appendChild(prompt);
   const live = document.createElement('div'); live.className = 'lllx-sr'; live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); host.appendChild(live);
-  const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'Drag to look around · W A S D or tap to walk · E to talk'; host.appendChild(hint);
+  const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'W/S or ↑↓ walk · A/D step aside · ← → or drag to turn · Shift to run · E to talk'; host.appendChild(hint);
   host.classList.add('lll3d-on');
   const solids = opts.solids || [];
   const ground = opts.groundY || (() => 0);
@@ -240,7 +240,10 @@ function roam(opts) {
   }
   function stepMove(dt) {
     let ix = 0, iy = 0;
-    if (keys.ArrowLeft || keys.a) ix -= 1; if (keys.ArrowRight || keys.d) ix += 1; if (keys.ArrowUp || keys.w) iy += 1; if (keys.ArrowDown || keys.s) iy -= 1;
+    // T34 controls: arrows and Q/R turn the camera smoothly while held; A/D step aside; W/S and up/down walk; Shift runs
+    const turn = ((keys.ArrowLeft || keys.q) ? 1 : 0) - ((keys.ArrowRight || keys.r) ? 1 : 0);
+    if (turn) { camS.yaw += turn * 2.1 * dt; hint.classList.add('gone'); }
+    if (keys.a) ix -= 1; if (keys.d) ix += 1; if (keys.ArrowUp || keys.w) iy += 1; if (keys.ArrowDown || keys.s) iy -= 1;
     let dx = 0, dy = 0;
     if (ix || iy) {
       target = null; pendingUse = null;
@@ -252,7 +255,7 @@ function roam(opts) {
     }
     P.moving = !!(dx || dy);
     if (P.moving) {
-      const m = Math.hypot(dx, dy) || 1, vx = dx / m * speed * dt, vy = dy / m * speed * dt;
+      const run = keys.Shift ? 1.75 : 1, m = Math.hypot(dx, dy) || 1, vx = dx / m * speed * run * dt, vy = dy / m * speed * run * dt;
       let moved = false;
       if (!blocked(P.x + vx, P.y)) { P.x += vx; moved = true; }
       if (!blocked(P.x, P.y + vy)) { P.y += vy; moved = true; }
@@ -369,12 +372,12 @@ function roam(opts) {
   cv.addEventListener('wheel', e => { e.preventDefault(); camS.dist = Math.max(camS.minD, Math.min(camS.maxD, camS.dist * (e.deltaY > 0 ? 1.1 : 0.9))); }, { passive: false });
   if (!cv.hasAttribute('tabindex')) cv.setAttribute('tabindex', '0');
   cv.style.outline = 'none';
+  cv.dataset.walk = '1';   // lll-universal.js routes the keyboard here while this room is on screen: no click needed to start walking
   cv.addEventListener('keydown', e => {
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
     if (dlg.isOpen()) return;
-    if (/^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown|w|a|s|d)$/.test(k)) { keys[k] = true; e.preventDefault(); hint.classList.add('gone'); }
+    if (/^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown|w|a|s|d|q|r|Shift)$/.test(k)) { keys[k] = true; e.preventDefault(); hint.classList.add('gone'); }
     else if (k === 'e' || k === 'Enter' || k === ' ') { e.preventDefault(); if (near) use(near); }
-    else if (k === 'q') { camS.yaw += 0.35; } else if (k === 'r') { camS.yaw -= 0.35; }
   });
   cv.addEventListener('keyup', e => { const k = e.key.length === 1 ? e.key.toLowerCase() : e.key; delete keys[k]; });
   cv.addEventListener('blur', () => { keys = {}; });

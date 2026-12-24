@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1670,
+"count": 1673,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1522,6 +1522,10 @@
 "bytes": 1400,
 "sha256": "21035512362b149d33dd3f8e982611b55373cc0e039ae910ac2570df47070c9e"
 },
+"country-shapes-data.js": {
+"bytes": 348725,
+"sha256": "fe9aa885cc4a11058a45e8a0ad86189fe6958a64717c5a0e2580df53454312da"
+},
 "cricket.html": {
 "bytes": 15377,
 "sha256": "6ced1391719f716e9a4d10f4da8bb886d7593b05ec6061b92e6592212084ea8e"
@@ -1579,8 +1583,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 753724,
-"sha256": "7ede005b17697a7315132d4cc7438d604289b35f9bc7d69be3c68851a161ca8c"
+"bytes": 754449,
+"sha256": "edd1bc261b8dae7c79f16893dc8e5bbf96fdd49b5877cb45a3039be9f5807b95"
 },
 "departures.html": {
 "bytes": 8247,
@@ -2195,8 +2199,8 @@
 "sha256": "9e98211fafd9d189d3da21f41129e83c57ea2430ff98f26f6529ac75f3f2430d"
 },
 "fieldnotes.js": {
-"bytes": 21441,
-"sha256": "b7330d28e4ebcbd02bef682af06fc0eedb2f28bbab71877a0e78f739d0d8a971"
+"bytes": 21461,
+"sha256": "8c213e3f2a9440f5fa1053df8b2c5e30f7cccb5fe81a8ff3641a298ab46e5516"
 },
 "fifa-wc-data.js": {
 "bytes": 13311,
@@ -2912,7 +2916,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "e909beb649295ec35666997128c443d24ad16405632c40c96eeb97649aab2c22"
+"sha256": "081f7d850ddb705ab712aaea2d69fec3aa5a6870e47c830f0439dc424f8075e2"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2937,6 +2941,14 @@
 "lll-country-links.js": {
 "bytes": 1151,
 "sha256": "fa9c5eb75a81e96feb8978a5f65bc2185c95b68f616d67d0c79869bd173ce1e1"
+},
+"lll-country-shape.css": {
+"bytes": 2277,
+"sha256": "822a996f45db990b1347d13a334c794f6d0625a92e4f7dd0e4141343ed20853e"
+},
+"lll-country-shape.js": {
+"bytes": 4034,
+"sha256": "8cc2a5ad1a5938792ba159782e576f4ea2559013dcf3b130af8c832ba758cfe8"
 },
 "lll-creature3d.js": {
 "bytes": 77729,
@@ -3087,8 +3099,8 @@
 "sha256": "089ae48dfdbf9fd5b388e219a96af04f7a5a11ac3153df2a47dbe08d2f70ae23"
 },
 "lll-slot-paths.js": {
-"bytes": 874638,
-"sha256": "a31422b1be20989cb71bd49d399c3d0b7bfd36db0de6c9999881f78c616cd922"
+"bytes": 865278,
+"sha256": "e402881a69cc4c4f27363b0d15043c6687e855d0a0178cae7b089f2bd258cb48"
 },
 "lll-smart-fit.js": {
 "bytes": 11407,
@@ -3163,8 +3175,8 @@
 "sha256": "5ed3029e7dd930b4421f15f29aa10a380a4118d078846f16aac27c195cd356e3"
 },
 "lll-universal.js": {
-"bytes": 18870,
-"sha256": "55ace53f6f8471f8b5d38984e53c8aa3f68e53de548a8dd4aaadcc6c3f9d692f"
+"bytes": 19003,
+"sha256": "8fab1e7aeb04f9942456ace3261adf2ac369c714c135e62ad4c308b73ac7b523"
 },
 "lll-verified-polish.js": {
 "bytes": 2267,
@@ -5187,8 +5199,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 13876492,
-"sha256": "2a2f2ad5b8eba606a9400ce713876bb1daeb0d5d79f9a8b59e807049b504d90e"
+"bytes": 13874906,
+"sha256": "86bc87633380c9ca82661b52331a16c9c009a26c97dc7411b31a6604e96195a4"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5363,8 +5375,8 @@
 "sha256": "2c6b4edd00c0258b39d1ae77e66f937a79133dd4ae60f50e29f052e231874973"
 },
 "research-log.html": {
-"bytes": 8263,
-"sha256": "d95f8d0f0f63072d1ab6376d001da3d503458be46b20748f89cc73d19355d588"
+"bytes": 8405,
+"sha256": "29be2c710051e9d48b646ce32f5f9dda4a9fa2203cdbc1011684ccc3e30f30d2"
 },
 "research-walk.css": {
 "bytes": 1238,
@@ -6623,8 +6635,8 @@
 "sha256": "45af8af9371cef13b24a5560e3782d211c5841a5b9bc76cb7d834bc5139f25c5"
 },
 "world-map-data.js": {
-"bytes": 242799,
-"sha256": "a66bd868dc2b048939901b33a1a43e8178734ee4e80c7fa9a0a33d569265636c"
+"bytes": 250355,
+"sha256": "4bc7743ab288fc5751eedd00f53fa14d7665e7fa3157ac3258ded40fc1c4c042"
 },
 "world-rally.html": {
 "bytes": 14682,

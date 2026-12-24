@@ -13,6 +13,7 @@ rows=[r for r in m['rows'] if r['section'] not in('Gallery','Musical posters','L
 _fs=json.loads(subprocess.check_output(['node','qa/figure-slots.js']))
 _drop=set(_fs['drop'])
 rows=[r for r in rows if os.path.basename(r['path']) not in _drop and not re.match(r'^(country-)?[a-z]{2}-history\.jpg$',os.path.basename(r['path']))]
+rows=[r for r in rows if not re.match(r'^country-[a-z]{2}-landscape\.jpg$',os.path.basename(r['path']))]   # T34: The Land of ... now draws the country's outline from Natural Earth (lll-country-shape.js); no landscape photo slot
 _valid={a_[4] for a_ in _fs['add']}
 rows=[r for r in rows if not (os.path.basename(r['path']).startswith('notes-') and re.search(r'\((left|right)\)',r['subject'],re.I) and os.path.basename(r['path']) not in _valid)]   # split (left)/(right) slots from older builds
 rows=[r for r in rows if not (re.match(r'^country-[a-z]{2}-wildlife-',os.path.basename(r['path'])) and r['subject'].startswith('Wildlife:'))]   # one .jpg per species now (qa/build-animal-canon.py)

@@ -92,7 +92,7 @@
 
     // Land
     const L = d.land || {};
-    if (L.facts) sec('land', `The Land of ${esc(N)}`, countryImage('landscape','Landscape of '+N) + facts(L.facts) +
+    if (L.facts) sec('land', `The Land of ${esc(N)}`, (window.lllCountryShape ? window.lllCountryShape(code, N) : '') + facts(L.facts) +
       (L.shape ? `<h3>📐 Shape of the Country</h3>${typeof L.shape === 'string' ? paragraph(L.shape) : paragraph(L.shape.text) + facts(Object.fromEntries(Object.entries(L.shape).filter(([k]) => k !== 'text')))}` : '') +
       (L.geography ? `<h3>🏔️ Geography &amp; Landscape</h3><p>${esc(L.geography)}</p>` : '') +
       (L.regions ? `<h3>🌎 Major Regions</h3>${descriptiveEntries(L.regions, r => `<li><strong>${esc(r[0])}</strong> — ${esc(r[1])}</li>`)}` : '') +

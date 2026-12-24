@@ -1,0 +1,31 @@
+/* T34: country outline figure (lll-country-shape.js) */
+.lll-country-shape{margin:18px 0 22px;padding:18px 18px 14px;border:1px solid rgba(216,180,106,.28);border-radius:16px;
+  background:radial-gradient(120% 90% at 30% 20%,#1a2440 0%,#10162a 62%,#0b1020 100%);box-shadow:inset 0 1px 0 rgba(255,236,190,.06),0 14px 34px -18px rgba(0,0,0,.7)}
+.lcs-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,240px);gap:18px;align-items:end}
+.lcs-shape{width:100%;height:auto;max-height:340px;display:block;overflow:visible}
+.lcs-dot{fill:rgba(216,180,106,.16)}
+.lcs-land{stroke:none}
+.lcs-edge{fill:none;stroke:rgba(255,238,196,.75);stroke-width:.9;stroke-linejoin:round}
+.lcs-scale path{stroke:#cdb98a;stroke-width:1.2;fill:none;vector-effect:non-scaling-stroke}
+.lcs-scale text{fill:#cdb98a;font:600 9px/1 system-ui,sans-serif;letter-spacing:.04em}
+.lcs-loc{width:100%;height:auto;display:block;border-radius:8px}
+.lcs-loc-sea{fill:#0d1426;stroke:rgba(216,180,106,.2)}
+.lcs-loc-land{fill:#2a3656}
+.lcs-loc-hit{fill:#e7c57e;stroke:#f6e2b4;stroke-width:.4}
+.lcs-loc-ring{fill:none;stroke:#e7c57e;stroke-width:1.4}
+.lll-country-shape figcaption{margin-top:12px;color:#c9d2e6;font-size:.92rem;line-height:1.5}
+.lll-country-shape figcaption strong{color:#f1dca8;font-weight:700;margin-right:4px}
+.lll-country-shape figcaption small{display:block;margin-top:4px;color:#8f9bb8;font-size:.78rem}
+@media (max-width:640px){.lcs-stage{grid-template-columns:1fr}.lcs-loc{max-width:260px}}
+@media (prefers-reduced-motion:no-preference){
+  .lll-country-shape .lcs-edge{stroke-dasharray:1;stroke-dashoffset:1;animation:lcs-draw 1.4s cubic-bezier(.77,0,.175,1) .1s forwards}
+  .lll-country-shape .lcs-land{opacity:0;animation:lcs-fill .6s cubic-bezier(.23,1,.32,1) .9s forwards}
+  .lcs-loc-ring{transform-box:fill-box;transform-origin:center;animation:lcs-ping 2.6s ease-out infinite}
+}
+@keyframes lcs-draw{to{stroke-dashoffset:0}}
+@keyframes lcs-fill{to{opacity:1}}
+@keyframes lcs-ping{0%{opacity:1;transform:scale(.7)}70%,100%{opacity:0;transform:scale(1.8)}}
+.lcs-sea{fill:#0e1830}
+.lcs-nb{fill:#2a3656;stroke:rgba(201,210,230,.35);stroke-width:.5;stroke-linejoin:round}
+.lcs-pin{fill:none;stroke:#f1d79c;stroke-width:1.4}
+.lcs-loc-dot{fill:none;stroke:#e7c57e;stroke-width:1.2}
