@@ -3641,6 +3641,8 @@ const PATCH_NOTES = [
       "Every country\u2019s Research Log now shows, under The Land of \u2026, the country\u2019s own outline as it sits on the map, drawn true to shape at its latitude from Natural Earth, with a scale bar and a small world map marking where it is. The smallest countries, Monaco, Vatican City, San Marino and Liechtenstein, are shown among their neighbours.",
       "Australia is back on the world maps of the Conquerors room and the animal atlas, and animal ranges name it as Australia: a tiny Australian island territory, Ashmore and Cartier Islands, had been drawn and named in its place.",
       "Photographs and figures further down a page now appear as you scroll to them; in current browsers they had stayed hidden.",
+      "Walkable rooms take the keyboard as soon as they are on screen, with no click needed first. In the 3D rooms W and S (or the up and down arrows) walk, A and D step aside, the left and right arrows (or Q and R) turn the camera smoothly while held, and Shift runs; dragging still looks around.",
+      "The Photo Checker gains an Invalid list beside Missing: photos from a curator\u2019s folder that fit no slot, or could not be read, each with the closest slot name to rename it to.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."
     ]
   },

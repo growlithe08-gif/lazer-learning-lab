@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1673,
+"count": 1674,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1583,8 +1583,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 754449,
-"sha256": "edd1bc261b8dae7c79f16893dc8e5bbf96fdd49b5877cb45a3039be9f5807b95"
+"bytes": 754939,
+"sha256": "1d2b155f8f3231299251404840e049314ebe1cb79edfe0782474d1b95122166a"
 },
 "departures.html": {
 "bytes": 8247,
@@ -1987,8 +1987,8 @@
 "sha256": "bc1876c46068f0dcd0ed5e0264159d84e7cd6a27b511e6f6bf982a2a47ea8dce"
 },
 "explorer-roam.js": {
-"bytes": 13444,
-"sha256": "a2f8eb0480ec17f9939efd76b74120723b46e5f19aab49214537fec123c33a38"
+"bytes": 13571,
+"sha256": "c07184646628fcc6f0051c02b5d5dab3fc40144ba1f55ec731ce7c27151471b6"
 },
 "explorer.css": {
 "bytes": 7262,
@@ -2895,8 +2895,8 @@
 "sha256": "ad557ca6ebd120404f90e32787ceaa8fe19915677e9b6c5cbaf25e691336cd74"
 },
 "lll-campus-walk.js": {
-"bytes": 28795,
-"sha256": "86b11509f792d08697ffabe63e738718522f629a7c23e58fc7b0c99ad8681f2e"
+"bytes": 28924,
+"sha256": "053efcdbd22dd0a57144c602d6d0fc7d1a89801c5f58bf3af9021ee032d79f75"
 },
 "lll-campus.css": {
 "bytes": 6854,
@@ -2916,7 +2916,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "081f7d850ddb705ab712aaea2d69fec3aa5a6870e47c830f0439dc424f8075e2"
+"sha256": "876854e307188bd1e9afd633ed2f8910d7781692acd9389d9c816453a6d3199c"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3175,8 +3175,8 @@
 "sha256": "5ed3029e7dd930b4421f15f29aa10a380a4118d078846f16aac27c195cd356e3"
 },
 "lll-universal.js": {
-"bytes": 19003,
-"sha256": "8fab1e7aeb04f9942456ace3261adf2ac369c714c135e62ad4c308b73ac7b523"
+"bytes": 21333,
+"sha256": "507f94aabf550f0045d77417731675c4f471169e4ea1d0b4e39fefa47890de88"
 },
 "lll-verified-polish.js": {
 "bytes": 2267,
@@ -3215,8 +3215,8 @@
 "sha256": "ae302671d73aa7211800c79ca54c9272a2aa9207dfc2b2ad440cd4401622a789"
 },
 "lll3d.js": {
-"bytes": 765959,
-"sha256": "528a0c1c6d7f79650ab364f84d3c39aa58667e6426a8948fee0cc42616a43ea4"
+"bytes": 766094,
+"sha256": "28df52caa3d7b3bc618f67c9bd4c236385b5117dea7b44ca07acfa3e80eea9bd"
 },
 "lost-worlds-explorer.js": {
 "bytes": 2741,
@@ -5198,9 +5198,13 @@
 "bytes": 1831715,
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
+"photo-checker-invalid.js": {
+"bytes": 3591,
+"sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
+},
 "photo-checker-manifest.js": {
-"bytes": 13874906,
-"sha256": "86bc87633380c9ca82661b52331a16c9c009a26c97dc7411b31a6604e96195a4"
+"bytes": 13928741,
+"sha256": "8c5934b400b67aa34affc16b6f101a700dafe0803442a845859f011e7a186862"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5211,8 +5215,8 @@
 "sha256": "f9ce0d2425bba7a0657701d671afe2520cf5dabad6578814491a9223f4ededd5"
 },
 "photo-checker.html": {
-"bytes": 16128,
-"sha256": "da48ed294af2e7f8777a9e25f9399b6dd7543bb93e9843c8cfbcd65b73b4e297"
+"bytes": 16182,
+"sha256": "cb22970553bbdb6d42685fbbbbab593b08268a3d55fd2d745e06d9cb8b59f676"
 },
 "photo-checker.js": {
 "bytes": 18261,

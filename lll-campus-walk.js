@@ -229,6 +229,7 @@
 
     /* ---------- input ---------- */
     var keys = {};
+    cv.dataset.walk = '1';   /* T34: lll-universal.js routes the keyboard here while the campus is on screen; no click needed */
     cv.addEventListener('keydown', function (e) {
       var k = e.key.toLowerCase();
       if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', 'w', 'a', 's', 'd'].indexOf(k) >= 0) { keys[k] = 1; if (me) { me.tx = null; me.then = null; } e.preventDefault(); kick(); }

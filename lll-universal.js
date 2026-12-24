@@ -209,3 +209,36 @@
     if (window.LLL_BLENDER) go(); else { var m = document.createElement('script'); m.src = 'lll-blender-models.js'; m.onload = go; m.onerror = go; document.head.appendChild(m); }
   };
 })();
+
+/* T34 walk keys: rooms you can walk in (canvas[data-walk]) take the keyboard as soon as they are on screen, so nobody has to
+   click the room first. Keys go to the walk canvas that fills most of the screen, unless the visitor is typing in a field,
+   a dialog or menu has focus, or a modifier key (Ctrl, Alt, Cmd) is held. A walk canvas that has focus already gets its keys. */
+(function () {
+  'use strict';
+  var WALK = /^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown|w|a|s|d|q|r|e|Enter| |Shift)$/;
+  function typing(t) { return t && t.closest && t.closest('input,textarea,select,[contenteditable=""],[contenteditable="true"],dialog[open],[role="dialog"],[role="menu"]'); }
+  function active() {
+    var best = null, bestA = 0, vh = innerHeight, vw = innerWidth, list = document.querySelectorAll('canvas[data-walk]');
+    for (var i = 0; i < list.length; i++) {
+      var r = list[i].getBoundingClientRect(), w = Math.min(r.right, vw) - Math.max(r.left, 0), h = Math.min(r.bottom, vh) - Math.max(r.top, 0);
+      if (w <= 0 || h <= 0) continue;
+      var a = w * h; if (a > bestA && h >= Math.min(r.height, vh) * 0.5) { bestA = a; best = list[i]; }
+    }
+    return best;
+  }
+  var held = null;
+  function route(e) {
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target, k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (!WALK.test(k)) return;
+    if (t && t.matches && t.matches('canvas[data-walk]')) return;   // focused room: its own listener has it
+    if (typing(t) || (t && t.closest && t.closest('button,a,summary,[role="button"],[role="tab"],[role="slider"]') && (k === 'Enter' || k === ' '))) return;
+    var cv = e.type === 'keyup' ? (held || active()) : active(); if (!cv) return;
+    if (e.type === 'keydown') held = cv;
+    var ev = new KeyboardEvent(e.type, { key: e.key, code: e.code, shiftKey: e.shiftKey, repeat: e.repeat, bubbles: false, cancelable: true });
+    if (!cv.dispatchEvent(ev)) e.preventDefault();   // the room used the key (no page scroll while walking)
+  }
+  document.addEventListener('keydown', route);
+  document.addEventListener('keyup', route);
+  addEventListener('blur', function () { var l = document.querySelectorAll('canvas[data-walk]'); for (var i = 0; i < l.length; i++) l[i].dispatchEvent(new Event('blur')); held = null; });
+})();

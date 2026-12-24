@@ -121,6 +121,7 @@
     });
     if (!cv.hasAttribute('tabindex')) cv.setAttribute('tabindex', '0');   /* a canvas is only focusable with a tabindex; without it arrow keys and E never reached the room */
     cv.style.outline = 'none';
+    cv.dataset.walk = '1';   /* T34: lll-universal.js routes the keyboard here while the room is on screen; no click needed */
     cv.addEventListener('keydown', function (e) {
       var k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
       if (dlg.isOpen()) return;

@@ -21,6 +21,8 @@ Updated 24 December 2026 (session time). Read this before anything else in a new
    - **Play mode:** no seat choice. Race, box renowned fighters (the player chooses), or play football with EA-style control of whoever has or is nearest the ball; the same for other ball games.
    - **Also:** chess, Olympics, cycling, and so on.
 7. **Rendering quality on all models (R1).** Procedural textures, ambient occlusion, planar reflections, displacement mapping, alpha masks and texture splatting. Water scenes such as the aquarium get caustics and volumetric lighting; deep-sea scenes get emissive materials and bioluminescence. Planned as phase R1 in the three.js engine (`lll3d-src`) and the Blender renders (`qa/blender/t16`, `t21`), ahead of the Sports Arena, which reuses it.
+8. **Festive environments.** Every festival gets its own 3D environment. Christmas: snow falls and builds up on roofs, ledges and the ground (accumulation on upward-facing surfaces, growing over time), under true winter light (low cold sun or moonlight against warm windows and lamps). Other festivals get their own: Halloween fog and lanterns, Lunar New Year lanterns, the Mid-Autumn full moon, Holi powder clouds, Obon floating lanterns, Día de los Muertos marigolds and candles.
+9. **A Four Seasons room** in the Earth and nature wing: one scene cycling spring, summer, autumn and winter (foliage, light, weather, sky), plus the science of axial tilt.
 6. **All progress is stamped Week of December 30, 2026.**
    - The December 23 entry stays as last week's record.
    - "Read 23 December 2026" source dates stay, because they are true.
