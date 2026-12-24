@@ -510,7 +510,7 @@
       var v = toV(z.x + z.w / 2, z.y + z.hh / 2); m.position.set(v.x, -.06, v.z); m.receiveShadow = true; sc.add(m);
     });
     var gv = toV(GARDEN.x + GARDEN.w / 2, GARDEN.y + GARDEN.h / 2), gm = new T.Mesh(new T.BoxGeometry(U(GARDEN.w), .12, U(GARDEN.h)), k.toon('turf', '#4f9a4a')); gm.position.set(gv.x, -.06, gv.z); gm.receiveShadow = true; sc.add(gm);
-    var under = new T.Mesh(new T.BoxGeometry(U(WORLD.w) + 2, .5, U(WORLD.h) + 2), k.toon('roof', '#1a2342')); under.position.set(0, -.4, 0); sc.add(under);
+    var under = new T.Mesh(new T.BoxGeometry(U(WORLD.w) + 2, .5, U(WORLD.h) + 2), k.toon('turf', '#5a9a4c')); under.receiveShadow = true; under.position.set(0, -.4, 0); sc.add(under);
     var paveM = k.toon('path', '#dcc79e'), avM = k.toon('stone', '#cdbb94'), tunM = k.toon('stone', '#2f6f88'), plazaM = k.toon('stone', '#e3d9c6');
     streets.forEach(function (st) {
       var m = new T.Mesh(new T.BoxGeometry(U(st.w), .06, U(st.h)), st.kind === 'avenue' ? avM : st.kind === 'tunnel' ? tunM : st.kind === 'plaza' ? plazaM : paveM);
@@ -526,11 +526,23 @@
       var rv = toV(p.x + PW / 2, p.top ? p.y + PH - 4 : p.y + 4); mtx.makeTranslation(rv.x, .48, rv.z); rail.setMatrixAt(i, mtx);
     });
     pl.receiveShadow = true; sc.add(pl); sc.add(rail);
-    /* trees (instanced cones on trunks) */
-    var tr = decor.trees, trunkG = new T.CylinderGeometry(.08, .11, .6, 6), crownG = new T.ConeGeometry(.55, 1.4, 8);
-    var trunks = new T.InstancedMesh(trunkG, k.toon('wood', '#5a3a1c'), tr.length), crowns = new T.InstancedMesh(crownG, k.toon('leaf', '#ffffff'), tr.length);
-    tr.forEach(function (t0, i) { var v = toV(t0.x, t0.y), sc0 = Math.max(.7, Math.min(1.8, (t0.r || 16) / 16)); mtx.makeScale(sc0, sc0, sc0).setPosition(v.x, .3 * sc0, v.z); trunks.setMatrixAt(i, mtx); mtx.makeScale(sc0, sc0, sc0).setPosition(v.x, (.6 + .7) * sc0, v.z); crowns.setMatrixAt(i, mtx); crowns.setColorAt(i, col.set(t0.z === 2 ? '#3f8a6f' : t0.z === 1 ? '#97b040' : t0.z === 8 ? '#3f3f8a' : '#2f7a46')); });
-    trunks.castShadow = crowns.castShadow = true; sc.add(trunks); sc.add(crowns);
+    /* trees (instanced): layered pines in the cold zones, full round crowns elsewhere, flat-topped acacias on the savanna */
+    function crown(kind) {
+      var gs = [], put = function (g, x, y, z) { g = g.index ? g.toNonIndexed() : g; g.deleteAttribute('uv'); g.translate(x, y, z); gs.push(g); }, rk = function (r0, sd) { return k.fx && !LOWT ? k.fx.rock(r0, sd, 2) : new T.IcosahedronGeometry(r0, 1); };
+      if (kind === 'pine') [[.62, .8, 0], [.5, .72, .38], [.36, .62, .76], [.2, .42, 1.12]].forEach(function (q) { put(new T.ConeGeometry(q[0], q[1], 10), 0, .1 + q[2], 0); });
+      else if (kind === 'flat') [[.62, 0, .5, 0], [.5, .42, .42, .1], [.48, -.42, .44, -.12], [.4, .05, .62, -.3]].forEach(function (q, i) { var g = rk(q[0], i * 5 + 2); g.scale(1, .42, 1); put(g, q[1], q[2], q[3]); });
+      else [[.52, 0, .42, 0], [.38, .34, .3, .14], [.38, -.32, .34, -.1], [.34, .04, .34, .36], [.36, -.04, .74, -.06]].forEach(function (q, i) { put(rk(q[0], i * 7 + 3), q[1], q[2], q[3]); });
+      return k.merge(gs);
+    }
+    var LOWT = !k.fx || k.fx.tier === 'low', tr = decor.trees, sets = { pine: [], flat: [], round: [] }; tr.forEach(function (t0) { sets[t0.z === 2 || t0.z === 6 || t0.z === 10 ? 'pine' : t0.z === 1 || t0.z === 9 ? 'flat' : 'round'].push(t0); });
+    var quat = new T.Quaternion(), UPV = new T.Vector3(0, 1, 0), trunkG = new T.CylinderGeometry(.07, .12, .8, 9); trunkG.translate(0, .4, 0);
+    Object.keys(sets).forEach(function (kind) {
+      var L = sets[kind]; if (!L.length) return; var trunks = new T.InstancedMesh(trunkG, k.toon('wood', '#6a4526'), L.length), crowns = new T.InstancedMesh(crown(kind), k.toon('leaf', '#ffffff'), L.length), R = rng(77);
+      L.forEach(function (t0, i) { var v = toV(t0.x, t0.y), s0 = Math.max(.85, Math.min(1.9, (t0.r || 16) / 14)) * (.85 + R() * .35), py = v.clone(); quat.setFromAxisAngle(UPV, R() * 6.28);
+        mtx.compose(py, quat, new T.Vector3(s0, s0 * (kind === 'flat' ? 1.5 : 1), s0)); trunks.setMatrixAt(i, mtx); py.y = s0 * (kind === 'pine' ? .5 : kind === 'flat' ? .75 : .62); mtx.compose(py, quat, new T.Vector3(s0, s0, s0)); crowns.setMatrixAt(i, mtx);
+        col.set(kind === 'pine' ? (t0.z === 2 ? '#3f8a6f' : '#2a6e50') : kind === 'flat' ? '#8aa53a' : t0.z === 8 ? '#2b7480' : ['#3b8a48', '#4e9c4a', '#2f7a46', '#6aa84a'][i % 4]); crowns.setColorAt(i, col); });
+      trunks.castShadow = crowns.castShadow = crowns.receiveShadow = true; sc.add(trunks); sc.add(crowns);
+    });
     /* warm lamps that travel with the explorer, so the cases in view are always lit */
     var lamps = [new T.PointLight('#ffe2b0', 26, 22, 1.6), new T.PointLight('#ffd7a0', 18, 18, 1.6)]; lamps.forEach(function (L) { sc.add(L); });
     /* ---------- T25: grand entrance gate, ticket booth and plaza ---------- */
@@ -581,7 +593,7 @@
        The nearest enclosures become real 3D exhibits: a barrier to suit the habitat (timber post-and-rail, a stone
        wall, or glass for water and night houses), habitat props (trees, boulders, a pool, perches) and every animal
        as a clay figure (the same Blender/clay render the Field Guide uses) standing and moving on the ground. */
-    var N = 10, CW = U(PW), CD = U(PH), pool = [], FL = .34;
+    var LOWQ = !k.fx || k.fx.tier === 'low', N = LOWQ ? 8 : 12, MAXA = LOWQ ? 5 : 8, CW = U(PW), CD = U(PH), pool = [], FL = .34;
     var BARRIER = { 0: 'timber', 1: 'timber', 2: 'stone', 3: 'glass', 4: 'timber', 5: 'stone', 6: 'stone', 7: 'glass', 8: 'glass', 9: 'timber', 10: 'stone', 11: 'timber', 12: 'glass', 13: 'timber', 14: 'timber', 15: 'timber', 16: 'stone', 17: 'timber', 18: 'stone', 19: 'glass' };
     var TREE = { 0: 'round', 1: 'flat', 2: 'none', 3: 'none', 4: 'round', 5: 'cactus', 6: 'pine', 7: 'round', 8: 'shroom', 9: 'flat', 10: 'pine', 11: 'round', 12: 'round', 13: 'round', 14: 'round', 15: 'round', 16: 'cycad', 17: 'round', 18: 'cactus', 19: 'none' };
     var WATER = { 2: 1, 3: 1, 7: 1, 12: 1, 19: 1 };
@@ -623,53 +635,49 @@
         }
       }
       if (p.cat === 2 && k.fx && k.fx.tier !== 'low') { var ff = k.fx.plankton(CW - .8, 1.3, CD - .8, '#ffd36a', 40); ff.position.y = FL + .2; g.add(ff); }   /* the night house: warm glow-worms and fireflies */
-      var leafC = p.cat === 2 ? '#3f3f8a' : p.zone === 1 || p.zone === 9 ? '#7a9a3a' : '#2f7a46';
+      var leafC = p.cat === 2 ? '#2b7480' : p.zone === 1 || p.zone === 9 ? '#7a9a3a' : '#2f7a46';
       for (var i = 0, n = tr === 'none' ? 0 : 2 + Math.floor(R() * 2); i < n; i++) {
         var x = (-.4 + i * .4 + (R() - .5) * .15) * CW, z = back * CD * (.22 + R() * .12), sz = .8 + R() * .5;
         if (tr === 'cactus') { mesh(g, new T.CylinderGeometry(.12, .14, .9 * sz, 8), k.toon('leaf', '#3f8f4f'), x, FL + .45 * sz, z); mesh(g, new T.CylinderGeometry(.08, .08, .35 * sz, 8), k.toon('leaf', '#3f8f4f'), x + .18, FL + .55 * sz, z); continue; }
-        if (tr === 'shroom') { mesh(g, new T.CylinderGeometry(.06, .08, .5 * sz, 6), k.toon('stone', '#e8dcc8'), x, FL + .25 * sz, z); mesh(g, new T.SphereGeometry(.3 * sz, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), k.toon('glow', ['#9a7cff', '#5fe0b4', '#ff7ac8'][i % 3]), x, FL + .5 * sz, z); continue; }
+        if (tr === 'shroom') { mesh(g, new T.CylinderGeometry(.06, .08, .5 * sz, 6), k.toon('stone', '#e8dcc8'), x, FL + .25 * sz, z); mesh(g, new T.SphereGeometry(.3 * sz, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), k.toon('glow', ['#7ad0ff', '#5fe0b4', '#ffb87a'][i % 3]), x, FL + .5 * sz, z); continue; }
         mesh(g, new T.CylinderGeometry(.07, .1, .7 * sz, 6), k.toon('wood', '#5a3a1c'), x, FL + .35 * sz, z);
-        if (tr === 'pine') mesh(g, new T.ConeGeometry(.45 * sz, 1.3 * sz, 7), k.toon('leaf', '#1f5a46'), x, FL + 1.2 * sz, z);
-        else if (tr === 'flat') { var cr = mesh(g, new T.SphereGeometry(.7 * sz, 10, 6), k.toon('leaf', '#7a9a3a'), x, FL + .95 * sz, z); cr.scale.y = .3; }
+        if (tr === 'pine') mesh(g, crown('pine').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#2a6e50'), x, FL + .4 * sz, z);
+        else if (tr === 'flat') mesh(g, crown('flat').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#8aa53a'), x, FL + .5 * sz, z);
         else if (tr === 'cycad') for (var f = 0; f < 6; f++) { var fr = mesh(g, new T.BoxGeometry(.7 * sz, .04, .14), k.toon('leaf', '#2f8a3a'), x, FL + .75 * sz, z, f * Math.PI / 3); fr.rotation.z = .35; }
-        else { mesh(g, new T.IcosahedronGeometry(.5 * sz, 0), k.toon('leaf', leafC), x, FL + 1 * sz, z);
+        else { mesh(g, crown('round').scale(.95 * sz, .95 * sz, .95 * sz), k.toon('leaf', leafC), x, FL + .62 * sz, z);
           if (k.fx && k.fx.tier !== 'low') { var lc = k.fx.leafCards(1.25 * sz, leafC); lc.position.set(x, FL + 1.02 * sz, z); lc.rotation.y = R() * 3; g.add(lc); } }   /* R1: alpha-masked leaf cards soften the crown's outline */
       }
       for (var b = 0; b < 2 + Math.floor(R() * 2); b++) { var br = .18 + R() * .2, bg = k.fx && k.fx.tier !== 'low' ? k.fx.rock(br, p.idx * 7 + b, 2) : new T.DodecahedronGeometry(br, 0);   /* R1: displaced rock geometry */
         var bo = mesh(g, bg, k.toon('stone', p.zone === 5 || p.zone === 18 ? '#a37a4c' : '#7d7a72'), (R() - .5) * CW * .7, FL + .12, back * CD * (.05 + R() * .3)); if (!(k.fx && k.fx.tier !== 'low')) bo.scale.y = .7; }
       if (p.cat === 1) for (var pp = 0; pp < 2; pp++) { var px0 = (-.25 + pp * .5) * CW; mesh(g, new T.CylinderGeometry(.04, .05, 1.2, 6), k.toon('wood', '#5a3f24'), px0, FL + .6, back * CD * .2); mesh(g, new T.BoxGeometry(.7, .05, .05), k.toon('wood', '#5a3f24'), px0, FL + 1.15, back * CD * .2); }
       /* the enclosure board on the street side */
-      var lb = k.label(p.label, { size: 24, scale: .0075 }); lb.position.set(0, FL + 1.3, front); g.add(lb);
+      var lb = k.label(p.label, { size: 24, scale: .0075 }); lb.position.set(0, FL + 1.3, front); g.add(lb); k.bake(g);
       return g;
     }
-    /* animals: one sprite per agent, redrawn from the clay render when it turns or strides */
-    function animalSprite(o) {
-      var cv = document.createElement('canvas'); cv.width = 256; cv.height = 192;
-      var tex = new T.CanvasTexture(cv); tex.colorSpace = T.SRGBColorSpace;
-      var m = new T.SpriteMaterial({ map: tex, transparent: true, alphaTest: .08 }); m.__own = 1;
-      var s = new T.Sprite(m); s.center.set(.5, 22 / 192);
-      var size = o.sp.size || 1, ds = Math.min(2, 1.5 * size), kk = .78 * size / ds; s.scale.set(U(256 * kk), U(192 * kk), 1);
-      s.userData = { o: o, cv: cv, ctx: cv.getContext('2d'), tex: tex, ds: ds, dir: 0, last: -1 };
-      return s;
+    /* R2 animals: every animal is a jointed 3D model (ctx.creature). It turns toward where it walks, its feet follow the ground it
+       covers, birds open their wings to fly, fish and whales swim with the whole body, bats and sloths hang from the bough. */
+    function makeAnimal(o) {
+      var c = k.creature(o.sp.r, E.palFor(o.sp.r)); if (!c) return null;
+      var sz = .8 * Math.pow(o.sp.size || .85, 1.15) * (.94 + .12 * (((o.ph || 0) * 7.3) % 1));   /* the longest side of a model is 2.3 units */
+      c.obj.scale.setScalar(sz); c.sz = sz; c.o = o; c.yaw = (o.dir || 1) > 0 ? 0 : Math.PI; c.tilt = 0; return c;
     }
-    function drawAnimal(s, t) {
-      var d = s.userData, o = d.o, r = o.sp.r, c = d.ctx; d.dir = o.dir || 1; d.last = t;
-      c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, 256, 192); c.translate(128, 170); c.scale(d.ds * d.dir, d.ds * (o.sp.hang ? -1 : 1)); if (o.sp.hang) c.translate(0, -60); c.lineJoin = 'round';
-      var tm = RM ? 0 : o.t * (o.moving || o.sp.swim || o.sp.air ? 1.4 : .25), bob = o.moving && !o.sp.swim ? Math.sin(o.t * 6) * 1.2 : 0;
-      c.lllNoShadow = true; try { (E.DRAW[r[4]] || E.DRAW.small)(c, r, E.palFor(r), tm, bob); } catch (e) {} c.lllNoShadow = false; d.tex.needsUpdate = true;
-    }
-    function placeAnimal(s, p) {
-      var o = s.userData.o, sp = o.sp, depth = p.top ? (.12 + .76 * o.v) : (.88 - .76 * o.v), px = p.x + 18 + o.u * (PW - 36), py = p.y + depth * PH, v = toV(px, py), y = FL + .06;
-      if (sp.swim) y = FL + .25 + .5 * (.5 + .5 * Math.sin((o.ph || 0) + o.t * .8)); else if (sp.air) y = FL + (o.mode === 'fly' ? .9 : 1.18); else if (sp.hang) y = FL + 1.15;
-      s.position.set(v.x, y, v.z);
+    function placeAnimal(c, p, t, dt) {
+      var o = c.o, sp = o.sp, depth = p.top ? (.16 + .66 * o.v) : (.84 - .66 * o.v), v = toV(p.x + 26 + o.u * (PW - 52), p.y + depth * PH), y = FL + .06, m = c.obj, first = c.px == null;
+      var mode = sp.swim ? 'swim' : sp.hang ? 'hang' : sp.air && o.mode === 'fly' ? 'fly' : 'walk';
+      if (sp.swim) y = FL + .2 + .55 * (.5 + .5 * Math.sin((o.ph || 0) + (RM ? 0 : t * .5))); else if (sp.air) { y = FL + 1.19 + (mode === 'fly' ? .5 * Math.sin(Math.min(1, o.fl) * Math.PI) : 0); } else if (sp.hang) y = FL + 1.5;
+      if (first) { c.px = v.x; c.py = y; c.pz = v.z; }
+      var e = first ? 1 : Math.min(1, dt * 7), nx = c.px + (v.x - c.px) * e, ny = c.py + (y - c.py) * e, nz = c.pz + (v.z - c.pz) * e, dx = nx - c.px, dz = nz - c.pz, d = Math.hypot(dx, dz), sp0 = dt > 0 && !first ? d / dt : 0;
+      if (sp0 > .05) { var want = Math.atan2(-dz, dx), q = Math.atan2(Math.sin(want - c.yaw), Math.cos(want - c.yaw)), turn = Math.max(-1, Math.min(1, q)) * Math.min(1, dt * 5); c.yaw += turn; if (dt > 0) c.tilt += ((mode === 'fly' || mode === 'swim' ? turn / dt * .12 : 0) - c.tilt) * Math.min(1, dt * 4); }
+      c.px = nx; c.py = ny; c.pz = nz; m.position.set(nx, ny, nz); m.rotation.set(mode === 'hang' ? Math.PI : c.tilt, c.yaw, 0, 'YXZ');
+      c.update(RM ? 0 : t, RM ? 0 : dt, { v: RM ? 0 : sp0, mode: mode, scale: c.sz });
     }
     for (var i = 0; i < N; i++) pool.push({ g: null, pen: null, an: [] });
     function assign(it, p) {
       it.pen = p; it.g = buildPen(p); var v = toV(p.x + PW / 2, p.y + PH / 2); it.g.position.set(v.x, 0, v.z); sc.add(it.g);
-      var S0 = sim(p); it.an = S0.ag.slice(0, 8).map(function (o) { var s = animalSprite(o); sc.add(s); placeAnimal(s, p); drawAnimal(s, 0); return s; });
+      var S0 = sim(p); it.an = S0.ag.slice(0, MAXA).map(makeAnimal).filter(Boolean); it.an.forEach(function (c) { sc.add(c.obj); placeAnimal(c, p, 0, 0); });
     }
-    function release(it) { if (it.g) { sc.remove(it.g); dispose(it.g); } it.an.forEach(function (s) { sc.remove(s); s.userData.tex.dispose(); s.material.dispose(); }); it.g = null; it.pen = null; it.an = []; }
-    var lastPick = -1, rr = 0, lastMini = -1;
+    function release(it) { if (it.g) { sc.remove(it.g); dispose(it.g); } it.an.forEach(function (c) { sc.remove(c.obj); c.dispose(); }); it.g = null; it.pen = null; it.an = []; }
+    var lastPick = -1, lastMini = -1;
     k.tickers.push(function (t, dt) {
       if (!game) return; var P = game.player, pv = toV(P.x, P.y);
       if (t - lastMini > .2) { lastMini = t; try { drawMini(P, t); } catch (e) {} }
@@ -682,10 +690,7 @@
         var built = 0;
         near.forEach(function (p) { if (built >= 2 || pool.some(function (it) { return it.pen === p; })) return; var it = pool.filter(function (x) { return !x.pen; })[0]; if (!it) return; assign(it, p); built++; });
       }
-      var all = []; pool.forEach(function (it) { if (!it.pen) return; var S0 = sim(it.pen); if (!RM) S0.ag.forEach(function (o) { step(o, Math.min(.05, dt), t, S0); }); it.an.forEach(function (s) { placeAnimal(s, it.pen); all.push(s); }); });
-      /* redraw a few figures each frame: turned ones first, then striding ones in turn */
-      var budget = 4; all.forEach(function (s) { if (budget > 0 && (s.userData.o.dir || 1) !== s.userData.dir) { drawAnimal(s, t); budget--; } });
-      for (var j = 0; j < budget && all.length; j++) { rr = (rr + 1) % all.length; var s = all[rr]; if (s.userData.o.moving || s.userData.o.sp.swim || t - s.userData.last > 1.5) drawAnimal(s, t); }
+      pool.forEach(function (it) { if (!it.pen) return; var S0 = sim(it.pen); if (!RM) S0.ag.forEach(function (o) { step(o, Math.min(.05, dt), t, S0); }); it.an.forEach(function (c) { placeAnimal(c, it.pen, t, Math.min(.05, dt)); }); });
     });
   }
 

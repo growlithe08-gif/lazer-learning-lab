@@ -9,6 +9,8 @@ function load(f, tail) { vm.runInContext(read(f) + (tail || ''), ctx, { filename
 const out = [], seen = new Set();
 const base = new Set(); vm.runInContext(read('dictionary-data.js'), ctx); (win.LLL_DICTIONARY || []).forEach(x => base.add(x.t.toLowerCase()));
 function add(t, w, d, u, src) { const k = t.toLowerCase().trim(); if (!t || !d || base.has(k) || seen.has(k)) return; seen.add(k); out.push({ t: t.trim(), w, d: d.trim().replace(/\s+/g, ' '), u, s: src }); }
+/* Countries and constellations are complete sets (195 and 88): a namesake (turkey the bird, lynx the cat) must not push one out */
+function addSet(t, w, d, u, src, kind) { const k = t.toLowerCase().trim(); add(base.has(k) || seen.has(k) ? t + ' (' + kind + ')' : t, w, d, u, src); }
 const cut = (s, n) => { s = String(s || '').trim(); if (s.length <= n) return s; const m = s.slice(0, n).match(/^.*[.!?](?=\s|$)/); return m ? m[0] : s.slice(0, n).replace(/\s+\S*$/, '') + '…'; };
 // animals
 for (const L of 'abcdefghijklmnopqrstuvwxyz') {
@@ -18,15 +20,15 @@ for (const L of 'abcdefghijklmnopqrstuvwxyz') {
 const AZ = Object.values(win.LLL_AZ_D || {}).flat();
 AZ.forEach(a => { if (!a || !a.n) return; const parts = [];
   if (a.lb) parts.push(a.lb.replace(/\.$/, '') + '.'); if (a.t) parts.push('Classification: ' + a.t + '.'); if (a.h) parts.push(cut(a.h, 160));
-  if (a.st && !/Not on record/.test(a.st)) parts.push('IUCN status: ' + a.st + '.');
+  if (a.st && !/on record/i.test(a.st)) parts.push('IUCN status: ' + a.st + '.');
   add(a.n, 'Animals', parts.join(' '), 'animal.html?a=' + a.s, 'az'); });
 // elements and countries (data.js uses top-level const)
 vm.runInContext(read('data.js') + '\n;window.__EL=typeof ELEMENTS!=="undefined"?ELEMENTS:[];window.__CN=typeof COUNTRIES!=="undefined"?COUNTRIES:[];', ctx);
 (win.__EL || []).forEach(e => add(e.name, 'Periodic Table', 'Chemical element ' + e.z + ', symbol ' + e.symbol + ' (' + e.category + '). ' + (e.uses ? 'Uses: ' + cut(e.uses, 170) : ''), 'periodic-table.html', 'el'));
-(win.__CN || []).forEach(c => add(c.name, 'World & Cultures', 'Country' + (c.region ? ' in ' + c.region : (c.regions ? ' in ' + c.regions.join(' / ') : '')) + '. ' + cut(c.teaser, 180), 'countries.html', 'cn'));
+(win.__CN || []).forEach(c => addSet(c.name, 'World & Cultures', 'Country' + (c.region ? ' in ' + c.region : (c.regions ? ' in ' + c.regions.join(' / ') : '')) + '. ' + cut(c.teaser, 180), 'countries.html', 'cn', 'country'));
 // constellations
 load('constellation-names-data.js');
-Object.entries(win.LLL_CONST_NAMES || {}).forEach(([ab, c]) => add(c.latin, 'Cosmos', 'One of the 88 IAU constellations: ' + c.en + '. Genitive ' + c.gen + ', abbreviation ' + ab + ', said ' + c.pron + '.', 'observatory.html', 'co'));
+Object.entries(win.LLL_CONST_NAMES || {}).forEach(([ab, c]) => addSet(c.latin, 'Cosmos', 'One of the 88 IAU constellations: ' + c.en + '. Genitive ' + c.gen + ', abbreviation ' + ab + ', said ' + c.pron + '.', 'observatory.html', 'co', 'constellation'));
 // anatomy
 load('anatomy-atlas-data.js');
 (win.LLL_ATLAS_EXTRA || []).forEach(r => add(r[0], 'Anatomy', 'Body part (' + r[1] + ' system, ' + r[2] + '). ' + cut(r[3], 200), 'anatomy.html', 'an'));

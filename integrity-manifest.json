@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1676,
+"count": 1678,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -75,8 +75,8 @@
 "sha256": "4288adb90277660c06f91ead6f522d4ed183e6e71a6dc7e5edee2562ee2b37da"
 },
 "airport-hub-scenes.js": {
-"bytes": 39414,
-"sha256": "dbb5cb894ca838a05267e984a59a6317e4cb1584d21cfb84c8ab99897240a375"
+"bytes": 39428,
+"sha256": "c7868e413fccde1272121d0921784ecb0c78ca22f09bd53b66c920780fce649a"
 },
 "airport-hubs-data.js": {
 "bytes": 5069,
@@ -91,12 +91,12 @@
 "sha256": "bbc0fdc25d5ec63e358db7b9efc369215031a4fecc0e888611963010f5a99ac3"
 },
 "airport-terminal.html": {
-"bytes": 8708,
-"sha256": "7468a05e31f795f486d9faae2759b22e3540b2abd3029fa85a81829ef4d236fb"
+"bytes": 8790,
+"sha256": "8e96d2dff01ec5534f7defd6e309b6b732d1232d9cb91e654ad5a174542989a9"
 },
 "airport-terminal.js": {
-"bytes": 26162,
-"sha256": "fe49180e145aa5e49d166a501512a6a15a2c196b0b67ea80ec3f6116c2707094"
+"bytes": 27421,
+"sha256": "271d599bfb78925cb8c5b190db071d98ae256b9aca197ef8b0e96463cf3ba834"
 },
 "airport-terminals.js": {
 "bytes": 5807,
@@ -1583,8 +1583,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 756511,
-"sha256": "2bcbb8f0750c8dc3a81d59d718fd0b552d0385fb0586f0af9d11fd0b3d07a2f8"
+"bytes": 758520,
+"sha256": "73313ab6c885b4be4cd4a46ebf9268e9e35638763360c45f8f7b6b8ce414c8c2"
 },
 "departures.html": {
 "bytes": 8247,
@@ -1639,8 +1639,8 @@
 "sha256": "919eef9a41a8e88a442f8115bf22005dbd64dd68d711e743c234edd43cab94e1"
 },
 "dictionary-more-t25.js": {
-"bytes": 783618,
-"sha256": "aba1c472d9e6442d51991e1da3df19bb9e8d42640404e74d3042ada8751555cf"
+"bytes": 784002,
+"sha256": "3dfda682bc32719e03eec4cb2c39ec7509e592228517c2e1e4f1ef87cca9926e"
 },
 "dictionary-t25.css": {
 "bytes": 872,
@@ -2916,7 +2916,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "41449cfafc531de7bc1ca5d60825383a4fe1c82c50d674f89c271fadb0c30a0f"
+"sha256": "b3c0f8abd8cb110996db626b0f3e5c7044dd59f64000823e44559db56598b2df"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2951,8 +2951,8 @@
 "sha256": "8cc2a5ad1a5938792ba159782e576f4ea2559013dcf3b130af8c832ba758cfe8"
 },
 "lll-creature3d.js": {
-"bytes": 77729,
-"sha256": "564d6fdb3c11ecef295c8ca492d7041d0e0610fbc546a46f357a15bd6dbc99cd"
+"bytes": 80832,
+"sha256": "0fae610adfbd24b3ec5c853b253cb34a265d47488156dea025f57912627907e8"
 },
 "lll-diorama-body.css": {
 "bytes": 2346,
@@ -3219,12 +3219,12 @@
 "sha256": "eb43d79617459347ce1bad7116195e70a7afc2d54ce42546e29ff5cf59b0e6ff"
 },
 "lll3d.css": {
-"bytes": 2264,
-"sha256": "fd25d6c2fa09104065f0b3e4994379c89b9f8b775d3fc842081f9ebb9ec3d718"
+"bytes": 2700,
+"sha256": "477c45ad9328d89e630754ee66f40d592321a2f3e5ce5623dbda21e1e2659185"
 },
 "lll3d.js": {
-"bytes": 852306,
-"sha256": "df0687005d2923ccf96d6fc3b400a33be48215d66d5b241fbbed62ba8b1363ff"
+"bytes": 868932,
+"sha256": "9900878627cf84b32a0f1c6fe47b8961dad316105d00eb4ed757eb6affdf5694"
 },
 "lost-worlds-explorer.js": {
 "bytes": 2741,
@@ -3591,8 +3591,8 @@
 "sha256": "7621da149ee91f0ab803fd86e7ff46fb2b6950ac6576a778ee2ea2b66b08f8fc"
 },
 "michelin.html": {
-"bytes": 37943,
-"sha256": "37ae546622970cbe3cae90263d5a183b472d6c5612510853f3ab076b05993fea"
+"bytes": 38038,
+"sha256": "a76bc76f4b37ee1531ebeabf8291acc5a37563bb0a7ac27652ce1dd1e8d1f021"
 },
 "michelin.js": {
 "bytes": 16877,
@@ -5211,8 +5211,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 14036411,
-"sha256": "50608cb568cb61f1efea0b7264f6a36b2b28671fdfc67d3dca20510932573c4c"
+"bytes": 14144081,
+"sha256": "ff53ac259c8ff4a0a7470ce0c3bee2e4b22a29d417a026542a21fe30baa43709"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5413,6 +5413,14 @@
 "room-numbers-2026.css": {
 "bytes": 791,
 "sha256": "2937be5569e9cfffbea25cffe4dcdb98330cb236e4e70f2ece29aec2546814ee"
+},
+"room3d-airport.js": {
+"bytes": 52851,
+"sha256": "f20445b4e4205698e6639f1428a1a6ddc7a96768fd5a9b3676a650ab53fae7e3"
+},
+"room3d-michelin.js": {
+"bytes": 36783,
+"sha256": "e6ad5fcd50ab44b5020dc2b08adf91efa4cc43a5c83f79f357e48b103bbd0471"
 },
 "save-code.js": {
 "bytes": 11480,
@@ -5755,12 +5763,12 @@
 "sha256": "dc51f11eb4bf2d2ebfe7a31ad70713be5476fd5c50b2cccc8345c77e9694e82c"
 },
 "station-michelin-hall.js": {
-"bytes": 8638,
-"sha256": "086bf6987ebedaa7de358d8f39ef71250d36e29ae1d4003d23e3cb10c3358fbb"
+"bytes": 9101,
+"sha256": "38b044d28a2154d37482cf00f5bac52c8b4f914d3aab676b286deb45d50997bb"
 },
 "station-michelin.js": {
-"bytes": 11373,
-"sha256": "a5b0868e4c15b0f484b82ccf5db9d18ce1f692c6539e30999b54586159c6f8e1"
+"bytes": 11716,
+"sha256": "5bca460c208a45a5d4bbb7ac91d89a629ab455f3b6e6bbc68448f7b95b1e75f8"
 },
 "station-scale.js": {
 "bytes": 6208,
@@ -6703,8 +6711,8 @@
 "sha256": "f92e3cf3410b86c62964778af200c02c5fb58b6be4d8e957ecb763c242fe1156"
 },
 "zoo-walk.js": {
-"bytes": 102066,
-"sha256": "25099969b372496af4c909aa86aa00a10cd31f880de320be237026c82a938ade"
+"bytes": 103597,
+"sha256": "ffd55fd12cd8adfc1c71f9b48fa8fd71bead297cd0b4cb03b45dda0cb9268c64"
 }
 },
 "note": "Generated by qa/build-integrity.py. Run qa/check-integrity.py to verify."

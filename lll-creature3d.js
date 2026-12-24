@@ -21,19 +21,20 @@
   function hash(s) { var h = 2166136261; s = String(s); for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 
   /* ---------- materials and primitives (low-poly, flat shaded, roughness .78) ---------- */
-  var MAT = {};
+  /* R2: MATF is set while assemble() builds a body for the walkable rooms (their own three.js, rounder parts) */
+  var MAT = {}, MATF = null;
   function mat(col, o) {
-    o = o || {}; var k = col + '|' + (o.r || .78) + '|' + (o.m || 0) + '|' + (o.e || ''); if (MAT[k]) return MAT[k];
+    o = o || {}; if (MATF) return MATF(col, o); var k = col + '|' + (o.r || .78) + '|' + (o.m || 0) + '|' + (o.e || ''); if (MAT[k]) return MAT[k];
     var m = new T.MeshStandardMaterial({ color: lin(col), roughness: o.r || .78, metalness: o.m || 0, flatShading: true });
     if (o.e) { m.emissive = lin(o.e); m.emissiveIntensity = o.ei || .35; }
     return (MAT[k] = m);
   }
   function lin(c) { return new T.Color(c).convertSRGBToLinear(); }
   function mesh(g, m) { var x = new T.Mesh(g, m); x.castShadow = true; x.receiveShadow = true; return x; }
-  function blob(rx, ry, rz, m, det) { var x = mesh(new T.IcosahedronGeometry(1, det == null ? 1 : det), m); x.scale.set(rx, ry, rz); return x; }
+  function blob(rx, ry, rz, m, det) { if (MATF) { var big = Math.max(rx, ry, rz); det = big > .2 ? 4 : big > .07 ? 3 : 2; } var x = mesh(new T.IcosahedronGeometry(1, det == null ? 1 : det), m); x.scale.set(rx, ry, rz); return x; }
   /* limb hanging from its pivot (top at 0, bottom at -len) */
-  function limb(len, r1, r2, m, seg) { var g = new T.CylinderGeometry(r1, r2, len, seg || 6, 1); g.translate(0, -len / 2, 0); return mesh(g, m); }
-  function cone(r, h, m, seg) { var g = new T.ConeGeometry(r, h, seg || 5); g.translate(0, h / 2, 0); return mesh(g, m); }
+  function limb(len, r1, r2, m, seg) { var g = new T.CylinderGeometry(r1, r2, len, MATF ? 12 : seg || 6, 1); g.translate(0, -len / 2, 0); return mesh(g, m); }
+  function cone(r, h, m, seg) { var g = new T.ConeGeometry(r, h, MATF ? 10 : seg || 5); g.translate(0, h / 2, 0); return mesh(g, m); }
   function grp() { return new T.Group(); }
   function at(o, x, y, z) { o.position.set(x || 0, y || 0, z || 0); return o; }
 
@@ -60,14 +61,19 @@
     var segs = [], p = parent, seg = len / n;
     for (var i = 0; i < n; i++) {
       var g = grp(); if (i) at(g, -seg, 0, 0); p.add(g);
-      var r = r0 * (1 - i / (n + .6)); var piece = mesh(new T.CylinderGeometry(r * .82, r, seg * 1.08, 6), m); piece.rotation.z = Math.PI / 2; at(piece, -seg / 2, 0, 0); g.add(piece);
+      var r = r0 * (1 - i / (n + .6)); var piece = mesh(new T.CylinderGeometry(r * .82, r, seg * 1.08, MATF ? 10 : 6), m); piece.rotation.z = Math.PI / 2; at(piece, -seg / 2, 0, 0); g.add(piece);
       if (i === 0 && dir) g.rotation.z = dir; segs.push(g); p = g;
     } return segs;
   }
   function patternOn(torso, rx, ry, rz, C, kind, seed) {
     if (!kind) return; var dm = mat(C.dark), R = seed;
     function rnd() { R = (R * 16807) % 2147483647; return R / 2147483647; }
-    if (kind === 'stripes') { for (var i = -3; i <= 3; i++) { var b = blob(rx * .07, ry * 1.02, rz * 1.02, dm, 1); at(b, i * rx * .26, 0, 0); b.rotation.z = .25; torso.add(b); } }
+    if (kind === 'stripes' && MATF) { for (var q = -4; q <= 4; q++) { var qx = q * rx * .2, f = Math.max(Math.sqrt(1 - q * q * .04), .97 * Math.sqrt(Math.max(0, 1 - Math.pow((Math.abs(q) * .2 - .5) / .52, 2)))) * 1.012, sb = blob(rx * .045, ry * f, rz * f, dm, 1); at(sb, qx, 0, 0); sb.rotation.z = q * .05; torso.add(sb); } }
+    else if (kind === 'stripes') { for (var i = -3; i <= 3; i++) { var b = blob(rx * .07, ry * 1.02, rz * 1.02, dm, 1); at(b, i * rx * .26, 0, 0); b.rotation.z = .25; torso.add(b); } }
+    else if ((kind === 'spots' || kind === 'rosettes') && MATF) {   /* flat patches laid on the coat, not beads: evenly spread by a golden-angle spiral, following the chest and rump */
+      for (var gi = 0, gn = kind === 'rosettes' ? 64 : 46; gi < gn; gi++) { var gy = 1 - (gi + .5) / gn * 1.45, gr = Math.sqrt(Math.max(0, 1 - gy * gy)), ga = gi * 2.39996 + seed % 7, nx = Math.cos(ga) * gr, nz = Math.sin(ga) * gr, px = nx * rx * .96;
+        var pf = Math.max(Math.sqrt(Math.max(.02, 1 - nx * nx * .92)), .97 * Math.sqrt(Math.max(0, 1 - Math.pow((Math.abs(nx) * .96 - .5) / .52, 2)))), ln = Math.hypot(gy, nz) || 1, cy = gy / ln, cz = nz / ln, pz = (.8 + rnd() * .5) * ry * (kind === 'rosettes' ? .1 : .145);
+        var pt = blob(pz * 1.1, pz * .22, pz, dm, 1); at(pt, px, cy * ry * pf * .995, cz * rz * pf * .995); pt.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), new T.Vector3(nx * .25, cy, cz).normalize()); torso.add(pt); } }
     else if (kind === 'spots' || kind === 'rosettes') { for (var k = 0; k < 16; k++) { var th = rnd() * Math.PI * 2, ph = (rnd() * .9 + .05) * Math.PI, d = new T.Vector3(Math.sin(ph) * Math.cos(th), Math.cos(ph), Math.sin(ph) * Math.sin(th)); if (d.y < -.4) continue; var s = blob(rx * .065, ry * .09, rz * .09, dm, 0); at(s, d.x * rx * .97, d.y * ry * .97, d.z * rz * .97); torso.add(s); } }
   }
 
@@ -86,12 +92,13 @@
     var torso = grp(); at(torso, 0, H, 0); A.root.add(torso); A.torso = torso;
     var body = blob(L / 2, R, R * .86, bm, 1); torso.add(body);
     var belly = blob(L * .4, R * .6, R * .7, lm, 1); at(belly, .02, -R * .38, 0); torso.add(belly);
+    if (MATF && !BONE) { torso.add(at(blob(L * .26, R * .97, R * .85, bm), L * .25, 0, 0)); torso.add(at(blob(L * .26, R * .97, R * .86, bm), -L * .25, 0, 0)); }   /* chest and rump round the barrel */
     if (o.hump) { var hu = blob(L * .18, R * .55, R * .5, bm); at(hu, L * .12, R * .7, 0); torso.add(hu); }
     patternOn(torso, L / 2, R, R * .86, C, C.pat, o.seed || 7); ribs(torso, L / 2, R, R * .86, bm);
     [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(function (q) {
       var hip = grp(); at(hip, q[0] * L * .32, -R * .35, q[1] * R * .5); torso.add(hip);
-      var len = H - R * .35, up = limb(len * .55, legR * 1.25, legR, bm); hip.add(up);
-      var knee = grp(); at(knee, 0, -len * .55, 0); hip.add(knee);
+      var len = H - R * .35, up = limb(len * .55, legR * (MATF ? 1.45 : 1.25), legR, bm); hip.add(up); if (MATF) hip.add(at(blob(legR * (q[0] < 0 ? 2.3 : 1.9), len * .34, legR * 1.55, bm), q[0] < 0 ? legR * .3 : 0, -len * .08, -q[1] * legR * .2));   /* shoulder and haunch */
+      var knee = grp(); at(knee, 0, -len * .55, 0); hip.add(knee); if (MATF) knee.add(blob(legR * 1.02, legR * 1.05, legR, bm));
       knee.add(limb(len * .45, legR, legR * .85, o.sock ? dm : bm));
       var foot = blob(legR * 1.35, legR * .55, legR * 1.1, dm, 0); at(foot, legR * .35, -len * .45, 0); knee.add(foot);
       if (o.claws) for (var k = -1; k <= 1; k++) { var cl = cone(legR * .22, legR * .6, mat('#efe7d6', { r: .55 })); cl.rotation.z = -Math.PI / 2; at(cl, legR * 1.35, -len * .45 - legR * .2, k * legR * .45); knee.add(cl); }
@@ -123,6 +130,12 @@
       if (o.tuft) { var last = A.tail[A.tail.length - 1]; last.add(at(blob(R * .16, R * .2, R * .16, dm, 0), -(o.tail || L * .55) / (o.tailN || 5), 0, 0)); } }
     if (o.spikes) for (var sp = 0; sp < 6; sp++) { var spk = cone(R * .14, R * .45, mat(o.spikes), 4); at(spk, -L * .35 + sp * L * .14, R * .88, 0); torso.add(spk); }
     return A;
+  }
+  /* kangaroos and wallabies: upright on long hind feet, small arms, a heavy tail that props the body; they hop */
+  function hopper(C, o) {
+    var A = quad(C, { L: .95, H: .78, R: .32, legR: .085, neck: .22, neckUp: .5, headR: .19, snout: .2, ear: 'tall', claws: true, tail: 1.15, tailN: 6, tailR: .13, tailDir: .25, seed: o.seed }), tl = .75;
+    A.torso.rotation.z = tl; A.legs.forEach(function (l) { if (l.position.x > 0) { l.scale.set(.62, .55, .62); l.rotation.z = -.35; } else { l.rotation.z = -tl; l.scale.set(1.25, 1, 1.15); l.userData.knee.children.forEach(function (c) { if (c.position.y < -.1) { c.scale.x *= 2.1; c.position.x += .1; } }); } });
+    A.neck.rotation.z = .25; A.head.rotation.z = -.95; A.tail[0].rotation.z = -.55; A.kind = 'hopper'; return A;
   }
   function theropod(C, o) {
     var A = { kind: 'theropod', root: grp(), legs: [], ears: [], tail: [], wings: [], fins: [] }, bm = mat(C.base), dm = mat(C.dark), lm = mat(C.light);
@@ -190,8 +203,8 @@
   }
   function snake(C, o) {
     var A = { root: grp(), legs: [], ears: [], tail: [], wings: [], fins: [] }, bm = mat(C.base), dm = mat(C.dark);
-    var torso = grp(); at(torso, 0, .14, 0); A.root.add(torso); A.torso = torso; var segs = [], n = 18;
-    for (var i = 0; i < n; i++) { var s = blob(.13 * (1 - i / (n * 1.5)), .12 * (1 - i / (n * 1.7)), .13 * (1 - i / (n * 1.5)), i % 3 === 0 && C.pat ? dm : bm, 1); at(s, .5 - i * .085, 0, Math.sin(i * .55) * .3); torso.add(s); segs.push(s); }
+    var torso = grp(); at(torso, 0, .14, 0); A.root.add(torso); A.torso = torso; var segs = [], n = MATF ? 30 : 18, st = 1.53 / n;
+    for (var i = 0; i < n; i++) { var s = blob(.13 * (1 - i / (n * 1.5)), .12 * (1 - i / (n * 1.7)), .13 * (1 - i / (n * 1.5)), i % 3 === 0 && C.pat ? dm : bm, 1); var sg = grp(); at(sg, .5 - i * st, 0, Math.sin(i * .55) * .3); sg.add(s); torso.add(sg); segs.push(sg); }
     var neckS = blob(.11, .2, .11, bm, 1); at(neckS, .6, .14, 0); neckS.rotation.z = -.5; torso.add(neckS); var head = grp(); at(head, .72, .32, 0); torso.add(head); A.head = head; head.add(blob(.17, .1, .13, bm)); A.eyes = eyes(head, .08, .06, .1, .04);
     var jaw = grp(); at(jaw, .05, -.06, 0); head.add(jaw); A.jaw = jaw; var tg = cone(.015, .16, mat('#d04060')); tg.rotation.z = -Math.PI / 2; at(tg, .18, -.02, 0); jaw.add(tg);
     A.coils = segs; return A;
@@ -301,6 +314,7 @@
     if (a === 'wader') return bird(C, { H: .85, neck: .5, neckUp: 1.0, beak: .42, legCol: has(/flamingo/i) ? '#e88aa0' : '#d8a040' });
     if (a === 'raptor') return bird(C, { H: .45, neck: .05, beak: .16, hook: true, beakCol: '#e8c040', legCol: '#e8c040' });
     if (a === 'bird') return bird(C, { H: .35, neck: .05, beak: .18, crest: has(/cockatoo|crest|hoopoe/i) ? C.light : 0 });
+    if (MATF && has(/kangaroo|wallab|wallaroo|quokka|bettong|potoroo/i)) return hopper(C, { seed: seed });
     return quad(C, { L: .8, H: .36, R: .26, legR: .07, neck: .1, neckUp: .4, headR: .22, snout: .14, snoutLight: true, ear: has(/rabbit|hare|bilby/i) ? 'tall' : 'round', claws: true, tail: has(/squirrel|possum|lemur|opossum|rat|mouse/i) ? .55 : .2, tailR: .06, seed: seed });
   }
   function trilobite(C, o) {
@@ -471,6 +485,7 @@
     if (A.head) A.head.scale.multiplyScalar(1.12);
   }
   function build(r, pal) { var C = colours(pal), A; BONE = !!(r && r.fossil); BONE_LAST = BONE; try { A = BONE ? fossilPlan(r.fossil, String(r[1] || ''), C) : plan(r, C); } finally { BONE = false; } A.arch = (r && r[4]) || 'small'; if (!BONE_LAST) armour(A, C); fit(A); return A; }
+  function assemble(T2, matf, r, pal) { var T0 = T; T = T2; MATF = matf; try { return build(r, pal); } finally { T = T0; MATF = null; } }
   /* normalise: the creature's longest extent becomes ~2 units, feet stay on 0 */
   function fit(A) {
     var box = new T.Box3().setFromObject(A.root), s = new T.Vector3(); box.getSize(s); var k = 2.3 / Math.max(s.x, s.y, s.z, .001);
@@ -724,5 +739,5 @@
     });
     return { h: A.height, meshes: out };
   }
-  window.LLL_C3D = { _dump: function (spec, ph) { return T ? dumpModel(spec, ph) : null; }, available: function () { return !!BL || webgl(); }, blender: function (spec) { return !!bkey(spec); }, load: load, viewer: viewer, sprite: sprite, build: function (r, pal) { return T ? build(r, pal) : null; }, reduced: RM, hookZoo: wrapZoo, stats: function () { var n = 0, ok = 0; for (var k in CACHE) { n++; if (CACHE[k].ok) ok++; } return { queued: QN, cached: n, ready: ok, busy: busy, three: !!T }; } };
+  window.LLL_C3D = { _dump: function (spec, ph) { return T ? dumpModel(spec, ph) : null; }, available: function () { return !!BL || webgl(); }, blender: function (spec) { return !!bkey(spec); }, load: load, viewer: viewer, sprite: sprite, build: function (r, pal) { return T ? build(r, pal) : null; }, assemble: assemble, reduced: RM, hookZoo: wrapZoo, stats: function () { var n = 0, ok = 0; for (var k in CACHE) { n++; if (CACHE[k].ok) ok++; } return { queued: QN, cached: n, ready: ok, busy: busy, three: !!T }; } };
 })();

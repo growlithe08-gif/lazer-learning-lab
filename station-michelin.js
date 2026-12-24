@@ -64,5 +64,7 @@
     for (var pj = 0; pj < 7; pj++) { var px2 = 80 + pj * 125, wg = c.createRadialGradient(px2, 36, 0, px2, 150, 130); wg.addColorStop(0, 'rgba(255,196,110,.22)'); wg.addColorStop(1, 'rgba(255,150,60,0)'); c.fillStyle = wg; c.beginPath(); c.moveTo(px2 - 10, 34); c.lineTo(px2 + 10, 34); c.lineTo(px2 + 120, 230); c.lineTo(px2 - 120, 230); c.closePath(); c.fill(); }
     var vg = c.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, W * .62); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(10,3,6,.42)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
   }
-  X.Roam.create({ canvas: $('mc-cv'), host: $('mc-stage'), world: { w: W, h: H }, start: { x: 120, y: 300 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 235 && y < 325; }, solids: [], npcs: [{ id: 'chef', name: 'Chef', role: 'Tasting Counter', x: 450, y: 175, look: { skin: 2, hair: 'none', hairColor: 0, hat: 'cap', outfit: 'labcoat', color: 0, badge: 'star' }, tree: tree }], spots: [], drawBack: back });
+  /* R2: the open kitchen is built by room3d-michelin.js on the same coordinates */
+  var R3 = window.LLL_ROOM3D, room3d = R3 && R3.chef ? { mood: R3.chefMood, camPitch: .24, camDist: 6.6, solids3: R3.chefSolids(), bounds3: R3.chefBounds, groundY: function (x, y) { return y < 205 ? .36 : 0; }, scene3d: R3.chef } : {};
+  X.Roam.create(Object.assign({ canvas: $('mc-cv'), host: $('mc-stage'), world: { w: W, h: H }, start: { x: 120, y: 300 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 235 && y < 325; }, solids: [], npcs: [{ id: 'chef', name: 'Chef', role: 'Tasting Counter', x: 450, y: 175, look: { skin: 2, hair: 'none', hairColor: 0, hat: 'cap', outfit: 'labcoat', color: 0, badge: 'star' }, tree: tree }], spots: [], drawBack: back }, room3d));
 })();

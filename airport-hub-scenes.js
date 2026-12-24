@@ -178,7 +178,7 @@
       var gates = []; for (var i = 0; i < 6; i++) gates.push(S.gates[i % 2] + (i * 2 + 1 + (hub.iata.charCodeAt(0) % 3)));
       var routes = hub.routes || [];
       var scene = {
-        accent: S.accent, accent2: S.acc2, mark: S.mark, fact: S.fact, term: S.term, gates: gates, hasLandmark: !!land,
+        accent: S.accent, accent2: S.acc2, roof: S.roof, mark: S.mark, fact: S.fact, term: S.term, gates: gates, hasLandmark: !!land,
         solid: land ? { x: 800, y: 500, w: 200, h: 110 } : null,
         gate: function (i) { return gates[i]; },
         dest: function (i) { return routes.length ? routes[i % routes.length] : ''; },

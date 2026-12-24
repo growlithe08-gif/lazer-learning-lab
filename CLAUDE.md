@@ -36,7 +36,7 @@ When the user asks for a fix, check it in Playwright (1280 and 375 px) before yo
 
 **Scripts**
 
-- Allowed: `scripts/rebuild_all.py`, `scripts/build_campus.py`, `scripts/t30`, `scripts/t33p3`.
+- Allowed: `scripts/rebuild_all.py`, `scripts/build_campus.py`, `scripts/t30`, `scripts/t33p3`, `scripts/t34`.
 - Never rerun `qa/build-az.py`, `qa/build-regulations.py`, a standalone `qa/build-museum-cast.py`, or other data-overwriting `qa/build-*.py`.
 
 **Visual identity**
@@ -57,6 +57,6 @@ When the user asks for a fix, check it in Playwright (1280 and 375 px) before yo
 - Ask for decisions before starting the next batch.
 - Commit trailer:
   ```
-  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
   Claude-Session: https://claude.ai/code/session_01WWaGVJJN9fpvkq5PvNhQqm
   ```

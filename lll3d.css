@@ -17,3 +17,9 @@
 .lll3d-gfx button:active{transform:scale(.97)}
 .lll3d-gfx button:focus-visible{outline:2px solid #d4af37;outline-offset:2px}
 @media (max-width:640px){.lll3d-gfx button{font-size:.68rem;padding:5px 9px}}
+/* R2: rooms with their own 3D build get a full, tall frame instead of the 2D strip */
+.lll3d-room.st-stage{aspect-ratio:16/9!important;max-height:min(78vh,680px);min-height:360px}
+.lllx-stage.lll3d-room canvas{height:min(74vh,660px)}
+@media (max-width:640px){.lll3d-room.st-stage{aspect-ratio:4/5!important}}
+/* the walking hint gives way to an action button in the same place */
+.lllx-prompt:not([hidden]) ~ .lll3d-hint{display:none}

@@ -9,6 +9,9 @@ import { OutlineEffect } from 'three/examples/jsm/effects/OutlineEffect.js';
 import { backdrop } from './backdrop.js';
 import * as R1 from './r1.js';
 import { festive } from './festive.js';
+import { makeBuild } from './build.js';
+import { creature } from './creature.js';
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const PX = 40;                      // 2D pixels per 3D unit
 const BASE = 'assets/3d/';
@@ -57,13 +60,18 @@ function toon(role, color) {
   matCache.set(key, m);
   return m;
 }
+// a lamp bright enough to cross the bloom threshold
+function lampMat(color, gain) { const key = 'lamp|' + color + '|' + (gain || 1.7); if (matCache.has(key)) return matCache.get(key); const m = new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(gain || 1.7) }); m.userData.outlineParameters = { visible: false }; matCache.set(key, m); return m; }
+const BK = makeBuild(toon, gradient, PAL);
 function roleOf(m) { return String((m && m.name) || 'stone').replace(/\.\d+$/, ''); }
 function paint(obj, over) {
   obj.traverse(o => {
     if (!o.isMesh) return;
     const r = o.userData.role || roleOf(o.material); o.userData.role = r;
-    o.material = toon(r, (over && over[r]) || PAL[r] || '#cccccc');
-    o.castShadow = r !== 'glow'; o.receiveShadow = true;
+    const hx = /^(.+)__([0-9a-f]{6})$/.exec(r);   // R2 kits: role__rrggbb fixes the colour
+    if (hx) { const k = hx[1]; o.material = (over && over[r]) ? toon(k, over[r]) : k === 'glow' ? lampMat('#' + hx[2]) : toon(k, '#' + hx[2]); }
+    else o.material = toon(r, (over && over[r]) || PAL[r] || '#cccccc');
+    o.castShadow = !/^glow/.test(r); o.receiveShadow = true;
   });
   return obj;
 }
@@ -128,6 +136,7 @@ function label(text, opt) {
   const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false, transparent: true }));
   const sc = (opt.scale || 0.011); sp.scale.set(w * sc, h * sc, 1); sp.renderOrder = 10;
+  sp.onBeforeRender = (r, s, cam) => { const e = sp.matrixWorld.elements, d = Math.hypot(e[12] - cam.position.x, e[13] - cam.position.y, e[14] - cam.position.z); sp.material.opacity = Math.max(0, Math.min(1, (d - 2.6) / 1.4)); };   // a sign the camera passes fades out instead of filling the view
   return sp;
 }
 
@@ -157,7 +166,9 @@ function roam(opts) {
     }
     host.appendChild(bar);
   }
-  const solids = opts.solids || [];
+  const solids = (opts.solids || []).concat(opts.solids3 || []);   // solids3 / bounds3: furniture and floor area that exist only in the 3D room
+  const bounds = opts.bounds3 || opts.bounds;
+  if (opts.scene3d) host.classList.add('lll3d-room');
   const ground = opts.groundY || (() => 0);
   const toV = (x, y, h) => new THREE.Vector3((x - W / 2) / PX, h == null ? ground(x, y) : h, (y - H / 2) / PX);
 
@@ -179,6 +190,7 @@ function roam(opts) {
     const mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { a: { value: new THREE.Color(mood.sky) }, b: { value: new THREE.Color(mood.horizon) } },
       vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
       fragmentShader: 'uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ float t = smoothstep(-0.15, 0.6, v.y); gl_FragColor = vec4(mix(b, a, t), 1.0); }' });
+    mat.userData.outlineParameters = { visible: false };   // the outline pass had been inking the inside of the dome a flat navy
     scene.add(new THREE.Mesh(geo, mat));
     if (mood.stars) {
       const n = 700, pos = new Float32Array(n * 3);
@@ -203,6 +215,11 @@ function roam(opts) {
   let camPos = null;
 
   const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient };
+  ctx.playerPos = () => toV(P.x, P.y);
+  ctx.merge = list => mergeGeometries(list);
+  ctx.creature = (r, pal) => creature(gradient, r, pal);
+  ctx.build = BK.build; ctx.bake = BK.bake; ctx.lamp = lampMat; ctx.halo = R1.halo;
+  ctx.cutaways = [];   // R2 enclosed rooms: { o, show(cameraPosition) }: walls and roofs step aside when the camera passes outside them
   ctx.fx = { tier: R1.tier(), snow: SNOW, U: R1.U, glowMat: R1.glowMat, rock: R1.rock, leafCards: R1.leafCards, godRays: R1.godRays, plankton: R1.plankton,
     surface: R1.surface, mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
   /* T12 click momentum: balls you can kick by walking into them, or flick by clicking. They roll, slow down and bounce off walls. */
@@ -260,7 +277,7 @@ function roam(opts) {
   }).catch(e => { if (window.console) console.warn('LLL3D assets', e); });
 
   function blocked(x, y) {
-    if (opts.bounds && !opts.bounds(x, y)) return true;
+    if (bounds && !bounds(x, y)) return true;
     for (let i = 0; i < solids.length; i++) { const s = solids[i]; if (x > s.x - 8 && x < s.x + s.w + 8 && y > s.y - 6 && y < s.y + s.h + 6) return true; }
     const ns = opts.npcs || []; for (let j = 0; j < ns.length; j++) { const n = ns[j]; if (Math.hypot(x - n.x, y - n.y) < 16) return true; }
     return false;
@@ -294,7 +311,7 @@ function roam(opts) {
       // the camera swings gently behind the explorer when walking forward (not when strafing or dragging)
       if (!drag && !RM) { const behind = P.heading + Math.PI; let dy2 = behind - camS.yaw; dy2 = Math.atan2(Math.sin(dy2), Math.cos(dy2)); const fwd = iy > 0 && !ix ? 1 : (target ? 0.5 : 0.15); camS.yaw += dy2 * Math.min(1, dt * 1.6 * fwd); }
     }
-    P.x = Math.max(0, Math.min(W, P.x)); P.y = Math.max(0, Math.min(H, P.y));
+    if (!opts.bounds3) { P.x = Math.max(0, Math.min(W, P.x)); P.y = Math.max(0, Math.min(H, P.y)); }
   }
   function nearest() {
     let best = null, bd = 1e9;
@@ -356,6 +373,7 @@ function roam(opts) {
     }
     if (!camPos || RM) camPos = cp.clone(); else camPos.lerp(cp, Math.min(1, dt * 6));
     camera.position.copy(camPos); camera.lookAt(look);
+    ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
     // signs above buildings fade out when the camera is close, so they never fill the screen
     ctx.signs.forEach(sg => { const d = camera.position.distanceTo(sg.getWorldPosition(tmpV)); if (!sg.userData.s0) sg.userData.s0 = sg.scale.clone(); sg.scale.copy(sg.userData.s0).multiplyScalar(Math.max(0.3, Math.min(1, d / 30))); const o = Math.max(0, Math.min(1, (d - 9) / 5)); sg.material.opacity = o; sg.visible = o > 0.02; });
     key.position.set(pv.x - 14, pv.y + 22, pv.z - 8); key.target.position.copy(pv);
@@ -397,7 +415,7 @@ function roam(opts) {
     if (h.kind === 'ball') { const b = h.e, cp = camera.position, dx = b.g.position.x - cp.x, dz = b.g.position.z - cp.z, l = Math.hypot(dx, dz) || 1; b.vx += dx / l * speed * 2.2; b.vy += dz / l * speed * 2.2; hint.classList.add('gone'); return; }
     if (h.kind === 'npc') { target = { x: h.e.x, y: h.e.y + 30 }; pendingUse = { kind: 'npc', e: h.e }; }
     else if (h.kind === 'spot') { target = { x: h.e.x, y: h.e.y + (h.e.stand || 0) }; pendingUse = { kind: 'spot', e: h.e }; }
-    else { target = { x: h.x, y: h.y }; pendingUse = null; if (opts.bounds && !opts.bounds(h.x, h.y)) target = null; }
+    else { target = { x: h.x, y: h.y }; pendingUse = null; if (bounds && !bounds(h.x, h.y)) target = null; }
     hint.classList.add('gone');
   });
   cv.addEventListener('pointercancel', () => { drag = null; });
@@ -419,7 +437,7 @@ function roam(opts) {
   addEventListener('resize', size); size();
   if (window.ResizeObserver) new ResizeObserver(() => size()).observe(cv);
   requestAnimationFrame(frame);
-  return {
+  const api = {
     player: P, three: ctx, ready,
     balls: () => balls.map(b => ({ x: Math.round(b.x), y: Math.round(b.y) })),
     view: (yaw, pitch, dist) => { if (yaw != null) camS.yaw = yaw; if (pitch != null) camS.pitch = pitch; if (dist != null) camS.dist = Math.max(camS.minD, Math.min(camS.maxD, dist)); camPos = null; },
@@ -432,6 +450,8 @@ function roam(opts) {
     say: s => { live.textContent = s; },
     resize: size
   };
+  try { if (/[?&]gl=force\b/.test(location.search)) (window.LLL_ROOM_QA = window.LLL_ROOM_QA || {})[cv.id || 'room'] = Object.assign({ blocked, opts }, api); } catch (e) {}   // QA only: the browser checks stand at a given spot
+  return api;
 }
 
 /* ---------- a generic room: the 2D room's floor art laid out as a diorama board, its furniture raised into 3D blocks ---------- */

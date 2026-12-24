@@ -94,9 +94,11 @@ export function surface(mat, role) {
       .replace('#include <common>', '#include <common>\nvarying vec3 vR1P; varying vec3 vR1N; uniform float uTime; uniform float uSnow; uniform float uCaustic;\n' + NOISE + `
         float r1height(vec3 p){
           #if R1P == 1
-            return 0.5 + 0.5 * sin((p.x + p.z) * 9.0 + r1f(vec3(p.x * 0.7, p.y * 7.0, p.z * 0.7)) * 7.0);
+            // long, soft grain: it runs up posts and panels and along boards and floors
+            vec3 q = abs(vR1N.y) > 0.6 ? vec3(p.x * 0.5, p.y * 5.0, p.z * 6.5) : vec3(p.x * 6.5, p.y * 0.5, p.z * 6.5);
+            return 0.5 + 0.35 * sin(q.x * 0.6 + q.z * 0.6 + r1n(q * 0.55) * 5.0) * 0.6 + 0.3 * (r1n(q) - 0.5);
           #elif R1P == 2
-            return r1f(p * 1.4) * 0.82 + r1f(p * 4.2) * 0.18;
+            return r1f(p * 0.9) * 0.6 + r1n(p * 7.0) * 0.4;
           #elif R1P == 3
             return smoothstep(0.05, 0.28, r1cell(p.xz * 2.4)) * (0.8 + 0.2 * r1n(p * 9.0));
           #elif R1P == 4
@@ -106,7 +108,7 @@ export function surface(mat, role) {
           #elif R1P == 6
             return r1f(p * 1.8);
           #elif R1P == 7
-            return r1n(vec3(p.x * 40.0, p.y * 2.0, p.z * 40.0));
+            return 0.4 + 0.3 * r1n(vec3(p.x * 9.0, p.y * 1.2, p.z * 9.0));
           #else
             return r1f(p * 3.0);
           #endif
@@ -150,7 +152,7 @@ export function surface(mat, role) {
           vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition), n0 = normal;
           vec3 r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
           vec3 grad = sign(det) * (dFdx(hh) * r1 + dFdy(hh) * r2);
-          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.75' : pid === 7 ? '0.25' : pid === 6 ? '0.3' : '0.45'};
+          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : '0.45'};
           normal = normalize(abs(det) * n0 - grad * k);
         }`);
     sh.defines = Object.assign(sh.defines || {}, { R1P: pid });
@@ -288,4 +290,11 @@ export function composer(renderer, outline, scene, camera) {
   const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.32, 0.45, 0.97);   // only lamps and emissive materials cross the threshold c.addPass(bloom);
   c.addPass(new OutputPass());
   return { c, ao, bloom, size: (w, h, dpr) => { c.setPixelRatio(dpr); c.setSize(w, h); bloom.resolution.set(w / 2, h / 2); }, render: () => c.render() };
+}
+
+/* ---------- a soft halo for lamps, flames and signs ---------- */
+let HT = null;
+export function halo(color, size, opacity) {
+  if (!HT) { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 2, 64, 64, 63); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.35, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); HT = new THREE.CanvasTexture(c); }
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: HT, color: new THREE.Color(color), transparent: true, opacity: opacity == null ? 0.4 : opacity, blending: THREE.AdditiveBlending, depthWrite: false })); s.scale.set(size, size, 1); return s;
 }

@@ -74,7 +74,7 @@
     spots.push({ id: 'plaque', x: 1500, y: 650, r: 70, label: 'Read the plaque', use: function () { roam.say(hub.name + ' (' + hub.iata + ' / ' + hub.icao + '). ' + hub.fact); } });
     if (HS) {
       if (HS.hasLandmark) spots.push({ id: 'landmark', x: 900, y: 650, r: 110, label: 'Read the plaque: ' + HS.mark, use: function () { roam.say(HS.mark + ' (a stylised nod, not an architectural drawing). ' + HS.fact); } });
-      for (var gi = 0; gi < 6; gi++) (function (i) { spots.push({ id: 'gate' + i, x: 150 + i * 300, y: 222, r: 60, label: 'Check gate ' + HS.gate(i), use: function () { var d = HS.dest(i); roam.say('Gate ' + HS.gate(i) + (d ? ', sample departure to ' + d + '.' : '.') + ' Gate numbers here are illustrative and routes are well-known examples, not a live timetable.'); } }); })(gi);
+      for (var gi = 0; gi < 6; gi++) (function (i) { spots.push({ id: 'gate' + i, x: i === 4 ? 1516 : 150 + i * 300, y: 222, r: 60, label: 'Check gate ' + HS.gate(i), use: function () { var d = HS.dest(i); roam.say('Gate ' + HS.gate(i) + (d ? ', sample departure to ' + d + '.' : '.') + ' Gate numbers here are illustrative and routes are well-known examples, not a live timetable.'); } }); })(gi);
     }
   }
   var stars = null;
@@ -212,7 +212,16 @@
     }
     return out;
   }
-  var roam = X.Roam.create({ canvas: $('at-canvas'), host: $('at-stage'), world: { w: W, h: H }, start: { x: gate.x + 60, y: gate.y + 20 }, bounds: function (x, y) { return x > 20 && x < W - 20 && y > 210 && y < H - 20; }, solids: solids, npcs: npcs, spots: spots, drawBack: drawBack, items: itemsF });
+  /* R2: the 3D terminal is built by room3d-airport.js on the same coordinates; without WebGL the 2D room above is used */
+  function room3d() {
+    var R3 = window.LLL_ROOM3D; if (!R3 || !R3.airport) return {};
+    var iata = hub ? hub.iata : (isSG ? 'SIN' : ''), h = X.hash(hub ? hub.iata : code), mood = R3.airportMood(iata, h), spec = HS || {}, routes = (hub && hub.routes) || [];
+    var gates = [0, 1, 2, 3, 4, 5].map(function (i) { return HS ? HS.gate(i) : String(i * 2 + 1 + (X.hash(code) % 4)); }), dest = function (i) { return routes.length ? routes[i % routes.length] : ''; };
+    var rows = routes.length ? routes.slice(0, 6).map(function (r, i) { return [r, gates[i % 6]]; }) : gates.map(function (g) { return ['Boarding gate', g]; });
+    return { mood: mood, camPitch: .2, camDist: 8.4, solids3: R3.airportSolids(isSG, !!spec.hasLandmark), scene3d: function (k) {
+      return R3.airport(k, { hub: iata, code: code, isSG: isSG, iata: ap.iata, name: ap.name, city: ap.city || c.name, flag: c.flag, accent: accent, hash: h, mood: mood, roof: spec.roof || ['wave', 'arch', 'glass', 'lattice', 'ribs', 'sails', 'dome'][h % 7], floor: HS ? HS.floor : null, gates: gates, dest: dest, rows: rows }); } };
+  }
+  var roam = X.Roam.create(Object.assign({ canvas: $('at-canvas'), host: $('at-stage'), world: { w: W, h: H }, start: { x: gate.x + 60, y: gate.y + 20 }, bounds: function (x, y) { return x > 20 && x < W - 20 && y > 210 && y < H - 20; }, solids: solids, npcs: npcs, spots: spots, drawBack: drawBack, items: itemsF }, room3d()));
   if (landed) drawShop();
   window.LLL_TERMINAL = { code: code, roam: roam };
 })();
