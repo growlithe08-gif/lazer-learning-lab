@@ -460,3 +460,7 @@ html img.lll-sf{object-fit:contain!important}
 .passport-photo{width:100%!important;min-width:200px;height:auto!important;aspect-ratio:4/5}
 @media (max-width:560px){.pid-body{grid-template-columns:1fr!important}.passport-photo{max-width:260px}}
 .archive-grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))!important}
+/* 24 Dec 2026: the header's place label (wing + room) was squeezed by the nav between 800px and about 1240px, down to one letter per line at 1024px.
+   The breadcrumb row under the header already shows the full path, so the label steps aside there; above it, each line stays on one line. */
+@media (max-width:1239px){.museum27-topbar .museum27-location{display:none!important}}
+@media (min-width:1240px){.museum27-topbar .museum27-location{flex:0 1 300px;min-width:180px}.museum27-topbar .museum27-location small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}

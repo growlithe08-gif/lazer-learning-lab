@@ -17,6 +17,7 @@ ROLE_FIX={'animal-atlas.html':'Zoo & A–Z Guide'}
 NAME_FIX={'sports-sim.html':'Ottilie Brannagh'}  # T25: the Arena Referee keeps the name her sprite and dialogue were made for
 # theme rules: (regex on file+title, role, outfit, hat, coat, trim, prop)
 R=[
+ (r'^(halloween|lunar-new-year|mid-autumn-festival|holi|obon|dia-de-los-muertos|hanukkah|world-festivals)\.html','Festival Keeper','embroidered festival coat and a lantern','none','#1d2b4a','#d8b46a','torch'),  # 24 Dec 2026: Wing 05 festival rooms
  (r'sports-sim','Arena Referee','striped referee shirt, whistle and stopwatch','cap','#1b1b1f','#f4f2eb','stopwatch'),  # T25: Multi-Sport Simulation Arena
  (r'f1|pit-stop|circuit|motogp|nascar','Race Engineer','team polo, headset and tablet','headset','#c0392b','#111','tablet'),
  (r'rally|tour-de-france','Stage Marshal','hi-vis vest and flag','cap','#e67e22','#fff','flag'),

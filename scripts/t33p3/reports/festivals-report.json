@@ -1,0 +1,164 @@
+{
+ "rooms": {
+  "halloween": {
+   "cards": 15,
+   "groups": {
+    "custom": 6,
+    "char": 2,
+    "film": 4,
+    "music": 3
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "Why People Celebrate",
+    "How It Is Celebrated",
+    "Around the World",
+    "Where the Accounts Differ"
+   ],
+   "articles": 11
+  },
+  "lunar-new-year": {
+   "cards": 26,
+   "groups": {
+    "fest": 7,
+    "race": 1,
+    "animals": 12,
+    "world": 6
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "Why People Celebrate",
+    "How It Is Celebrated",
+    "Around the World"
+   ],
+   "articles": 18
+  },
+  "mid-autumn-festival": {
+   "cards": 12,
+   "groups": {
+    "legend": 4,
+    "custom": 4,
+    "world": 4
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "How It Is Celebrated",
+    "Around the World"
+   ],
+   "articles": 6
+  },
+  "holi": {
+   "cards": 16,
+   "groups": {
+    "legend": 3,
+    "custom": 3,
+    "region": 10
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "Why People Celebrate",
+    "How It Is Celebrated",
+    "Around the World"
+   ],
+   "articles": 2
+  },
+  "obon": {
+   "cards": 7,
+   "groups": {
+    "custom": 3,
+    "shared": 1,
+    "world": 3
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "How It Is Celebrated",
+    "Around the World",
+    "Where the Accounts Differ"
+   ],
+   "articles": 1
+  },
+  "dia-de-los-muertos": {
+   "cards": 11,
+   "groups": {
+    "custom": 5,
+    "icon": 2,
+    "world": 4
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "How It Is Celebrated",
+    "Around the World",
+    "Where the Accounts Differ"
+   ],
+   "articles": 4
+  },
+  "hanukkah": {
+   "cards": 13,
+   "groups": {
+    "ritual": 7,
+    "custom": 3,
+    "history": 3
+   },
+   "dossier_sections": [
+    "What It Is",
+    "Where It Came From",
+    "Why People Celebrate",
+    "How It Is Celebrated",
+    "Around the World"
+   ],
+   "articles": 1
+  },
+  "world-festivals": {
+   "cards": 6,
+   "groups": {
+    "light": 1,
+    "faith": 2,
+    "season": 3
+   },
+   "dossier_sections": [],
+   "articles": 6
+  }
+ },
+ "maintenance": {
+  "The Nightmare Before Christmas": {
+   "clarification_needed_count": 1
+  },
+  "Monster Mash": {
+   "clarification_needed_count": 1
+  },
+  "Lunar New Year": {
+   "update_count": 1
+  },
+  "Pig (zodiac)": {
+   "clarification_needed_count": 1
+  },
+  "Day of the Dead": {
+   "clarification_needed_count": 2
+  },
+  "Carnival": {
+   "clarification_needed_count": 1
+  }
+ },
+ "omitted": [
+  {
+   "version": "the centipede (or worm) and the rooster’s crown",
+   "found_in_saved_articles": false
+  },
+  {
+   "version": "the Dragon putting out a village fire",
+   "found_in_saved_articles": false
+  },
+  {
+   "card": "Philippines",
+   "article": "Obon",
+   "section": "Celebrations outside Japan > Philippines",
+   "why": "no family-safe paragraph in the section"
+  }
+ ]
+}

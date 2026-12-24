@@ -66,3 +66,11 @@
 @media (prefers-reduced-motion:reduce){.myr-sec{animation:myrFade .2s ease both}.mya-card,.mya-card:active{transition:none;transform:none}}
 @keyframes myrFade{from{opacity:0}to{opacity:1}}
 @media(max-width:480px){.myr-rows{grid-template-columns:1fr}.myr-fig{padding:8px}}
+/* T33-P3 festival rooms: the inline dossier uses the profile blocks */
+.mya-feature{max-width:860px}
+.mya-feature .myr-toc a{display:inline-flex;align-items:center;background:#141A2E;border:1px solid #2a3558;color:#cfd6ee;border-radius:999px;padding:6px 11px;font-size:.8rem;min-height:34px;text-decoration:none;transition:border-color .15s ease,color .15s ease,transform .12s cubic-bezier(.23,1,.32,1)}
+.mya-feature .myr-toc a:focus-visible{border-color:var(--acc,#d8b46a);color:#fff}
+.mya-feature .myr-toc a:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.mya-feature .myr-toc a:hover{border-color:var(--acc,#d8b46a);color:#fff}}
+.mya-feature .myr-sec{scroll-margin-top:84px}
+@media (prefers-reduced-motion:reduce){.mya-feature .myr-toc a,.mya-feature .myr-toc a:active{transition:none;transform:none}}

@@ -3629,6 +3629,18 @@ const FACT_OR_FICTION = [
 
 const PATCH_NOTES = [
   {
+    week: "Week of December 30, 2026",
+    changes: [
+      "Seven festival rooms open in Wing 05, World & Cultures, each with a full dossier on where the festival came from, why people keep it and how it is celebrated, adapted from its English Wikipedia article: Halloween (15 profiles, from trick-or-treating and the jack-o’-lantern to the Headless Horseman and Halloween films and songs), Lunar New Year (26), the Mid-Autumn Festival (12), Holi (16), Obon (7), the Day of the Dead (11) and Hanukkah (13).",
+      "Lunar New Year sets out the twelve zodiac animals in their fixed order, from the Rat to the Pig, each with its place in the cycle and its recent years, and tells the Great Race with every telling named as a version. Fortune-telling and feng shui are left out.",
+      "The Mid-Autumn Festival tells the story of Chang’e and the archer Hou Yi, who shot down nine of the ten suns, with the older versions in which the story is told differently, and adds the Moon rabbit, Wu Gang and the mooncake.",
+      "World Festivals opens beside them with six profiles, Diwali, Vesak, Eid al-Fitr, Nowruz, Carnival and Thanksgiving, and a table of when each one falls. Wing 05 now holds 18 rooms.",
+      "Each festival room has its own Festival Keeper curator and a Blender diorama of its own: a carved jack-o’-lantern, red lanterns, mooncakes beside a full moon, bowls of Holi colour, white Bon lanterns, a calavera on an ofrenda with marigolds, a nine-branched Hanukkah menorah, and a globe for World Festivals.",
+      "The Psychology & Cognitive Illusions Lab adds the Ames room, its eleventh illusion: look through the peephole at a small person and a giant, then press “Show the truth” to see the room’s real slanting floor plan and the two people side by side at the same height.",
+      "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."
+    ]
+  },
+  {
     week: "Week of December 23, 2026",
     changes: [
       "The museum is now a campus of five districts and 21 wings: the Science & Nature Quad, the Human Body & Engineering Plaza, the World, History & Civilisations Crescent, the Arts, Literature & Human Stories Quarter, and the Sports, Gastronomy & Global Commerce Commons. Each district has a Dean, each wing a Director, and every wing entrance lists all of its rooms.",

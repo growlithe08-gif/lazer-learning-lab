@@ -65,6 +65,15 @@
     return toc + secs.map(function (s, i) { return '<section class="myr-sec" id="myr-s' + i + '" style="--i:' + i + '"><h3>' + esc(s[0]) + '</h3>' + s[1].map(function (b) { return block(b, d); }).join('') + '</section>'; }).join('') +
       '<p class="myr-cite">Adapted from the English Wikipedia article <a href="' + esc(P.src) + '" target="_blank" rel="noopener">' + esc(P.title) + '</a> (CC BY-SA 4.0)' + (P.mod ? ', revision of ' + esc(P.mod) : '') + ', read ' + esc(C.read || '23 December 2026') + '.</p>';
   }
+  // An inline dossier (the room's main subject) rendered with the same blocks as the profiles: C.feature = {sec, src, title, mod}.
+  (function () {
+    var F = C.feature, el = F && document.getElementById(C.root + '-feature');
+    if (!el || !F.sec || !F.sec.length) return;
+    var d = { n: F.title || '' };
+    var toc = F.sec.length > 2 ? '<nav class="myr-toc" aria-label="Dossier sections">' + F.sec.map(function (s, i) { return '<a href="#mf-s' + i + '">' + esc(s[0]) + '</a>'; }).join('') + '</nav>' : '';
+    el.innerHTML = '<div class="myr mya-feature">' + toc + F.sec.map(function (s, i) { return '<section class="myr-sec" id="mf-s' + i + '" style="--i:' + Math.min(i, 6) + '"><h3>' + esc(s[0]) + '</h3>' + s[1].map(function (b) { return block(b, d); }).join('') + '</section>'; }).join('') +
+      '<p class="myr-cite">Adapted from the English Wikipedia article <a href="' + esc(F.src) + '" target="_blank" rel="noopener noreferrer">' + esc(F.title) + '</a> (CC BY-SA 4.0)' + (F.mod ? ', revision of ' + esc(F.mod) : '') + ', read ' + esc(C.read || '') + '.</p></div>';
+  })();
   function withDetail(g, cb) {
     var key = C.key(g), store = window.LLL_RICH_DETAIL || {};
     if (store[key]) return cb(store[key]);

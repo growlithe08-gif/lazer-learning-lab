@@ -102,6 +102,17 @@
    "ask": "Are the long lines parallel?",
    "why": "The short crossing marks make the long lines look as if they lean towards or away from each other.",
    "slider": false
+  },
+  {
+   "id": "amesroom",
+   "wiki": "Ames_room",
+   "name": "Ames room",
+   "credit": "Devised by the American scientist Adelbert Ames Jr., who patented it in 1940. The date of his first distorted room is not settled: one account puts it as early as 1934, other authors suggest 1946.",
+   "alt": "A room seen through a peephole, with a small person standing in the left back corner and a much bigger person in the right back corner.",
+   "ask": "Which person is taller? Then press “Show the truth” to see the room from above.",
+   "why": "From the peephole the room looks like an ordinary box, so the eye assumes both people stand the same distance away. The floor plan shows the real shape: the back wall slants away, and the left corner is much farther from the peephole than the right one.",
+   "slider": false,
+   "start": 0
   }
  ],
  "attention": [

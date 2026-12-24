@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1627,
+"count": 1669,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -471,8 +471,8 @@
 "sha256": "dc1eca4845c96cf4f77c50f47dee2b11f0ef4fb0b75f1a101791a0515d429b7c"
 },
 "atrium-wings-data.js": {
-"bytes": 30851,
-"sha256": "63ee0d3e41aa477581fe2cc1912f089eac94cbc0e31da91a6846a3d3fe1bf20f"
+"bytes": 31674,
+"sha256": "7b5c570e8971ff7e7e4f5843bb1bb24d2c7c8c31cfb1b7b814625e6e3ec1a286"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -943,8 +943,8 @@
 "sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
-"bytes": 593694,
-"sha256": "ad60f254de174034fb40c6e34e830ce60690bdcbbbc01a029347e17ba33e6fc0"
+"bytes": 594052,
+"sha256": "d0105224d7fc9555c77da6552350e9d1043964ea33639768addf57a437c98e71"
 },
 "beam-index-lazy.js": {
 "bytes": 1490,
@@ -1095,8 +1095,8 @@
 "sha256": "81a542d8af8860f849ea0734a4b543dfc3c0d973d24ee69a7d42f866ba82265f"
 },
 "campus-map.js": {
-"bytes": 32307,
-"sha256": "94b158785a8fbf6a0d81935d1a8217f8b2e4dee7536cddda1a106480d56c7be3"
+"bytes": 32796,
+"sha256": "7f623985044cefbbceeecd973759925c947f15e08b3c6bd97b874ae90c96044e"
 },
 "champion-journeys.css": {
 "bytes": 4795,
@@ -1579,8 +1579,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 751180,
-"sha256": "dd54593e24c09afbafacad0eac3478a37c5e078a5c76f60780cbb7577d2cf7aa"
+"bytes": 753198,
+"sha256": "4306b8eddcc7e51993f8b2ede3a263957803441593cb76946d6a868a6b97ece3"
 },
 "departures.html": {
 "bytes": 8247,
@@ -1601,6 +1601,26 @@
 "destinations.js": {
 "bytes": 5545,
 "sha256": "f96790008aa44f7137774f2d5a7c2c084e8ee22411712c0dcc05ffd5981f8f76"
+},
+"dia-de-los-muertos-data.js": {
+"bytes": 12433,
+"sha256": "77629dccca81f293e579561c20844891203655ba0da3636922f0d73990fe3ef4"
+},
+"dia-de-los-muertos-detail-custom.js": {
+"bytes": 7384,
+"sha256": "8000a1f94cf4c36196232dca71fe1b03da8e91950efcc31c533cc0a1f839e600"
+},
+"dia-de-los-muertos-detail-icon.js": {
+"bytes": 5640,
+"sha256": "75e8893faa7183bd1bd6ea508c18ccb85821f033f1ed22b706c24514bd2724d8"
+},
+"dia-de-los-muertos-detail-world.js": {
+"bytes": 6277,
+"sha256": "48aa6f29fb94eef601f7882e018a6b65324461edb9f7fa30f966ae0039f0c92e"
+},
+"dia-de-los-muertos.html": {
+"bytes": 8197,
+"sha256": "32b57f028baa9f42c085aa790a44e5ab3ec46aed1418a12f2abcc512486107b9"
 },
 "dictionary-data.js": {
 "bytes": 14432,
@@ -2462,6 +2482,30 @@
 "bytes": 39591,
 "sha256": "b604cec183572c5c08111e7c5ca6cc174a22652e4cffe710e45d9cc39c93d3ff"
 },
+"halloween-data.js": {
+"bytes": 13278,
+"sha256": "da8ddb38e99239fb7956f2fee63c72901cbc4c4392a84cf2bb95c629654762eb"
+},
+"halloween-detail-char.js": {
+"bytes": 4869,
+"sha256": "9ee25d144f1e957a825eecf29871535aea58aa99f659d657bd648b1395ef9686"
+},
+"halloween-detail-custom.js": {
+"bytes": 20161,
+"sha256": "aec3f8702fd29f2a5d5c6debc3941903447aec2dc63fde0245e947cce10ef114"
+},
+"halloween-detail-film.js": {
+"bytes": 18780,
+"sha256": "c1392e209d9747fed59c5e0acc45ae5c5f5547ed5c231d3b90f26405a8092375"
+},
+"halloween-detail-music.js": {
+"bytes": 6909,
+"sha256": "0ba8c36550f6985d681637aaf24d8b07d64f6dd0d3390551e00c517236702c00"
+},
+"halloween.html": {
+"bytes": 9150,
+"sha256": "3d07b8a7e4f282808f747fb1d3c702be169a3758344396c104320224ac05640e"
+},
 "hangar-data.js": {
 "bytes": 172530,
 "sha256": "61373845586502512401a365711e6c17a6f8c2688e4d4645bd99d049adef9bb2"
@@ -2494,6 +2538,26 @@
 "bytes": 22289,
 "sha256": "1d1172aba5d8fe5e2893e3257420f735cac1c131e175f24a0039c207e2fac072"
 },
+"hanukkah-data.js": {
+"bytes": 12422,
+"sha256": "8a127dae924f8d9b3c3e990fefeb91dec234c6a8bbd4a6b91c77257dc907b548"
+},
+"hanukkah-detail-custom.js": {
+"bytes": 4561,
+"sha256": "e5ebd118d67b9dbf9dc508861a1037b70d8ca2328e430bd22866b3d53c816fb4"
+},
+"hanukkah-detail-history.js": {
+"bytes": 6067,
+"sha256": "78fdeb51f85eb87956de194f3c9ef09af85792510cb2a0b409d48db24f4aee37"
+},
+"hanukkah-detail-ritual.js": {
+"bytes": 11470,
+"sha256": "8fcf331953e81defda99a91e14abbffb0dd23838fd57eb0c34469f3dc9608090"
+},
+"hanukkah.html": {
+"bytes": 7639,
+"sha256": "e4d7868227a23374ce07e63527074d353df2f3be7d54e40e503e3197bc3ad0a4"
+},
 "history-data.js": {
 "bytes": 111368,
 "sha256": "65c3e430899cccc1649422f0f1e7eed8c40d0b6e0cf5dd8b8de03e629d1e44e5"
@@ -2501,6 +2565,26 @@
 "history-periods.html": {
 "bytes": 6847,
 "sha256": "c66953c680799c67c0150b23fab0f3391c45283293806a8e36b56f9d1c30b9a0"
+},
+"holi-data.js": {
+"bytes": 12697,
+"sha256": "98c8a5c13cfc099441c78c9d41744a994befae971f229e65103267d54b7e729a"
+},
+"holi-detail-custom.js": {
+"bytes": 3815,
+"sha256": "3ad4347cf7021d5167c5d15a9f981a39872f0e09e3787467e0680d271b381686"
+},
+"holi-detail-legend.js": {
+"bytes": 4411,
+"sha256": "9f245a87e4c8a78413a284ae4d7f0b6b2257aa41ec960db571ed506dde83f973"
+},
+"holi-detail-region.js": {
+"bytes": 15602,
+"sha256": "040d647b736ecccc6b7168243d4b138b08f233bb7e9be07d8c1308899cfded6b"
+},
+"holi.html": {
+"bytes": 7673,
+"sha256": "7a6c5f181b09d2499a8d3db652fc01486121061c98e6034782a811a1c4f72eae"
 },
 "immersive-questboard.css": {
 "bytes": 5006,
@@ -2543,8 +2627,8 @@
 "sha256": "8f213c615cc4fe9658da33e5df320f9c4b222ef8a7ce8fba82d3d11e88ae8737"
 },
 "index.html": {
-"bytes": 32198,
-"sha256": "4549544a37463a98dc9859798ec02655ec22e908ec196abe36ec9a4e2ade027e"
+"bytes": 32146,
+"sha256": "3bc4d12664f28aeebf3b50b76798096dc41d9f8e916084d0264d6ab7832e53a8"
 },
 "innovation-workshop.css": {
 "bytes": 3438,
@@ -2615,8 +2699,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 34685,
-"sha256": "c11467cbf587a1c62158ad3042008cb9c159f725fb798743f907e71240b64056"
+"bytes": 35560,
+"sha256": "28644be73f9e1dea281ba28132d033103c06c4c8e808b14ebc4cabb8e9f3662e"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2828,7 +2912,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "cbd1df1f7165372b749d76e1f220f37de69400d6b01d84a050373cc86f517d0d"
+"sha256": "089329760c718c6ecaa2948e16ac7206734e32c9033207627b36532927cf7830"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2911,8 +2995,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 102375,
-"sha256": "fedff78dfa0012d3210f1409a4bf727af2a2f88e848c0fb0b4da4fc84b8970dd"
+"bytes": 103280,
+"sha256": "95946d3af8344d7969635d5a62c6b394b8c68054d3994d47c85cbe3521d7414f"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -2979,8 +3063,8 @@
 "sha256": "d4f05d1ae824ae284fb7e13e76cf0a9be0e82ecd8be3a95d4c1a21303e5e3c5e"
 },
 "lll-rich-archive.js": {
-"bytes": 10823,
-"sha256": "e1d5cff82157a9cbd64433f6014c73c6c8139764a1d7113194acdf06077df205"
+"bytes": 11912,
+"sha256": "78b05010ac015b264f909ac866ddfd90d0d397f1630e945dfae0929e7aa49e57"
 },
 "lll-roam-light.js": {
 "bytes": 7763,
@@ -3035,8 +3119,8 @@
 "sha256": "b42625739415fd6f10990bf99f925dbdbde2eccee72d8a0bebc4359f66f07046"
 },
 "lll-t8dp-polish.css": {
-"bytes": 48982,
-"sha256": "22bb7ed5dbf4e87db0b34b737e9de936a2b00f6eb6f468b91a2839641857ee75"
+"bytes": 49556,
+"sha256": "3222926e9a8b4ba12ba68c04ef5cf0822ced9bb54b360409c70ce1e9191ad065"
 },
 "lll-t8ds-edges.js": {
 "bytes": 1290,
@@ -3137,6 +3221,30 @@
 "lost-worlds.html": {
 "bytes": 11607,
 "sha256": "1a0cc5350096ae7b98a2090db5a91eaf6bbe854da3dab47e9fcd068d844fbb00"
+},
+"lunar-new-year-data.js": {
+"bytes": 17344,
+"sha256": "c63cd649d3f6d7c1c5f55a2fc34e2718e31334be1dcd86da944872bb14530fc2"
+},
+"lunar-new-year-detail-animals.js": {
+"bytes": 17074,
+"sha256": "25bcafc99b3da657c58eb9ea598fd33cd9407423ed86bcaa26f896d3ba3e2cb7"
+},
+"lunar-new-year-detail-fest.js": {
+"bytes": 14989,
+"sha256": "9c129a48e7854d21e5837f9b6d432952e13f22f447b6aded444eafb186a333d9"
+},
+"lunar-new-year-detail-race.js": {
+"bytes": 7989,
+"sha256": "85fb1287780809d2fa92adf098507faaf5d222487a1dded8355da236da47af4b"
+},
+"lunar-new-year-detail-world.js": {
+"bytes": 11569,
+"sha256": "b67250feacbb9c6d29575ed1202662a1d95ca16955e72532df5abfaf2b83572f"
+},
+"lunar-new-year.html": {
+"bytes": 12610,
+"sha256": "c5a4215eb4500d550e17bf927dd4dd6be09ec78b8af83c59f861a9bc2b259578"
 },
 "makers-and-moments-2026-data.js": {
 "bytes": 732390,
@@ -3470,6 +3578,26 @@
 "bytes": 16877,
 "sha256": "aefe4f9c488c2868f506b8590f6e4611c86b74b3ed469ccf8f17e064d1640be9"
 },
+"mid-autumn-festival-data.js": {
+"bytes": 11141,
+"sha256": "a446db7897ac255580f76a3736692e7623f4e162105515b50f197d776ede4d87"
+},
+"mid-autumn-festival-detail-custom.js": {
+"bytes": 5977,
+"sha256": "21cbf239d9fdeafb76140af6c052b7bc0f5bd303f3cb3de5bf999a9c881794b1"
+},
+"mid-autumn-festival-detail-legend.js": {
+"bytes": 10371,
+"sha256": "a9114cc1c8591a19cb30b2f31bbc20d599ce4d7cc16757c8873016b2fd9eaba7"
+},
+"mid-autumn-festival-detail-world.js": {
+"bytes": 4690,
+"sha256": "aa216da013c9f558be5d62fb328600d11f38652057a4150497830b8f74b03861"
+},
+"mid-autumn-festival.html": {
+"bytes": 8414,
+"sha256": "2694ee1d8cc32eef3b779f845512f780c629e8eb51470b09f3a8579293a393d9"
+},
 "military-data.js": {
 "bytes": 18124,
 "sha256": "59948e1be2d7c714902a3f9ebecb99c9f934791b7ec0cca765bea273f915286b"
@@ -3535,8 +3663,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 113297,
-"sha256": "39524f8a48ce4cf98dc846602d78c4c7a24e71756b0758815885ed04764fc412"
+"bytes": 116386,
+"sha256": "e4ee0eaab47a83e3733538437fdab73921ab31506a8e74f41e7c6597f920152f"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -3647,8 +3775,8 @@
 "sha256": "d510cd86c3ae281e68b6be99284efbcadc36ff4b4d68c28729330fc474acba99"
 },
 "museum-room-index.js": {
-"bytes": 90361,
-"sha256": "cbb990b2c3f40ef60f8e7bbfdbf2f6245a4d5de756221b02ebfda9b3cb585e99"
+"bytes": 92711,
+"sha256": "59c9c34ce126ffa16b79c20ac16b7eb6a2904dc263b661f1dce6c0bec8651d17"
 },
 "music-best-selling-albums-data.js": {
 "bytes": 20897,
@@ -3787,8 +3915,8 @@
 "sha256": "a6f12976a12d9700553bba302757741dc024f485160d7921f9978b967c5fe15f"
 },
 "mythology-archive.css": {
-"bytes": 6682,
-"sha256": "050ea210587e5854bd00534056e4a53279edcfbeaca7c15fa61d0cfbcbd220c7"
+"bytes": 7510,
+"sha256": "082c2c0aa16a3b3c4871d053e851faaab4f1642634d27c1caab7039f2276e192"
 },
 "mythology-data.js": {
 "bytes": 4056,
@@ -4675,8 +4803,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 163817,
-"sha256": "1601a892f01d72ce90d58f241ebdaf63188bbbd33e6fb6be4535031f4bebfa58"
+"bytes": 166871,
+"sha256": "9f5afefd985946cdcb226b38c071c76c5037ce2d62b418bc627c802117ad4da5"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -4685,6 +4813,26 @@
 "npc-dialogue.js": {
 "bytes": 15499,
 "sha256": "03a61cb1e46d7b17b9cd399cd2546d24165a64d7973c4400fa9586894ea6d278"
+},
+"obon-data.js": {
+"bytes": 8256,
+"sha256": "6498cb6293f8858d57bcda12f6aac0493b910195ff2b59e14e5a3a626acc34a4"
+},
+"obon-detail-custom.js": {
+"bytes": 4370,
+"sha256": "0911c321020d89298d5cc6bbc1b2e91efb8ad440f1bca733300a7d99a8402665"
+},
+"obon-detail-shared.js": {
+"bytes": 1027,
+"sha256": "29883b30afcfeda503fc602c31f0abbc163218535fe418b54c010eb84c2e6c22"
+},
+"obon-detail-world.js": {
+"bytes": 4760,
+"sha256": "0c513bc88162658fb9a931d2be782aefd52494461bf49f51441b02640c95ea7a"
+},
+"obon.html": {
+"bytes": 7716,
+"sha256": "80d2acef3b89c5f7774525025b11e04de72d4a7b8f906ba69fc457a1253bd9f6"
 },
 "observatory.html": {
 "bytes": 8271,
@@ -5039,8 +5187,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 13661152,
-"sha256": "28eb717a24c75bac222a88f04e090822cbba32415e02a7a51e015b2391373fb5"
+"bytes": 13822657,
+"sha256": "ad421c6e01527f853274a6202ef45af61ca75854943aed305e327c5a3faf77b0"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5159,16 +5307,16 @@
 "sha256": "9cfa556dabaf440dd40b2cbf2781b36ef433c6d66421cc092c2126c345d029ad"
 },
 "psychology-lab-data.js": {
-"bytes": 6665,
-"sha256": "70b38f7e737aad652dfcc4939c697945999f28fc6b8be9a0bae89f28eb6ddfca"
+"bytes": 7522,
+"sha256": "fd864a835d2c52edd999cb38d746c4b7c393d3493d7c2af01f512d85e4fedf2d"
 },
 "psychology-lab.html": {
 "bytes": 7981,
-"sha256": "b8f888f06fd7f1e67df65a94acf5c9be9756f01e88c15f1adde42a5e23537821"
+"sha256": "c3f73213dfc657cb6f7bca345da08f0b9f983493638659ce037623b938fe9370"
 },
 "psychology-lab.js": {
-"bytes": 13521,
-"sha256": "8309fbf18d275ed296bbc7dbfc60ded9710d9fbf829be8cfd18df7601b7ea952"
+"bytes": 17156,
+"sha256": "df16f8725186a4993a8202c5ddaa13af261aba0301eebe50f7ffe043c54421d4"
 },
 "published-field-notes.js": {
 "bytes": 8653,
@@ -5235,8 +5383,8 @@
 "sha256": "5627d646c5ec5819282c9e34f937c8deed61b7bdd95a5b7d367288a4df96a291"
 },
 "room-hooks.js": {
-"bytes": 33367,
-"sha256": "50e2581e6d4ba39202c6fa7e1203783d1c0938d29fbd6f097d822cdd12ced287"
+"bytes": 34635,
+"sha256": "18228e09bbcfaf50797f8f09536710865bca7855db6630c7db41c407681e40cb"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -5271,8 +5419,8 @@
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 63591,
-"sha256": "d803b9e20bd9b2566a8bfe31fcff833e5a1d9f46e1e806ccf8d8b3f534651af8"
+"bytes": 65137,
+"sha256": "46550515d102a58b0d94aacae4182337179ff422b139fed3f956e5f682da281e"
 },
 "solar-system.html": {
 "bytes": 7804,
@@ -5627,8 +5775,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 100254,
-"sha256": "026f1f12979dd905e8b7840599e5f03c4df4ec150ed81ddbc8b2b719b56a3255"
+"bytes": 102494,
+"sha256": "070139c1d23faf61f24a23391cc95e3ecf87fd3208880b757cc70880cdc37c2b"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -6099,8 +6247,8 @@
 "sha256": "ec5f8a0722218a7ad45440f6a0dcf9d2a13b5a78a49c7934d09f2dd98472f65d"
 },
 "wing-experiences-data.js": {
-"bytes": 58891,
-"sha256": "615cbc004adc4acd208002342e15bc9226be2eb19410dc9a9839d7189f156097"
+"bytes": 60531,
+"sha256": "eb82b8b87fbeb66b58a5e4461e4801d9ce2fc2c92d12f2c433f8e98ba64d96e6"
 },
 "wing-experiences.css": {
 "bytes": 4769,
@@ -6441,6 +6589,26 @@
 "world-elevation-extremes.html": {
 "bytes": 8374,
 "sha256": "ee59fd68f83a93a0bd4b09ee2c3b5f25a35e7de8a166320b637242ede6704c7e"
+},
+"world-festivals-data.js": {
+"bytes": 2379,
+"sha256": "70779d5ca752e8be5bea1a539e21b01be1962a13b670068253f9c0f91c581dc4"
+},
+"world-festivals-detail-faith.js": {
+"bytes": 9448,
+"sha256": "cba2d95f0fcf1540db74393e2b72acedbc4249e306f9b15bd7e545e7c872054e"
+},
+"world-festivals-detail-light.js": {
+"bytes": 6683,
+"sha256": "05b43694d4484cf80a80c1c9a91e180c701a1725a9beb1c8e0c31fd8dd8c468b"
+},
+"world-festivals-detail-season.js": {
+"bytes": 15455,
+"sha256": "534dd72b0b1ccec7de68dcc305101c2c817f01ae691532afddeddfe34b93f92a"
+},
+"world-festivals.html": {
+"bytes": 9888,
+"sha256": "cf64555280609b11db6796aab702c534919efca59015db05c746ea29f6482935"
 },
 "world-land-borders-data.js": {
 "bytes": 41978,

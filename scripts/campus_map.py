@@ -162,7 +162,7 @@ ROOMS = {
     2: 'periodic-table nobel-science-history phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity phys-crust-elements',
     3: 'animals animals-az animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds wild-largest-fish',
     4: 'innovation fact-or-fiction interdisciplinary-lab arcade-classics tech-transistors tech-game-consoles tech-video-games tech-best-selling-phones tech-largest-companies tech-programming-languages',
-    5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes world-time-zones',
+    5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes world-time-zones world-festivals halloween lunar-new-year mid-autumn-festival holi obon dia-de-los-muertos hanukkah',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),

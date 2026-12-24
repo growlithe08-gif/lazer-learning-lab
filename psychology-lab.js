@@ -98,6 +98,47 @@
       }
       if (t) for (i = 0; i < 6; i++) line(g, W * .12 + i * W * .15, H * .06, W * .12 + i * W * .15, H * .94, 2, RED);
       return 'All six long lines are parallel.';
+    },
+    /* Ames room (24 Dec 2026): the peephole view, then the true trapezoidal floor plan and the two people side by side.
+       The drawing is self-consistent: the left corner is 1.9 times as far from the peephole as the right one, so the left person looks 1.9 times smaller. */
+    amesroom: function (g, W, H, t) {
+      function person(x, foot, h, c) {
+        var u = h / 10; g.fillStyle = c;
+        g.beginPath(); g.arc(x, foot - h + u * 1.1, u * 1.1, 0, 7); g.fill();
+        g.fillRect(x - u * 1.3, foot - h + u * 2.4, u * 2.6, u * 4);
+        g.fillRect(x - u * 1.1, foot - h + u * 6.3, u * .9, u * 3.7); g.fillRect(x + u * .2, foot - h + u * 6.3, u * .9, u * 3.7);
+      }
+      g.lineJoin = 'round';
+      if (!t) {
+        var L = 130, R = 510, T = 80, B = 300;
+        g.fillStyle = '#dcd3bf'; g.fillRect(L, T, R - L, B - T);
+        g.fillStyle = '#cfc4ab'; g.beginPath(); g.moveTo(0, 0); g.lineTo(L, T); g.lineTo(L, B); g.lineTo(0, H); g.closePath(); g.fill();
+        g.beginPath(); g.moveTo(W, 0); g.lineTo(R, T); g.lineTo(R, B); g.lineTo(W, H); g.closePath(); g.fill();
+        for (var i = 0; i < 8; i++) for (var j = 0; j < 4; j++) {
+          var y0 = B + (H - B) * j / 4, y1 = B + (H - B) * (j + 1) / 4;
+          function xa(k, y) { var f = (y - B) / (H - B); return L - L * f + (R + (W - R) * f - (L - L * f)) * k / 8; }
+          g.fillStyle = (i + j) % 2 ? '#2a2f45' : '#efe7d6'; g.beginPath();
+          g.moveTo(xa(i, y0), y0); g.lineTo(xa(i + 1, y0), y0); g.lineTo(xa(i + 1, y1), y1); g.lineTo(xa(i, y1), y1); g.closePath(); g.fill();
+        }
+        [[L + 70, T + 40], [R - 150, T + 40]].forEach(function (w) { g.fillStyle = '#8fb3d9'; g.fillRect(w[0], w[1], 80, 70); g.strokeStyle = INK; g.lineWidth = 3; g.strokeRect(w[0], w[1], 80, 70); line(g, w[0] + 40, w[1], w[0] + 40, w[1] + 70, 2); });
+        g.strokeStyle = INK; g.lineWidth = 3; g.strokeRect(L, T, R - L, B - T);
+        person(L + 40, B, 100, '#b8862f'); person(R - 52, B, 190, '#3f6fb0');
+        return '';
+      }
+      g.fillStyle = INK; g.font = '600 15px system-ui, sans-serif'; g.textAlign = 'center';
+      var A = [40, 59], Bq = [290, 250], P = [170, 398];
+      g.fillStyle = '#e4dcc8'; g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(Bq[0], Bq[1]); g.lineTo(290, 380); g.lineTo(40, 380); g.closePath(); g.fill();
+      g.strokeStyle = INK; g.lineWidth = 4; g.stroke();
+      g.save(); g.setLineDash([6, 6]); line(g, P[0], P[1], A[0], A[1], 2, RED); line(g, P[0], P[1], Bq[0], Bq[1], 2, RED);
+      var k = (P[1] - Bq[1]) / (P[1] - A[1]), ax = P[0] + (A[0] - P[0]) * k; line(g, ax, Bq[1], Bq[0], Bq[1], 2, '#3f6fb0'); g.restore();
+      circ(g, A[0] + 16, A[1] + 22, 10, '#b8862f'); circ(g, Bq[0] - 16, Bq[1] - 2, 10, '#3f6fb0'); circ(g, P[0], P[1], 7, INK);
+      g.fillStyle = INK; g.fillText('peephole', P[0] + 52, P[1] + 5); g.fillText('true floor plan', 165, 30);
+      g.fillStyle = '#3f6fb0'; g.font = '13px system-ui, sans-serif'; g.fillText('where the eye thinks the wall is', 165, Bq[1] - 12);
+      line(g, 340, 30, 340, 400, 1, '#b9ae95');
+      var foot = 330, h = 150; person(430, foot, h, '#b8862f'); person(545, foot, h, '#3f6fb0');
+      g.save(); g.setLineDash([6, 6]); line(g, 380, foot - h, 600, foot - h, 2, RED); line(g, 380, foot, 600, foot, 2, RED); g.restore();
+      g.fillStyle = INK; g.font = '600 15px system-ui, sans-serif'; g.fillText('the same two people, side by side', 490, 372);
+      return 'The room is not a box. Its back wall slants away, so in this drawing the left corner is about 1.9 times as far from the peephole as the right one, and the two people are exactly the same height.';
     }
   };
   var host = document.getElementById('psy-illusions');
