@@ -67,18 +67,18 @@ if 'campus' in stages:
     lib.cyl(.08, .5, (0, -3.5, .5), '#e8e2d4'); lib.sph(.14, (0, -3.5, .78), lib.GOLD, metal=.6, rough=.3)
     lib.box(1.1, 2.8, .03, (0, -6.5, .075), '#d8d0c0', bevel=0)
     B.atrium(lib.empty((0, .4, .06)))
-    ring = [1, 2, 3, 4, 5, 6, 7, 8, 9]
-    for i, n in enumerate(ring):
-        a = R(198 - i*27)  # horseshoe behind and to the sides
-        x, y = math.cos(a)*5.6, math.sin(a)*4.6 + .6
-        e = lib.empty((x, y, .06), (0, 0, math.atan2(-y + .6, -x) + R(90))); e.scale = (.52, .52, .52); B.WINGS[n](e)
-        px, py = x*.55, (y - .6)*.55 + .6 - 1.0
-        lib.box(.35, math.hypot(x - px, y - py), .02, ((x + px)/2, (y + py)/2, .07), '#d8d0c0', bevel=.005, rot=(0, 0, math.atan2(y - py, x - px) + R(90)))
-        sp = CAST['wings'][n - 1]
-        f = figure.person(sp, 'idle', math.atan2(-y, -x) + R(90)); f.location = (x*.8, y*.8 - .2, .06); f.scale = (.32, .32, .32)
+    import buildings21 as B21, campus21 as C21
+    WBY = {w['n']: w for w in CAST['wings']}
+    for d, col, n, x, y, rot in C21.layout(6.9, 5.9, cy=.4, a0=212, a1=-32):
+        e = lib.empty((x, y, .06), (0, 0, rot)); e.scale = (.34, .34, .34); B21.WINGS21[n](e)
+        fx, fy = math.sin(rot), -math.cos(rot)
+        dx, dy = x + fx * .66, y + fy * .66
+        lib.box(.26, 1.0, .02, (dx + fx * .5, dy + fy * .5, .07), '#d8d0c0', bevel=.005, rot=(0, 0, rot))
+        if n in WBY:
+            f = figure.person(WBY[n], 'idle', rot); f.location = (dx + fx * .35, dy + fy * .35, .06); f.scale = (.24, .24, .24)
     import random; r = random.Random(7)
     for k in range(26):
-        a = r.uniform(0, 2*math.pi); rad = r.uniform(6.6, 7.6)
+        a = R(r.choice([r.uniform(222, 256), r.uniform(284, 318)])); rad = r.uniform(6.4, 7.7)
         (P.tree if k % 3 else P.pine)(lib.empty((math.cos(a)*rad, math.sin(a)*rad, .06)), *(['#4f9a4a', r.uniform(.9, 1.3)] if k % 3 else ['#2f6b44']))
     for x in (-1.2, 1.2):
         for y in (-2.0, -5.0): P.lamp(lib.empty((x, y, .06)))

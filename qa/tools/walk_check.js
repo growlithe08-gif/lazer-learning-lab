@@ -8,7 +8,7 @@ for(const u of ['airport-terminal.html','animals.html','city-walk.html']){
  await p.waitForTimeout(800);
  const cv=await p.$('canvas[data-walk]');const box=await cv.boundingBox();
  let si=0;const shot=async()=>{const f=process.env.S+'/wk-'+u.replace('.html','')+'-'+(si++)+'.png';await p.screenshot({clip:box,path:f});return f;};
- const diff=(a,c)=>require('child_process').execFileSync('python3',[process.env.S+'/imgdiff.py',a,c]).toString().trim();
+ const diff=(a,c)=>require('child_process').execFileSync('python3',[__dirname+'/imgdiff.py',a,c]).toString().trim();
  // idle baseline (animations still run): two shots 1.2s apart without keys
  const a0=await shot(); await p.waitForTimeout(1200); const a1=await shot();
  await p.keyboard.down('w'); await p.waitForTimeout(1200); await p.keyboard.up('w'); const a2=await shot();

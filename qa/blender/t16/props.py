@@ -94,7 +94,7 @@ def easel(p, c='#3f7fc0'):
 def shelf(p, w=1.4, rows=3, seed=1):
     import random; r = random.Random(seed)
     box(w, .35, rows*.42 + .1, (0, 0, (rows*.42 + .1)/2), DWOOD, bevel=.02, parent=p)
-    cols = ['#8a2c2c', '#2c5e8a', '#3d7a4a', '#c89b4a', '#5a3d6b', '#d0743c', '#e8e0cf']
+    cols = ['#8a2c2c', '#2c5e8a', '#3d7a4a', '#c89b4a', '#2f6b6b', '#d0743c', '#e8e0cf']
     for row in range(rows):
         x = -w/2 + .1
         while x < w/2 - .14:
@@ -138,6 +138,20 @@ def dino(p, c='#7a9a5a', bone=False):
     if bone:
         for i in range(5): tor(.3, .025, (-.3 + i*.15, 0, .7), col, (0, R(90), 0), parent=p)
 def skeleton_stand(p): box(.12, .12, .5, (0, 0, .25), INK, parent=p)
+def skeleton(p, bone='#ece4d0'):
+    """A classroom skeleton on a stand: skull, ribs, spine, pelvis and limbs, about 1 unit tall."""
+    cyl(.24, .04, (0, 0, .02), DWOOD, parent=p); cyl(.022, .98, (0, -.11, .51), STEEL, metal=.6, rough=.35, parent=p)
+    sph(.1, (0, 0, .93), bone, scale=(.9, 1, 1.08), parent=p); box(.1, .09, .04, (0, .01, .84), bone, bevel=.015, parent=p)
+    for x in (-.035, .035): sph(.018, (x, .085, .94), INK, parent=p)
+    cyl(.018, .4, (0, -.02, .6), bone, parent=p)
+    for i, z in enumerate((.74, .70, .66, .62, .58)): tor(.085 - i*.006, .011, (0, 0, z), bone, (0, 0, 0), parent=p)
+    box(.34, .05, .03, (0, 0, .78), bone, bevel=.012, parent=p)
+    for x in (-.17, .17):
+        cyl(.016, .17, (x, 0, .69), bone, parent=p); cyl(.014, .16, (x, .01, .53), bone, parent=p); sph(.03, (x, .015, .43), bone, scale=(1, .6, 1.2), parent=p)
+    box(.2, .08, .06, (0, 0, .43), bone, bevel=.025, parent=p)
+    for x in (-.065, .065):
+        cyl(.019, .19, (x, 0, .32), bone, parent=p); sph(.024, (x, .005, .22), bone, parent=p); cyl(.016, .17, (x, 0, .125), bone, parent=p)
+        box(.05, .1, .02, (x, .03, .05), bone, bevel=.008, parent=p)
 def animal(p, c='#c89b4a'):
     sph(.3, (0, 0, .45), c, scale=(1.5, .9, .9), parent=p); sph(.2, (.45, 0, .65), c, parent=p)
     sph(.05, (.6, -.12, .72), INK, parent=p); sph(.05, (.6, .12, .72), INK, parent=p)
@@ -147,15 +161,91 @@ def animal(p, c='#c89b4a'):
 def fence(p, n=5):
     for i in range(n): box(.08, .08, .5, (i*.3, 0, .25), WOOD, parent=p)
     box(n*.3, .05, .06, ((n - 1)*.15, 0, .38), WOOD, parent=p); box(n*.3, .05, .06, ((n - 1)*.15, 0, .18), WOOD, parent=p)
-def plane(p, c='#e8ecf7', accent='#2c5ea8'):
-    cyl(.16, 1.5, (0, 0, .5), c, rot=(0, R(90), 0), parent=p); sph(.16, (.75, 0, .5), c, scale=(1.4, 1, 1), parent=p)
-    box(.4, 1.7, .05, (.05, 0, .48), c, parent=p, bevel=.02); box(.2, .6, .04, (-.65, 0, .55), c, parent=p, bevel=.02)
-    box(.25, .04, .35, (-.65, 0, .72), accent, parent=p, bevel=.02); cyl(.05, .3, (0, 0, .17), INK, parent=p)
+def plane(p, c='#e8ecf7', accent='#2c5ea8', ex=0.0):
+    """Airliner, remodelled 23 Dec 2026: tapered fuselage, swept wings with underwing engines, tailplane, fin,
+    window strip, gear. ex > 0 pulls the assemblies apart along their mounting axes (exploded view)."""
+    z = .52
+    nose = empty((ex*.55, 0, 0), parent=p); tail = empty((-ex*.55, 0, 0), parent=p)
+    cyl(.15, 1.1, (0, 0, z), c, rot=(0, R(90), 0), verts=40, parent=p)                      # cabin barrel
+    for i in range(14): box(.035, .31, .03, (.52 - i*.075, 0, z + .055), '#22314c', bevel=.008, parent=p)  # windows
+    box(1.2, .3, .02, (0, 0, z - .02), accent, bevel=0, parent=p, rough=.5)                 # cheatline
+    cyl(.15, .38, (.74, 0, z), c, r2=.035, rot=(0, R(90), 0), verts=40, parent=nose)        # nose taper
+    sph(.06, (.93, 0, z - .01), c, scale=(1.3, 1, .9), parent=nose)
+    box(.08, .15, .03, (.79, 0, z + .062), '#1c2a40', bevel=.012, rot=(0, R(-22), 0), parent=nose, metal=.3)  # cockpit glass
+    cyl(.15, .5, (-.8, 0, z + .03), c, r2=.03, rot=(0, R(-90), 0), verts=40, parent=tail)    # tail cone
+    fin = empty((-.9, 0, z + .12 + ex*.5), (0, R(-28), 0), parent=tail)
+    box(.24, .03, .36, (0, 0, .16), accent, bevel=.012, parent=fin)                             # fin in livery colour
+    for sd in (-1, 1):
+        w = empty((.06, sd*(.14 + ex*.6), z - .07), (0, 0, R(sd*28)), parent=p)              # swept wing
+        box(.32, .82, .035, (0, sd*.41, 0), c, bevel=.015, parent=w)
+        box(.09, .03, .12, (-.06, sd*.83, .06), accent, bevel=.01, parent=w)                    # winglet
+        eng = empty((0, 0, -ex*.45), parent=w)
+        cyl(.075, .3, (.12, sd*.3, -.1), '#c9ced9', rot=(0, R(90), 0), verts=28, parent=eng, metal=.4)  # nacelle
+        cyl(.06, .02, (.275, sd*.3, -.1), '#2a2f3a', rot=(0, R(90), 0), parent=eng, metal=.6)  # fan face
+        box(.1, .03, .06, (.1, sd*.3, -.04), c, bevel=.01, parent=eng)                          # pylon
+        t = empty((-.92, sd*(.06 + ex*.35), z + .06), (0, 0, R(sd*30)), parent=tail)          # tailplane
+        box(.17, .34, .025, (0, sd*.16, 0), c, bevel=.01, parent=t)
+        g = empty((0, 0, -ex*.3), parent=p)
+        cyl(.025, .1, (.05, sd*.16, z - .33), INK, parent=g)                                    # main gear
+        cyl(.04, .04, (.05, sd*.16, z - .4), INK, rot=(R(90), 0, 0), parent=g)
+    g = empty((0, 0, -ex*.3), parent=nose)
+    cyl(.02, .12, (.62, 0, z - .2), INK, parent=g); cyl(.035, .035, (.62, 0, z - .27), INK, rot=(R(90), 0, 0), parent=g)
+    if ex == 0:
+        cyl(.05, .1, (0, 0, .05), INK, parent=p); cyl(.3, .04, (0, 0, .02), '#1b2540', parent=p)  # display stand
+        cyl(.018, z - .2, (0, 0, (z - .1)/2 + .05), BRASS, parent=p, metal=.6)
 def racecar(p, c='#c0392b'):
     box(1.2, .38, .16, (0, 0, .22), c, bevel=.06, parent=p); box(.35, .3, .14, (-.05, 0, .36), INK, bevel=.05, parent=p)
     box(.15, .7, .04, (.62, 0, .16), c, parent=p); box(.12, .6, .2, (-.62, 0, .42), c, parent=p)
     for x in (-.4, .4):
         for y in (-.27, .27): cyl(.14, .12, (x, y, .14), INK, rot=(R(90), 0, 0), parent=p)
+def stockcar(p, c='#c8202f', accent='#f4f2eb', ex=0.0):
+    """NASCAR-style stock car, added 23 Dec 2026 for the NASCAR room: steel tube chassis rails, roll cage, V8 with two
+    valve covers, seat, a composite body with fenders, greenhouse and door number panels, front splitter, rear
+    spoiler, side skirts and four single-lug wheels. ex > 0 pulls the assemblies apart (exploded view)."""
+    zr = .13                                                              # wheel radius: the car stands on its tyres
+    ch = empty((0, 0, 0), parent=p)                                       # chassis stays put
+    for sd in (-1, 1): box(1.3, .05, .05, (0, sd*.2, zr + .02), '#4a505c', bevel=.01, parent=ch, metal=.5, rough=.4)
+    for x in (-.5, 0, .5): box(.05, .44, .05, (x, 0, zr + .02), '#4a505c', bevel=.01, parent=ch, metal=.5, rough=.4)
+    cage = empty((0, 0, ex*.55), parent=p)                                # roll cage lifts after the body
+    for x in (-.22, .18):
+        for sd in (-1, 1): cyl(.016, .26, (x, sd*.2, zr + .17), '#e4c25a', parent=cage, metal=.4, rough=.4)
+        cyl(.016, .42, (x, 0, zr + .3), '#e4c25a', rot=(R(90), 0, 0), parent=cage, metal=.4, rough=.4)
+    for sd in (-1, 1): cyl(.016, .42, (-.02, sd*.2, zr + .3), '#e4c25a', rot=(0, R(90), 0), parent=cage, metal=.4, rough=.4)
+    seat = empty((-ex*.2, 0, ex*.35), parent=p)
+    box(.2, .17, .05, (-.08, .08, zr + .08), '#1b1f2a', bevel=.02, parent=seat); box(.05, .17, .22, (-.18, .08, zr + .19), '#1b1f2a', bevel=.02, parent=seat)
+    eng = empty((ex*.55, 0, ex*.25), parent=p)                            # V8 slides forward out of the bay
+    box(.3, .2, .13, (.46, 0, zr + .1), '#8d939e', bevel=.02, parent=eng, metal=.6, rough=.35)
+    for sd in (-1, 1): box(.28, .06, .05, (.46, sd*.085, zr + .19), '#c8202f' if c != '#c8202f' else '#2c5ea8', bevel=.015, parent=eng, metal=.3)
+    cyl(.05, .05, (.46, 0, zr + .23), '#2a2f3a', parent=eng, metal=.5)
+    body = empty((0, 0, ex*1.0), parent=p)                                # composite body shell lifts clear
+    box(1.42, .6, .16, (0, 0, zr + .13), c, bevel=.06, parent=body)                         # lower body
+    box(.5, .58, .06, (.45, 0, zr + .23), c, bevel=.04, rot=(0, R(4), 0), parent=body)       # hood
+    box(.42, .58, .05, (-.5, 0, zr + .23), c, bevel=.03, parent=body)                       # deck lid
+    gh = empty((-.06, 0, zr + .3), parent=body)                                             # greenhouse
+    box(.5, .5, .14, (0, 0, 0), c, bevel=.05, parent=gh)
+    box(.16, .46, .11, (.26, 0, -.01), '#1c2a40', bevel=.03, rot=(0, R(-38), 0), parent=gh, metal=.3, rough=.15)
+    box(.12, .46, .1, (-.26, 0, -.02), '#1c2a40', bevel=.03, rot=(0, R(34), 0), parent=gh, metal=.3, rough=.15)
+    for sd in (-1, 1):
+        box(.3, .01, .08, (0, sd*.252, 0), '#1c2a40', bevel=.01, parent=gh, metal=.3, rough=.15)                  # side glass
+        cyl(.075, .012, (-.02, sd*.301, zr + .12), accent, rot=(R(90), 0, 0), verts=32, parent=body)            # door number roundel
+        box(.05, .006, .09, (-.02, sd*.309, zr + .12), '#11151f', bevel=0, parent=body)
+        for x in (-.44, .44): box(.34, .03, .045, (x, sd*.298, zr + .19), c, bevel=.02, parent=body)          # fender lips over the wheels
+    box(.2, .2, .006, (-.06, 0, zr + .375), accent, bevel=.01, parent=body)                                     # roof number panel
+    box(.04, .12, .008, (-.06, 0, zr + .38), '#11151f', bevel=0, parent=body)
+    box(.6, .02, .03, (.1, 0, zr + .21), accent, bevel=.005, parent=body)                                       # hood stripe hint
+    spl = empty((ex*.45, 0, -ex*.05), parent=p)                                                               # front splitter
+    box(.14, .62, .02, (.74, 0, zr - .02), '#1b1f2a', bevel=.005, parent=spl)
+    spo = empty((-ex*.4, 0, ex*.7), parent=p)                                                                 # rear spoiler
+    box(.03, .58, .08, (-.7, 0, zr + .3), '#1b1f2a', bevel=.005, rot=(0, R(-15), 0), parent=spo)
+    for sd in (-1, 1): box(.08, .015, .1, (-.68, sd*.29, zr + .28), '#1b1f2a', bevel=.004, parent=spo)
+    for sd in (-1, 1):
+        sk = empty((0, sd*ex*.3, -ex*.02), parent=p)                                                          # side skirt
+        box(.7, .02, .04, (0, sd*.305, zr + .02), '#1b1f2a', bevel=.005, parent=sk)
+        for x in (-.44, .44):
+            w = empty((0, sd*ex*.65, 0), parent=p)                                                            # wheels slide outward
+            cyl(zr, .11, (x, sd*.27, zr), '#14161c', rot=(R(90), 0, 0), verts=40, parent=w, rough=.8)        # tyre
+            cyl(.085, .115, (x, sd*.27, zr), '#c9ced9', rot=(R(90), 0, 0), verts=32, parent=w, metal=.6, rough=.3)  # rim
+            cyl(.025, .13, (x, sd*.27, zr), GOLD, rot=(R(90), 0, 0), verts=6, parent=w, metal=.8, rough=.25)  # single centre-lock lug
 def ball(p, c='#f4f4f4'): sph(.25, (0, 0, .25), c, parent=p); sph(.255, (0, 0, .25), INK, scale=(.25, .25, 1.0), parent=p)
 def goal(p):
     for x in (-.8, .8): cyl(.04, .8, (x, 0, .4), '#f4f4f4', parent=p)
@@ -205,7 +295,7 @@ def train(p):
     cyl(.08, .3, (.35, 0, .8), INK, parent=p); [cyl(.13, .44, (x, 0, .14), INK, rot=(R(90), 0, 0), parent=p) for x in (-.3, 0, .3)]
 def bust(p): pedestal(p, None); sph(.18, (0, 0, 1.25), '#efe9dc', parent=p); cyl(.22, .2, (0, 0, 1.05), '#efe9dc', r2=.12, parent=p)
 def portrait_wall(p, seed=0):
-    cs = ['#3f7fc0', '#c0392b', '#3d7a4a', '#c89b4a', '#5a3d6b']
+    cs = ['#3f7fc0', '#c0392b', '#3d7a4a', '#c89b4a', '#2f6b6b']
     for i, (x, z) in enumerate([(-.55, .2), (.1, .35), (.6, .05)]):
         e = empty((x, 0, z), parent=p); frame(e, cs[(i + seed) % 5], .45, .55)
 def stamp_pass(p): book(p, '#1f3a5f'); cyl(.12, .2, (.45, .1, .1), '#c0392b', parent=p); cyl(.04, .2, (.45, .1, .3), WOOD, parent=p)
@@ -229,3 +319,72 @@ def taste_table(p):
         a = -math.pi / 2 + i * 2 * math.pi / 5; x, y = math.cos(a) * .4, math.sin(a) * .4
         cyl(.13, .025, (x, y, .765), '#ffffff', parent=p); sph(.09, (x, y, .85), c, parent=p)
     cyl(.05, .1, (0, 0, .8), BRASS, metal=.6, rough=.35, parent=p)
+
+# ---- T33-P3b festival rooms (24 Dec 2026): toy-clay props, about 1 unit tall, front facing -y ----
+def pumpkin(p, s=1.0):
+    """A carved jack-o'-lantern: ribbed orange lobes, a stem and a glowing face."""
+    for i in range(8):
+        a = i*R(45); sph(.2*s, (math.cos(a)*.17*s, math.sin(a)*.17*s, .3*s), '#e8761e', scale=(1, 1, 1.25), parent=p)
+    sph(.3*s, (0, 0, .3*s), '#f08a24', scale=(1.05, 1.05, .95), parent=p)
+    cyl(.045*s, .16*s, (0, 0, .64*s), '#5e6b2e', r2=.03*s, rot=(R(12), 0, 0), parent=p)
+    for x in (-.11, .11):
+        cyl(.06*s, .05*s, (x*s, -.33*s, .4*s), '#ffcf5a', verts=3, rot=(R(90), 0, 0), emit=4, parent=p)
+    box(.26*s, .04*s, .07*s, (0, -.34*s, .2*s), '#ffcf5a', bevel=.01, emit=4, parent=p)
+    [box(.05*s, .045*s, .05*s, (x*s, -.345*s, .245*s), '#f08a24', bevel=.005, parent=p) for x in (-.07, .07)]
+def pumpkin_small(p): pumpkin(p, .6)
+def paper_lantern(p, c='#d8402f', h=1.25):
+    """A round festival lantern on a carved stand, gold caps, a tassel and a soft inner glow."""
+    cyl(.18, .05, (0, 0, .025), DWOOD, parent=p); cyl(.025, h, (0, 0, h/2), DWOOD, parent=p)
+    box(.36, .04, .04, (.15, 0, h), DWOOD, bevel=.01, parent=p)
+    sph(.26, (.3, 0, h - .35), c, scale=(1, 1, .82), emit=.9, parent=p)
+    [tor(.255 - abs(z)*.25, .012, (.3, 0, h - .35 + z), shade_l(c), parent=p) for z in (-.12, 0, .12)]
+    cyl(.1, .05, (.3, 0, h - .14), GOLD, metal=.5, parent=p); cyl(.1, .05, (.3, 0, h - .56), GOLD, metal=.5, parent=p)
+    cyl(.012, .1, (.3, 0, h - .1), GOLD, parent=p); cyl(.03, .2, (.3, 0, h - .68), '#f0c060', r2=.005, parent=p)
+def shade_l(c):
+    v = [int(c[i:i + 2], 16) for i in (1, 3, 5)]; return '#%02x%02x%02x' % tuple(max(0, int(x*.62)) for x in v)
+def bon_lantern(p): paper_lantern(p, '#f4ead0', 1.1)
+def garland(p, cols=('#d8402f', '#f0c060', '#d8402f', '#f0c060', '#d8402f')):
+    """A sagging string of small lanterns or flags for a back wall."""
+    n = len(cols)
+    for i, c in enumerate(cols):
+        x = -1.0 + i*(2.0/(n - 1)); z = -.18*(1 - (x/1.0)**2)
+        sph(.11, (x, 0, z), c, scale=(1, 1, .85), emit=.8, parent=p); cyl(.004, .08, (x, 0, z + .12), INK, parent=p)
+    [box(.52, .006, .006, (-.75 + j*.5, 0, .02 - (.12 if j in (1, 2) else .05)), INK, bevel=0, parent=p) for j in range(4)]
+def papel_picado(p): garland(p, ('#f06aa0', '#f0a04b', '#6fcf8e', '#5aa0e8', '#f0c060'))
+def menorah(p):
+    """A nine-branched Hanukkah lamp: eight lights in a row and the taller helper light at the centre."""
+    cyl(.22, .06, (0, 0, .03), GOLD, metal=.7, rough=.3, parent=p); cyl(.05, .7, (0, 0, .4), GOLD, metal=.7, rough=.3, parent=p)
+    box(1.1, .05, .05, (0, 0, .75), GOLD, bevel=.01, metal=.7, rough=.3, parent=p)
+    for i in range(9):
+        x = -.52 + i*.13; z = .75 + (.16 if i == 4 else 0)
+        if i == 4: cyl(.025, .16, (x, 0, .83), GOLD, metal=.7, parent=p)
+        cyl(.03, .14, (x, 0, z + .09), '#f4f2eb', parent=p); sph(.03, (x, 0, z + .2), '#ffcf5a', scale=(1, 1, 1.6), emit=5, parent=p)
+def mooncakes(p):
+    cyl(.4, .04, (0, 0, .02), '#f4f2eb', parent=p)
+    for i, (x, y, z) in enumerate([(-.16, -.05, .04), (.16, -.02, .04), (0, .12, .04), (0, .04, .12)]):
+        cyl(.13, .08, (x, y, z + .04), '#c2843c', bevel=.02, parent=p); tor(.1, .012, (x, y, z + .085), '#9a6326', parent=p)
+        cyl(.04, .01, (x, y, z + .085), '#9a6326', parent=p)
+def sugar_skull(p):
+    """A decorated calavera on a small ofrenda box, with marigolds."""
+    box(.6, .45, .3, (0, 0, .15), '#6b2a5a', bevel=.03, parent=p); box(.62, .47, .03, (0, 0, .31), '#f0a04b', bevel=.01, parent=p)
+    sph(.2, (0, 0, .52), '#f4f0e6', scale=(1, .95, 1.05), parent=p); box(.2, .16, .1, (0, -.02, .36), '#f4f0e6', bevel=.03, parent=p)
+    [sph(.055, (x, -.17, .55), c, parent=p) for x, c in ((-.075, '#3fb6a8'), (.075, '#f06aa0'))]
+    sph(.025, (0, -.19, .47), '#22283a', parent=p); [sph(.02, (x, -.17, .66), '#f0a04b', parent=p) for x in (-.08, 0, .08)]
+    [sph(.07, (x, y, .38), '#f08a24', scale=(1, 1, .7), parent=p) for x, y in ((-.24, -.14), (.24, -.12), (-.22, .14), (.25, .15))]
+def marigolds(p):
+    cyl(.16, .25, (0, 0, .125), '#b8643a', r2=.12, parent=p)
+    for i in range(9):
+        a = i*R(40); sph(.08, (math.cos(a)*.09, math.sin(a)*.09, .34 + (i % 3)*.04), '#f08a24' if i % 2 else '#f0b030', scale=(1, 1, .75), parent=p)
+def colour_bowls(p):
+    """Four bowls of Holi colour powder."""
+    for (x, y), c in zip(((-.22, -.12), (.22, -.12), (-.22, .2), (.22, .2)), ('#f06aa0', '#f0c030', '#3fbf6a', '#3f7fe0')):
+        cyl(.16, .1, (x, y, .05), '#efe3cc', r2=.12, parent=p); sph(.13, (x, y, .1), c, scale=(1, 1, .55), parent=p)
+def dreidel(p):
+    box(.26, .26, .26, (0, 0, .33), '#3f7fc0', bevel=.03, parent=p)
+    cyl(.18, .16, (0, 0, .13), '#3f7fc0', r2=.01, verts=4, rot=(R(180), 0, R(45)), parent=p)
+    cyl(.025, .18, (0, 0, .55), '#f4f2eb', parent=p); [box(.12, .01, .12, (0, -.132, .33), GOLD, bevel=.005, parent=p)]
+def full_moon(p):
+    """A pale full moon on a carved stand, with a few soft maria, for the Mid-Autumn room."""
+    cyl(.2, .06, (0, 0, .03), DWOOD, parent=p); cyl(.03, .35, (0, 0, .2), DWOOD, parent=p)
+    sph(.4, (0, 0, .8), '#f4ecd2', emit=.6, parent=p)
+    [sph(r, (x, -.33, z), '#d9cfae', scale=(1, .35, 1), parent=p) for r, x, z in ((.09, -.1, .9), (.06, .12, .78), (.07, -.02, .65))]

@@ -16,15 +16,15 @@ Students and families: curious learners of all ages exploring a learning museum 
 
 ## Product Purpose
 
-Lazer Learning Lab is a virtual learning museum: a Grand Atrium and nine wings of rooms covering science, history, geography, the arts, sport and food. Success is a visitor who keeps exploring, finds what they came for, and trusts what they read.
+Lazer Learning Lab is a virtual learning museum: a Grand Atrium and 21 wings of rooms in five districts, covering science, history, geography, the arts, sport and food. Success is a visitor who keeps exploring, finds what they came for, and trusts what they read.
 
 ## Positioning
 
-A museum you walk through, written in the Lab's own words, that says "Not yet sourced" instead of guessing.
+A museum you walk through, written in the Lab's own words, that leaves a field out instead of guessing.
 
 ## Capabilities and Constraints
 
-- Nine wings plus the Grand Atrium; 131 rooms and 195 Country Research Logs.
+- 21 wings in five districts plus the Grand Atrium; 296 pages (24 December 2026) and 195 Country Research Logs.
 - Walkable rooms: an avatar moves with WASD, arrow keys, click or tap, and talks to characters with E, Enter or Space.
 - Staff titles, four tiers: Beam (Chief Guide), District Deans (five, from the campus phase), Wing Directors, Room Curators. All are fictional characters.
 - The Lab becomes a read-only archive in 2027.
@@ -40,7 +40,7 @@ A museum you walk through, written in the Lab's own words, that says "Not yet so
 
 ## Evidence on Hand
 
-All copy is written by the Lab itself. Facts carry sources or read "Not yet sourced"; "Not yet established" is only for events still to happen. Never fill a gap by guessing.
+All copy is written by the Lab itself. Facts carry sources. A fact the sources do not cover is left out of the page: no "Not yet sourced", "Not yet verified", "Not yet established" or "Not on record" on exhibit pages. Never fill a gap by guessing.
 
 ## Product Principles
 

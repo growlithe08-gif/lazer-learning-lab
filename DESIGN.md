@@ -1,6 +1,6 @@
 ---
 name: Lazer Learning Lab
-description: A night-lit toy-museum diorama of nine learning wings, in obsidian, navy and warm gold.
+description: A night-lit toy-museum diorama of 21 learning wings, in obsidian, navy and warm gold.
 colors:
   ink-obsidian: "#070A14"
   ink-midnight: "#0B1021"
@@ -159,7 +159,7 @@ Soft rectangles: 14px cards, 10px inner panels, pill buttons and chips. Borders 
 - **Corner:** 14px. **Background:** Ink Slate. **Border:** white hairline at 8–10%. **Padding:** 24px.
 
 ### Plaques
-- Ink Midnight ground, gold hairline, Playfair title, mono metadata. Every fact carries a source or reads "Not yet sourced".
+- Ink Midnight ground, gold hairline, Playfair title, mono metadata. Every fact carries a source; a fact without one is left out.
 
 ### Help Rail
 - Fixed bottom bar: Room and Wing Master chips at left, Explore the Lab and Ask Beam at right, a gold hairline on top.
