@@ -67,9 +67,9 @@
    "articles": 2
   },
   "obon": {
-   "cards": 7,
+   "cards": 8,
    "groups": {
-    "custom": 3,
+    "custom": 4,
     "shared": 1,
     "world": 3
    },
@@ -80,7 +80,7 @@
     "Around the World",
     "Where the Accounts Differ"
    ],
-   "articles": 1
+   "articles": 2
   },
   "dia-de-los-muertos": {
    "cards": 11,
@@ -115,14 +115,15 @@
    "articles": 1
   },
   "world-festivals": {
-   "cards": 6,
+   "cards": 11,
    "groups": {
     "light": 1,
     "faith": 2,
-    "season": 3
+    "season": 4,
+    "winter": 4
    },
    "dossier_sections": [],
-   "articles": 6
+   "articles": 11
   }
  },
  "maintenance": {

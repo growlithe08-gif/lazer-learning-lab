@@ -1,6 +1,7 @@
 """T33-P3b festival rooms (Wing 05, built 24 December 2026, logged under the week of 30 December 2026).
 
 Rooms: halloween, lunar-new-year, mid-autumn-festival, holi, obon, dia-de-los-muertos, hanukkah, world-festivals.
+World Festivals also holds Songkran, Dongzhi, Yule, Boxing Day and Kwanzaa; Obon holds Tōrō nagashi from the Water lantern article.
 Every sentence, row and caption is copied from the English Wikipedia articles saved in fest/raw/*.json.gz
 (Wikimedia Enterprise structured contents). A field an article does not give is left out; nothing is typed in by hand
 except headings, labels and computed counts, which are asserted against the rows.
@@ -21,6 +22,15 @@ B = {}
 for f in sorted(glob.glob(os.path.join(H, 'fest', 'raw', '*.json.gz'))):
     for r in json.load(gzip.open(f, 'rt')):
         B[r['name']] = r
+# Yule's newest revision (an unregistered edit, "adding Icelandic", revert risk 0.91) only added "Icelandic" to one list;
+# use the sentence as it read before that edit.
+_yj = json.dumps(B['Yule'], ensure_ascii=False)
+assert _yj.count('Swedish, Icelandic and Finnish') == 2  # the description and the abstract
+B['Yule'] = json.loads(_yj.replace('Swedish, Icelandic and Finnish', 'Swedish and Finnish'))
+# Songkran: the article runs two sentences together ("added in..As"); separate them.
+_sk = json.dumps(B['Songkran (Thailand)'], ensure_ascii=False)
+assert _sk.count('added in..As') == 1
+B['Songkran (Thailand)'] = json.loads(_sk.replace('added in..As', 'added in. As'))
 READ = '24 December 2026'
 WN = {w[0]: w[1] for w in CM.WINGS}
 WING = 5
@@ -28,11 +38,14 @@ report = {'rooms': {}, 'maintenance': {}, 'omitted': []}
 
 # Fortune-telling, compatibility and feng shui are left out of every room (the user's ruling for Lunar New Year).
 PRED = re.compile(r'feng shui|fortune|compatib|horoscop|lucky (numbers?|colou?rs?|days?|years?|directions?|flowers?|signs?)|\bunlucky\b|auspicious|inauspicious|personalit|prognostic|astrolog|zodiac sign.{0,20}(predict|tell)|born in the year|born within', re.I)
-BADX = re.compile(r'popular culture|in other media|other media|in film|film and television|video games|merchandise|cast|track listing|personnel|formats|lyrics|parodies|music videos?$|live performances|remixes|lawsuit|plagiarism|controvers|quotes|compatibility|years and the five elements|lunar mansion|further reading|cost$|economics|politics|guinness|battles|criticism|commerciali|in politics|^dates?$|dates in the|public holiday|nowruz and food inflation|hanukkah in the white house|courtship|matchmaking|english translation|36 temporal', re.I)
+BADX = re.compile(r'popular culture|in other media|other media|in film|film and television|video games|merchandise|cast|track listing|personnel|formats|lyrics|parodies|music videos?$|live performances|remixes|lawsuit|plagiarism|controvers|quotes|compatibility|years and the five elements|lunar mansion|further reading|cost$|economics|politics|guinness|battles|criticism|commerciali|in politics|^dates?$|dates in the|public holiday|nowruz and food inflation|hanukkah in the white house|courtship|matchmaking|english translation|36 temporal|^in historical records$', re.I)
+
+
+FAMX = re.compile(r'violent revolution|The cultural revolution gives|butted people', re.I)
 
 
 def fam(s):
-    return L.ok(s) and not L.XADULT.search(s) and not PRED.search(s) and not re.search(r'\bcurrently\b|\bas of 20\d\d|\brecently\b|\bupcoming\b|\bthis year\b|\blast year\b|\bnext year\b', s)
+    return not FAMX.search(s) and L.ok(s) and not L.XADULT.search(s) and not PRED.search(s) and not re.search(r'\bcurrently\b|\bas of 20\d\d|\brecently\b|\bupcoming\b|\bthis year\b|\blast year\b|\bnext year\b', s)
 
 
 def secs_of(d):
@@ -63,7 +76,7 @@ class Prof:
         out = ''; gap = False
         for s in L.sentences(t):
             dang = re.match(r'(He|She|It|They|His|Her|Its|Their|This|These|Those|There|Here)\b', s)
-            if s in self.used or not fam(s) or len(s) > 430 or (gap and dang):
+            if s in self.used or not fam(s) or len(s) > 430 or (gap and dang) or re.search(r':-?\s*$', s):
                 gap = True; continue
             if name and not re.search(r'\b%s\b' % re.escape(name), s):
                 gap = True; continue
@@ -120,6 +133,8 @@ class Prof:
                     continue
                 ss = L.sentences(v)
                 for i, x in enumerate(ss):
+                    if re.match(r'(He|She|It|They|His|Her|Its|Their|This|These|Those)\b', x):
+                        continue
                     if L.VAR.search(x) or re.search(r'\bdisputed\b|attributed to|it has also been suggested|uncertain origin|origins? (is|are) (unclear|uncertain|disputed)|another (version|variant|legend|story)|other (sources|legends|stories) (say|said)|yet another legend|some scholars|scholars (disagree|debate|differ)|is (unclear|uncertain|debated)|vary (by|from|between) (region|place|source)|in (older|earlier|later|some|other|another|many|most) (versions?|tellings?|accounts?)|other versions|one version', x, re.I):
                         if not fam(x) or x in self.used or len(x) > 430:
                             continue
@@ -526,11 +541,12 @@ build('holi', 'Holi: the Festival of Colours',
 # ================================================================ Obon
 build('obon', 'Obon: the Festival of the Ancestors',
       lambda n: 'Obon explained: how Japanese families welcome and send off the spirits of their ancestors, with Bon Odori, lanterns and altars, in %d profiles.' % n,
-      lambda n, c: 'Obon, or Bon, is the Japanese Buddhist custom of honouring the spirits of one\u2019s ancestors, kept over about four days in summer. Read where it came from and how it is kept, then open %d profiles: the Bon Odori dance, the altar, the lights, the cucumber horse and eggplant cow, and Obon in the Ryukyu Islands, Korea and the Americas.' % n,
+      lambda n, c: 'Obon, or Bon, is the Japanese Buddhist custom of honouring the spirits of one\u2019s ancestors, kept over about four days in summer. Read where it came from and how it is kept, then open %d profiles: the Bon Odori dance, the altar, the lights, the floating lanterns of t\u014dr\u014d nagashi, the cucumber horse and eggplant cow, and Obon in the Ryukyu Islands, Korea and the Americas.' % n,
       'Obon', 'The Festival', [
           {'id': 'custom', 'n': 'Practices', 'acc': '#f3a6c4'}, {'id': 'shared', 'n': 'Festivals of shared origin', 'acc': '#d8b46a'},
           {'id': 'world', 'n': 'Obon outside Japan', 'acc': '#9fc4e8'}],
       [('s', 'obon-' + L.slug(q[-1]), 'custom', 'Obon', q, {}, 'More practices') for q in sec_paths('Obon', 'Practices')] +
+      [('s', 'toro-nagashi', 'custom', 'Water lantern', ('East Asia', 'Japan'), {'name': 'T\u014dr\u014d nagashi: floating lanterns'})] +
       [('s', 'obon-' + L.slug(q[-1]), 'shared', 'Obon', q, {}, 'More festivals of shared origin') for q in sec_paths('Obon', 'Festivals of shared origin') if len(q) == 3] +
       [('s', 'obon-' + L.slug(q[-1]), 'world', 'Obon', q, {}, 'More places') for q in sec_paths('Obon', 'Celebrations outside Japan')],
       links=[('dia-de-los-muertos.html', 'Día de los Muertos'), ('mid-autumn-festival.html', 'Mid-Autumn Festival'), ('world-festivals.html', 'World Festivals')],
@@ -568,21 +584,71 @@ assert '24 December' in L.infobox(B['Hanukkah'])['fields']['2027 date']
 
 # ================================================================ World festivals
 WF = [('diwali', 'Diwali', 'light'), ('vesak', 'Vesak', 'faith'), ('eid-al-fitr', 'Eid al-Fitr', 'faith'), ('nowruz', 'Nowruz', 'season'),
-      ('carnival', 'Carnival', 'season'), ('thanksgiving', 'Thanksgiving', 'season')]
+      ('carnival', 'Carnival', 'season'), ('thanksgiving', 'Thanksgiving', 'season'), ('songkran', 'Songkran (Thailand)', 'season'),
+      ('dongzhi', 'Dongzhi', 'winter'), ('yule', 'Yule', 'winter'), ('boxing-day', 'Boxing Day', 'winter'), ('kwanzaa', 'Kwanzaa', 'winter')]
 wf_rows = []
 for cid, art, g in WF:
     f = L.infobox(B[art])['fields']
-    wf_rows.append([B[art].get('name') or art, f.get('Observed by', ''), f.get('Date', '') if len(f.get('Date', '')) < 120 else '', f.get('2027 date', '')])
+    wf_rows.append([re.sub(r' \(Thailand\)$', '', B[art].get('name') or art), f.get('Observed by', ''), f.get('Date', '') if len(f.get('Date', '')) < 120 else '', f.get('2027 date', '')])
+# (section title, [(heading pattern, sentences per item), ...]); the Songkran myth is long, so only its opening line is used
+WF_DEEP = {
+    'songkran': [('Origin & Myth', [(r'^etymology$', 7), (r'^origin and myths$', 1)]), ('How Songkran Is Kept', [(r'^(practices|regional practices|elsewhere)$', 7)])],
+    'kwanzaa': [('The Seven Principles', [(r'^nguzo saba', 7)]), ('How Kwanzaa Began', [(r'^history and etymology$', 7)]), ('How It Is Kept', [(r'^(symbols|observances|karamu|adherence|practice outside)', 7)])],
+    'boxing-day': [('Where the Name Comes From', [(r'^(etymology|date)$', 7)]), ('How the Day Is Spent', [(r'^(shopping|comparisons to black friday|sport|food)$', 7)])],
+    'dongzhi': [('How Dongzhi Is Kept', [(r'^(china|korea|taiwan)$', 7)])],
+}
+
+
+def ordered_items(art, head):
+    """An ordered list in a section (such as the Seven Principles), one titled item per entry 'Name (English): text'."""
+    def find(secs):
+        for x in secs or []:
+            if x.get('type') == 'section':
+                if re.match(head, x.get('name') or '', re.I):
+                    return x
+                y = find(x.get('has_parts'))
+                if y:
+                    return y
+    sec = find(B[art].get('sections')); out = []
+    for h in (sec or {}).get('has_parts') or []:
+        if h.get('type') in ('ordered_list', 'list'):
+            for it in h.get('has_parts') or []:
+                m = re.match(r'([^:]{2,60}):\s*(.+)$', it.get('value', ''))
+                if m and fam(m.group(2)):
+                    out.append(['i', m.group(1).strip(), m.group(2).strip()])
+    return out
+
+
+def wf_extra(cid):
+    if cid not in WF_DEEP:
+        return None
+    art = {c: a for c, a, g in WF}[cid]
+
+    def f(P):
+        out = []
+        for title, pats in WF_DEEP[cid]:
+            blocks = []
+            for pat, n in pats:
+                blocks += P.items(B[art], re.compile(pat, re.I), 8, sents=n, maxlen=1300 if n > 3 else 640)
+            if cid == 'kwanzaa' and title == 'The Seven Principles':
+                seven = ordered_items(art, r'^nguzo saba')
+                assert len(seven) == 7, seven
+                blocks += seven
+            out.append((title, blocks))
+        return out
+    return f
+
+
 build('world-festivals', 'Festivals Around the World',
       lambda n: '%d festivals and holidays celebrated around the world, each with a full profile: what it marks, where it came from and how it is kept.' % n,
       lambda n, c: 'Festivals of light, faith and the turning year from around the world: %s. Each card opens a full profile of what the festival marks, where it came from and how it is kept. The Wing 05 festival rooms hold Halloween, Lunar New Year, the Mid-Autumn Festival, Holi, Obon, Día de los Muertos and Hanukkah.' % ', '.join(x['n'] for x in c),
       None, None, [
           {'id': 'light', 'n': 'Festivals of light', 'acc': '#f0c060'}, {'id': 'faith', 'n': 'Holy days', 'acc': '#9fc4e8'},
-          {'id': 'season', 'n': 'New year & harvest', 'acc': '#6fcf8e'}],
-      [('a', cid, g, art) for cid, art, g in WF],
+          {'id': 'season', 'n': 'New year & harvest', 'acc': '#6fcf8e'}, {'id': 'winter', 'n': 'Midwinter & year\u2019s end', 'acc': '#b8c4e8'}],
+      [('a', cid, g, art, ({'name': 'Songkran'} if art.startswith('Songkran') else {})) for cid, art, g in WF],
       extra_html=table_html('wf-tbl', 'When they fall', 'As each article\u2019s infobox gives it. Festivals kept by a lunar or lunisolar calendar move against the Gregorian year.', ['Festival', 'Observed by', 'Date', 'Date in 2027'], wf_rows),
       links=[('halloween.html', 'Halloween'), ('lunar-new-year.html', 'Lunar New Year'), ('holi.html', 'Holi'), ('hanukkah.html', 'Hanukkah')],
-      search='Search a festival or custom…', noun=('festival', 'festivals'))
+      search='Search a festival or custom…', noun=('festival', 'festivals'), extra_fn=wf_extra)
 
 json.dump(report, open(os.path.join(H, 'reports', 'festivals-report.json'), 'w'), ensure_ascii=False, indent=1)
 for k, v in report['rooms'].items():

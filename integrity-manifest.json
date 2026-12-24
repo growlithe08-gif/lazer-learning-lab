@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1669,
+"count": 1670,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1579,8 +1579,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 753198,
-"sha256": "4306b8eddcc7e51993f8b2ede3a263957803441593cb76946d6a868a6b97ece3"
+"bytes": 753724,
+"sha256": "7ede005b17697a7315132d4cc7438d604289b35f9bc7d69be3c68851a161ca8c"
 },
 "departures.html": {
 "bytes": 8247,
@@ -2359,8 +2359,8 @@
 "sha256": "b355a7e117390b9be4cde9ffc39bfe128dc8f51266b8a285e0dce8cd590674bd"
 },
 "gallery-antiquities-data.js": {
-"bytes": 7347,
-"sha256": "c4b2c56f326d2fe5ea7775e4de5b5f56e242d8ef505e59972597866a13b30d11"
+"bytes": 9857,
+"sha256": "a2f1298d41dd94b4b35cb6ef58d93d8cb506109bf233936126ecfbb3880c0581"
 },
 "gallery-antiquities.js": {
 "bytes": 792,
@@ -2403,8 +2403,8 @@
 "sha256": "391c6c44eb7a126454a9da62af8ed681b8c8582d5bb7719d1f36e20eba3001c1"
 },
 "gallery.html": {
-"bytes": 13827,
-"sha256": "ce741023ea30e5e988897f0957b771dd788e7e29f21e62a59a3edf5e037d756f"
+"bytes": 13830,
+"sha256": "cf2b4808bba41b00e520e36ad98aa550782bfc23d1d7da1d8c873877374a41b5"
 },
 "giro-d-italia.html": {
 "bytes": 8258,
@@ -2491,8 +2491,8 @@
 "sha256": "9ee25d144f1e957a825eecf29871535aea58aa99f659d657bd648b1395ef9686"
 },
 "halloween-detail-custom.js": {
-"bytes": 20161,
-"sha256": "aec3f8702fd29f2a5d5c6debc3941903447aec2dc63fde0245e947cce10ef114"
+"bytes": 19929,
+"sha256": "feb76c27dc0d2f0ad4f4d498263a94f2c0977581a82b12f0a34be1337fc809ef"
 },
 "halloween-detail-film.js": {
 "bytes": 18780,
@@ -2912,7 +2912,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "089329760c718c6ecaa2948e16ac7206734e32c9033207627b36532927cf7830"
+"sha256": "e909beb649295ec35666997128c443d24ad16405632c40c96eeb97649aab2c22"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3663,8 +3663,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 116386,
-"sha256": "e4ee0eaab47a83e3733538437fdab73921ab31506a8e74f41e7c6597f920152f"
+"bytes": 116387,
+"sha256": "79e791af2140680048280489474acde8d52ed230964a27707df054b7722d163f"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -4803,8 +4803,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 166871,
-"sha256": "9f5afefd985946cdcb226b38c071c76c5037ce2d62b418bc627c802117ad4da5"
+"bytes": 166878,
+"sha256": "a38ed9abfbff1b1598f0f34de180d3910e42a251586a79d2b4bc0a6d530a87b3"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -4815,12 +4815,12 @@
 "sha256": "03a61cb1e46d7b17b9cd399cd2546d24165a64d7973c4400fa9586894ea6d278"
 },
 "obon-data.js": {
-"bytes": 8256,
-"sha256": "6498cb6293f8858d57bcda12f6aac0493b910195ff2b59e14e5a3a626acc34a4"
+"bytes": 8586,
+"sha256": "4a18710b2a82eaf8d2842dd41c302bc268165420d39674aa14472274f9fcad60"
 },
 "obon-detail-custom.js": {
-"bytes": 4370,
-"sha256": "0911c321020d89298d5cc6bbc1b2e91efb8ad440f1bca733300a7d99a8402665"
+"bytes": 5191,
+"sha256": "a89473e0984a71109cd4eb40ee4208b0a6cc2003a1e24dc022ce7a3364c9e0ee"
 },
 "obon-detail-shared.js": {
 "bytes": 1027,
@@ -4831,8 +4831,8 @@
 "sha256": "0c513bc88162658fb9a931d2be782aefd52494461bf49f51441b02640c95ea7a"
 },
 "obon.html": {
-"bytes": 7716,
-"sha256": "80d2acef3b89c5f7774525025b11e04de72d4a7b8f906ba69fc457a1253bd9f6"
+"bytes": 7879,
+"sha256": "f47a6f76f8d8426016915822deace41280f6ee15b2f1a56da7abb89c55fe247f"
 },
 "observatory.html": {
 "bytes": 8271,
@@ -5187,8 +5187,8 @@
 "sha256": "b90b43558263ed0ca08092d84cd1a9dde3d7b819172bb868072443d098e8b359"
 },
 "photo-checker-manifest.js": {
-"bytes": 13822657,
-"sha256": "ad421c6e01527f853274a6202ef45af61ca75854943aed305e327c5a3faf77b0"
+"bytes": 13876492,
+"sha256": "2a2f2ad5b8eba606a9400ce713876bb1daeb0d5d79f9a8b59e807049b504d90e"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5775,8 +5775,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 102494,
-"sha256": "070139c1d23faf61f24a23391cc95e3ecf87fd3208880b757cc70880cdc37c2b"
+"bytes": 102495,
+"sha256": "5c1f91e8b5b143271094d61114bb29d9bb6192888e6517f40d3b5afd23439e85"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -6591,8 +6591,8 @@
 "sha256": "ee59fd68f83a93a0bd4b09ee2c3b5f25a35e7de8a166320b637242ede6704c7e"
 },
 "world-festivals-data.js": {
-"bytes": 2379,
-"sha256": "70779d5ca752e8be5bea1a539e21b01be1962a13b670068253f9c0f91c581dc4"
+"bytes": 3944,
+"sha256": "fe3a576efb66f6da979c38e0a6160c396af762bbd78ec9ef9078010cfcfa28bd"
 },
 "world-festivals-detail-faith.js": {
 "bytes": 9448,
@@ -6603,12 +6603,16 @@
 "sha256": "05b43694d4484cf80a80c1c9a91e180c701a1725a9beb1c8e0c31fd8dd8c468b"
 },
 "world-festivals-detail-season.js": {
-"bytes": 15455,
-"sha256": "534dd72b0b1ccec7de68dcc305101c2c817f01ae691532afddeddfe34b93f92a"
+"bytes": 20254,
+"sha256": "4c054a99214f60c47fd4a5098fc6ba70df2a4b0334c131ef4daa279511c99b80"
+},
+"world-festivals-detail-winter.js": {
+"bytes": 21883,
+"sha256": "3d0a161e64a4dc3cc3221fcd3d623b7e307333dda9aa43f462436d8b5f433c5f"
 },
 "world-festivals.html": {
-"bytes": 9888,
-"sha256": "cf64555280609b11db6796aab702c534919efca59015db05c746ea29f6482935"
+"bytes": 11137,
+"sha256": "0948a1f8dcc4aba4dad78e8fc7da02994fc9916d1ece7fb3ae44091be2c74e6c"
 },
 "world-land-borders-data.js": {
 "bytes": 41978,
