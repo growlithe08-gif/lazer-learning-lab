@@ -1,66 +1,77 @@
 # Handoff
 
-Read this first, then `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md`. `README.md` is a history log: where it disagrees with this file, this file wins. Rewrite this file after every response.
+Read this first, then `qa/briefs/2026-12-25-user-briefs.md` (the user's latest briefs, word for word), `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md`. `README.md` is an old log: where it disagrees with this file, this file wins. Rewrite this file after every response.
 
 ## Goal
-A museum website for students and families that feels made by a professional studio. **No flat graphics in any walkable room**: every one is real 3D and different from the others. Rich, sourced data in every room, and no guessing.
+A museum website for students and families that feels made by a professional studio. **No flat graphics in any walkable room.** One set of shared models everywhere; only the theme differs, and every room gets the same effort. Rich, sourced data, and no guessing.
 
 ## Where everything is
 | What | Where |
 |---|---|
-| **The project (attach this to the new chat)** | GitHub `growlithe08-gif/lazer-learning-lab`, private, branch `main` |
-| The same project inside a cloud session | `/home/user/lazer-learning-lab` |
-| The website zip for Netlify Drop | `dist/lazer-learning-lab-T36.zip`. Not kept on GitHub; rebuild it with `python3 qa/tools/mkzip.py T36` |
-| The curators' `.jpg` photos | Only on the user's computer. They are never in GitHub or the zip. `tools/add_photos.py` puts them in place |
-| Old copy, do not use | `/home/user/lazer`. Its only unsaved work (Blender sources) was moved into this repo on 24 Dec |
-
-The zip is the finished website only. It leaves out `qa/`, `scripts/`, `lll3d-src/`, `.claude/` and the `.md` files, so do not develop from it.
-
-Main folders: `assets/3d/` (3D models), `lll3d-src/` (3D engine source, bundled into `lll3d.js`), `room3d-*.js` (one file per 3D room), `scripts/` (builders), `qa/` (checks), `qa/tools/` (room and page testers, zip maker), `qa/blender/` (model sources), `registry/`, `wrestling/`, `ufc/`, `rules/` (sports data).
+| **The project** | GitHub `growlithe08-gif/lazer-learning-lab`, private, branch `main`; in a cloud session `/home/user/lazer-learning-lab` |
+| Last zip sent to the user | `dist/lazer-learning-lab-T33-P3g.zip` (24 Dec). **Nothing from 25 Dec is in a zip yet.** Make one: `python3 qa/tools/mkzip.py T36` |
+| Curators' `.jpg` photos | Only on the user's computer |
+| Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-25 Dec 2026. What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`). 296 pages, 21 wings, 5 districts. Every walkable station room is now 3D.
+25 Dec 2026. The user said stop, so work is paused between two jobs: the shared-kit batch is finished and pushed; **the zoo, campus and Atrium briefs have not been started in code.** What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`).
 
-## The user's brief of 24 Dec (tick when verified)
-1. [x] **Gallery**: stone and timber halls, plinths, framed bays, velvet stanchions, staffed reception, spotlights.
-2. [x] **Library**: arched bookcases, rolling ladders, brass lamps, staffed checkout, open lecterns.
-3. [x] **Names.** The headline is the known name; "Birth / legal name" shows inside the card only when it differs. Done on the shared search cards, wrestling roster, People registry, Makers and Moments.
-4. [x] **Search.** `lll-room-search.js` on 53 sports, motorsport and music rooms; `people.html` has its own box with the same aliases. "Hulk Hogan", "Terry Bollea", "Bruno Mars" and "Peter Gene Hernandez" each open the right card.
-5. [x] **Makers of the Moment**: night garden with 4 sculpted monuments, candles and full cards (`makers.html`).
-6. [x] **Moments in the Making**: "One Second Before", 13 tables with two states each (`moments.html`).
-7. [ ] **93 Musicals dossiers.** Done: the story is told once, Act II and one-act shows sit behind a spoiler switch, scene captions describe staging only, and the song map lists singers for @@SONG@@ of 93 shows. Still to write, from the articles, in our own words: longer acts (now about 60 words each), the four beats of one-act shows, the dramatic shift each song drives, and revision notes (Anything Goes 1934 vs 1962 and 1987).
-8. [x] Candles: sparks rise when one is lit, and fireflies stay with lit candles.
-9. [x] **Universal design (25 Dec):** one furniture kit for every 3D room; only the theme differs. The rule is in `DESIGN.md`. Noise on every material, secondary action, glow and lighting are in the engine, so every room has them.
-
-Checks for every item: every spot reachable from the start, labels fade near the camera, hint never overlaps a button, WASD and orbit without a click, 1280 and 375 px, 0 JS errors, 0 sideways overflow, none of the banned phrases, `python3 scripts/rebuild_all.py --checks`, commit, push, zip.
+## Files we are working on now
+- Finished: `lll3d-src/{std,pose,outline,r1,room,lll3d}.js`, `qa/blender/build_museum.py`, `room3d-*.js`, `lll-room-search.js`, `people.js`, `musicals.js`, `scripts/t35/*`.
+- Next to change: `zoo-walk.js`, a new `qa/blender/build_zoo.py`, `lll-campus-walk.js`, `city-walk.html`, `city-isometric.html`, `index.html`, `beam-guide.js`, `beam-server/`.
 
 ## What changed on 25 Dec
-- `assets/3d/museum.glb` (28 models) replaces the separate benches, lamps, trees, tables and plants of 13 rooms. `lll3d-src/std.js` places them.
-- **The glow pass had never run:** its line sat inside a comment in `r1.js`. Fixed, with highlights rolled off so only lamps glow.
-- New surface noise for cloth, clay, paint, fur, gold and floors; metal reflections; a soft rim light; wind that also moves the ink outline (`lll3d-src/outline.js`).
-- New character movement (`lll3d-src/pose.js`) and a speed ramp for the explorer.
-- The zoo's street lamps and benches had been planned but never placed in 3D; they are now.
-- About 4,900 repeated stock sentences removed from the Makers and Moments archives.
+- **One furniture kit** (`assets/3d/museum.glb`, 28 models) in all 13 walkable 3D rooms. The rule is in `DESIGN.md`.
+- **The glow pass had never run:** its line sat inside a comment in `r1.js`. Fixed, and highlights roll off so only lamps glow.
+- Surface noise on every material, metal reflections, rim light, wind in leaves, new character movement (`pose.js`), and furniture you cannot walk through.
+- The zoo's street lamps and benches stand in 3D for the first time.
+- **Search and names:** one search box on 53 sports, motorsport and music rooms, and aliases on `people.html`. "Hulk Hogan", "Terry Bollea", "Bruno Mars" and "Peter Gene Hernandez" open the right card. Birth names of transgender and non-binary people are left out on purpose.
+- About 4,900 repeated stock sentences removed from the Makers and Moments archives; Wikidata facts added.
+- **Musicals:** the story is told once, the ending sits behind a spoiler switch, and singers are listed for 52 of 93 shows.
+- Candles send up sparks and keep fireflies.
 
-@@CHECKS@@
+## What was checked
+- 296 pages at 1280 and 375 px: 0 JavaScript errors, 0 sideways overflow. 294 pages searched for leaked file names: 0 found. File integrity: 0 problems.
+- Campus and wing pages: 74 checked, 0 bad.
+- Every spot in all 13 walkable rooms can be reached from the start, including all 3,110 zoo plaques (in the current layout).
+- Search box on 53 pages at both widths; 12 name searches plus 2 on the People page, all correct. All 93 musicals open with a spoiler switch and a song list.
+- Movement measured with and without reduced motion.
 
 ## What failed, or is not verified
-- **Real devices:** everything was tested with a software graphics card. Speed and heat on real phones and laptops are unknown.
-- **Makers cards:** 793 people, about 300 with text of their own; the rest show facts only (dates, places, role).
-- **Animals** of related species share a body plan; they are stylised.
-- **Names:** @@NAMES@@
-- **Room dioramas on ordinary pages** are pre-rendered pictures from the older Blender props (`qa/blender/t16/props.py`), not yet from the new kit.
-- **The full suite** `qa/run-all.sh` (about 35 minutes) was not run for this build.
+- **The zoo is wrong at its core** (user, 25 Dec, and they had sent reference photos on 17 Dec). Pens mix animals that would kill each other: Jaguar with Malayan Tiger; Lions with Cheetah and a house cat. Up to 15 animals share a plot of 8.75 by 5.6 units, behind simple fences, and the booths are plain huts.
+- **Bug found, not fixed:** the `HANG` pattern in `zoo-walk.js` matches parts of names, so Bat-Eared Fox, Sloth Bear, Wombat and Numbat hang from branches.
+- Speed on real phones and laptops is unknown; everything ran on a software graphics card. The High setting was not looked at after the 25 Dec engine changes.
+- Musicals: 93 longer dossiers, song-by-song dramatic shifts and revision notes are not written. 54 of 93 articles are fetched (`scripts/t35/musicals-articles`); the fetcher resumes. *Mame* and *The Lion King* did not parse.
+- Names: Wikidata nicknames and pseudonyms are only partly fetched; `scripts/t35/fetch_wikidata_names.py` resumes from `scripts/t35/names-cache/wd`.
+- Makers cards: 793 people, about 300 with text of their own.
+- Room pictures on ordinary pages still come from the older Blender props, not the new kit.
+- `qa/run-all.sh` (about 35 minutes) was not run.
 
-## Fix and improve next, in this order
-1. **Finish item 7:** write the longer dossiers. Articles are fetched with `scripts/t35/fetch_musicals.py`, singers built with `scripts/t35/build_songmap.py <folder>`.
-2. **Re-render the page dioramas and the 21-wing campus** with the shared kit, so pictures and 3D rooms match.
-3. **Sourced text for the thin Makers cards.**
-4. **Page weight.** `f1.html` loads 5.5 MB from 178 files, the football league rooms 4.9 MB from 167; the middle page loads 1.1 MB from 74. Bundle shared scripts and load data only when needed. `photo-checker.html` loads 18.9 MB, but it is a curator tool.
-5. **Test on a real phone and laptop** with the user, then tune the Low, Balanced and High settings.
-6. **A fresh audit** of every wing: design, accessibility, data gaps, dead links, repeated text. Report the findings ranked before changing anything large.
-7. **Tidy the workflow:** make one command run every gate in parallel; retire old `qa/build-*.py` files that would overwrite good data.
-8. **Backlog:** Sports Arena (watch mode with a random, clearly labelled result and seat view; play mode; football first), Four Seasons room, campus-walk snow, Blender re-render of the campus for 21 wings, room reform (wings 10, 2, 1, 20, 17, 18), sports rooms up to NASCAR/F1 standard, destinations data, exploded views, zoo terrain, sound, more People profiles.
+## What comes next, in this order
+The full wording is in `qa/briefs/2026-12-25-user-briefs.md`; follow that, not this summary.
+
+1. **Zoo** (the user is most unhappy with this one). Planet Zoo-style gate, plaza and detailed booths; boardwalk; habitats two to three times larger with curved edges and three zones each; no predator with prey; barriers to suit the animal; mossy textures; crowd, animal and water sounds.
+2. **Campus.** Call the page "Campus Walk" everywhere. Make it a large campus with hills, slopes and ponds. **Campus Map** becomes isometric, each district in its own colour with its wings highlighted, after the four reference maps.
+3. **Grand Atrium** (`index.html`): orient a new visitor in five seconds; 5 district cards; the 21 doors grouped under them; one utility row.
+4. **Beam:** retrieval index from the Lab's own data, grounded answers with room links, 50-prompt test on live mock and static fallback. No API keys in client files.
+5. **Gallery** after the Louvre, **Library** after Admont Abbey, **Musicals theatre** in three zones, then the other rooms: airport, Michelin, Makers, Study Room, Exam Hall, Time Machine.
+6. **Zeus-standard research** for every room's records, captioned photo slots, and the model-scale notice on every room plaque and footer.
+7. **Release gate and zip.** The new brief also excludes `AWARDS-30-PROVISIONAL-FULL-DATASET.json` and `.csv`, and `MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv`; add them to `qa/tools/mkzip.py`.
+8. Then the older backlog: longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
+
+### Zoo plan already worked out
+- **References the user sent on 17 Dec:** sweeping timber canopy on steel posts; stone and brick archway with iron gates; a gate topped with animal silhouettes; mossy rock walls, planters and boardwalk; sunken habitats with cliffs, water, logs and glass viewing bays. The images are in the session transcript, not in the repo.
+- **3,110 plaques in 799 pens today.** Group by a compatibility key instead of body shape. Alone: big cats, bears, wild canids, primates, birds of prey, crocodilians, sharks, whales, meat-eating dinosaurs, predatory fish and birds. Together: grazers (3 species), small songbirds and waders (4), penguins (3), rays, peaceful fish (5), plant-eating dinosaurs (2), dog breeds (3). Insects, frogs, snakes and lizards: a terrarium house with one glass case per species.
+- **Plot widths in px** (depth 520, now 225): grazers and giants 1040, big predators 880, pools 860, tanks 620 to 1120, aviaries 760, terrarium houses 150 per case, small mammals 480. Streets 190 wide, avenues 180.
+- **To dig moats:** drop the ground slabs to y = -3.2, give streets and filler ground 3.2-high blocks, and let each built habitat make its own floor, trench and water. Distant plots stay a simple block until the explorer is near.
+- Put Rainforest and Savanna on either side of the plaza, so the first walk leads straight to tigers and grazers.
+- Sounds have to be generated with WebAudio (no sound files), start after the first key or tap, and have an off switch.
+
+### Campus findings
+- `city-walk.html` and `city-isometric.html` both draw a flat pre-rendered picture through `lll-campus-walk.js`; neither is real 3D. `island.js` and `city3d.js` are loaded by no page.
+- The 21 wing buildings exist as Blender sources (`qa/blender/t16/buildings21.py`, `campus21.py`); district colours are in `campus-map.js`. The 3D engine already walks on hills through `groundY`, as in the Makers garden.
+- Idea: build one terrain scene and use it for both, with the map as an isometric picture of it plus clickable pins, so phones without 3D still get it.
+- The four campus reference images were sent on 25 Dec 04:14 UTC: road map with numbered pins, isometric block map with colour accents, illustrated college quads, wooded campus with a river.
 
 ## Decisions to keep
 - **Makers:** one month at a time. No garden place for perpetrators of mass atrocity (Hitler, Eichmann, bin Laden, Stalin, Lenin, Mao, Sinwar, Manson); they stay in the list below it.
