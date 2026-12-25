@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**The Study Room and Exam Hall batch is finished (T41).** The user said "do continue to work on the other room brief", so the room-by-room briefs come first now. Next in that file is Wing 01, Room 01. Ask before starting it.
+**The Study Room and Exam Hall batch is finished (T41, commit `9f34005`).** After it the user sent 149 more briefs, now filed word for word. Nothing on the site has been built from them yet. Two answers are needed first: which batch starts, and where the 121 rooms that do not match the site should go (see "Open questions").
 
 | Batch | What is done |
 |---|---|
@@ -28,9 +28,22 @@ None are half-finished.
 - **Shared by both rooms:** `lab-facts.js` (questions from the site's own tables), `room3d-quiet.js` (lamps, clock, shelves, build stages, take-apart), `quiet-panel.js` (sliders and form parts), `quiet-rooms.css`.
 - **Study Room:** `study-room.html`, `study-room.js` (hall, shelf, trails), `study-stations.js` (check-in, flashcards, comparison), `room3d-study.js`.
 - **Exam Hall:** `exam.html`, `exam-hall.js`, `room3d-exam.js`. The older fifty-question Scholar's Exam (`exam.js`, `exam-bank.js`, `exam-ranks.js`) is untouched, lower on the same page.
-- **Next briefs:** `qa/briefs/2026-12-25-every-room-briefs.md` (Wing 01 onward), then `qa/briefs/2026-12-25-wing06-rooms-13-27-briefs.md`. Each room has a "+1" companion room.
+- **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
+
+## Open questions for the user
+1. **Which batch starts?** Suggested: Wing 01 Room 01, The Solar System, with its companion room.
+2. **Where do the unmatched rooms go?** The new file has 136 numbered room briefs. Only 15 name a room that exists in that slot (Wing 06 Rooms 27 and 30 to 36, Wing 07 Rooms 01 to 07). The other 121 (Wing 07 Rooms 08 to 10, and all of Wings 08 to 19) describe a different set of wings: their Wing 12 is physics, the site's is Engineering; their Wing 10 is music, the site's is Earth. Suggested: keep the site's 21 wings and add each room to the wing with the same subject. Do not overwrite the rooms now in those slots.
+   - Subject homes: 08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. **Mathematics (17) has no wing on the site.**
+   - Some topics already have a room (Solar System, Periodic Table, National Dishes, Mythology, Languages). Merge, do not duplicate.
+3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
+
+## New rules from these briefs
+- **No "bonus" or "+1" labels anywhere on the site.** Companion rooms are ordinary rooms, numbered in one unbroken run within their wing. The site has no such label today.
+- The landing page lists all 21 wings, and opening a wing plays a calm 380 to 440 ms transition (instant under reduced motion). The older version of that brief says Wings 01 to 19 and 225 rooms; the site has 21 wings and 263 rooms, and the last brief also says 21.
+- The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
+Briefs filed and compared with the site's room list; this handoff updated. No page, script or data file changed, so the T41 zip is still current. The changes below are from the batch before it (T41).
 - **Study Room:** rebuilt as a reading room at dusk. Timed sessions of 15, 25 or 50 minutes survive a reload. Flashcards come in tens. 70 tables can be compared two entries at a time. The shelf also shows discovery trails.
 - **Remembering visited rooms** is off until the visitor switches it on at the check-in desk, because the cookies page says storage is used only for what the visitor asked. `lll-universal.js` writes the list (`lll_recent_rooms`, 40 rooms at most) only while it is on; switching off deletes it.
 - **Exam Hall:** papers of 5, 10, 20 or 40 questions on a wing, a district or the campus, untimed or 40 seconds a question on a clock that can be hidden. Marking by district and wing, items to read again, history export and import with every value checked.
@@ -40,7 +53,7 @@ None are half-finished.
 - What's New has five new lines.
 
 ## What was checked
-All on 25 Dec 2026.
+The filed briefs match the user's message character for character. Everything else here is from T41, on 25 Dec 2026.
 - **Every page:** 296 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow. Eight page loads timed out while four browsers ran at once; those seven pages passed at both widths when run again.
 - **Rebuild and gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every public page; the one hit is `photo-checker.html`, the curators’ own tool, whose instructions name example files), unlinked photos 0, competitions OK.
 - **Questions:** 20,551 generated in bulk, 0 with blanks, repeated options or a missing room link. Samples were read by eye; not every question was.
@@ -66,7 +79,7 @@ All on 25 Dec 2026.
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
 
-1. **Room-by-room briefs:** Wing 01 Room 01 (Solar System) with its companion room, then on in file order; Wing 06 Rooms 13 to 27 after that.
+1. **Room-by-room briefs**, in the order above, each with its companion room. The landing page brief comes last, because its room counts depend on the rest.
 2. **Wing 01:** Meteor Showers in the Zeus profile layout (nine showers, parent body, peak date, ZHR, speed, radiant, interactive zenith-hour sky dome, captioned figure under each paragraph), and a new bonus room, Planetary Rings and Shepherd Moons (`2026-12-25-airport-first-meteor-rings-brief.md`).
 3. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 4. **Other rooms:** Michelin, Makers and Moments, Time Machine.
