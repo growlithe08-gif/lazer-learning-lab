@@ -31,6 +31,8 @@ A museum website for students and families that feels made by a professional stu
 - **Wing entrances:** one scene per wing of about 1.1 s, skipped by click or Esc, off for reduced motion and when staying inside the wing.
 - **Security:** the Beam server takes its allowed sites from `ALLOWED_ORIGIN` (no `*`), caps request size and slows one address after 12 questions a minute. `policy.html` has the trademark, takedown, educational-scope and PDPA/GDPR sections.
 - **Anatomy atlas bug fixed:** it used `eval`, which the site's own security policy blocks, so 351 parts would have been missing on the published site.
+- **Old wording:** Beam, About, the curators page, the footer and "Leave the wing" still said nine wings or "the city"; they now say 21 wings and Campus Walk.
+- **Campus Map page shell:** it had no site header, menu, Beam button or footer styling. The automatic checks do not see this: always look at a screenshot of the top and bottom of a new page.
 - **Engine:** water surface, brick and stone textures, Q/E turn (E is "use" beside something), Reset camera button, pinch zoom.
 - **Zoo:** timber conservatory gate, plaza, four booths with keepers (the ticket booth prints a session pass), boardwalk to a sunken pond, tram, zone boards. 13 kinds of habitat, 13 units deep and 6 to 30 wide: moats, ha-ha ditches, underwater glass, timber bays, aviaries, lit cases. `homeOf()` in `zoo-walk.js` decides who shares a home. Generated sound with a switch.
 - **Atrium:** night campus render, one headline, two short paragraphs, three buttons, five district cards, doors grouped under the same districts, one utility row, everything else folded into "More ways to explore". The induction dialog opens only from its replay buttons. No curator or Beam bubble opens by itself there, nor any Beam bubble on phones.
@@ -41,7 +43,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## What was checked
 All on 25 Dec 2026, for the T38 zip.
-- **296 pages at 1280 and 375 px: 0 JavaScript errors, 0 sideways overflow.** `mythology.html` timed out in the crowded sweep and passed alone; it takes about 10 s to load, the slowest page on the site.
+- **296 pages at 1280 and 375 px: 0 JavaScript errors, 0 sideways overflow.** Repeated on the final files. `mythology.html` takes about 10 s to load, the slowest page seen.
 - `rebuild_all.py --checks`: every step passed. Integrity 0 problems, unlinked photos 0, competitions OK, public-slot leaks 0. The one hit in the page-by-page scan is `photo-checker.html`, the curators' own tool, which lists file names on purpose.
 - **Zip:** 5,526 files, 105.2 MB, no damaged entries, no missing page, script, style or picture, no keys or personal details. Main pages opened from the unzipped copy at both widths.
 - **Campus Walk:** all 88 targets (doors, Directors, Deans, gateways, bridge, canteen) can be reached. Opens on a phone, with reduced motion, and without WebGL.
@@ -52,6 +54,7 @@ All on 25 Dec 2026, for the T38 zip.
 - All 13 walkable 3D rooms open without errors. Campus and wing pages: 0 bad.
 
 ## What failed, or is not verified
+- **Museum Questboard** (`immersive-questboard.html`) still uses nine old wings with old numbers (its Wing 02 is Time Machine, now Wing 13) and 27 rooms, while its headline says 21 wings. It needs rebuilding on the 21-wing plan and a new title.
 - `netlify/functions/beam.mjs` still expects `beam-knowledge.json`, which is not shipped. Nothing on the site calls it and it is not in the zip.
 - Campus Walk draws 590 to 790 objects and 1.3 to 1.6 million triangles on Low; its speed on real phones is unknown.
 - **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide. No key is in any client file.
@@ -63,7 +66,7 @@ All on 25 Dec 2026, for the T38 zip.
 - `qa/run-all.sh` (about 35 minutes) was not run.
 
 ## What comes next, in this order
-Follow the full wording in `qa/briefs/`, not this summary.
+Follow the full wording in `qa/briefs/`, not this summary. A small job first: rebuild the Museum Questboard on 21 wings.
 
 1. **Museum** after the Louvre, **Library** after Admont Abbey, **Musicals theatre** in three zones.
 2. **Airport and Hangar**: 15 hubs, each after its real building (research first); booths; bays for aircraft, tanks and ships; five-stage exploded view.
@@ -102,7 +105,7 @@ Run from the project folder.
 - **Candle, card and lamp actions, reduced motion, no-3D view:** `node qa/tools/makers_moments_flow.js`.
 - **Screenshots of a room:** `node qa/tools/room.js "<page>?gl=force&gfx=balanced&season=off" <canvasId> <name> "x,y,yaw,pitch,dist;…"`.
 - **Every page at two widths:** `node qa/tools/pw_all.js out.txt`. **Campus:** `node qa/tools/pwc-1280-0.js` and its three siblings.
-- **Slow checks:** `rebuild_all.py --checks` spent 16 minutes in the public-slot scan while other checks ran; that scan now runs in three parallel parts. Do not run it beside `pw_all.js` on a 4-core machine.
+- **Slow checks:** `rebuild_all.py --checks` used to spend 16 minutes in the public-slot scan; that scan now runs in three parallel parts. Do not run it beside `pw_all.js` on a 4-core machine.
 - **Order for a release:** `python3 scripts/t33p3/gen_table_rooms.py` if table rooms changed, `python3 scripts/rebuild_all.py --checks`, `qa/check-no-public-slots-dom.js 8798 <pages>` in three parts, `pw_all.js`, campus, commit, push, zip.
 - **3D engine:** `NODE_DIR=<folder with three@0.170.0 and esbuild@0.24.0> bash scripts/build_lll3d.sh`. A new session must `npm install` those two in a scratch folder first.
 - **Blender models:** a Python 3.11 environment with `bpy` 5.0.1, then `python qa/blender/build_rooms_t35.py makers moments`.

@@ -94,7 +94,7 @@
       /* 5. counts */
       if (/\bhow many (rooms|exhibits|wings|pages)\b/i.test(q) && !/\bwing\s*\d|\bin (the )?\w+ wing\b/i.test(q)) {
         var inW = rooms.filter(function (r) { return r.w; }).length;
-        return { answer: 'The Lab has nine themed wings plus the Atrium & Visitor Services area. My guide lists ' + rooms.length + ' rooms in all: ' + inW + ' inside all 21 wings and ' + (rooms.length - inW) + ' in the Atrium area.', links: [{ title: 'All rooms by wing', url: 'site-directory.html' }], sugg: ['What is in Wing 6?'], guide: 'count' };
+        return { answer: 'The Lab has 21 themed wings in five districts, plus the Atrium & Visitor Services area. My guide lists ' + rooms.length + ' rooms in all: ' + inW + ' inside the wings and ' + (rooms.length - inW) + ' in the Atrium area.', links: [{ title: 'All rooms by wing', url: 'site-directory.html' }], sugg: ['What is in Wing 6?'], guide: 'count' };
       }
       /* 6. what is in a wing */
       var wm = /\b(what('?s| is)|rooms?|exhibits?|show me|list|what does|how many)\b[^?]*\bwing\b|\bwing\s*0?\d\b[^?]*\b(have|has|hold|contain|rooms?|exhibits?)\b/i.test(q) || /\bwhat('?s| is) in (the )?\w+( & \w+)? wing\b/i.test(q);

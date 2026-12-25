@@ -40,7 +40,7 @@
     { url: 'michelin.html', title: 'Michelin', about: 'Olympic-style medal table of Michelin chefs and countries, with chef and restaurant profiles.', k: 'michelin star stars chef chefs restaurant restaurants medal gold bib gourmand green selected fork spoon food dining' },
     { url: 'f1.html#vh-f1', title: 'Virtual Circuit Drive', about: 'An illustrated interactive circuit driving game with five venues, lap timing and keyboard or touch controls; not real track geometry.', k: 'drive circuit simulator race track cockpit lap keyboard steering virtual driving game' },
     { url: 'immersive-visits.html', title: 'Museum Stadium and Heritage Visit Portal', about: 'Interactive interpretive room visits for the Louvre, Smithsonian, Wembley, Maracana and the Colosseum, with official tour links.', k: 'visit museum stadium wembley maracana louvre smithsonian colosseum heritage virtual online tour walkthrough places' },
-    { url: 'index.html', title: 'Grand Atrium', about: 'The main museum-style entrance: nine institute wings, curiosity trails and a searchable Constellation Index.', k: 'home start main front lab atrium wings entrance constellation all collections' },
+    { url: 'index.html', title: 'Grand Atrium', about: 'The main museum-style entrance: 21 wings in five districts, curiosity trails and a searchable Constellation Index.', k: 'home start main front lab atrium wings entrance constellation all collections' },
     { url: 'classic-lab.html', title: 'Classic Lab', about: 'The preserved original scanner-style homepage with its field notebook, lab samples and classic directory.', k: 'classic original homepage scanner field notebook old home' },
     { url: 'global-breadth.html', title: 'Global Breadth', about: 'Portal to global championships, UNESCO cultural culinary practices, parallel historical periods and interdisciplinary learning.', k: 'global breadth culture culinary food heritage world history championships interconnected phase 3' },
     { url: 'culture-culinary.html', title: 'Cultural Culinary Routes', about: 'Ten UNESCO-documented culinary traditions with links to source material and country notes.', k: 'cuisine culinary food kimchi couscous palov ceviche maize pizza washoku heritage' },
@@ -137,8 +137,8 @@
     const norm=t=>String(t||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ');
     const stop=new Set('where find i me my our the a an can could please how do does to in at on for from and or is are you which what who was with one every by wing wings room rooms tell show about navigate go get visit learn more see start'.split(' '));
     const query=norm(q).split(/\s+/).filter(w=>w.length>2&&!stop.has(w));
-    if (/\b(how many|list|name|what)\b.*\b(wings|wing)\b/.test(raw) || /\b(nine|9) wings\b/.test(raw)) {
-      return {answer:'The museum has nine themed wings. Choose any door in the Grand Atrium, then select an exhibition room inside. These are the nine wing entrances:',links:data.wings.map(w=>({url:w.url,title:`Wing ${w.number} · ${w.title}`}))};
+    if (/\b(how many|list|name|what)\b.*\b(wings|wing)\b/.test(raw) || /\b(nine|9|21|twenty-one) wings\b/.test(raw)) {
+      return {answer:'The museum has 21 themed wings in five districts. Choose any door in the Grand Atrium, then select an exhibition room inside. These are the wing entrances:',links:data.wings.map(w=>({url:w.url,title:`Wing ${w.number} · ${w.title}`}))};
     }
     const explicit=data.wings.find(w => norm(w.title).length>=6 && norm(q).includes(norm(w.title)));
     if (explicit && (nav || /\bwhat can i\b/.test(raw))) {

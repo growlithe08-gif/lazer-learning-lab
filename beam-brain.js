@@ -174,7 +174,7 @@
       if (room) { var W = room.w ? C.wings[room.w - 1] : null; return { answer: room.t + ' is looked after by its Room Curator, ' + room.name + ' (' + room.role + ')' + (W ? ', under Wing Director ' + W.name + ' of ' + W.wing : '') + '. Open the room and the Master greets you, or meet them here.', links: [{ url: room.f, title: room.t }] }; }
       if (wi) return { answer: 'The Wing Director of ' + wi.wing + ' is ' + wi.name + ', ' + wi.role + '. “' + wi.line + '”', links: [{ url: 'wing-experiences.html?wing=' + wi.n, title: 'Wing ' + wi.n + ' · ' + wi.wing }, { url: 'curators.html?wing=' + wi.n, title: 'Rooms and Room Curators in this wing' }], sugg: ['Who is the Room Curator here?'] };
       if (/\b(this|here|current|my)\b/.test(raw) || /\broom (master|curator)\b|\bwing (master|director|curator)\b|\bdistrict dean\b/.test(raw)) return selfRoom();
-      return { answer: 'The museum has Beam as Chief Guide, nine Wing Directors (one per wing) and a Room Curator in every room. Each Room Curator greets you when you enter and suggests what to see next in the same wing.', links: [{ url: 'masters.html', title: 'Meet the Masters' }, { url: 'curators.html', title: 'All Room Curators' }], sugg: ['Who is the Room Curator here?'] };
+      return { answer: 'The museum has Beam as Chief Guide, 21 Wing Directors (one per wing) and a Room Curator in every room. Each Room Curator greets you when you enter and suggests what to see next in the same wing.', links: [{ url: 'masters.html', title: 'Meet the Masters' }, { url: 'curators.html', title: 'All Room Curators' }], sugg: ['Who is the Room Curator here?'] };
     });
   }
 
