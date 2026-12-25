@@ -82,3 +82,14 @@ body.mu-open{overflow:hidden}
 .mu-numbers summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:#f6e7c3}
 .mu-numbers ol{margin:.2rem 0 .6rem;padding-left:1.4rem;columns:2 220px;column-gap:1.6rem}
 .mu-numbers li{break-inside:avoid;margin:0 0 .2rem}
+
+/* T36: one telling of the story, spoilers behind a toggle, a song-to-story map */
+.mu-spoiler{margin:1rem 0;border:1px solid rgba(216,180,106,.55);border-radius:12px;padding:0 1rem;background:rgba(216,180,106,.06)}
+.mu-spoiler summary{cursor:pointer;min-height:48px;display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font-weight:600;color:#f6e7c3}
+.mu-spoiler summary small,.mu-numbers summary small{margin-left:auto;font-weight:500;font-size:.85rem;color:#c9d1e6}
+.mu-spoiler[open]{padding-bottom:.6rem}
+.mu-spoiler summary:focus-visible,.mu-numbers summary:focus-visible{outline:2px solid #d8b46a;outline-offset:3px;border-radius:8px}
+.mu-numbers ol.mu-map{columns:1;padding-left:2rem}
+.mu-map li{margin:0 0 .55rem;padding-left:.2rem}
+.mu-map li b{font-weight:600}
+.mu-map li span{display:block;color:#c9d1e6;font-size:.95em;overflow-wrap:anywhere}

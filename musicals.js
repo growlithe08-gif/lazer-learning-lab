@@ -36,12 +36,20 @@
       || '<li><span>No original cast highlights are filed for this title.</span></li>';
     const songs = (m.songs || []).map(s => `<li>${esc(s)}</li>`).join('');
     const DP = (window.LLL_MUSICAL_DEEP || {})[m.id];
-    const deepHTML = DP ? `<h3>Act by act</h3>${(DP.acts || []).map(x => `<h4 class="mu-act">${esc(x[0])}</h4><p>${esc(x[1])}</p>`).join('')}`
-      + (DP.context ? `<h3>Setting and context</h3><p>${esc(DP.context)}</p>` : '')
-      + ((DP.characters || []).length ? `<h3>Key characters</h3><ul class="mu-chars">${DP.characters.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : '')
-      + (DP.numbers && Object.keys(DP.numbers).length ? `<details class="mu-numbers"><summary>Musical numbers by act</summary>${Object.keys(DP.numbers).map(k => `<h4 class="mu-act">${esc(k)}</h4><ol>${DP.numbers[k].map(s => `<li>${esc(s)}</li>`).join('')}</ol>`).join('')}</details>` : '')
+    /* T36: the story is told once. Act I stands open; everything from Act II on, and any one-act show, waits behind a spoiler toggle. */
+    const acts = (DP && DP.acts) || [], cut = acts.length > 1 ? Math.max(1, acts.findIndex((x, i) => i > 0 && /\b(act\s*(ii|2|two)|1970s|trial)/i.test(x[0]))) : 0;
+    const act = x => `<h4 class="mu-act">${esc(x[0])}</h4><p>${esc(x[1])}</p>`;
+    const storyHTML = acts.length ? acts.slice(0, cut).map(act).join('') + `<details class="mu-spoiler"><summary>${cut ? 'Act II and the ending' : 'The whole story, in one act'} <small>Spoilers</small></summary>${acts.slice(cut).map(act).join('')}</details>` : `<p>${esc(m.synopsis)}</p>`;
+    const SM = (window.LLL_MUSICAL_SONGMAP || {})[m.id], NB = DP && DP.numbers ? Object.keys(DP.numbers).map(k => [k, DP.numbers[k].map(s => [s])]) : [], numbers = SM ? SM.n : NB;
+    const people = DP ? (DP.characters || []).filter(c => !/\d{4}|original|cast\)/i.test(c)) : [];
+    const mapHTML = numbers.length ? `<h3>Song-to-story map</h3><p class="mu-note">The numbers in the order the story uses them${SM ? ', with the characters who sing them' : ''}.</p>` + numbers.map((g, gi) => `<details class="mu-numbers"${gi ? '' : ' open'}><summary>${esc(/^(musical numbers|)$/i.test(g[0]) ? 'All numbers' : g[0])} <small>${g[1].length} numbers</small></summary><ol class="mu-map">${g[1].map(s => `<li><b>${esc(s[0])}</b>${s[1] ? `<span>${esc(s[1])}</span>` : ''}</li>`).join('')}</ol></details>`).join('') : '';
+    const deepHTML = DP ? (DP.context ? `<h3>Setting and context</h3><p>${esc(DP.context)}</p>` : '')
+      + (people.length ? `<h3>Key characters</h3><ul class="mu-chars">${people.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : '')
+      + mapHTML
       + (DP.legacy ? `<h3>Legacy and impact</h3><p>${esc(DP.legacy)}</p>` : '')
-      + `<p class="mu-note">Dossier written from the English Wikipedia article on ${T && T.url ? `<a href="${esc(T.url)}" target="_blank" rel="noopener noreferrer">${esc(m.title)}</a>` : esc(m.title)}, read 21 December 2026.</p>` : '';
+      + `<p class="mu-note">Dossier written from the English Wikipedia article on ${T && T.url ? `<a href="${esc(T.url)}" target="_blank" rel="noopener noreferrer">${esc(m.title)}</a>` : esc(m.title)}, read 21 December 2026${SM ? '; numbers and singers read 25 December 2026' : ''}.</p>` : '';
+    /* scene captions describe how the moment looks on stage; the plot is not told a second time */
+    const staging = s => String(s || '').split(/(?<=[.!?])\s+(?=[A-Z\u2018\u201c'])/).slice(1).filter(x => /\b(stag|set\b|sets\b|costum|light|lit\b|choreograph|danc|curtain|platform|project|puppet|scener|backdrop|prop|spotlight|revolv|gown|dress|boots|cloak|colour|glitter|smoke|fog|orchestra|chorus|ensemble|company|melod|harmon|rhythm|tap\b|music)/i.test(x) && !/\b(ends the story|dies|death|killed)\b/i.test(x)).join(' ');
     overlay = document.createElement('div');
     overlay.className = 'mu-screen-wrap'; overlay.setAttribute('role', 'dialog'); overlay.setAttribute('aria-modal', 'true'); overlay.setAttribute('aria-label', m.title + ' synopsis');
     overlay.innerHTML = `
@@ -55,14 +63,14 @@
               <p class="mu-by">${esc(m.composers)}</p>
               <h3>Creative team</h3>${teamHTML}
               <p class="mu-src"><b>Based on:</b> ${esc(m.source)}</p>
-              <h3>Synopsis</h3><p>${esc(m.synopsis)}</p>
+              <h3>The story</h3>${storyHTML}
               <h3>About the show</h3><p>${esc(m.history)}</p>
               ${deepHTML}
               <h3>Major award wins in our records</h3>${awHTML}<p class="mu-note">Wins only, from our <a href="awards.html">Awards wing</a>. Nominations are not listed in this room.</p>
               <h3>Notable original / iconic cast</h3><ul class="mu-cast">${notable}</ul>
-              ${songs ? `<h3>Songs often associated</h3><ul class="mu-songs">${songs}</ul>` : ''}
+              ${songs && !numbers.length ? `<h3>Songs often associated</h3><ul class="mu-songs">${songs}</ul>` : ''}
               <p><button type="button" class="mu-playbill" data-playbill="${esc(m.id)}">🎟 Open the Playbill · Red Carpet Screening Room</button></p>
-              <h3>Scenes</h3><div class="mu-scenes">${[1, 2, 3].map(n => `<div class="mu-scene">${tile(m, 'scene', n, 'Scene ' + n)}<p class="mu-scene-ctx">${esc(((m.scenes || [])[n - 1]) || '')}</p></div>`).join('')}</div>
+              <h3>How it looks on stage</h3><div class="mu-scenes">${[1, 2, 3].map(n => `<div class="mu-scene">${tile(m, 'scene', n, 'Scene ' + n)}${staging((m.scenes || [])[n - 1]) ? `<p class="mu-scene-ctx">${esc(staging(m.scenes[n - 1]))}</p>` : ''}</div>`).join('')}</div>
             </div>
           </div>
           <div class="mu-controls"><button type="button" data-d="-1">⏮ Previous</button><span>${i + 1} / ${data.length}</span><button type="button" data-d="1">Next ⏭</button></div>

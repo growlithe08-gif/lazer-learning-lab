@@ -175,3 +175,14 @@ Soft rectangles: 14px cards, 10px inner panels, pill buttons and chips. Borders 
 - **Don't** use neon gradients, violet, glassmorphism or bounce easing.
 - **Don't** float a character, animal or vehicle without a contact shadow.
 - **Don't** add watermarks, decorative numbers or filler copy.
+
+## One furniture kit for every 3D room (user's rule, 25 December 2026)
+
+A model in one room is the same model in every other room. Only the theme changes, and every room gets the same effort.
+
+- The kit is `assets/3d/museum.glb`, built by `qa/blender/build_museum.py`. Models: bench, cushion, chair, stool, barstool, armchair, table_round, table_long, desk, counter, lectern, lamp, lamppost, lantern, flame, pendant, candle, stanchion, plant, tree, pine, bush, flowers, openbook, books, globestand, cat, fountain.
+- A room sets `k.theme` once (`frame`, `frame2`, `trim`, `cloth`, `shade`, `pot`, each `'material|#colour'`) and places models with `k.put`, `k.lampAt`, `k.lantern`, `k.lamppost`, `k.pendant`, `k.candle`, `k.rope`, `k.globe`, `k.cat`, `k.fountain`, `k.many`. Floor pieces become solid by themselves.
+- Never model one of these again inside a room file. If an object is needed in a second room, add it to the kit.
+- Materials by name: `wood`, `stone`, `metal`, `iron`, `gold`, `copper`, `cloth`, `panel`, `paint`, `pot`, `leaf`, `fur` and so on each carry their own surface noise (`lll3d-src/r1.js`). Leaves sway. Colours on lit surfaces stay below 1.0, so only `k.lamp()` materials glow.
+- Movement (`lll3d-src/pose.js`), after the twelve principles: anticipation, squash and stretch, follow-through, overlapping hair and bags, breathing, blinking, looking about, a wave on greeting. Reduced motion stops all of it.
+
