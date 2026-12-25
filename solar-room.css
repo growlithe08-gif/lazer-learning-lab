@@ -1,0 +1,34 @@
+/* The Solar System and the Orbits rooms. Built on quiet-rooms.css: obsidian and navy with gold. */
+.eh.ss>h1,.eh.ss>h1.lll-h{font:700 clamp(2rem,5vw,3.2rem)/1.1 "Playfair Display",Georgia,serif;color:#fff;margin:6px 0 8px;text-wrap:balance}.eh.ss>.ss-lede{font-size:1.06rem;margin:0 0 18px;max-width:66ch}
+.lllx-stage.ss-s,#ss-stage,#so-stage{margin:0;border-radius:14px 14px 0 0}#ss-stage canvas,#so-stage canvas{height:min(66vh,620px);min-height:350px}
+.ss-clock{gap:8px 44px;margin-bottom:10px}.ss-made{border:0;padding:0;margin:14px 0 0;background:none}
+.qr .ss-lab,.qr .ss-lab p{font-weight:600;color:#e8cf85!important;margin:2px 0 6px}.ss-seg+.ss-seg,.ss-seg{margin-top:4px}.ss-clock .qr-small{margin:0 0 14px}
+.qr .ss-date{font:700 1.7rem/1.15 "Playfair Display",Georgia,serif!important;color:#fff!important;font-variant-numeric:tabular-nums;margin:2px 0 0!important}
+.ss-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:0 16px;margin-bottom:12px}.ss-clock b{color:#fff}
+.ss-tools{display:grid;gap:4px 32px;margin:8px 0 6px}.qr input[type=search],.qr input[type=number]{display:block;width:100%;min-height:44px;padding:10px 12px;border-radius:8px;border:1px solid #3a4a7a;background:#0b1021;color:var(--ink);font:400 1rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box}.ss-search{max-width:440px}
+.ss-list{margin:8px 0 0}.hh-ref{font-size:.78em;text-decoration:none;color:#b9c4e0!important;white-space:nowrap;padding:3px 1px}
+.ss-profile{border-top:1px solid var(--line);margin-top:20px;padding-top:20px;scroll-margin-top:84px;display:grid;gap:12px;justify-items:start}.ss-profile>*{min-width:0;max-width:100%}.ss-profile h4{margin-top:14px}
+.qr .ss-cls{color:#e8cf85!important;font-weight:600}.qr .ss-profile h3{font-size:clamp(1.8rem,4vw,2.5rem)}.qr .ss-profile .ss-lead{font-size:1.12rem;max-width:62ch}
+.qr .ss-live{border:1px solid #3a4a7a;border-radius:10px;padding:12px 16px;background:#0b1021;font-variant-numeric:tabular-nums}
+.ss-fig{margin:0;width:100%;max-width:560px}.ss-fig figcaption{color:var(--soft);font-size:.88rem;margin-top:8px}
+.ss-dl{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);margin:0;width:100%;max-width:820px}.ss-dl dt,.ss-dl dd{margin:0;padding:10px 0;border-top:1px solid #1e2744}.ss-dl dt{color:var(--soft);padding-right:18px}.ss-dl dd{color:var(--ink);font-variant-numeric:tabular-nums}
+.ss-dates{list-style:none;margin:0;padding:0;width:100%;max-width:820px}.ss-dates li{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:2px 18px;padding:10px 0;border-top:1px solid #1e2744;color:var(--ink)}.ss-dates li>b{color:#e8cf85;font-weight:600}.ss-dates li>span::first-letter{text-transform:none}
+.ss-src{margin:0;padding:0 0 0 22px;color:var(--soft);font-size:.92rem}.ss-src a{display:inline-block;padding:5px 0}
+.ss-cmp small{display:inline-block;margin-left:10px;color:#e8cf85;font-size:.82rem}.ss-more{color:#fff;font-weight:700}.ss-cmp td{font-variant-numeric:tabular-nums}
+.ss-in .qr-field{flex:0 1 220px}.ss-lab{margin-bottom:14px}.ss-lab tr.on th,.ss-lab tr.on td{background:rgba(216,180,106,.12)}.ss-lab.qr-table thead th{width:auto;font-size:.98rem}.ss-lab.qr-table thead th:first-child,.ss-lab.qr-table tbody th{width:18%;color:#fff;font-size:.98rem}
+.ss-debs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 44px;margin-top:14px}.ss-deb p{margin-top:8px}.ss-deb:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:760px){.ss-lab.qr-table tbody th,.ss-lab.qr-table thead th:first-child{width:auto}.ss-lab.qr-table tr{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.ss-lab.qr-table tbody th{grid-column:1/-1;font-size:1.08rem}.ss-lab.qr-table td{display:block;padding:4px 0}.ss-lab.qr-table td::before{display:block;font-size:.8rem}.ss-lab tr.on{background:rgba(216,180,106,.12)}.ss-lab tr.on th,.ss-lab tr.on td{background:none}.ss-debs,.ss-pair{grid-template-columns:minmax(0,1fr)}.ss-dl{grid-template-columns:minmax(0,1fr)}.ss-dl dd{border-top:0;padding-top:0}.ss-dl dt{padding-bottom:2px}.ss-dates li{grid-template-columns:minmax(0,1fr)}.ss-cmp td{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}.ss-cmp small{margin:0;grid-column:2}}
+/* Orbits, Gaps and the Frost Line */
+.so-read{margin:6px 0 14px}.so-sl .qr-small{margin:-6px 0 12px}.so-sl output{color:#fff;font-weight:700;font-variant-numeric:tabular-nums;margin-left:6px}.qr-slide output{color:#fff;font-variant-numeric:tabular-nums}
+#so-slices svg{display:block;width:100%;max-width:720px;height:auto;margin:14px 0 0}.so-scroll{overflow-x:auto;margin:14px 0 0;-webkit-overflow-scrolling:touch}.so-scroll svg{display:block;width:100%;min-width:640px;height:auto}.so-scroll:focus-visible{outline:2px solid #e8cf85;outline-offset:3px}
+.qr .so-tip{min-height:3.1em;margin:8px 0 0;font-variant-numeric:tabular-nums;color:var(--ink)}
+path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:pointer;transition:fill-opacity 140ms ease}path.so-sl.alt{fill:#8fb4dc;fill-opacity:.26}path.so-sl.on{fill-opacity:.78}path.so-sl:focus{outline:none}path.so-sl:focus-visible{stroke:#fff}
+.so-orb{fill:none;stroke:#e8cf85;stroke-width:2}.so-sun{fill:#ffcf62}.so-focus{fill:#c9d2e6}.so-bead{fill:#fff;stroke:#10162a;stroke-width:2}
+.so-ax,.so-lab{font:500 15px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#c9d2e6}.so-lab{fill:#f5f2eb}.so-grid{stroke:#1e2744;stroke-width:1}.so-base{stroke:#3a4a7a;stroke-width:1.5}
+.so-bar path{fill:#d8b46a}.so-hit{fill:transparent}.so-bar:hover path{fill:#f3d896}.so-gap line{stroke:#c9d2e6;stroke-width:1.5;stroke-dasharray:6 4}.so-gap text{font:700 17px system-ui,sans-serif;fill:#f5f2eb}.so-gap.on line{stroke:#fff;stroke-width:3;stroke-dasharray:none}.so-gap.on text{fill:#fff;font-size:20px}
+.so-res{min-height:5em}.so-res p+p{margin-top:8px}.so-band{fill:#8fb4dc;fill-opacity:.16}.so-ref{stroke:#c9d2e6;stroke-width:1.5;stroke-dasharray:6 4}.so-curve{fill:none;stroke:#d8b46a;stroke-width:2.5;stroke-linecap:round}.so-hair{stroke:#fff;stroke-width:1}
+.so-six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 36px;margin:14px 0 0;padding:0;list-style:none}.so-six b{display:block;color:#fff;font:700 1.12rem/1.3 "Playfair Display",Georgia,serif}.so-six li{color:var(--ink)}#so-panel{scroll-margin-top:84px}.eh.ss section h3{margin:22px 0 6px}
+@media(min-width:761px){.qr .so-swipe{display:none}}.qr p+.qr-small,.qr #so-s7{margin-top:12px}
+@media(max-width:760px){.so-six{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){path.so-sl{transition:none}}
+.eh.ss .lll3d-gfx button{min-height:44px;padding:6px 11px;font:600 .74rem/1.1 Inter,system-ui,sans-serif}.eh.ss .lll3d-toggle{padding:7px 12px;font:600 .78rem/1.2 Inter,system-ui,sans-serif}

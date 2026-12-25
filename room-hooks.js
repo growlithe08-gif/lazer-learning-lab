@@ -214,6 +214,7 @@ window.LLL_ROOM_HOOKS = {
 "research-log.html": "Every country file starts from sources you can check. How is a dossier put together?",
 "screen-archive.html": "The first feature-length film with synchronised dialogue arrived in 1927. How has the screen changed since?",
 "serie-a.html": "Italian champions wear a small shield, the scudetto, on their shirts the following season. Who has earned it most often?",
+"solar-orbits.html": "Jupiter goes round the Sun once in almost 12 years, and its steady pull has cleared lanes in the asteroid belt. Where are they?",
 "solar-system.html": "Jupiter is more than twice as massive as all the other planets put together. How much would you weigh standing on it?",
 "soundtracks.html": "A leitmotif is a short musical theme tied to a character, an idea Wagner used in his operas. How do film scores tell a story?",
 "sports-sim.html": "A tennis serve can travel faster than 250 km/h. How would your timing hold up in a simulation?",

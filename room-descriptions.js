@@ -8,10 +8,14 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "solar-system.html": {
     wing: 1, title: "The Solar System",
-    summary: "A live orrery and a planetary gravity weight and jump lab for the planets, dwarf planets and major moons.",
-    youWill: ["Use the interactive controls", "Read the plain-language notes"]
+    summary: "A walkable brass orrery that shows where the planets are on any day from 1950 to 2049, with 33 profiles of worlds and regions, a comparison table and a weight lab.",
+    youWill: ["Set the orrery to the day of a space mission", "Compare two worlds measure by measure", "Find your weight on 20 worlds"]
   },
-  "sports-sim.html": {
+  "solar-orbits.html": {
+    wing: 1, title: "Orbits, Gaps and the Frost Line",
+    summary: "A tilted orbit you shape with four sliders, 1,620 real asteroids that show Jupiter\u2019s gaps, and a frost line you can move.",
+    youWill: ["Shape an orbit and watch Kepler\u2019s second law", "Find the gaps in the asteroid belt", "Move the frost line between the planets"]
+  },  "sports-sim.html": {
     wing: 6, title: "The Multi-Sport Simulation Arena",
     summary: "Thirteen arcade simulations under one roof: karting and F1 on the 23 GPS-traced circuits, football, basketball, boxing, cycling, tennis, NFL, NHL, MLB, field hockey, cricket, chess and Olympic athletics, each with the basic rules it follows.",
     youWill: ["Pick a sport from the tabs", "Race a Formula 1 circuit in a kart", "Play chess against the arena computer"]

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-25T20:03:57.000Z",
+ "generatedAt": "2026-12-25T22:21:36.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15660,
+  "required": 15693,
   "found": 0,
-  "missing": 15660,
+  "missing": 15693,
   "invalid": 0,
   "planned": 0
  },
@@ -148,6 +148,13 @@
    "total": 2198,
    "found": 0,
    "missing": 2198,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Solar System": {
+   "total": 33,
+   "found": 0,
+   "missing": 33,
    "invalid": 0,
    "planned": 0
   },
@@ -208097,6 +208104,435 @@
    "acceptedPaths": [
     "animal-palau-kingfisher-rusty-capped-kingfisher.jpg",
     "palau-kingfisher-rusty-capped-kingfisher.jpg"
+   ]
+  },
+  {
+   "path": "solar-sun.jpg",
+   "section": "The Solar System",
+   "subject": "The Sun (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-sun.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-sun.jpg"
+   ]
+  },
+  {
+   "path": "solar-mercury.jpg",
+   "section": "The Solar System",
+   "subject": "Mercury (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-mercury.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-mercury.jpg"
+   ]
+  },
+  {
+   "path": "solar-venus.jpg",
+   "section": "The Solar System",
+   "subject": "Venus (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-venus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-venus.jpg"
+   ]
+  },
+  {
+   "path": "solar-earth.jpg",
+   "section": "The Solar System",
+   "subject": "Earth (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-earth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-earth.jpg"
+   ]
+  },
+  {
+   "path": "solar-mars.jpg",
+   "section": "The Solar System",
+   "subject": "Mars (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-mars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-mars.jpg"
+   ]
+  },
+  {
+   "path": "solar-jupiter.jpg",
+   "section": "The Solar System",
+   "subject": "Jupiter (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-jupiter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-jupiter.jpg"
+   ]
+  },
+  {
+   "path": "solar-saturn.jpg",
+   "section": "The Solar System",
+   "subject": "Saturn (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-saturn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-saturn.jpg"
+   ]
+  },
+  {
+   "path": "solar-uranus.jpg",
+   "section": "The Solar System",
+   "subject": "Uranus (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-uranus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-uranus.jpg"
+   ]
+  },
+  {
+   "path": "solar-neptune.jpg",
+   "section": "The Solar System",
+   "subject": "Neptune (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-neptune.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-neptune.jpg"
+   ]
+  },
+  {
+   "path": "solar-ceres.jpg",
+   "section": "The Solar System",
+   "subject": "Ceres (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-ceres.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-ceres.jpg"
+   ]
+  },
+  {
+   "path": "solar-pluto.jpg",
+   "section": "The Solar System",
+   "subject": "Pluto (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-pluto.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-pluto.jpg"
+   ]
+  },
+  {
+   "path": "solar-haumea.jpg",
+   "section": "The Solar System",
+   "subject": "Haumea (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-haumea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-haumea.jpg"
+   ]
+  },
+  {
+   "path": "solar-makemake.jpg",
+   "section": "The Solar System",
+   "subject": "Makemake (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-makemake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-makemake.jpg"
+   ]
+  },
+  {
+   "path": "solar-eris.jpg",
+   "section": "The Solar System",
+   "subject": "Eris (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-eris.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-eris.jpg"
+   ]
+  },
+  {
+   "path": "solar-moon.jpg",
+   "section": "The Solar System",
+   "subject": "The Moon (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-moon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-moon.jpg"
+   ]
+  },
+  {
+   "path": "solar-io.jpg",
+   "section": "The Solar System",
+   "subject": "Io (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-io.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-io.jpg"
+   ]
+  },
+  {
+   "path": "solar-europa.jpg",
+   "section": "The Solar System",
+   "subject": "Europa (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-europa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-europa.jpg"
+   ]
+  },
+  {
+   "path": "solar-ganymede.jpg",
+   "section": "The Solar System",
+   "subject": "Ganymede (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-ganymede.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-ganymede.jpg"
+   ]
+  },
+  {
+   "path": "solar-callisto.jpg",
+   "section": "The Solar System",
+   "subject": "Callisto (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-callisto.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-callisto.jpg"
+   ]
+  },
+  {
+   "path": "solar-titan.jpg",
+   "section": "The Solar System",
+   "subject": "Titan (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-titan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-titan.jpg"
+   ]
+  },
+  {
+   "path": "solar-enceladus.jpg",
+   "section": "The Solar System",
+   "subject": "Enceladus (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-enceladus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-enceladus.jpg"
+   ]
+  },
+  {
+   "path": "solar-triton.jpg",
+   "section": "The Solar System",
+   "subject": "Triton (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-triton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-triton.jpg"
+   ]
+  },
+  {
+   "path": "solar-itokawa.jpg",
+   "section": "The Solar System",
+   "subject": "Itokawa (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-itokawa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-itokawa.jpg"
+   ]
+  },
+  {
+   "path": "solar-ryugu.jpg",
+   "section": "The Solar System",
+   "subject": "Ryugu (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-ryugu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-ryugu.jpg"
+   ]
+  },
+  {
+   "path": "solar-bennu.jpg",
+   "section": "The Solar System",
+   "subject": "Bennu (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-bennu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-bennu.jpg"
+   ]
+  },
+  {
+   "path": "solar-cg.jpg",
+   "section": "The Solar System",
+   "subject": "Comet 67P (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-cg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-cg.jpg"
+   ]
+  },
+  {
+   "path": "solar-halley.jpg",
+   "section": "The Solar System",
+   "subject": "Halley’s Comet (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-halley.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-halley.jpg"
+   ]
+  },
+  {
+   "path": "solar-arrokoth.jpg",
+   "section": "The Solar System",
+   "subject": "Arrokoth (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-arrokoth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-arrokoth.jpg"
+   ]
+  },
+  {
+   "path": "solar-asteroid-belt.jpg",
+   "section": "The Solar System",
+   "subject": "The asteroid belt (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-asteroid-belt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-asteroid-belt.jpg"
+   ]
+  },
+  {
+   "path": "solar-trojans.jpg",
+   "section": "The Solar System",
+   "subject": "Jupiter’s trojans (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-trojans.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-trojans.jpg"
+   ]
+  },
+  {
+   "path": "solar-kuiper-belt.jpg",
+   "section": "The Solar System",
+   "subject": "The Kuiper Belt (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-kuiper-belt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-kuiper-belt.jpg"
+   ]
+  },
+  {
+   "path": "solar-scattered-disc.jpg",
+   "section": "The Solar System",
+   "subject": "The scattered disc (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-scattered-disc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-scattered-disc.jpg"
+   ]
+  },
+  {
+   "path": "solar-oort-cloud.jpg",
+   "section": "The Solar System",
+   "subject": "The Oort Cloud (one photograph, this world only)",
+   "exhibit": "The Solar System",
+   "folder": "(site root)",
+   "filename": "solar-oort-cloud.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solar-oort-cloud.jpg"
    ]
   },
   {

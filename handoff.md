@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T41.zip` (25 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T42.zip` (25 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**The Study Room and Exam Hall batch is finished (T41, commit `9f34005`).** After it the user sent 149 more briefs, now filed word for word. Nothing on the site has been built from them yet. Two answers are needed first: which batch starts, and where the 121 rooms that do not match the site should go (see "Open questions").
+**Wing 01 Room 01, The Solar System, and its companion room are finished (T42).** The user answered "Keep wings and start": the site keeps its 21 wings, and new rooms go into the wing with the same subject. The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -22,47 +22,49 @@ A museum website for students and families that feels made by a professional stu
 | T39, T39b | Questboard, World Museum, Library, Musicals theatre, athlete names, photo counter, Mythology speed |
 | T40 | Airport: Changi (Jewel), Heathrow T5, Haneda T3, working check-in, security and gates. Hangar: walkable hall, six machines, build slider, take-apart slider, sourced cards |
 | T41 | Study Room (12 carrels, check-in timer, flashcards, comparison with notes, progress shelf) and Exam Hall (24 desks, papers from the site's tables, marking, history); 15 new Wing 06 briefs filed |
+| T42 | The Solar System rebuilt as a walkable orrery (Wing 01 Room 01 and Wing 15 Room 01 briefs merged) and a new room, Orbits, Gaps and the Frost Line, as Wing 01 Room 02 |
 
 ## Files we are working on now
 None are half-finished.
-- **Shared by both rooms:** `lab-facts.js` (questions from the site's own tables), `room3d-quiet.js` (lamps, clock, shelves, build stages, take-apart), `quiet-panel.js` (sliders and form parts), `quiet-rooms.css`.
-- **Study Room:** `study-room.html`, `study-room.js` (hall, shelf, trails), `study-stations.js` (check-in, flashcards, comparison), `room3d-study.js`.
-- **Exam Hall:** `exam.html`, `exam-hall.js`, `room3d-exam.js`. The older fifty-question Scholar's Exam (`exam.js`, `exam-bank.js`, `exam-ranks.js`) is untouched, lower on the same page.
+- **Solar System:** `solar-system.html`, `solar-system.js`, `solar-data.js` (33 profiles, 43 mission dates, history, people, debates, sources), `room3d-orrery.js`.
+- **Orbits, Gaps and the Frost Line:** `solar-orbits.html`, `solar-orbits.js`, `kirkwood-data.js` (1,620 real asteroid distances), `room3d-orbits.js`.
+- **Shared by both:** `solar-kepler.js` (planet places 1800 to 2050 from JPL elements), `room3d-globes.js` (painted globes, rings, lumpy bodies; reuse these for later astronomy rooms), `solar-room.css`, plus the T41 kit (`room3d-quiet.js`, `quiet-panel.js`, `quiet-rooms.css`).
+- **Profile pictures:** `assets/solar/*.webp`, made by `node scripts/t42/shoot_globes.js` from the room's own models. Each profile also has a `solar-<id>.jpg` photo slot (33, listed for the curators).
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Which batch starts?** Suggested: Wing 01 Room 01, The Solar System, with its companion room.
-2. **Where do the unmatched rooms go?** The new file has 136 numbered room briefs. Only 15 name a room that exists in that slot (Wing 06 Rooms 27 and 30 to 36, Wing 07 Rooms 01 to 07). The other 121 (Wing 07 Rooms 08 to 10, and all of Wings 08 to 19) describe a different set of wings: their Wing 12 is physics, the site's is Engineering; their Wing 10 is music, the site's is Earth. Suggested: keep the site's 21 wings and add each room to the wing with the same subject. Do not overwrite the rooms now in those slots.
-   - Subject homes: 08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. **Mathematics (17) has no wing on the site.**
-   - Some topics already have a room (Solar System, Periodic Table, National Dishes, Mythology, Languages). Merge, do not duplicate.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 02 in the briefs, The Milky Way, with its companion room.
+2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
+
+## Where the new briefs' rooms go (decided: keep the 21 wings)
+08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. Merge topics that already have a room (Periodic Table, National Dishes, Mythology, Languages). Never overwrite the rooms now in those slots.
 
 ## New rules from these briefs
 - **No "bonus" or "+1" labels anywhere on the site.** Companion rooms are ordinary rooms, numbered in one unbroken run within their wing. The site has no such label today.
-- The landing page lists all 21 wings, and opening a wing plays a calm 380 to 440 ms transition (instant under reduced motion). The older version of that brief says Wings 01 to 19 and 225 rooms; the site has 21 wings and 263 rooms, and the last brief also says 21.
+- The landing page lists all 21 wings, and opening a wing plays a calm 380 to 440 ms transition (instant under reduced motion). The older version of that brief says Wings 01 to 19 and 225 rooms; the site has 21 wings and 264 rooms, and the last brief also says 21.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-Briefs filed and compared with the site's room list; this handoff updated. No page, script or data file changed, so the T41 zip is still current. The changes below are from the batch before it (T41).
-- **Study Room:** rebuilt as a reading room at dusk. Timed sessions of 15, 25 or 50 minutes survive a reload. Flashcards come in tens. 70 tables can be compared two entries at a time. The shelf also shows discovery trails.
-- **Remembering visited rooms** is off until the visitor switches it on at the check-in desk, because the cookies page says storage is used only for what the visitor asked. `lll-universal.js` writes the list (`lll_recent_rooms`, 40 rooms at most) only while it is on; switching off deletes it.
-- **Exam Hall:** papers of 5, 10, 20 or 40 questions on a wing, a district or the campus, untimed or 40 seconds a question on a clock that can be hidden. Marking by district and wing, items to read again, history export and import with every value checked.
-- **Questions:** 116 sets of data covering all 21 wings. Wrong options are real entries from the same table.
-- **Both rooms:** build slider (Blueprint, Clay, Materials, Fine detail, Lamplight) and a desk that comes apart. Toy-style line under the room and in the footer.
-- **Other fixes:** raw marks such as `^{>}` no longer show on Game Consoles, Coffee Production and Heat Capacities. `data.js` no longer says the exam is a Google Form.
+- **The Solar System:** a brass orrery with every planet in its real direction for any day from 1950 to 2049; four scale modes (readable, true distances, true sizes, logarithmic); play, speed, day by day, and 43 mission dates with a blinking beacon; class filter. Around it: eight globes on tilted stands, cases for dwarf planets, moons, and asteroids and comets, three spacecraft, a wall of true sizes and a floor line of true distances. Saturn comes apart. 2D view shows the planets too.
+- **Below it:** search, 33 profiles and six astronomers, a comparison that marks only the larger figure, the weight and jump lab (W = m × g, 20 worlds), history from Babylon to Newton, five open questions.
+- **Corrected:** Haumea's gravity 0.40 to 0.35 m/s² and Makemake's 0.50 to 0.40 (JPL).
+- **Orbits, Gaps and the Frost Line:** a live tilted ellipse with sliders for e, i, Ω and ω and eight real presets; twelve equal-area slices; the asteroid chart with the 3:1, 5:2, 7:3 and 2:1 gaps; a movable frost line; five published frost-line estimates; a model of the six elements that comes apart.
+- Curator and room picture for the new room rendered with `bpy` 5.3.1 (works on Python 3.13).
 - What's New has five new lines.
 
 ## What was checked
-The filed briefs match the user's message character for character. Everything else here is from T41, on 25 Dec 2026.
-- **Every page:** 296 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow. Eight page loads timed out while four browsers ran at once; those seven pages passed at both widths when run again.
-- **Rebuild and gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every public page; the one hit is `photo-checker.html`, the curators’ own tool, whose instructions name example files), unlinked photos 0, competitions OK.
-- **Questions:** 20,551 generated in bulk, 0 with blanks, repeated options or a missing room link. Samples were read by eye; not every question was.
-- **Stations at both widths:** timer, reload, break, flashcard round, all 70 comparison topics, notes shown as plain text, three kinds of paper, time running out, export, clear, import of a file with bad rows, refusal of a broken file.
-- **Reach:** all 12 carrels, 24 desks, the dais and every station. Walking works without a click. Reduced motion and the no-WebGL view were opened.
-- **Text contrast** at least 4.5:1 in both rooms, and every button there is 44 px tall or more. The first version of the exam paper was almost unreadable because site-wide rules recoloured it; that is fixed.
-- **All 15 walkable rooms** open without errors on Balanced. Gallery, Time Machine and Zoo failed beside another room and passed alone.
+All on 25 Dec 2026.
+- **Every page:** 297 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 295 pages), unlinked photos 0, competitions OK.
+- **Both new rooms at both widths:** every profile opened with no blank or broken value, search (including a name in Devanagari), mission dates, play and pause, comparison, weight lab, orbit presets, all four gaps, frost line. Every control under the rooms is 44 px or taller. Text contrast at least 4.5:1.
+- **Walking:** works without a click; all 16 and 5 stops can be reached. Reduced motion holds the orbit still. The 2D view was opened.
+- **Planet places** were compared with known events (see the limits below). Kepler periods agree with the listed years to within 1%.
 
 ## What failed, or is not verified
+- **Orbits are simple two-body sums.** The planets matched a known equinox, the Mars opposition of October 2020 and Pluto in July 2015. Halley's Comet is right near its 1986 return and drifts decades away from it; it is shown only from 1950 to 2050.
+- **Trojan, Kuiper Belt and Oort Cloud dots** are illustrations. Asteroid-belt dots use real distances but evenly spread directions.
+- **Three dates rest on Wikipedia alone or with one other page:** Venera 7, Mariner 9, Hayabusa's return. JAXA's own feature page gives July 2010 for Hayabusa where other sources give 13 June.
 - **Some wings lean on few sets of data** (Wing 16 has two), so their papers are less varied. All 21 wings still filled a 40-question paper with no repeats when tested.
 - **Terms questions** ("Which term does this describe?") exist for nine wings only.
 - **Impeccable's launcher did not run** in the T40 batch ("Permission denied"), so critique was by hand again. Figma was not used.
@@ -79,7 +81,7 @@ The filed briefs match the user's message character for character. Everything el
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
 
-1. **Room-by-room briefs**, in the order above, each with its companion room. The landing page brief comes last, because its room counts depend on the rest.
+1. **Wing 01 Room 02 in the briefs, The Milky Way,** then the other room-by-room briefs, in the order above, each with its companion room. The landing page brief comes last, because its room counts depend on the rest.
 2. **Wing 01:** Meteor Showers in the Zeus profile layout (nine showers, parent body, peak date, ZHR, speed, radiant, interactive zenith-hour sky dome, captioned figure under each paragraph), and a new bonus room, Planetary Rings and Shepherd Moons (`2026-12-25-airport-first-meteor-rings-brief.md`).
 3. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 4. **Other rooms:** Michelin, Makers and Moments, Time Machine.

@@ -52,6 +52,10 @@ def add(path,section,subject,exhibit,context=None):
     folder=os.path.dirname(path) or '(site root)'
     rows.append({'path':path,'section':section,'subject':subject,'exhibit':exhibit,'folder':folder,'filename':os.path.basename(path),'wiring':'wired','status':'missing','acceptedPaths':[path]})
     if context: rows[-1]['context']=context
+# T42: one slot per profile in The Solar System (the painted model shows until a photograph is added)
+rows=[r for r in rows if r['section']!='The Solar System']
+for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./solar-data.js');console.log(JSON.stringify(window.LLL_SOLAR.bodies.map(b=>[b.id,b.name])))"])):
+    add('solar-%s.jpg'%_id,'The Solar System',_nm+' (one photograph, this world only)','The Solar System')
 # T8cz: one tail-fin-logo slot per airline (aircraft-airlines.html)
 _al=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');const c={window:{}};vm.createContext(c);for(const f of ['aviation-data.js','airlines-directory-data.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);const D=c.window.LLL_AVIATION,X=c.window.LLL_AIR_X;console.log(JSON.stringify(D.airlines.map(a=>[a.id,a.name]).concat(X.fresh.map(a=>[a.id,a.name]))))"]))
 for _id,_nm in _al:
