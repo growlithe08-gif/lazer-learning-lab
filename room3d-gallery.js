@@ -74,7 +74,7 @@
   };
 
   R3.gallery = function (k, d) {
-    var T = k.THREE, R = k.room, W = d.W, n = d.items.length, X = function (i) { return (d.sx(i) - W / 2) / 40; }, art = [], NR = Math.ceil(n / PER), M = window.LLL_MINI;
+    var T = k.THREE, R = k.room, W = d.W, n = d.items.length, X = function (i) { return (d.sx(i) - W / 2) / 40; }, art = [], NR = Math.ceil(n / PER), M = window.LLL_MINI; k.theme = { frame: 'wood|#8a5a36', frame2: 'wood|#4a2e1c', cloth: 'cloth|#8a1a2c', pot: 'stone|#e4dac6' };
     var BEAM = new T.MeshBasicMaterial({ color: '#ffdca0', transparent: true, opacity: 0.075, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide }), CONE = new T.ConeGeometry(1.0, 3.9, 24, 1, true), DOWN = new T.Vector3(0, -1, 0), AIM = new T.Vector3(0, -3.0, -2.5).normalize(); BEAM.userData.outlineParameters = { visible: false }; CONE.translate(0, -1.95, 0);
     k.key.shadow.camera.left = -16; k.key.shadow.camera.right = 16; k.key.shadow.camera.updateProjectionMatrix();
     var ends = []; for (var r = 0; r < NR; r++) ends.push([r ? X(r * PER) - 1.5 : -W / 80 - 0.6, r < NR - 1 ? X(r * PER + PER) - 1.5 : W / 80 + 0.6]);
@@ -87,7 +87,7 @@
       for (i = r * PER; i < Math.min(n, r * PER + PER); i++) { x = X(i); b.box(2.5, 3.6, 0.06, 'cloth|' + S.wall, x, 0.98, NZ + 0.03, 0, { r: 0, noShadow: true }); [-1.29, 1.29].forEach(function (o) { b.box(0.13, 3.72, 0.16, 'wood|#8a5a36', x + o, 0.94, NZ + 0.08); }); b.box(2.71, 0.15, 0.2, 'wood|#8a5a36', x, 4.6, NZ + 0.1); b.ext([[-1.3, 0], [1.3, 0], [0.85, 0.22], [0, 0.34], [-0.85, 0.22]], 0.12, 'wood|#7a4d2c', x, 4.75, NZ + 0.1);
         b.box(0.32, 5.0, 0.24, 'stone|#dccdb2', x + 1.5, 0.94, NZ + 0.1); b.box(0.46, 0.2, 0.36, 'stone|#efe4cd', x + 1.5, 5.1, NZ + 0.14); b.box(0.46, 0.16, 0.34, 'stone|#efe4cd', x + 1.5, 0.94, NZ + 0.13);
         /* velvet rope between two brass posts, and a ceiling spot trained on the work */
-        [-0.95, 0.95].forEach(function (o) { b.lathe([[0.17, 0], [0.17, 0.04], [0.035, 0.08], [0.03, 0.8], [0.05, 0.84], [0, 0.88]], 'gold', x + o, 0, -1.05, 14); }); b.tube([[x - 0.95, 0.78, -1.05], [x - 0.45, 0.56, -1.05], [x, 0.5, -1.05], [x + 0.45, 0.56, -1.05], [x + 0.95, 0.78, -1.05]], 0.042, 'cloth|#8a1a2c', { seg: 18 });
+        k.ropeLine(b, [[x - 0.95, -1.05], [x + 0.95, -1.05]]);
         b.cyl(0.09, 0.12, 0.3, 'metal|#2f3442', x, 5.55, -1.6, 14, { rx: -0.75 }); b.sph(0.07, k.lamp('#ffe9c0', 2.0), x, 5.56, -1.72); var cn = new T.Mesh(CONE, BEAM); cn.position.set(x, 5.55, -1.72); cn.quaternion.setFromUnitVectors(DOWN, AIM); cn.renderOrder = 4; R.live(cn); G.add(cn); } b.box(w, 0.09, 0.2, 'panel|' + S.trim, cx, 0.85, NZ + 0.08, 0, no); b.box(w, 0.18, 0.16, 'panel|' + S.trim, cx, 0, NZ + 0.12, 0, no); b.box(w, 0.22, 0.5, 'panel|' + S.trim, cx, H - 0.5, NZ + 0.2, 0, no); b.box(w, 0.16, 0.75, 'panel|' + S.trim, cx, H - 0.24, NZ + 0.3, 0, no);
       for (i = 0; i < w / 0.42; i++) b.box(0.2, 0.13, 0.2, 'panel|' + S.trim, x0 + 0.2 + i * 0.42, H - 0.62, NZ + 0.36, 0, { r: 0.01, noShadow: true });
       /* the works */
@@ -104,8 +104,8 @@
         var star = new T.Mesh(new T.SphereGeometry(0.05, 12, 8), k.lamp('#ffd36a', 1.8)); star.position.set(x + 0.95, sc ? 0.38 : 1.1, NZ + (j === 5 ? 1.9 : sc ? 1.3 : 0.2)); R.live(star); star.visible = false; G.add(star); art.push({ star: star, n: it[0] }); k.bake(g);
       })(j);
       /* benches, plants and a rope line down the middle */
-      for (x = x0 + 4.5; x < x1 - 2; x += 9) { b.box(2.6, 0.12, 0.85, 'cloth|' + S.bench, x, 0.4, 5.35, 0, { r: 0.06 }); b.box(2.4, 0.4, 0.6, 'wood|#3a2418', x, 0, 5.35); for (i = -3; i <= 3; i++) b.sph(0.03, 'gold', x + i * 0.36, 0.53, 5.35); }
-      for (x = x0 + 9; x < x1 - 2; x += 9) { b.lathe([[0.3, 0], [0.42, 0.5], [0.38, 0.55], [0, 0.5]], 'stone|#efe9dc', x, 0, 5.7, 20); b.cyl(0.05, 0.06, 0.55, 'trunk', x, 0.5, 5.7, 10); [[0, 1.3, 0.42], [0, 1.78, 0.3]].forEach(function (q, n) { b.add(k.fx.rock(q[2], x + n * 3 + 90, 3), 'leaf|' + (n ? '#5aa55a' : '#3f8a4a'), x, q[1], 5.7); });}
+      for (x = x0 + 4.5; x < x1 - 2; x += 9) { [0.27, -0.27].forEach(function (o, h) { k.put(b, 'bench', x, 5.35 + o, h ? PI : 0, 1.05, 0); k.put(b, 'cushion', x, 5.35 + o, h ? PI : 0, 1.05, 0, { cloth: 'cloth|' + S.bench }); }); }
+      for (x = x0 + 9; x < x1 - 2; x += 9) { k.put(b, 'plant', x, 5.75, x, 1.35);}
       k.bake(G);
       /* threshold to the next chamber */
       if (r < NR - 1) R.wall(function (q) { var N = ROOMS[(r + 1) % ROOMS.length]; q.ext([[-SZ, 0], [-SZ, H], [-NZ, H], [-NZ, 0]], 0.7, 'stone|#bfae90', x1, 0, 0, PI / 2, { bevel: 0, noShadow: true, holes: [[[-5.6, 0.01], [-5.6, 3.1]].concat([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (i) { var a = PI - i * PI / 10; return [-2.3 + cos(a) * 3.3, 3.1 + sin(a) * 2.2]; }), [[1.0, 3.1], [1.0, 0.01]])] }); [[-0.42, S], [0.42, N]].forEach(function (s) { [-1.0, 5.6].forEach(function (z) { q.box(0.18, 3.1, 0.36, 'panel|' + s[1].trim, x1 + s[0], 0, z); q.box(0.24, 0.2, 0.5, 'panel|' + s[1].trim, x1 + s[0], 3.02, z); }); var p = []; for (var i = 0; i <= 14; i++) { var a = PI - i * PI / 14; p.push([x1 + s[0], 3.15 + sin(a) * 2.24, 2.3 + cos(a) * 3.36]); } q.tube(p, 0.12, 'panel|' + s[1].trim, { seg: 40, rad: 8 }); }); }, function (c) { return Math.abs(c.x - x1) > 1.6 && Math.abs(c.x - x1) < 46; });
@@ -124,10 +124,10 @@
   };
   /* reception: a timber and stone counter with audio guides on charge, leaflets, a lamp and an attendant's screen */
   function desk(k, R, W) {
-    var T = k.THREE, G = new T.Group(), b = k.build(G), x = (120 - W / 2) / 40, z = 3.0, i; k.scene.add(G); b.box(0.78, 1.0, 2.7, 'wood|#7a4d2c', x, 0, z); for (i = 0; i < 5; i++) b.box(0.05, 0.72, 0.44, 'wood|#94623a', x + 0.4, 0.14, z - 1.06 + i * 0.53); b.box(0.95, 0.09, 2.9, 'stone|#efe4cd', x, 1.0, z); b.box(0.06, 0.1, 2.72, 'gold', x + 0.42, 0.02, z); [-1.35, 1.35].forEach(function (o) { b.box(0.86, 1.02, 0.14, 'stone|#c9b799', x, 0, z + o); });
+    var T = k.THREE, G = new T.Group(), b = k.build(G), x = (120 - W / 2) / 40, z = 3.0, i; k.scene.add(G); k.put(b, 'counter', x, z, PI / 2, 1.05); k.put(b, 'plant', x - 0.15, z + 1.95, 1, 1.2);
     b.box(0.34, 0.12, 0.9, 'wood|#3a2418', x + 0.1, 1.09, z + 0.75, 0, { rz: -0.2 }); for (i = 0; i < 6; i++) { b.box(0.1, 0.26, 0.09, 'pane|#1f2a44', x + 0.12, 1.17, z + 0.4 + i * 0.14, 0, { rz: -0.25, r: 0.02 }); b.sph(0.02, k.lamp('#7ff0c0', 1.8), x + 0.17, 1.33, z + 0.4 + i * 0.14); } R.card(b, 1.0, 0.3, x + 0.36, 1.62, z + 0.75, PI / 2, [['AUDIO GUIDES', 0.46, '#fff3d4', '700 ', 'system-ui', 0.54]], { bg: '#1f3a4a' }); b.cyl(0.015, 0.015, 0.45, 'gold', x + 0.3, 1.09, z + 0.75, 6);
     b.box(0.05, 0.36, 0.52, 'pane|#1a2440', x - 0.12, 1.14, z - 0.15, 0, { rz: 0.15 }); b.box(0.02, 0.3, 0.46, k.lamp('#9fd8ff', 0.9), x - 0.155, 1.17, z - 0.15, 0, { rz: 0.15, r: 0 }); for (i = 0; i < 3; i++) for (var j = 0; j < 4; j++) b.box(0.16, 0.012, 0.12, 'paper|' + ['#e8c46a', '#c8503a', '#5a9ab0'][i], x + 0.16, 1.09 + j * 0.013, z - 0.62 - i * 0.2, 0.06 * j, { r: 0 }); b.sph(0.09, 'gold', x + 0.2, 1.1, z + 0.12, [1, 0.6, 1]);
-    b.lathe([[0.11, 0], [0.1, 0.03], [0.02, 0.06], [0.02, 0.42], [0, 0.42]], 'gold', x - 0.05, 1.09, z - 1.1, 16); b.lathe([[0.17, 0], [0.18, 0.01], [0.09, 0.16], [0, 0.17]], 'gold', x - 0.05, 1.46, z - 1.1, 20); R.glow(G, x - 0.05, 1.45, z - 1.05, '#ffd898', 1.5, 0.45); R.card(b, 2.4, 0.5, x - 0.95, 3.35, z, PI / 2, [['Reception', 0.5, '#ffeec2', '700 ', 'Georgia,serif', 0.54]], { bg: '#3a2418' }); [-1.0, 1.0].forEach(function (o) { b.cyl(0.012, 0.012, 2.6, 'gold', x - 0.95, 3.6, z + o, 6); });
+    k.lampAt(b, x - 0.05, 1.09, z - 1.1, PI / 2, { shade: 'gold|#c8963a' }); R.card(b, 2.4, 0.5, x - 0.95, 3.35, z, PI / 2, [['Reception', 0.5, '#ffeec2', '700 ', 'Georgia,serif', 0.54]], { bg: '#3a2418' }); [-1.0, 1.0].forEach(function (o) { b.cyl(0.012, 0.012, 2.6, 'gold', x - 0.95, 3.6, z + o, 6); });
     k.bake(G); var L = new T.PointLight('#ffdca0', 9, 7, 1.6); L.position.set(x + 0.3, 2.7, z); k.scene.add(L);
   }
   R3.gallerySolids = [{ x: 104, y: 270, w: 32, h: 120 }];

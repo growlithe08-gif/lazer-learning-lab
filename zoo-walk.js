@@ -535,14 +535,24 @@
       return k.merge(gs);
     }
     var LOWT = !k.fx || k.fx.tier === 'low', tr = decor.trees, sets = { pine: [], flat: [], round: [] }; tr.forEach(function (t0) { sets[t0.z === 2 || t0.z === 6 || t0.z === 10 ? 'pine' : t0.z === 1 || t0.z === 9 ? 'flat' : 'round'].push(t0); });
+    k.theme = { frame: 'wood|#7a5a34', frame2: 'iron|#2c3448', pot: 'pot|#c8683f' };
     var quat = new T.Quaternion(), UPV = new T.Vector3(0, 1, 0), trunkG = new T.CylinderGeometry(.07, .12, .8, 9); trunkG.translate(0, .4, 0);
     Object.keys(sets).forEach(function (kind) {
-      var L = sets[kind]; if (!L.length) return; var trunks = new T.InstancedMesh(trunkG, k.toon('wood', '#6a4526'), L.length), crowns = new T.InstancedMesh(crown(kind), k.toon('leaf', '#ffffff'), L.length), R = rng(77);
+      var L = sets[kind]; if (!L.length) return; var R = rng(77);
+      if (kind !== 'flat') {   /* the Lab's own tree and pine, tinted for the biome, in chunks so that trees behind the camera are not drawn */
+        var ch = {}; L.forEach(function (t0, i) { var v = toV(t0.x, t0.y), s0 = Math.max(.85, Math.min(1.9, (t0.r || 16) / 14)) * (.85 + R() * .35); (ch[Math.floor(v.x / 30) + ',' + Math.floor(v.z / 30)] = ch[Math.floor(v.x / 30) + ',' + Math.floor(v.z / 30)] || []).push({ x: v.x, z: v.z, ry: R() * 6.28, s: s0 * (kind === 'pine' ? .95 : .82), tint: kind === 'pine' ? (t0.z === 2 ? '#4f9a7f' : '#357a58') : t0.z === 8 ? '#3b8490' : ['#4b9a58', '#5eac5a', '#3f8a56', '#7ab858'][i % 4] }); });
+        Object.keys(ch).forEach(function (c) { k.many(kind === 'pine' ? 'pine' : 'tree', ch[c]); }); return;
+      }
+      var trunks = new T.InstancedMesh(trunkG, k.toon('wood', '#6a4526'), L.length), crowns = new T.InstancedMesh(crown(kind), k.toon('leaf', '#ffffff'), L.length);
       L.forEach(function (t0, i) { var v = toV(t0.x, t0.y), s0 = Math.max(.85, Math.min(1.9, (t0.r || 16) / 14)) * (.85 + R() * .35), py = v.clone(); quat.setFromAxisAngle(UPV, R() * 6.28);
-        mtx.compose(py, quat, new T.Vector3(s0, s0 * (kind === 'flat' ? 1.5 : 1), s0)); trunks.setMatrixAt(i, mtx); py.y = s0 * (kind === 'pine' ? .5 : kind === 'flat' ? .75 : .62); mtx.compose(py, quat, new T.Vector3(s0, s0, s0)); crowns.setMatrixAt(i, mtx);
-        col.set(kind === 'pine' ? (t0.z === 2 ? '#3f8a6f' : '#2a6e50') : kind === 'flat' ? '#8aa53a' : t0.z === 8 ? '#2b7480' : ['#3b8a48', '#4e9c4a', '#2f7a46', '#6aa84a'][i % 4]); crowns.setColorAt(i, col); });
+        mtx.compose(py, quat, new T.Vector3(s0, s0 * 1.5, s0)); trunks.setMatrixAt(i, mtx); py.y = s0 * .75; mtx.compose(py, quat, new T.Vector3(s0, s0, s0)); crowns.setMatrixAt(i, mtx); crowns.setColorAt(i, col.set('#8aa53a')); });
       trunks.castShadow = crowns.castShadow = crowns.receiveShadow = true; sc.add(trunks); sc.add(crowns);
     });
+    /* street lamps and benches, planned for the streets from the start and now standing in 3D too */
+    (function () { var cut = function (L, n, f) { var ch = {}; L.forEach(function (q, i) { var v = toV(q.x, q.y), c = Math.floor(v.x / 40) + ',' + Math.floor(v.z / 40); (ch[c] = ch[c] || []).push(f(v, i)); }); Object.keys(ch).forEach(function (c) { k.many(n, ch[c]); }); };
+      cut(decor.lamps, 'lamppost', function (v) { return { x: v.x, z: v.z }; }); cut(decor.benches, 'bench', function (v) { return { x: v.x, z: v.z, ry: Math.PI }; });
+      var halos = []; for (var i = 0; i < 8; i++) { var h = k.halo('#ffc878', 2.3, .4); h.visible = false; sc.add(h); halos.push(h); } var at = decor.lamps.map(function (q) { return toV(q.x, q.y); }), nx = -1;
+      k.tickers.push(function (t) { if (t < nx) return; nx = t + .4; var P = k.playerPos(); at.slice().sort(function (a, b) { return Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z); }).slice(0, 8).forEach(function (v, i) { halos[i].visible = true; halos[i].position.set(v.x, 2.5, v.z); }); }); })();
     /* warm lamps that travel with the explorer, so the cases in view are always lit */
     var lamps = [new T.PointLight('#ffe2b0', 26, 22, 1.6), new T.PointLight('#ffd7a0', 18, 18, 1.6)]; lamps.forEach(function (L) { sc.add(L); });
     /* ---------- T25: grand entrance gate, ticket booth and plaza ---------- */
@@ -557,7 +567,7 @@
         var flag = new T.Mesh(new T.BoxGeometry(.6, .38, .04), k.toon('accent', s < 0 ? '#2aa56a' : '#d8b46a')); flag.position.set(s * 3.2 + .32, 7.1, 0); G.add(flag);
         box(.06, 1.2, .06, gold, s * 3.2, 6.9, 0);
         /* planters with shrubs either side */
-        box(1, .5, 1, stone, s * 4.7, .25, .6); var sh = new T.Mesh(new T.IcosahedronGeometry(.55, 0), k.toon('leaf', '#3f8a3a')); sh.position.set(s * 4.7, .85, .6); sh.castShadow = true; G.add(sh);
+        var pl0 = k.std('plant'); pl0.position.set(s * 4.7, 0, .7); pl0.scale.setScalar(1.7); G.add(pl0); var ln0 = k.std('lantern'); ln0.position.set(s * 2.45, 3.1, .3); ln0.scale.setScalar(1.5); G.add(ln0); var fm0 = k.std('flame'); fm0.position.copy(ln0.position); fm0.scale.setScalar(1.5); G.add(fm0); var hl0 = k.halo('#ffb45a', 2.6, .45); hl0.position.set(s * 2.45, 3.4, .4); G.add(hl0);
       });
       /* the arch: a half ring between the towers, with a lintel board carrying the name */
       var arch = new T.Mesh(new T.TorusGeometry(2.6, .32, 8, 24, Math.PI), stone); arch.position.set(0, 4.1, 0); arch.castShadow = true; G.add(arch);
@@ -579,12 +589,7 @@
       /* turnstiles in front of the arch */
       for (var q = -2; q <= 2; q++) { if (!q) continue; var tv = toV(gx + q * 46, gy + 40), ts = new T.Mesh(new T.CylinderGeometry(.12, .16, .9, 8), k.toon('metal', '#c9cfe0')); ts.position.set(tv.x, .45, tv.z); ts.castShadow = true; sc.add(ts); var bar = new T.Mesh(new T.BoxGeometry(.7, .05, .05), gold); bar.position.set(tv.x, .8, tv.z); sc.add(bar); }
       /* fountain: basin, column and a soft water disc */
-      var fv = toV(FOUNT.x, FOUNT.y), basin = new T.Mesh(new T.CylinderGeometry(2.3, 2.5, .5, 24), stone); basin.position.set(fv.x, .25, fv.z); basin.receiveShadow = true; sc.add(basin);
-      var water = new T.Mesh(new T.CylinderGeometry(2.05, 2.05, .06, 24), k.toon('glass', '#4fb7cf')); water.position.set(fv.x, .5, fv.z); sc.add(water);
-      /* R1: the basin's still water mirrors the arch and the sky (planar reflection, high tier); the tinted disc above keeps its colour */
-      if (k.fx) { var fm = k.fx.mirror(3.9, 3.9, '#7fa6bf'); if (fm) { fm.geometry.dispose(); fm.geometry = new T.CircleGeometry(2.0, 40); fm.position.set(fv.x, .5, fv.z); sc.add(fm); water.material = water.material.clone(); water.material.opacity = .35; } }
-      var col0 = new T.Mesh(new T.CylinderGeometry(.18, .28, 1.4, 10), stone); col0.position.set(fv.x, 1.1, fv.z); sc.add(col0);
-      var bowl = new T.Mesh(new T.SphereGeometry(.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), stone); bowl.rotation.x = Math.PI; bowl.position.set(fv.x, 1.85, fv.z); sc.add(bowl);
+      var fv = toV(FOUNT.x, FOUNT.y), fg = new T.Group(); sc.add(fg); k.fountain(k.build(fg), fv.x, fv.z, 1.75, { frame: 'stone|#d9ccb0', frame2: 'stone|#b8a988' });
       /* kiosks around the plaza as little clay huts with their own boards */
       KIOSKS.forEach(function (kk) { var kv = toV(kk.x, kk.y), h = new T.Mesh(new T.BoxGeometry(1.2, 1.1, 1), k.toon('stone', '#efe4cc')); h.position.set(kv.x, .55, kv.z); h.castShadow = true; sc.add(h); var r = new T.Mesh(new T.ConeGeometry(1, .6, 4), k.toon('accent', kk.c)); r.position.set(kv.x, 1.4, kv.z); r.rotation.y = Math.PI / 4; sc.add(r); var lb = k.label(kk.t, { size: 26 }); lb.position.set(kv.x, 2.1, kv.z); sc.add(lb); });
     })();
@@ -640,6 +645,7 @@
         var x = (-.4 + i * .4 + (R() - .5) * .15) * CW, z = back * CD * (.22 + R() * .12), sz = .8 + R() * .5;
         if (tr === 'cactus') { mesh(g, new T.CylinderGeometry(.12, .14, .9 * sz, 8), k.toon('leaf', '#3f8f4f'), x, FL + .45 * sz, z); mesh(g, new T.CylinderGeometry(.08, .08, .35 * sz, 8), k.toon('leaf', '#3f8f4f'), x + .18, FL + .55 * sz, z); continue; }
         if (tr === 'shroom') { mesh(g, new T.CylinderGeometry(.06, .08, .5 * sz, 6), k.toon('stone', '#e8dcc8'), x, FL + .25 * sz, z); mesh(g, new T.SphereGeometry(.3 * sz, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), k.toon('glow', ['#7ad0ff', '#5fe0b4', '#ffb87a'][i % 3]), x, FL + .5 * sz, z); continue; }
+        if (tr === 'round' || tr === 'pine') { var to = k.std(tr === 'pine' ? 'pine' : 'tree', tr === 'pine' ? null : { leaf: 'leaf|' + leafC, leafDark: 'leaf|' + (p.cat === 2 ? '#1f5a66' : '#22603a') }); to.position.set(x, FL, z); to.rotation.y = R() * 6; to.scale.setScalar(.72 * sz); g.add(to); continue; }
         mesh(g, new T.CylinderGeometry(.07, .1, .7 * sz, 6), k.toon('wood', '#5a3a1c'), x, FL + .35 * sz, z);
         if (tr === 'pine') mesh(g, crown('pine').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#2a6e50'), x, FL + .4 * sz, z);
         else if (tr === 'flat') mesh(g, crown('flat').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#8aa53a'), x, FL + .5 * sz, z);

@@ -11,7 +11,7 @@
    The scenes are illustrations, not records: the caption under each says what is shown. Drag to look around; it pauses
    when off screen; reduced motion stills every particle and the slow camera drift. */
 import * as THREE from 'three';
-import { OutlineEffect } from 'three/examples/jsm/effects/OutlineEffect.js';
+import { OutlineEffect } from './outline.js';
 import * as R1 from './r1.js';
 
 const RM = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -61,9 +61,9 @@ export function festive(cv, kind, dep) {
     g.add(mesh(new THREE.BoxGeometry(w * 0.22, h * 0.42, 0.06), toon('wood', '#6b4426'), 0, h * 0.21, d / 2 + 0.03));
     g.position.set(x, 0, z); g.rotation.y = ry || 0; scene.add(g); return g;
   }
-  function fir(x, z, s, col) { const g = new THREE.Group(); g.add(mesh(new THREE.CylinderGeometry(0.12 * s, 0.16 * s, 0.6 * s, 8), toon('wood', '#5a3a1c'), 0, 0.3 * s, 0));
-    for (let i = 0; i < 3; i++) g.add(mesh(new THREE.ConeGeometry((1.1 - i * 0.28) * s, 1.1 * s, 10), toon('leaf', col || '#2f6b45'), 0, (0.9 + i * 0.62) * s, 0));
-    g.position.set(x, 0, z); scene.add(g); return g; }
+  /* the Lab's own pine from the shared furniture kit, the same tree as in every other room */
+  function fir(x, z, s, col) { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = x * 1.7 + z; scene.add(g);
+    dep.kit('museum').then(K => { const o = K.get('pine', { leaf: 'leaf|' + (col || '#3a7a50'), leafDark: 'leaf|' + new THREE.Color(col || '#3a7a50').multiplyScalar(0.72).getStyle() }); o.scale.setScalar(1.22 * s); g.add(o); }); return g; }
   function bareTree(x, z, s) { const g = new THREE.Group(), m = toon('wood', '#3b2a22'); g.add(mesh(new THREE.CylinderGeometry(0.1 * s, 0.2 * s, 2.4 * s, 7), m, 0, 1.2 * s, 0));
     for (let i = 0; i < 5; i++) { const b = mesh(new THREE.CylinderGeometry(0.03 * s, 0.07 * s, 1.2 * s, 5), m, 0, (1.3 + i * 0.2) * s, 0); b.rotation.z = (i % 2 ? 1 : -1) * (0.6 + Math.random() * 0.5); b.rotation.y = i * 1.3; b.position.x = Math.sin(b.rotation.z) * -0.5 * s; g.add(b); }
     g.position.set(x, 0, z); scene.add(g); return g; }

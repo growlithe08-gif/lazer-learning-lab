@@ -53,6 +53,18 @@ export function season() {
 /* ---------- shared uniforms (one set for every patched material) ---------- */
 export const U = { uTime: { value: 0 }, uSnow: { value: 0 }, uCaustic: { value: 1 } };
 
+/* wind: a slow sway with a quicker flutter on top, stronger the higher a leaf stands. Shared by the surface and by its ink line. */
+export const WIND = /* glsl */`
+uniform float uTime; uniform float uWind;
+vec3 r1sway(vec3 p){
+  #ifdef USE_INSTANCING
+    vec4 w = modelMatrix * instanceMatrix * vec4(p, 1.0);
+  #else
+    vec4 w = modelMatrix * vec4(p, 1.0);
+  #endif
+  float a = uWind * smoothstep(0.1, 1.9, w.y), s = sin(uTime * 0.9 + w.x * 0.55 + w.z * 0.4), f = sin(uTime * 3.1 + w.x * 5.0 + w.y * 4.0 + w.z * 6.0);
+  return p + vec3(s + 0.35 * f, 0.22 * f, 0.6 * sin(uTime * 0.7 + w.z * 0.6) + 0.3 * f) * a;
+}`;
 const NOISE = /* glsl */`
 float r1h(vec3 p){ p = fract(p * 0.3183099 + 0.1); p *= 17.0; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
 float r1n(vec3 x){ vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 * f);
@@ -68,17 +80,25 @@ float r1caustic(vec2 p, float t){ float c = 0.0; vec2 q = p;
 `;
 
 /* role -> pattern id. 0 = none (characters, glass, water, glow) */
-const PATTERN = { wood: 1, stone: 2, rock: 2, rockDark: 2, roof: 4, path: 3, turf: 5, grass: 5, leaf: 6, leafDark: 6, soil: 5, metal: 7, sand: 5, snow: 2, aquabed: 8, abyss: 2 };   // abyss: deep-sea floor, no sunlight caustics
+const PATTERN = { wood: 1, stone: 2, stoneDark: 2, rock: 2, rockDark: 2, roof: 4, path: 3, turf: 5, grass: 5, leaf: 6, leafDark: 6, petal: 10, petal2: 10, bloom: 10, soil: 5, trunk: 1, metal: 7, iron: 7, sand: 5, snow: 2, aquabed: 8, abyss: 2,   // abyss: deep-sea floor, no sunlight caustics
+  cloth: 9, cloth2: 9, cloth3: 9, outfitA: 9, outfitB: 9, panel: 10, paint: 10, white: 10, accent: 10, pot: 10, paper: 10, tile: 10, lacquer: 10, enamel: 10, body: 10, cap: 10, bread: 10, food: 10, shoe: 10, wax: 10,
+  fur: 11, fur2: 11, fur3: 11, hair: 11, gold: 12, copper: 12, floor: 13 };
+const WINDY = { leaf: 0.03, leafDark: 0.03, petal: 0.03, petal2: 0.03, bloom: 0.02 };
 
+/* Highlights on lit surfaces roll off below 1.0, so colours stay rich in strong light and only lamps and flames (drawn above 1.0) reach the glow pass. */
+if (tier() !== 'low' && THREE.ShaderLib.toon.fragmentShader.indexOf('r1roll') < 0) THREE.ShaderLib.toon.fragmentShader = THREE.ShaderLib.toon.fragmentShader.replace('#include <opaque_fragment>', `
+  { float r1roll = max(outgoingLight.r, max(outgoingLight.g, outgoingLight.b)); if (r1roll > 0.66) outgoingLight *= (0.66 + 0.33 * (1.0 - exp(-(r1roll - 0.66) / 0.5))) / r1roll; }
+  #include <opaque_fragment>`);
 export function surface(mat, role) {
   if (tier() === 'low') return mat;
   const pid = PATTERN[role] || 0;
   if (!pid || mat.userData.r1) return mat;
-  mat.userData.r1 = true;
+  mat.userData.r1 = true; if (WINDY[role]) mat.userData.wind = WINDY[role];
   mat.onBeforeCompile = sh => {
-    sh.uniforms.uTime = U.uTime; sh.uniforms.uSnow = U.uSnow; sh.uniforms.uCaustic = U.uCaustic;
+    sh.uniforms.uTime = U.uTime; sh.uniforms.uWind = { value: WINDY[role] || 0 }; sh.uniforms.uSnow = U.uSnow; sh.uniforms.uCaustic = U.uCaustic;
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', '#include <common>\nvarying vec3 vR1P; varying vec3 vR1N;')
+      .replace('#include <common>', '#include <common>\nvarying vec3 vR1P; varying vec3 vR1N;\n' + (WINDY[role] ? WIND : ''))
+      .replace('#include <begin_vertex>', '#include <begin_vertex>' + (WINDY[role] ? '\n transformed = r1sway(transformed);' : ''))
       .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
         vec4 r1w = vec4(transformed, 1.0);
         #ifdef USE_INSTANCING
@@ -109,6 +129,19 @@ export function surface(mat, role) {
             return r1f(p * 1.8);
           #elif R1P == 7
             return 0.4 + 0.3 * r1n(vec3(p.x * 9.0, p.y * 1.2, p.z * 9.0));
+          #elif R1P == 9
+            // woven cloth: warp and weft, with a slub in the yarn
+            vec3 q = p * 135.0; float u = abs(vR1N.y) > 0.6 ? q.x : q.x + q.z, v = abs(vR1N.y) > 0.6 ? q.z : q.y;
+            return 0.5 + 0.2 * sin(u) * sin(v) * (1.0 - smoothstep(4.0, 9.0, length(cameraPosition - p))) + 0.6 * (r1n(p * vec3(24.0, 9.0, 24.0)) - 0.5);
+          #elif R1P == 10
+            // matte clay and paint: a fine tooth, and the slow unevenness of a hand-finished surface
+            return 0.5 + 0.5 * (r1n(p * 26.0) - 0.5) + 0.7 * (r1f(p * 1.7) - 0.5);
+          #elif R1P == 11
+            return 0.5 + 0.8 * (r1n(vec3(p.x * 30.0, p.y * 7.0, p.z * 30.0)) - 0.5) + 0.3 * (r1n(p * 5.0) - 0.5);
+          #elif R1P == 12
+            return 0.5 + 0.5 * (r1n(p * 15.0) - 0.5) + 0.25 * (r1n(p * 48.0) - 0.5);
+          #elif R1P == 13
+            return 0.5 + 0.5 * (r1n(p * 21.0) - 0.5) + 0.6 * (r1f(p * 0.7) - 0.5);
           #else
             return r1f(p * 3.0);
           #endif
@@ -133,6 +166,7 @@ export function surface(mat, role) {
             diffuseColor.rgb *= mix(0.62, 1.0, h);                                // grout between cobbles
           #endif
           // settled snow: upward faces whiten as uSnow rises, broken up by noise so it gathers unevenly on ledges and roofs
+          #if R1P != 9 && R1P != 11
           float up = vR1N.y + (r1f(vR1P * 1.4) - 0.5) * 0.38;
           #if R1P == 6
             float s0 = smoothstep(0.22, 0.5, up);                                   // conifer branches hold snow on their slopes
@@ -141,6 +175,7 @@ export function surface(mat, role) {
           #endif
           float s = s0 * smoothstep(0.0, 1.0, uSnow * 1.15 - r1n(vR1P * 0.6) * 0.25);
           diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.92, 0.95, 1.0), clamp(s, 0.0, 1.0));
+          #endif
           #if R1P == 8
             float c = r1caustic(vR1P.xz * 1.5, uTime * 1.2) * uCaustic;        // caustics: light focused by the moving water surface
             diffuseColor.rgb += vec3(0.55, 0.9, 1.0) * c * 0.28;
@@ -152,12 +187,22 @@ export function surface(mat, role) {
           vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition), n0 = normal;
           vec3 r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
           vec3 grad = sign(det) * (dFdx(hh) * r1 + dFdy(hh) * r2);
-          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : '0.45'};
+          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : pid === 9 ? '0.012' : pid === 10 ? '0.035' : pid === 11 ? '0.035' : pid === 12 ? '0.014' : pid === 13 ? '0.05' : '0.45'};
+          k *= 1.0 - smoothstep(7.0, 22.0, length(vViewPosition));                      // fine relief fades with distance, so it never shimmers
           normal = normalize(abs(det) * n0 - grad * k);
-        }`);
+        }`)
+      .replace('{ float r1roll', `{
+          vec3 rv = normalize(vViewPosition); float fr = pow(1.0 - clamp(dot(normal, rv), 0.0, 1.0), 3.0), lum = clamp(dot(outgoingLight, vec3(0.4)) * 1.8, 0.0, 1.0);
+          #if R1P == 7 || R1P == 12
+            vec3 rf = reflect(-rv, normal); float hz = smoothstep(0.02, 0.2, rf.y) * (1.0 - smoothstep(0.3, 0.75, rf.y)), lo = smoothstep(0.0, -0.45, rf.y);   // a painted room reflection: dark floor, bright horizon
+            outgoingLight = outgoingLight * (1.0 - 0.34 * lo) + mix(diffuseColor.rgb, vec3(1.0, 0.97, 0.9), 0.55) * hz * 0.42 * lum;
+          #endif
+          outgoingLight += diffuseColor.rgb * fr * 0.2 * (0.25 + 0.75 * lum);      // a soft rim lifts every shape off its background
+        }
+        { float r1roll`);
     sh.defines = Object.assign(sh.defines || {}, { R1P: pid });
   };
-  mat.customProgramCacheKey = () => 'r1-' + pid;
+  mat.customProgramCacheKey = () => 'r1-' + pid + (WINDY[role] ? 'w' : '');
   mat.needsUpdate = true;
   return mat;
 }
@@ -287,7 +332,8 @@ export function composer(renderer, outline, scene, camera) {
     };
     c.addPass(ao);
   }
-  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.32, 0.45, 0.97);   // only lamps and emissive materials cross the threshold c.addPass(bloom);
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.36, 0.5, 1.0);   // only lamps and emissive materials cross the threshold
+  c.addPass(bloom);
   c.addPass(new OutputPass());
   return { c, ao, bloom, size: (w, h, dpr) => { c.setPixelRatio(dpr); c.setSize(w, h); bloom.resolution.set(w / 2, h / 2); }, render: () => c.render() };
 }

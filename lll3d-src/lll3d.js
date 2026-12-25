@@ -5,13 +5,15 @@
    E, Enter or Space to talk or use. Built with scripts/build_lll3d.sh (esbuild) into lll3d.js. */
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { OutlineEffect } from 'three/examples/jsm/effects/OutlineEffect.js';
+import { OutlineEffect } from './outline.js';
 import { backdrop } from './backdrop.js';
 import * as R1 from './r1.js';
 import { festive } from './festive.js';
 import { makeBuild } from './build.js';
 import { creature } from './creature.js';
 import { makeRoom } from './room.js';
+import { makeStd } from './std.js';
+import { avatarPose } from './pose.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const PX = 40;                      // 2D pixels per 3D unit
@@ -23,6 +25,8 @@ const PAL = {
   leaf: '#5cb860', leafDark: '#33804c', trunk: '#6b472b', glass: '#8cd9f2', metal: '#a0a8bd', water: '#58b8f2', grass: '#66b866',
   soil: '#735435', ocean: '#3f8fd6', rock: '#7a6654', rockDark: '#47382b', snow: '#f3f7ff', cloud: '#f5f7ff', red: '#db4545', path: '#dcc79e'
 };
+/* the furniture kit's own look, until a room sets ctx.theme */
+const THEME = { frame: 'wood|#8a5a34', frame2: 'wood|#5a3622', trim: 'gold|#d8b46a', cloth: 'cloth|#8a2430', cloth2: 'cloth|#2f5a4a', cloth3: 'cloth|#c98a3a', shade: 'metal|#2f6a5a', pot: 'pot|#c8683f', fur: 'fur|#c98a4a', fur2: 'fur|#a86a34', fur3: 'fur|#f1dfc4', petal: 'petal|#fbf6ee', petal2: 'petal|#f2b8c0' };
 const WING_COLORS = ['#4fd1f0', '#f3a35c', '#f08ac0', '#6fd6a0', '#a8d870', '#f6c45a', '#b79cf2', '#7cc7f5', '#e8b66a'];
 
 // Software-only WebGL (no GPU) compiles the toon shaders so slowly that the page freezes for a minute;
@@ -71,7 +75,7 @@ function paint(obj, over) {
     const r = o.userData.role || roleOf(o.material); o.userData.role = r;
     const hx = /^(.+)__([0-9a-f]{6})$/.exec(r);   // R2 kits: role__rrggbb fixes the colour
     if (hx) { const k = hx[1]; o.material = (over && over[r]) ? toon(k, over[r]) : k === 'glow' ? lampMat('#' + hx[2]) : toon(k, '#' + hx[2]); }
-    else o.material = toon(r, (over && over[r]) || PAL[r] || '#cccccc');
+    else { const v = String((over && over[r]) || THEME[r] || PAL[r] || '#cccccc'), i = v.indexOf('|'); o.material = i < 0 ? toon(r, v) : toon(v.slice(0, i), v.slice(i + 1)); }
     o.castShadow = !/^glow/.test(r); o.receiveShadow = true;
   });
   return obj;
@@ -101,25 +105,13 @@ function avatar(K, av) {
   const head = new THREE.Group(); head.position.set(0, 0.78, 0); body.add(head);
   ['head', 'eyes', 'cheeks'].forEach(n => { const o = K.get(n, over); o.position.set(0, 0, 0); head.add(o); });
   const hatOn = av.hat && av.hat !== 'none';
-  if (av.hair && av.hair !== 'none' && (!hatOn || av.hair === 'long' || av.hair === 'bun')) head.add(K.get('hair_' + av.hair, over));
+  if (av.hair && av.hair !== 'none' && (!hatOn || av.hair === 'long' || av.hair === 'bun')) { const h = K.get('hair_' + av.hair, over); head.add(h); g.userData.hair = h; }
   if (hatOn) head.add(K.get('hat_' + av.hat, over));
-  if (av.badge === 'goggles') head.add(K.get('acc_goggles', over)); else if (av.badge && av.badge !== 'none') add('acc_' + av.badge);
+  if (av.badge === 'goggles') head.add(K.get('acc_goggles', over)); else if (av.badge && av.badge !== 'none') g.userData.acc = add('acc_' + av.badge);
   const limbs = {};
   [['arm_L', -0.26, 0.7], ['arm_R', 0.26, 0.7], ['leg_L', -0.1, 0.38], ['leg_R', 0.1, 0.38]].forEach(([n, x, y]) => { const piv = new THREE.Group(); piv.position.set(x, y, 0); const o = K.get(n, over); piv.add(o); body.add(piv); limbs[n] = piv; });
   // the Blender parts carry their joint as origin, so the clone sits at the joint already
-  g.userData.pose = (step, moving, t) => {
-    const s = moving ? Math.sin(step) : 0, k = RM ? 0 : 1;
-    limbs.leg_L.rotation.x = s * 0.7 * k; limbs.leg_R.rotation.x = -s * 0.7 * k;
-    limbs.arm_L.rotation.x = -s * 0.6 * k; limbs.arm_R.rotation.x = s * 0.6 * k;
-    /* T19 Illusion of Life: squash and stretch on each step, idle breathing, a curved sway, a lean into the walk, blinks */
-    const C = moving ? Math.abs(Math.cos(step)) : 0, br = Math.sin(t * 2.1), sy = moving ? 1 + (C * 0.07 - 0.035) * k : 1 + br * 0.018 * k, sx = 1 / Math.sqrt(sy);
-    body.scale.set(sx, sy, sx);
-    body.position.y = moving ? C * 0.05 * k : br * 0.008 * k;
-    body.position.x = moving ? s * 0.022 * k : 0; body.rotation.x = moving ? 0.07 * k : 0; body.rotation.z = moving ? -s * 0.035 * k : Math.sin(t * 0.7) * 0.01 * k;
-    head.rotation.z = moving ? Math.sin(step) * 0.04 * k : Math.sin(t * 0.9) * 0.03 * k; head.rotation.x = moving ? 0 : Math.sin(t * 0.45) * 0.035 * k;
-    const eyes = head.children[1]; if (eyes) eyes.visible = !(k && (t + g.id % 7) % 3.9 < 0.12);
-    g.userData.lift = moving ? C * k : 0;
-  };
+  avatarPose(g, body, head, limbs, RM);
   g.userData.head = head;
   return g;
 }
@@ -145,7 +137,7 @@ function label(text, opt) {
 function roam(opts) {
   const X = window.LLLX, cv = opts.canvas, host = opts.host || cv.parentNode;
   const W = opts.world.w, H = opts.world.h, speed = opts.speed || 190;
-  const P = { x: opts.start.x, y: opts.start.y, dir: 1, step: 0, moving: false, heading: Math.PI };
+  const P = { x: opts.start.x, y: opts.start.y, dir: 1, step: 0, moving: false, heading: Math.PI, v: 0, dx: 0, dy: 0 };
   let target = null, keys = {}, near = null, pendingUse = null, running = true, paused = false;
   const Dlg = X.Roam.Dialogue, dlg = Dlg(host);
   const prompt = document.createElement('button'); prompt.type = 'button'; prompt.className = 'lllx-prompt'; prompt.hidden = true; host.appendChild(prompt);
@@ -177,7 +169,7 @@ function roam(opts) {
   const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, powerPreference: 'high-performance' });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.14;
   const outline = new OutlineEffect(renderer, { defaultThickness: 0.0035, defaultColor: [0.03, 0.04, 0.09] });
   const scene = new THREE.Scene();
   const mood = Object.assign({ sky: '#0b1430', horizon: '#26365f', fog: '#141f40', fogNear: 30, fogFar: 95, key: '#ffe2b0', keyI: 2.4, fill: '#8fb0ff', fillI: 0.9, ground: '#3a2c1c', stars: true }, opts.mood || {});
@@ -215,7 +207,7 @@ function roam(opts) {
   const camS = { yaw: opts.camYaw || 0, pitch: opts.camPitch || 0.45, dist: opts.camDist || 7.2, minD: 3.5, maxD: 13 };
   let camPos = null;
 
-  const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient };
+  const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient, solids };
   ctx.playerPos = () => toV(P.x, P.y);
   ctx.merge = list => mergeGeometries(list);
   ctx.creature = (r, pal) => creature(gradient, r, pal);
@@ -223,7 +215,7 @@ function roam(opts) {
   ctx.cutaways = [];   // R2 enclosed rooms: { o, show(cameraPosition) }: walls and roofs step aside when the camera passes outside them
   ctx.fx = { tier: R1.tier(), snow: SNOW, U: R1.U, glowMat: R1.glowMat, rock: R1.rock, leafCards: R1.leafCards, godRays: R1.godRays, plankton: R1.plankton,
     surface: R1.surface, mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
-  ctx.room = makeRoom(ctx, R1, gradient, lampMat);
+  ctx.room = makeRoom(ctx, R1, gradient, lampMat); makeStd(ctx, R1);
   /* T12 click momentum: balls you can kick by walking into them, or flick by clicking. They roll, slow down and bounce off walls. */
   const balls = [];
   ctx.ball = (x, y, o) => {
@@ -257,7 +249,7 @@ function roam(opts) {
   const blob = (r) => { const m = new THREE.Mesh(new THREE.CircleGeometry(r, 24), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.28, depthWrite: false })); m.rotation.x = -Math.PI / 2; return m; };
 
   const ready = kit('avatar').then(async K => {
-    ctx.avatarKit = K;
+    ctx.avatarKit = K; ctx.museum = await kit('museum');
     player = avatar(K, X.getAvatar()); player.scale.setScalar(opts.avatarScale || 1.05); scene.add(player);
     player.userData.blob = blob(0.42); scene.add(player.userData.blob);
     (opts.npcs || []).forEach(n => {
@@ -301,19 +293,23 @@ function roam(opts) {
       const ddx = target.x - P.x, ddy = target.y - P.y, d = Math.hypot(ddx, ddy);
       if (d < 6) { target = null; if (pendingUse) { const u = pendingUse; pendingUse = null; use(u); } } else { dx = ddx / d; dy = ddy / d; }
     }
-    P.moving = !!(dx || dy);
+    /* slow in, slow out: the explorer gathers speed over about a sixth of a second and coasts to a stop instead of switching on and off */
+    const go = !!(dx || dy), top = !go ? 0 : target ? Math.min(1, 0.35 + Math.hypot(target.x - P.x, target.y - P.y) / 60) : keys.Shift ? 1.75 : 1;
+    P.v = RM ? top : P.v + (top - P.v) * Math.min(1, dt * (go ? 9 : 13)); if (P.v < 0.06) P.v = 0;
+    if (go) { const m = Math.hypot(dx, dy) || 1; P.dx = dx / m; P.dy = dy / m; } else { dx = P.dx; dy = P.dy; }
+    P.moving = P.v > 0;
     if (P.moving) {
-      const run = keys.Shift ? 1.75 : 1, m = Math.hypot(dx, dy) || 1, vx = dx / m * speed * run * dt, vy = dy / m * speed * run * dt;
+      const vx = P.dx * speed * P.v * dt, vy = P.dy * speed * P.v * dt;
       let moved = false;
       if (!blocked(P.x + vx, P.y)) { P.x += vx; moved = true; }
       if (!blocked(P.x, P.y + vy)) { P.y += vy; moved = true; }
       if (dx) P.dir = dx > 0 ? 1 : -1;
       const want = Math.atan2(dx, dy);
       let dh = want - P.heading; dh = Math.atan2(Math.sin(dh), Math.cos(dh)); P.heading += dh * Math.min(1, dt * 12);
-      P.step += dt * 11;
+      P.step += dt * 11 * (0.35 + 0.65 * P.v); if (!moved) P.v = Math.min(P.v, 0.3);
       if (!moved && target) { target = null; pendingUse = null; }
       // the camera swings gently behind the explorer when walking forward (not when strafing or dragging)
-      if (!drag && !RM) { const behind = P.heading + Math.PI; let dy2 = behind - camS.yaw; dy2 = Math.atan2(Math.sin(dy2), Math.cos(dy2)); const fwd = iy > 0 && !ix ? 1 : (target ? 0.5 : 0.15); camS.yaw += dy2 * Math.min(1, dt * 1.6 * fwd); }
+      if (go && !drag && !RM) { const behind = P.heading + Math.PI; let dy2 = behind - camS.yaw; dy2 = Math.atan2(Math.sin(dy2), Math.cos(dy2)); const fwd = iy > 0 && !ix ? 1 : (target ? 0.5 : 0.15); camS.yaw += dy2 * Math.min(1, dt * 1.6 * fwd); }
     }
     if (!opts.bounds3) { P.x = Math.max(0, Math.min(W, P.x)); P.y = Math.max(0, Math.min(H, P.y)); }
   }
@@ -359,6 +355,7 @@ function roam(opts) {
       const d = Math.hypot(o.n.x - P.x, o.n.y - P.y);
       const want = d < 160 ? Math.atan2(P.x - o.n.x, P.y - o.n.y) : Math.sin(t * 0.3 + o.phase) * 0.6;
       let dh = want - o.a.rotation.y; dh = Math.atan2(Math.sin(dh), Math.cos(dh)); o.a.rotation.y += dh * Math.min(1, dt * 4);
+      if (d < 150 && !o.met) { o.met = true; o.a.userData.wave(); } else if (d > 320) o.met = false;   // idle, notice, greet, listen
       o.a.userData.pose(0, false, t + o.phase);
     });
     spotObjs.forEach(o => { const on = !!(near && near.e === o.s); o.ring.material.opacity += ((on ? 0.95 : 0.28) - o.ring.material.opacity) * Math.min(1, dt * 8); o.ring.scale.setScalar(1 + (on && !RM ? Math.sin(t * 4) * 0.06 : 0)); o.tag.visible = on; });
@@ -386,7 +383,7 @@ function roam(opts) {
     ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
     // signs above buildings fade out when the camera is close, so they never fill the screen
     ctx.signs.forEach(sg => { const d = camera.position.distanceTo(sg.getWorldPosition(tmpV)); if (!sg.userData.s0) sg.userData.s0 = sg.scale.clone(); sg.scale.copy(sg.userData.s0).multiplyScalar(Math.max(0.3, Math.min(1, d / 30))); const o = Math.max(0, Math.min(1, (d - 9) / 5)); sg.material.opacity = o; sg.visible = o > 0.02; });
-    key.position.set(pv.x - 14, pv.y + 22, pv.z - 8); key.target.position.copy(pv);
+    { const q = 36 / 2048 * 6, sx = Math.round(pv.x / q) * q, sz = Math.round(pv.z / q) * q; key.position.set(sx - 14, pv.y + 22, sz - 8); key.target.position.set(sx, pv.y, sz); }   // moves in steps, so shadow edges do not crawl
     if (fx) fx.render(); else outline.render(scene, camera);
     requestAnimationFrame(frame);
   }
@@ -454,7 +451,7 @@ function roam(opts) {
     cam: () => ({ x: P.x - (cv.clientWidth || 800) / 2, y: P.y - (cv.clientHeight || 500) / 2, zoom: 1 }),
     dialogue: dlg,
     talk: id => { const n = (opts.npcs || []).filter(x => x.id === id)[0]; if (n) use({ kind: 'npc', e: n }); },
-    teleport: (x, y) => { P.x = x; P.y = y; target = null; pendingUse = null; camPos = null; },
+    teleport: (x, y) => { P.x = x; P.y = y; P.v = 0; target = null; pendingUse = null; camPos = null; },
     walkTo: (x, y) => { target = { x, y }; pendingUse = null; },
     stop: () => { running = false; try { renderer.dispose(); renderer.forceContextLoss(); } catch (e) {} },   // a closed room gives its graphics memory back
     say: s => { live.textContent = s; },
@@ -512,4 +509,4 @@ async function defaultRoom(ctx, opts) {
   (opts.spots || []).forEach(sp => { if (sp.noPlinth) return; const p = props.get('plinth'); const v = toV(sp.x, sp.y); p.position.set(v.x, 0, v.z - 0.9); p.scale.setScalar(0.6); scene.add(p); });
 }
 
-window.LLL3D = { supported, roam, kit, paint, toon, label, avatar, THREE, PX, PAL, WING_COLORS, festive: (cv, kind) => festive(cv, kind, { toon, gradient }) };
+window.LLL3D = { supported, roam, kit, paint, toon, label, avatar, THREE, PX, PAL, WING_COLORS, festive: (cv, kind) => festive(cv, kind, { toon, gradient, kit }) };
