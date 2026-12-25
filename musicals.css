@@ -93,3 +93,11 @@ body.mu-open{overflow:hidden}
 .mu-map li{margin:0 0 .55rem;padding-left:.2rem}
 .mu-map li b{font-weight:600}
 .mu-map li span{display:block;color:#c9d1e6;font-size:.95em;overflow-wrap:anywhere}
+/* T39 theatre: turn the stage, sit in a seat, a dated playbill */
+.mu-pb-sets,.mu-pb-seats{display:flex;flex-wrap:wrap;gap:8px;margin:.6rem 0 0;align-items:center}.mu-pb-seats span{font-size:.85rem;color:#c9c2ae}
+.mu-pb-sets button,.mu-pb-seats button{min-height:44px;padding:.35rem .9rem;border-radius:10px;border:1px solid #6b5a3a;background:#0b1021;color:#f4ecd8;font:600 .88rem/1.25 inherit;font-family:inherit;cursor:pointer}
+.mu-pb-sets button{flex:1 1 170px;text-align:left}.mu-pb-sets small{display:block;color:#d8b46a;font-weight:600}
+.mu-pb-sets button[aria-pressed=true]{background:#7b1022;border-color:#d8b46a}.mu-pb-sets button:active,.mu-pb-seats button:active{transform:scale(.97)}
+.mu-stub{display:grid;gap:2px;max-width:440px;margin:.2rem 0 .6rem;padding:.8rem 1rem;background:#f7efdc;color:#2a1a14;border-radius:8px;border-left:8px solid #a81e30}.mu-stub span{font-size:.78rem;font-weight:700;color:#8a1a28}.mu-stub strong{font:700 1.3rem/1.2 Georgia,serif}.mu-stub em{font-style:normal;font-weight:600}.mu-stub small{color:#5a463a}
+.mu-pb .lll3d-room canvas{height:min(56vh,560px)}
+@media(max-width:600px){.mu-pb{padding:.4rem}.mu-pb .lll3d-room canvas{height:46vh;min-height:300px}}

@@ -57,7 +57,7 @@ _al=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=r
 for _id,_nm in _al:
     add('airline-tail-%s.jpg'%_id,'Airline tail logos',_nm+': aircraft tail fin logo (one photo, tail fin only)','Aircraft & Airlines')
 
-js="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);vm.runInContext(fs.readFileSync('gallery-collection-data.js','utf8'),c);console.log(JSON.stringify(c.LLL_GALLERY_COLLECTION.images.map(i=>[i.path,i.wikiTitle])))"
+js="const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);for(const f of ['archives-data.js','archives-expansion.js','gallery-expanded-collection.js','gallery-collection-data.js','gallery-world-paintings.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);console.log(JSON.stringify(c.LLL_GALLERY_COLLECTION.images.map(i=>[i.path,i.wikiTitle])))"
 for p,t in json.loads(subprocess.check_output(['node','-e',js])): add(p,'Gallery',t,'Gallery')
 _byfile={os.path.basename(r['path']):r for r in rows}
 for _c,_n,_p,_cap,_f,_leg in _fs['add']:

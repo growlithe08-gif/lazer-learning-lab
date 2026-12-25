@@ -1,6 +1,6 @@
 # Handoff
 
-Read this first, then the briefs word for word in `qa/briefs/` (`2026-12-25-user-briefs.md`, `2026-12-25-airport-hangar-sports-briefs.md`, `2026-12-25-campus-wings-security-briefs.md`), `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md`. `README.md` is an old log: where it disagrees with this file, this file wins. Rewrite this file after every response.
+Read this first, then the briefs word for word in `qa/briefs/` (`2026-12-25-user-briefs.md`, `2026-12-25-airport-hangar-sports-briefs.md`, `2026-12-25-campus-wings-security-briefs.md`, `2026-12-25-questboard-museum-library-theatre-brief.md`), `CLAUDE.md`, `PRODUCT.md` and `DESIGN.md`. `README.md` is an old log: where it disagrees with this file, this file wins. Rewrite this file after every response.
 
 ## Goal
 A museum website for students and families that feels made by a professional studio. **No flat graphics in any walkable room.** One set of shared models everywhere; only the theme differs, and every room gets the same effort. Rich, sourced data, and no guessing.
@@ -9,22 +9,29 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | **The project** | GitHub `growlithe08-gif/lazer-learning-lab`, private, branch `main`; in a cloud session `/home/user/lazer-learning-lab` |
-| Last zip sent to the user | `dist/lazer-learning-lab-T38.zip` (25 Dec): Campus Walk, Campus Map, wing entrances, security and policy, and everything before them |
+| Last zip sent to the user | `dist/lazer-learning-lab-T39.zip` (25 Dec): Questboard, World Museum, Library, Musicals theatre, athletes restored, and everything before them |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-25 Dec 2026. Done: **Wildlife Zoo, Grand Atrium, Beam** (T37) and **Campus Walk, Campus Map, 21 wing entrances, security and policy** (T38). Not started: museum/library/theatre, airport and hangar, sports simulators. Ask before starting the next batch. What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`).
+25 Dec 2026. Done: Zoo, Atrium, Beam (T37); Campus Walk, Campus Map, 21 wing entrances, security and policy (T38); **Questboard, World Museum, Library, Musicals theatre, 4,182 athletes restored** (T39). Not started: airport and hangar, sports simulators, other rooms. Ask before starting the next batch. What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`).
 
 ## Files we are working on now
-- **One source for the campus:** `scripts/campus_map.py` (wings, districts, Deans, accents, trails) -> `scripts/build_campus.py` -> `campus-map.js` and `campus-map-places.js`. Never type a wing name or room count by hand.
-- **Campus Walk:** `campus3d.js` (terrain, paths, pond, buildings), `campus-walk-page.js` (people, doors, place list), `city-walk.html`, `qa/blender/build_campus_kit.py` -> `assets/3d/campus.glb`. Without WebGL it falls back to `lll-campus-walk.js`.
-- **Campus Map:** `campus-map-page.js`, `campus-map.css`, `assets/campus-map/`, `city-isometric.html`. The pictures are photographs of the 3D campus: after changing `campus3d.js`, retake them with `qa/tools/campus_shots.js`, then `qa/tools/campus_pack.py`.
-- **Wing entrances:** `wing-scenes.js` (21 scenes); breadcrumb in `lab-wing-wayfinding.js`; hook, "Room NN of MM" and previous/next in `wing-entry.js`.
-- **Security:** `_headers`, `beam-server/worker.js`, `policy.html`.
-- Next to change: see "What comes next".
+- **Questboard:** `immersive-questboard.js` reads `campus-map.js` and `room-hooks.js`; nothing about wings is typed in it. Short room names live in `NAV_NAMES` in `scripts/campus_map.py`.
+- **World Museum:** `room3d-gallery.js` (court, pyramid, two bays, eight chambers), `station-hall.js` (cards, spots; shared with the Library), `gallery-works-data.js` (statues and artefacts), `gallery-world-paintings.js` (works 54 to 71), `hall-miniatures-c.js`, `qa/blender/build_gallery_works.py` -> `assets/3d/gallery.glb`.
+- **Library:** `room3d-library.js`. **Theatre:** `room3d-theatre.js`, `musicals-playbill.js`.
+- **Sport lists:** `scripts/t35/fetch_mul_labels.py`, `fetch_mul_titles.py`, `merge_mul_labels.py`, then `build_names.py`.
+- **Campus:** `scripts/campus_map.py` -> `scripts/build_campus.py`; `campus3d.js`, `campus-walk-page.js`, `campus-map-page.js`; after changing `campus3d.js`, retake the map pictures with `qa/tools/campus_shots.js`, then `campus_pack.py`.
 
 ## What changed on 25 Dec
+- **Questboard:** five districts, 21 wings, 263 rooms, each with its question. Three rooms earn a wing's seal, all rooms turn it gold. Ticks from the old nine-wing board carry over. `?wing=N` opens a wing.
+- **World Museum:** landing and steps under a glass pyramid, limestone court with reception, a bay of 14 statues, a bay of 14 artefacts, eight vaulted chambers with 72 works. Five statues can be switched to a painted version; the card says what is known and disputed. 18 paintings (Asia, Islamic world, Latin America, Africa) and 10 statues and artefacts are new, each with a source.
+- **Library:** three domed bays, ivory and gilt cases on two storeys, tall clear windows, marble-cube floor, ladders, two globes, a door of false book spines that opens as you come near.
+- **Musicals theatre:** lobby with a box office that prints a dated playbill, raked stalls, four seat views, orchestra pit, stage doors, and a turntable with three sets. Sets are chosen by words in the show's scene notes (`theatrePick`). Only staging text is shown there; the plot and its spoiler switch stay on the show's page.
+- **Athletes restored:** Wikidata moved many names to a shared "mul" label, and the first import skipped everyone without an English one. 4,182 people are back in 14 lists (290 NBA players, among them Kobe Bryant and Tim Duncan, and 170 wrestlers). Kareem Abdul-Jabbar and The Rock are in, findable by legal and former names.
+- **F1:** Mercedes' 2026 total is 736 everywhere, checked against formula1.com.
+- **Policy:** one marked contact slot, `corrections@[your-domain]`, in `policy.html` (`id="project-contact"`). The owner replaces it before launch.
+- **Engine:** `ctx.shot(pos, look)` holds the camera at a seat or statue; `opts.camBox` may be a function; `opts.minPitch`, `opts.block3`, spot option `noTag`. With a wall behind you the camera stays low instead of looking straight down.
 - **Campus Walk:** a real 3D campus on a hill: terraces, stone steps, ramps, koi pond and bridge, canteen, Library forecourt, bicycle racks, signposts. 21 Wing Directors at their doors, 5 District Deans at their archways, Beam at the start.
 - **Campus Map:** isometric picture of that campus. A district button or click lights only that district in its accent, dims the rest, zooms in and lists its wings and rooms. Search finds wings, rooms and people.
 - **District accents:** I `#2E6F73`, II `#3B5E8C`, III `#8C6A3E`, IV `#7A3E48`, V `#3F6E52` on map ground, roof trim, active filter and room chip borders. Chip text keeps the lighter district colour, because the accents are too dark to read on navy.
@@ -54,30 +61,27 @@ All on 25 Dec 2026, for the T38 zip.
 - All 13 walkable 3D rooms open without errors. Campus and wing pages: 0 bad.
 
 ## What failed, or is not verified
-- **Museum Questboard** (`immersive-questboard.html`) still uses nine old wings with old numbers (its Wing 02 is Time Machine, now Wing 13) and 27 rooms, while its headline says 21 wings. It needs rebuilding on the 21-wing plan and a new title.
 - `netlify/functions/beam.mjs` still expects `beam-knowledge.json`, which is not shipped. Nothing on the site calls it and it is not in the zip.
 - Campus Walk draws 590 to 790 objects and 1.3 to 1.6 million triangles on Low; its speed on real phones is unknown.
 - **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide. No key is in any client file.
+- About 1,000 people in the sport lists still have no name in any shared label on Wikidata, so they are counted but not listed.
+- The Terracotta Army's colours come from a travel site, not a museum; a better source would be welcome.
 - **Speed on real phones and laptops is unknown.** Everything ran on a software graphics card: the zoo needs about 1,700 draw calls on Low and 2,000 on Balanced beside the tiger moat. High was not looked at.
-- **Registry gaps found:** Kareem Abdul-Jabbar is missing from the NBA list, and Dwayne "The Rock" Johnson is in People but not in the wrestling registry.
-- **Two figures disagree:** Mercedes' 2026 constructors' total is 734 on the season page (news sources, 6 December) and 736 in the F1DB databank.
 - Zoo: 1,472 habitats make a very long walk; the trams and search are the practical way round. Q and E turn; beside a door, plaque or person E uses it instead.
 - Musicals: 93 longer dossiers and revision notes are not written; 54 of 93 articles fetched. Makers: 793 people, about 300 with text of their own.
 - `qa/run-all.sh` (about 35 minutes) was not run.
 
 ## What comes next, in this order
-Follow the full wording in `qa/briefs/`, not this summary. A small job first: rebuild the Museum Questboard on 21 wings.
+Follow the full wording in `qa/briefs/`, not this summary.
 
-1. **Museum** after the Louvre, **Library** after Admont Abbey, **Musicals theatre** in three zones.
-2. **Airport and Hangar**: 15 hubs, each after its real building (research first); booths; bays for aircraft, tanks and ships; five-stage exploded view.
-3. **Sports simulators**: Watch and Play modes, one sport at a time; the eight-rule profile-card audit.
-4. **Other rooms**: Michelin, Makers and Moments, Study Room, Exam Hall, Time Machine.
-5. **Zeus-standard research** for every room's records with captioned photo slots.
-6. Older backlog: longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
+1. **Airport and Hangar**: 15 hubs, each after its real building (research first); booths; bays for aircraft, tanks and ships; five-stage exploded view.
+2. **Sports simulators**: Watch and Play modes, one sport at a time; the eight-rule profile-card audit.
+3. **Other rooms**: Michelin, Makers and Moments, Study Room, Exam Hall, Time Machine.
+4. **Zeus-standard research** for every room's records with captioned photo slots.
+5. Older backlog: longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
 
 ## Decisions to keep
 - **Wing scenes that differ from the brief:** the brief's names for Wings 15, 19 and 20 are not the ones in `campus_map.py`, which won. 15 (Screen, Awards and Prizes) is a projector beam on a statuette, 19 (Motorsport) a racing line under start lights instead of shipping lanes, 20 (Music, Theatre and Performing Arts) crimson drapes. Movable type went to Wing 08.
-- **Policy contact:** the takedown section holds a placeholder for a dedicated project address. The owner must supply one before public launch; never use their private email.
 - **Makers:** one month at a time. No garden place for perpetrators of mass atrocity (Hitler, Eichmann, bin Laden, Stalin, Lenin, Mao, Sinwar, Manson); they stay in the list below it.
 - **Moments:** its archive holds birthdays of living people, so the room uses its own 13 researched breakthroughs in `moments-before-data.js`. Fleming is 3 Sep 1928, not 28 Sep (a later retelling).
 - **Names:** a legal name that only adds middle names (John Felix Anthony Cena) is hidden but searchable. Wikidata has Hulk Hogan as "Terry Eugene Bollea"; his Wikipedia article says Terry Gene Bollea, so use Gene.
@@ -112,10 +116,12 @@ Run from the project folder.
 - **A 3D room:** `room3d-*.js` supplies `scene3d(k)`, `solids3`, `bounds3`, `mood`, `camPitch`, `camDist`, `camBox`, `start`; its `station-*.js` passes them to `X.Roam.create`.
 - **All 3D rooms in one go:** `node qa/tools/allrooms.js <prefix> [names]`; movement: `node qa/tools/motion.js`; zoo reachability: `node qa/tools/zoo_reach.js`; names and search: `node qa/tools/names_check.js` and `... pages 0 3`.
 - **Zoo:** `node qa/tools/zoo_reach.js` (every plaque and booth), `node qa/tools/zoo_pens.js` (who shares a home). Preview the kit by rendering it in Blender; two-point tubes need a POLY spline or they export empty.
+- **Museum, Library, Theatre:** `node qa/tools/reach3.js` (every spot from the start), `questboard_check.js`. Museum models: `<bpy env>/bin/python qa/blender/build_gallery_works.py`, then look with `qa/tools/sheet.py gallery out.png`.
+- **Wikipedia limits:** it refused rapid requests all afternoon. Ask for 20 introductions per call, read categories through the Wikidata Query Service, or use Firecrawl, which works again.
 - **Campus and wings:** `node qa/tools/campus_reach.js`, `campus_map_frames.js`, `wing_frames.js`, `security_check.js` (all in `qa/tools`).
 - **Beam:** `node qa/tools/beam50.js [live|static] [-v]`, 50 prompts. Edit retrieval only in `beam-rag.js`; the builder copies it into the worker.
 - **Night campus:** `T16_BLEND=x.blend python qa/blender/t16/render_all.py campus` (about 8 minutes), then `T16_OUT=out python qa/blender/t16/campus_night.py x.blend`.
 - **Shared kit:** edit `qa/blender/build_museum.py`, run it with the bpy environment, look at it with `qa/tools/sheet.py museum out.png`.
 - **Name lists:** `python3 scripts/t35/build_names.py` after either Wikidata fetcher. Birth names of transgender and non-binary people are left out on purpose.
 - **Older name fetcher:** copy `scripts/t35/names-cache/` to a scratch folder, then `python3 scripts/t35/fetch_names.py prio.txt enwiki.jsonl`. It resumes. Wikipedia and Wikidata limit speed: on a 429 wait 62–65 s, and never change the user agent.
-- **Firecrawl** ran out of credits on 24 Dec. Use web search until it is topped up.
+- **Firecrawl** has credits again (25 Dec).

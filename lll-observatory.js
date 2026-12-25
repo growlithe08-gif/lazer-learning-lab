@@ -18,7 +18,6 @@
       $$('aside[style*="fixed"]').forEach(function(a){if(/eight award rooms/i.test(a.textContent))gone(a)});
       if(page==='index.html'){gone($('.atrial-curator-card'));
         var g=$('.atrium-guide-head p');if(g&&!g.dataset.obs){g.dataset.obs='1';g.textContent='Choose a door below and I’ll show you an actual entrance. You can also ask me about exhibits anywhere in the Lab.'}}
-      if(page==='immersive-questboard.html'){var jl=$('.journal-list');if(jl&&!(jl.parentElement&&jl.parentElement.matches('details.syl-fold'))){var d=document.createElement('details');d.className='syl-fold';var sm=document.createElement('summary');sm.textContent='Full checklist \u00b7 every room, wing by wing';d.appendChild(sm);jl.parentNode.insertBefore(d,jl);d.appendChild(jl)}}
       var olds=[$('.wing-bridge'),$('.museum-continue'),$('.lll-trails-bridge'),$('section[aria-label="Global learning journeys"]')];
       var q=$('a[href="immersive-questboard.html"]');if(q&&q.closest('main')&&!q.closest('.syl-continue')&&q.parentElement&&q.parentElement.children.length<3)olds.push(q.parentElement);
       var any=olds.filter(Boolean);

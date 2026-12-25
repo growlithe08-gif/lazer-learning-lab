@@ -159,7 +159,7 @@ function roam(opts) {
     } else if (opts.weather) {
       try { if (localStorage.getItem('lll_season') === 'off') { const sb = document.createElement('button'); sb.type = 'button'; sb.textContent = 'Snow: off'; sb.addEventListener('click', () => { try { localStorage.removeItem('lll_season'); } catch (e) {} location.reload(); }); bar.appendChild(sb); } } catch (e) {}
     }
-    const rb = document.createElement('button'); rb.type = 'button'; rb.textContent = 'Reset camera'; rb.addEventListener('click', () => { camS.yaw = P.heading + Math.PI; camS.pitch = opts.camPitch || 0.45; camS.dist = opts.camDist || 7.2; cv.focus({ preventScroll: true }); }); bar.appendChild(rb);
+    const rb = document.createElement('button'); rb.type = 'button'; rb.textContent = 'Reset camera'; rb.addEventListener('click', () => { camS.yaw = P.heading + Math.PI; camS.pitch = opts.camPitch || 0.45; camS.dist = opts.camDist || 7.2; if (shot) { shot = null; camPos = null; if (opts.onShotEnd) opts.onShotEnd(); } cv.focus({ preventScroll: true }); }); bar.appendChild(rb);
     host.appendChild(bar);
   }
   const solids = (opts.solids || []).concat(opts.solids3 || []);   // solids3 / bounds3: furniture and floor area that exist only in the 3D room
@@ -208,9 +208,12 @@ function roam(opts) {
   if (SNOW) { snow = R1.snowfall(); scene.add(snow); R1.U.uSnow.value = RM ? 1 : 0.12; }
   const occRay = new THREE.Raycaster(); var tmpV = new THREE.Vector3();
   const camS = { yaw: opts.camYaw || 0, pitch: opts.camPitch || 0.45, dist: opts.camDist || 7.2, minD: 3.5, maxD: opts.maxDist || 13 };
-  let camPos = null;
+  let camPos = null; const lastLook = new THREE.Vector3();
 
   const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient, solids };
+  /* hold the camera at a chosen place, for a view from a seat or a balcony; walking, tapping or Reset camera gives it back */
+  let shot = null; ctx.shot = (pos, look) => { shot = pos ? { p: new THREE.Vector3(...pos), l: new THREE.Vector3(...look), n: now3(look) } : null; keys = {}; };
+  const now3 = l => new THREE.Vector3(...l);
   ctx.playerPos = () => toV(P.x, P.y);
   ctx.merge = list => mergeGeometries(list);
   ctx.creature = (r, pal) => creature(gradient, r, pal);
@@ -280,6 +283,7 @@ function roam(opts) {
   function blocked(x, y) {
     if (bounds && !bounds(x, y)) return true;
     for (let i = 0; i < solids.length; i++) { const s = solids[i]; if (x > s.x - 8 && x < s.x + s.w + 8 && y > s.y - 6 && y < s.y + s.h + 6) return true; }
+    if (opts.block3 && opts.block3(x, y, P)) return true;
     const ns = opts.npcs || []; for (let j = 0; j < ns.length; j++) { const n = ns[j]; if (Math.hypot(x - n.x, y - n.y) < 16) return true; }
     return false;
   }
@@ -364,7 +368,7 @@ function roam(opts) {
       if (d < 150 && !o.met) { o.met = true; o.a.userData.wave(); } else if (d > 320) o.met = false;   // idle, notice, greet, listen
       o.a.userData.pose(0, false, t + o.phase);
     });
-    spotObjs.forEach(o => { if ((o.ring.visible = Math.hypot(o.s.x - P.x, o.s.y - P.y) < 1100) === false) { o.tag.visible = false; return; } const on = !!(near && near.e === o.s); o.ring.material.opacity += ((on ? 0.95 : 0.28) - o.ring.material.opacity) * Math.min(1, dt * 8); o.ring.scale.setScalar(1 + (on && !RM ? Math.sin(t * 4) * 0.06 : 0)); o.tag.visible = on; });
+    spotObjs.forEach(o => { if ((o.ring.visible = Math.hypot(o.s.x - P.x, o.s.y - P.y) < 1100) === false) { o.tag.visible = false; return; } const on = !!(near && near.e === o.s); o.ring.material.opacity += ((on ? 0.95 : 0.28) - o.ring.material.opacity) * Math.min(1, dt * 8); o.ring.scale.setScalar(1 + (on && !RM ? Math.sin(t * 4) * 0.06 : 0)); o.tag.visible = on && !o.s.noTag; });
     if (target) { const tv = toV(target.x, target.y); playerMarker.position.set(tv.x, tv.y + 0.05, tv.z); playerMarker.visible = true; playerMarker.scale.setScalar(1 + (RM ? 0 : Math.sin(t * 6) * 0.12)); } else playerMarker.visible = false;
     ctx.tickers.forEach(f => f(t, dt));
     if (balls.length) stepBalls(dt, pv);
@@ -379,13 +383,16 @@ function roam(opts) {
       if (hit) cp.copy(look).addScaledVector(dir, Math.max(1.6, hit.distance - 0.4));
     }
     if (opts.camBox) {   // [x0, x1, z0, z1] (null = open): the camera pulls in and rises instead of passing through a solid wall
-      const b = opts.camBox, dx = cp.x - pv.x, dz = cp.z - pv.z; let u = 1;
+      const b = typeof opts.camBox === 'function' ? opts.camBox(pv.x, pv.z) : opts.camBox, dx = cp.x - pv.x, dz = cp.z - pv.z; let u = 1;
       if (b[0] != null && cp.x < b[0] && dx < 0) u = Math.min(u, (b[0] - pv.x) / dx); if (b[1] != null && cp.x > b[1] && dx > 0) u = Math.min(u, (b[1] - pv.x) / dx);
       if (b[2] != null && cp.z < b[2] && dz < 0) u = Math.min(u, (b[2] - pv.z) / dz); if (b[3] != null && cp.z > b[3] && dz > 0) u = Math.min(u, (b[3] - pv.z) / dz);
-      if (u < 1) { u = Math.max(0.12, u); cp.x = pv.x + dx * u; cp.z = pv.z + dz * u; cp.y = Math.min(cp.y + (1 - u) * 1.1, pv.y + 1.1 + camS.dist * 0.42); }
+      if (u < 1) { u = Math.max(0.12, u); cp.x = pv.x + dx * u; cp.z = pv.z + dz * u; cp.y = pv.y + 1.1 + Math.min(cp.y - pv.y - 1.1 + (1 - u) * 0.5, 0.3 + Math.hypot(cp.x - pv.x, cp.z - pv.z) * 0.6); }   // stay low behind the explorer; from very close they are hidden instead of filling the view
     }
-    if (opts.groundY) cp.y = Math.max(cp.y, ground(cp.x * PX + W / 2, cp.z * PX + H / 2) + 0.8);   // never inside a hillside
+    if (opts.groundY) cp.y = Math.max(cp.y, ground(cp.x * PX + W / 2, cp.z * PX + H / 2) + (opts.minPitch != null ? 0.45 : 0.8));   // never inside a hillside
     if (!camPos || RM) camPos = cp.clone(); else camPos.lerp(cp, Math.min(1, dt * 6));
+    if (shot && (P.moving || target)) { shot = null; camPos = null; if (opts.onShotEnd) opts.onShotEnd(); }
+    if (shot) { camPos.copy(RM ? shot.p : camera.position.clone().lerp(shot.p, Math.min(1, dt * 3.2))); if (!RM) { shot.n.lerpVectors(shot.n0 || (shot.n0 = lastLook.clone()), shot.l, Math.min(1, shot.u = (shot.u || 0) + dt * 1.1)); } look.copy(shot.n); }
+    lastLook.copy(look); if (!camPos) camPos = cp.clone(); if (player) player.visible = !shot && Math.hypot(camPos.x - pv.x, camPos.z - pv.z) > 1.15;
     camera.position.copy(camPos); camera.lookAt(look); scene.userData.dome.position.set(camPos.x, 0, camPos.z);
     ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
     // signs above buildings fade out when the camera is close, so they never fill the screen
@@ -426,7 +433,7 @@ function roam(opts) {
   cv.addEventListener('pointermove', e => {
     if (!drag || drag.id !== e.pointerId) return;
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.moved += Math.abs(dx) + Math.abs(dy); drag.x = e.clientX; drag.y = e.clientY;
-    if (drag.moved > 6) { camS.yaw -= dx * 0.008; camS.pitch = Math.max(0.12, Math.min(1.15, camS.pitch + dy * 0.005)); hint.classList.add('gone'); }
+    if (drag.moved > 6) { camS.yaw -= dx * 0.008; camS.pitch = Math.max(opts.minPitch != null ? opts.minPitch : 0.12, Math.min(1.15, camS.pitch + dy * 0.005)); hint.classList.add('gone'); }
   });
   cv.addEventListener('pointerup', e => {
     if (!drag) return; const was = drag; drag = null;
@@ -458,7 +465,7 @@ function roam(opts) {
   if (window.ResizeObserver) new ResizeObserver(() => size()).observe(cv);
   requestAnimationFrame(frame);
   const api = {
-    player: P, three: ctx, ready,
+    player: P, three: ctx, ready, shot: (p, l) => ctx.shot(p, l),
     balls: () => balls.map(b => ({ x: Math.round(b.x), y: Math.round(b.y) })),
     view: (yaw, pitch, dist) => { if (yaw != null) camS.yaw = yaw; if (pitch != null) camS.pitch = pitch; if (dist != null) camS.dist = Math.max(camS.minD, Math.min(camS.maxD, dist)); camPos = null; },
     cam: () => ({ x: P.x - (cv.clientWidth || 800) / 2, y: P.y - (cv.clientHeight || 500) / 2, zoom: 1 }),

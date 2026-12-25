@@ -51,6 +51,7 @@ for r in idx['rooms']:
     if r['file'] in C.ROOM_WING: r['wing'] = C.ROOM_WING[r['file']]
     elif r['wing'] != 0: bad.append(r['file'])
 assert not bad, 'rooms with a wing but missing from campus_map.ROOMS: %s' % bad
+for r in idx['rooms']: r['title'] = re.sub(r'\s*[·|—]\s*Lazer Learning Lab.*$', '', r['title']).replace('Nine-Wing Questboard', 'Museum Questboard'); r['keywords'] = str(r.get('keywords', '')).replace('Nine-Wing', 'Museum').replace('nine-wing', 'museum')
 idx['version'] = 'T33-P2 · 5 districts, 21 wings'
 # Room numbers: the badge (museum-room-index.js), the plaque (lll-exhibit.js) and the entrance panel (wing-entry.js)
 # all count a wing's rooms in this list's order, so the list follows campus_map.ROOMS exactly.

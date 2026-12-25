@@ -203,7 +203,13 @@ OLD_TO_NEW = {0: 0, 1: 1, 2: 13, 3: 15, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9}
 
 # T33-P3 council defaults
 # Short names used in navigation (breadcrumb, hook room lists, campus map); each page keeps its full title.
-NAV_NAMES = {'gallery.html': 'Masterworks Gallery'}
+NAV_NAMES = {'gallery.html': 'Masterworks Gallery',   # short door names, where a page's own title is long or reads like a file name
+             'atlas-comparison-lab.html': 'Compare Countries', 'makers-and-moments-2026.html': 'Makers and Moments: All of 2026', 'makers-and-moments-week.html': 'Makers and Moments: This Week',
+             'chronicle-corridor.html': 'Chronicle Corridor', 'oscars-ledger.html': 'Academy Awards: Every Year', 'awards-30-master.html': 'Thirty Awards Data Vault', 'awards-eight-rooms.html': 'Eight Awards Rooms',
+             'awards-eight-histories.html': 'Eight Awards: Category Histories', 'awards-2026-primary-editions.html': '2026 Awards: Categories', 'awards-categories.html': 'Thirty Awards: Category Histories', 'awards-gap-ledger.html': 'Why Some Award Years Are Empty',
+             'awards-owner-64.html': 'Award Categories', 'awards-booker-ledger.html': 'The Booker Prize', 'awards-international-booker-chronicle.html': 'The International Booker Prize', 'awards-globes-2024-2026.html': 'Golden Globes 2024 to 2026',
+             'awards-2024-2025-film-source-check.html': 'Oscars and BAFTAs 2024 to 2025', 'awards-pritzker-chronicle.html': 'The Pritzker Architecture Prize', 'awards-tonys-2025-2026.html': 'Tony Awards 2025 to 2026', 'cota.html': 'Circuit of the Americas',
+             'soundtracks.html': 'Soundtrack Listening Room', 'destinations.html': 'Destinations Atlas'}
 # Wing 06 room list grouped by sport (every Wing 06 room appears in exactly one group).
 GROUPS = {6: [
     ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall'),
