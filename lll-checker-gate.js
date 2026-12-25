@@ -3,8 +3,8 @@
    actually seen load (the guard and the Photo Checker call LLL_PHOTO_LIVE.record) so found/missing move in real time with no Python rebuild.
    The Photo Checker (links, Atrium card and page) hides itself as soon as live missing === 0. */
 (function(){'use strict';
-var S=window.LLL_PHOTO_STATS={tracked:46782,found:0,missing:46782};
-var B={tracked:46782,found:0,missing:46782},BASE=[],KEY='lll_photo_live_v1',d=document,live=[],baseKeys=null,css=null;
+var S=window.LLL_PHOTO_STATS={tracked:47118,found:0,missing:47118};
+var B={tracked:47118,found:0,missing:47118},BASE=[],KEY='lll_photo_live_v1',d=document,live=[],baseKeys=null,css=null;
 function key(n){return String(n||'').split('?')[0].split('#')[0].split('/').pop().toLowerCase()}
 function stem(n){try{return (window.lllUnprefix&&window.lllUnprefix(n))||n}catch(e){return n}}
 var canon=[],KEY2='lll_photo_canon_v1';

@@ -49,16 +49,15 @@ A museum website for students and families that feels made by a professional stu
 - Earlier on 25 Dec: shared furniture kit, glow fix, room search with aliases, musicals told once with a spoiler switch.
 
 ## What was checked
-All on 25 Dec 2026, for the T38 zip.
-- **296 pages at 1280 and 375 px: 0 JavaScript errors, 0 sideways overflow.** Repeated on the final files. `mythology.html` takes about 10 s to load, the slowest page seen.
-- `rebuild_all.py --checks`: every step passed. Integrity 0 problems, unlinked photos 0, competitions OK, public-slot leaks 0. The one hit in the page-by-page scan is `photo-checker.html`, the curators' own tool, which lists file names on purpose.
-- **Zip:** 5,526 files, 105.2 MB, no damaged entries, no missing page, script, style or picture, no keys or personal details. Main pages opened from the unzipped copy at both widths.
-- **Campus Walk:** all 88 targets (doors, Directors, Deans, gateways, bridge, canteen) can be reached. Opens on a phone, with reduced motion, and without WebGL.
-- **Campus Map:** whole campus and all five districts correct at both widths, search works.
-- **Wing entrances:** 21 of 21 play in 1.06 to 1.25 s, none sticks, click and Esc skip in under 0.2 s, nothing drawn under reduced motion.
-- **Security:** all 26 checks in `security_check.js` pass.
-- **Beam:** 50 of 50 on the server worker (mock provider) and 50 of 50 on the offline guide.
-- All 13 walkable 3D rooms open without errors. Campus and wing pages: 0 bad.
+All on 25 Dec 2026, for the T39 zip.
+- **296 pages at 1280 and 375 px: 0 JavaScript errors, 0 sideways overflow, no timeouts.** After that sweep, only `musicals.css`, light levels in `room3d-library.js` and this file changed; Musicals and Library were rechecked at both widths.
+- `rebuild_all.py --checks`: every step passed. Integrity 0 problems, unlinked photos 0, competitions OK, public-slot leaks 0.
+- **Reachability from each start point:** museum 102 of 102 (every work, the curator, the catalogue), library 18 of 18, theatre 15 of 15, Campus Walk 88 of 88; no cut-off floor in the first three.
+- **Questboard:** 21 wings, 263 rooms, all names and links match the campus plan; ticks, seals, old-journal carry-over and reset work at both widths.
+- **Without WebGL:** museum, library and theatre fall back to their older 2D rooms without errors.
+- **Search:** Kareem Abdul-Jabbar, Lew Alcindor, The Rock, Dwayne Johnson and Rocky Maivia all open the right card.
+- All 13 walkable 3D rooms: 0 errors. Campus and wing pages: 0 bad. Security: 26 of 26. Beam: 50 of 50 on the server worker (mock provider) and 50 of 50 offline.
+- **Zip:** index.html at the root, no damaged entries, nothing missing, no keys or personal details.
 
 ## What failed, or is not verified
 - `netlify/functions/beam.mjs` still expects `beam-knowledge.json`, which is not shipped. Nothing on the site calls it and it is not in the zip.
