@@ -3689,6 +3689,9 @@ const PATCH_NOTES = [
       "The sport lists regain 4,182 athletes who had been left out, among them Kobe Bryant, Tim Duncan and Kareem Abdul-Jabbar. The Rock joins the wrestling list. Search finds Kareem as Lew Alcindor and The Rock as Dwayne Johnson.",
       "Formula 1: Mercedes’ 2026 total now reads 736 points everywhere, as in the official table.",
       "In every 3D room the camera stays low and inside the hall when your back is to a wall.",
+      "The photo checker counts each photo slot once. It had been counting the same 168 wonder and airline pictures again and again, so it said 47,286 slots when there are 15,660. Its list is also a third of the size, so the page loads faster.",
+      "The World Mythology page opens several times faster: figure cards that are off screen wait until you scroll near them.",
+      "The Terracotta Army card in the World Museum now takes what it says about the original paint from National Museums Liverpool, with a link.",
       "The sky in every 3D room shows its true colours again; it had been covered by a flat navy layer. Wood, stone and metal have a finer, calmer grain.",
       "The Dictionary now lists all 195 countries and all 88 constellations. Turkey had been left out because the bird has the same name, and the Lynx constellation because of the cat; each now has its own entry.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."

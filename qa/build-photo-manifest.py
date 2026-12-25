@@ -99,6 +99,9 @@ for _p in json.loads(subprocess.check_output(['node','-e',_jt])):   # Tennis: on
     _nm,_tour,_cty=_p[0],_p[1],_p[2]; _slug=re.sub(r'^-|-$','',re.sub(r'[^a-z0-9]+','-',__import__('unicodedata').normalize('NFKD',_nm).encode('ascii','ignore').decode().lower()))
     _gs=sum(x for x in _p[3:7] if isinstance(x,int))
     add('tennis-%s.jpg'%_slug,'Athlete portraits — Tennis',_nm+' ('+_cty+', '+('ATP' if str(_tour).lower().startswith(('m','a')) else 'WTA')+'): head-and-shoulders portrait, ideally with a transparent or plain background; shown uncropped (contain). %d Grand Slam singles titles on the profile card.'%_gs,'Wing 06 · Tennis athlete profile card')
+_once={}   # one row per path: this script starts from its own last output, so slots added again above (wonders, airline tails) piled up on every rebuild
+for r in rows: _once[r['path']]=r   # the newest row wins
+rows=list(_once.values())
 for r in rows:   # flatten rows carried over from an older manifest
     r['path']=flat(r['path']); alt=unprefixed(r['path']); r['acceptedPaths']=[r['path']]+sorted(({flat(q) for q in (r.get('acceptedPaths') or [r['path']])+r.pop('legacyPaths',[])}|({alt} if alt else set()))-{r['path']})
     r['folder']='(site root)'; r['filename']=r['path']

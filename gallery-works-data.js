@@ -1,6 +1,6 @@
 /* The World Museum's statue and artefact bays (T39): which 3D model each record uses (assets/3d/gallery.glb), dates, places, what is debated and,
    for ancient sculpture, what is known about its paint. Adds to LLL_ANTIQ (gallery-antiquities-data.js). Read 25 December 2026 from the
-   Wikipedia article linked on each record; the Terracotta Army's colours are from TravelChinaGuide's page on them.
+   Wikipedia article linked on each record; what is said about the Terracotta Army's paint is from National Museums Liverpool (paintSrc).
    A field that no source gives is simply left out. */
 (function () {
   'use strict';
@@ -15,7 +15,7 @@
     'Ishtar Gate': { model: 'w_ishtar', when: 'About 569 BC', from: 'Babylon' },
     'Discobolus': { model: 'w_discobolus', when: 'About 460 to 450 BC (lost bronze original)', from: 'Greece', debate: 'Myron’s bronze is lost. We know it from Roman copies, some in marble and some, smaller, in bronze.' },
     'Riace bronzes': { model: 'w_riace', when: 'Statue A about 460 BC, Statue B about 430 BC', from: 'The sea off Riace, southern Italy', at: 'Museo Nazionale della Magna Grecia, Reggio Calabria', debate: 'Nobody agrees on who the two men are or who made them, and it is not known whether they belonged to one group.' },
-    'Terracotta Army': { model: 'w_terracotta', when: '210 to 209 BC', from: 'Lintong, near Xi’an, China', paint: 'The figures were painted over a layer of lacquer: faces and hands mostly pink, hair black, clothes in red, green, purple, blue and white. When they were dug up, the lacquer dried, curled and fell off, taking the paint with it.' },
+    'Terracotta Army': { model: 'w_terracotta', when: '210 to 209 BC', from: 'Lintong, near Xi’an, China', paint: 'The figures were not bare clay at first. After firing, each one was covered with lacquer and then painted in bright colours, which showed the soldier’s rank. Traces of the paint survive on some of them.', paintSrc: 'https://www.liverpoolmuseums.org.uk/stories/top-10-facts-about-terracotta-warriors', paintBy: 'National Museums Liverpool' },
     'Rosetta Stone': { model: 'w_rosetta', when: '196 BC', from: 'Egypt' },
     'Winged Victory of Samothrace': { model: 'w_victory', when: 'About 190 BC', from: 'Samothrace, Greece', at: 'The Louvre, Paris, at the top of the main staircase since 1884', debate: 'Greece is asking for the statue to be returned.' },
     'Pergamon Altar': { model: 'w_pergamon', when: 'First half of the 2nd century BC', from: 'Pergamon, in modern Turkey' },

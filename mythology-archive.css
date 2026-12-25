@@ -74,3 +74,5 @@
 @media (hover:hover) and (pointer:fine){.mya-feature .myr-toc a:hover{border-color:var(--acc,#d8b46a);color:#fff}}
 .mya-feature .myr-sec{scroll-margin-top:84px}
 @media (prefers-reduced-motion:reduce){.mya-feature .myr-toc a,.mya-feature .myr-toc a:active{transition:none;transform:none}}
+/* T39b: 324 cards hold about 32,000 elements; cards off screen are skipped until they come near (load 11 s to 2 s on the test machine) */
+#mya-g .mya-card{content-visibility:auto;contain-intrinsic-size:auto 208px}
