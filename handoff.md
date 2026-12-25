@@ -33,6 +33,7 @@ None are half-finished. Main files of the latest work:
 For the queued Meteor Showers work: `cosmos-meteor-showers.html` and `cosmos-meteor-showers-data.js` (a generated table with no radiant constellation yet), built by `scripts/t33p3/prep_wing01.py`. Room order is in `scripts/campus_map.py`, hooks in `scripts/room_hooks.py`.
 
 ## What changed in the latest response
+- Only this file: a section on which plugins to use for research and design. The T39b zip is unchanged. The items below are from the response before.
 - The Terracotta Army card now says only what National Museums Liverpool states (lacquer, bright paint showing rank, traces surviving), with a visible link. The list of exact colours, which came only from a travel site, is gone.
 - **Photo counter bug fixed** (`qa/build-photo-manifest.py`): every rebuild added the same 168 wonder and airline slots again, so the site said 47,118 photo slots. There are 15,660, unchanged by a second rebuild, and no slot was lost. The two list files went from about 33 MB to 11 MB.
 - **World Mythology loads faster:** about 11 seconds to 2 on the test machine. Its 324 cards hold about 32,000 elements; cards off screen now wait (`mythology-archive.css`).
@@ -96,6 +97,11 @@ What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0
 - **Wikidata:** many names are only under the shared "mul" label; always read it as well as English.
 - **Photo counts that grow by themselves:** `build-photo-manifest.py` starts from its own last output. It now keeps one row per path.
 - **Dictionary:** never write the full output of `qa/t25/build-dict.js`; it would change 220 animal entries.
+
+## Plugins and tools for research and design
+- **Research:** Firecrawl (`firecrawl_search`, then `firecrawl_scrape`; `alexandria_library_search` for structured data; the research tools for papers), plus Wikidata SPARQL and the Wikipedia API from scripts. If a call needs a provider's terms accepted, give the user the link and stop.
+- **Design, in this order:** Impeccable (direction and critique), Figma (a board, only for a new look), Emil Kowalski's design-engineering skill (motion and polish), unslop (page text), Playwright (proof at 1280 and 375 px). The user's briefs and `DESIGN.md` win over any plugin's own taste.
+- Used once: Taste Skill lite (backdrops), Meshy (guidance only; no key, models come from Blender), Director (storyboard). Available but not called in the logged session: 21st.dev, Frontend Design, the Design plugin, deep-research.
 
 ## How to work
 Run from the project folder. Split slow checks into parallel parts, but do not run the full rebuild beside a page sweep on a 4-core machine.
