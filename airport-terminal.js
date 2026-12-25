@@ -15,6 +15,7 @@
   var hue = X.hash(hub ? hub.iata : code) % 360, accent = 'hsl(' + hue + ',55%,42%)', accent2 = 'hsl(' + hue + ',45%,22%)';
   var HS = (hub && window.LLL_HUBSCENE) ? window.LLL_HUBSCENE.get(hub) : null;
   if (HS && !isSG) { accent = HS.accent; accent2 = HS.accent2; }
+  var iata0 = hub ? hub.iata : (isSG ? 'SIN' : ''), HD = (window.LLL_AIRPORT_HALLS || {})[iata0] || null, HL = ((window.LLL_ROOM3D || {}).HALLS || {})[iata0] || null, TOY = ' Toy-style model, not 1:1 with real life.';
   document.title = ap.name + ' · Lazer Learning Lab';
   $('at-eyebrow').textContent = 'EXPLORER GAME MODE · ' + ap.iata + ' · ' + (isSG ? 'CHANGI + JEWEL' : (hub ? hub.concourse.toUpperCase() : 'INTERNATIONAL CONCOURSE'));
   $('at-title').textContent = c.flag + ' ' + ap.name;
@@ -62,7 +63,7 @@
   if (isSG) npcs.push({ id: 'guide', name: 'Garden guide', role: 'Jewel Changi', x: 1010, y: 640, look: { skin: 1, hair: 'long', hairColor: 0, hat: 'none', outfit: 'tee', color: 4, badge: 'none' }, face: -1, tree: { start: 'a', nodes: {
     a: { text: 'Welcome to Jewel! The Rain Vortex is the big indoor waterfall in the middle of the terminal.', choices: [{ t: 'How tall is it?', next: 'h' }, { t: 'What is around it?', next: 'g' }, { t: 'Goodbye', end: true }] },
     h: { text: 'It is a 40-metre-high indoor waterfall (Dezeen, 2019). Changi Airport describes it as water cascading down 7 storeys.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] },
-    g: { text: 'It sits at the heart of the Shiseido Forest Valley, a terraced indoor garden with two trails. We have not sourced plant counts, so we will not quote any.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } } });
+    g: { text: 'It sits at the heart of the Shiseido Forest Valley, a terraced indoor garden with two trails. It holds about 3,000 trees and 60,000 shrubs (Wikipedia). The full list of sources is on the card below the hall.', choices: [{ t: 'Back', next: 'a' }, { t: 'Goodbye', end: true }] } } } });
   var spots = [
     { id: 'shop', x: shop.x + shop.w / 2, y: shop.y + shop.h + 24, r: 70, stand: 0, label: 'Enter the Duty-Free Gift Shop', use: function () { if (landed) { drawShop(); $('at-shop').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); } else roam.talk('clerk'); } },
     { id: 'booth', x: booth.x, y: booth.y + 40, r: 60, label: 'Check your passport chop', use: function () { var ch = X.chops()[code]; roam.say(ch ? 'Your chop for ' + c.name + ' is stamped. See it in your Passport.' : 'No chop yet. Fly here to get one.'); location.href = ch ? 'passport.html#chops' : 'departures.html?to=' + code; } },
@@ -71,12 +72,48 @@
   if (isSG) spots.push({ id: 'jewel', x: 900, y: 640, r: 90, label: 'Look at the Rain Vortex', use: function () { $('at-jewel').hidden = false; $('at-jewel').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); } });
   if (hub) {
     spots.push({ id: 'board', x: 330, y: 250, r: 70, label: 'Read the departures board', use: function () { roam.say('Departures board, ' + hub.iata + '. Popular routes from here include ' + hub.routes.join(', ') + '. This is a sample of well-known routes, not a live timetable.'); } });
-    spots.push({ id: 'plaque', x: 1500, y: 650, r: 70, label: 'Read the plaque', use: function () { roam.say(hub.name + ' (' + hub.iata + ' / ' + hub.icao + '). ' + hub.fact); } });
+    spots.push({ id: 'plaque', x: 1500, y: 650, r: 70, label: 'Read the plaque', use: function () { roam.say(hub.name + ' (' + hub.iata + ' / ' + hub.icao + '). ' + hub.fact + TOY); if (HD) show('at-real'); } });
     if (HS) {
-      if (HS.hasLandmark) spots.push({ id: 'landmark', x: 900, y: 650, r: 110, label: 'Read the plaque: ' + HS.mark, use: function () { roam.say(HS.mark + ' (a stylised nod, not an architectural drawing). ' + HS.fact); } });
-      for (var gi = 0; gi < 6; gi++) (function (i) { spots.push({ id: 'gate' + i, x: i === 4 ? 1516 : 150 + i * 300, y: 222, r: 60, label: 'Check gate ' + HS.gate(i), use: function () { var d = HS.dest(i); roam.say('Gate ' + HS.gate(i) + (d ? ', sample departure to ' + d + '.' : '.') + ' Gate numbers here are illustrative and routes are well-known examples, not a live timetable.'); } }); })(gi);
+      if (HS.hasLandmark) spots.push({ id: 'landmark', x: 900, y: 650, r: 110, label: 'Read the plaque: ' + (HD ? HD.mark : HS.mark), use: function () { roam.say(HD ? HD.say + TOY : HS.mark + ' (a stylised nod, not an architectural drawing). ' + HS.fact); } });
     }
   }
+  /* the passenger journey: check in, pass security, scan the pass at the gate. The pass lives in this browser tab only */
+  var show = function (id) { var el = $(id); if (!el) return; el.hidden = false; el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); };
+  var homeKey = hub ? hub.iata : ap.iata, routes = hub ? hub.routes.slice(0, 6) : HUBS.filter(function (h) { return h.cc !== code; }).slice(0, 6).map(function (h) { return h.city; });
+  var gateName = function (i) { return HS ? HS.gate(i) : String(i * 2 + 1 + (X.hash(code) % 4)); }, pass = null;
+  try { pass = JSON.parse(sessionStorage.getItem('lll_boarding_pass') || 'null'); } catch (e) {} if (pass && (pass.from !== homeKey || routes.indexOf(pass.to) < 0)) pass = null;
+  var keep = function () { try { sessionStorage.setItem('lll_boarding_pass', JSON.stringify(pass)); } catch (e) {} };
+  var landing = function (city) { var h = HUBS.filter(function (x) { return x.city === city; })[0]; if (h) return h.cc; return Object.keys(AIRPORTS).filter(function (k) { return AIRPORTS[k].city === city; })[0] || ''; };
+  function drawPass() {
+    var box = $('at-pass-out'); if (!box) return; [].forEach.call(document.querySelectorAll('#at-routes button'), function (b) { b.setAttribute('aria-pressed', String(!!pass && b.dataset.to === pass.to)); });
+    box.replaceChildren(); if (!pass) return; var el = document.createElement('div'); el.className = 'at-bp'; var add = function (cls, k, v) { var d = document.createElement('div'); d.className = cls; if (k) { var s = document.createElement('small'); s.textContent = k; d.appendChild(s); } var b = document.createElement('b'); b.textContent = v; d.appendChild(b); el.appendChild(d); };
+    add('at-bp-route', 'Boarding pass', pass.from + ' to ' + pass.to); add('', 'Date', pass.date); add('', 'Gate', pass.gate); add('', 'Seat', pass.seat); add('at-bp-state', pass.done ? 'Status' : 'Next', pass.done ? 'Boarded' : pass.cleared ? 'Go to gate ' + pass.gate : 'Go through security');
+    var bars = document.createElement('i'); bars.setAttribute('aria-hidden', 'true'); el.appendChild(bars); box.appendChild(el);
+  }
+  function issue(to) {
+    var i = routes.indexOf(to); if (i < 0) return; var n = X.hash(to + Date.now());
+    pass = { from: homeKey, to: to, i: i, gate: gateName(i), seat: (n % 42 + 1) + 'ABCDEF'.charAt(n % 6), date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), cleared: false, done: false }; keep(); drawPass();
+    $('at-pass-msg').textContent = 'Boarding pass issued for ' + to + ', gate ' + pass.gate + '. Walk back to the hall and go through security.';
+  }
+  (function () { var box = $('at-routes'); if (!box) return; routes.forEach(function (r) { var b = document.createElement('button'); b.type = 'button'; b.className = 'lllx-btn'; b.dataset.to = r; b.textContent = r; box.appendChild(b); }); box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) issue(b.dataset.to); }); $('at-pass-back').addEventListener('click', function () { $('at-stage').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); $('at-canvas').focus({ preventScroll: true }); }); drawPass(); })();
+  if ($('at-pass')) {
+    var checkin = function () { show('at-pass'); };
+    spots.push({ id: 'checkin', x: 1300, y: 706, r: 70, label: 'Check in for a flight', use: checkin }, { id: 'kiosk', x: 1038, y: 736, r: 48, label: 'Use a check-in kiosk', use: checkin });
+    spots.push({ id: 'security', x: 1240, y: 545, r: 58, label: 'Go through security', use: function () { if (!pass) { roam.say('Check in first. The desks are along the south wall.'); return; } pass.cleared = true; keep(); drawPass(); roam.say('All clear. Your flight to ' + pass.to + ' leaves from gate ' + pass.gate + '.'); } });
+    spots.push({ id: 'bags', x: 500, y: 708, r: 48, label: 'Look at the baggage belt', use: function () { roam.say('Bags from the last arrival go round until someone picks them up.'); } });
+    spots.push({ id: 'cafe', x: 680, y: 706, r: 50, label: 'Order at the café', use: function () { roam.say('One toy coffee and a warm bun, on the house.'); } });
+  }
+  for (var gi = 0; gi < 6; gi++) (function (i) { spots.push({ id: 'gate' + i, x: i === 4 ? 1516 : i === 5 ? 1676 : 150 + i * 300, y: 222, r: 60, label: 'Gate ' + gateName(i), use: function () {
+    var g = gateName(i), d = routes[i % routes.length] || '';
+    if (pass && pass.i === i && pass.cleared) { pass.done = true; keep(); drawPass(); var cc = landing(pass.to), lk = $('at-pass-fly'); if (lk && cc) { lk.href = 'departures.html?to=' + cc; lk.textContent = 'Fly to ' + pass.to; lk.hidden = false; } show('at-pass'); $('at-pass-msg').textContent = 'Boarding pass accepted at gate ' + g + '.' + (cc ? ' Departures will fly you there.' : ''); return; }
+    if (pass && pass.i === i) { roam.say('Gate ' + g + ' is yours. Go through security first.'); return; }
+    roam.say('Gate ' + g + (d ? ', sample departure to ' + d + '.' : '.') + (pass ? ' Your pass is for gate ' + pass.gate + '.' : '') + ' Gate numbers here are illustrative and routes are well-known examples, not a live timetable.'); } }); })(gi);
+  if (HD && $('at-real')) (function () {
+    var el = $('at-real'), mk = function (t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x) n.textContent = x; return n; }, ids = Object.keys(HD.src); el.hidden = false; el.appendChild(mk('h2', '', 'The real building: ' + HD.title)); el.appendChild(mk('p', '', HD.lead));
+    var dl = mk('dl', 'at-facts'); HD.facts.forEach(function (f) { dl.appendChild(mk('dt', '', f[0])); var dd = mk('dd', '', f[1] + ' '); f[2].split(' ').forEach(function (q) { var a = mk('a', 'at-ref', '[' + (ids.indexOf(q) + 1) + ']'); a.href = HD.src[q][1]; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.setAttribute('aria-label', 'Source: ' + HD.src[q][0]); dd.appendChild(a); }); dl.appendChild(dd); }); el.appendChild(dl);
+    if (HD.differ) { el.appendChild(mk('h3', '', 'Where the sources differ')); el.appendChild(mk('p', '', HD.differ)); }
+    el.appendChild(mk('h3', '', 'Sources')); var ol = mk('ol', 'at-src'); ids.forEach(function (q) { var li = mk('li'), a = mk('a', '', HD.src[q][0]); a.href = HD.src[q][1]; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.appendChild(a); ol.appendChild(li); }); el.appendChild(ol); el.appendChild(mk('p', 'lllx-note', 'Read 25 December 2026. Models and animations are toy-style interpretations and not 1:1 with real life.'));
+  })();
   var stars = null;
   var floorCv = null;
   function bakeFloor() {
@@ -218,10 +255,10 @@
     var iata = hub ? hub.iata : (isSG ? 'SIN' : ''), h = X.hash(hub ? hub.iata : code), mood = R3.airportMood(iata, h), spec = HS || {}, routes = (hub && hub.routes) || [];
     var gates = [0, 1, 2, 3, 4, 5].map(function (i) { return HS ? HS.gate(i) : String(i * 2 + 1 + (X.hash(code) % 4)); }), dest = function (i) { return routes.length ? routes[i % routes.length] : ''; };
     var rows = routes.length ? routes.slice(0, 6).map(function (r, i) { return [r, gates[i % 6]]; }) : gates.map(function (g) { return ['Boarding gate', g]; });
-    return { mood: mood, camPitch: .2, camDist: 8.4, camBox: [null, null, -5.3, null], solids3: R3.airportSolids(isSG, !!spec.hasLandmark), scene3d: function (k) {
-      return R3.airport(k, { hub: iata, code: code, isSG: isSG, iata: ap.iata, name: ap.name, city: ap.city || c.name, flag: c.flag, accent: accent, hash: h, mood: mood, roof: spec.roof || ['wave', 'arch', 'glass', 'lattice', 'ribs', 'sails', 'dome'][h % 7], floor: HS ? HS.floor : null, gates: gates, dest: dest, rows: rows }); } };
+    return { mood: mood, camPitch: HL ? HL.pitch : .2, camDist: HL ? HL.dist : 8.4, camYaw: HL ? HL.yaw : 0, camBox: [null, null, -5.3, null], solids3: R3.airportSolids(isSG, !!spec.hasLandmark, iata), scene3d: function (k) {
+      return R3.airport(k, { hub: iata, code: code, isSG: isSG, iata: ap.iata, name: ap.name, city: ap.city || c.name, flag: c.flag, accent: accent, hash: h, mood: mood, roof: spec.roof || ['wave', 'arch', 'glass', 'lattice', 'ribs', 'sails', 'dome'][h % 7], floor: HS ? HS.floor : null, gates: gates, dest: dest, rows: rows, place: HD ? HD.place : '', cleared: function () { return !!(pass && pass.cleared); } }); } };
   }
-  var roam = X.Roam.create(Object.assign({ canvas: $('at-canvas'), host: $('at-stage'), world: { w: W, h: H }, start: { x: gate.x + 60, y: gate.y + 20 }, bounds: function (x, y) { return x > 20 && x < W - 20 && y > 210 && y < H - 20; }, solids: solids, npcs: npcs, spots: spots, drawBack: drawBack, items: itemsF }, room3d()));
+  var roam = X.Roam.create(Object.assign({ canvas: $('at-canvas'), host: $('at-stage'), world: { w: W, h: H }, start: HL ? HL.start : { x: gate.x + 60, y: gate.y + 20 }, bounds: function (x, y) { return x > 20 && x < W - 20 && y > 210 && y < H - 20; }, solids: solids, npcs: npcs, spots: spots, drawBack: drawBack, items: itemsF }, room3d()));
   if (landed) drawShop();
   window.LLL_TERMINAL = { code: code, roam: roam };
 })();
