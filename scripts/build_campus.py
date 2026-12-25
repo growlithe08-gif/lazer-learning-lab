@@ -31,7 +31,7 @@ wings = []
 for n in range(1, 22):
     w = W[n]; d = D[w[2]]
     wings.append({'number': n, 'name': w[1], 'home': home(n), 'directoryAnchor': 'wing-directory-%d' % n,
-                  'district': d[0], 'districtName': d[1], 'color': w[3], 'shade': shade(w[3]), 'glyph': w[4]})
+                  'district': d[0], 'districtName': d[1], 'color': w[3], 'accent': C.ACCENT[d[0]], 'shade': shade(w[3]), 'glyph': w[4]})
 idx['wings'] = wings + [visitor]
 have = {r['file'] for r in idx['rooms']}
 for f, n in C.ROOM_WING.items():
@@ -64,7 +64,7 @@ for n in rooms_by:  # rooms in the wing in the order the map lists them
     rooms_by[n].sort(key=lambda r: order.index(r['file'][:-5]) if r['file'][:-5] in order else 999)
 
 # ---- campus-map.js: districts, wings, Deans and Directors, hooks, every room per wing (for the entrance panel)
-camp = {'districts': [{'n': d[0], 'roman': ROMAN[d[0]], 'name': d[1], 'tagline': d[2], 'color': d[3], 'wings': d[4],
+camp = {'districts': [{'n': d[0], 'roman': ROMAN[d[0]], 'name': d[1], 'tagline': d[2], 'color': d[3], 'accent': C.ACCENT[d[0]], 'trail': [C.TRAILS[d[0]][0], [f for f in C.TRAILS[d[0]][1] if f in C.ROOM_WING]], 'wings': d[4],
                        'dean': dict(zip(('name', 'role', 'outfit', 'hat', 'coat', 'trim', 'prop', 'line'), C.DEANS[d[0] - 1][1:]))} for d in C.DISTRICTS],
         'wings': [{'n': w[0], 'name': w[1], 'district': w[2], 'color': w[3], 'shade': shade(w[3]), 'glyph': w[4], 'kicker': w[5], 'subtitle': w[6], 'hook': w[7],
                    'home': w[8], 'entrance': home(w[0]),

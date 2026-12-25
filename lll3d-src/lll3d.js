@@ -143,7 +143,7 @@ function roam(opts) {
   const Dlg = X.Roam.Dialogue, dlg = Dlg(host);
   const prompt = document.createElement('button'); prompt.type = 'button'; prompt.className = 'lllx-prompt'; prompt.hidden = true; host.appendChild(prompt);
   const live = document.createElement('div'); live.className = 'lllx-sr'; live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); host.appendChild(live);
-  const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'W/S or ↑↓ walk · A/D step aside · ← → or drag to turn · Shift to run · E to talk'; host.appendChild(hint);
+  const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'W/S or ↑↓ walk · A/D step aside · Q/E, ← → or drag to turn · Shift to run · E near a person or sign to talk'; host.appendChild(hint);
   host.classList.add('lll3d-on');
   if (host.parentNode && !host.parentNode.querySelector('.lll3d-note')) { const nt = document.createElement('p'); nt.className = 'lll3d-note'; nt.setAttribute('role', 'note'); nt.textContent = 'Toy-style room: models and animations are not 1:1 with real life.'; host.after(nt); }
   {
@@ -159,6 +159,7 @@ function roam(opts) {
     } else if (opts.weather) {
       try { if (localStorage.getItem('lll_season') === 'off') { const sb = document.createElement('button'); sb.type = 'button'; sb.textContent = 'Snow: off'; sb.addEventListener('click', () => { try { localStorage.removeItem('lll_season'); } catch (e) {} location.reload(); }); bar.appendChild(sb); } } catch (e) {}
     }
+    const rb = document.createElement('button'); rb.type = 'button'; rb.textContent = 'Reset camera'; rb.addEventListener('click', () => { camS.yaw = P.heading + Math.PI; camS.pitch = opts.camPitch || 0.45; camS.dist = opts.camDist || 7.2; cv.focus({ preventScroll: true }); }); bar.appendChild(rb);
     host.appendChild(bar);
   }
   const solids = (opts.solids || []).concat(opts.solids3 || []);   // solids3 / bounds3: furniture and floor area that exist only in the 3D room
@@ -206,7 +207,7 @@ function roam(opts) {
   let snow = null;
   if (SNOW) { snow = R1.snowfall(); scene.add(snow); R1.U.uSnow.value = RM ? 1 : 0.12; }
   const occRay = new THREE.Raycaster(); var tmpV = new THREE.Vector3();
-  const camS = { yaw: opts.camYaw || 0, pitch: opts.camPitch || 0.45, dist: opts.camDist || 7.2, minD: 3.5, maxD: 13 };
+  const camS = { yaw: opts.camYaw || 0, pitch: opts.camPitch || 0.45, dist: opts.camDist || 7.2, minD: 3.5, maxD: opts.maxDist || 13 };
   let camPos = null;
 
   const ctx = { THREE, scene, toV, PX, W, H, kit, paint, toon, label, avatar, PAL, WING_COLORS, RM, renderer, tickers: [], key, camera, occluders: [], signs: [], gradient, solids };
@@ -216,7 +217,7 @@ function roam(opts) {
   ctx.build = BK.build; ctx.bake = BK.bake; ctx.lamp = lampMat; ctx.halo = R1.halo;
   ctx.cutaways = [];   // R2 enclosed rooms: { o, show(cameraPosition) }: walls and roofs step aside when the camera passes outside them
   ctx.fx = { tier: R1.tier(), snow: SNOW, U: R1.U, glowMat: R1.glowMat, rock: R1.rock, leafCards: R1.leafCards, godRays: R1.godRays, plankton: R1.plankton,
-    surface: R1.surface, mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
+    surface: R1.surface, water: (a, b, o, l) => R1.waterMat(scene.fog, a, b, o, l, RM), mirror: (w, d, c) => R1.mirror(w, d, c, renderer) };
   ctx.room = makeRoom(ctx, R1, gradient, lampMat); makeStd(ctx, R1);
   /* T12 click momentum: balls you can kick by walking into them, or flick by clicking. They roll, slow down and bounce off walls. */
   const balls = [];
@@ -242,6 +243,8 @@ function roam(opts) {
       const v = toV(b.x, b.y); b.g.position.set(v.x, v.y + b.r, v.z);
     });
   }
+  /* T38: one still picture of the scene through any camera (the isometric campus map is made this way) */
+  ctx.capture = (cam, w, h) => { const hide = [player, player && player.userData.blob, playerMarker].concat(npcObjs.map(o => o.a), spotObjs.map(o => o.ring), spotObjs.map(o => o.tag)).filter(Boolean), was = hide.map(o => o.visible); hide.forEach(o => { o.visible = false; }); const pr = renderer.getPixelRatio(), sz = renderer.getSize(new THREE.Vector2()); renderer.setPixelRatio(1); renderer.setSize(w, h, false); renderer.setRenderTarget(null); outline.render(scene, cam); const u = cv.toDataURL('image/png'); renderer.setPixelRatio(pr); renderer.setSize(sz.x, sz.y, false); hide.forEach((o, i) => { o.visible = was[i]; }); return u; };
   ctx.backdrop = (kind, o) => backdrop(ctx, kind, Object.assign({ horizon: mood.horizon }, o || {}));
 
   // player and residents
@@ -283,7 +286,7 @@ function roam(opts) {
   function stepMove(dt) {
     let ix = 0, iy = 0;
     // T34 controls: arrows and Q/R turn the camera smoothly while held; A/D step aside; W/S and up/down walk; Shift runs
-    const turn = ((keys.ArrowLeft || keys.q) ? 1 : 0) - ((keys.ArrowRight || keys.r) ? 1 : 0);
+    const turn = ((keys.ArrowLeft || keys.q) ? 1 : 0) - ((keys.ArrowRight || keys.r || keys.e) ? 1 : 0);
     if (turn) { camS.yaw += turn * 2.1 * dt; hint.classList.add('gone'); }
     if (keys.a) ix -= 1; if (keys.d) ix += 1; if (keys.ArrowUp || keys.w) iy += 1; if (keys.ArrowDown || keys.s) iy -= 1;
     let dx = 0, dy = 0;
@@ -381,6 +384,7 @@ function roam(opts) {
       if (b[2] != null && cp.z < b[2] && dz < 0) u = Math.min(u, (b[2] - pv.z) / dz); if (b[3] != null && cp.z > b[3] && dz > 0) u = Math.min(u, (b[3] - pv.z) / dz);
       if (u < 1) { u = Math.max(0.12, u); cp.x = pv.x + dx * u; cp.z = pv.z + dz * u; cp.y = Math.min(cp.y + (1 - u) * 1.1, pv.y + 1.1 + camS.dist * 0.42); }
     }
+    if (opts.groundY) cp.y = Math.max(cp.y, ground(cp.x * PX + W / 2, cp.z * PX + H / 2) + 0.8);   // never inside a hillside
     if (!camPos || RM) camPos = cp.clone(); else camPos.lerp(cp, Math.min(1, dt * 6));
     camera.position.copy(camPos); camera.lookAt(look); scene.userData.dome.position.set(camPos.x, 0, camPos.z);
     ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
@@ -412,7 +416,13 @@ function roam(opts) {
     return { kind: 'ground', x, y };
   }
   cv.style.touchAction = 'none';
-  cv.addEventListener('pointerdown', e => { if (dlg.isOpen()) return; drag = { x: e.clientX, y: e.clientY, moved: 0, id: e.pointerId }; try { cv.setPointerCapture(e.pointerId); } catch (_) {} cv.focus({ preventScroll: true }); });
+  /* two fingers: pinch to zoom */
+  const tp = new Map(); let pin = 0;
+  const gap = () => { const a = [...tp.values()]; return a.length < 2 ? 0 : Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); };
+  cv.addEventListener('pointerdown', e => { tp.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (tp.size === 2) { pin = gap(); drag = null; } }, true);
+  cv.addEventListener('pointermove', e => { if (!tp.has(e.pointerId)) return; tp.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (tp.size === 2 && pin) { const g = gap(); camS.dist = Math.max(camS.minD, Math.min(camS.maxD, camS.dist * pin / (g || pin))); pin = g; } }, true);
+  ['pointerup', 'pointercancel'].forEach(n => cv.addEventListener(n, e => { tp.delete(e.pointerId); pin = 0; }, true));
+  cv.addEventListener('pointerdown', e => { if (dlg.isOpen() || tp.size > 1) return; drag = { x: e.clientX, y: e.clientY, moved: 0, id: e.pointerId }; try { cv.setPointerCapture(e.pointerId); } catch (_) {} cv.focus({ preventScroll: true }); });
   cv.addEventListener('pointermove', e => {
     if (!drag || drag.id !== e.pointerId) return;
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.moved += Math.abs(dx) + Math.abs(dy); drag.x = e.clientX; drag.y = e.clientY;
@@ -436,7 +446,7 @@ function roam(opts) {
   cv.addEventListener('keydown', e => {
     const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
     if (dlg.isOpen()) return;
-    if (/^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown|w|a|s|d|q|r|Shift)$/.test(k)) { keys[k] = true; e.preventDefault(); hint.classList.add('gone'); }
+    if (/^(ArrowLeft|ArrowRight|ArrowUp|ArrowDown|w|a|s|d|q|r|Shift)$/.test(k) || (k === 'e' && !near)) { keys[k] = true; e.preventDefault(); hint.classList.add('gone'); }
     else if (k === 'e' || k === 'Enter' || k === ' ') { e.preventDefault(); if (near) use(near); }
   });
   cv.addEventListener('keyup', e => { const k = e.key.length === 1 ? e.key.toLowerCase() : e.key; delete keys[k]; });

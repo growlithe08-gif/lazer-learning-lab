@@ -3675,6 +3675,11 @@ const PATCH_NOTES = [
       "Beam finds people by any of their names. Ask for Terry Bollea, Cassius Clay or Peter Gene Hernandez and Beam opens the right card.",
       "Beam now answers from passages of the Lab’s own records and links the room each one comes from: NASCAR champions through 2026, the 2026 season finale at Yas Marina, 324 mythological figures, Christmas characters and songs, 195 countries and the elements. If the Lab does not hold something, Beam says so.",
       "Beam’s links to the newer rooms work again. They had been left out of its answers.",
+      "The Campus Walk is now a real 3D campus on a hill, with terraced lawns, stone steps and ramps, a pond with a bridge, a canteen, bicycle racks and all 21 wing buildings. Each Wing Director waits at their own door, and a District Dean stands at each of the five archways.",
+      "The Campus Map is a new isometric picture of that same campus. Choose a district and its ground lights up in its own colour while the others dim; choose a wing to see every room in it. A search finds wings, rooms and people.",
+      "Each of the 21 wings has its own short entrance scene of about a second, from a racing line to theatre curtains. A tap, a click or Esc skips it, and it stays off when your device asks for reduced motion.",
+      "The policy page now sets out trademarks and independence, how to ask for a photograph to be corrected or removed, what the health, chemistry and simulator pages are for, and how your data is handled.",
+      "Fixed: the anatomy atlas search could miss bones, organs, muscles and skin parts on the published site.",
       "The sky in every 3D room shows its true colours again; it had been covered by a flat navy layer. Wood, stone and metal have a finer, calmer grain.",
       "The Dictionary now lists all 195 countries and all 88 constellations. Turkey had been left out because the bird has the same name, and the Lynx constellation because of the cat; each now has its own entry.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."

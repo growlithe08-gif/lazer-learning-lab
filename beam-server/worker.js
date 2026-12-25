@@ -2,7 +2,25 @@
  * Set ANTHROPIC_API_KEY using `wrangler secret put ANTHROPIC_API_KEY`.
  * Configure ALLOWED_ORIGIN, SITE_ORIGIN, MODEL and optionally TURNSTILE_SECRET.
  * Do not put provider credentials in browser JavaScript. */
-const cors=(origin,allowed)=>({'Access-Control-Allow-Origin':origin===allowed?origin:'null','Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin','Cache-Control':'no-store'});
+/* Origins come only from the ALLOWED_ORIGIN variable: one address, or several separated by commas. A wildcard or a plain http address is ignored. */
+const allowList=v=>String(v||'').split(',').map(x=>x.trim().replace(/\/$/,'')).filter(x=>/^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(x));
+/* Questions per visitor address and minute. The RATE_LIMITER binding (see wrangler.toml) counts across the whole network; without it, this small counter still slows one busy sender. */
+const hits=new Map();
+async function limited(req,env){
+ const ip=req.headers.get('CF-Connecting-IP')||'unknown';
+ if(env.RATE_LIMITER&&typeof env.RATE_LIMITER.limit==='function'){const r=await env.RATE_LIMITER.limit({key:ip});return !r.success;}
+ const max=Math.max(1,Number(env.RATE_PER_MINUTE)||12),now=Date.now(),a=(hits.get(ip)||[]).filter(t=>now-t<60000);
+ if(hits.size>5000)hits.clear();
+ if(a.length>=max){hits.set(ip,a);return true;}
+ a.push(now);hits.set(ip,a);return false;
+}
+/* The body is read piece by piece and dropped as soon as it passes the cap, whatever Content-Length claims. */
+async function boundedText(req,max){
+ if(!req.body)return '';const rd=req.body.getReader(),parts=[];let n=0;
+ for(;;){const {done,value}=await rd.read();if(done)break;n+=value.byteLength;if(n>max){await rd.cancel().catch(()=>{});return null;}parts.push(value);}
+ const all=new Uint8Array(n);let o=0;for(const p of parts){all.set(p,o);o+=p.length;}return new TextDecoder().decode(all);
+}
+const cors=(origin,ok)=>({...(ok?{'Access-Control-Allow-Origin':origin}:{}),'X-Content-Type-Options':'nosniff','Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin','Cache-Control':'no-store'});
 const json=(data,status,headers)=>new Response(JSON.stringify(data),{status,headers:{...headers,'Content-Type':'application/json; charset=utf-8'}});
 /* RAG-CORE-START (generated copy in beam-server/worker.js: edit beam-rag.js only) */
   const RAG = (function () {
@@ -67,13 +85,16 @@ function visitContext(c){
  return [room&&'Room: '+room,subject&&'Talking about: '+subject].filter(Boolean).join('; ');
 }
 export default {async fetch(req,env){
- const origin=req.headers.get('Origin')||'',allowed=(env.ALLOWED_ORIGIN||'').replace(/\/$/,'');
- const h=cors(origin,allowed);
- if(req.method==='OPTIONS')return new Response(null,{status:204,headers:h});
+ const origin=req.headers.get('Origin')||'',ok=allowList(env.ALLOWED_ORIGIN).includes(origin);
+ const h=cors(origin,ok);
+ if(req.method==='OPTIONS')return new Response(null,{status:ok?204:403,headers:h});
  if(req.method!=='POST')return json({error:'Method not allowed'},405,h);
- if(!allowed||origin!==allowed)return json({error:'Origin not permitted'},403,h);
+ if(!ok)return json({error:'Origin not permitted'},403,h);
  const size=Number(req.headers.get('Content-Length')||0);if(size>18000)return json({error:'Request too large'},413,h);
- let body;try{body=await req.json()}catch{return json({error:'Invalid JSON'},400,h)}
+ if(await limited(req,env))return json({error:'Too many questions at once. Please wait a minute.'},429,{...h,'Retry-After':'60'});
+ const raw=await boundedText(req,18000);if(raw===null)return json({error:'Request too large'},413,h);
+ let body;try{body=JSON.parse(raw)}catch{return json({error:'Invalid JSON'},400,h)}
+ if(!body||typeof body!=='object'||Array.isArray(body))return json({error:'Invalid JSON'},400,h);
  const question=String(body.question||'').trim().slice(0,1000);if(!question)return json({error:'Please enter a question'},400,h);
  if(!env.ANTHROPIC_API_KEY||!env.SITE_ORIGIN)return json({error:'Beam server is not configured'},503,h);
  if(env.TURNSTILE_SECRET){

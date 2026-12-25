@@ -12,7 +12,7 @@
   if (!w) { unhide(); return; }
   var dist = C.districts[w.district - 1];
   /* T33-P3 council default: page chips and accents follow the district colour */
-  d.style.setProperty('--lll-dist', dist.color);
+  d.style.setProperty('--lll-dist', dist.color); d.style.setProperty('--lll-dist-accent', dist.accent);
   var page = decodeURIComponent(location.pathname.split('/').pop() || 'index.html');
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var pad = function (n) { return (n < 10 ? '0' : '') + n; };

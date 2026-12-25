@@ -18,3 +18,12 @@
 .cw-bar label{min-width:0;max-width:100%}
 .cw-bar select{min-width:0;max-width:100%;box-sizing:border-box}
 @media (max-width:520px){.cw-bar label{display:flex;flex-direction:column;align-items:stretch;width:100%}.cw-bar select{width:100%}}
+/* T38 */
+.cw-3d #cw-cv{display:block;width:100%;height:100%}
+.cw-maplink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(216,180,106,.5);border-radius:12px;color:#ffe7b8;text-decoration:none;font-weight:600}
+.cw-out{width:min(100%,1180px);margin:0 auto 10px;color:#cdd6ea;min-height:1.4em}
+.cw-places #cw-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 26px}
+.cw-group{border-top:3px solid var(--da,#d8b46a);padding-top:10px}.cw-group h3{margin:0 0 6px;font-size:1.02rem;color:#fff3d6}.cw-group p{margin:0 0 6px}
+.cw-places .cw-group ul{columns:auto;list-style:none;padding:0;margin:0}.cw-group li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;min-height:44px}.cw-group a{padding:8px 0}
+.cw-meet{min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--da,#d8b46a);background:transparent;color:#cdd6ea;font:500 .8rem/1 inherit;font-family:inherit;cursor:pointer}
+body:has(.cw-3d) .lx-band,body:has(.cw-3d) .cast-hi{display:none!important}

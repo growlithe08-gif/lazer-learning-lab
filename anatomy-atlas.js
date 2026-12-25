@@ -11,8 +11,12 @@
     parts.push({ n: name, s: sys, r: region || '', t: text || '', src: src });
   }
   function fromData() {
+    var lists = {
+      BONES: typeof BONES !== 'undefined' ? BONES : [], ORGANS: typeof ORGANS !== 'undefined' ? ORGANS : [],
+      MUSCLES: typeof MUSCLES !== 'undefined' ? MUSCLES : [], SKIN_PARTS: typeof SKIN_PARTS !== 'undefined' ? SKIN_PARTS : []
+    };
     ['BONES', 'ORGANS', 'MUSCLES', 'SKIN_PARTS'].forEach(function (nm) {
-      var arr; try { arr = eval(nm); } catch (e) { return; }   // top-level const arrays of anatomy-data.js
+      var arr = lists[nm];   // top-level const arrays of anatomy-data.js, by name: the site's security policy forbids eval
       (arr || []).forEach(function (p) {
         var systems = p.systems || (nm === 'BONES' ? ['skeletal'] : nm === 'MUSCLES' ? ['muscular'] : nm === 'SKIN_PARTS' ? ['integumentary'] : []);
         systems.forEach(function (s) { add(p.name, s, p.region, p.text, 'model'); });

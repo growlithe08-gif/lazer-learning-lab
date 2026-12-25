@@ -85,7 +85,7 @@ float r1caustic(vec2 p, float t){ float c = 0.0; vec2 q = p;
 const PATTERN = { wood: 1, stone: 2, stoneDark: 2, rock: 2, rockDark: 2, roof: 4, path: 3, turf: 5, grass: 5, leaf: 6, leafDark: 6, petal: 10, petal2: 10, bloom: 10, soil: 5, trunk: 1, metal: 7, iron: 7, sand: 5, snow: 2, aquabed: 8, abyss: 2,   // abyss: deep-sea floor, no sunlight caustics
   cloth: 9, cloth2: 9, cloth3: 9, outfitA: 9, outfitB: 9, panel: 10, paint: 10, white: 10, accent: 10, pot: 10, paper: 10, tile: 10, lacquer: 10, enamel: 10, body: 10, cap: 10, bread: 10, food: 10, shoe: 10, wax: 10,
   fur: 11, fur2: 11, fur3: 11, hair: 11, gold: 12, copper: 12, floor: 13,
-  mossrock: 14, timber: 1, bark: 1, shingle: 4, steel: 7, moss: 5, rope: 9, cane: 1, tyre: 10, flag: 15 };
+  mossrock: 14, timber: 1, bark: 1, shingle: 4, steel: 7, moss: 5, rope: 9, cane: 1, tyre: 10, flag: 15, brick: 16 };
 const WINDY = { leaf: 0.03, leafDark: 0.03, petal: 0.03, petal2: 0.03, bloom: 0.02 };
 
 /* Highlights on lit surfaces roll off below 1.0, so colours stay rich in strong light and only lamps and flames (drawn above 1.0) reach the glow pass. */
@@ -143,6 +143,8 @@ export function surface(mat, role) {
             return 0.5 + 0.8 * (r1n(vec3(p.x * 30.0, p.y * 7.0, p.z * 30.0)) - 0.5) + 0.3 * (r1n(p * 5.0) - 0.5);
           #elif R1P == 12
             return 0.5 + 0.5 * (r1n(p * 15.0) - 0.5) + 0.25 * (r1n(p * 48.0) - 0.5);
+          #elif R1P == 16
+            { vec2 q = abs(vR1N.y) > 0.6 ? p.xz * vec2(1.7, 3.6) : vec2((p.x + p.z) * 1.7, p.y * 3.6); q.x += 0.5 * mod(floor(q.y), 2.0); vec2 f = fract(q); float m = smoothstep(0.0, 0.07, f.x) * smoothstep(1.0, 0.93, f.x) * smoothstep(0.0, 0.14, f.y) * smoothstep(1.0, 0.86, f.y); return m * (0.82 + 0.18 * r1n(vec3(floor(q) * 1.7, 3.0)) ) * (0.92 + 0.08 * r1n(p * 14.0)); }
           #elif R1P == 15
             return smoothstep(0.03, 0.14, r1flag(p.xz * 0.95)) * (0.86 + 0.14 * r1n(p * 8.0));
           #elif R1P == 14
@@ -179,6 +181,9 @@ export function surface(mat, role) {
               diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.13, 0.24, 0.06) * (0.75 + 0.7 * r1n(vR1P * 17.0)), mossy * 0.8);
             }
           #endif
+          #if R1P == 16
+            diffuseColor.rgb *= mix(0.68, 1.06, h);
+          #endif
           #if R1P == 15
             { vec2 fi = floor(vR1P.xz * 0.95); diffuseColor.rgb *= mix(0.6, 1.0, h) * (0.9 + 0.2 * r1n(vec3(vR1P.xz * 0.6, 3.0))) * mix(vec3(1.0), vec3(1.05, 0.98, 0.88), r1n(vec3(fi, 5.0))); }
           #endif
@@ -207,7 +212,7 @@ export function surface(mat, role) {
           vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition), n0 = normal;
           vec3 r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
           vec3 grad = sign(det) * (dFdx(hh) * r1 + dFdy(hh) * r2);
-          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : pid === 9 ? '0.012' : pid === 10 ? '0.035' : pid === 11 ? '0.035' : pid === 12 ? '0.014' : pid === 13 ? '0.05' : pid === 14 ? '0.5' : pid === 15 ? '0.35' : '0.45'};
+          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : pid === 9 ? '0.012' : pid === 10 ? '0.035' : pid === 11 ? '0.035' : pid === 12 ? '0.014' : pid === 13 ? '0.05' : pid === 14 ? '0.5' : pid === 15 || pid === 16 ? '0.35' : '0.45'};
           k *= 1.0 - smoothstep(7.0, 22.0, length(vViewPosition));                      // fine relief fades with distance, so it never shimmers
           normal = normalize(abs(det) * n0 - grad * k);
         }`)
@@ -363,4 +368,20 @@ let HT = null;
 export function halo(color, size, opacity) {
   if (!HT) { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 2, 64, 64, 63); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.35, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); HT = new THREE.CanvasTexture(c); }
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: HT, color: new THREE.Color(color), transparent: true, opacity: opacity == null ? 0.4 : opacity, blending: THREE.AdditiveBlending, depthWrite: false })); s.scale.set(size, size, 1); return s;
+}
+
+/* ---------- T38: living water: drifting ripple lines, a sky sheen at low angles, and the scene's own haze ---------- */
+const WTV = 'varying vec3 vP; varying float vD; uniform float uTime; uniform float uAmp; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); w.y += uAmp * (sin(w.x * 1.3 + uTime * 1.1) + sin(w.z * 1.7 - uTime * 0.9)); vP = w.xyz; vec4 m = viewMatrix * w; vD = -m.z; gl_Position = projectionMatrix * m; }';
+const WTF = `uniform float uTime; uniform vec3 uA; uniform vec3 uB; uniform float uO; uniform vec3 uF; uniform vec2 uFR; uniform float uL; varying vec3 vP; varying float vD;
+  float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+  float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1.0, 0.0)), f.x), mix(h(i + vec2(0.0, 1.0)), h(i + vec2(1.0, 1.0)), f.x), f.y); }
+  void main(){ vec2 p = vP.xz; float a = n(p * 0.4 + uTime * 0.1), b = n(p * 1.2 + vec2(uTime * 0.3, -uTime * 0.22) + a * 2.0), c = n(p * 1.2 - vec2(uTime * 0.26, uTime * 0.2) + 7.0);
+    float line = smoothstep(0.07, 0.0, abs(b - c)); vec3 v = normalize(cameraPosition - vP); float fr = pow(1.0 - clamp(v.y, 0.0, 1.0), 2.5);
+    vec3 col = mix(uA, uB, a * 0.55 + fr * 0.35) + line * uL * vec3(0.4, 0.5, 0.52); float f = smoothstep(uFR.x, uFR.y, vD);
+    gl_FragColor = vec4(mix(col, uF, f), min(1.0, uO + fr * 0.12 + line * 0.15));
+    #include <colorspace_fragment>
+  }`;
+export function waterMat(fog, a, b, o, line, still) {
+  const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, uniforms: { uTime: U.uTime, uAmp: { value: still ? 0 : 0.012 }, uA: { value: new THREE.Color(a) }, uB: { value: new THREE.Color(b) }, uO: { value: o == null ? 0.8 : o }, uL: { value: line == null ? 0.6 : line }, uF: { value: fog.color }, uFR: { value: new THREE.Vector2(fog.near, fog.far) } }, vertexShader: WTV, fragmentShader: WTF });
+  m.userData.outlineParameters = { visible: false }; return m;
 }

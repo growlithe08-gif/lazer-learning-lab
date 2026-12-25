@@ -1,301 +1,111 @@
-/* T33-P2 wing scenes: one entry animation for each of the 21 wings, drawn on a canvas for about a second.
-   The Hall of Doors (atrium-doors.js) plays a wing's scene before it opens the wing; wing-entry.js plays it the first time a visitor
-   reaches any page of that wing in a tab session. Every scene ends on its own wing's shade (END, written by scripts/build_campus.py),
-   so the page that opens next starts from the same colour. */
+/* T38 wing entrances: one short scene for each of the 21 wings, drawn on a canvas in about a second (0.9 to 1.2 s).
+   The Hall of Doors, the Campus Map and Campus Walk play a wing's scene before they open it (atrium-doors.js); wing-entry.js plays it the first time a
+   visitor reaches any page of that wing in a tab session, and never between two rooms of the same wing.
+   Every scene has a small pull-back, a main move with slow in and slow out, something that carries on moving, and one pool of light. Each ends on its
+   own wing's dark shade (END, written by scripts/build_campus.py), never on white. A tap, click or Esc skips it, and reduced motion skips all of them. */
 (function () {
   'use strict';
-  const TAU = Math.PI * 2, ease = t => 1 - Math.pow(1 - t, 3), rnd = (a, b) => a + Math.random() * (b - a);
+  const TAU = Math.PI * 2, PI = Math.PI;
   const END = { 1: '#1a3547', 2: '#1e3b43', 3: '#213e40', 4: '#1e432d', 5: '#333d24', 6: '#4b3816', 7: '#2e2041', 8: '#40212c', 9: '#46351b', 10: '#1d2f44', 11: '#204036', 12: '#214024', 13: '#3c3d24', 14: '#43231e', 15: '#412032', 16: '#2e3928', 17: '#443c1d', 18: '#473c1a', 19: '#4b3516', 20: '#3e232e', 21: '#323b26' };
+  const cl = v => Math.max(0, Math.min(1, v)), io = t => { t = cl(t); return t * t * t * (t * (t * 6 - 15) + 10); }, out = t => 1 - Math.pow(1 - cl(t), 3), seg = (k, a, b) => cl((k - a) / (b - a));
+  /* anticipation: a short pull-back, then slow in and slow out, with a small settle past the mark */
+  const act = (k, a, b) => { const t = seg(k, a, b); return t < 0.14 ? -0.045 * Math.sin(PI * t / 0.14) : io((t - 0.14) / 0.72) + (t > 0.86 ? 0.02 * Math.sin(PI * (t - 0.86) / 0.14) : 0); };
+  const rand = s => () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+  function bg(g, W, H, a, b) { const q = g.createLinearGradient(0, 0, 0, H); q.addColorStop(0, a); q.addColorStop(1, b); g.fillStyle = q; g.fillRect(0, 0, W, H); }
+  function glow(g, x, y, r, c, a) { if (a <= 0 || r <= 0) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, c); q.addColorStop(1, c.replace(/[\d.]+\)$/, '0)')); g.globalAlpha = cl(a); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); g.globalAlpha = 1; }
+  function vig(g, W, H, a) { const q = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.3, W / 2, H / 2, Math.hypot(W, H) * 0.56); q.addColorStop(0, 'rgba(4,6,12,0)'); q.addColorStop(1, 'rgba(4,6,12,' + (a == null ? 0.72 : a) + ')'); g.fillStyle = q; g.fillRect(0, 0, W, H); }
+  function line(g, p, c, w) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); p.forEach((q, i) => (i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.stroke(); }
+  /* a line that draws itself: t from 0 to 1 */
+  function trace(g, p, t, c, w) { if (t <= 0) return p[0]; let L = 0; const d = []; for (let i = 1; i < p.length; i++) { const l = Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); d.push(l); L += l; } let left = L * cl(t), e = p[0]; g.strokeStyle = c; g.lineWidth = w; g.lineJoin = g.lineCap = 'round'; g.beginPath(); g.moveTo(p[0][0], p[0][1]); for (let i = 1; i < p.length && left > 0; i++) { const f = Math.min(1, left / d[i - 1]); e = [p[i - 1][0] + (p[i][0] - p[i - 1][0]) * f, p[i - 1][1] + (p[i][1] - p[i - 1][1]) * f]; g.lineTo(e[0], e[1]); left -= d[i - 1]; } g.stroke(); return e; }
+  function metal(g, x0, y0, x1, y1, a, b, c) { const q = g.createLinearGradient(x0, y0, x1, y1); q.addColorStop(0, a); q.addColorStop(0.45, b); q.addColorStop(1, c); return q; }
+  const BR = ['#6a4e22', '#e7c98a', '#8a6a34'];
+  function gear(g, x, y, r, n, a, c) { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = c; g.beginPath(); for (let i = 0; i < n; i++) { const s = TAU / n; [[0, r], [0.22, r * 1.13], [0.5, r * 1.13], [0.72, r]].forEach(q => g.lineTo(Math.cos((i + q[0]) * s) * q[1], Math.sin((i + q[0]) * s) * q[1])); } g.closePath(); g.moveTo(r * 0.62, 0); g.arc(0, 0, r * 0.62, 0, TAU, true); g.fill(); g.lineWidth = r * 0.1; g.strokeStyle = c; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(i * TAU / 5) * r * 0.66, Math.sin(i * TAU / 5) * r * 0.66); g.stroke(); } g.beginPath(); g.arc(0, 0, r * 0.17, 0, TAU); g.fill(); g.restore(); }
+  function leaf(g, x, y, L, a, c) { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = c; for (let i = 0; i < 11; i++) { const u = i / 11, w = L * 0.34 * Math.sin(PI * (0.12 + u * 0.85)); [-1, 1].forEach(s => { g.save(); g.translate(0, -L * u); g.rotate(s * (1.05 - u * 0.4)); g.beginPath(); g.ellipse(0, -w / 2, L * 0.034, w / 2, 0, 0, TAU); g.fill(); g.restore(); }); } g.strokeStyle = c; g.lineWidth = L * 0.016; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -L); g.stroke(); g.restore(); }
   const S = {
-    /* 01 Cosmos & Astronomy: stars stream out of the door and stretch into hyperspace lines. */
-    1: { init: (W, H) => ({ st: Array.from({ length: 360 }, () => ({ a: rnd(0, TAU), r: rnd(0, 40), z: Math.random(), c: Math.random() < 0.18 ? '#ffd27a' : (Math.random() < 0.5 ? '#9fe8ff' : '#ffffff') })) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = 'rgba(4,7,15,' + (0.3 + 0.5 * (1 - k)) + ')'; g.fillRect(0, 0, W, H);
-        const cx = x + (W / 2 - x) * ease(k), cy = y + (H / 2 - y) * ease(k), sp = 2 + 55 * k * k * k; g.lineCap = 'round';
-        s.st.forEach(q => { const r0 = q.r; q.r += sp * (0.4 + q.z) * (1 + q.r / 220); if (q.r > Math.hypot(W, H)) { q.r = rnd(0, 30); return; }
-          g.strokeStyle = q.c; g.globalAlpha = Math.min(1, 0.25 + q.r / 300); g.lineWidth = 0.6 + q.z * 1.6 * (0.5 + k);
-          g.beginPath(); g.moveTo(cx + Math.cos(q.a) * r0, cy + Math.sin(q.a) * r0); g.lineTo(cx + Math.cos(q.a) * q.r, cy + Math.sin(q.a) * q.r); g.stroke(); });
-        g.globalAlpha = 1;
-      } },
-    /* 02 Matter, Physics & Chemistry: a blueprint grid expands from the door and an atom spins up. */
-    2: { draw(g, W, H, k, x, y) {
-        g.fillStyle = '#062a4a'; g.fillRect(0, 0, W, H);
-        const sc = 1 + 5 * k * k, step = 28 * sc; g.strokeStyle = 'rgba(160,215,255,.28)'; g.lineWidth = 1;
-        for (let gx = x % step; gx < W; gx += step) { g.beginPath(); g.moveTo(gx, 0); g.lineTo(gx, H); g.stroke(); }
-        for (let gy = y % step; gy < H; gy += step) { g.beginPath(); g.moveTo(0, gy); g.lineTo(W, gy); g.stroke(); }
-        const r = 50 + 260 * ease(k), sp = performance.now() / 160 * (1 + 4 * k);
-        g.strokeStyle = '#bfe6ff'; g.lineWidth = 2;
-        for (let i = 0; i < 3; i++) { g.save(); g.translate(x, y); g.rotate(i * Math.PI / 3); g.beginPath(); g.ellipse(0, 0, r, r * 0.34, 0, 0, TAU); g.stroke();
-          g.fillStyle = '#ffd27a'; g.beginPath(); g.arc(Math.cos(sp + i * 2) * r, Math.sin(sp + i * 2) * r * 0.34, 6, 0, TAU); g.fill(); g.restore(); }
-        g.fillStyle = '#ffd27a'; g.beginPath(); g.arc(x, y, 10 + 20 * k, 0, TAU); g.fill();
-      } },
-    /* 03 Wildlife, Fossils & Natural History: fern fronds part like a forest opening and a trail of footprints walks in. */
-    3: { init: (W, H) => ({ l: Array.from({ length: 44 }, () => ({ x: rnd(0, W), y: rnd(0, H), a: rnd(0, TAU), s: rnd(30, 90), v: rnd(0.5, 1.5) })) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = '#08201c'; g.fillRect(0, 0, W, H);
-        for (let i = 0; i < 10; i++) { const t = i / 10; if (k < t * 0.8) break; const fx = W / 2 + (i % 2 ? 18 : -18), fy = H - H * 0.55 * t;
-          g.fillStyle = 'rgba(200,170,110,.75)'; g.beginPath(); g.ellipse(fx, fy, 9, 14, 0, 0, TAU); g.fill();
-          for (let d = -1; d <= 1; d++) { g.beginPath(); g.arc(fx + d * 7, fy - 17, 4, 0, TAU); g.fill(); } }
-        s.l.forEach(q => { const r = q.s * (0.6 + ease(k)), px = q.x + (q.x - W / 2) * k * 0.9, py = q.y + (q.y - H / 2) * k * 0.9;
-          g.save(); g.translate(px, py); g.rotate(q.a + k * q.v); g.fillStyle = q.v > 1 ? '#3f8f5a' : '#2f6f4a';
-          g.beginPath(); g.ellipse(0, 0, r * 0.35, r, 0, 0, TAU); g.fill(); g.strokeStyle = 'rgba(180,230,190,.5)'; g.lineWidth = 1.5;
-          g.beginPath(); g.moveTo(0, -r); g.lineTo(0, r); g.stroke(); g.restore(); });
-      } },
-    /* 04 Discovery, Computing & Innovation: circuit traces grow out of the door and light up a chip. */
-    4: { init: (W, H, x, y) => ({ t: Array.from({ length: 26 }, (_, i) => { const p = [[x, y]]; let cx = x, cy = y, d = i % 4;
-          for (let j = 0; j < 7; j++) { const L = rnd(40, 140); if (d === 0) cx += L; else if (d === 1) cy += L; else if (d === 2) cx -= L; else cy -= L; p.push([cx, cy]); d = (d + (Math.random() < 0.5 ? 1 : 3)) % 4; }
-          return p; }) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = '#071a14'; g.fillRect(0, 0, W, H); g.lineWidth = 2.5; g.lineCap = 'round';
-        s.t.forEach((p, i) => { const n = (p.length - 1) * Math.min(1, ease(k) * 1.15), j = Math.floor(n), f = n % 1;
-          g.strokeStyle = i % 3 ? '#4fd39a' : '#9ff5c8'; g.globalAlpha = 0.85; g.beginPath(); g.moveTo(p[0][0], p[0][1]);
-          for (let m = 1; m <= j; m++) g.lineTo(p[m][0], p[m][1]);
-          if (j < p.length - 1) g.lineTo(p[j][0] + (p[j + 1][0] - p[j][0]) * f, p[j][1] + (p[j + 1][1] - p[j][1]) * f);
-          g.stroke(); const e = p[Math.min(p.length - 1, Math.ceil(n))]; g.globalAlpha = 1; g.fillStyle = '#ffd27a'; g.fillRect(e[0] - 4, e[1] - 4, 8, 8); });
-        const cs = 40 + 30 * k; g.fillStyle = '#0d2a21'; g.strokeStyle = '#9ff5c8'; g.lineWidth = 2; g.fillRect(x - cs / 2, y - cs / 2, cs, cs); g.strokeRect(x - cs / 2, y - cs / 2, cs, cs);
-      } },
-    /* 05 World & Cultures: a compass rose spins while a globe grows and zooms toward you. */
-    5: { draw(g, W, H, k, x, y) {
-        g.fillStyle = 'rgba(6,22,36,' + (0.4 + 0.5 * (1 - k)) + ')'; g.fillRect(0, 0, W, H);
-        const cx = x + (W / 2 - x) * ease(k), cy = y + (H / 2 - y) * ease(k), R = 60 + Math.max(W, H) * 0.7 * k * k;
-        g.fillStyle = '#2b6f9e'; g.beginPath(); g.arc(cx, cy, R, 0, TAU); g.fill();
-        g.save(); g.beginPath(); g.arc(cx, cy, R, 0, TAU); g.clip(); g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 1.4;
-        const rot = performance.now() / 400;
-        for (let m = 0; m < 12; m++) { const ph = Math.cos(rot + m * Math.PI / 6); g.beginPath(); g.ellipse(cx, cy, Math.abs(ph) * R, R, 0, 0, TAU); g.stroke(); }
-        for (let p = -2; p <= 2; p++) { g.beginPath(); g.ellipse(cx, cy + p * R / 3, R * Math.cos(p / 3 * 1.2), R * 0.12, 0, 0, TAU); g.stroke(); }
-        g.restore();
-        g.save(); g.translate(cx, cy); g.rotate(rot * 3 * (1 + k)); g.fillStyle = '#d8b46a';
-        for (let i = 0; i < 4; i++) { g.rotate(Math.PI / 2); g.beginPath(); g.moveTo(0, -R * 1.25); g.lineTo(10, 0); g.lineTo(-10, 0); g.closePath(); g.fill(); }
-        g.restore();
-      } },
-    /* 06 Sports & Champions: stadium floodlights switch on in sequence and track lanes launch forward. */
-    6: { draw(g, W, H, k) {
-        g.fillStyle = '#040a12'; g.fillRect(0, 0, W, H);
-        const hz = H * 0.42; g.fillStyle = '#0f3d22'; g.fillRect(0, hz, W, H - hz);
-        const lanes = 8, off = (k * k * 6) % 1;
-        g.fillStyle = '#b44a2e'; g.beginPath(); g.moveTo(W * 0.44, hz); g.lineTo(W * 0.56, hz); g.lineTo(W * 1.1, H); g.lineTo(-W * 0.1, H); g.closePath(); g.fill();
-        g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 2;
-        for (let i = 0; i <= lanes; i++) { const t = i / lanes; g.beginPath(); g.moveTo(W * (0.44 + 0.12 * t), hz); g.lineTo(W * (-0.1 + 1.2 * t), H); g.stroke(); }
-        for (let j = 0; j < 10; j++) { const d = ((j / 10 + off) % 1), yy = hz + (H - hz) * d * d; g.globalAlpha = d; g.beginPath(); g.moveTo(0, yy); g.lineTo(W, yy); g.stroke(); }
-        g.globalAlpha = 1;
-        [0.12, 0.32, 0.68, 0.88].forEach((fx, i) => { const on = k > 0.1 + i * 0.12; const lx = W * fx, ly = H * 0.12;
-          g.fillStyle = '#333c48'; g.fillRect(lx - 2, ly, 4, hz - ly);
-          g.fillStyle = on ? '#fffbe8' : '#3b4452'; g.fillRect(lx - 26, ly - 14, 52, 16);
-          if (on) { const gl = g.createRadialGradient(lx, ly, 4, lx, ly + H * 0.3, H * 0.6); gl.addColorStop(0, 'rgba(255,250,220,.55)'); gl.addColorStop(1, 'rgba(255,250,220,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H); } });
-      } },
-    /* 07 People & Legacies: a lantern glows and portrait frames cascade past it. */
-    7: { init: (W, H) => ({ fr: Array.from({ length: 16 }, () => ({ x: rnd(0, W), y: rnd(-H, 0), w: rnd(50, 110), v: rnd(0.6, 1.4) })) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = '#0e0905'; g.fillRect(0, 0, W, H);
-        const lx = x + (W / 2 - x) * ease(k), ly = y + (H / 2 - y) * ease(k), R = 80 + Math.max(W, H) * k;
-        const gl = g.createRadialGradient(lx, ly, 6, lx, ly, R); gl.addColorStop(0, 'rgba(255,200,110,.95)'); gl.addColorStop(0.4, 'rgba(200,130,50,.35)'); gl.addColorStop(1, 'rgba(0,0,0,0)');
-        g.fillStyle = gl; g.fillRect(0, 0, W, H);
-        s.fr.forEach(f => { const yy = f.y + (H * 2) * k * f.v, h = f.w * 1.3;
-          g.fillStyle = '#d8b46a'; g.fillRect(f.x - 4, yy - 4, f.w + 8, h + 8); g.fillStyle = '#2a1c10'; g.fillRect(f.x, yy, f.w, h);
-          g.fillStyle = '#6b5236'; g.beginPath(); g.arc(f.x + f.w / 2, yy + h * 0.38, f.w * 0.2, 0, TAU); g.fill(); g.fillRect(f.x + f.w * 0.25, yy + h * 0.6, f.w * 0.5, h * 0.4); });
-        g.fillStyle = '#c89b4a'; g.fillRect(lx - 14, ly - 30, 28, 6); g.fillStyle = 'rgba(255,220,150,.9)'; g.fillRect(lx - 11, ly - 24, 22, 34); g.fillStyle = '#c89b4a'; g.fillRect(lx - 14, ly + 10, 28, 6);
-      } },
-    /* 08 Library, Language & Connections: book pages riffle from the centre and a scroll unrolls over the screen. */
-    8: { draw(g, W, H, k) {
-        g.fillStyle = '#1b130b'; g.fillRect(0, 0, W, H);
-        const cx = W / 2, cy = H / 2, pw = Math.min(W * 0.36, 320), ph = pw * 1.3;
-        g.fillStyle = '#5a3a22'; g.fillRect(cx - pw - 10, cy - ph / 2 - 10, pw * 2 + 20, ph + 20);
-        g.fillStyle = '#efe3c4'; g.fillRect(cx - pw, cy - ph / 2, pw * 2, ph);
-        const flips = 7;
-        for (let i = 0; i < flips; i++) { const t = Math.min(1, Math.max(0, k * 1.6 - i * 0.1)), a = t * Math.PI, w = Math.cos(a) * pw;
-          g.fillStyle = i % 2 ? '#e6d6ae' : '#f6edd6'; g.strokeStyle = 'rgba(90,58,34,.4)';
-          g.beginPath(); g.moveTo(cx, cy - ph / 2); g.lineTo(cx + w, cy - ph / 2 - Math.sin(a) * 18); g.lineTo(cx + w, cy + ph / 2 - Math.sin(a) * 18); g.lineTo(cx, cy + ph / 2); g.closePath(); g.fill(); g.stroke(); }
-        const u = Math.max(0, (k - 0.5) / 0.5), sh = H * ease(u);
-        if (u > 0) { g.fillStyle = '#f1e6cc'; g.fillRect(0, 0, W, sh); g.fillStyle = '#8a5a2b'; g.fillRect(0, sh - 10, W, 20); }
-      } },
-    /* 09 At the Table: a hearth glows warm and steam rises and shimmers up the screen. */
-    9: { init: (W, H) => ({ p: Array.from({ length: 70 }, () => ({ x: rnd(W * 0.25, W * 0.75), y: rnd(H * 0.6, H), r: rnd(18, 60), v: rnd(0.4, 1.2), ph: rnd(0, 6) })) }),
-      draw(g, W, H, k, x, y, s) {
-        const gl = g.createLinearGradient(0, H, 0, 0); gl.addColorStop(0, '#7a2e0c'); gl.addColorStop(0.35 + 0.3 * k, '#2a1206'); gl.addColorStop(1, '#120804');
-        g.fillStyle = gl; g.fillRect(0, 0, W, H);
-        const em = g.createRadialGradient(W / 2, H, 10, W / 2, H, H * (0.4 + 0.6 * k)); em.addColorStop(0, 'rgba(255,170,70,.9)'); em.addColorStop(1, 'rgba(255,120,40,0)');
-        g.fillStyle = em; g.fillRect(0, 0, W, H);
-        s.p.forEach(q => { const yy = q.y - H * 1.2 * k * q.v, xx = q.x + Math.sin(k * 8 + q.ph) * 30;
-          g.fillStyle = 'rgba(255,240,225,' + (0.08 + 0.12 * (1 - k)) + ')'; g.beginPath(); g.arc(xx, yy, q.r * (1 + k), 0, TAU); g.fill(); });
-      } },
-    /* 10 Earth, Oceans & Climate: layers of ocean swell rise and the sun sinks below the waves. */
-    10: { draw(g, W, H, k) {
-        const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#0a1830'); sky.addColorStop(1, '#1d4f7a'); g.fillStyle = sky; g.fillRect(0, 0, W, H);
-        g.fillStyle = 'rgba(255,236,190,' + (0.85 * (1 - k)) + ')'; g.beginPath(); g.arc(W * 0.76, H * (0.2 + 0.4 * k), 36, 0, TAU); g.fill();
-        const t = performance.now() / 600;
-        ['#2a6fa8', '#1f5a8f', '#174a7a', '#123c66'].forEach((c, i) => { const lvl = H * (1.05 - ease(k) * (0.55 + i * 0.15)); g.fillStyle = c; g.beginPath(); g.moveTo(0, H);
-          for (let px = 0; px <= W + 16; px += 16) g.lineTo(px, lvl + Math.sin(px / 90 + t * (1 + i * 0.3) + i) * (14 + i * 4)); g.lineTo(W, H); g.closePath(); g.fill(); });
-      } },
-    /* 11 Human Body, Mind & Medicine: a heartbeat trace runs across a monitor grid and the room pulses with it. */
-    11: { draw(g, W, H, k) {
-        g.fillStyle = '#061612'; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(143,227,200,.12)'; g.lineWidth = 1;
-        for (let gx = 0; gx < W; gx += 24) { g.beginPath(); g.moveTo(gx, 0); g.lineTo(gx, H); g.stroke(); }
-        for (let gy = 0; gy < H; gy += 24) { g.beginPath(); g.moveTo(0, gy); g.lineTo(W, gy); g.stroke(); }
-        const cy = H / 2, end = W * Math.min(1, ease(k) * 1.05), B = 260; g.strokeStyle = '#8fe3c8'; g.lineWidth = 3; g.shadowColor = '#8fe3c8'; g.shadowBlur = 12;
-        g.beginPath(); g.moveTo(0, cy);
-        for (let px = 0; px < end; px += 3) { const ph = (px % B) / B; let dy = 0;
-          if (ph > 0.30 && ph < 0.36) dy = -10 * Math.sin((ph - 0.30) / 0.06 * Math.PI);
-          else if (ph >= 0.42 && ph < 0.45) dy = 14 * (ph - 0.42) / 0.03; else if (ph >= 0.45 && ph < 0.48) dy = 14 - 104 * (ph - 0.45) / 0.03;
-          else if (ph >= 0.48 && ph < 0.52) dy = -90 + 110 * (ph - 0.48) / 0.04; else if (ph >= 0.52 && ph < 0.55) dy = 20 - 20 * (ph - 0.52) / 0.03;
-          else if (ph > 0.64 && ph < 0.74) dy = -16 * Math.sin((ph - 0.64) / 0.10 * Math.PI);
-          g.lineTo(px, cy + dy); }
-        g.stroke(); g.shadowBlur = 0;
-        const beat = Math.max(0, Math.sin(k * Math.PI * 4)), gl = g.createRadialGradient(W / 2, cy, 10, W / 2, cy, H * 0.6);
-        gl.addColorStop(0, 'rgba(244,165,151,' + (0.35 * beat) + ')'); gl.addColorStop(1, 'rgba(244,165,151,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
-      } },
-    /* 12 Engineering, Aviation & Megastructures: a steel truss bridge is drawn bay by bay as an airliner crosses the blueprint. */
-    12: { draw(g, W, H, k) {
-        g.fillStyle = '#0a2238'; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(160,215,255,.18)'; g.lineWidth = 1;
-        for (let gx = 0; gx < W; gx += 32) { g.beginPath(); g.moveTo(gx, 0); g.lineTo(gx, H); g.stroke(); }
-        for (let gy = 0; gy < H; gy += 32) { g.beginPath(); g.moveTo(0, gy); g.lineTo(W, gy); g.stroke(); }
-        const base = H * 0.78, top = H * 0.5, n = 12, seg = W / n, shown = n * ease(Math.min(1, k * 1.2)), reach = Math.min(W, shown * seg);
-        g.strokeStyle = '#cfe8ff'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, base); g.lineTo(reach, base); g.moveTo(0, top); g.lineTo(reach, top); g.stroke();
-        for (let i = 0; i < shown; i++) { const a = i * seg, b = a + seg; g.beginPath(); g.moveTo(a, base); g.lineTo(a, top); if (i % 2) { g.moveTo(a, base); g.lineTo(b, top); } else { g.moveTo(a, top); g.lineTo(b, base); } g.stroke(); }
-        g.fillStyle = '#ffd27a'; g.beginPath(); g.arc(reach, (base + top) / 2, 8, 0, TAU); g.fill();
-        const ax = -120 + (W + 240) * k, ay = H * 0.24; g.fillStyle = 'rgba(220,235,255,.9)';
-        g.beginPath(); g.moveTo(ax + 60, ay); g.lineTo(ax - 50, ay - 8); g.lineTo(ax - 50, ay + 8); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(ax + 5, ay); g.lineTo(ax - 20, ay - 40); g.lineTo(ax - 30, ay - 40); g.lineTo(ax - 15, ay); g.lineTo(ax - 30, ay + 40); g.lineTo(ax - 20, ay + 40); g.closePath(); g.fill();
-      } },
-    /* 13 Time Machine & Chronicles: brass clock gears turn faster and fold into a temporal vortex. */
-    13: { init: (W, H) => ({ gears: Array.from({ length: 9 }, (_, i) => ({ r: 40 + i * 34, n: 10 + i * 3, dir: i % 2 ? 1 : -1 })) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = 'rgba(20,13,6,' + (0.35 + 0.5 * (1 - k)) + ')'; g.fillRect(0, 0, W, H);
-        const cx = x + (W / 2 - x) * ease(k), cy = y + (H / 2 - y) * ease(k), sp = 1 + 14 * k * k;
-        s.gears.forEach((q, i) => {
-          const a = (performance.now() / 1000) * sp * q.dir * (0.6 - i * 0.04), rr = q.r * (1 + 1.6 * k * k);
-          g.strokeStyle = i % 3 ? '#c89b4a' : '#ffd27a'; g.globalAlpha = 0.85 - i * 0.06; g.lineWidth = 3 + (i % 2) * 2;
-          g.beginPath(); g.arc(cx, cy, rr, 0, TAU); g.stroke();
-          for (let t = 0; t < q.n; t++) { const ang = a + t * TAU / q.n; g.beginPath(); g.moveTo(cx + Math.cos(ang) * rr, cy + Math.sin(ang) * rr); g.lineTo(cx + Math.cos(ang) * (rr + 12), cy + Math.sin(ang) * (rr + 12)); g.stroke(); }
-        });
-        g.globalAlpha = 1; g.strokeStyle = '#fff3d6'; g.lineWidth = 4;
-        const h = performance.now() / 120 * (1 + 6 * k);
-        g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.cos(h) * 70, cy + Math.sin(h) * 70); g.stroke();
-        g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.cos(h / 12) * 44, cy + Math.sin(h / 12) * 44); g.stroke();
-      } },
-    /* 14 Visual Arts & World Museum of Antiquities: a gilt frame flies out of the door until the painting inside fills the screen. */
-    14: { draw(g, W, H, k, x, y) {
-        g.fillStyle = '#160b0a'; g.fillRect(0, 0, W, H);
-        const s = ease(k), fw = 80 + W * 1.25 * s * s, fh = fw * 0.72, cx = x + (W / 2 - x) * s, cy = y + (H / 2 - y) * s;
-        const bg = g.createLinearGradient(cx - fw / 2, cy - fh / 2, cx + fw / 2, cy + fh / 2); bg.addColorStop(0, '#5a3a2c'); bg.addColorStop(0.5, '#b9876a'); bg.addColorStop(1, '#3a2420');
-        g.fillStyle = bg; g.fillRect(cx - fw / 2, cy - fh / 2, fw, fh);
-        const cw = fw * 0.12; g.fillStyle = 'rgba(238,224,200,.88)'; g.fillRect(cx - cw / 2, cy - fh * 0.32, cw, fh * 0.64);
-        g.fillRect(cx - cw * 0.8, cy - fh * 0.36, cw * 1.6, fh * 0.05); g.fillRect(cx - cw * 0.8, cy + fh * 0.31, cw * 1.6, fh * 0.05);
-        g.strokeStyle = 'rgba(120,90,70,.5)'; g.lineWidth = 1; for (let i = 1; i < 5; i++) { const fx = cx - cw / 2 + cw * i / 5; g.beginPath(); g.moveTo(fx, cy - fh * 0.32); g.lineTo(fx, cy + fh * 0.32); g.stroke(); }
-        const b = Math.max(10, fw * 0.06); g.strokeStyle = '#d8b46a'; g.lineWidth = b; g.strokeRect(cx - fw / 2 - b / 2, cy - fh / 2 - b / 2, fw + b, fh + b);
-        g.strokeStyle = '#8a6a2f'; g.lineWidth = 2; g.strokeRect(cx - fw / 2, cy - fh / 2, fw, fh);
-      } },
-    /* 15 Screen, Awards & Prizes: film sprockets roll past a 3-2-1 leader countdown under a spotlight. */
-    15: { draw(g, W, H, k) {
-        g.fillStyle = '#120a10'; g.fillRect(0, 0, W, H); const off = (k * 1400) % 80;
-        [H * 0.1, H * 0.9].forEach(yy => { g.fillStyle = '#2b1626'; g.fillRect(0, yy - 28, W, 56); g.fillStyle = '#ecb2d2'; for (let px = -80 + off; px < W; px += 80) g.fillRect(px, yy - 10, 28, 20); });
-        const cx = W / 2, cy = H / 2, R = Math.min(W, H) * 0.26; g.strokeStyle = 'rgba(236,178,210,.6)'; g.lineWidth = 3;
-        g.beginPath(); g.arc(cx, cy, R, 0, TAU); g.stroke(); g.beginPath(); g.arc(cx, cy, R * 0.8, 0, TAU); g.stroke();
-        g.fillStyle = 'rgba(236,178,210,.25)'; g.beginPath(); g.moveTo(cx, cy); g.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + TAU * ((k * 3) % 1)); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(cx - R, cy); g.lineTo(cx + R, cy); g.moveTo(cx, cy - R); g.lineTo(cx, cy + R); g.stroke();
-        g.fillStyle = '#f6e7f0'; g.font = 'bold ' + Math.round(R * 0.7) + 'px Georgia,serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(3 - Math.min(2, Math.floor(k * 3))), cx, cy);
-        const gl = g.createRadialGradient(cx, 0, 10, cx, H * 0.6, H); gl.addColorStop(0, 'rgba(255,236,200,' + (0.5 * k) + ')'); gl.addColorStop(1, 'rgba(255,236,200,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
-      } },
-    /* 16 Conquerors, Empires & Military History: campaign arrows sweep across a parchment map. */
-    16: { init: (W, H) => ({ c: Array.from({ length: 12 }, () => [rnd(0, W), rnd(0, H), rnd(40, 160), rnd(20, 80), rnd(0, 3)]),
-          a: Array.from({ length: 7 }, () => ({ x: rnd(W * 0.08, W * 0.4), y: rnd(H * 0.2, H * 0.8), dx: rnd(W * 0.3, W * 0.5), dy: rnd(-H * 0.25, H * 0.25), c: Math.random() < 0.5 ? '#9a3426' : '#2f4f7a' })) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = '#d9c79e'; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(90,70,40,.28)'; g.lineWidth = 1.2;
-        s.c.forEach(c => { g.beginPath(); g.ellipse(c[0], c[1], c[2], c[3], c[4], 0, TAU); g.stroke(); });
-        s.a.forEach((q, i) => { const t = ease(Math.min(1, Math.max(0, k * 1.4 - i * 0.06))); if (t <= 0) return;
-          const ex = q.x + q.dx * t, ey = q.y + q.dy * t; g.strokeStyle = q.c; g.lineWidth = 10; g.lineCap = 'round';
-          g.beginPath(); g.moveTo(q.x, q.y); g.quadraticCurveTo(q.x + q.dx * t * 0.5, q.y + q.dy * t * 0.5 - 30 * t, ex, ey); g.stroke();
-          g.fillStyle = q.c; g.save(); g.translate(ex, ey); g.rotate(Math.atan2(ey - (q.y + q.dy * t * 0.5 - 30 * t), ex - (q.x + q.dx * t * 0.5))); g.beginPath(); g.moveTo(22, 0); g.lineTo(-8, -16); g.lineTo(-8, 16); g.closePath(); g.fill(); g.restore(); });
-        g.strokeStyle = '#6b4a22'; g.lineWidth = 6; g.strokeRect(10, 10, W - 20, H - 20);
-      } },
-    /* 17 Global Brands & Industry: a market chart builds bar by bar over a scrolling ticker. */
-    17: { init: () => ({ b: Array.from({ length: 18 }, () => rnd(0.2, 1)) }),
-      draw(g, W, H, k, x, y, s) {
-        g.fillStyle = '#14110a'; g.fillRect(0, 0, W, H); const n = s.b.length, bw = W * 0.8 / (n * 1.3), base = H * 0.82;
-        s.b.forEach((v, i) => { const h = H * 0.6 * v * ease(Math.max(0, Math.min(1, k * 1.3 - i * 0.02))), bx = W * 0.1 + i * bw * 1.3; g.fillStyle = i % 4 ? '#ecd57f' : '#fff0b8'; g.fillRect(bx, base - h, bw, h); });
-        g.strokeStyle = '#ecd57f'; g.lineWidth = 2; g.beginPath(); g.moveTo(0, base); g.lineTo(W, base); g.stroke();
-        g.fillStyle = 'rgba(236,213,127,.9)'; g.font = '600 16px ui-monospace,monospace'; g.textBaseline = 'middle';
-        const tick = 'OPEN · TRADE · BUILD · SHIP · GROW · ', tw = g.measureText(tick).width, off = (k * 900) % tw; for (let px = -tw + off; px < W; px += tw) g.fillText(tick, px, H * 0.92);
-      } },
-    /* 18 Destinations & Journeys: a flight path arcs across a dusk sky and the clouds part for the plane. */
-    18: { init: (W, H) => ({ cl: Array.from({ length: 14 }, () => ({ x: rnd(0, W), y: rnd(0, H), r: rnd(40, 120), d: Math.random() < 0.5 ? -1 : 1 })) }),
-      draw(g, W, H, k, x, y, s) {
-        const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#1d2c4a'); sky.addColorStop(1, '#d9a86a'); g.fillStyle = sky; g.fillRect(0, 0, W, H);
-        const x0 = W * 0.08, y0 = H * 0.8, x1 = W * 0.92, y1 = H * 0.3, mx = W / 2, my = H * 0.05, t = ease(k), B = (u, a, b, c) => (1 - u) * (1 - u) * a + 2 * (1 - u) * u * b + u * u * c;
-        g.setLineDash([10, 10]); g.strokeStyle = 'rgba(255,246,220,.9)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x0, y0);
-        for (let i = 1; i <= 40 * t; i++) { const u = i / 40; g.lineTo(B(u, x0, mx, x1), B(u, y0, my, y1)); } g.stroke(); g.setLineDash([]);
-        const px = B(t, x0, mx, x1), py = B(t, y0, my, y1), ang = Math.atan2(2 * (1 - t) * (my - y0) + 2 * t * (y1 - my), 2 * (1 - t) * (mx - x0) + 2 * t * (x1 - mx));
-        g.save(); g.translate(px, py); g.rotate(ang); g.fillStyle = '#fff6dc'; g.beginPath(); g.moveTo(26, 0); g.lineTo(-20, -5); g.lineTo(-20, 5); g.closePath(); g.fill();
-        g.beginPath(); g.moveTo(4, 0); g.lineTo(-8, -22); g.lineTo(-13, -22); g.lineTo(-6, 0); g.lineTo(-13, 22); g.lineTo(-8, 22); g.closePath(); g.fill(); g.restore();
-        s.cl.forEach(c => { const cx = c.x + c.d * W * 0.6 * t; g.fillStyle = 'rgba(255,255,255,.5)'; g.beginPath(); g.arc(cx, c.y, c.r, 0, TAU); g.arc(cx + c.r * 0.8, c.y + c.r * 0.2, c.r * 0.7, 0, TAU); g.fill(); });
-        g.fillStyle = '#ffd27a'; [[x0, y0], [x1, y1]].forEach(p => { g.beginPath(); g.arc(p[0], p[1], 7, 0, TAU); g.fill(); });
-      } },
-    /* 19 Motorsport, Cycling & Endurance: five start lights come on, go out, and a chequered flag sweeps through the speed lines. */
-    19: { draw(g, W, H, k) {
-        g.fillStyle = '#0b0d10'; g.fillRect(0, 0, W, H); const cx = W / 2;
-        if (k < 0.6) { const lit = Math.min(5, Math.floor(k / 0.5 * 6)), gw = Math.min(340, W * 0.86), sp = gw / 5;
-          g.fillStyle = '#1b1f26'; g.fillRect(cx - gw / 2, H * 0.32, gw, 70);
-          for (let i = 0; i < 5; i++) { g.fillStyle = i < lit ? '#ff2d2d' : '#3a2020'; g.beginPath(); g.arc(cx - gw / 2 + sp * (i + 0.5), H * 0.32 + 35, Math.min(22, sp * 0.36), 0, TAU); g.fill(); } }
-        else { const u = (k - 0.6) / 0.4; g.strokeStyle = 'rgba(255,198,116,.8)'; g.lineWidth = 2;
-          for (let i = 0; i < 70; i++) { const yy = (i * 97) % H, len = W * 0.2 + W * u, xx = W - ((i * 53 + u * W * 3) % (W + len)); g.globalAlpha = 0.3 + ((i * 37) % 70) / 100; g.beginPath(); g.moveTo(xx, yy); g.lineTo(xx + len * 0.3, yy); g.stroke(); }
-          g.globalAlpha = 1; const sq = Math.max(20, W / 24), fx = -W + W * 2 * ease(u);
-          for (let r = 0; r * sq < H; r++) for (let c = 0; c * sq < W; c++) { if ((r + c) % 2) continue; g.fillStyle = '#f4f4f4'; g.fillRect(fx + c * sq, r * sq, sq, sq); } }
-      } },
-    /* 20 Music, Theatre & Performing Arts: velvet curtains part and a gold spotlight sweeps the stage. */
-    20: { draw(g, W, H, k) {
-        g.fillStyle = '#0d0508'; g.fillRect(0, 0, W, H);
-        const sx = W * (0.2 + 0.6 * Math.sin(k * Math.PI * 0.9)), grd = g.createRadialGradient(sx, H * 0.62, 10, sx, H * 0.62, W * 0.45);
-        grd.addColorStop(0, 'rgba(255,226,160,' + (0.9 * Math.min(1, k * 2.5)) + ')'); grd.addColorStop(1, 'rgba(255,226,160,0)');
-        g.fillStyle = grd; g.fillRect(0, 0, W, H);
-        const open = ease(Math.min(1, k * 1.3)) * W * 0.5, folds = 9;
-        [[0, 1], [W, -1]].forEach(([edge, d]) => {
-          const w = W * 0.5 - open * 0.92;
-          for (let i = 0; i < folds; i++) { const fx = edge + d * (i * w / folds); g.fillStyle = i % 2 ? '#7a1424' : '#5c0d1b'; g.fillRect(d > 0 ? fx : fx - w / folds, 0, w / folds + 1, H); }
-          g.fillStyle = '#d8b46a'; g.fillRect(d > 0 ? edge + w - 4 : edge - w, 0, 4, H);
-        });
-        g.fillStyle = '#3a0812'; g.fillRect(0, 0, W, 46); g.fillStyle = '#d8b46a'; g.fillRect(0, 44, W, 3);
-      } },
-    /* 21 Laws, Treaties & World Order: the scales settle, the clauses are written and a wax seal presses onto the treaty. */
-    21: { draw(g, W, H, k) {
-        g.fillStyle = '#10140f'; g.fillRect(0, 0, W, H); const pw = Math.min(W * 0.5, 420), ph = pw * 1.25, px = W / 2 - pw / 2, py = H / 2 - ph / 2 + 30;
-        g.fillStyle = '#efe6cf'; g.fillRect(px, py, pw, ph); g.fillStyle = 'rgba(60,50,30,.55)';
-        for (let i = 0, n = Math.floor(14 * Math.min(1, k * 1.5)); i < n; i++) g.fillRect(px + pw * 0.1, py + ph * 0.12 + i * ph * 0.05, pw * (i % 3 === 2 ? 0.5 : 0.8), 3);
-        const cx = W / 2, top = py - 70, tilt = Math.sin(k * TAU * 1.5) * 0.12 * (1 - k); g.strokeStyle = '#c4d9a6'; g.lineWidth = 4;
-        g.beginPath(); g.moveTo(cx, top - 30); g.lineTo(cx, top + 30); g.stroke(); g.save(); g.translate(cx, top - 20); g.rotate(tilt);
-        g.beginPath(); g.moveTo(-90, 0); g.lineTo(90, 0); g.stroke();
-        [-90, 90].forEach(sx => { g.beginPath(); g.moveTo(sx, 0); g.lineTo(sx - 20, 36); g.moveTo(sx, 0); g.lineTo(sx + 20, 36); g.stroke(); g.beginPath(); g.arc(sx, 36, 22, 0, Math.PI); g.stroke(); });
-        g.restore();
-        const sd = Math.min(1, Math.max(0, (k - 0.45) / 0.3)), sr = 48 * (1.8 - 0.8 * sd), sx = px + pw * 0.72, sy = py + ph * 0.8 - (1 - sd) * 200;
-        g.globalAlpha = Math.min(1, sd * 2); g.fillStyle = '#8f1f22'; g.beginPath();
-        for (let i = 0; i < 16; i++) { const a = i * TAU / 16, rr = sr * (i % 2 ? 0.92 : 1); g.lineTo(sx + Math.cos(a) * rr, sy + Math.sin(a) * rr); } g.closePath(); g.fill();
-        g.strokeStyle = '#d8b46a'; g.lineWidth = 2; g.beginPath(); g.arc(sx, sy, sr * 0.6, 0, TAU); g.stroke(); g.globalAlpha = 1;
-      } },
+    /* 01 Cosmos & Astronomy: star layers drift past and a brass armillary ring opens around the view. */
+    1: { dur: 1150, init: () => { const r = rand(11); return { st: Array.from({ length: 240 }, () => [r(), r(), r()]) }; }, draw(g, W, H, k, s, t) { bg(g, W, H, '#060a18', '#0d1c33'); const m = act(k, 0, 0.9), U = Math.min(W, H); glow(g, W * 0.5, H * 0.52, U * 0.75, 'rgba(70,110,170,.5)', 0.5 + 0.4 * m);
+      s.st.forEach(q => { const z = 0.25 + q[2] * q[2] * 1.6, x = W / 2 + (q[0] - 0.5) * W * (1.1 + m * z * 0.9), y = H / 2 + (q[1] - 0.5) * H * (1.1 + m * z * 0.9); g.globalAlpha = 0.35 + 0.55 * Math.abs(Math.sin(q[0] * 40 + t * 3)); g.fillStyle = q[2] > 0.8 ? '#ffe2ae' : '#dfe9ff'; g.beginPath(); g.arc(x, y, 0.6 + z * 1.1, 0, TAU); g.fill(); }); g.globalAlpha = 1;
+      const R = U * (0.2 + 0.24 * m); [[1, 0.32, 0.3], [0.94, 0.72, -0.7], [1.06, 0.18, 1.15]].forEach((q, i) => { g.save(); g.translate(W / 2, H / 2); g.rotate(q[2] + m * (i % 2 ? -1.1 : 1.1)); g.strokeStyle = metal(g, -R, -R, R, R, BR[0], BR[1], BR[2]); g.lineWidth = U * 0.013; g.beginPath(); g.ellipse(0, 0, R * q[0], R * (q[1] + (1 - q[1]) * m * 0.75), 0, 0, TAU); g.stroke(); for (let a = 0; a < 24; a++) { g.save(); g.rotate(a * TAU / 24); g.fillStyle = 'rgba(40,28,10,.6)'; g.fillRect(R * q[0] * 0.985, -1, U * 0.012, 2); g.restore(); } g.restore(); }); glow(g, W / 2, H / 2, U * 0.16, 'rgba(255,214,140,.9)', 0.25 + 0.6 * m); vig(g, W, H); } },
+    /* 02 Matter, Physics & Chemistry: electron rings settle around a warm nucleus. */
+    2: { dur: 1050, draw(g, W, H, k, s, t) { bg(g, W, H, '#07131c', '#102a33'); const m = act(k, 0, 0.88), U = Math.min(W, H), R = U * 0.36; glow(g, W / 2, H / 2, U * 0.5, 'rgba(255,170,90,.75)', 0.2 + 0.6 * m); for (let i = 0; i < 4; i++) { const wob = (1 - m) * 1.5, a = i * PI / 4 + wob * (i % 2 ? 1 : -1), sq = 0.3 + 0.5 * (1 - m) * Math.sin(i * 2 + 1); g.save(); g.translate(W / 2, H / 2); g.rotate(a); g.strokeStyle = 'rgba(150,212,226,' + (0.35 + 0.45 * m) + ')'; g.lineWidth = 2; g.beginPath(); g.ellipse(0, 0, R * (0.7 + 0.3 * m), R * Math.abs(sq), 0, 0, TAU); g.stroke(); for (let q = 0; q < 6; q++) { const e = t * (4.5 - 2.5 * m) + i * 1.7 - q * 0.09; g.globalAlpha = 0.9 - q * 0.15; g.fillStyle = '#d8f4fb'; g.beginPath(); g.arc(Math.cos(e) * R * (0.7 + 0.3 * m), Math.sin(e) * R * Math.abs(sq), U * 0.011 * (1 - q * 0.12), 0, TAU); g.fill(); } g.globalAlpha = 1; g.restore(); }
+      for (let i = 0; i < 9; i++) { const a = i * 2.4, r = U * 0.026 * Math.sqrt(i) * (2 - m), x = W / 2 + Math.cos(a) * r, y = H / 2 + Math.sin(a) * r, q = g.createRadialGradient(x - U * 0.008, y - U * 0.01, 1, x, y, U * 0.03); q.addColorStop(0, i % 2 ? '#ffe0a8' : '#f4a878'); q.addColorStop(1, i % 2 ? '#9a6a2a' : '#8a3f28'); g.fillStyle = q; g.beginPath(); g.arc(x, y, U * 0.027, 0, TAU); g.fill(); } vig(g, W, H); } },
+    /* 03 Wildlife, Fossils & Natural History: carved timber gates part onto layers of fern. */
+    3: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0b2320', '#16382c'); const m = act(k, 0.02, 0.9), U = Math.min(W, H); glow(g, W / 2, H * 0.46, U * 0.62, 'rgba(214,226,150,.62)', 0.3 + 0.6 * m); [['#2a5a44', 0.52, 9, 0.62], ['#1b4636', 0.68, 11, 0.8], ['#0f2f27', 0.86, 13, 1]].forEach((q, l) => { for (let i = 0; i < q[2]; i++) { const x = (i + 0.5) / q[2] * W * 1.1 - W * 0.05, sw = Math.sin(t * 1.6 + i * 1.3 + l) * 0.05, a = (i / (q[2] - 1) - 0.5) * 1.1 + sw + (l + 1) * m * 0.16 * (x < W / 2 ? -1 : 1); leaf(g, x + (x < W / 2 ? -1 : 1) * m * U * 0.05 * (l + 1), H * (q[1] + 0.34), U * 0.46 * q[3], a, q[0]); } });
+      const w = W / 2 + 2, op = cl(m) * W * 0.47 + Math.min(0, m) * W * 0.4; [-1, 1].forEach(d => { const x = d < 0 ? -op : W / 2 + op; g.save(); g.translate(x, 0); g.beginPath(); g.rect(0, 0, w, H); g.clip(); g.fillStyle = metal(g, 0, 0, w, 0, '#4a2f1a', '#7a5130', '#4a2f1a'); g.fillRect(0, 0, w, H); for (let i = 0; i < 7; i++) { g.fillStyle = 'rgba(30,18,8,.55)'; g.fillRect(i * w / 7, 0, 3, H); g.fillStyle = 'rgba(255,220,160,.09)'; g.fillRect(i * w / 7 + 4, 0, 2, H); } g.strokeStyle = 'rgba(226,186,120,.5)'; g.lineWidth = U * 0.008; const cx = d < 0 ? w * 0.56 : w * 0.44; for (let i = 0; i < 3; i++) { g.beginPath(); g.ellipse(cx, H * (0.24 + i * 0.26), w * 0.2, H * 0.1, 0, 0, TAU); g.stroke(); leaf(g, cx, H * (0.32 + i * 0.26), H * 0.16, 0, 'rgba(226,186,120,.42)'); } g.fillStyle = metal(g, 0, 0, 0, H, BR[0], BR[1], BR[2]); g.fillRect(d < 0 ? w - U * 0.02 : 0, 0, U * 0.02, H); g.beginPath(); g.arc(d < 0 ? w - U * 0.05 : U * 0.05, H / 2, U * 0.022, 0, TAU); g.fill(); g.restore(); }); vig(g, W, H, 0.6); } },
+    /* 04 Discovery, Computing & Innovation: copper traces light one after another and reach a relay. */
+    4: { dur: 1100, init: () => { const r = rand(44), t = []; for (let i = 0; i < 22; i++) { const a = i / 22 * TAU; let x = Math.cos(a) * 1.15, y = Math.sin(a) * 0.95; const p = [[x, y]]; for (let j = 0; j < 4; j++) { if ((i + j) % 2) x *= 0.62 - r() * 0.12; else y *= 0.62 - r() * 0.12; p.push([x, y]); } p.push([x * 0.4, y * 0.4]); t.push(p); } return { t }; }, draw(g, W, H, k, s, t) { bg(g, W, H, '#0a1a14', '#12301f'); const U = Math.max(W, H) * 0.52, cx = W / 2, cy = H / 2, hot = io(seg(k, 0.55, 0.9)); s.t.forEach((p, i) => { const q = p.map(v => [cx + v[0] * U, cy + v[1] * U * 0.72]); line(g, q, 'rgba(120,78,40,.55)', 5); const d = act(k, i * 0.018, 0.5 + i * 0.018), e = trace(g, q, d, '#e8a35c', 3); if (d > 0.02 && d < 1) glow(g, e[0], e[1], 26, 'rgba(255,214,150,1)', 0.9); g.fillStyle = '#d8b46a'; g.beginPath(); g.arc(q[0][0], q[0][1], 5, 0, TAU); g.fill(); });
+      const R = Math.min(W, H) * 0.12; glow(g, cx, cy, R * 4.2, 'rgba(255,190,110,.8)', hot * (0.75 + 0.1 * Math.sin(t * 9))); g.fillStyle = '#0c1d16'; g.strokeStyle = metal(g, cx - R, cy - R, cx + R, cy + R, BR[0], BR[1], BR[2]); g.lineWidth = R * 0.09; g.beginPath(); g.roundRect(cx - R, cy - R, R * 2, R * 2, R * 0.2); g.fill(); g.stroke(); for (let i = 0; i < 7; i++) { g.strokeStyle = 'rgba(232,163,92,' + (0.4 + 0.6 * hot) + ')'; g.lineWidth = R * 0.07; g.beginPath(); g.ellipse(cx, cy - R * 0.54 + i * R * 0.18, R * 0.5, R * 0.1, 0, 0, TAU); g.stroke(); } vig(g, W, H); } },
+    /* 05 World & Cultures: a compass needle swings, settles, and the meridians of a dark globe come up behind it. */
+    5: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0e1410', '#262d1a'); const m = io(seg(k, 0.1, 0.85)), U = Math.min(W, H), R = U * 0.92, cy = H * 0.5 + R * (0.66 - 0.2 * m); glow(g, W / 2, H * 0.4, U * 0.7, 'rgba(226,214,150,.4)', 0.35 + 0.4 * m); const q = g.createRadialGradient(W / 2 - R * 0.3, cy - R * 0.6, R * 0.1, W / 2, cy, R); q.addColorStop(0, '#3a4a34'); q.addColorStop(1, '#0e1712'); g.fillStyle = q; g.beginPath(); g.arc(W / 2, cy, R, 0, TAU); g.fill(); g.save(); g.beginPath(); g.arc(W / 2, cy, R, 0, TAU); g.clip(); g.strokeStyle = 'rgba(216,196,130,' + 0.5 * m + ')'; g.lineWidth = 1.5; for (let i = -5; i <= 5; i++) { const w = Math.sin((i / 6 + m * 0.12) * PI / 2) * R; g.beginPath(); g.ellipse(W / 2, cy, Math.abs(w), R, 0, 0, TAU); g.stroke(); } for (let i = 1; i < 7; i++) { const y = cy - R * Math.cos(i * PI / 12 * 1.0), r = R * Math.sin(i * PI / 12); g.beginPath(); g.ellipse(W / 2, y, r, r * 0.16, 0, 0, TAU); g.stroke(); } g.restore();
+      const c = H * 0.4, r = U * 0.24, sw = Math.exp(-4.2 * k) * Math.sin(k * 13) * 1.5; g.save(); g.translate(W / 2, c); g.strokeStyle = metal(g, -r, -r, r, r, BR[0], BR[1], BR[2]); g.lineWidth = U * 0.012; g.beginPath(); g.arc(0, 0, r, 0, TAU); g.stroke(); for (let i = 0; i < 32; i++) { g.save(); g.rotate(i * TAU / 32); g.fillStyle = 'rgba(231,201,138,.8)'; g.fillRect(-1, -r * 0.95, 2, i % 8 ? r * 0.06 : r * 0.14); g.restore(); } for (let i = 0; i < 8; i++) { g.save(); g.rotate(i * TAU / 8); const L = i % 2 ? r * 0.42 : r * 0.72; g.fillStyle = '#b8935a'; g.beginPath(); g.moveTo(0, -L); g.lineTo(L * 0.14, -L * 0.14); g.lineTo(0, 0); g.fill(); g.fillStyle = '#5e4826'; g.beginPath(); g.moveTo(0, -L); g.lineTo(-L * 0.14, -L * 0.14); g.lineTo(0, 0); g.fill(); g.restore(); } g.rotate(sw); g.fillStyle = '#b8483a'; g.beginPath(); g.moveTo(0, -r * 0.86); g.lineTo(r * 0.07, 0); g.lineTo(-r * 0.07, 0); g.fill(); g.fillStyle = '#efe4c8'; g.beginPath(); g.moveTo(0, r * 0.86); g.lineTo(r * 0.07, 0); g.lineTo(-r * 0.07, 0); g.fill(); g.fillStyle = '#e7c98a'; g.beginPath(); g.arc(0, 0, r * 0.07, 0, TAU); g.fill(); g.restore(); vig(g, W, H); } },
+    /* 06 Sports & Champions: floodlight banks warm up one after another over curved lanes. */
+    6: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0b1020', '#241c12'); const U = Math.min(W, H), all = io(seg(k, 0.1, 0.85)); g.save(); g.beginPath(); g.rect(0, H * 0.5, W, H * 0.5); g.clip(); g.fillStyle = metal(g, 0, H * 0.5, 0, H, '#3a1f18', '#7a3b28', '#5a2a1e'); g.beginPath(); g.ellipse(W / 2, H * 1.32, W * 0.95, H * 0.76, 0, 0, TAU); g.fill(); g.globalAlpha = 0.25 + 0.7 * all; for (let i = 0; i < 7; i++) { g.strokeStyle = '#f1e2c4'; g.lineWidth = 2 + i * 0.5; g.beginPath(); g.ellipse(W / 2, H * 1.32, W * (0.9 - i * 0.085), H * (0.72 - i * 0.075), 0, PI, TAU); g.stroke(); } g.globalAlpha = 1; g.restore();
+      [0.12, 0.88, 0.32, 0.68].forEach((x, i) => { const on = io(seg(k, 0.08 + i * 0.13, 0.36 + i * 0.13)), fl = on * (on < 0.9 ? 0.8 + 0.2 * Math.sin(k * 90 + i) : 1), y = H * (i < 2 ? 0.2 : 0.13), w = U * (i < 2 ? 0.24 : 0.17); g.fillStyle = '#1a2032'; g.fillRect(x * W - 3, y, 6, H * 0.45); for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) { const px = x * W - w / 2 + (c + 0.5) * w / 6, py = y - w * 0.16 + r * w * 0.16; g.fillStyle = '#2c3246'; g.beginPath(); g.arc(px, py, w * 0.07, 0, TAU); g.fill(); g.globalAlpha = fl; g.fillStyle = '#ffe9be'; g.beginPath(); g.arc(px, py, w * 0.052, 0, TAU); g.fill(); g.globalAlpha = 1; } glow(g, x * W, y, U * 0.42, 'rgba(255,214,150,.8)', fl * 0.5); g.globalAlpha = fl * 0.16; g.fillStyle = '#ffdca0'; g.beginPath(); g.moveTo(x * W - w / 2, y); g.lineTo(x * W + w / 2, y); g.lineTo(W * (0.5 + (x - 0.5) * -0.3) + U * 0.4, H); g.lineTo(W * (0.5 + (x - 0.5) * -0.3) - U * 0.4, H); g.fill(); g.globalAlpha = 1; }); vig(g, W, H, 0.6); } },
+    /* 07 People & Legacies: courtyard lanterns kindle one by one along a stone path. */
+    7: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#0f0c1a', '#221a2c'); const U = Math.min(W, H), hz = H * 0.42; g.fillStyle = '#1a1522'; g.fillRect(0, hz, W, H); g.fillStyle = metal(g, 0, hz, 0, H, '#3a3340', '#5e5560', '#7a6e72'); g.beginPath(); g.moveTo(W / 2 - U * 0.03, hz); g.lineTo(W / 2 + U * 0.03, hz); g.lineTo(W / 2 + U * 0.52, H); g.lineTo(W / 2 - U * 0.52, H); g.fill(); g.strokeStyle = 'rgba(20,14,26,.6)'; for (let i = 1; i < 12; i++) { const u = Math.pow(i / 12, 2.1), y = hz + (H - hz) * u, w = U * (0.03 + 0.49 * u); g.lineWidth = 1 + u * 3; g.beginPath(); g.moveTo(W / 2 - w, y); g.lineTo(W / 2 + w, y); g.stroke(); }
+      for (let i = 0; i < 7; i++) { const u = Math.pow((6.6 - i) / 6.6, 1.9), y = hz + (H - hz) * (0.03 + u * 0.86), x = U * (0.06 + 0.56 * u), z = 0.12 + u * 0.95, on = out(seg(k, 0.05 + i * 0.1, 0.24 + i * 0.1)), fl = on * (0.92 + 0.08 * Math.sin(t * 11 + i * 2)); [-1, 1].forEach(d => { const px = W / 2 + d * x, h = U * 0.17 * z; glow(g, px, y - h * 0.62, U * 0.3 * z, 'rgba(255,176,86,.95)', fl * 0.75); g.fillStyle = 'rgba(255,170,80,' + 0.22 * fl + ')'; g.beginPath(); g.ellipse(px, y, U * 0.2 * z, U * 0.045 * z, 0, 0, TAU); g.fill(); g.fillStyle = '#4a424e'; g.fillRect(px - h * 0.2, y - h * 0.3, h * 0.4, h * 0.3); g.fillStyle = on > 0.05 ? 'rgba(255,' + Math.round(150 + 60 * fl) + ',110,' + (0.3 + 0.7 * fl) + ')' : '#2a2430'; g.fillRect(px - h * 0.17, y - h * 0.82, h * 0.34, h * 0.5); g.fillStyle = '#362f3c'; [-0.19, 0, 0.16].forEach(q => g.fillRect(px + h * q, y - h * 0.84, h * 0.03, h * 0.54)); g.beginPath(); g.moveTo(px - h * 0.32, y - h * 0.82); g.lineTo(px, y - h * 1.08); g.lineTo(px + h * 0.32, y - h * 0.82); g.fill(); }); } vig(g, W, H, 0.66); } },
+    /* 08 Library, Language & Connections: tall abbey windows throw slanting daylight over arched shelves; a line of movable type slides into place. */
+    8: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#1a1216', '#33222a'); const m = act(k, 0, 0.88), U = Math.min(W, H), n = W > H ? 5 : 3, w = W / n, c = ['#7a3a34', '#8a6a3a', '#3f5a54', '#5a3f5a', '#a08a5a', '#4a4f6a']; for (let i = 0; i < n; i++) { const x = i * w; g.fillStyle = '#5e4838'; g.fillRect(x, 0, w, H); g.save(); g.beginPath(); g.moveTo(x + w * 0.1, H); g.lineTo(x + w * 0.1, H * 0.34); g.arc(x + w / 2, H * 0.34, w * 0.4, PI, 0); g.lineTo(x + w * 0.9, H); g.clip(); g.fillStyle = '#20151a'; g.fillRect(x, 0, w, H); const r = rand(i + 5); for (let q = 0; q < 8; q++) { const y = H * (0.2 + q * 0.11); let bx = x + w * 0.1; while (bx < x + w * 0.9) { const bw = w * (0.03 + r() * 0.035), bh = H * (0.07 + r() * 0.025); g.fillStyle = c[Math.floor(r() * 6)]; g.fillRect(bx, y - bh, bw - 1, bh); g.fillStyle = 'rgba(255,226,160,.28)'; g.fillRect(bx, y - bh * 0.8, bw - 1, 2); bx += bw; } g.fillStyle = '#7a5a40'; g.fillRect(x, y, w, H * 0.012); } g.restore(); }
+      g.fillStyle = 'rgba(16,9,14,' + (0.72 - 0.3 * cl(m)) + ')'; g.fillRect(0, 0, W, H); for (let i = 0; i < 4; i++) { const x = W * (-0.16 + i * 0.27) + cl(m) * W * 0.1, sk = H * 0.62; g.globalAlpha = 0.34 * cl(m * 1.3); g.fillStyle = metal(g, 0, 0, 0, H, 'rgba(255,240,206,.95)', 'rgba(255,224,170,.5)', 'rgba(255,214,150,0)'); g.beginPath(); g.moveTo(x, 0); g.lineTo(x + W * 0.13, 0); g.lineTo(x + W * 0.13 + sk, H); g.lineTo(x + sk, H); g.fill(); g.globalAlpha = 0.5 * cl(m); g.strokeStyle = '#2a1a20'; g.lineWidth = 4; [0.33, 0.66].forEach(q => { g.beginPath(); g.moveTo(x + W * 0.13 * q, 0); g.lineTo(x + W * 0.13 * q + sk, H); g.stroke(); }); } g.globalAlpha = 1; for (let i = 0; i < 26; i++) { const r = rand(i * 7 + 3); g.globalAlpha = 0.5 * cl(m); g.fillStyle = '#ffe9c0'; g.beginPath(); g.arc((r() + t * 0.012) % 1 * W, (r() + t * 0.02) % 1 * H, 1.4, 0, TAU); g.fill(); } g.globalAlpha = 1;
+      const z = Math.min(U * 0.1, W * 0.092), T = 'AΩЖ文אअ', bx = W / 2 - z * 3; for (let i = 0; i < 6; i++) { const e = act(k, 0.14 + i * 0.05, 0.62 + i * 0.05), y = H * 0.82, x = bx + i * z + (1 - e) * W * 0.6; g.fillStyle = metal(g, x, y, x, y + z, '#c8ccd4', '#8a909c', '#565c68'); g.fillRect(x + 1, y, z - 2, z); g.fillStyle = '#241a1e'; g.font = '700 ' + z * 0.62 + 'px Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(T[i], x + z / 2, y + z * 0.54); } g.fillStyle = metal(g, 0, H * 0.82 + z, 0, H * 0.82 + z * 1.2, BR[1], BR[2], BR[0]); g.fillRect(bx - z * 0.3, H * 0.82 + z, z * 6.6, z * 0.16); vig(g, W, H, 0.6); } },
+    /* 09 At the Table: a brass cloche lifts a little under one warm light, and steam curls out. */
+    9: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#14100c', '#2a1d10'); const m = act(k, 0.06, 0.86), U = Math.min(W, H), x = W / 2, y = H * 0.66, R = U * 0.27; g.globalAlpha = 0.5; g.fillStyle = metal(g, 0, 0, 0, y, 'rgba(255,214,140,.7)', 'rgba(255,200,120,.25)', 'rgba(255,200,120,.05)'); g.beginPath(); g.moveTo(x - U * 0.07, 0); g.lineTo(x + U * 0.07, 0); g.lineTo(x + U * 0.52, y); g.lineTo(x - U * 0.52, y); g.fill(); g.globalAlpha = 1; g.fillStyle = '#efe6d6'; g.beginPath(); g.ellipse(x, y + U * 0.06, U * 0.62, U * 0.17, 0, 0, TAU); g.fill(); g.fillStyle = 'rgba(60,34,12,.35)'; g.beginPath(); g.ellipse(x, y + U * 0.045, R * 1.3, U * 0.07, 0, 0, TAU); g.fill(); g.fillStyle = '#fbf6ea'; g.beginPath(); g.ellipse(x, y + U * 0.02, R * 1.25, U * 0.066, 0, 0, TAU); g.fill(); g.fillStyle = '#b8642e'; g.beginPath(); g.ellipse(x, y - U * 0.004, R * 0.55, U * 0.045, 0, 0, TAU); g.fill(); g.fillStyle = '#5f8f4a'; for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(x + (i - 2) * R * 0.18, y - U * 0.03, R * 0.1, U * 0.012, i, 0, TAU); g.fill(); }
+      const lift = m * U * 0.17, tilt = m * -0.1; for (let i = 0; i < 5; i++) { const a = cl(m) * 0.42, px = x + (i - 2) * R * 0.32; g.strokeStyle = 'rgba(255,244,224,' + a + ')'; g.lineWidth = U * 0.016; g.lineCap = 'round'; g.beginPath(); for (let q = 0; q <= 14; q++) { const u = q / 14, yy = y - U * 0.03 - u * U * 0.34 * cl(m * 1.2); g.lineTo(px + Math.sin(u * 5 + t * 3 + i) * U * 0.022 * (0.4 + u), yy); } g.stroke(); } g.save(); g.translate(x, y - lift); g.rotate(tilt); g.fillStyle = metal(g, -R, -R, R, 0, '#8a6426', '#f2d89c', '#7a5620'); g.beginPath(); g.ellipse(0, 0, R * 1.12, R * 0.98, 0, PI, TAU); g.closePath(); g.fill(); g.fillStyle = 'rgba(255,250,230,.5)'; g.beginPath(); g.ellipse(-R * 0.45, -R * 0.52, R * 0.12, R * 0.3, 0.7, 0, TAU); g.fill(); g.fillStyle = metal(g, -R, 0, R, 0, BR[0], BR[1], BR[2]); g.beginPath(); g.ellipse(0, 0, R * 1.17, R * 0.1, 0, 0, TAU); g.fill(); g.beginPath(); g.arc(0, -R * 1.06, R * 0.1, 0, TAU); g.fill(); g.restore(); vig(g, W, H); } },
+    /* 10 Earth, Oceans & Climate: rock, wave and cloud layers slide apart. */
+    10: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0c1c30', '#2c5476'); const m = act(k, 0, 0.9), U = Math.min(W, H); glow(g, W / 2, H * 0.47, U * 0.7, 'rgba(170,214,238,.6)', 0.35 + 0.5 * m); const band = (y0, amp, f, sp, c, hgt, d) => { g.fillStyle = c; g.beginPath(); g.moveTo(-10, H + 20); for (let x = -10; x <= W + 10; x += 14) g.lineTo(x, y0 + Math.sin(x / W * f + t * sp + d) * amp + Math.sin(x / W * f * 2.3 + d * 2) * amp * 0.4); g.lineTo(W + 10, y0 + hgt); g.lineTo(-10, y0 + hgt); g.fill(); };
+      for (let i = 0; i < 4; i++) { const y = H * (0.1 + i * 0.1) - m * H * (0.42 - i * 0.05), r = rand(i + 2); g.fillStyle = ['#c9dbe8', '#a9c4d8', '#86a8c2', '#638aa8'][i]; g.globalAlpha = 0.9; for (let q = 0; q < 12; q++) { g.beginPath(); g.ellipse((q + r()) / 12 * W * 1.1 + Math.sin(t + i) * 8, y + r() * 20, W * 0.09 + r() * 40, U * 0.07, 0, 0, TAU); g.fill(); } g.fillRect(0, y - H, W, H); g.globalAlpha = 1; } const dn = m * H * 0.34; for (let i = 0; i < 3; i++) band(H * (0.5 + i * 0.07) + dn * (0.75 + i * 0.12), U * 0.018, 11 + i * 3, 1.8 - i * 0.4, ['#3f86a8', '#23648a', '#144464'][i], H, i * 2); for (let i = 0; i < 5; i++) band(H * (0.74 + i * 0.07) + dn * 1.15, U * 0.012, 5 + i, 0, ['#8a6a4a', '#6e5038', '#59402e', '#46332a', '#352723'][i], H, i * 1.3); vig(g, W, H, 0.62); } },
+    /* 11 Human Body, Mind & Medicine: a calm pulse line resolves into rib-like arches. */
+    11: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#081a18', '#163630'); const U = Math.min(W, H), a = io(seg(k, 0.36, 0.92)), y = H * 0.56; glow(g, W / 2, y, U * 0.6, 'rgba(160,232,206,.45)', 0.25 + 0.5 * a + 0.12 * Math.sin(k * 14)); const p = []; for (let i = 0; i <= 120; i++) { const u = i / 120, b = (u * 3) % 1, v = b > 0.4 && b < 0.46 ? -(b - 0.4) * 2 : b >= 0.46 && b < 0.52 ? 1 - Math.abs(b - 0.49) * 40 : b >= 0.52 && b < 0.58 ? -0.3 * Math.sin((b - 0.52) / 0.06 * PI) : b > 0.68 && b < 0.82 ? 0.16 * Math.sin((b - 0.68) / 0.14 * PI) : 0; p.push([u * W, y - v * U * 0.2 * (1 - a)]); } const e = trace(g, p, seg(k, 0, 0.52), 'rgba(196,246,226,.95)', 3.5); if (k < 0.52) glow(g, e[0], e[1], 34, 'rgba(210,255,236,1)', 0.9);
+      if (a > 0) for (let i = 0; i < 9; i++) { const u = i / 8, w = W * (0.12 + 0.5 * u), h = U * (0.2 + 0.42 * u), d = act(k, 0.36 + (8 - i) * 0.02, 0.86 + (8 - i) * 0.012); g.strokeStyle = 'rgba(' + Math.round(150 + 70 * (1 - u)) + ',' + Math.round(212 + 20 * (1 - u)) + ',196,' + (0.25 + 0.6 * (1 - u)) * cl(d) + ')'; g.lineWidth = U * (0.006 + 0.014 * u); g.beginPath(); g.moveTo(W / 2 - w, y + U * 0.4 * u + U * 0.1); g.bezierCurveTo(W / 2 - w, y - h * cl(d) * 1.1, W / 2 + w, y - h * cl(d) * 1.1, W / 2 + w, y + U * 0.4 * u + U * 0.1); g.stroke(); } vig(g, W, H); } },
+    /* 12 Engineering, Aviation & Megastructures: hangar doors slide apart; runway edge lights come on toward the horizon. */
+    12: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0c1420', '#24403a'); const m = act(k, 0.02, 0.88), U = Math.min(W, H), hz = H * 0.5; glow(g, W / 2, hz, U * 0.7, 'rgba(255,196,130,.55)', 0.3 + 0.5 * m); g.fillStyle = '#161d22'; g.fillRect(0, hz, W, H); g.fillStyle = '#232b30'; g.beginPath(); g.moveTo(W / 2 - U * 0.02, hz); g.lineTo(W / 2 + U * 0.02, hz); g.lineTo(W / 2 + U * 0.5, H); g.lineTo(W / 2 - U * 0.5, H); g.fill(); for (let i = 0; i < 10; i++) { const u = Math.pow(i / 10, 2.2), on = out(seg(k, 0.2 + (10 - i) * 0.045, 0.36 + (10 - i) * 0.045)), y = hz + (H - hz) * (u + 0.01); [-1, 1].forEach(d => { const x = W / 2 + d * U * (0.024 + 0.5 * u); glow(g, x, y, U * (0.02 + 0.08 * u), 'rgba(255,220,160,1)', on * (0.8 + 0.15 * Math.sin(t * 6 + i))); }); g.fillStyle = 'rgba(240,236,220,' + 0.55 * on + ')'; g.fillRect(W / 2 - U * 0.008 * (0.2 + u), y, U * 0.016 * (0.2 + u), (H - hz) * 0.035 * (0.2 + u)); }
+      const op = m * W * 0.45; [-1, 1].forEach(d => { for (let i = 0; i < 3; i++) { const w = W / 6 + 2, x = d < 0 ? i * W / 6 - op * (1 + (2 - i) * 0.0) - (cl(m) * i * W * 0.03) : W - (i + 1) * W / 6 + op + cl(m) * i * W * 0.03; g.fillStyle = metal(g, x, 0, x + w, 0, '#4e5a62', '#8a969c', '#4a555c'); g.fillRect(x, 0, w, H); g.fillStyle = 'rgba(16,22,28,.4)'; for (let q = 0; q < 8; q++) g.fillRect(x + q * w / 8, 0, 2, H); g.fillStyle = '#2e3a42'; g.fillRect(x, H * 0.33, w, H * 0.03); g.fillRect(x, H * 0.7, w, H * 0.03); if (i === 2) { g.fillStyle = '#d8a84a'; for (let q = 0; q < 14; q++) { g.save(); g.beginPath(); g.rect(d < 0 ? x + w - U * 0.03 : x, 0, U * 0.03, H); g.clip(); g.beginPath(); const yy = q * H / 12; g.moveTo((d < 0 ? x + w - U * 0.03 : x), yy); g.lineTo((d < 0 ? x + w : x + U * 0.03), yy - U * 0.03); g.lineTo((d < 0 ? x + w : x + U * 0.03), yy + H * 0.01); g.lineTo((d < 0 ? x + w - U * 0.03 : x), yy + U * 0.03 + H * 0.01); g.fill(); g.restore(); } } } }); vig(g, W, H, 0.6); } },
+    /* 13 Time Machine & Chronicles: astrolabe rings turn until every notch lines up. */
+    13: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#12120c', '#2c2d1a'); const m = act(k, 0, 0.86), U = Math.min(W, H), x = W / 2, y = H / 2, al = io(seg(k, 0.74, 0.94)); glow(g, x, y, U * 0.62, 'rgba(238,214,140,.5)', 0.25 + 0.4 * m); [0.42, 0.34, 0.265, 0.195, 0.13].forEach((r, i) => { const R = U * r, a = (1 - m) * (i % 2 ? -1 : 1) * (2.2 + i * 0.7); g.save(); g.translate(x, y); g.rotate(a); g.strokeStyle = metal(g, -R, -R, R, R, BR[0], BR[1], BR[2]); g.lineWidth = U * 0.034; g.beginPath(); g.arc(0, 0, R, -PI / 2 + 0.09, TAU - PI / 2 - 0.09); g.stroke(); g.fillStyle = 'rgba(48,34,12,.75)'; const n = 48 - i * 8; for (let q = 0; q < n; q++) { g.save(); g.rotate(q * TAU / n); g.fillRect(-1, -R - U * 0.013, 2, q % 4 ? U * 0.009 : U * 0.02); g.restore(); } g.restore(); }); g.fillStyle = '#f2d89c'; g.beginPath(); g.arc(x, y, U * 0.03, 0, TAU); g.fill(); if (al > 0) { g.globalAlpha = al; g.fillStyle = metal(g, 0, y - U * 0.46, 0, y, 'rgba(255,238,190,.95)', 'rgba(255,226,160,.75)', 'rgba(255,214,140,.2)'); g.beginPath(); g.moveTo(x - U * 0.03, y - U * 0.47); g.lineTo(x + U * 0.03, y - U * 0.47); g.lineTo(x + U * 0.006, y); g.lineTo(x - U * 0.006, y); g.fill(); g.globalAlpha = 1; } vig(g, W, H); } },
+    /* 14 Visual Arts & World Museum of Antiquities: skylight ribs draw diagonal light over a plinth. */
+    14: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#1c1512', '#3a2824'); const m = act(k, 0, 0.88), U = Math.min(W, H), ax = W / 2, ay = -U * 0.02, B = H * 0.36; g.fillStyle = metal(g, 0, 0, 0, B, '#a9bccb', '#6f8494', '#4a5a68'); g.globalAlpha = 0.3 + 0.6 * cl(m); g.beginPath(); g.moveTo(ax, ay); g.lineTo(ax + U * 0.62, B); g.lineTo(ax - U * 0.62, B); g.fill(); g.globalAlpha = 1; for (let i = 0; i <= 8; i++) { const x = ax - U * 0.62 + i * U * 0.155; trace(g, [[ax, ay], [x, B]], act(k, i * 0.02, 0.5 + i * 0.02), '#dfe6ea', U * 0.006); } for (let i = 1; i < 5; i++) { const u = i / 5; trace(g, [[ax - U * 0.62 * u, ay + (B - ay) * u], [ax + U * 0.62 * u, ay + (B - ay) * u]], act(k, 0.1 + i * 0.03, 0.6 + i * 0.03), '#c4ced4', U * 0.004); } g.fillStyle = '#52423a'; g.fillRect(0, H * 0.84, W, H); [-0.5, -0.17, 0.16, 0.49].forEach((q, i) => { g.globalAlpha = 0.26 * cl(m * 1.2 - i * 0.05); g.fillStyle = '#ffeac8'; g.beginPath(); const x = ax + q * U * 0.9; g.moveTo(x, B * 0.7); g.lineTo(x + U * 0.17, B * 0.7); g.lineTo(x + U * 0.52, H); g.lineTo(x + U * 0.3, H); g.fill(); }); g.globalAlpha = 1;
+      const px = ax, w = U * 0.17, y = H * 0.56; glow(g, px, y, U * 0.42, 'rgba(255,226,170,.7)', 0.2 + 0.6 * m); g.fillStyle = metal(g, px - w, 0, px + w, 0, '#b8aa96', '#f1e8d6', '#8f8270'); g.fillRect(px - w, y, w * 2, H * 0.34); g.fillRect(px - w * 1.15, y - U * 0.03, w * 2.3, U * 0.035); g.fillRect(px - w * 1.2, H * 0.87, w * 2.4, U * 0.04); g.fillStyle = metal(g, px - w, 0, px + w, 0, '#8a3a26', '#d8764a', '#6e2c1e'); g.beginPath(); const v = U * 0.2; g.moveTo(px - v * 0.24, y - U * 0.03); g.bezierCurveTo(px - v * 0.95, y - v * 0.55, px - v * 0.7, y - v * 1.2, px - v * 0.2, y - v * 1.35); g.lineTo(px - v * 0.28, y - v * 1.62); g.lineTo(px + v * 0.28, y - v * 1.62); g.lineTo(px + v * 0.2, y - v * 1.35); g.bezierCurveTo(px + v * 0.7, y - v * 1.2, px + v * 0.95, y - v * 0.55, px + v * 0.24, y - U * 0.03); g.fill(); g.fillStyle = 'rgba(30,14,10,.55)'; g.fillRect(px - v * 0.66, y - v * 0.86, v * 1.32, v * 0.08); vig(g, W, H, 0.64); } },
+    /* 15 Screen, Awards & Prizes: a projector flickers awake and its beam crosses the dark to a gold statuette. */
+    15: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#0f0a10', '#2a1824'); const m = act(k, 0.1, 0.88), U = Math.min(W, H), px = W * 0.5 - U * 0.44, py = H * 0.3, fl = cl(m) * (k < 0.4 ? 0.7 + 0.3 * Math.sin(k * 120) : 1), tx = W / 2 + U * 0.2, ty = H * 0.62; g.globalAlpha = 0.42 * fl; g.fillStyle = metal(g, px, py, tx, ty, 'rgba(255,240,206,.95)', 'rgba(255,214,150,.5)', 'rgba(255,200,130,.15)'); g.beginPath(); g.moveTo(px + U * 0.1, py - U * 0.012); g.lineTo(tx + U * 0.24, ty - U * 0.36); g.lineTo(tx + U * 0.24, ty + U * 0.3); g.lineTo(px + U * 0.1, py + U * 0.012); g.fill(); g.globalAlpha = 1; glow(g, tx, ty, U * 0.42, 'rgba(255,208,130,.85)', fl * 0.75); for (let i = 0; i < 20; i++) { const r = rand(i * 5 + 1), u = r(), v = (r() - 0.5) * u; g.globalAlpha = fl * 0.6; g.fillStyle = '#fff0cc'; g.beginPath(); g.arc(px + U * 0.1 + (tx - px) * u, py + (ty - py) * u + v * U * 0.5 + Math.sin(t * 2 + i) * 3, 1.5, 0, TAU); g.fill(); } g.globalAlpha = 1;
+      [[-0.09, -0.12, 0.085, 1], [0.07, -0.13, 0.07, 1.2]].forEach(q => { g.save(); g.translate(px + q[0] * U, py + q[1] * U); g.rotate(t * 3 * q[3] * cl(m + 0.1)); g.fillStyle = '#4a4650'; g.beginPath(); g.arc(0, 0, q[2] * U, 0, TAU); g.fill(); g.fillStyle = '#15101a'; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(Math.cos(i * TAU / 5) * q[2] * U * 0.6, Math.sin(i * TAU / 5) * q[2] * U * 0.6, q[2] * U * 0.2, 0, TAU); g.fill(); } g.restore(); }); g.fillStyle = metal(g, 0, py - U * 0.06, 0, py + U * 0.08, '#6a6470', '#4a4650', '#2a2630'); g.beginPath(); g.roundRect(px - U * 0.14, py - U * 0.05, U * 0.22, U * 0.13, U * 0.012); g.fill(); g.fillRect(px + U * 0.07, py - U * 0.02, U * 0.045, U * 0.04); g.fillStyle = metal(g, tx - U * 0.06, 0, tx + U * 0.06, 0, '#8a6426', '#ffe2a0', '#8a6426'); const h = U * 0.3, b = ty + U * 0.2; g.fillRect(tx - U * 0.07, b - U * 0.02, U * 0.14, U * 0.03); g.fillRect(tx - U * 0.05, b - U * 0.05, U * 0.1, U * 0.035); g.beginPath(); g.moveTo(tx - U * 0.022, b - U * 0.05); g.lineTo(tx - U * 0.045, b - h * 0.72); g.quadraticCurveTo(tx - U * 0.05, b - h * 0.9, tx - U * 0.012, b - h * 0.92); g.lineTo(tx + U * 0.012, b - h * 0.92); g.quadraticCurveTo(tx + U * 0.05, b - h * 0.9, tx + U * 0.045, b - h * 0.72); g.lineTo(tx + U * 0.022, b - U * 0.05); g.fill(); g.beginPath(); g.arc(tx, b - h * 1.04, U * 0.03, 0, TAU); g.fill(); [-1, 1].forEach(d => { g.save(); g.translate(tx + d * U * 0.03, b - h * 0.82); g.rotate(d * 0.65); g.beginPath(); g.ellipse(0, -U * 0.055, U * 0.016, U * 0.07, 0, 0, TAU); g.fill(); g.restore(); }); vig(g, W, H, 0.62); } },
+    /* 16 Conquerors, Empires & Military History: brass dividers step across a contour map. */
+    16: { dur: 1150, draw(g, W, H, k, s, t) { bg(g, W, H, '#1a1c14', '#34382a'); const U = Math.min(W, H), m = act(k, 0.04, 0.88); g.fillStyle = '#6a6450'; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(18,20,14,.52)'; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(216,204,160,.34)'; g.lineWidth = 1.4; [[0.28, 0.4, 1], [0.7, 0.34, 0.8], [0.55, 0.78, 1.1]].forEach((q, n) => { for (let i = 1; i < 8; i++) { g.beginPath(); for (let a = 0; a <= 60; a++) { const th = a / 60 * TAU, r = U * 0.05 * i * q[2] * (1 + 0.18 * Math.sin(th * 3 + n) + 0.1 * Math.sin(th * 5 + i * 0.4)); g.lineTo(q[0] * W + Math.cos(th) * r * 1.4, q[1] * H + Math.sin(th) * r); } g.stroke(); } }); const A = [W * 0.2, H * 0.66], Bq = [W * 0.8, H * 0.42], N = 3, st = cl(m) * N, i = Math.min(N - 1, Math.floor(st)), f = io(st - i), pt = q => [A[0] + (Bq[0] - A[0]) * q / N, A[1] + (Bq[1] - A[1]) * q / N - Math.sin(q / N * PI) * H * 0.06]; g.setLineDash([10, 9]); trace(g, [0, 1, 2, 3].map(pt), st / N, '#c8583f', 3.5); g.setLineDash([]); [0, 1, 2, 3].forEach(q => { if (q <= st + 0.02) { const p = pt(q); g.fillStyle = '#c8583f'; g.beginPath(); g.arc(p[0], p[1], 6, 0, TAU); g.fill(); } }); glow(g, pt(st)[0], pt(st)[1], U * 0.4, 'rgba(255,220,150,.6)', 0.55); const a = pt(i), b = pt(i + 1), piv = i % 2 ? b : a, p1 = pt(i), ang = f * PI, swing = [p1[0] + (b[0] - a[0]) * (1 - Math.cos(ang)), p1[1] + (b[1] - a[1]) * (1 - Math.cos(ang)) - Math.sin(ang) * U * 0.1], still = b, L = U * 0.42, top = [(swing[0] + still[0]) / 2 + U * 0.05, Math.min(swing[1], still[1]) - L]; [[still, 1], [swing, 0]].forEach(q => { g.strokeStyle = 'rgba(0,0,0,.35)'; g.lineWidth = U * 0.02; g.lineCap = 'round'; g.beginPath(); g.moveTo(top[0] + 10, top[1] + 12); g.lineTo(q[0][0] + 6, q[0][1] + 6); g.stroke(); g.strokeStyle = metal(g, top[0], top[1], q[0][0], q[0][1], BR[1], BR[2], BR[1]); g.lineWidth = U * 0.018; g.beginPath(); g.moveTo(top[0], top[1]); g.lineTo(q[0][0], q[0][1]); g.stroke(); }); g.fillStyle = '#f2d89c'; g.beginPath(); g.arc(top[0], top[1], U * 0.026, 0, TAU); g.fill(); g.fillStyle = '#6a4e22'; g.beginPath(); g.arc(top[0], top[1], U * 0.011, 0, TAU); g.fill(); vig(g, W, H, 0.7); } },
+    /* 17 Global Brands & Industry: an escapement ticks into mesh under a showcase light. */
+    17: { dur: 1050, draw(g, W, H, k, s, t) { bg(g, W, H, '#13120c', '#312b16'); const U = Math.min(W, H), m = act(k, 0, 0.42), x = W / 2, y = H * 0.52, st = 7, u = seg(k, 0.3, 0.96) * st, tick = (Math.floor(u) + io(Math.min(1, (u % 1) * 2.4))) * TAU / 24; g.globalAlpha = 0.4; g.fillStyle = metal(g, 0, 0, 0, H, 'rgba(255,224,160,.8)', 'rgba(255,210,140,.25)', 'rgba(255,210,140,0)'); g.beginPath(); g.moveTo(x - U * 0.05, 0); g.lineTo(x + U * 0.05, 0); g.lineTo(x + U * 0.62, H); g.lineTo(x - U * 0.62, H); g.fill(); g.globalAlpha = 1; glow(g, x, y, U * 0.55, 'rgba(255,214,140,.5)', 0.5); const c = (a, b2, r) => metal(g, -r, -r, r, r, a, '#e7c98a', b2), sl = (1 - m) * U * 0.32; gear(g, x - U * 0.17 - sl, y + U * 0.06, U * 0.2, 24, tick, c('#6a4e22', '#7a5a2a', U * 0.2)); gear(g, x + U * 0.165 + sl, y - U * 0.055, U * 0.14, 16, -tick * 1.5 + 0.12, c('#5a5e66', '#6a6e78', U * 0.14)); gear(g, x + U * 0.31 + sl * 1.3, y + U * 0.17, U * 0.1, 12, tick * 3 * 0.667 + 0.2, c('#7a4a2a', '#8a5a34', U * 0.1)); const an = Math.sin(u * PI) * 0.16; g.save(); g.translate(x - U * 0.17 - sl, y - U * 0.26); g.rotate(an); g.strokeStyle = '#cfd4dc'; g.lineWidth = U * 0.022; g.lineCap = 'round'; g.beginPath(); g.moveTo(-U * 0.13, U * 0.1); g.quadraticCurveTo(-U * 0.1, -U * 0.02, 0, -U * 0.02); g.quadraticCurveTo(U * 0.1, -U * 0.02, U * 0.13, U * 0.1); g.stroke(); g.fillStyle = '#b8483a'; g.beginPath(); g.arc(0, -U * 0.02, U * 0.016, 0, TAU); g.fill(); g.restore(); vig(g, W, H); } },
+    /* 18 Destinations & Journeys: a lighthouse beam sweeps over calm dark water. */
+    18: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#0a1424', '#1c3044'); const U = Math.min(W, H), hz = H * 0.56, x = W * 0.5 - U * 0.3, y = hz - U * 0.33, a = -0.62 + act(k, 0, 0.92) * 1.15; const r = rand(9); for (let i = 0; i < 70; i++) { g.globalAlpha = 0.3 + 0.5 * r(); g.fillStyle = '#dfe8f8'; g.fillRect(r() * W, r() * hz, 1.6, 1.6); } g.globalAlpha = 1; g.fillStyle = metal(g, 0, hz, 0, H, '#1a3a50', '#0e2436', '#081522'); g.fillRect(0, hz, W, H - hz); const L = Math.hypot(W, H), sp = 0.12; g.fillStyle = g.createRadialGradient(x, y, 4, x, y, L * 0.8); g.fillStyle.addColorStop(0, 'rgba(255,236,186,.85)'); g.fillStyle.addColorStop(1, 'rgba(255,226,160,0)'); g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a - sp) * L, y + Math.sin(a - sp) * L); g.lineTo(x + Math.cos(a + sp) * L, y + Math.sin(a + sp) * L); g.fill(); const bx = a > 0.02 ? x + (hz + (H - hz) * 0.35 - y) / Math.tan(Math.max(0.12, a)) : W * 1.2; for (let i = 0; i < 26; i++) { const u = i / 26, yy = hz + (H - hz) * Math.pow(u, 1.5), near = Math.exp(-Math.pow((W * 0.5 + (i * 73 % 100 - 50) / 100 * W * 0.9 - bx) / (U * 0.35), 2)); const px = W * 0.5 + (i * 73 % 100 - 50) / 100 * W * 0.9 + Math.sin(t * 1.5 + i) * 8, w = U * (0.04 + 0.12 * u); g.strokeStyle = 'rgba(' + (near > 0.3 ? '255,230,176,' : '150,190,212,') + (0.22 + 0.7 * near) + ')'; g.lineWidth = 1 + u * 3; g.beginPath(); g.moveTo(px - w, yy); g.quadraticCurveTo(px, yy + 4 * Math.sin(t * 2 + i), px + w, yy); g.stroke(); } g.fillStyle = '#1c222c'; g.beginPath(); g.ellipse(x, hz + U * 0.02, U * 0.2, U * 0.05, 0, 0, TAU); g.fill(); g.fillStyle = metal(g, x - U * 0.05, 0, x + U * 0.05, 0, '#8a8578', '#f0e8d8', '#7a7468'); g.beginPath(); g.moveTo(x - U * 0.035, y); g.lineTo(x + U * 0.035, y); g.lineTo(x + U * 0.055, hz); g.lineTo(x - U * 0.055, hz); g.fill(); g.fillStyle = '#a8483a'; [0.2, 0.6].forEach(q => { const w = U * (0.035 + 0.02 * q); g.fillRect(x - w, y + (hz - y) * q, w * 2, (hz - y) * 0.16); }); g.fillStyle = '#2a303a'; g.fillRect(x - U * 0.045, y - U * 0.01, U * 0.09, U * 0.012); g.beginPath(); g.moveTo(x - U * 0.036, y - U * 0.055); g.lineTo(x, y - U * 0.09); g.lineTo(x + U * 0.036, y - U * 0.055); g.fill(); glow(g, x, y - U * 0.03, U * 0.13, 'rgba(255,232,170,1)', 0.95); vig(g, W, H, 0.6); } },
+    /* 19 Motorsport, Cycling & Endurance: the racing line arcs from marker to marker as the start lights go out. */
+    19: { dur: 1100, draw(g, W, H, k, s, t) { bg(g, W, H, '#14110c', '#332614'); const U = Math.min(W, H), m = act(k, 0.3, 0.92), P = []; for (let i = 0; i <= 70; i++) { const u = i / 70; P.push([W / 2 + Math.sin(u * 7.2 + 0.4) * U * 0.42 * (1 - u * 0.78), H * 1.04 - Math.pow(u, 0.72) * H * 0.66]); } g.lineCap = 'butt'; const ww = i => (U * 0.34 * Math.pow(1 - i / 70, 1.35) + 3) / 2, quad = (i, f, c) => { g.fillStyle = c; g.beginPath(); g.moveTo(P[i][0] - ww(i) * f, P[i][1] + 1); g.lineTo(P[i][0] + ww(i) * f, P[i][1] + 1); g.lineTo(P[i + 1][0] + ww(i + 1) * f, P[i + 1][1]); g.lineTo(P[i + 1][0] - ww(i + 1) * f, P[i + 1][1]); g.fill(); }; for (let i = 0; i < 70; i++) quad(i, 1.12, i % 4 < 2 ? '#a8483a' : '#e8e0d0'); for (let i = 0; i < 70; i++) quad(i, 1, '#2c2a2c'); const e = trace(g, P, m, 'rgba(255,206,120,.95)', U * 0.012); for (let i = 6; i < 70; i += 9) { const on = i / 70 < m, w = U * 0.21 * Math.pow(1 - i / 70, 1.35) + 6; g.fillStyle = on ? '#ffd890' : '#5a4a34'; const x = P[i][0] + (i % 2 ? 1 : -1) * w, r = 2 + U * 0.012 * (1 - i / 70); g.beginPath(); g.arc(x, P[i][1], r, 0, TAU); g.fill(); if (on) glow(g, x, P[i][1], r * 6, 'rgba(255,210,130,1)', 0.7); } if (m > 0.02) glow(g, e[0], e[1], U * 0.09, 'rgba(255,240,206,1)', 0.95);
+      const w = U * 0.13, y = H * 0.17; g.fillStyle = '#15161c'; g.beginPath(); g.roundRect(W / 2 - w * 2.7, y - w * 0.56, w * 5.4, w * 1.12, w * 0.16); g.fill(); for (let i = 0; i < 5; i++) { const on = k > 0.03 + i * 0.045 && k < 0.31, x = W / 2 + (i - 2) * w; g.fillStyle = on ? '#e2503c' : '#33262a'; g.beginPath(); g.arc(x, y, w * 0.33, 0, TAU); g.fill(); if (on) glow(g, x, y, w * 0.9, 'rgba(230,90,64,.9)', 0.6); } vig(g, W, H, 0.62); } },
+    /* 20 Music, Theatre & Performing Arts: crimson drapes part onto warm footlights. */
+    20: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#160a0e', '#33191c'); const m = act(k, 0.02, 0.9), U = Math.min(W, H); g.fillStyle = metal(g, 0, H * 0.78, 0, H, '#7a5030', '#5a3820', '#3a2414'); g.fillRect(0, H * 0.78, W, H); for (let i = 0; i < 14; i++) { g.fillStyle = 'rgba(30,16,8,.4)'; g.beginPath(); const u = i / 13 - 0.5; g.moveTo(W / 2 + u * W * 0.8, H * 0.78); g.lineTo(W / 2 + u * W * 1.5, H); g.lineTo(W / 2 + u * W * 1.5 + 3, H); g.fill(); } glow(g, W / 2, H * 0.7, U * 0.7, 'rgba(255,196,110,.85)', 0.15 + 0.75 * cl(m)); for (let i = 0; i < 11; i++) { const on = out(seg(k, 0.2 + Math.abs(i - 5) * 0.045, 0.45 + Math.abs(i - 5) * 0.045)), x = W * (0.06 + 0.088 * i); glow(g, x, H * 0.9, U * 0.17, 'rgba(255,206,120,1)', on * 0.75); g.fillStyle = '#c8a05a'; g.beginPath(); g.arc(x, H * 0.93, U * 0.024, PI, 0); g.fill(); }
+      const op = m * W * 0.4; [-1, 1].forEach(d => { const w = W * 0.52 - op, n = 11; for (let i = 0; i < n; i++) { const x0 = d < 0 ? i * w / n : W - (i + 1) * w / n, fw = w / n + 1, sw = Math.sin(t * 2.4 + i * 0.7) * U * 0.006 * (1.4 - cl(m)); g.fillStyle = metal(g, x0, 0, x0 + fw, 0, '#4a0c18', '#a3283a', '#560f1c'); g.beginPath(); g.moveTo(x0, 0); g.lineTo(x0 + fw, 0); g.lineTo(x0 + fw + sw, H * 0.95); g.quadraticCurveTo(x0 + fw / 2 + sw, H * 0.975, x0 + sw, H * 0.95); g.fill(); } g.fillStyle = metal(g, 0, H * 0.9, 0, H * 0.95, BR[1], BR[2], BR[0]); g.fillRect(d < 0 ? 0 : W - w, H * 0.905, w, H * 0.018); }); for (let i = 0; i < 9; i++) { const w = W / 9, x = i * w; g.fillStyle = metal(g, x, 0, x + w, 0, '#4a0c18', '#8f2132', '#4a0c18'); g.beginPath(); g.moveTo(x, 0); g.lineTo(x + w, 0); g.lineTo(x + w, H * 0.1); g.quadraticCurveTo(x + w / 2, H * 0.2, x, H * 0.1); g.fill(); g.strokeStyle = '#d8b46a'; g.lineWidth = 4; g.beginPath(); g.moveTo(x + w, H * 0.1); g.quadraticCurveTo(x + w / 2, H * 0.2, x, H * 0.1); g.stroke(); } vig(g, W, H, 0.5); } },
+    /* 21 Laws, Treaties & World Order: a brass balance rocks and settles level under a chamber skylight. */
+    21: { dur: 1200, draw(g, W, H, k, s, t) { bg(g, W, H, '#10140e', '#283020'); const U = Math.min(W, H), x = W / 2, y = H * 0.36, tilt = Math.exp(-3.6 * k) * Math.cos(k * 12) * 0.34, m = io(seg(k, 0, 0.8)); g.save(); g.globalAlpha = 0.35 + 0.5 * m; g.strokeStyle = 'rgba(226,232,214,.5)'; g.lineWidth = 2; for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(x, -U * 0.04, U * (0.16 + i * 0.12), U * (0.05 + i * 0.035), 0, 0, PI); g.stroke(); } for (let i = 0; i < 13; i++) { const a = i / 12 * PI; g.beginPath(); g.moveTo(x, -U * 0.04); g.lineTo(x + Math.cos(a) * U * 0.64, -U * 0.04 + Math.sin(a) * U * 0.19); g.stroke(); } g.restore(); g.globalAlpha = 0.34 * (0.4 + 0.6 * m); g.fillStyle = metal(g, 0, 0, 0, H, 'rgba(250,240,206,.9)', 'rgba(240,226,180,.35)', 'rgba(240,226,180,0)'); g.beginPath(); g.moveTo(x - U * 0.3, 0); g.lineTo(x + U * 0.3, 0); g.lineTo(x + U * 0.6, H); g.lineTo(x - U * 0.6, H); g.fill(); g.globalAlpha = 1; [-1, 1].forEach(d => { for (let i = 0; i < 3; i++) { const px = x + d * (U * 0.5 + i * U * 0.2); g.fillStyle = metal(g, px - U * 0.04, 0, px + U * 0.04, 0, '#3a4030', '#7a806a', '#343a2a'); g.fillRect(px - U * 0.035, H * 0.2, U * 0.07, H * 0.72); } }); const col = metal(g, x - U * 0.02, 0, x + U * 0.02, 0, BR[0], BR[1], BR[2]), L = U * 0.3; g.fillStyle = col; g.fillRect(x - U * 0.012, y, U * 0.024, H * 0.44); g.beginPath(); g.ellipse(x, y + H * 0.45, U * 0.15, U * 0.032, 0, 0, TAU); g.fill(); g.save(); g.translate(x, y); g.rotate(tilt); g.fillStyle = metal(g, 0, -U * 0.02, 0, U * 0.02, BR[1], BR[2], BR[0]); g.beginPath(); g.moveTo(-L, -U * 0.005); g.quadraticCurveTo(0, -U * 0.045, L, -U * 0.005); g.lineTo(L, U * 0.006); g.quadraticCurveTo(0, U * 0.0, -L, U * 0.006); g.fill(); g.restore(); [-1, 1].forEach(d => { const px = x + d * Math.cos(tilt) * L, py = y + d * Math.sin(tilt) * L, sw = tilt * 0.5, bx = px + Math.sin(sw) * U * 0.2, by = py + U * 0.2; g.strokeStyle = 'rgba(231,201,138,.9)'; g.lineWidth = 2; [-1, 0, 1].forEach(q => { g.beginPath(); g.moveTo(px, py); g.lineTo(bx + q * U * 0.085, by); g.stroke(); }); g.fillStyle = metal(g, 0, by, 0, by + U * 0.05, BR[1], BR[2], BR[0]); g.beginPath(); g.ellipse(bx, by, U * 0.1, U * 0.055, 0, 0, PI); g.fill(); g.fillStyle = d < 0 ? '#efe6cf' : '#5a4a3a'; g.fillRect(bx - U * 0.045, by - U * 0.03, U * 0.09, U * 0.03); }); g.fillStyle = '#f2d89c'; g.beginPath(); g.arc(x, y - U * 0.012, U * 0.024, 0, TAU); g.fill(); vig(g, W, H, 0.66); } }
   };
   Object.keys(S).forEach(n => { S[n].end = END[n] || '#0b1021'; });
-  /* Plays scene n on a fixed canvas. mode 'go': ends by loading url. mode 'reveal': ends by fading the canvas away to show the page. */
+  const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+  /* one frame of scene n at k (0 to 1), used by play() and by the picture check (qa/tools/wing_frames.js) */
+  function frame(g, n, W, H, k, st, t) { const sc = S[n]; k = cl(k); g.save(); try { g.globalAlpha = 1; sc.draw(g, W, H, k, st || {}, t); } finally { g.restore(); } if (k > 0.8) { g.globalAlpha = io((k - 0.8) / 0.2); g.fillStyle = sc.end; g.fillRect(0, 0, W, H); g.globalAlpha = 1; } }
+  /* Plays scene n over the page. { url }: ends by opening url. No url: ends by fading away to show the page. The overlay is always removed. */
   function play(n, opt) {
-    const sc = S[n]; if (!sc) return null;
-    opt = opt || {};
+    const sc = S[n]; opt = opt || {}; if (!sc) { if (opt.url) location.href = opt.url; return null; }
+    if (reduced()) { if (opt.url) location.href = opt.url; else if (opt.onend) opt.onend(); return null; }
     const c = document.createElement('canvas'); c.className = 'portal-tunnel lll-wing-scene'; c.setAttribute('aria-hidden', 'true');
-    const dpr = Math.min(2, window.devicePixelRatio || 1), W = innerWidth, H = innerHeight;
-    c.width = W * dpr; c.height = H * dpr; c.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;z-index:2147483000;pointer-events:none;transition:opacity .38s cubic-bezier(.23,1,.32,1)';
-    document.body.appendChild(c);
-    const g = c.getContext('2d'); g.scale(dpr, dpr);
-    const x = opt.x == null ? W / 2 : opt.x, y = opt.y == null ? H / 2 : opt.y;
-    const st = sc.init ? sc.init(W, H, x, y) : {}, t0 = performance.now(), D = sc.dur || 1100;
-    let done = false; setTimeout(() => finish(), D + 900);
+    const dpr = Math.min(1.5, window.devicePixelRatio || 1), W = innerWidth, H = innerHeight, D = Math.max(900, Math.min(1200, sc.dur || 1100)), t0 = performance.now(); let done = false, raf = 0;
+    c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); c.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;z-index:2147483000;cursor:pointer;opacity:0;transition:opacity .16s ease-out';
+    const key = e => { if (e.key === 'Escape') finish(); }, gone = () => c.remove();
     function finish() {
-      if (done) return; done = true;
-      if (opt.url) { location.href = opt.url; return; }
-      c.style.opacity = '0'; setTimeout(() => c.remove(), 420); if (opt.onend) opt.onend();
+      if (done) return; done = true; cancelAnimationFrame(raf); clearTimeout(guard); document.removeEventListener('keydown', key, true); c.removeEventListener('click', finish);
+      try { if (opt.url) location.href = opt.url; else if (opt.onend) opt.onend(); }
+      finally { if (opt.url) { setTimeout(gone, 4000); addEventListener('pagehide', gone, { once: true }); } else { c.style.pointerEvents = 'none'; c.style.transition = 'opacity .3s ease-out'; c.style.opacity = '0'; setTimeout(gone, 320); } }   // even if the next page never loads, nobody is left behind a dark screen
     }
-    (function step(now) {
-      if (done) return;
-      const k = Math.max(0, Math.min(1, (now - t0) / D));
-      try { g.save(); sc.draw(g, W, H, k, x, y, st); g.restore(); } catch (e) { finish(); return; }
-      if (k > 0.84) { g.fillStyle = sc.end; g.globalAlpha = (k - 0.84) / 0.16; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
-      if (k < 1) requestAnimationFrame(step); else finish();
-    })(t0);
+    const guard = setTimeout(finish, D + 700);
+    try {
+      document.body.appendChild(c); const g = c.getContext('2d'); g.scale(dpr, dpr); const st = sc.init ? sc.init(W, H) : {}; c.addEventListener('click', finish); document.addEventListener('keydown', key, true);
+      (function step(now) { if (done) return; const k = cl((now - t0) / D); try { frame(g, n, W, H, k, st, (now - t0) / 1000); } catch (e) { finish(); return; } c.style.opacity = '1'; if (k < 1) raf = requestAnimationFrame(step); else finish(); })(t0);
+    } catch (e) { finish(); gone(); }
     return { canvas: c, skip: finish };
   }
-  window.LLL_WING_SCENES = { scenes: S, end: END, play: play };
+  window.LLL_WING_SCENES = { scenes: S, end: END, play: play, frame: frame };
 })();

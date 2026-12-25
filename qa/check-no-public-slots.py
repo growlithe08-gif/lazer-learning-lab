@@ -30,7 +30,9 @@ if '--static-only' not in sys.argv:
     try:
         env = dict(os.environ); 
         if 'NODE_PATH' not in env: env['NODE_PATH'] = subprocess.run(['npm','root','-g'],capture_output=True,text=True).stdout.strip()
-        r = subprocess.run(['node','qa/check-no-public-slots-dom.js',str(port)]+[a for a in sys.argv[1:] if not a.startswith('--')], env=env)
-        rc = rc or r.returncode
+        pages = [a for a in sys.argv[1:] if not a.startswith('--')] or sorted(f for f in os.listdir('.') if f.endswith('.html') and f not in ('photo-checker.html','404.html'))
+        # three independent parts at once: one browser took more than ten minutes for the whole site
+        jobs = [subprocess.Popen(['node','qa/check-no-public-slots-dom.js',str(port)]+pages[i::3], env=env) for i in range(3) if pages[i::3]]
+        for j in jobs: rc = max(rc, 1 if j.wait() else 0)
     finally: srv.terminate()
 print('NO-PUBLIC-SLOTS:', 'FAIL' if rc else 'OK'); sys.exit(rc)

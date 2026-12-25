@@ -5,3 +5,11 @@ compatibility_date = "2025-01-01"
 ALLOWED_ORIGIN = "https://YOUR-SITE.example"
 SITE_ORIGIN = "https://YOUR-SITE.example"
 MODEL = "claude-sonnet-4-5"
+RATE_PER_MINUTE = "12"
+
+# Rate limiting across the network. namespace_id is any whole number that is unique in your Cloudflare account.
+[[unsafe.bindings]]
+name = "RATE_LIMITER"
+type = "ratelimit"
+namespace_id = "1001"
+simple = { limit = 12, period = 60 }

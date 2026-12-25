@@ -25,3 +25,10 @@ After deploying this worker with its API key stored as a secret, open `beam-conf
 `BEAM_SERVER_URL` to the worker's public `https://…/ask` URL. Beam still answers from the Lab's own data first
 (`beam-facts.js`, the local guide) and sends only the questions it cannot answer locally to the worker. With the
 URL left empty, for example on Netlify Drop, Beam runs fully offline.
+
+## Hardening (30 December 2026)
+
+- `ALLOWED_ORIGIN` takes one https address or several separated by commas. `*` and http addresses are ignored, and other sites get no CORS header.
+- Bodies over 18,000 bytes are cut off while they are read. Questions are capped at 1,000 characters and earlier turns at 700 each.
+- `RATE_LIMITER` in `wrangler.toml` limits each visitor address to 12 questions a minute. Without the binding a small in-memory counter does the same for one server instance.
+- The API key exists only as a Worker secret. `node qa/tools/security_check.js` looks for keys in every file the site ships.

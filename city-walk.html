@@ -5,7 +5,7 @@
 <meta property="og:description" content="Walk the Lab’s 21-wing university campus at night, meet the Wing Directors and step through any door.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lazer-learning-lab.netlify.app/city-walk.html">
-<link rel="stylesheet" href="explorer.css"><link rel="stylesheet" href="lll-campus-walk.css"><link rel="stylesheet" href="atrium-doors.css"><link rel="stylesheet" href="brand-polish.css"><link rel="stylesheet" href="brand-motion.css"><link rel="stylesheet" href="cross-wing-rebrand.css"><link rel="stylesheet" href="beam-high19.css"><link rel="stylesheet" href="museum-rebrand-27.css"><script defer src="museum-room-index.js"></script><script defer src="museum-rebrand-27.js"></script><link rel="stylesheet" href="museum-high28.css"><script defer src="museum-high28.js"></script><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><script defer src="museum-high36-interactions.js"></script>
+<link rel="stylesheet" href="explorer.css"><link rel="stylesheet" href="lll3d.css"><link rel="stylesheet" href="lll-campus-walk.css"><link rel="stylesheet" href="atrium-doors.css"><link rel="stylesheet" href="brand-polish.css"><link rel="stylesheet" href="brand-motion.css"><link rel="stylesheet" href="cross-wing-rebrand.css"><link rel="stylesheet" href="beam-high19.css"><link rel="stylesheet" href="museum-rebrand-27.css"><script defer src="museum-room-index.js"></script><script defer src="museum-rebrand-27.js"></script><link rel="stylesheet" href="museum-high28.css"><script defer src="museum-high28.js"></script><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><script defer src="museum-high36-interactions.js"></script>
 <link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
 <link rel="stylesheet" href="museum-readability-immersion.css">
 <link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
@@ -14,29 +14,13 @@
 </head>
 <body class="lllx"><a class="site-skip-link" href="#cw-main" style="position:absolute;left:-999px">Skip to the campus</a>
 <header style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:14px clamp(16px,4vw,32px);border-bottom:1px solid #2a3558"><a href="index.html" style="color:#9fe;text-decoration:none">← Grand Atrium</a><nav aria-label="Navigation" style="display:flex;gap:16px;flex-wrap:wrap"><a href="study-room.html">Study Room</a><a href="departures.html">Departures</a><a href="immersive-questboard.html#curator">Curator Quests</a><a href="city-isometric.html">Campus Map</a><a href="manual.html">Manual</a></nav></header>
-<main id="cw-main"><div class="lllx-wrap"><section class="lllx-hero"><p class="lllx-eyebrow">EXPLORER GAME MODE · THE CAMPUS AT NIGHT</p><h1>21 wings. One university campus.</h1>
-<p class="lede">Walk the campus under the lamps, meet each Wing Director at their door, and step inside any wing. The cottage in the west is your Study Room; the gate in the east is Departures.</p></section>
-<div class="cw-stage" id="cw-stage"></div>
-<div class="cw-bar"><label>Jump to <select id="cw-tp" aria-label="Jump to a place"><option value="">Choose a place…</option></select></label>
-<ul class="cw-keys" aria-label="Controls"><li><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk</li><li><kbd>E</kbd> talk or go in</li><li>On a phone, tap where to walk or tap a person</li></ul></div>
-<section class="cw-places"><h2>Every place on campus</h2><ul id="cw-list"></ul></section></div></main>
-<script src="campus-map.js"></script><script src="lll-campus-walk.js"></script>
-<script>
-(function () {
-  var st = document.getElementById('cw-stage'), tp = document.getElementById('cw-tp'), ul = document.getElementById('cw-list');
-  window.LLLCampusWalk.mount(st, { view: 'walk', onready: function (c) {
-    c.places.forEach(function (p, i) {
-      var o = document.createElement('option'); o.value = i; o.textContent = p.n; tp.appendChild(o);
-      var li = document.createElement('li'), a = document.createElement('a'); a.href = p.href; a.textContent = p.n; li.appendChild(a); ul.appendChild(li);
-    });
-    c.npcs.forEach(function (n) {
-      var li = document.createElement('li'), b = document.createElement('button'); b.type = 'button'; b.className = 'lllx-btn'; b.textContent = 'Talk to ' + n.name + ' (' + n.role + ')';
-      b.addEventListener('click', function () { c.use(n); }); li.appendChild(b); ul.appendChild(li);
-    });
-    tp.addEventListener('change', function () { if (tp.value !== '') window.LLLCampusTP(+tp.value); tp.value = ''; });
-  } });
-})();
-</script>
+<main id="cw-main"><div class="lllx-wrap"><section class="lllx-hero"><h1>Campus Walk</h1>
+<p class="lede">Walk the whole university at night: up the science ridge, past the bell tower and the Library steps, over the koi pond and down to the harbour. Every wing has its Director at the door.</p></section>
+<div class="cw-stage cw-3d" id="cw-stage"><canvas id="cw-cv" aria-label="The campus at night in 3D. Walk with W A S D or the up and down arrows, turn with Q and E or the left and right arrows, press E beside a person, door or sign. Every place is also in the list below."></canvas></div>
+<div class="cw-bar"><label>Jump to <select id="cw-tp" aria-label="Jump to a place"><option value="">Choose a place…</option></select></label><a class="cw-maplink" href="city-isometric.html">Open the Campus Map</a></div>
+<p class="cw-out" id="cw-out" role="status" aria-live="polite"></p>
+<section class="cw-places"><h2>Every place on campus</h2><div id="cw-list"></div></section></div></main>
+<script src="explorer-core.js"></script><script src="lll-roam-light.js"></script><script src="explorer-roam.js"></script><script src="lll3d.js"></script><script src="campus-map.js"></script><script src="campus3d.js"></script><script src="wing-scenes.js"></script><script src="atrium-doors.js"></script><script src="lll-campus-walk.js"></script><script src="campus-walk-page.js"></script>
 
 <script src="beam-config.js"></script>
 <script src="beam-knowledge-local.js"></script>

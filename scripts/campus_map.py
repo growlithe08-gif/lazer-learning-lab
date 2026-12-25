@@ -11,6 +11,17 @@ DISTRICTS = [
     (5, 'Sports, Gastronomy & Global Commerce Commons', 'How the World Competes, Dines, Explores, and Builds Global Icons.', '#ffd48a', [6, 9, 17, 18, 19]),
 ]
 
+# One muted accent per District (user brief, 25 Dec 2026): map ground, roof trims, filter pills and chip borders. The lighter colour above is for text on navy.
+ACCENT = {1: '#2E6F73', 2: '#3B5E8C', 3: '#8C6A3E', 4: '#7A3E48', 5: '#3F6E52'}
+# Cross-wing trails each Dean suggests: a title, then rooms from different wings.
+TRAILS = {
+    1: ('From stardust to storms', ['solar-system.html', 'periodic-table.html', 'fossils.html', 'astral.html']),
+    2: ('The body and the machine', ['anatomy.html', 'innovation.html', 'hangar.html', 'periodic-table.html']),
+    3: ('How the map was drawn', ['countries.html', 'time-machine.html', 'conquerors.html', 'mythology.html']),
+    4: ('One story, many rooms', ['library.html', 'gallery.html', 'musicals.html', 'people.html']),
+    5: ('A day out in the Commons', ['olympics.html', 'michelin.html', 'brands.html', 'f1.html']),
+}
+
 # Deans: one per District (fictional). hat/coat/trim/prop use the sprite kit's vocabulary.
 DEANS = [
     (1, 'Professor Isolde Starling', 'Dean of the Science & Nature Quad', 'academic gown with a sky-blue hood and a brass orrery pin', 'mortar', '#14304a', '#7fc6f5', 'telescope',
