@@ -1,4 +1,4 @@
-/* Study Room: a small roamable room plus a trophy and souvenir shelf fed by every Explorer Game Mode activity. */
+/* Study Room: the walkable reading room plus the progress shelf fed by every Explorer Game Mode activity. Stations: study-stations.js. Scene: room3d-study.js. */
 (function () {
   'use strict';
   var X = window.LLLX, esc = X.esc, $ = function (i) { return document.getElementById(i); };
@@ -27,24 +27,30 @@
     $('sr-detail').innerHTML = '<strong>' + esc(t.title) + '</strong>' + (t.ts ? ' · collected ' + esc(t.ts) : '') + '<br>' + esc(t.note || t.sub || '');
   });
   render(); document.addEventListener('lllx:change', render);
+  /* Discovery trails: how many stops of each trail have been stamped in the Discovery Passport */
+  function renderTrails() {
+    var el = $('sr-trails'), v = {}; if (!el) return; try { v = JSON.parse(localStorage.getItem('lll:discovery-passport:v1') || '{}') || {}; } catch (e) { }
+    var T = (window.LLL_DISCOVERY_TRAILS || []).map(function (t) { return [t, t.stops.filter(function (s, i) { return v[t.id + ':' + i] === true; }).length]; }).filter(function (q) { return q[1]; }).sort(function (a, b) { return b[1] / b[0].stops.length - a[1] / a[0].stops.length; });
+    el.innerHTML = T.length ? T.map(function (q) { var full = q[1] === q[0].stops.length; return '<a class="lllx-slot sr-trail" href="discovery-trails.html"><span class="ico">' + (full ? '🏅' : '🧭') + '</span><b>' + esc(q[0].name) + '</b><small>' + (full ? 'Trail completed' : q[1] + ' of ' + q[0].stops.length + ' rooms stamped') + '</small></a>'; }).join('') : '<p class="lllx-note" style="grid-column:1/-1;padding:18px 8px">Nothing here yet. Follow a <a href="discovery-trails.html">discovery trail</a> and stamp the rooms you finish.</p>';
+  }
+  renderTrails(); document.addEventListener('lllx:change', renderTrails);
+
   /* the room */
-  var W = 1000, H = 560;
-  var shelf = { x: 130, y: 120, w: 260, h: 110 }, desk = { x: 620, y: 150, w: 240, h: 70 }, globe = { x: 520, y: 400 };
-  var cv = $('sr-canvas'), roam;
+  var S3 = (window.LLL_ROOM3D || {}).STUDY, W = S3 ? S3.W : 1200, H = S3 ? S3.H : 760, carrels = S3 ? S3.carrels : [], px = function (x) { return x * 40 + W / 2; }, py = function (z) { return z * 40 + H / 2; };
+  var cv = $('sr-canvas'), roam, ST = function (n) { return function () { if (window.LLL_STUDY) window.LLL_STUDY[n](); }; };
   function drawBack(c) {
-    c.fillStyle = '#0B1021'; c.fillRect(0, 0, W, H); c.fillStyle = '#1b2341'; c.fillRect(0, 0, W, 250);
-    for (var i = 0; i < 40; i++) { c.fillStyle = 'rgba(255,255,255,.5)'; c.fillRect((i * 97) % W, (i * 53) % 120, 2, 2); }
-    c.fillStyle = '#3a2c1b'; c.fillRect(0, 250, W, H - 250); for (var x = 0; x < W; x += 70) { c.fillStyle = (x / 70) % 2 ? '#43331f' : '#3a2c1b'; c.fillRect(x, 250, 70, H - 250); }
-    c.fillStyle = '#243049'; c.fillRect(780, 40, 150, 110); c.fillStyle = '#0a1230'; c.fillRect(788, 48, 134, 94); c.fillStyle = '#fff'; [[800, 70], [850, 110], [900, 60], [820, 120]].forEach(function (p) { c.fillRect(p[0], p[1], 2, 2); });
+    c.fillStyle = '#5c3a1f'; c.fillRect(0, 0, W, H); for (var y = 0; y < H; y += 22) { c.fillStyle = (y / 22) % 2 ? '#623d21' : '#6b4426'; c.fillRect(0, y, W, 21); } c.fillStyle = '#3d4a44'; c.fillRect(0, 0, W, 40);
+    [180, 352, 848, 1020].forEach(function (x) { var g = c.createLinearGradient(0, 0, 0, 38); g.addColorStop(0, '#24406e'); g.addColorStop(1, '#f0a070'); c.fillStyle = g; c.fillRect(x - 44, 2, 88, 36); }); c.fillStyle = '#4a2e1c'; c.fillRect(0, 40, 26, H); c.fillRect(W - 26, 40, 26, H); c.fillStyle = '#1c3f33'; c.fillRect(W / 2 - 70, 116, 140, 544); c.strokeStyle = '#c9a45a'; c.lineWidth = 3; c.strokeRect(W / 2 - 62, 124, 124, 528);
   }
 
   /* Simulated study hall scholars: ambient, scripted avatars (not real visitors). Everything is driven by the frame clock, so no timers are left running. */
   var TIPS = ['Explain it aloud in your own words.', 'Stand up and stretch every 25 minutes.', 'Quiz yourself before you re-read.', 'Write one question for every page you read.', 'Space your reviews over several days.', 'Phone away, notes open.', 'Teach it to someone else, even a plant.', 'Start with the hardest topic while you are fresh.'];
   var LOOKS = [{ skin: 3, hair: 'long', hairColor: 0, hat: 'none', outfit: 'labcoat', color: 3, badge: 'none' }, { skin: 1, hair: 'short', hairColor: 3, hat: 'beanie', outfit: 'hoodie', color: 1, badge: 'none' }, { skin: 4, hair: 'curly', hairColor: 0, hat: 'none', outfit: 'tee', color: 6, badge: 'goggles' }, { skin: 0, hair: 'bun', hairColor: 2, hat: 'none', outfit: 'jacket', color: 4, badge: 'compass' }, { skin: 2, hair: 'short', hairColor: 4, hat: 'cap', outfit: 'jacket', color: 5, badge: 'none' }, { skin: 5, hair: 'long', hairColor: 1, hat: 'beret', outfit: 'tee', color: 0, badge: 'scarf' }, { skin: 2, hair: 'none', hairColor: 1, hat: 'explorer', outfit: 'labcoat', color: 2, badge: 'backpack' }];
-  var desks = [{ x: 70, y: 330, w: 130 }, { x: 250, y: 330, w: 130 }, { x: 640, y: 300, w: 130 }, { x: 820, y: 440, w: 130 }];
+  var desks = [0, 3, 4, 11].map(function (i) { var c = carrels[i] || { x: -9, z: i - 4 }; return { x: px(c.x) - 65, y: py(c.z) - 20, w: 130 }; });
   var SC = [
     { d: 0, act: 'read', look: 0 }, { d: 1, act: 'notes', look: 1 }, { d: 2, act: 'flip', look: 2 }, { d: 3, act: 'read', look: 3 },
-    { act: 'browse', a: 150, b: 300, y: 252, look: 4 }, { act: 'browse', a: 230, b: 370, y: 262, look: 5, ph: 2 }, { act: 'browse', a: 180, b: 340, y: 247, look: 6, ph: 4 }];
+    { act: 'browse', a: 70, b: 210, y: 92, look: 4 }, { act: 'browse', a: 830, b: 1130, y: 104, look: 5, ph: 2 }];
+  SC.forEach(function (s) { if (s.d != null && carrels.length) carrels[[0, 3, 4, 11][s.d]].who = LOOKS[s.look]; });
   var RMOT = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function bubble(c, x, y, text) {
     c.font = '600 12px system-ui,sans-serif'; var w = Math.min(230, c.measureText(text).width + 16), h = 24, px = x; x = Math.max(w / 2 + 6, Math.min(W - w / 2 - 6, x));
@@ -76,16 +82,19 @@
   }
   function items(t) {
     var all = X.trophies(), out = scholarItems(t);
-    out.push({ y: shelf.y + shelf.h, draw: function (c) { if (window.LLL_ISO) LLL_ISO.box(c, shelf.x, shelf.y, shelf.w, shelf.h, 16, '#6a4e28', '#8a6a3c'); else { c.fillStyle = '#5a4322'; c.fillRect(shelf.x, shelf.y, shelf.w, shelf.h); } c.fillStyle = '#2a1f12'; c.fillRect(shelf.x + 6, shelf.y + 6, shelf.w - 12, 44); c.fillRect(shelf.x + 6, shelf.y + 58, shelf.w - 12, 44); c.font = '22px serif'; c.textAlign = 'center'; all.slice(0, 12).forEach(function (t, i) { c.fillText(t.icon || '🎁', shelf.x + 26 + (i % 6) * 40, shelf.y + (i < 6 ? 38 : 90)); }); c.fillStyle = '#D4AF37'; c.font = '700 11px system-ui'; c.fillText('TROPHY SHELF', shelf.x + shelf.w / 2, shelf.y - 6); } });
-    out.push({ y: desk.y + desk.h, draw: function (c) { if (window.LLL_ISO) LLL_ISO.box(c, desk.x, desk.y + 10, desk.w, desk.h - 10, 16, '#7a5733', '#a37a4a'); else { c.fillStyle = '#6b4a2a'; c.fillRect(desk.x, desk.y, desk.w, desk.h); } c.fillStyle = '#f2e6c4'; c.fillRect(desk.x + 20, desk.y + 12, 60, 40); c.fillStyle = '#45e8d6'; c.fillRect(desk.x + 120, desk.y + 6, 90, 38); c.fillStyle = '#D4AF37'; c.font = '700 11px system-ui'; c.textAlign = 'center'; c.fillText('DESK', desk.x + desk.w / 2, desk.y - 6); } });
-    out.push({ y: globe.y, draw: function (c) { if (window.LLL_ISO) LLL_ISO.shadow(c, globe.x, globe.y + 4, 30, 9, .4); c.fillStyle = '#5a4322'; c.fillRect(globe.x - 4, globe.y - 18, 8, 22); c.fillStyle = '#1d4f7a'; c.beginPath(); c.arc(globe.x, globe.y - 40, 26, 0, 7); c.fill(); c.strokeStyle = '#3d6b4f'; c.lineWidth = 6; c.beginPath(); c.arc(globe.x - 6, globe.y - 44, 14, 3, 5.5); c.stroke(); } });
+    var bx = function (x, y, w, h, t, c1, c2) { out.push({ y: y + h, draw: function (c) { if (window.LLL_ISO) LLL_ISO.box(c, x, y, w, h, 14, c1, c2); else { c.fillStyle = c2; c.fillRect(x, y, w, h); } c.fillStyle = '#e8cf85'; c.font = '700 11px system-ui'; c.textAlign = 'center'; c.fillText(t, x + w / 2, y - 6); } }); };
+    carrels.forEach(function (q, i) { if ([0, 3, 4, 11].indexOf(i) < 0) bx(px(q.x) - 40, py(q.z) - 18, 80, 38, q.use === 'recall' ? 'FLASHCARDS' : q.use === 'compare' ? 'COMPARE TWO' : String(q.n), '#7a5733', '#a37a4a'); }); bx(W / 2 - 68, py(5.1) - 18, 136, 36, 'CHECK-IN', '#6a4528', '#9a6c3c'); bx(W / 2 - 136, 14, 272, 46, 'PROGRESS SHELF', '#5a3a22', '#8a5f36');
+    out.push({ y: 60.5, draw: function (c) { c.font = '20px serif'; c.textAlign = 'center'; all.slice(0, 7).forEach(function (t, i) { c.fillText(t.icon || '🎁', W / 2 - 112 + i * 37, 46); }); } }); out.push({ y: py(-2.2) + 4, draw: function (c) { c.fillStyle = '#1d4f7a'; c.beginPath(); c.arc(W / 2, py(-2.2) - 22, 20, 0, 7); c.fill(); c.fillStyle = '#5a4322'; c.fillRect(W / 2 - 3, py(-2.2) - 4, 6, 12); } });
     return out;
   }
-  /* R2: the attic study is built by room3d-study.js on the same coordinates; without WebGL the 2D room is used */
-  var R3 = window.LLL_ROOM3D, room3d = R3 && R3.study ? { mood: R3.studyMood, camPitch: .24, camDist: 7.6, camBox: [null, null, -1.1, null], solids3: R3.studySolids, scene3d: function (k) { return R3.study(k, { desks: desks, SC: SC, looks: LOOKS, tips: TIPS, globe: globe, trophies: X.trophies }); } } : {};
-  roam = X.Roam.create(Object.assign({ canvas: cv, host: $('sr-stage'), world: { w: W, h: H }, start: { x: 500, y: 470 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 270 && y < H - 20; },
-    solids: [{ x: globe.x - 20, y: globe.y - 14, w: 40, h: 18 }].concat(desks.map(function (d) { return { x: d.x, y: d.y, w: d.w, h: 36 }; })), npcs: [{ id: 'keeper', name: 'Curio', role: 'Keeper', x: 800, y: 330, look: { skin: 1, hair: 'curly', hairColor: 2, hat: 'none', outfit: 'hoodie', color: 2, badge: 'scarf' }, face: -1, tree: function () { var n = X.trophies().length; return { start: 'a', nodes: { a: { text: n ? 'Look at that shelf: ' + n + ' item' + (n === 1 ? '' : 's') + '. Each keepsake came from a real airport shop on your travels.' : 'The shelf is waiting. A flight and a Duty-Free stop will fill it fast.', choices: [{ t: 'Plan a flight', href: 'departures.html' }, { t: 'See Curator Quests', href: 'immersive-questboard.html#curator' }, { t: 'Goodbye', end: true }] } } }; } }],
-    spots: [{ id: 'shelf', x: shelf.x + shelf.w / 2, y: shelf.y + shelf.h + 40, r: 70, label: 'Look at the trophy shelf', use: function () { $('sr-shelf-card').scrollIntoView({ behavior: 'smooth', block: 'start' }); var f = $('sr-shelf-card').querySelector('.lllx-slot:not(.empty)'); if (f) f.focus({ preventScroll: true }); } },
-      { id: 'globe', x: globe.x, y: globe.y + 20, r: 60, label: 'Spin the globe (Departures)', use: function () { location.href = 'departures.html'; } }],
+  /* room3d-study.js builds the reading room on the same coordinates; without WebGL the 2D room above is used */
+  var R3 = window.LLL_ROOM3D, Q = window.LLL_QUIET, panel = Q && Q.panel($('sr-build'), { canvas: 'sr-canvas', piece: 'a carrel', stages: [
+    ['Blueprint', 'Blueprint: the room, the carrels and the shelving drawn as measured outlines.'], ['Clay', 'Clay: rounded wooden edges, side screens and drawer fronts in one plain material.'], ['Materials', 'Materials: oak, brass, dark shelving, leather blotters and frosted glass.'], ['Fine detail', 'Fine detail: lamp chains, open notebooks, pen trays, bookends and the wall clock.'], ['Lamplight', 'Lamplight: a warm pool on every desk and evening colour in the windows.']] });
+  var room3d = R3 && R3.study && S3 ? { mood: R3.studyMood, camPitch: .3, camDist: 6.2, maxDist: 11, camBox: [-14.2, 14.2, -8.7, null], solids3: R3.studySolids, scene3d: function (k) { return R3.study(k, { tips: TIPS, trophies: X.trophies, browse: [{ look: LOOKS[4], a: -13.6, b: -10.2 }, { look: LOOKS[5], a: 6.0, b: 13.4 }], ready: function (api) { panel.ready(api); } }); } } : {};
+  var spot = function (id, x, z, r, label, use) { return { id: id, x: px(x), y: py(z), r: r, label: label, use: use }; }, C5 = carrels[5] || { x: -5.2, z: -.4 }, C6 = carrels[6] || { x: 5.2, z: -.4 };
+  roam = X.Roam.create(Object.assign({ canvas: cv, host: $('sr-stage'), world: { w: W, h: H }, start: { x: px(-1.6), y: py(7.7) }, bounds: function (x, y) { return x > 44 && x < W - 44 && y > 48 && y < H - 22; },
+    solids: S3 ? S3.solids : [], npcs: [{ id: 'keeper', name: 'Curio', role: 'Keeper of the reading room', x: px(0), y: py(3.9), look: { skin: 1, hair: 'curly', hairColor: 2, hat: 'none', outfit: 'hoodie', color: 2, badge: 'scarf' }, face: 1, tree: function () { var n = X.trophies().length; return { start: 'a', nodes: { a: { text: 'Welcome in. Check in here if you want a timed session, or take any carrel. ' + (n ? 'Your shelf holds ' + n + ' item' + (n === 1 ? '' : 's') + '.' : 'Your shelf is still empty.'), choices: [{ t: 'Check in', run: ST('check'), end: true }, { t: 'Deal me some flashcards', run: ST('recall'), end: true }, { t: 'Compare two entries', run: ST('compare'), end: true }, { t: 'I am ready for an exam', href: 'exam.html' }, { t: 'Goodbye', end: true }] } } }; } }],
+    spots: [spot('checkin', 0, 6.3, 58, 'Check in at the desk', ST('check')), spot('recall', C5.x + 0.2, C5.z + 1.75, 52, 'Flashcards at carrel ' + (C5.n || 6), ST('recall')), spot('compare', C6.x + 0.2, C6.z + 1.75, 52, 'Compare two entries at carrel ' + (C6.n || 7), ST('compare')),
+      spot('shelf', 0, -7.3, 70, 'Look at your progress shelf', function () { Q.go($('sr-shelf-card')); var f = $('sr-shelf-card').querySelector('button.lllx-slot'); if (f) f.focus({ preventScroll: true }); }), spot('globe', 0, -1.2, 50, 'Spin the globe (Departures)', function () { location.href = 'departures.html'; })],
     drawBack: drawBack, items: items }, room3d));
 })();

@@ -3631,6 +3631,11 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Study Room is rebuilt as a reading room at dusk, with twelve oak carrels under green and amber lamps, dark shelving and tall frosted windows. Check in for free reading or a timed session, turn over flashcards made from the Lab’s own tables, or set two entries from the same table side by side and keep your own notes.",
+      "The progress shelf in the Study Room now also shows how far you are along each discovery trail. If you ask it to, the room can remember which rooms you visit and make flashcards from them; this is off until you switch it on, and the list stays in your browser.",
+      "The Exam now has a walkable Exam Hall: twenty-four numbered desks on herringbone parquet, facing a green baize dais under the hall clock. Choose a paper on one wing, one district or the whole campus, of 5, 10, 20 or 40 questions, timed or untimed. Every answer comes with a short note and a link to the room it was taken from.",
+      "Marked papers are broken down by district and wing, with a list of what to read again. Your history stays in your browser, and you can save it to a file and load it back. The fifty-question Scholar’s Exam and its ranks are still on the same page.",
+      "In both rooms one slider builds the room in five stages, from blueprint to lamplight, and a second takes a desk apart into labelled pieces. Models and animations are toy-style and not 1:1 with real life.",
       "The Airport Terminal now has halls modelled on real buildings for three hubs: Jewel Changi with its Rain Vortex, Heathrow Terminal 5 with its single curved roof, and Haneda Terminal 3 with its cloud-like white roof and the Nihonbashi bridge. Each has a card of facts, with a link to the source of every line.",
       "You can check in at the airport. A desk or kiosk issues a boarding pass with the day’s date, security comes next, and the gate checks the pass before it lets you fly. The pass stays in your own browser. The other twelve hubs keep their halls and have the same working booths.",
       "The Hangar is now a hall you can walk through, with six machines: the Boeing 747-400, F-16, B-52H, CH-47 Chinook, M1 Abrams and the battleship USS Iowa in a water basin. One slider builds each model in five stages, from blueprint to final lighting, and a second pulls it apart into labelled parts. Models and animations are toy-style and not 1:1 with real life.",
@@ -8619,7 +8624,7 @@ const LAB_GUIDE = [
   { icon: "🎂", title: "Moments in the Making", href: "moments.html", stat: "moments", text: "A weekly birthday celebration for people still making moments happen." },
   { icon: "🔍", title: "Fact or Fiction", href: "fact-or-fiction.html", stat: "fof", text: "A statement, two buttons, and an explanation either way. Is it true, or just a lie?" },
   { icon: "🛂", title: "Your Passport", href: "passport.html", stat: "passport", text: "Open a country's field notes and it gets stamped here automatically." },
-  { icon: "📝", title: "The Exam", href: "exam.html", stat: "", text: "Test what you've picked up, in a Google Form with no clock running." },
+  { icon: "📝", title: "The Exam", href: "exam.html", stat: "", text: "Sit a paper on one wing, one district or the whole campus, timed or untimed, or take the fifty-question Scholar’s Exam." },
   { icon: "🛰️", title: "What's New", href: "updates.html", stat: "updates", text: "A running log of everything added to the site, week by week." },
   { icon: "📜", title: "Editorial Policy", href: "policy.html", stat: "", text: "How we decide what's included, how we stay neutral, and how to suggest something new." }
 ];

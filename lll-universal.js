@@ -249,3 +249,7 @@
   if (!P.test((location.pathname.split('/').pop() || '').replace(/\.html$/, ''))) return;
   var s = document.createElement('script'); s.src = 'lll-room-search.js'; s.defer = true; document.head.appendChild(s);
 })();
+/* T41: rooms a visitor asked the Study Room to remember. Nothing is written unless the visitor has turned "Remember the rooms I visit" on there; the list never leaves this browser. */
+(function () {
+  try { var K = 'lll_recent_rooms', r = JSON.parse(localStorage.getItem(K) || 'null'); if (!r || r.on !== true) return; var p = location.pathname.split('/').pop(); if (!/^[a-z0-9-]+\.html$/.test(p) || /^(index|study-room|exam|policy|privacy|terms|cookies|404)\.html$/.test(p)) return; var L = (Array.isArray(r.list) ? r.list : []).filter(function (x) { return typeof x === 'string' && x !== p; }); L.unshift(p); r.list = L.slice(0, 40); localStorage.setItem(K, JSON.stringify(r)); } catch (e) { }
+})();

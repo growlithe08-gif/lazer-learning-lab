@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1709,
+"count": 1716,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1615,8 +1615,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 769500,
-"sha256": "3fcd8447294213db451122a64c74072e82ac0d4aa595b65c78cfb6fa45f8c248"
+"bytes": 770964,
+"sha256": "77fbcb2a13055a9f008f5b7c1a944e73b82297bcf9dbff8f7f6ab01efa85e591"
 },
 "departures.html": {
 "bytes": 8239,
@@ -1966,6 +1966,10 @@
 "bytes": 1805,
 "sha256": "95c40fb3858e678682b7686840ff02cd772cadd21338fc950415d656c8001c47"
 },
+"exam-hall.js": {
+"bytes": 19194,
+"sha256": "946a94b6d2afd74e6594e881d8a6d41c1415955f1556e10466b8ad8cc39fb4eb"
+},
 "exam-ranks.js": {
 "bytes": 1484,
 "sha256": "134bba3e965276e436946ec9714c69495209faa0ff0525068c76932d76f2f6e2"
@@ -1975,8 +1979,8 @@
 "sha256": "12078f24f1b147b416b022ced4545238130a5b1731cf9dcd226d60fa796fbebc"
 },
 "exam.html": {
-"bytes": 11475,
-"sha256": "496acfedc4a16851ab36cd7b415592fe4efd3bb607c5ebc9ec514028e4e46719"
+"bytes": 13341,
+"sha256": "abd49540bd8b31442a91d2274adfdaebf4b097e99ea22adc7f4a3e5bdca1e5c1"
 },
 "exam.js": {
 "bytes": 6709,
@@ -2323,8 +2327,8 @@
 "sha256": "bdb926cb9d82435a47665ae770feabbc3c03765f9fc829c9917b89f42cc8086a"
 },
 "food-coffee-production-data.js": {
-"bytes": 4227,
-"sha256": "e077dc4930f75e90ae590f21d0ddf4c6bfe8cdf9417e73730eb635d1608296ed"
+"bytes": 4221,
+"sha256": "a5135a2434ba9c66b0d91728375439f756793bfacd98bc3defdb8c49e6daad37"
 },
 "food-coffee-production.html": {
 "bytes": 7881,
@@ -2741,6 +2745,10 @@
 "lab-awards-research-data.js": {
 "bytes": 65274,
 "sha256": "e1547da96f097227e2059ed588752122a9d317223d6254498e1ebc8c04f90c32"
+},
+"lab-facts.js": {
+"bytes": 27422,
+"sha256": "dca06abc6537ef34a3d7ab26d3c0bd0a15c4b2b3563f0846c8bb3b20f05cb777"
 },
 "lab-michelin-editions-data.js": {
 "bytes": 5034,
@@ -3243,8 +3251,8 @@
 "sha256": "5ed3029e7dd930b4421f15f29aa10a380a4118d078846f16aac27c195cd356e3"
 },
 "lll-universal.js": {
-"bytes": 22396,
-"sha256": "a4c5363fd2693b350b7a8134681b931e1a955a02f05ff7f5724e264daf049b0a"
+"bytes": 23099,
+"sha256": "3683dbd10a92b7432193a3c894113c796d3e1ca0b0eef7f3fa7bc00c2490dfe9"
 },
 "lll-verified-polish.js": {
 "bytes": 2267,
@@ -3747,8 +3755,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 116980,
-"sha256": "d5a05b44e711cdc446fc70f6f33ed7678f8766f062f426bd3c8281d14e929c86"
+"bytes": 117089,
+"sha256": "197585062f64e230e3721744292dc910dc2826b6f444737d4f14ad76cc17cf50"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -4891,8 +4899,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 167020,
-"sha256": "449d9cc0766c09ba9938f5e044bdac9620d88767952666a1831ffc5f42a75960"
+"bytes": 167160,
+"sha256": "6102ffb253ff8f5082e3f71dd282cc4b2f37c4d62c5467e206506d20f1302b10"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -5280,7 +5288,7 @@
 },
 "photo-checker-manifest.js": {
 "bytes": 4925091,
-"sha256": "89a8223e702b4ac6150082a6863b8fb574a384a6dcc6e9870551e3614ce3136a"
+"sha256": "12733654fa17d3831a886cae31a805733449e76da812c5a13a9de04b83b5d5e0"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5319,8 +5327,8 @@
 "sha256": "bf27c29afb90b0cbab39a759b9899ef29afb1adff8f0fa7cd1feba0f0f12882e"
 },
 "phys-heat-capacities-data.js": {
-"bytes": 12211,
-"sha256": "9a8f116243595e5067b02a1190aeff617c7b7ba3c783d43cd87033f617062eef"
+"bytes": 12207,
+"sha256": "a9dd38001370c4c60b550e7dcb017777e661285e5f972963fb0434822f3ecb36"
 },
 "phys-heat-capacities.html": {
 "bytes": 8323,
@@ -5414,6 +5422,14 @@
 "bytes": 8653,
 "sha256": "94492b20a8e13880b21b6a56d7a94e083f954358db2466cdee8fcca6d555b4fa"
 },
+"quiet-panel.js": {
+"bytes": 4894,
+"sha256": "af9090ec86e94f419566efb3f21bab340144bf5fa0198a8e05e78b5ffa291383"
+},
+"quiet-rooms.css": {
+"bytes": 11550,
+"sha256": "fe245f88ddcf36768e5430b1bb9f5945f24c16ae8b999dc58b6a5d5b01bf8baf"
+},
 "quotes.html": {
 "bytes": 7434,
 "sha256": "bd5b8d5f46455bd8c6961bd380107deb1f7d269f44ac388a7770f87f3a9e1021"
@@ -5490,6 +5506,10 @@
 "bytes": 53468,
 "sha256": "af8155240ff42eeaf89c84ff00f02713527a21fc0337ab1883e87603edef3f56"
 },
+"room3d-exam.js": {
+"bytes": 16279,
+"sha256": "757185cfe9e25d70c71e9e6405dcc597d1f216273ec95f2cc8cf7e54c704219e"
+},
 "room3d-gallery.js": {
 "bytes": 62218,
 "sha256": "ae099e422eb412597991479269ec27cdd217a161805d507d8d134df1831b1df2"
@@ -5518,9 +5538,13 @@
 "bytes": 18494,
 "sha256": "8242bd9d20fef9e02868f1eda08e068d4ac097141eccf08ebb4f509282f99609"
 },
+"room3d-quiet.js": {
+"bytes": 15110,
+"sha256": "ced6653a80191bb8782295e11f004a793f62c8abc8070517ceb494412e512905"
+},
 "room3d-study.js": {
-"bytes": 15476,
-"sha256": "df7834bb64ff3138fe333da9b4628b29e477f28800a1b6daabd44c33afdd06b5"
+"bytes": 16975,
+"sha256": "56c0340a49f6fd0a61f841893f3573318be0ea0277fd608c46b44bd5a906e810"
 },
 "room3d-theatre.js": {
 "bytes": 44882,
@@ -5907,12 +5931,16 @@
 "sha256": "adb7cf9404f7ea1a94bebfe46040321da79a8ebe4c39bf80f2736055bd7178e2"
 },
 "study-room.html": {
-"bytes": 8346,
-"sha256": "8982216b66a9cade90d4ec63ffc44f01ec863f1d9ffbcabc64a6659473e06ab9"
+"bytes": 9756,
+"sha256": "45df922696828a499413eb6f87519e8dd5e456eb7ac85700ab1fc0897ac8531f"
 },
 "study-room.js": {
-"bytes": 13078,
-"sha256": "387c0cdcce4b0f5b4bbfc8e4992aba5f3421b88a1588f12afc718cdee71facf5"
+"bytes": 15080,
+"sha256": "e3da15a1fd3fda28fb40d194c29146cdbad42da9815dcb6fb2b2ca5ec579fd96"
+},
+"study-stations.js": {
+"bytes": 15985,
+"sha256": "4e31aff53eb5cc3bf83e1b56bc99c54ff4a54a59e6d146a4d24cd6407f01183b"
 },
 "style.css": {
 "bytes": 160375,
@@ -5923,8 +5951,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 102465,
-"sha256": "8151d9d78974dfd0e179c947a9c82fe54f012c5b7144df2c23be4aed6f9cb849"
+"bytes": 102777,
+"sha256": "64593f7e7b25babb693dd37f7224a516aeaa9d632ed8fff928207667421d0fff"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -5947,8 +5975,8 @@
 "sha256": "1478d1a9f15fb85a997ef3cf6dfb61859ecd5f589f47d5d75f1fc260574bb2c1"
 },
 "tech-game-consoles-data.js": {
-"bytes": 11003,
-"sha256": "995895ddce5af85daa8a7b90c72a966d6405dc6af50de408a59b1789da827a83"
+"bytes": 10982,
+"sha256": "5f5c378dfc5c95fdd5ebaa1a0ade3e84baaf949ec6b4f8317e928ef050093ad9"
 },
 "tech-game-consoles.html": {
 "bytes": 8249,
