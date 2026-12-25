@@ -51,11 +51,13 @@
     });
     shown = 0; $('#wr-body').innerHTML = ''; more();
   }
+  /* the birth or legal name is shown only when it says more than added middle names; it is always searchable */
+  function legal(r) { var f = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' '); }, a = f(r[1]), b = f(r[2]); if (!r[2] || !b[0]) return ''; return a.length > 1 && a.every(function (w) { return b.indexOf(w) >= 0; }) ? '' : a.join(' ') === b.join(' ') ? '' : r[2]; }
   function more() {
     var html = filtered.slice(shown, shown + PAGE).map(function (r) {
       var ht = r[7] ? r[7] + ' cm' : '', wt = r[8] ? r[8] + ' kg' : '';
       var tl = (r[11] || []).map(function (i) { return I.titles[i] ? I.titles[i][0] : ''; }).filter(Boolean);
-      return '<tr><td><b>' + esc(r[1]) + '</b>' + (r[2] && r[2] !== r[1] ? '<br><small>' + esc(r[2]) + '</small>' : '') + '</td><td class="num">' + esc(lifespan(r[3], r[4])) + '</td><td>' + esc(r[6]) +
+      return '<tr><td><b>' + esc(r[1]) + '</b>' + (legal(r) ? '<br><small>Birth / legal name: ' + esc(legal(r)) + '</small>' : '') + '</td><td class="num">' + esc(lifespan(r[3], r[4])) + '</td><td>' + esc(r[6]) +
         '</td><td class="num">' + esc([ht, wt].filter(Boolean).join(' · ')) + '</td><td class="num">' + esc(r[9]) + '</td><td>' + (tl.length ? '<details><summary>' + tl.length + ' title' + (tl.length > 1 ? 's' : '') + '</summary>' + esc(tl.join(' · ')) + '</details>' : '') +
         '</td><td>' + [wiki(r[10]), person(r[12])].filter(Boolean).join(' · ') + '</td></tr>';
     }).join('');

@@ -9,7 +9,9 @@
   var ROOM = { moto: 'motogp.html', wrc: 'world-rally.html', tdf: 'tour-de-france.html', nba: 'nba.html', mlb: 'mlb.html', nfl: 'nfl.html', nhl: 'nhl.html', pl: 'premier-league.html', boxing: 'boxing-championship.html', f1: 'f1.html' };
   var NOBEL_PAGE = function (t) { return /Peace/.test(t) ? 'nobel-peace-history.html' : 'nobel-science-history.html'; };
   var kinds = function (r) { var s = {}; r[2].forEach(function (x) { s[x[0]] = 1; }); if (s.f1) delete s.ath; return Object.keys(s); };
-  var IDX = R.map(function (r) { return fold(r[1]); });
+  var IDX = R.map(function (r) { return fold(r[1]); }), FIG = [];
+  /* stage names, birth names and nicknames join the search the first time the box is used */
+  function aliases(done) { if (aliases.on) return; aliases.on = 1; var s = document.createElement('script'); s.src = 'registry/names/figures.js'; s.onload = function () { var N = window.LLL_LEGAL_NAMES, X = window.LLL_RIX.figures, names = X.rows.a.split('\n'), at = {}; R.forEach(function (r, i) { at[fold(r[1])] = i; }); names.forEach(function (n, i) { var x = (X.x['a' + i] || []).join(' ').replace(/\|/g, ' '), k = fold(n); if (at[k] != null) IDX[at[k]] += ' ' + fold(x); else FIG.push([k + ' ' + fold(x), n, N[n] || {}]); }); done(); }; s.onerror = function () { aliases.on = 0; }; document.head.appendChild(s); }
   var BY = {}; R.forEach(function (r, i) { BY[r[0]] = i; });
   /* Rich profiles (people-rich-index.js + 64 lazy shards people-rich-NN.js, adapted from English Wikipedia) */
   var RX = window.LLL_PEOPLE_RICH_IDX || {}, RN = window.LLL_PEOPLE_RICH_N || 64, NRICH = Object.keys(RX).length;
@@ -36,9 +38,12 @@
   function draw() {
     var m = match(); $('pp-sum').textContent = m.length.toLocaleString() + ' ' + (m.length === 1 ? 'person' : 'people') + (m.length > st.shown ? ', showing the first ' + st.shown : '') + '.';
     $('pp-grid').innerHTML = m.slice(0, st.shown).map(function (i) { var r = R[i]; return '<a class="pp-card" href="#p/' + esc(r[0]) + '" data-s="' + esc(r[0]) + '"><strong>' + esc(r[1]) + '</strong>' + (RX[r[0]] ? '<em class="pp-desc">' + esc(RX[r[0]]) + '</em>' : '') + '<span class="pp-bs">' + badges(r) + '</span><small>' + esc(r[2][0][2]) + '</small></a>'; }).join('') || '<p class="pp-none">No one matches. Try a shorter name.</p>';
+    var fq = fold(st.q.trim()), fg = fq.length > 1 && !st.g && !st.letter ? FIG.filter(function (f) { return fq.split(/\s+/).every(function (w) { return (' ' + f[0]).indexOf(' ' + w) >= 0; }); }).slice(0, 12) : [];
+    if (fg.length) { $('pp-grid').insertAdjacentHTML('afterbegin', fg.map(function (f) { var o = f[2]; return '<a class="pp-card pp-fig" href="https://en.wikipedia.org/wiki/' + esc(encodeURIComponent(f[1].replace(/ /g, '_'))) + '" target="_blank" rel="noopener noreferrer"><strong>' + esc(f[1]) + '</strong>' + (o.l ? '<span class="pp-leg">Birth / legal name: ' + esc(o.l) + '</span>' : '') + (o.o ? '<em class="pp-desc">' + esc(o.o) + '</em>' : '') + '<span class="pp-bs"><span class="pp-b">Named in the Lab</span></span></a>'; }).join('')); $('pp-sum').textContent = (m.length + fg.length).toLocaleString() + (m.length + fg.length === 1 ? ' person.' : ' people.'); }
     $('pp-m').style.display = m.length > st.shown ? '' : 'none';
   }
-  var t; $('pp-q').addEventListener('input', function () { clearTimeout(t); var v = this.value; t = setTimeout(function () { st.q = v; st.shown = 48; draw(); }, 120); });
+  var t; $('pp-q').addEventListener('focus', function () { aliases(draw); }); $('pp-q').placeholder = 'Known, stage or birth name, e.g. Bruno Mars';
+  $('pp-q').addEventListener('input', function () { aliases(draw); clearTimeout(t); var v = this.value; t = setTimeout(function () { st.q = v; st.shown = 48; draw(); }, 120); });
   $('pp-g').addEventListener('click', function (e) { var b = e.target.closest('[data-g]'); if (!b) return; st.g = b.dataset.g; st.shown = 48; [].forEach.call($('pp-g').children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); draw(); });
   $('pp-az').addEventListener('click', function (e) { var b = e.target.closest('[data-l]'); if (!b) return; st.letter = b.dataset.l; st.shown = 48; [].forEach.call($('pp-az').children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); draw(); });
   $('pp-m').addEventListener('click', function () { st.shown += 96; draw(); });

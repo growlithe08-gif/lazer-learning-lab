@@ -242,3 +242,10 @@
   document.addEventListener('keyup', route);
   addEventListener('blur', function () { var l = document.querySelectorAll('canvas[data-walk]'); for (var i = 0; i < l.length; i++) l[i].dispatchEvent(new Event('blur')); held = null; });
 })();
+
+/* T36: the shared room search. The script knows which rooms it belongs to (sports, motorsport, music, artists and people) and loads nothing until its box is used. */
+(function () {
+  var P = /^(nba|wnba|nfl|mlb|nhl|tennis|cricket|boxing-championship|ufc|wrestling|fifa-world-cup|olympics|f1|cota|mexico-city-2026|pit-stop-challenge|motogp|motogp-heritage|tour-de-france|giro-d-italia|vuelta|premier-league|la-liga|serie-a|bundesliga|ligue-1|efl|champions-league|europa-league|conference-league|copa-libertadores|afc-champions-league|caf-champions-league|euro|copa-america|afcon|asian-cup|sports-sim|glossary|venues-atlas|field-hockey|euroleague|chess|continental-hall|nascar|world-rally|athlete-registry|tony-design-gallery|awards-tonys-2025-2026|latin-grammy-2026-categories|soundtracks|music-[a-z-]+|stage-longest-broadway|christmas-songs)$/;
+  if (!P.test((location.pathname.split('/').pop() || '').replace(/\.html$/, ''))) return;
+  var s = document.createElement('script'); s.src = 'lll-room-search.js'; s.defer = true; document.head.appendChild(s);
+})();

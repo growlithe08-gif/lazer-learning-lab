@@ -24,3 +24,5 @@ body[data-archive-kind] .archive-controls label{color:#eaf3f7}
 body[data-archive-kind] .archive-note{color:#e9eaf3}
 body[data-archive-kind] .archive-stats{color:#e2f0f9}
 body[data-archive-kind] .archive-person h3{color:#f5f8fb}
+/* T36: sourced facts on each card */
+.archive-facts{display:grid;gap:.35rem;margin:.4rem 0 .6rem}.archive-facts div{margin:0}.archive-facts dt{font-size:.85rem;font-weight:600;opacity:.8}.archive-facts dd{margin:0;overflow-wrap:anywhere}
