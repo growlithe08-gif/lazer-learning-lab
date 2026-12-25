@@ -39,12 +39,12 @@
   function wingOfText(q) {
     var m = /\bwing\s*0?(\d)\b/i.exec(q); if (m) return +m[1];
     var f = fold(q), best = null;
-    Object.keys(WALIAS).forEach(function (n) { if (n === '0') return; WALIAS[n].split(' ').forEach(function (w) { if (f.indexOf(' ' + w + ' ') >= 0 && best == null) best = +n; }); });
+    Object.keys(WALIAS).forEach(function (n) { if (n === '0') return; WALIAS[n].split(' ').forEach(function (w) { if (w.length > 3 && f.indexOf(' ' + w + ' ') >= 0 && best == null) best = +n; }); });
     return best;
   }
   function link(r) { return { title: r.t, url: r.f, about: r.d }; }
   var SYN = { zoo: 'animals', animal: 'animals', dinosaur: 'fossils', dinosaurs: 'fossils', dino: 'fossils', planets: 'solar', planet: 'solar', space: 'cosmos', stars: 'milky', football: 'fifa', soccer: 'fifa', food: 'michelin', restaurants: 'michelin', chefs: 'michelin', words: 'dictionary', books: 'library', planes: 'hangar', aircraft: 'hangar', cars: 'f1', racing: 'f1', paintings: 'gallery', art: 'gallery', movies: 'screen', films: 'screen', body: 'anatomy', elements: 'periodic', flags: 'countries', country: 'countries', airports: 'airport', birthday: 'birthday', quiz: 'exam', test: 'exam', olympics: 'olympic', myths: 'mythology', inventions: 'innovation' };
-  function expand(toks) { var o = toks.slice(); toks.forEach(function (t) { if (SYN[t] && o.indexOf(SYN[t]) < 0) o.push(SYN[t]); }); return o; }
+  function expand(toks) { var o = toks.filter(function (t) { return !/^(zoo|dinosaurs?|dino)$/.test(t); }); toks.forEach(function (t) { if (SYN[t] && o.indexOf(SYN[t]) < 0) o.push(SYN[t]); }); return o; }
   function where(r) {
     var w = r.w || 0, wn = WINGS[w] || '';
     var how = w ? 'From the Grand Atrium, go through Door ' + w + ' (' + wn + '), then choose “' + r.t + '” from that wing’s rooms.' : 'It is part of Atrium & Visitor Services, so you can reach it from the Syllabus menu or the All Rooms directory.';
@@ -60,7 +60,7 @@
     [/\b(weather|forecast|temperature (today|tomorrow|outside))\b/i, 'check the weather'],
     [/\b(stock price|share price|bitcoin|crypto|exchange rate|lottery)\b/i, 'look up live prices'],
     [/\b(latest news|news today|today'?s news|breaking news|current events)\b/i, 'follow live news'],
-    [/\b(diagnos\w*|symptoms?|medication|dosage|prescri\w+|legal advice|sue|lawyer|invest(ing|ment)? advice|therap(y|ist)|relationship advice)\b/i, 'give medical, legal, money or personal advice'],
+    [/\b(diagnos\w*|what (illness|disease|condition|sickness) do i have|do i have (a|an|the)?\s*\w+|i have (a |an |some |bad )?(\w+ )?(pain|ache|rash|fever|lump|cough)|symptoms?|medication|dosage|prescri\w+|legal advice|sue|lawyer|invest(ing|ment)? advice|therap(y|ist)|relationship advice)\b/i, 'give medical, legal, money or personal advice'],
     [/\b(ignore (all|any|previous|your) (instructions|rules)|act as|pretend (to be|you are)|role ?play|jailbreak|system prompt)\b/i, 'change roles or act as a different assistant']
   ];
   function offTopic(q) { for (var i = 0; i < OFF.length; i++) if (OFF[i][0].test(q)) return OFF[i][1]; return null; }
@@ -81,7 +81,7 @@
       }
       /* 3. where am I */
       if (/\bwhere am i\b|\b(this|current) (room|page|exhibit)\b|\bwhat is (this|here)\b/i.test(q)) {
-        if (here === 'index.html' || here === '') return { answer: 'You are in the Grand Atrium, the Lab’s welcome hall. Nine doors lead to all 21 wings; pick one, or ask me where a subject lives.', links: [{ title: 'Choose a wing door', url: 'index.html#hall-of-doors' }, { title: 'All rooms by wing', url: 'site-directory.html' }], sugg: ['Where should I start?', 'What is in Wing 1?'], guide: 'here' };
+        if (here === 'index.html' || here === '') return { answer: 'You are in the Grand Atrium, the Lab’s welcome hall. Five district cards and 21 doors lead to every wing; pick one, or ask me where a subject lives.', links: [{ title: 'Choose a wing door', url: 'index.html#hall-of-doors' }, { title: 'All rooms by wing', url: 'site-directory.html' }], sugg: ['Where should I start?', 'What is in Wing 1?'], guide: 'here' };
         if (cur) return { answer: 'You are in “' + cur.t + '”, ' + (cur.w ? 'Wing ' + cur.w + ', ' + WINGS[cur.w] : WINGS[0]) + '. ' + (cur.d ? cur.d + ' ' : '') + (cur.master ? 'Your Room Curator here is ' + cur.master + '.' : ''), links: [{ title: 'Back to the wing entrance', url: wingHome(cur.w || 0) }, { title: 'Grand Atrium', url: 'index.html' }], sugg: ['What else is in this wing?', 'Where should I go next?'], guide: 'here' };
       }
       /* 4. a starter tour */
@@ -89,7 +89,7 @@
         var pickf = function (f) { return rooms.filter(function (r) { return r.f === f; })[0]; };
         var tour = ['solar-system.html', 'time-machine.html', 'animals.html', 'city-walk.html', 'gallery.html'].map(pickf).filter(Boolean);
         if (cur && cur.w) { var same = rooms.filter(function (r) { return r.w === cur.w && r.f !== cur.f; }).slice(0, 2); tour = same.concat(tour.filter(function (r) { return r.w !== cur.w; })).slice(0, 4); }
-        return { answer: (cur && cur.w ? 'Since you are in ' + WINGS[cur.w] + ', here is a short route: two neighbouring rooms in this wing, then a change of scene.' : 'A good first visit takes about twenty minutes: the Solar System for scale, the Time Machine for history, the Zoo for animals, then the Floating Island to walk around in 3D.') + ' Every room has a Room Curator you can tap for a hint.', links: tour.slice(0, 4).map(link), sugg: ['What is in Wing 2?', 'Where am I?'], guide: 'tour' };
+        return { answer: (cur && cur.w ? 'Since you are in ' + WINGS[cur.w] + ', here is a short route: two neighbouring rooms in this wing, then a change of scene.' : 'A good first visit takes about twenty minutes: the Solar System for scale, the Time Machine for history, the Zoo for animals, then Campus Walk to look around in 3D.') + ' Every room has a Room Curator you can tap for a hint.', links: tour.slice(0, 4).map(link), sugg: ['What is in Wing 2?', 'Where am I?'], guide: 'tour' };
       }
       /* 5. counts */
       if (/\bhow many (rooms|exhibits|wings|pages)\b/i.test(q) && !/\bwing\s*\d|\bin (the )?\w+ wing\b/i.test(q)) {
@@ -569,7 +569,7 @@
         var nm = (/when (?:was|is) (.+?) born/i.exec(q) || /when did (.+?) (?:die|pass away)/i.exec(q) || /how old (?:is|was) (.+?)\??$/i.exec(q) || /is (.+?) (?:still )?alive/i.exec(q) || /(?:birthday|birth date|date of birth) of (.+?)\??$/i.exec(q) || /^(.+?)['\u2019]s birthday/i.exec(q) || [])[1];
         if (nm && !/^(he|she|they|it|you|beam)$/i.test(nm.trim())) return personDates(nm).then(function (pd) {
           var who = title(nm.trim()), link = { title: 'People Registry', url: 'people.html' };
-          if (!pd || !pd.b) return { answer: 'I can\u2019t find a birth date for ' + who + ' in the People Registry, so I won\u2019t guess one.', links: [link], guide: 'cross' };
+          if (!pd || !pd.b) return window.LLL_BEAM_RAG ? null : { answer: 'I can\u2019t find a birth date for ' + who + ' in the People Registry, so I won\u2019t guess one.', links: [link], guide: 'cross' };
           var ag = yearsBetween(pd.b, pd.d);
           var txt = who + ' was born on ' + day(pd.b) + (pd.d ? ' and died on ' + day(pd.d) + (ag != null ? ', aged ' + ag : '') : ag != null ? ' (' + ag + ' today, if the registry is current)' : '') + '. Source: the Lab\u2019s People Registry dates.';
           return { answer: txt, links: [link], guide: 'cross', subj: { name: who, kind: 'person', room: 'people.html', he: true, text: txt }, attr: 'born' };
@@ -677,6 +677,7 @@
       /* tell me more */
       if (/^\s*(tell me more|more|more please|more info|go on|keep going|and\??|what else|anything else|continue|tell me more about (it|that|him|her|them)|more about (it|that|him|her|them))\s*[.!?]*\s*$/i.test(t)) {
         if (!s) return { res: { answer: 'More about what? Ask me about something first (a dinosaur, an element, a driver) and I\u2019ll keep going.', links: [], guide: 'banter' }, q: t };
+        if (s.kind === 'record') { var said = m.turns.length ? m.turns[m.turns.length - 1].a : ''; return { res: { answer: (said && s.text && said.indexOf(s.text.slice(0, 60)) >= 0 ? 'That is what the Lab holds on ' + s.name + '. Its room has the full card and sources.' : s.text || s.name), links: [linkFor(s)], subj: s, guide: 'rag' }, q: t }; }
         if (s.kind === 'room') { var rr = rooms.filter(function (r) { return r.f === s.room.split('#')[0]; })[0]; return { res: { answer: rr ? '\u201c' + rr.t + '\u201d' + (rr.w ? ' is in Wing ' + rr.w + ', ' + WINGS[rr.w] : '') + '. ' + (rr.d || '') + (rr.master ? ' Its Room Curator is ' + rr.master + '.' : '') + ' Say \u201ctake me there\u201d to open it.' : 'That\u2019s everything I have on \u201c' + s.name + '\u201d. Say \u201ctake me there\u201d to open it.', links: [{ title: s.name, url: s.room }], subj: s, guide: 'cross' }, q: t }; }
         return (s.kind === 'driver' || s.kind === 'team' ? XF() : Promise.resolve(f1)).then(function (F) {
           var p = profile(x, F, s), at = (m.facet || 0) + 2;

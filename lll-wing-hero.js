@@ -10,7 +10,7 @@
   function mix(hex, k) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; function f(v) { return Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k); } return 'rgb(' + f(r) + ',' + f(g) + ',' + f(b) + ')'; }
   function building(w) {
     var p = P[w], c = p[0], s = p[1], wall = mix(s, .22), side = mix(s, -.25), roofTop = mix(c, .3);
-    return '<svg class="lll-wing-building" viewBox="0 0 120 100" role="img" aria-label="Wing ' + w + ' building as shown on the Floating Island map"><ellipse cx="62" cy="90" rx="52" ry="7" fill="rgba(0,0,0,.4)"/>' +
+    return '<svg class="lll-wing-building" viewBox="0 0 120 100" role="img" aria-label="Wing ' + w + ' building as shown on the campus map"><ellipse cx="62" cy="90" rx="52" ry="7" fill="rgba(0,0,0,.4)"/>' +
       '<rect x="16" y="38" width="68" height="48" fill="' + wall + '"/><path d="M84 38 L104 28 L104 76 L84 86Z" fill="' + side + '"/>' +
       '<rect x="16" y="38" width="68" height="14" fill="' + c + '" opacity=".22"/><path d="M10 38 L24 18 L104 18 L92 38Z" fill="' + c + '"/><path d="M10 38 L92 38 L92 44 L10 44Z" fill="' + roofTop + '" opacity=".55"/>' +
       '<rect x="24" y="56" width="14" height="13" fill="rgba(255,236,170,.75)"/><rect x="62" y="56" width="14" height="13" fill="rgba(255,236,170,.75)"/><rect x="44" y="62" width="16" height="24" fill="#0B1021"/><rect x="44" y="62" width="16" height="4" fill="' + c + '"/>' +
@@ -22,7 +22,7 @@
     if (!/wing-experiences/.test(location.pathname) || !P[wing]) return;
     var hero = document.querySelector('.wing-hero-content') || document.querySelector('.wing-hero'); if (!hero || document.querySelector('.lll-wing-stage')) return;
     var f = document.createElement('figure'); f.className = 'lll-wing-stage';
-    f.innerHTML = building(wing) + '<figcaption>Wing ' + String(wing).padStart(2, '0') + ' · ' + esc(P[wing][3]) + '<small>The same building you see on the Floating Island map.</small></figcaption>';
+    f.innerHTML = building(wing) + '<figcaption>Wing ' + String(wing).padStart(2, '0') + ' · ' + esc(P[wing][3]) + '<small>The same building you see on the campus map.</small></figcaption>';
     hero.insertBefore(f, hero.firstChild);
   }
   /* rooms that get an isometric stage: file -> [icons on the plinth] */

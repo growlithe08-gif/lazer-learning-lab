@@ -83,6 +83,8 @@ if 'campus' in stages:
     for x in (-1.2, 1.2):
         for y in (-2.0, -5.0): P.lamp(lib.empty((x, y, .06)))
     bm = figure.beam(0); bm.location = (.0, -2.25, .1); bm.scale = (.38, .38, .38); bm.rotation_euler = (0, 0, R(0))
+    if os.environ.get('T16_BLEND'):   # T37: save the built scene; campus_night.py lights and renders it
+        import bpy; bpy.ops.wm.save_as_mainfile(filepath=os.environ['T16_BLEND']); sys.exit()
     lib.lights(key=4.6, key_rot=(48, 0, -30)); lib.camera((0, -.6, .9), 23.5, 0, 33, 50, shift_y=.02)
     t = time.time(); lib.render(os.path.join(o, 'campus.png'), 1920, 1080, 64); print('campus', round(time.time() - t), flush=True)
     lib.camera((0, -.8, 1.0), 25.0, 0, 38, 40); lib.render(os.path.join(o, 'campus-tall.png'), 900, 1100, 48); print('campus tall', flush=True)

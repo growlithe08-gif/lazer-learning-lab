@@ -3,7 +3,11 @@ import os, zipfile, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
 OUT = os.path.join(ROOT, 'dist', 'lazer-learning-lab-%s.zip' % sys.argv[1])
 SKIP_DIRS = {'.claude', 'qa', 'scripts', 'tools', 'beam-server', 'lll3d-src', 'netlify', '.git', 'dist', '.impeccable', 'node_modules', '__pycache__', 'graphify-out'}
-SKIP_FILES = {'.mcp.json', '.gitignore'}
+SKIP_FILES = {'.mcp.json', '.gitignore', 'AWARDS-30-PROVISIONAL-FULL-DATASET.json', 'AWARDS-30-PROVISIONAL-FULL-DATASET.csv', 'MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv'}
+AUDIT = lambda f: f.lower().endswith('.csv') or (f.startswith(('AWARDS-', 'MISSING-')) and f.endswith('.json'))   # raw working audit dumps; see KEEP below
+REF = ''   # text of every page and script, to keep an audit file a page still reads
+for _f in os.listdir(ROOT):
+    if _f.endswith(('.html', '.js')): REF += open(os.path.join(ROOT, _f), encoding='utf8', errors='ignore').read()
 n = 0; size = 0
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for dp, dns, fns in os.walk(ROOT):
@@ -11,6 +15,7 @@ with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         if rel == '.': dns[:] = [d for d in dns if d not in SKIP_DIRS]
         else: dns[:] = [d for d in dns if d not in ('__pycache__', 'node_modules')]
         for f in fns:
+            if AUDIT(f) and f not in REF: continue
             if f in SKIP_FILES or f.lower().endswith(('.jpg', '.jpeg_', '.md', '.pyc')) or f.lower().endswith('.jpg'): continue
             if f.startswith('.') : continue
             p = os.path.join(dp, f); a = os.path.relpath(p, ROOT)

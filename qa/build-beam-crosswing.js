@@ -96,3 +96,4 @@ const files = { 'beam-crosswing-data.js': 'window.LLL_BEAM_X=' + JSON.stringify(
 Object.keys(files).forEach(f => fs.writeFileSync(f, head + files[f] + ';\n'));
 console.log(Object.keys(files).map(f => f + ' ' + fs.statSync(f).size + ' bytes').join(' | '));
 console.log('bite', out.bite.rows.length, '| elements', out.el.length, '| bench pairs', Object.keys(bench.pairs).length, '| conditions', out.cond.rows.length, '| UN days', out.un.days.length, '| Michelin', out.mich.rows.length, '| chefs', out.chefs.length, '| F1 drivers', f1.d.length, 'races', f1.r.length, '| MotoGP riders', Object.keys(out.moto.riders).length, '| fossils', out.fossil.rows.length, '| hangar', out.hangar.rows.length);
+require('./lib-beam-rag')();   // T37: beam-rag/*.json, the passages Beam retrieves (and the copy of the retrieval code in beam-server/worker.js)

@@ -14,7 +14,8 @@
   const safeLink = value => {
     if(typeof value!=='string'||value.length>1800||!SAFE_LOCAL_LINK.test(value))return null;
     const file=value.split(/[?#]/)[0],pages=window.BEAM_HIGH43_SITE_INDEX?.pages;
-    return !pages||pages.some(p=>p.url===file)?value:null;
+    const rooms=window.LLL_MUSEUM_ROOMS?.rooms;   // T37: the older index misses the newer rooms, so the campus list counts too
+    return !pages||pages.some(p=>p.url===file)||(rooms&&rooms.some(r=>r.file===file))?value:null;
   };
   const TOURS = [
     { key: 'science', label: 'Science & Cosmos', match: /science|space|cosmos|planet|star|discovery|astronomy|universe|physics/i,
@@ -118,6 +119,7 @@
   const stem = w => w.replace(/(ies|es|s)$/, m => (m === 'ies' ? 'y' : ''));
   const here = (location.pathname.split('/').pop() || 'index.html');
   if (!window.LLL_BEAM_BRAIN) { const bs = document.createElement('script'); bs.src = 'beam-brain.js'; bs.defer = true; document.head.appendChild(bs); }
+  if (!window.LLL_BEAM_RAG) { const rs = document.createElement('script'); rs.src = 'beam-rag.js'; rs.defer = true; document.head.appendChild(rs); }
   if (!window.LLL_BEAM_GUIDE) { const gs = document.createElement('script'); gs.src = 'beam-guide.js'; gs.defer = true; document.head.appendChild(gs); }
   if (!window.LLL_BEAM_CURATOR) { const cs = document.createElement('script'); cs.src = 'beam-curator.js'; cs.defer = true; document.head.appendChild(cs); }
 
@@ -218,7 +220,7 @@
     const queryWords = [...new Set(words(q).map(stem))].filter(w=>w.length>2);
     if (queryWords.length<2) return null;
     try {
-      knowledgePromise ||= fetch('beam-knowledge.json').then(r=>{if(!r.ok)throw Error('index unavailable');return r.json();}).catch(error=>{if(window.BEAM_KNOWLEDGE)return window.BEAM_KNOWLEDGE;throw error;});
+      knowledgePromise ||= window.BEAM_KNOWLEDGE ? Promise.resolve(window.BEAM_KNOWLEDGE) : Promise.reject(Error('index unavailable'));   // T37: beam-knowledge.json is not shipped; asking for it was a failed request
       const data = await knowledgePromise;
       const results = [];
       for (const entry of data.entries||[]) {
@@ -251,7 +253,7 @@
     '<rect x="19" y="50" width="26" height="10" rx="5" fill="#1b2740" stroke="#ff4fa0" stroke-width="1.8"/><circle cx="32" cy="55" r="2" fill="#45e8d6"/></svg>';
   // a tip for each page, shown in Beam's speech bubble and as the first suggested questions
   const TIPS = {
-    'index.html': ['Welcome to the Grand Atrium! Choose an institute wing or open All Collections to search the entire Lab.', ['Give me a tour', 'Where is the Great Library?']],
+    'index.html': ['Welcome to the Grand Atrium! Pick one of the five districts, or ask me where a subject lives.', ['Give me a tour', 'Where is the Great Library?']],
     'map.html': ['Try the new pin layers: Michelin restaurants, stadiums and arenas.', ['What do the pin colours mean?', 'How do I fly somewhere?']],
     'wing-experiences.html?wing=6': ['Click any athlete or F1 team to open a card.', ['Where are the Formula 1 teams?', 'How do I add a driver photo?']],
     'awards.html': ['Pick a programme, then a category, to see every winner.', ['Show me the awards', 'Where is the Michelin table?']],
@@ -410,7 +412,7 @@
     let guided = false;
     let facted = false;
     let conversed = false;
-    let usedLive = false;
+    let usedLive = false, ragged = false;
     const ask0 = q;
     /* T26: the conversation layer goes first: banter, follow-ups resolved from this visit's memory ("tell me more",
        "when was he born?", "take me there") and cross-wing records. A follow-up it cannot answer itself comes back
@@ -421,11 +423,19 @@
        prompt on the server, this visit's context attached); any failure falls straight back to the local engine. */
     if (!res && CONFIG.endpoint && !serverUnavailable && window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.openEnded && window.LLL_BEAM_GUIDE.openEnded(q)) { const lv = await live(q, 9000); if (lv) { res = lv; usedLive = true; } }
     try { if (!res) { res = await factAnswer(q); facted = !!res; } } catch (e) { res = null; }
+    /* T37 grounded retrieval: a person asked for by any of their names is answered from that person's own row; anything else goes to the wayfinding
+       guide first and then to the best matching passages. With beam-server connected, the live guide writes the answer from the same passages. */
+    const RG = window.LLL_BEAM_RAG, GD = window.LLL_BEAM_GUIDE, sent = GD && GD.context ? GD.context() : null, asksWay = /\b(where (is|are|can|do)|take me|which (wing|room)|how do i get|go to|what('s| is) in (this )?(wing|district))\b/i.test(q), out = !!(GD && GD.offTopic && GD.offTopic(q));
+    let got = null; if (!res && RG && !out) { try { got = await RG.answer(q, { room: here, subject: sent && sent.subject }); } catch (e) { got = null; } }
+    const byName = got && got.byName && !asksWay;
+    if (!res && got && CONFIG.endpoint && !serverUnavailable && !asksWay) { const lv = await live(q, 12000); if (lv) { res = lv; usedLive = true; } }
+    if (!res && byName) { res = got; ragged = true; }
     try { if (!res && window.LLL_BEAM_GUIDE) { res = await window.LLL_BEAM_GUIDE.answer(q, history); guided = !!res; } } catch (e) { res = null; }
+    if (!res && got) { res = got; ragged = true; }
     try { if (!res && window.LLL_BEAM_BRAIN) { res = await window.LLL_BEAM_BRAIN.answer(q, history); brain = !!res; curated = brain; } } catch (e) { res = null; }
     try { if (!res && window.LLL_BEAM_CURATOR) { res = await window.LLL_BEAM_CURATOR.answer(q, history); curated = !!res; } } catch (e) { res = null; }
     if (!res) res = releaseAnswer(q) || beamHigh43Answer(q); // navigation works without a server key
-    if(res)mode.textContent=usedLive?'Live AI · Museum-safe, with this visit’s context':conversed?'Beam · Conversation memory and the Lab’s own records, no live model':facted?'Beam records · Read from the Lab’s own data, no live model':guided?'Beam guide · This website only, no live model':brain?'Beam reasoning · Local data, no live model':curated?'Beam curator · Local museum knowledge':'Website guide · Local museum knowledge';
+    if(res)mode.textContent=usedLive?'Live AI · Written from the Lab’s own passages':ragged?'Beam records · Quoted from the Lab’s own data, no live model':conversed?'Beam · Conversation memory and the Lab’s own records, no live model':facted?'Beam records · Read from the Lab’s own data, no live model':guided?'Beam guide · This website only, no live model':brain?'Beam reasoning · Local data, no live model':curated?'Beam curator · Local museum knowledge':'Website guide · Local museum knowledge';
     if (!res && CONFIG.endpoint && !serverUnavailable) { const lv = await live(q, 15000); if (lv) { res = lv; usedLive = true; } }
     if (res && res.answer && usedLive && !/^Live AI/.test(mode.textContent)) mode.textContent = 'Live AI · Website source retrieval';
     if (!res || !res.answer) {
@@ -440,7 +450,10 @@
       if (CONFIG.endpoint) res.answer = 'I’m using the Lab’s local guide because live AI is not available. ' + res.answer;
     }
     if (window.LLL_BEAM_BRAIN && (/^I could not find/.test(res.answer) || /^These museum pages match/.test(res.answer) && !(res.links || []).length)) { try { const rs = await window.LLL_BEAM_BRAIN.rescue(q); if (rs) res = rs; } catch (e) {} }
-    if (!guided && !facted && window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.weak(res)) { try { const rec = await window.LLL_BEAM_GUIDE.records(q); if (rec) { res = rec; mode.textContent = 'Beam guide · Read from the Lab’s own records'; } } catch (e) {} }
+    if (!guided && !facted && !ragged && window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.weak(res)) { try { const rec = await window.LLL_BEAM_GUIDE.records(q); if (rec) { res = rec; mode.textContent = 'Beam guide · Read from the Lab’s own records'; } } catch (e) {} }
+    /* T37: a person or thing the Lab does not hold gets a plain "not here", never a list of unrelated rooms */
+    const whoQ = /^\s*(?:who(?:'s| is| was)|tell me about)\s+(.{2,80}?)\s*[?.!]*\s*$/i.exec(q);
+    if (whoQ && !got && !guided && !facted && !conversed && !usedLive && !ragged && (!res || GD && GD.weak(res) || /^(I am not sure|These look|I could not)/.test(res.answer))) res = { answer: 'I don’t have ' + whoQ[1] + ' in the Lab, so I won’t guess. Try another spelling or an earlier name, or search all the rooms.', links: [{ title: 'Search every room', url: 'site-directory.html' }, { title: 'People Registry', url: 'people.html' }], guide: 'none' };
     let master = null; try { if (window.LLL_BEAM_BRAIN) master = await window.LLL_BEAM_BRAIN.master(res); } catch (e) {}
     history.push({ role: 'assistant', text: res.answer });
     try { if (window.LLL_BEAM_GUIDE && window.LLL_BEAM_GUIDE.remember) window.LLL_BEAM_GUIDE.remember(q, res); } catch (e) { /* storage off */ }
@@ -520,7 +533,7 @@
   (function () {
     const bub = root.querySelector('.lab-assist-bubble'), tip = TIPS[here];
     let seen = false; try { seen = sessionStorage.getItem('lll_beam_hi') === '1'; } catch (e) { /* storage off */ }
-    if (seen || !tip) return;
+    if (seen || !tip || document.querySelector('.night-hero') || matchMedia('(max-width: 600px)').matches) return;   // never over the Atrium's headline, and never by itself on a phone
     setTimeout(() => {
       if (!panel.hidden) return; bub.hidden = false; bub.textContent = tip[0]; root.classList.add('waving');
       try { sessionStorage.setItem('lll_beam_hi', '1'); } catch (e) { /* storage off */ }

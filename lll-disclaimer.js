@@ -17,7 +17,7 @@
       p.textContent = 'Awards and sports records are as extensive as possible, not exhaustive. Figures we could not confirm say so, in place of a number.';
       foot.appendChild(p);
       const m = document.createElement('p'); m.className = 'lll-disc-line lll-disc-model';
-      m.textContent = 'Every 3D model, diorama, sprite and animation on this site is an illustration: simplified, not to scale, and not a 1:1 copy of the real thing or how it moves.';
+      m.textContent = 'Models and animations are toy-style interpretations and not 1:1 with real life.';
       foot.appendChild(m);
     }
     if (!kind) return;

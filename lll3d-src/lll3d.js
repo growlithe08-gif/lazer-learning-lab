@@ -145,6 +145,7 @@ function roam(opts) {
   const live = document.createElement('div'); live.className = 'lllx-sr'; live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); host.appendChild(live);
   const hint = document.createElement('div'); hint.className = 'lll3d-hint'; hint.textContent = 'W/S or ↑↓ walk · A/D step aside · ← → or drag to turn · Shift to run · E to talk'; host.appendChild(hint);
   host.classList.add('lll3d-on');
+  if (host.parentNode && !host.parentNode.querySelector('.lll3d-note')) { const nt = document.createElement('p'); nt.className = 'lll3d-note'; nt.setAttribute('role', 'note'); nt.textContent = 'Toy-style room: models and animations are not 1:1 with real life.'; host.after(nt); }
   {
     // R1: a quiet graphics chip (Low / Balanced / High) and, in season, a snow switch for outdoor scenes
     const bar = document.createElement('div'); bar.className = 'lll3d-gfx';

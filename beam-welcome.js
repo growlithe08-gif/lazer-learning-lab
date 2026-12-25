@@ -70,9 +70,9 @@
   window.LLLInduction = { open: open, reset: function () { try { localStorage.removeItem(KEY); } catch (e) {} } };
   function init() {
     css();
-    d.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-beam-welcome]'); if (b) { e.preventDefault(); open(); } });
+    d.addEventListener('click', function (e) { var q = e.target.closest && e.target.closest('[data-ask-beam]'); if (q) { e.preventDefault(); if (window.LLL_BEAM_ASK) window.LLL_BEAM_ASK(); else { var f = d.querySelector('.lab-assist-fab'); if (f) f.click(); } return; } var b = e.target.closest && e.target.closest('[data-beam-welcome]'); if (b) { e.preventDefault(); open(); } });
     var atrium = /(^|\/)(index\.html)?$/.test(location.pathname);
-    if (atrium && !seen() && !/[?&]noinduction/.test(location.search)) setTimeout(open, 700);
+    /* T37: the Atrium shows the induction on the page itself, so nothing opens over the headline on a first visit. The dialog still opens from the replay buttons. */
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', init); else init();
 })();

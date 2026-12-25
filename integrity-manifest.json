@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1692,
+"count": 1696,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -15,8 +15,8 @@
 "sha256": "be7b766e38f85a3884f6cbec88191ad22ce979b1ea94bfd04c051987d4b8d2b6"
 },
 "about.html": {
-"bytes": 12121,
-"sha256": "5a1c21842d5722a92a230b3728cf0bac7a89a130bcd69f69eeeb6eab01bc534f"
+"bytes": 12107,
+"sha256": "5db0c57b2766d204f4c2b3c97832e283c5d586c5287943a10dcf2e143b7bd2a5"
 },
 "accessibility-lab.css": {
 "bytes": 9211,
@@ -91,12 +91,12 @@
 "sha256": "bbc0fdc25d5ec63e358db7b9efc369215031a4fecc0e888611963010f5a99ac3"
 },
 "airport-terminal.html": {
-"bytes": 8790,
-"sha256": "8e96d2dff01ec5534f7defd6e309b6b732d1232d9cb91e654ad5a174542989a9"
+"bytes": 8786,
+"sha256": "4565605c9f8529aa5a0a8b2ccd228aab8112b0dc832db8f920e7b8ae72e9da83"
 },
 "airport-terminal.js": {
-"bytes": 27455,
-"sha256": "c7f92c7cc6a4e342e00ea4ab3b3e0d064615894984b66a6021a3953166fc4b27"
+"bytes": 27447,
+"sha256": "e74beaec865725f342b301b617581854721047a5be91da319ed2187e8bca2f1d"
 },
 "airport-terminals.js": {
 "bytes": 5807,
@@ -231,8 +231,8 @@
 "sha256": "1af1597e9421b711d01ea9f49e0bc93cb25023754a2e76514a063c8ad0796f2d"
 },
 "animals.html": {
-"bytes": 9393,
-"sha256": "ada1cb590aeea5c9bc4ba71ca2d642d9c83a1009d365def2bdff97c8fc0ae18a"
+"bytes": 9479,
+"sha256": "c95fdf98a40cf20d71fa28779d0db861710d3fa65250878b70c727f828ad3de0"
 },
 "arcade-classics-data.js": {
 "bytes": 10526,
@@ -462,6 +462,10 @@
 "bytes": 6398,
 "sha256": "14ff286f497b3babcdd37dd77527b7e8bad36860b53462c0791f8172798e55d7"
 },
+"atrium-night.css": {
+"bytes": 7237,
+"sha256": "377d2d2e40e64a9375027aee825398224ba57edfe9b4a1856f09e7e407e7cb9e"
+},
 "atrium-portal.css": {
 "bytes": 1570,
 "sha256": "213668c707bee8875e5ba64a5d37ec853c248e4e78dd4115e9f33b8d491aa2b6"
@@ -515,12 +519,12 @@
 "sha256": "af823db2c94426071dea26f9948b13b3bb24aa1eb5daa60b2f8e496cd1bc0311"
 },
 "awards-30-master.html": {
-"bytes": 9925,
-"sha256": "f14aca52f21268917279424b489f84bcf0cb7d187936a8c2adffc6c056eb323c"
+"bytes": 9722,
+"sha256": "389a601c17a12917432a49b6c457dcc6526ee15b0fc761ed629da96c99286bc9"
 },
 "awards-30-master.js": {
-"bytes": 7806,
-"sha256": "53dcf9a59bcb56129829cff7304a67609f7483f38462722f2b47ee9702c2d972"
+"bytes": 7854,
+"sha256": "83fff5d2b185c43422b970eef85e71661f26319467c628d6be04008dd20c88f7"
 },
 "awards-active-categories.html": {
 "bytes": 8672,
@@ -715,8 +719,8 @@
 "sha256": "0481de3904a69404d64bb3f2c15f5144dcb5829a50552f2b5bcaa31398db9227"
 },
 "awards-quality.html": {
-"bytes": 19940,
-"sha256": "8c48ba921ab942c9e33a5462271c13925aa516c9f9faea4a196f1035d37f62bb"
+"bytes": 19853,
+"sha256": "f02ffc83a04218e6e319800b9a7b219d85d0152a6bf07cda283d401ba9819c28"
 },
 "awards-research-overview.html": {
 "bytes": 13274,
@@ -935,16 +939,16 @@
 "sha256": "70c67b22f3e570a8d88d433410b159e04774873bf8feb220eef4fadf7e65942e"
 },
 "beam-guide.js": {
-"bytes": 80688,
-"sha256": "3620be5ca15cb4b3f908d4700c5efba1c648d5a69e133da84ae46992c87022f5"
+"bytes": 81301,
+"sha256": "7530ba960a35350ade2cd81feccc33677c95019ba92a3d7512f7ac54bc44f15c"
 },
 "beam-high19.css": {
 "bytes": 11056,
 "sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
-"bytes": 594052,
-"sha256": "d0105224d7fc9555c77da6552350e9d1043964ea33639768addf57a437c98e71"
+"bytes": 594049,
+"sha256": "13d078e750409cf375324fee5e5891ae9f0f9b2e011f5a523b49d5ccb0a06082"
 },
 "beam-index-lazy.js": {
 "bytes": 1490,
@@ -958,6 +962,10 @@
 "bytes": 13866,
 "sha256": "fb52d072424af1d5a719fd474456967eb2fa838abd0c7a423aacaae719270e1b"
 },
+"beam-rag.js": {
+"bytes": 8148,
+"sha256": "e8c657bd9941465cb43678021a02412717aa2a8a652c94cec5d09672aa16fa1c"
+},
 "beam-records-worker.js": {
 "bytes": 4518,
 "sha256": "6361502d549d5955761f9680637e5004cf7235e05feda68fb12cf3557ccc75b7"
@@ -967,12 +975,12 @@
 "sha256": "14baf5fdb99b0799c443450aae00a761e308c02c36415d54129a3d8dd0d32ab4"
 },
 "beam-site-index-supplement.js": {
-"bytes": 16855,
-"sha256": "f90c1d96faa5e339e4e467cbf92a7dcf92b799b94f4adb07a1f2ca55652bbbfe"
+"bytes": 16830,
+"sha256": "4387594008d9e2321a99164e8a6ea72c384f1db1bd2c317a0f11309ef062337d"
 },
 "beam-welcome.js": {
-"bytes": 8421,
-"sha256": "ac5de897f6d75568aa72a2ab795c650566e701c9f95ecd9770d210e14041cf16"
+"bytes": 8717,
+"sha256": "c0cea2a7787e731008d9b4db0a69d15c46bb746bfc8a9c4aded25ecde04288a6"
 },
 "bench-chem-data.js": {
 "bytes": 11066,
@@ -987,8 +995,8 @@
 "sha256": "a9b0b9a577920730502a1e5cad66de1a1ed0c9fff1e69873ded17b357bfe026c"
 },
 "birthday.html": {
-"bytes": 6473,
-"sha256": "382c92311c8132726a6392e4616bf6564962a420f44ef6b7271b87fe6360b900"
+"bytes": 6465,
+"sha256": "1135b74678ba1e9ef20f0d6b2659aa94a5231e1fa4208944bffa79d69abdb9fb"
 },
 "birthday.js": {
 "bytes": 4986,
@@ -1583,12 +1591,12 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 762679,
-"sha256": "fc148d735d1570553232540534b3bf7e998afa7cfdf4a49c73ab5bb0ab886654"
+"bytes": 764725,
+"sha256": "b6d68830ab61cbe1c8a0187b41058e84c110a7f6ce4b677bd12990d43dbcab91"
 },
 "departures.html": {
-"bytes": 8247,
-"sha256": "e6f13ad6fc35a5231c6c62a452f2d6cacce7f00ad6ff5ff7fb26981faff4d8f7"
+"bytes": 8239,
+"sha256": "4da55ac8b76e9858f55be7b3857f7c3412bb97aceb384d0c3beef9d154825b02"
 },
 "departures.js": {
 "bytes": 2964,
@@ -2631,8 +2639,8 @@
 "sha256": "ec99689a58fb529dd14d4ba45ed2f427ca8a6ebdd7cdf613b900d244291d1318"
 },
 "index.html": {
-"bytes": 32146,
-"sha256": "3bc4d12664f28aeebf3b50b76798096dc41d9f8e916084d0264d6ab7832e53a8"
+"bytes": 36288,
+"sha256": "da62ae2ab6719b9f834fa3a1ce8fb1854d784324bbe3e6fad7def1c770474587"
 },
 "innovation-workshop.css": {
 "bytes": 3438,
@@ -2683,8 +2691,8 @@
 "sha256": "47e20dfab22b3a8d4364c255e7cdb2ead70f616a3daa5398036de1e1534363a2"
 },
 "lab-assistant.js": {
-"bytes": 63652,
-"sha256": "9ec993e25e4d0aa47a12a8f63772a00053d55c78bfdf474f6a9bd9ca99454c2a"
+"bytes": 65934,
+"sha256": "9239a671a5a37c28d4d408c3b8fc848f4c91ea4fb7274192babda45c5af2db0f"
 },
 "lab-awards-research-data.js": {
 "bytes": 65274,
@@ -2735,8 +2743,8 @@
 "sha256": "f5c88ef791b02ad5286e8f8ce267c3d1af2be41cda326ad002159cde89bf587a"
 },
 "languages.html": {
-"bytes": 6237,
-"sha256": "a29bfba87c8eca19ebff7a9ebdd831f4f6465522ab18ed9dc0210097c2f1f816"
+"bytes": 6229,
+"sha256": "f43ddde3a9763212f90e0f7732f1afae6d2e7b8fd3e22d859ce105f94ea7d7b1"
 },
 "languages.js": {
 "bytes": 6584,
@@ -2916,7 +2924,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "a5e32ce7486e1c574a43d00f5e52357142d44b0f2766978588994366ad822102"
+"sha256": "b6f5edd0cda46e9bdf8eef322ac7c7754144a10d2e57884f51ac8cdcf286abf6"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -2967,12 +2975,12 @@
 "sha256": "069c2ac861f4aa89cb8d6d28b69e62da17d9fc8e7e29171d9fb43925cfe8a044"
 },
 "lll-director.js": {
-"bytes": 10155,
-"sha256": "e1cf3c5dcdda0e376cc255bcac09ea4b1164a4352396f2043c512026ffbe1450"
+"bytes": 10151,
+"sha256": "ad14a5fe5381b38b48a6209d3d035e5aa4ff3a2e485a9998c9cdf71966e73f44"
 },
 "lll-disclaimer.js": {
-"bytes": 2604,
-"sha256": "18a07d97f523e431b27174ae6915fee50d23a82c9b18431fd19d5151af95c5c4"
+"bytes": 2525,
+"sha256": "d7eac88a05e57c9dc2892cf35ffbfa72b9078e9744aea084122887045702af65"
 },
 "lll-emblems.css": {
 "bytes": 1562,
@@ -3059,8 +3067,8 @@
 "sha256": "bf06f35516fef9d07452fa738abff83f5a201943ab47f29e1bcf05c42737624a"
 },
 "lll-observatory.js": {
-"bytes": 3445,
-"sha256": "4761d1edf6292594ae95a537aaf075f894d28b2e5152c117193f70a3e58e056b"
+"bytes": 3442,
+"sha256": "5cbca118918d699157fc66668463bc4b6b51be6305693d6f498bb145ad820c4d"
 },
 "lll-photo-brief.js": {
 "bytes": 10663,
@@ -3207,16 +3215,16 @@
 "sha256": "ca96bf104d91578ab3ba6eea16dc96921899eec8ed31b7d28f4a657410f9306f"
 },
 "lll-wing-hero.js": {
-"bytes": 7007,
-"sha256": "fd344e9241287f6ab796945326c6794d1d839d2c3166a4a9477fea1248f1ee7a"
+"bytes": 6989,
+"sha256": "112346fbc545610b603e423ad515a661ace46e48f6bab286d8d4607e324943b7"
 },
 "lll-wing-skin.css": {
 "bytes": 2317,
 "sha256": "2d4103ea48a5c9a46293a2d7472b614550602dd0ec1df42ca0d6601c1e971d10"
 },
 "lll-wing-skin.js": {
-"bytes": 3087,
-"sha256": "16f3ee801f373250d5d9909867cfb2665885790bfc43d4df1401a7658a6787ab"
+"bytes": 3078,
+"sha256": "c48835282b8872b63e2fedb66a37e270504468197380526a92104f10a69cb877"
 },
 "lll-wing05.css": {
 "bytes": 7738,
@@ -3227,12 +3235,12 @@
 "sha256": "eb43d79617459347ce1bad7116195e70a7afc2d54ce42546e29ff5cf59b0e6ff"
 },
 "lll3d.css": {
-"bytes": 2700,
-"sha256": "477c45ad9328d89e630754ee66f40d592321a2f3e5ce5623dbda21e1e2659185"
+"bytes": 2786,
+"sha256": "85a9ac1f7243709d853fcf46e257d1904d4c3106d84eba63c28481a9d5e06f69"
 },
 "lll3d.js": {
-"bytes": 884862,
-"sha256": "b4d8480794305b5fc3eaaa21cfb5464295c7fbd26c1b1b12c4521c5feaf17e84"
+"bytes": 887334,
+"sha256": "1d20959adf03ca008216d18f6e0e13d3e377f6cd7da0fb33969292f92f648c6a"
 },
 "lost-worlds-explorer.js": {
 "bytes": 2741,
@@ -3643,8 +3651,8 @@
 "sha256": "19552ef145f9cdb0198d42da29c6a75da252e9b6d6c397ace8b51367e5593710"
 },
 "milky-way-observatory.js": {
-"bytes": 13400,
-"sha256": "b690a353b41de5661e047eec77f0d8e861fa770c6f5ca8c5939aa3fdc7c5d9a5"
+"bytes": 13391,
+"sha256": "84c6f1bb07f65e0ea0d11709ded2464613d6960ad8054d01c4b4d599d9076d7d"
 },
 "milky-way.html": {
 "bytes": 8674,
@@ -3703,8 +3711,8 @@
 "sha256": "d8057d5fa58ae9934d124de54cacb6319ebfb98fab0e8d8e7507c04882dcb3ac"
 },
 "museum-cast.js": {
-"bytes": 35469,
-"sha256": "206b1caaebaf16c443aeec97ad4eafa3753a78871fdf2e12c6640596bc353b09"
+"bytes": 35591,
+"sha256": "f8ef7f5470a01e7465af0eca8e42a8a2512e0241d37d9546414507d877d2f21c"
 },
 "museum-compass.css": {
 "bytes": 9460,
@@ -3959,8 +3967,8 @@
 "sha256": "2f261b6e47717aa3bc1b60bee3346b97313a3721ad5212ce8d1e4a2cfe7f3950"
 },
 "mythology.html": {
-"bytes": 6738,
-"sha256": "51893b74b5fa0afeb01859cab1d4cdcea0178e49df0c6a072e130e5aca9f2fc9"
+"bytes": 6730,
+"sha256": "db45cee78060efd711de79992d207c17ffc90c4d4a622a040ef488c4482a89b0"
 },
 "mythology.js": {
 "bytes": 3135,
@@ -4839,8 +4847,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 166878,
-"sha256": "a38ed9abfbff1b1598f0f34de180d3910e42a251586a79d2b4bc0a6d530a87b3"
+"bytes": 166918,
+"sha256": "11892ed26393656b51ca5f0bd77c396aaa968d9b059b63d94b3acf8ff126d4bb"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -5227,8 +5235,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 14413256,
-"sha256": "80de5f3889d0a384579608e7b12c7e9e85536cf8a5c2a5c7fdc0ebebf8023bf7"
+"bytes": 14574761,
+"sha256": "3d6387e826d6a3847a781e0a8036cb22eae5018849612471a01576fdcdea3f34"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5515,8 +5523,8 @@
 "sha256": "3bf9e510c07f50485dff41ed67d5e7a20237fb67edd08ea53fabbb84e609ddce"
 },
 "soundtracks.html": {
-"bytes": 6139,
-"sha256": "d5253124bc526d95306a4e7806b580c4c22bcc771bcf3830be50b15866df3e33"
+"bytes": 6131,
+"sha256": "77d12caf4f29e7452828dc9d2773a9134546a39455d90920036c2b2ff206eaa4"
 },
 "soundtracks.js": {
 "bytes": 7889,
@@ -5843,12 +5851,12 @@
 "sha256": "28d6407d34a516b4d3cf3973ee7b94c0fe7cbc96a9d9903dfab8ed5886f529ba"
 },
 "stations.css": {
-"bytes": 7185,
-"sha256": "0c7b713fd8b2daff68756a0d907becea0d4d1346746afcc35886d7a0b23eecbd"
+"bytes": 7670,
+"sha256": "adb7cf9404f7ea1a94bebfe46040321da79a8ebe4c39bf80f2736055bd7178e2"
 },
 "study-room.html": {
-"bytes": 8354,
-"sha256": "6106f404bb327011a3aacd90817710878a95c121d8d61bf0a83fa25b3e782d4e"
+"bytes": 8346,
+"sha256": "8982216b66a9cade90d4ec63ffc44f01ec863f1d9ffbcabc64a6659473e06ab9"
 },
 "study-room.js": {
 "bytes": 13078,
@@ -5863,8 +5871,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 102495,
-"sha256": "5c1f91e8b5b143271094d61114bb29d9bb6192888e6517f40d3b5afd23439e85"
+"bytes": 102474,
+"sha256": "8a0bf9bb36da3c21a4ff2340d8fcde90894f36e1c65d18f20b33c87fa7eedded"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -6343,8 +6351,8 @@
 "sha256": "90532dd7f974b58f7dfb147a1d831ce210807f9626d179ad8cfb54fd41510ad9"
 },
 "wing-experiences.html": {
-"bytes": 6672,
-"sha256": "b136a48c72f66813ee328e4a83218c34fc034a27b883571e0cb2104d3826adba"
+"bytes": 6669,
+"sha256": "34df65de0675c6f17d78fd3003e225ae893bc52fd39ac1806a903ce656d43f14"
 },
 "wing-experiences.js": {
 "bytes": 2050,
@@ -6763,12 +6771,20 @@
 "sha256": "43e67273d23ec72be94de7e059bba334115db73d200c561563a01bbdb4113ecd"
 },
 "zoo-exhibits.js": {
-"bytes": 21008,
-"sha256": "f92e3cf3410b86c62964778af200c02c5fb58b6be4d8e957ecb763c242fe1156"
+"bytes": 21032,
+"sha256": "74861a604dd97f2b180c91ab76a56b0ac80ab311e8ace2423249ebde54817625"
+},
+"zoo-scene3d.js": {
+"bytes": 57302,
+"sha256": "601a966db1236762df8e414d22e86aa1eb584aadbba45ff57f87bc0ca117cd13"
+},
+"zoo-sound.js": {
+"bytes": 9192,
+"sha256": "d500ad1eca86ab2b5ca8fd349132f0a23c6be3834a6fdf9163ee7a57af5904ad"
 },
 "zoo-walk.js": {
-"bytes": 104903,
-"sha256": "8e37ddc0b36de0544948f05b876de4edfefdca5e567539dcb819ab9baecf68ef"
+"bytes": 94662,
+"sha256": "5899b456ada04f41baedc6f30e973a396b559b7a5827b65e45f0b1890b594335"
 }
 },
 "note": "Generated by qa/build-integrity.py. Run qa/check-integrity.py to verify."

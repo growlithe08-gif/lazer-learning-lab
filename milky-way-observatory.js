@@ -1,4 +1,4 @@
-/* Observatory additions for milky-way.html: isometric observatory sprite (matches the Cosmos building on the Floating Island map),
+/* Observatory additions for milky-way.html: isometric observatory sprite (matches the Cosmos building on the campus map),
    brightest-star table and a Messier selection with a type filter. Only long-established catalogue facts are used. */
 (function () {
   'use strict';

@@ -3670,6 +3670,11 @@ const PATCH_NOTES = [
       "Zoo habitats are two to eight times larger, with curved edges, water or climbing in the middle and a planted den at the back. Tigers, lions and bears live behind deep moats without bars, grazing herds behind a hidden ditch, seals and penguins behind underwater glass, and small animals in lit cases.",
       "Hunters, apes and other animals that could hurt a neighbour no longer share a home in the zoo. Only animals that graze, wade, flock or swim together do.",
       "The zoo has sound: a murmuring crowd, water, birdsong and animal calls, all made by the browser. It starts after your first tap or key press and has an on and off switch.",
+      "The Grand Atrium opens on the campus at night, with one headline, a short welcome from Beam and three buttons: Enter Campus Walk, Explore the 5 Districts and Ask Beam. Nothing pops up over them.",
+      "Below it, five district cards show each theme, its Dean and its wings, and the Hall of Doors is grouped under the same five districts. One row links the Campus Map, Discovery Passport, Fact or Fiction, Search and What’s New.",
+      "Beam finds people by any of their names. Ask for Terry Bollea, Cassius Clay or Peter Gene Hernandez and Beam opens the right card.",
+      "Beam now answers from passages of the Lab’s own records and links the room each one comes from: NASCAR champions through 2026, the 2026 season finale at Yas Marina, 324 mythological figures, Christmas characters and songs, 195 countries and the elements. If the Lab does not hold something, Beam says so.",
+      "Beam’s links to the newer rooms work again. They had been left out of its answers.",
       "The sky in every 3D room shows its true colours again; it had been covered by a flat navy layer. Wood, stone and metal have a finer, calmer grain.",
       "The Dictionary now lists all 195 countries and all 88 constellations. Turkey had been left out because the bird has the same name, and the Lynx constellation because of the cat; each now has its own entry.",
       "On screens between 800 and 1,240 pixels wide, the room name next to the logo no longer squeezes into a narrow column; the breadcrumb row under the header shows the full path there instead."

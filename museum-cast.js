@@ -192,6 +192,7 @@
     if (seen || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches && false)) return;
     /* T33-P2 council: no automatic greeting on phones; the curator chip and the wing hook panel already introduce the room */
     if (window.matchMedia && window.matchMedia('(max-width: 600px)').matches) return;
+    if (document.querySelector('.night-hero')) return;   /* T37: nothing floats over the Atrium's headline and buttons */
     setTimeout(function () {
       if (document.querySelector('.cast-modal:not([hidden])')) return;
       try { sessionStorage.setItem(k, '1'); } catch (e) {}

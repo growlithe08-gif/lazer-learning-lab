@@ -1,4 +1,4 @@
-/* Wing skin: each wing's pages carry the accent, roof colour and building emblem of that wing's building on the Floating Island map. */
+/* Wing skin: each wing's pages carry the accent, roof colour and building emblem of that wing's building on the campus map. */
 (function () {
   'use strict';
   var P = { 1: ['#7fc6f5', '#1a3547', '☀'], 2: ['#86d4ea', '#1e3b43', '⚛'], 3: ['#7fd6dc', '#213e40', '❦'], 4: ['#96ecb9', '#1e432d', '⌘'], 5: ['#b9d690', '#333d24', '◎'], 6: ['#ffd48a', '#4b3816', '★'], 7: ['#d5c2f0', '#2e2041', '❋'], 8: ['#ebb6c8', '#40212c', '▤'], 9: ['#f3c98a', '#46351b', '✧'], 10: ['#6fa8e8', '#1d2f44', '◍'], 11: ['#8fe3c8', '#204036', '✚'], 12: ['#a2e6a8', '#214024', '⛭'], 13: ['#d3d58f', '#3c3d24', '⌛'], 14: ['#eeb0a6', '#43231e', '◇'], 15: ['#ecb2d2', '#412032', '✪'], 16: ['#9fc48c', '#2e3928', '⚔'], 17: ['#ecd57f', '#443c1d', '◆'], 18: ['#f6df9a', '#473c1a', '✈'], 19: ['#ffc674', '#4b3516', '⚑'], 20: ['#e2a6be', '#3e232e', '♪'], 21: ['#c4d9a6', '#323b26', '⚖'] };

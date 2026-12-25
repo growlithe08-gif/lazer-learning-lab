@@ -1,6 +1,6 @@
 const { chromium } = require('playwright'); const fs = require('fs');
 (async () => {
-  const files = fs.readdirSync(require('path').join(__dirname,'..','..')).filter(f => f.endsWith('.html')).sort();
+  const files = fs.readdirSync(require('path').join(__dirname,'..','..')).filter(f => f.endsWith('.html')).sort().filter((f, i) => i % (+process.argv[4] || 1) === (+process.argv[3] || 0));   // SHARD: out.txt <n> <of>
   const b = await chromium.launch(); const out = []; let i = 0;
   async function worker() {
     while (i < files.length) { const f = files[i++];

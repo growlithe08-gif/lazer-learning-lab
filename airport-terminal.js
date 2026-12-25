@@ -66,7 +66,7 @@
   var spots = [
     { id: 'shop', x: shop.x + shop.w / 2, y: shop.y + shop.h + 24, r: 70, stand: 0, label: 'Enter the Duty-Free Gift Shop', use: function () { if (landed) { drawShop(); $('at-shop').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); } else roam.talk('clerk'); } },
     { id: 'booth', x: booth.x, y: booth.y + 40, r: 60, label: 'Check your passport chop', use: function () { var ch = X.chops()[code]; roam.say(ch ? 'Your chop for ' + c.name + ' is stamped. See it in your Passport.' : 'No chop yet. Fly here to get one.'); location.href = ch ? 'passport.html#chops' : 'departures.html?to=' + code; } },
-    { id: 'exit', x: exit.x, y: exit.y, r: 60, label: 'Back to the Floating Island', use: function () { location.href = 'city-walk.html'; } }
+    { id: 'exit', x: exit.x, y: exit.y, r: 60, label: 'Back to Campus Walk', use: function () { location.href = 'city-walk.html'; } }
   ];
   if (isSG) spots.push({ id: 'jewel', x: 900, y: 640, r: 90, label: 'Look at the Rain Vortex', use: function () { $('at-jewel').hidden = false; $('at-jewel').scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); } });
   if (hub) {
