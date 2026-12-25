@@ -74,6 +74,8 @@ float r1f(vec3 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++) { s += a 
 float r1cell(vec2 p){ vec2 i = floor(p), f = fract(p); float d = 8.0;
   for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) { vec2 g = vec2(x, y); vec2 o = vec2(r1h(vec3(i + g, 1.7)), r1h(vec3(i + g, 9.1)));
     d = min(d, length(g + o - f)); } return d; }
+float r1flag(vec2 p){ vec2 i = floor(p), f = fract(p); float a = 8.0, b = 8.0;   // distance to the joint between two irregular slabs
+  for (int y = -1; y <= 1; y++) for (int x = -1; x <= 1; x++) { vec2 g = vec2(x, y); vec2 o = vec2(r1h(vec3(i + g, 1.7)), r1h(vec3(i + g, 9.1))) * 0.7 + 0.15; float d = length(g + o - f); if (d < a) { b = a; a = d; } else b = min(b, d); } return b - a; }
 float r1caustic(vec2 p, float t){ float c = 0.0; vec2 q = p;
   for (int i = 0; i < 3; i++) { q += vec2(sin(q.y * 1.7 + t * 0.9 + float(i)), cos(q.x * 1.3 - t * 0.7 + float(i) * 1.9)) * 0.45;
     c += pow(abs(sin(q.x * 2.1) * sin(q.y * 2.3)), 6.0); } return c; }
@@ -82,7 +84,8 @@ float r1caustic(vec2 p, float t){ float c = 0.0; vec2 q = p;
 /* role -> pattern id. 0 = none (characters, glass, water, glow) */
 const PATTERN = { wood: 1, stone: 2, stoneDark: 2, rock: 2, rockDark: 2, roof: 4, path: 3, turf: 5, grass: 5, leaf: 6, leafDark: 6, petal: 10, petal2: 10, bloom: 10, soil: 5, trunk: 1, metal: 7, iron: 7, sand: 5, snow: 2, aquabed: 8, abyss: 2,   // abyss: deep-sea floor, no sunlight caustics
   cloth: 9, cloth2: 9, cloth3: 9, outfitA: 9, outfitB: 9, panel: 10, paint: 10, white: 10, accent: 10, pot: 10, paper: 10, tile: 10, lacquer: 10, enamel: 10, body: 10, cap: 10, bread: 10, food: 10, shoe: 10, wax: 10,
-  fur: 11, fur2: 11, fur3: 11, hair: 11, gold: 12, copper: 12, floor: 13 };
+  fur: 11, fur2: 11, fur3: 11, hair: 11, gold: 12, copper: 12, floor: 13,
+  mossrock: 14, timber: 1, bark: 1, shingle: 4, steel: 7, moss: 5, rope: 9, cane: 1, tyre: 10, flag: 15 };
 const WINDY = { leaf: 0.03, leafDark: 0.03, petal: 0.03, petal2: 0.03, bloom: 0.02 };
 
 /* Highlights on lit surfaces roll off below 1.0, so colours stay rich in strong light and only lamps and flames (drawn above 1.0) reach the glow pass. */
@@ -140,6 +143,11 @@ export function surface(mat, role) {
             return 0.5 + 0.8 * (r1n(vec3(p.x * 30.0, p.y * 7.0, p.z * 30.0)) - 0.5) + 0.3 * (r1n(p * 5.0) - 0.5);
           #elif R1P == 12
             return 0.5 + 0.5 * (r1n(p * 15.0) - 0.5) + 0.25 * (r1n(p * 48.0) - 0.5);
+          #elif R1P == 15
+            return smoothstep(0.03, 0.14, r1flag(p.xz * 0.95)) * (0.86 + 0.14 * r1n(p * 8.0));
+          #elif R1P == 14
+            // weathered rock: rough strata with cracks
+            return r1f(p * vec3(1.1, 2.6, 1.1)) * 0.62 + r1n(p * 6.5) * 0.38;
           #elif R1P == 13
             return 0.5 + 0.5 * (r1n(p * 21.0) - 0.5) + 0.6 * (r1f(p * 0.7) - 0.5);
           #else
@@ -161,6 +169,18 @@ export function surface(mat, role) {
             diffuseColor.rgb *= 0.9 + 0.2 * h;
           #else
             diffuseColor.rgb *= 0.91 + 0.18 * h;
+          #endif
+          #if R1P == 14
+            {                                                                     // moss gathers on ledges, in hollows and low down; wet streaks run from the top
+              float ledge = smoothstep(0.1, 0.62, vR1N.y + (r1f(vR1P * 1.2 + 3.0) - 0.5) * 0.9), hollow = smoothstep(0.5, 0.36, h);
+              float mossy = clamp(ledge * 0.85 + hollow * 0.45, 0.0, 1.0) * smoothstep(0.34, 0.56, r1f(vR1P * 0.45 + 11.0));
+              diffuseColor.rgb *= mix(0.72, 1.12, smoothstep(0.3, 0.7, r1f(vR1P * vec3(0.5, 1.7, 0.5))));
+              diffuseColor.rgb *= 1.0 - 0.22 * smoothstep(0.62, 0.8, r1n(vec3(vR1P.x * 2.4, vR1P.y * 0.22, vR1P.z * 2.4)));
+              diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.13, 0.24, 0.06) * (0.75 + 0.7 * r1n(vR1P * 17.0)), mossy * 0.8);
+            }
+          #endif
+          #if R1P == 15
+            { vec2 fi = floor(vR1P.xz * 0.95); diffuseColor.rgb *= mix(0.6, 1.0, h) * (0.9 + 0.2 * r1n(vec3(vR1P.xz * 0.6, 3.0))) * mix(vec3(1.0), vec3(1.05, 0.98, 0.88), r1n(vec3(fi, 5.0))); }
           #endif
           #if R1P == 3
             diffuseColor.rgb *= mix(0.62, 1.0, h);                                // grout between cobbles
@@ -187,7 +207,7 @@ export function surface(mat, role) {
           vec3 sx = dFdx(-vViewPosition), sy = dFdy(-vViewPosition), n0 = normal;
           vec3 r1 = cross(sy, n0), r2 = cross(n0, sx); float det = dot(sx, r1);
           vec3 grad = sign(det) * (dFdx(hh) * r1 + dFdy(hh) * r2);
-          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : pid === 9 ? '0.012' : pid === 10 ? '0.035' : pid === 11 ? '0.035' : pid === 12 ? '0.014' : pid === 13 ? '0.05' : '0.45'};
+          float k = ${pid === 3 ? '1.4' : pid === 2 ? '0.28' : pid === 7 ? '0.06' : pid === 1 ? '0.2' : pid === 6 ? '0.3' : pid === 9 ? '0.012' : pid === 10 ? '0.035' : pid === 11 ? '0.035' : pid === 12 ? '0.014' : pid === 13 ? '0.05' : pid === 14 ? '0.5' : pid === 15 ? '0.35' : '0.45'};
           k *= 1.0 - smoothstep(7.0, 22.0, length(vViewPosition));                      // fine relief fades with distance, so it never shimmers
           normal = normalize(abs(det) * n0 - grad * k);
         }`)

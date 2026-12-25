@@ -3,7 +3,7 @@
    about 140 habitat enclosures with live animals, and a glass aquarium tunnel through the middle. Every animal in the Field Guide Zoo (500 species)
    plus the Species Log animals that the Field Guide does not list has a plaque on its enclosure.
    Animals are drawn by the Field Guide sprite engine (LLL_ZOO_ENGINE) and behave by body plan (LLL_ZOO_EXHIBIT.groupFor); you are drawn by LLLX.drawAvatar,
-   the same avatar as the city walk. Enclosures group species by habitat and body plan: a simplified grouping, not a claim that these animals share a real enclosure. */
+   the same avatar as the city walk. homeOf() decides who may share a habitat: predators, primates and rough animals live alone. The 3D grounds are built by zoo-scene3d.js. */
 (function () {
   'use strict';
   var S = window.LLLS, X = window.LLLX, Z = window.LLL_ZOO500, E = window.LLL_ZOO_ENGINE, EX = window.LLL_ZOO_EXHIBIT, U = window.LLL_ZOO500_UI, ISO = window.LLL_ISO;
@@ -11,7 +11,7 @@
   var AZ = window.LLL_AZ, AZU = window.LLL_AZ_UI;
   var AZB = [['Dog Lane', '🐕'], ['Cat & Pet Corner', '🐈'], ['Farmyard', '🐄'], ['Prehistoric Valley', '🦖'], ['Insect & Arachnid House', '🐜'], ['Reptile House', '🐍'], ['Freshwater Aquarium Hall', '🐟']];
   var RM = !!E.RM, rows = U.rows, BIO = AZ ? Z.biomes.concat(AZB) : Z.biomes;
-  var PW = 350, PH = 225, SH = 100, AV = 124, ZM = 84, COLS = 5;
+  var PH = 520, SH = 200, AV = 190, ZM = 84;   /* T37: habitats two to eight times larger: 13 units deep and 13 to 28 wide, on streets 5 units across */
 
   /* ---------- deterministic helpers ---------- */
   function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
@@ -78,54 +78,93 @@
       head(30, -44, had ? 10 : 13, had ? 4.5 : 7.5); if (!had) { c.fillStyle = '#fff'; for (var q = 0; q < 4; q++) c.fillRect(31 + q * 3.4, -41, 1.5, 3); } else { c.fillStyle = pal.light; c.strokeStyle = OUT; c.lineWidth = 1; c.beginPath(); c.ellipse(39, -43, 5, 3, 0, 0, 7); c.fill(); c.stroke(); }
     }
   };
-  var HANG = /sloth|bat\b|flying fox|pipistrelle|fruit bat|koala/i, GROUNDBIRD = /peafowl|fireback|grouse|ptarmigan|partridge|snowcock|monal|tragopan|turkey|capercaillie|rockfowl|bustard|pheasant|rhea|cassowary|ostrich|secretarybird|kakapo|kākāpō|florican|hoopoe|chough|lyrebird|kiwi|emu|crow|woodpecker|hummingbird/i, SEATURTLE = /sea turtle|green sea|hawksbill|leatherback|ridley/i;
+  var HANG = /(^|\s)sloth(?!\s*bear)|\bbat\b(?!-)|flying fox|pipistrelle|fruit bat|koala/i, GROUNDBIRD = /peafowl|fireback|grouse|ptarmigan|partridge|snowcock|monal|tragopan|turkey|capercaillie|rockfowl|bustard|pheasant|rhea|cassowary|ostrich|secretarybird|kakapo|kākāpō|florican|hoopoe|chough|lyrebird|kiwi|emu|crow|woodpecker|hummingbird/i, SEATURTLE = /sea turtle|green sea|hawksbill|leatherback|ridley/i;
+  /* T37 who may share a home. Predators, primates and anything likely to hunt or fight its neighbours live alone; only animals that graze, wade, flock or
+     swim peacefully together are mixed. kind: how the habitat is built. key: who may share it (none = one species). max: species. n: animals of one species. */
+  var BIGCAT = /tiger|\blion\b|leopard|jaguar(?!undi)|cheetah|puma|cougar|panther|liger/i, WILDDOG = /wolf|hyena|dhole|dingo|wild dog|coyote|jackal|aardwolf/i,
+    RISKYFISH = /piranha|\bpike\b|barracuda|lionfish|grouper|arowana|snakehead|moray|electric eel|wolffish|payara|\bgar\b|muskellunge|angler|viperfish|gulper|stonefish|tigerfish|bowfin|wels|goonch|arapaima|marlin|sailfish|swordfish|bichir|wolf fish|bass\b|perch\b|oscar\b|cichlid|fighting|betta/i,
+    RISKYBIRD = /shrike|kookaburra|hornbill|toucan|cuckoo|crow|raven|magpie|\bjay\b|butcherbird|currawong|roadrunner|gull|skua|pelican|heron|egret|bittern|shoebill|marabou|cassowary|rooster|chicken|peafowl|peacock/i,
+    ROUGH = /hippo|rhino|warthog|boar|\bpig\b|hog\b|peccary|elephant|tapir|moose|buffalo|bison|gaur|okapi|babirusa|tamaraw|musk ?ox|kouprey|bull\b/i, MEATDINO = /thero/, FERAL = /cave lion|saber|smilodon|hyaenodon|andrewsarchus|dire|megalania|short-faced|thylac|homother|amphicyon|daeodon|entelodont|terror/i;
+  function homeOf(s) {
+    var r = s.r, a = r[4], nm = r[1], z = s.zone;
+    if (a === 'dino' && !s.swim) return dinoShape(nm) === 'thero' ? { kind: 'moat', w: 1080, n: 2, dino: 1 } : { kind: 'giant', key: 'plant-dino', max: 2, w: 1120, n: 2, dino: 1 };
+    if (s.swim) {
+      if (a === 'whale') return { kind: 'ocean', w: 1120, n: 3 }; if (a === 'dino') return { kind: 'ocean', w: 1120, n: 1 };
+      if (a === 'shark') return /\bray\b|skate|manta/i.test(nm) ? { kind: 'tank', key: 'ray', max: 3, w: 860, n: 2 } : { kind: 'ocean', w: 900, n: 1 };
+      if (a === 'turtle') return { kind: 'tank', key: 'seaturtle', max: 3, w: 860, n: 2 }; if (a === 'seal') return { kind: 'pool', w: 860, n: 4 };
+      if (a === 'octo') return /jelly|coral|sponge|pyrosome|anemone/i.test(nm) ? { kind: 'tank', key: 'drift', max: 4, w: 660, n: 3 } : { kind: 'house', key: 'case-sea', max: 5, n: 1 };
+      if (a === 'fish') return RISKYFISH.test(nm) ? { kind: 'tank', w: 560, n: 2 } : { kind: 'tank', key: 'fish', max: 5, w: 860, n: 3 };
+      return { kind: 'house', key: 'case-sea', max: 5, n: 2 };
+    }
+    if (s.hang) return a === 'bat' ? { kind: 'cavern', key: 'bat', max: 3, w: 660, n: 3 } : { kind: 'bay', w: 560, n: 1 };
+    if (a === 'raptor') return { kind: 'aviary', w: 640, n: 2 };
+    if (a === 'bird' || a === 'bat') return RISKYBIRD.test(nm) ? { kind: 'aviary', w: 520, n: 2 } : { kind: 'aviary', key: s.air ? 'songbird' : 'groundbird', max: s.air ? 4 : 3, w: 860, n: 2 };
+    if (a === 'wader') return RISKYBIRD.test(nm) ? { kind: 'marsh', w: 560, n: 2 } : { kind: 'marsh', key: 'wader', max: 4, w: 980, n: 3 };
+    if (a === 'penguin') return { kind: 'pool', key: 'penguin', max: 3, w: 980, n: 4 }; if (a === 'seal') return { kind: 'pool', w: 860, n: 4 }; if (a === 'croc') return { kind: 'pool', w: 860, n: 2, croc: 1 };
+    if (a === 'ratite') return /cassowary|kakapo/i.test(nm) ? { kind: 'bay', w: 620, n: 1 } : { kind: 'paddock', key: 'graze', max: 3, w: 1120, n: 2 };
+    if (a === 'hoof') return z === 15 ? { kind: 'farm', key: /pig|hog|swine/i.test(nm) ? 'pig' : 'farm', max: 3, w: 980, n: 2 } : ROUGH.test(nm) ? { kind: 'giant', w: 980, n: 2 } : { kind: 'paddock', key: 'graze', max: 3, w: 1120, n: 3 };
+    if (a === 'pachy') return FERAL.test(nm) ? { kind: 'moat', w: 1000, n: 2 } : { kind: 'giant', w: 1040, n: 3 };
+    if (a === 'cat') return z === 14 ? { kind: 'yard', key: 'housecat', max: 3, w: 620, n: 1 } : BIGCAT.test(nm) ? { kind: 'moat', w: 960, n: /\blion\b/i.test(nm) ? 4 : 2, wet: !/lion|cheetah/i.test(nm) } : { kind: 'bay', w: 620, n: 1 };
+    if (a === 'bear') return /red panda/i.test(nm) ? { kind: 'bay', w: 620, n: 2 } : { kind: 'moat', w: 960, n: 1, wet: 1 };
+    if (a === 'canid') return z === 13 ? { kind: 'yard', key: 'dog', max: 3, w: 760, n: 1 } : WILDDOG.test(nm) ? { kind: 'moat', w: 900, n: 3 } : { kind: 'bay', w: 620, n: 2 };
+    if (a === 'primate') return { kind: 'bay', w: /gorilla|orangutan|chimp|bonobo|gibbon|baboon|mandrill/i.test(nm) ? 900 : 660, n: 4, climb: 1 };
+    if (a === 'turtle') return /snapping/i.test(nm) ? { kind: 'marsh', w: 560, n: 1 } : { kind: 'yard', key: 'tortoise', max: 3, w: 660, n: 2 }; if (a === 'lizard' && /komodo|monitor|tegu|rock iguana/i.test(nm)) return { kind: 'bay', w: 620, n: 1 };
+    if (a === 'snake' || a === 'lizard' || a === 'frog' || a === 'bug') return { kind: 'house', key: 'case', max: 6, n: a === 'bug' ? 3 : 1 };
+    return { kind: 'bay', w: 560, n: 2 };
+  }
   SP.forEach(function (s) {
     var r = s.r, a = r[4], nm = r[1];
     s.swim = !!s.sw || a === 'fish' || a === 'shark' || a === 'whale' || a === 'octo' || (a === 'turtle' && SEATURTLE.test(nm));
     s.hang = !s.swim && HANG.test(nm);
     s.air = !s.swim && !s.hang && (a === 'bird' || a === 'raptor' || a === 'bat') && !GROUNDBIRD.test(nm);
-    s.cat = s.swim ? 3 : s.hang ? 2 : s.air ? 1 : 0;   /* 0 land, 1 aviary, 2 cavern, 3 tank */
-    s.g = EX.groupFor(r); s.n = Math.max(1, Math.min(5, s.g.n)); if (s.az && !s.swim && s.n > 2) s.n = 2; s.size = EX.sizeOf ? EX.sizeOf(r) : 0.85; if (r[4] === 'dino') s.size = dinoShape(nm) === 'sauro' ? 1.5 : dinoShape(nm) === 'thero' ? 1.05 : .95;
-    s.zone = Math.max(0, Math.min(BIO.length - 1, r[3]));
+    s.zone = Math.max(0, Math.min(BIO.length - 1, r[3])); s.cat = s.swim ? 3 : s.hang ? 2 : s.air ? 1 : 0;   /* 0 land, 1 aviary, 2 cavern, 3 tank */
+    s.g = EX.groupFor(r); s.n = Math.max(1, Math.min(5, s.g.n)); if (s.az && !s.swim && s.n > 2) s.n = 2; s.home = homeOf(s); if (s.home.n && s.n > s.home.n) s.n = s.home.n; s.size = EX.sizeOf ? EX.sizeOf(r) : 0.85; if (r[4] === 'dino') s.size = dinoShape(nm) === 'sauro' ? 1.5 : dinoShape(nm) === 'thero' ? 1.05 : .95;
   });
   var SPID = {}; SP.forEach(function (s) { SPID[s.id] = s; });
 
   /* ---------- zones and enclosures ---------- */
   var ARCHN = { hoof: 'Hoofed Herds', pachy: 'Giants', cat: 'Cats', canid: 'Dogs & Wolves', bear: 'Bears', primate: 'Primates', small: 'Small Mammals', bird: 'Birds', raptor: 'Birds of Prey', wader: 'Wading Birds', ratite: 'Flightless Birds', penguin: 'Penguins', seal: 'Seals & Otters', turtle: 'Turtles', croc: 'Crocodilians', snake: 'Snakes', lizard: 'Lizards', frog: 'Frogs', bug: 'Small Wonders', bat: 'Bats', fish: 'Fish', shark: 'Sharks & Rays', whale: 'Whales & Dolphins', octo: 'Octopus & Squid' };
-  var ORDER = [6, 10, 2, 4, 9, 3, 1, 11, 7, 12, 5, 8, 13, 14, 15, 16, 17, 18, 19];   /* zones are packed four slots wide; the rainforest, the entrance plaza and the gardens fill the south */
+  var ORDER = [13, 16, 18, 17, 19, 14, 15, 8, 5, 12, 11, 9, 10, 6, 2, 4, 7, 3, 1, 0];   /* north to south: the savanna and the rainforest lie nearest the entrance */
   var ZBASE = { 13: 'Dog Breeds', 14: 'Cats & Pets', 15: 'Farm Animals', 16: 'Prehistoric', 17: 'Insects & Spiders', 18: 'Reptiles', 19: 'Freshwater Fish' };
   var ZINTRO = ['Warm, wet and layered: animals live from the forest floor to the canopy.', 'Open grass under a huge sky, where herds graze and predators watch.', 'Ice, snow and cold sea at the poles.', 'Walk the glass tunnel and look up at the reef and the deep ocean.', 'Woodland and meadow with four seasons.', 'Sand, rock and scrub where water is scarce.', 'Cold, steep country high above the tree line and in the cloud forest.', 'Mangroves, rivers, marsh and lakes where land meets water.', 'A dim cavern for animals that live by night.', 'Wide, cool grassland where the wind never stops.', 'Cold conifer forest that circles the north.', 'Dry hills, aromatic shrubs and hot, bright summers.', 'Rivers, lakes and the animals that live in fresh water.', 'Dog breeds from A to Z, from working dogs to lap dogs.', 'Cat breeds and the small pets that share our homes.', 'Cattle, goats, sheep, horses and chickens: the animals of the farm.', 'Dinosaurs, flying reptiles and other animals that lived long ago, drawn as stylised figures.', 'Beetles, butterflies, bees, flies, spiders and other small animals with many legs.', 'Snakes and lizards, from the smallest gecko to the longest python.', 'Fish of rivers, lakes and ponds, in glass tanks.'];
   var zones = [], pens = [];
   BIO.forEach(function (b, bi) { zones[bi] = { bi: bi, name: b[0], icon: b[1], sp: [], pens: [] }; });
   SP.forEach(function (s) { zones[s.zone].sp.push(s); });
   zones.forEach(function (z) {
-    z.sp.sort(function (a, b) { return a.cat - b.cat || (a.r[4] < b.r[4] ? -1 : a.r[4] > b.r[4] ? 1 : 0) || (a.r[1] < b.r[1] ? -1 : 1); });
+    var KO = 'moat giant paddock pool ocean marsh aviary bay farm yard cavern tank house'.split(' ');
+    z.sp.sort(function (a, b) { return KO.indexOf(a.home.kind) - KO.indexOf(b.home.kind) || String(a.home.key || '').localeCompare(String(b.home.key || '')) || (a.r[4] < b.r[4] ? -1 : a.r[4] > b.r[4] ? 1 : 0) || (a.r[1] < b.r[1] ? -1 : 1); });
     var cur = null, cnt = {};
-    function flush() { if (cur && cur.sp.length) { z.pens.push(cur); } cur = null; }
     z.sp.forEach(function (s) {
-      var big = s.size >= 1.3, tiny = s.size <= .7;
-      if (cur && (cur.cat !== s.cat || cur.sp.length >= (cur.big || big ? 2 : cur.tiny && tiny ? 5 : 4) || cur.agents + s.n > 15)) flush();
-      if (!cur) cur = { cat: s.cat, sp: [], agents: 0, big: false, tiny: true, zone: z.bi };
-      cur.sp.push(s); cur.agents += s.n; cur.big = cur.big || big; cur.tiny = cur.tiny && tiny;
+      var h = s.home; if (!(cur && h.key && cur.key === h.key && cur.kind === h.kind && cur.sp.length < h.max)) { cur = { kind: h.kind, key: h.key || '', cat: s.cat, sp: [], home: h, zone: z.bi, w: h.w || 0 }; z.pens.push(cur); }
+      cur.sp.push(s); cur.w = Math.max(cur.w, h.w || 0);
     });
-    flush();
+    z.pens.forEach(function (p) { if (p.kind === 'house') p.w = 90 + p.sp.length * 152; });
     z.pens.forEach(function (p) {
       var c = {}; p.sp.forEach(function (s) { c[s.r[4]] = (c[s.r[4]] || 0) + 1; }); var top = Object.keys(c).sort(function (a, b) { return c[b] - c[a]; })[0];
       var base = p.cat === 3 ? (top === 'whale' ? 'Open Ocean' : top === 'octo' ? 'Octopus & Squid' : top === 'shark' ? 'Sharks & Rays' : 'Aquarium') : p.cat === 1 ? 'Aviary' : p.cat === 2 ? 'Cavern' : (ARCHN[top] || 'Wildlife');
       if (z.bi >= 13) base = p.cat === 3 && z.bi === 16 ? 'Prehistoric Seas' : ZBASE[z.bi]; var f = p.sp[0].r[1], l = p.sp[p.sp.length - 1].r[1], rg = p.sp.length > 1 ? f.slice(0, 2) + '–' + l.slice(0, 2) : f.slice(0, 2); base = base + ' ' + rg; cnt[base] = (cnt[base] || 0) + 1; p.label = base + (cnt[base] > 1 ? ' ' + cnt[base] : '');
     });
   });
-  /* the zone geometry: zones are 1, 2 or 3 slots wide (a slot is five enclosures), packed four slots to a row */
-  var BANDH = PH * 2 + SH, SLOTW = COLS * PW, GRIDW = AV + 4 * (SLOTW + AV);
-  zones.forEach(function (z) { z.sl = z.pens.length > 120 ? 3 : z.pens.length > 50 ? 2 : 1; z.cols = COLS * z.sl; z.perband = z.cols * 2; z.bands = Math.max(1, Math.ceil(z.pens.length / z.perband)); z.h = ZM + z.bands * BANDH; z.w = z.cols * PW; });
+  /* flagship habitats leave their zones for the signature street just inside the entrance; they keep their zone for plaques and counts */
+  var FLAG = ['Bengal Tiger', 'African elephant', 'Lion', 'Giant Panda', 'Western lowland gorilla', 'Emperor Penguin', 'Giraffe', 'Grizzly Bear'], flags = [];
+  FLAG.forEach(function (n) { var s = SP.filter(function (q) { return q.r[1].toLowerCase() === n.toLowerCase(); })[0]; if (!s) return; var z = zones[s.zone], p = z.pens.filter(function (q) { return q.sp.indexOf(s) >= 0; })[0]; if (p && z.pens.length > 1) { z.pens.splice(z.pens.indexOf(p), 1); p.flag = 1; p.w = Math.max(p.w, 1000); flags.push(p); } });
+  /* the zone geometry: plots of different widths line both sides of each street; a zone is one to four slots wide */
+  var BANDH = PH * 2 + SH, SLOTW = 3000, SLOTS = 8, GRIDW = AV + SLOTS * (SLOTW + AV);
+  function rowsFor(list, zw) { var R0 = [], cur = null; list.forEach(function (p) { if (!cur || cur.w + p.w > zw) { cur = { w: 0, p: [] }; R0.push(cur); } cur.p.push(p); cur.w += p.w; }); return R0; }
+  zones.forEach(function (z) {
+    if (!z.pens.length) { z.sl = 1; z.bands = 0; z.w = 0; z.h = 0; return; }
+    for (z.sl = 1; z.sl <= SLOTS; z.sl++) { z.w = z.sl * SLOTW + (z.sl - 1) * AV; z.rw = rowsFor(z.pens, z.w); z.bands = Math.ceil(z.rw.length / 2); if (z.bands <= 5) break; } z.sl = Math.min(SLOTS, z.sl); z.h = ZM + z.bands * BANDH;
+  });
   var rowsL = [], rcur = [], rused = 0;
-  ORDER.forEach(function (bi) { var z = zones[bi]; if (!z || !z.pens.length) return; if (rused + z.sl > 4) { rowsL.push(rcur); rcur = []; rused = 0; } rcur.push(z); rused += z.sl; });
+  ORDER.forEach(function (bi) { var z = zones[bi]; if (!z || !z.pens.length) return; if (rused + z.sl > SLOTS) { rowsL.push(rcur); rcur = []; rused = 0; } rcur.push(z); rused += z.sl; });
   if (rcur.length) rowsL.push(rcur);
-  rowsL.push([zones[0]]);
   var rowH = [], rowY = [], y0 = AV;
-  rowsL.forEach(function (rw, ri) { var m = Math.max.apply(null, rw.map(function (z) { return z.h; })); if (ri === rowsL.length - 1) m = Math.max(m, 1000); rowH[ri] = m; rowY[ri] = y0; y0 += m + AV; });
-  var GRIDH = y0, WORLD = { w: GRIDW, h: GRIDH };
-  var streets = [], spots = [];   /* walkable rectangles; plaque spots */
+  rowsL.forEach(function (rw, ri) { rowH[ri] = Math.max.apply(null, rw.map(function (z) { return z.h; })); rowY[ri] = y0; y0 += rowH[ri] + AV; });
+  /* the south: the signature street with the flagship habitats, then the arrival plaza with the gate, then the forecourt */
+  var SIGY = y0, PLH = 1900, GARDEN = { x: AV, y: SIGY, w: GRIDW - 2 * AV, h: BANDH + PLH + 60 }, CX = GRIDW / 2;
+  var PLAZA = { x: CX - 1100, y: SIGY + BANDH, w: 2200, h: PLH }, FOUNT = { x: CX, y: SIGY + BANDH + 470 }, GATEY = SIGY + BANDH + 1330, POND = { rx: 400, ry: 215 };
+  var GRIDH = SIGY + GARDEN.h, WORLD = { w: GRIDW, h: GRIDH };
+  var streets = [], spots = [], SOLID = [];   /* walkable rectangles; plaque spots; booths, ponds and walls inside them */
   function rect(x, y, w, h, kind) { var o = { x: x, y: y, w: w, h: h, kind: kind || 'street' }; streets.push(o); return o; }
   for (var hr = 0; hr <= rowsL.length; hr++) rect(0, hr === 0 ? 0 : rowY[hr - 1] + rowH[hr - 1], GRIDW, AV, 'avenue');
   rowsL.forEach(function (rw, ri) {
@@ -133,33 +172,35 @@
     rw.forEach(function (z) { z.x = x; z.y = rowY[ri]; z.hh = rowH[ri]; z.ri = ri; x += z.w; rect(x, rowY[ri] - AV, AV, rowH[ri] + 2 * AV, 'avenue'); x += AV; });
     if (x < GRIDW) rect(GRIDW - AV, rowY[ri] - AV, AV, rowH[ri] + 2 * AV, 'avenue');
   });
-  var z0 = zones[0], lastRow = rowsL.length - 1;
-  var GARDEN = { x: z0.x + z0.w + AV, y: rowY[lastRow], w: GRIDW - AV - (z0.x + z0.w + AV), h: rowH[lastRow] };
-  var PLAZA = { x: GARDEN.x + GARDEN.w / 2 - 850, y: GARDEN.y + GARDEN.h - 860, w: 1700, h: 860 };
-  rect(PLAZA.x, PLAZA.y, PLAZA.w, PLAZA.h, 'plaza');
+  [0, GRIDW - AV].forEach(function (x) { rect(x, SIGY - AV, AV, AV + PH + SH, 'avenue'); });
+  var SIG = rect(AV, SIGY + PH, GARDEN.w, SH, 'street'); rect(CX - 130, SIGY + PH, 260, PH + SH + 40, 'main'); rect(CX - 95, SIGY - 10, 190, PH + 20, 'main'); rect(PLAZA.x, PLAZA.y, PLAZA.w, PLAZA.h, 'plaza');
+  function place(p, x, y, top, sy) {
+    p.x = x; p.y = y; p.h = PH; p.top = top; p.sy = sy; p.idx = pens.length; pens.push(p); var ns = p.sp.length, m = p.kind === 'house' ? 45 : 90;
+    p.sp.forEach(function (s, q) { s.pen = p; var sx = p.x + m + (q + .5) * (p.w - 2 * m) / ns, ex = p.top ? p.sy - 6 : p.sy + SH + 6; s.sign = { x: sx, y: ex };
+      s.spot = { id: s.id, x: sx, y: p.top ? p.sy + 34 : p.sy + SH - 34, r: 66, stand: 0, label: 'Read the plaque: ' + s.r[1], use: function () { inspect(s); } }; spots.push(s.spot); });
+  }
   zones.forEach(function (z) {
-    if (!z.pens.length) return;
-    z.streets = [];
-    for (var b = 0; b < z.bands; b++) { var sy = z.y + ZM + b * BANDH + PH; z.streets.push(rect(z.x, sy, z.w, SH, z.bi === 3 ? 'tunnel' : 'street')); }
-    z.pens.forEach(function (p, k) {
-      var band = Math.floor(k / z.perband), j = k % z.perband, top = j < z.cols, col = top ? j : j - z.cols;
-      p.x = z.x + col * PW; p.y = z.y + ZM + band * BANDH + (top ? 0 : PH + SH); p.w = PW; p.h = PH; p.top = top; p.sy = z.y + ZM + band * BANDH + PH; p.idx = pens.length; pens.push(p);
-      var ns = p.sp.length;
-      p.sp.forEach(function (s, q) {
-        s.pen = p; var sx = p.x + (q + .5) * PW / ns, ex = p.top ? p.sy - 3 : p.sy + SH + 3;
-        s.sign = { x: sx, y: ex }; s.spot = { id: s.id, x: sx, y: p.top ? p.sy + 30 : p.sy + SH - 30, r: 66, stand: 0, label: 'Read the plaque: ' + s.r[1], hit: { x: sx, y: p.top ? p.sy - 22 : p.sy + SH + 22, hw: 44, hh: 18 }, use: function () { inspect(s); } };
-        spots.push(s.spot);
-      });
-    });
+    z.streets = []; if (!z.pens.length) return;
+    for (var b = 0; b < z.bands; b++) z.streets.push(rect(z.x, z.y + ZM + b * BANDH + PH, z.w, SH, z.bi === 3 ? 'tunnel' : 'street'));
+    z.fill = []; z.rw.forEach(function (R0, k) { var b = Math.floor(k / 2), top = k % 2 === 0, x = z.x, y = z.y + ZM + b * BANDH + (top ? 0 : PH + SH), f = Math.min(1.3, z.w / R0.w); R0.p.forEach(function (p) { p.w = Math.floor(p.w * f); place(p, x, y, top, z.streets[b].y); x += p.w; }); if (z.x + z.w - x > 4) z.fill.push({ x: x, y: y, w: z.x + z.w - x, h: PH }); });
+    if (z.rw.length % 2) z.fill.push({ x: z.x, y: z.y + ZM + (z.bands - 1) * BANDH + PH + SH, w: z.w, h: PH });
   });
+  /* tiger and gorilla face the visitor who comes up from the gate; the rest line the street outward on both sides */
+  (function () { var L = [CX - 95, CX - 130], R0 = [CX + 95, CX + 130]; flags.forEach(function (p, i) { var top = i < 4 ? 0 : 1, side = i % 2, w = p.w, x = side ? R0[top] : L[top] - w; if (side) R0[top] += w; else L[top] -= w; place(p, x, SIGY + (top ? PH + SH : 0), !top, SIGY + PH); }); GARDEN.edge = { l: L, r: R0 }; })();
   var ZP = {};   /* the gate of each zone, where its first street meets the avenue */
-  zones.forEach(function (z) { ZP[z.bi] = { x: z.x + 60, y: z.streets[0].y + SH / 2 }; });
+  zones.forEach(function (z) { if (z.pens.length) ZP[z.bi] = { x: z.x + 60, y: z.streets[z.streets.length - 1].y + SH / 2 }; });
   function walkable(x, y) {
+    for (var q = 0; q < SOLID.length; q++) { var o = SOLID[q]; if (o.rx) { if (Math.pow((x - o.x) / o.rx, 2) + Math.pow((y - o.y) / o.ry, 2) < 1) return false; } else if (x > o.x && x < o.x + o.w && y > o.y && y < o.y + o.h) return false; }
     for (var i = 0; i < streets.length; i++) { var s = streets[i], mx = 8, my = 8;
-      if (s.kind === 'avenue') { mx = 0; my = 0; } else if (s.kind !== 'plaza') { mx = 0; my = 10; }   /* a margin only on the sides that face fences; none where streets meet avenues */
-      if (x > s.x + mx && x < s.x + s.w - mx && y > s.y + my && y < s.y + s.h - (my ? Math.max(0, my - 4) : 0)) return true; }
+      if (s.kind === 'avenue') { mx = 0; my = 0; } else if (s.kind === 'main') { mx = 12; my = 0; } else if (s.kind !== 'plaza') { mx = 0; my = 10; }   /* a margin only on the sides that face fences; none where streets meet avenues */
+      if (x >= s.x + mx && x <= s.x + s.w - mx && y >= s.y + my && y <= s.y + s.h - (my ? Math.max(0, my - 4) : 0)) return true; }
     return false;
   }
+
+  var GATEX = CX, KIOSKS = [{ x: CX - 640, y: GATEY - 330, t: 'TICKETS', c: '#d4af37', k: 'tickets', ry: .55 }, { x: CX + 640, y: GATEY - 330, t: 'MAP & GUIDES', c: '#45e8d6', k: 'map', ry: -.55 }, { x: CX - 760, y: PLAZA.y + 420, t: 'SAVANNA CAFÉ', c: '#ff8a65', k: 'cafe', ry: 1.05 }, { x: CX + 760, y: PLAZA.y + 420, t: 'ZOO SHOP', c: '#b5d490', k: 'shop', ry: -1.05 }];
+  SOLID.push({ x: FOUNT.x, y: FOUNT.y, rx: POND.rx, ry: POND.ry }, { x: PLAZA.x, y: GATEY - 60, w: PLAZA.w / 2 - 128, h: 130 }, { x: CX + 128, y: GATEY - 60, w: PLAZA.w / 2 - 128, h: 130 });
+  KIOSKS.forEach(function (k) { SOLID.push({ x: k.x - 72, y: k.y - 56, w: 144, h: 104 }); });
+  [[-1, .3], [1, .3], [-1, .72], [1, .72]].forEach(function (q) { SOLID.push({ x: CX + q[0] * 330, y: PLAZA.y + 760 + (q[1] - .3) * 420, rx: 120, ry: 62, bed: 1 }); });
 
   /* ---------- palettes and scenery ---------- */
   var THEME = [   /* ground top/bottom, back wall, accent */
@@ -189,8 +230,8 @@
   var cache = {}, cacheOrder = [], DPR = Math.min(2, window.devicePixelRatio || 1);
   function penBg(p) {
     var hit = cache[p.idx]; if (hit) return hit;
-    var cv = document.createElement('canvas'); cv.width = PW * DPR; cv.height = PH * DPR; var c = cv.getContext('2d'); c.scale(DPR, DPR);
-    var th = THEME[p.zone], R = rng(hash('pen' + p.idx + p.label)), W = PW, H = PH;
+    var cv = document.createElement('canvas'); cv.width = p.w * DPR; cv.height = PH * DPR; var c = cv.getContext('2d'); c.scale(DPR, DPR);
+    var th = THEME[p.zone], R = rng(hash('pen' + p.idx + p.label)), W = p.w, H = PH;
     if (p.cat === 3) {   /* a glass-fronted water tank */
       var g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, p.zone === 3 ? '#0e7fa6' : p.zone === 19 ? '#2a8f7a' : '#1d6b86'); g.addColorStop(.6, p.zone === 3 ? '#0a5276' : p.zone === 19 ? '#1b6b5e' : '#124d66'); g.addColorStop(1, p.zone === 19 ? '#0b3a35' : '#06283f'); c.fillStyle = g; c.fillRect(0, 0, W, H);
       c.fillStyle = 'rgba(214,190,130,.9)'; c.beginPath(); c.moveTo(0, H); c.lineTo(0, H * .86); for (var i = 0; i <= 12; i++) c.lineTo(i * W / 12, H * (.84 + R() * .06)); c.lineTo(W, H); c.closePath(); c.fill();
@@ -247,7 +288,7 @@
     var s = sims[p.idx]; if (s) return s; var R = rng(hash('sim' + p.idx)); var ag = [];
     p.sp.forEach(function (sp, q) {
       var cx = (q + .5) / p.sp.length, slow = sp.r[4] === 'snake' || sp.r[4] === 'croc' || sp.r[4] === 'turtle', hop = sp.r[4] === 'frog';
-      for (var i = 0; i < sp.n; i++) { var o = { sp: sp, u: Math.min(.93, Math.max(.07, cx + (R() - .5) * .22)), v: .3 + R() * .5, dir: R() < .5 ? 1 : -1, pause: R() * 2.5, ph: R() * 6.3, t: R() * 10, cx: cx, sp0: (.04 + R() * .03) * (slow ? .35 : sp.r[4] === 'cat' ? .9 : hop ? 1.6 : 1), hop: hop, slow: slow, mode: 'walk', per: i };
+      for (var i = 0; i < sp.n; i++) { var o = { sp: sp, u: Math.min(.93, Math.max(.07, cx + (R() - .5) * .22)), v: .3 + R() * .5, dir: R() < .5 ? 1 : -1, pause: R() * 2.5, ph: R() * 6.3, t: R() * 10, cx: cx, sp0: (.04 + R() * .03) * 430 / p.w * (slow ? .35 : sp.r[4] === 'cat' ? .9 : hop ? 1.6 : 1), hop: hop, slow: slow, mode: 'walk', per: i };
         o.tu = o.u; o.tv = o.v; if (sp.air) { o.mode = 'perch'; o.per = (q * 2 + i) % 4; o.u = .12 + o.per * .25; o.v = .12 + R() * .1; } if (sp.hang) { o.u = .1 + (ag.length % 8) * .11; o.v = .09; o.dir = ag.length % 2 ? 1 : -1; } ag.push(o); }
     });
     s = sims[p.idx] = { ag: ag, per: [[.12, .16], [.38, .12], [.62, .17], [.86, .13]], R: R }; return s;
@@ -265,8 +306,8 @@
     var spd = o.sp0 * (sp.swim ? 1.8 : 1) * dt * (o.hop ? (Math.sin(tt * 7 + o.ph) > 0 ? 1.6 : .1) : 1); o.u += du / d * spd; o.v += dv / d * spd; o.moving = true; if (Math.abs(du) > .004) o.dir = du > 0 ? 1 : -1;
   }
   function drawPen(c, p, t, dt) {
-    var bg = penBg(p); c.drawImage(bg, p.x, p.y, PW, PH);
-    var S0 = sim(p), W = PW, H = PH, FL0 = .46, FL1 = .93;
+    var bg = penBg(p); c.drawImage(bg, p.x, p.y, p.w, PH);
+    var S0 = sim(p), W = p.w, H = PH, FL0 = .46, FL1 = .93;
     S0.ag.forEach(function (o) { if (!RM) step(o, dt, t, S0); });
     /* T14: atmospheric depth, the back of the exhibit recedes toward the sky */
     if (p.cat !== 3) { var hz = c.createLinearGradient(0, p.y, 0, p.y + H * FL0); hz.addColorStop(0, p.cat === 2 ? 'rgba(40,52,96,.26)' : 'rgba(190,214,240,.22)'); hz.addColorStop(1, 'rgba(190,214,240,0)'); c.fillStyle = hz; c.fillRect(p.x, p.y, W, H * FL0); }
@@ -305,7 +346,7 @@
   function seenSet() { var o = {}; S.list('zoo', 'seen').forEach(function (k) { o[k] = 1; }); return o; }
   var SEEN = seenSet();
   function drawSign(c, s, t) {
-    var x = s.sign.x, y = s.sign.y, nm = s.r[1], w = Math.min(86, PW / s.pen.sp.length - 3), up = s.pen.top;
+    var x = s.sign.x, y = s.sign.y, nm = s.r[1], w = Math.min(120, s.pen.w / s.pen.sp.length - 3), up = s.pen.top;
     c.font = '700 10px system-ui,sans-serif'; var lab = nm, lim = w - (IUC[s.r[6]] ? 22 : 12); while (lab.length > 3 && c.measureText(lab).width > lim) lab = lab.slice(0, -1); if (lab !== nm) lab = lab.replace(/\s+$/, '') + '…';
     var seen = SEEN[s.id], goal = guide && guide.id === s.id;
     c.fillStyle = 'rgba(0,0,0,.28)'; c.fillRect(x - w / 2 + 3, y - 1, w, 26);
@@ -328,18 +369,18 @@
     z.ground = th;
     if (free > 120) { var n = Math.round(free * z.w / 14000); for (var i = 0; i < n; i++) { var tx = z.x + 30 + DR() * (z.w - 60), ty = z.y + used + 40 + DR() * (free - 70); decor.trees.push({ x: tx, y: ty, r: 16 + DR() * 12, z: z.bi }); } }
     for (var b = 0; b < z.bands; b++) { var sy = z.streets[b].y;
-      for (var lx = z.x + 120; lx < z.x + z.w; lx += 280) { decor.lamps.push({ x: lx, y: sy + 16 }); decor.lamps.push({ x: lx + 140, y: sy + SH - 8 }); }
-      for (var bx = z.x + 220; bx < z.x + z.w - 100; bx += 560) decor.benches.push({ x: bx + (b % 2) * 140, y: sy + SH - 20 });
+      for (var lx = z.x + 260; lx < z.x + z.w - 60; lx += 520) decor.lamps.push({ x: lx, y: sy + SH / 2 });   /* lamps, benches and bins stand down the middle, so nothing blocks the view */
+      for (var bx = z.x + 390 + (b % 2) * 130; bx < z.x + z.w - 140; bx += 780) { decor.benches.push({ x: bx, y: sy + SH / 2 }); decor.bins.push({ x: bx + 62, y: sy + SH / 2 }); }
     }
   });
-  streets.forEach(function (av) { if (av.kind !== 'avenue' || av.h < av.w) return; for (var ay = av.y; ay < av.y + av.h; ay += 240) decor.trees.push({ x: av.x + ((ay / 240 | 0) % 2 ? 22 : AV - 22), y: ay + 20, r: 12 + DR() * 4, z: -1 }); });
-  /* plaza: fountain, kiosks, tram and a gate */
-  var FOUNT = { x: PLAZA.x + PLAZA.w / 2, y: PLAZA.y + 330 };
-  for (var pa = 0; pa < 10; pa++) decor.lamps.push({ x: Math.round(FOUNT.x + Math.cos(pa * Math.PI / 5 + .3) * 190), y: Math.round(FOUNT.y + Math.sin(pa * Math.PI / 5 + .3) * 120) });
-  for (var gx = PLAZA.x + 60; gx < PLAZA.x + PLAZA.w; gx += 220) { decor.trees.push({ x: gx, y: PLAZA.y + PLAZA.h - 40, r: 20, z: -1 }); }
-  var LAKES = [{ x: GARDEN.x + 380, y: GARDEN.y + 380, rx: 300, ry: 130 }, { x: GARDEN.x + GARDEN.w - 380, y: GARDEN.y + 330, rx: 280, ry: 120 }];
-  (function () { var n = 0, tries = 0; while (n < 70 && tries++ < 4000) { var tx = GARDEN.x + 40 + DR() * (GARDEN.w - 80), ty = GARDEN.y + 60 + DR() * (GARDEN.h - 100); if (walkable(tx, ty) || (tx > PLAZA.x - 30 && tx < PLAZA.x + PLAZA.w + 30 && ty > PLAZA.y - 40) || LAKES.some(function (l) { return Math.pow((tx - l.x) / (l.rx + 30), 2) + Math.pow((ty - l.y) / (l.ry + 30), 2) < 1; })) continue; decor.trees.push({ x: tx, y: ty, r: 16 + DR() * 12, z: -1 }); n++; } })();
-  var KIOSKS = [{ x: PLAZA.x + 190, y: PLAZA.y + 250, t: 'TICKETS', c: '#d4af37' }, { x: PLAZA.x + 360, y: PLAZA.y + 250, t: 'MAP', c: '#45e8d6' }, { x: PLAZA.x + PLAZA.w - 360, y: PLAZA.y + 250, t: 'CAFÉ', c: '#ff8a65' }, { x: PLAZA.x + PLAZA.w - 190, y: PLAZA.y + 250, t: 'SHOP', c: '#b39ddb' }];
+  streets.forEach(function (av) { if (av.kind !== 'avenue' || av.h < av.w) return; for (var ay = av.y; ay < av.y + av.h; ay += 300) decor.trees.push({ x: av.x + AV / 2, y: ay + 20, r: 12 + DR() * 4, z: -1 }); });
+  /* the entrance: lamps round the pond and along the signature street, trees on the lawns and a palm grove beside the plaza */
+  for (var pa = 0; pa < 12; pa++) { var pt = pa * Math.PI / 6 + .26; if (Math.sin(pt) > .7) continue; decor.lamps.push({ x: Math.round(FOUNT.x + Math.cos(pt) * 480), y: Math.round(FOUNT.y + Math.sin(pt) * 285) }); }
+  [-1, 1].forEach(function (q) { for (var i = 0; i < 7; i++) { decor.lamps.push({ x: CX + q * (330 + i * 480), y: SIGY + PH + SH / 2 }); if (i < 6) { decor.benches.push({ x: CX + q * (570 + i * 480), y: SIGY + PH + SH / 2 }); decor.bins.push({ x: CX + q * (570 + i * 480) + 62, y: SIGY + PH + SH / 2 }); } } decor.lamps.push({ x: CX + q * 230, y: GATEY + 250 }, { x: CX + q * 230, y: GATEY - 260 }); [.25, .6].forEach(function (f) { decor.benches.push({ x: CX + q * 960, y: PLAZA.y + PLAZA.h * f }); }); });
+  for (var gx = 0; gx < 9; gx++) [-1, 1].forEach(function (q) { decor.trees.push({ x: CX + q * (PLAZA.w / 2 + 70 + DR() * 60), y: PLAZA.y + 60 + gx * 205, r: 19, z: -1, palm: gx % 2 }); decor.trees.push({ x: CX + q * (380 + gx * 90), y: GATEY - 190 - DR() * 40 + 300, r: 15 + DR() * 6, z: -1, palm: gx % 3 === 1 }); });
+  var LAKES = [{ x: PLAZA.x - 1500, y: PLAZA.y + 900, rx: 520, ry: 260 }, { x: PLAZA.x + PLAZA.w + 1500, y: PLAZA.y + 900, rx: 480, ry: 250 }];
+  (function () { var n = 0, tries = 0; while (n < 150 && tries++ < 5000) { var tx = CX + (DR() - .5) * 7600, ty = GARDEN.y + 60 + DR() * (GARDEN.h - 100); if (walkable(tx, ty) || flags.some(function (p) { return tx > p.x - 40 && tx < p.x + p.w + 40 && ty > p.y - 40 && ty < p.y + PH + 40; }) || (tx > PLAZA.x - 60 && tx < PLAZA.x + PLAZA.w + 60 && ty > PLAZA.y - 40) || LAKES.some(function (l) { return Math.pow((tx - l.x) / (l.rx + 50), 2) + Math.pow((ty - l.y) / (l.ry + 50), 2) < 1; })) continue; decor.trees.push({ x: tx, y: ty, r: 16 + DR() * 12, z: -1, palm: n % 5 === 0 }); n++; } })();
+
 
   function box(c, x, y, w, h, top, side, front) { c.fillStyle = 'rgba(0,0,0,.28)'; c.beginPath(); c.ellipse(x + w / 2 + 6, y + h + 2, w * .62, 8, 0, 0, 7); c.fill(); c.fillStyle = front; c.fillRect(x, y - h, w, h); c.fillStyle = side; c.fillRect(x + w, y - h + 6, 10, h - 6); c.fillStyle = top; c.beginPath(); c.moveTo(x, y - h); c.lineTo(x + 10, y - h - 8); c.lineTo(x + w + 10, y - h - 8); c.lineTo(x + w, y - h); c.closePath(); c.fill(); }
   function kiosk(c, k, t) { var w = 100, h = 70; box(c, k.x - w / 2, k.y, w, h, shadeC(k.c, .2), shadeC(k.c, -.3), shadeC(k.c, -.12)); c.fillStyle = '#0b1021'; c.fillRect(k.x - w / 2 + 8, k.y - h + 22, w - 16, 28); c.fillStyle = k.c; c.font = '700 13px system-ui,sans-serif'; c.textAlign = 'center'; c.fillText(k.t, k.x, k.y - h + 12); c.fillStyle = 'rgba(255,255,255,.25)'; c.fillRect(k.x - w / 2 + 8, k.y - h + 22, w - 16, 5); c.fillStyle = shadeC(k.c, .35); for (var i = 0; i < 6; i++) { c.fillRect(k.x - w / 2 + i * 17, k.y - h - 2, 9, 6); } }
@@ -379,21 +420,21 @@
   function drawPlaza(c, t) {
     var P = PLAZA;
     /* gate arch */
-    var gx = P.x + P.w / 2, gy = P.y + P.h - 8; c.fillStyle = '#2a2f45'; c.fillRect(gx - 220, gy - 120, 22, 120); c.fillRect(gx + 198, gy - 120, 22, 120); c.fillStyle = '#0b1021'; c.fillRect(gx - 230, gy - 150, 460, 40); c.strokeStyle = '#D4AF37'; c.lineWidth = 3; c.strokeRect(gx - 229, gy - 149, 458, 38); c.fillStyle = '#ffe9a8'; c.font = '700 22px Georgia,serif'; c.textAlign = 'center'; c.fillText('LAZER WILDLIFE ZOO', gx, gy - 123);
+    var gx = P.x + P.w / 2, gy = GATEY; c.fillStyle = '#2a2f45'; c.fillRect(gx - 220, gy - 120, 22, 120); c.fillRect(gx + 198, gy - 120, 22, 120); c.fillStyle = '#0b1021'; c.fillRect(gx - 230, gy - 150, 460, 40); c.strokeStyle = '#D4AF37'; c.lineWidth = 3; c.strokeRect(gx - 229, gy - 149, 458, 38); c.fillStyle = '#ffe9a8'; c.font = '700 22px Georgia,serif'; c.textAlign = 'center'; c.fillText('LAZER WILDLIFE ZOO', gx, gy - 123);
     /* fountain */
-    pond(c, FOUNT.x, FOUNT.y, 86, 34, t, false); c.fillStyle = '#c9b88c'; c.beginPath(); c.ellipse(FOUNT.x, FOUNT.y, 96, 40, 0, 0, 7); c.lineWidth = 8; c.strokeStyle = '#c9b88c'; c.stroke();
+    pond(c, FOUNT.x, FOUNT.y, POND.rx, POND.ry, t, false); c.fillStyle = '#c9b88c'; c.beginPath(); c.ellipse(FOUNT.x, FOUNT.y, 86, 34, 0, 0, 7); c.lineWidth = 8; c.strokeStyle = '#c9b88c'; c.stroke();
     c.fillStyle = '#d9d2c0'; c.fillRect(FOUNT.x - 8, FOUNT.y - 44, 16, 44); if (!RM) { c.strokeStyle = 'rgba(190,240,255,.8)'; c.lineWidth = 2; for (var i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(FOUNT.x, FOUNT.y - 44); c.quadraticCurveTo(FOUNT.x + i * 16, FOUNT.y - 70 - Math.abs(Math.sin(t * 3 + i)) * 8, FOUNT.x + i * 30, FOUNT.y - 8); c.stroke(); } }
     /* tram rails across the plaza */
-    c.fillStyle = '#6a5a44'; for (var rx = P.x + 60; rx < P.x + P.w - 60; rx += 22) c.fillRect(rx, P.y + 590, 8, 22); c.fillStyle = '#9aa4ae'; c.fillRect(P.x + 40, P.y + 596, P.w - 80, 3); c.fillRect(P.x + 40, P.y + 606, P.w - 80, 3);
+    c.fillStyle = '#6a5a44'; for (var rx = P.x + 60; rx < P.x + P.w - 60; rx += 22) c.fillRect(rx, SIGY - AV + 24, 8, 22); c.fillStyle = '#9aa4ae'; c.fillRect(P.x + 40, SIGY - AV + 30, P.w - 80, 3); c.fillRect(P.x + 40, SIGY - AV + 40, P.w - 80, 3);
   }
-  function drawTram(c, t) { var P = PLAZA, x = P.x + 160 + (RM ? 0 : (Math.sin(t * .25) * .5 + .5) * 40), y = P.y + 620; box(c, x, y, 200, 46, '#f4d98c', '#9a7a30', '#2aa56a'); c.fillStyle = '#bfe9ff'; for (var i = 0; i < 5; i++) c.fillRect(x + 10 + i * 36, y - 40, 28, 18); c.fillStyle = '#fff'; c.font = '700 11px system-ui,sans-serif'; c.textAlign = 'center'; c.fillText('ZOO TRAM', x + 100, y - 6); }
+  function drawTram(c, t) { var P = PLAZA, x = P.x + 160 + (RM ? 0 : (Math.sin(t * .25) * .5 + .5) * 40), y = SIGY - AV + 54; box(c, x, y, 200, 46, '#f4d98c', '#9a7a30', '#2aa56a'); c.fillStyle = '#bfe9ff'; for (var i = 0; i < 5; i++) c.fillRect(x + 10 + i * 36, y - 40, 28, 18); c.fillStyle = '#fff'; c.font = '700 11px system-ui,sans-serif'; c.textAlign = 'center'; c.fillText('ZOO TRAM', x + 100, y - 6); }
 
   /* ---------- visitors, aquarium fish and the guide arrow ---------- */
   var LOOKS = []; for (var li = 0; li < 14; li++) LOOKS.push({ skin: li % 6, hair: ['short', 'long', 'bun', 'curly', 'short', 'none', 'long'][li % 7], hairColor: (li * 3) % 8, hat: ['none', 'cap', 'none', 'explorer', 'none', 'beanie', 'none'][li % 7], outfit: ['tee', 'jacket', 'hoodie', 'tee', 'labcoat'][li % 5], color: (li * 5) % 8, badge: 'none' });
   var VR = rng(99), visitors = LOOKS.map(function (look, i) { var s = streets[Math.floor(VR() * streets.length)]; return { look: look, x: s.x + VR() * s.w, y: s.y + s.h * (.3 + VR() * .4), tx: 0, ty: 0, wait: VR() * 4, dir: 1, step: 0, sp: 34 + VR() * 22 }; });
   function pickVisitor(v) { var cand = streets.filter(function (s) { return s.kind !== 'plaza'; }), s = cand[Math.floor(VR() * cand.length)], horiz = s.w > s.h; v.tx = horiz ? Math.min(s.x + s.w - 20, Math.max(s.x + 20, v.x + (VR() - .5) * 900)) : s.x + s.w / 2 + (VR() - .5) * 40; v.ty = horiz ? s.y + s.h * (.35 + VR() * .3) : Math.min(s.y + s.h - 20, Math.max(s.y + 20, v.y + (VR() - .5) * 900)); if (!walkable(v.tx, v.ty)) { v.tx = v.x; v.ty = v.y; } }
   function stepVisitor(v, dt) { if (RM) return; if (v.wait > 0) { v.wait -= dt; v.moving = false; return; } var dx = v.tx - v.x, dy = v.ty - v.y, d = Math.hypot(dx, dy); if (d < 6) { v.wait = 1 + VR() * 5; pickVisitor(v); v.moving = false; return; } var nx = v.x + dx / d * v.sp * dt, ny = v.y + dy / d * v.sp * dt; if (walkable(nx, ny)) { v.x = nx; v.y = ny; v.moving = true; v.step += dt * 9; if (Math.abs(dx) > 2) v.dir = dx > 0 ? 1 : -1; } else { v.wait = .5; pickVisitor(v); } }
-  visitors.forEach(function (v) { if (!walkable(v.x, v.y)) { v.x = PLAZA.x + 200 + VR() * 900; v.y = PLAZA.y + 300; } pickVisitor(v); });
+  visitors.forEach(function (v) { if (!walkable(v.x, v.y)) { v.x = PLAZA.x + 200 + VR() * 900; v.y = PLAZA.y + 1100; } pickVisitor(v); });
   var FISH = []; for (var fi = 0; fi < 14; fi++) { var FR = rng(500 + fi); FISH.push({ u: FR(), y: FR(), sp: .02 + FR() * .03, s: .6 + FR() * .9, col: ['#ffb347', '#ff7a8a', '#9fe6ff', '#fff2a0'][fi % 4], ph: FR() * 6 }); }
   function drawTunnelFish(c, cam, t, cw, ch) {
     var z = zones[3]; z.streets.forEach(function (s) { if (s.x > cam.x + cw || s.x + s.w < cam.x || s.y > cam.y + ch || s.y + s.h < cam.y) return;
@@ -404,19 +445,19 @@
 
   /* ---------- progress, search and the guide ---------- */
   var guide = null, game = null, uiPlayer = null;
-  var sec = S.mount('station-zoo', S.head('🦒', 'Wildlife Zoo & Deep-Sea Aquarium Tunnel', 'Walk the whole zoo like a real park. Stroll from enclosure to enclosure through ' + zones.length + ' zones and ' + pens.length + ' enclosures, through the glass aquarium tunnel, and read the plaque of every animal: <strong>' + SP.length + ' plaques</strong>' + (AZ ? ' covering all ' + AZ.count.toLocaleString('en-US') + ' animals in the A–Z index' : '') + '. Arrow keys or W A S D to walk (or tap), E at a plaque to open the animal’s profile, and the search box to find any animal.') +
+  var sec = S.mount('station-zoo', S.head('🦒', 'Wildlife Zoo & Deep-Sea Aquarium Tunnel', 'Come in through the timber gate, pick up a zoo pass at the ticket booth and follow the boardwalk to the pond. Beyond it lie ' + zones.length + ' zones and ' + pens.length + ' habitats: tigers and bears behind deep moats, grazing herds behind a hidden ditch, seals and penguins behind underwater glass. Read the plaque of every animal: <strong>' + SP.length + ' plaques</strong>' + (AZ ? ' covering all ' + AZ.count.toLocaleString('en-US') + ' animals in the A–Z index' : '') + '. Arrow keys or W A S D to walk (or tap), E at a plaque to open the animal’s profile, and the search box to find any animal.') +
     '<div class="zw-tools"><label class="zw-search"><span class="st-sr">Find an animal</span><input type="search" id="zw-q" placeholder="Find any animal, e.g. okapi, beagle, red panda…" autocomplete="off"></label><ul id="zw-res" class="zw-res" hidden></ul><div class="zw-count"><strong id="zw-count"></strong><span class="st-meter" style="flex:1;min-width:100px"><i id="zw-bar" style="width:0"></i></span></div></div>' +
-    '<div class="zw-zones" id="zw-zones" role="group" aria-label="Zones and tram stops"></div>' +
+    '<div class="zw-extra" id="zw-extra"></div><div class="zw-zones" id="zw-zones" role="group" aria-label="Zones and tram stops"></div>' +
     '<div class="st-stage zw-stage"><canvas id="zw-cv" aria-label="A walkable zoo with ' + zones.length + ' zones, ' + pens.length + ' enclosures and a glass aquarium tunnel. Use the arrow keys or W A S D to walk and E at a plaque to open an animal’s profile. The Field Guide below lists every animal as text."></canvas><canvas id="zw-mini" width="180" height="150" aria-hidden="true"></canvas></div>' +
     '<div class="st-out" id="zw-out" role="status" aria-live="polite">Walk up to any enclosure plaque and press E, or search for an animal and follow the gold arrow.</div>' +
-    '<p class="st-note">Enclosures group animals by zone, habitat and body plan: a simplified grouping, not a claim that these animals share a real enclosure. Animal shapes and colours are stylised, group sizes are rough, and facts come from the Field Guide below, the Species Log, or the A–Z profile opened by the plaque (each field there is labelled with its source). Where a Field Guide entry has no source, the profile says “Not in the Species Log”. <a href="#zoo500">Skip to the Field Guide list</a>.</p>');
+    '<p class="st-note"><strong>Toy-style models: animals, habitats and movements are not 1:1 with real life.</strong> Predators, apes and other animals that could hurt a neighbour live alone. Only animals that graze, wade, flock or swim together share a habitat, and that sharing is our simplified plan, not a record of a real zoo. Sounds are made by the browser as impressions, not recordings. Facts come from the Field Guide below, the Species Log, or the A–Z profile opened by the plaque (each field there is labelled with its source). Where a Field Guide entry has no source, the profile says “Not in the Species Log”. <a href="#zoo500">Skip to the Field Guide list</a>.</p>');
   var host = document.getElementById('zoo500'); if (host && host.parentNode) host.parentNode.insertBefore(sec, host);
   var $ = function (i) { return sec.querySelector('#' + i); };
   function seenCount() { SEEN = seenSet(); return SP.filter(function (s) { return SEEN[s.id]; }).length; }
   function paint() { var n = seenCount(); $('zw-count').textContent = n + ' / ' + SP.length + ' animals visited'; $('zw-bar').style.width = Math.round(n / SP.length * 100) + '%'; }
   paint();
   $('zw-zones').innerHTML = '<span class="zw-zl">Tram to:</span>' + '<button type="button" data-go="plaza">🚪 Entrance</button>' + zones.map(function (z) { return '<button type="button" data-go="' + z.bi + '">' + z.icon + ' ' + esc(z.name.split(/ & |, /)[0]) + '</button>'; }).join('');
-  $('zw-zones').addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (!b) return; var g = b.dataset.go; if (g === 'plaza') ride(PLAZA.x + PLAZA.w / 2, PLAZA.y + 520, 'the entrance plaza'); else { var p = ZP[+g]; ride(p.x, p.y, zones[+g].name); } });
+  $('zw-zones').addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (!b) return; var g = b.dataset.go; if (g === 'plaza') ride(startP.x, startP.y, 'the entrance gate'); else { var p = ZP[+g]; ride(p.x, p.y, zones[+g].name); } });
   function ride(x, y, name) { if (game) { game.teleport(x, y); if (window.LLL_DIRECTOR) LLL_DIRECTOR.establish(game); } $('zw-out').textContent = 'Tram: arrived at ' + name + '.'; var cv = $('zw-cv'); if (cv) cv.focus({ preventScroll: true }); }
   var q = $('zw-q'), res = $('zw-res');
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
@@ -433,6 +474,7 @@
   function setGuide(s) { guide = s; var z = zones[s.zone]; $('zw-out').innerHTML = '<strong>' + esc(s.r[1]) + '</strong> is in <strong>' + esc(z.icon + ' ' + z.name) + '</strong>, enclosure “' + esc(s.pen.label) + '”. Follow the gold arrow, or <button type="button" class="zw-ride" id="zw-ride">ride the tram to that zone</button>.'; var rb = $('zw-ride'); if (rb) rb.addEventListener('click', function () { var p = ZP[s.zone]; ride(p.x, p.y, z.name); }); }
   var zdlg = null;
   function inspect(s) {
+    if (window.LLL_ZOO_SOUND) LLL_ZOO_SOUND.call(s.r);
     var first = !SEEN[s.id]; S.add('zoo', 'seen', s.id); SEEN[s.id] = 1; paint(); if (guide && guide.id === s.id) guide = null;
     if (first) { S.award('zoo-first', '🦒', 'Zoo visitor', 'Wildlife Zoo', 'Read a first plaque.'); var z = zones[s.zone]; if (z.sp.every(function (x) { return SEEN[x.id]; })) S.award('zoo-z' + z.bi, z.icon, z.name + ' keeper', 'Wildlife Zoo', 'Read every plaque in the ' + z.name + ' zone.'); if (seenCount() >= SP.length) S.award('zoo-all', '🐠', 'Zookeeper and aquarist', 'Wildlife Zoo', 'Read the plaque of every animal in the zoo.'); }
     if (first) [10, 100, 500, 1000, 2000].forEach(function (m) { if (seenCount() === m) S.award('zoo-n' + m, m >= 1000 ? '🏅' : '🦓', m + ' animals visited', 'Wildlife Zoo', 'Read the plaques of ' + m + ' different animals.'); });
@@ -450,9 +492,24 @@
       n: { text: 'Every zone opens onto the avenues at its two ends. Follow the signs, or press a tram button above the map to jump to any zone.', choices: [{ t: 'Back', next: 's' }, { t: 'Bye', end: true }] },
       tram: { text: 'Where to?', choices: zones.filter(function (q) { return q.bi !== z.bi; }).slice(0, 8).map(function (q) { return { t: q.icon + ' ' + q.name, run: function () { var p = ZP[q.bi]; ride(p.x, p.y, q.name); }, end: true }; }).concat([{ t: 'Stay here', end: true }]) } } };
   }
-  var npcs = [{ id: 'keeper', name: 'Mei', role: 'Head zookeeper', x: PLAZA.x + PLAZA.w / 2 + 130, y: PLAZA.y + 470, face: -1, look: { skin: 2, hair: 'bun', hairColor: 1, hat: 'cap', outfit: 'jacket', color: 3, badge: 'star' },
+  var npcs = [{ id: 'keeper', name: 'Mei', role: 'Head zookeeper', x: CX + 175, y: GATEY - 150, face: -1, look: { skin: 2, hair: 'bun', hairColor: 1, hat: 'cap', outfit: 'jacket', color: 3, badge: 'star' },
     tree: { start: 's', nodes: { s: { text: 'Welcome to the zoo. It is ' + zones.length + ' zones, about ' + pens.length + ' enclosures and ' + SP.length + ' animals. Use the search box to find any of them, and the tram buttons to jump between zones.', choices: [{ t: 'Where should I start?', next: 'a' }, { t: 'Take me to the aquarium tunnel', run: function () { var p = ZP[3]; ride(p.x, p.y, zones[3].name); }, end: true }, { t: 'Thanks', end: true }] }, a: { text: 'The aquarium tunnel in the middle is the showpiece. For a classic walk, take the savanna and rainforest zones, then end in the nocturnal cavern. Plaques give a profile; “Not in the Species Log” means the Lab has not found a citation for that fact.', choices: [{ t: 'Back', next: 's' }, { t: 'Bye', end: true }] } } } }];
-  zones.forEach(function (z) { npcs.push({ id: 'z' + z.bi, name: ['Ravi', 'Amara', 'Ingrid', 'Kai', 'Elena', 'Omar', 'Tashi', 'Lucía', 'Noor', 'Jonas', 'Mina', 'Dario', 'Freya', 'Hugo', 'Sana', 'Tomas', 'Lena', 'Bao', 'Zara', 'Idris'][z.bi % 20], role: z.name.split(/ & |, /)[0] + ' keeper', x: z.x - AV / 2, y: z.streets[0].y + SH / 2 + 26, face: 1, look: { skin: (z.bi * 2) % 6, hair: ['short', 'long', 'bun', 'curly', 'short', 'none', 'long', 'bun', 'short'][z.bi % 9], hairColor: z.bi % 6, hat: ['explorer', 'cap', 'beanie', 'cap', 'none', 'explorer', 'beanie', 'cap', 'none'][z.bi % 9], outfit: ['jacket', 'tee', 'hoodie', 'labcoat', 'jacket', 'tee', 'hoodie', 'jacket', 'labcoat'][z.bi % 9], color: (z.bi * 3) % 8, badge: 'none' }, tree: zoneNpcTree(z) }); });
+  zones.forEach(function (z) { if (!z.streets.length) return; npcs.push({ id: 'z' + z.bi, name: ['Ravi', 'Amara', 'Ingrid', 'Kai', 'Elena', 'Omar', 'Tashi', 'Lucía', 'Noor', 'Jonas', 'Mina', 'Dario', 'Freya', 'Hugo', 'Sana', 'Tomas', 'Lena', 'Bao', 'Zara', 'Idris'][z.bi % 20], role: z.name.split(/ & |, /)[0] + ' keeper', x: z.x - AV / 2, y: z.streets[0].y + SH / 2 + 26, face: 1, look: { skin: (z.bi * 2) % 6, hair: ['short', 'long', 'bun', 'curly', 'short', 'none', 'long', 'bun', 'short'][z.bi % 9], hairColor: z.bi % 6, hat: ['explorer', 'cap', 'beanie', 'cap', 'none', 'explorer', 'beanie', 'cap', 'none'][z.bi % 9], outfit: ['jacket', 'tee', 'hoodie', 'labcoat', 'jacket', 'tee', 'hoodie', 'jacket', 'labcoat'][z.bi % 9], color: (z.bi * 3) % 8, badge: 'none' }, tree: zoneNpcTree(z) }); });
+
+  /* ---------- the booths on the plaza ---------- */
+  function zooPass() { var v = null; try { v = JSON.parse(sessionStorage.getItem('lll_zoo_pass') || 'null'); } catch (e) {} return v; }
+  function issuePass() { var v = zooPass(); if (!v) { v = { n: String(1000 + Math.floor(Math.random() * 9000)), d: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) }; try { sessionStorage.setItem('lll_zoo_pass', JSON.stringify(v)); } catch (e) {} } paintPass(); return v; }
+  function paintPass() { var v = zooPass(), el = sec.querySelector('.zw-pass'); if (!v) return; if (!el) { el = document.createElement('p'); el.className = 'zw-pass'; $('zw-extra').insertBefore(el, $('zw-extra').firstChild); } el.innerHTML = '<span aria-hidden="true">🎟️</span> <strong>Zoo pass ' + esc(v.n) + '</strong> <span>' + esc(v.d) + ' · all habitats · valid until you close this tab</span>'; }
+  function goFlag(n) { return function () { var p = flags.filter(function (q) { return q.sp[0].r[1] === n; })[0]; if (p) ride(p.x + p.w / 2, p.top ? p.sy + SH * .7 : p.sy + SH * .3, n + ' habitat'); }; }
+  function tramChoices(list) { return list.map(function (q) { return { t: q.icon + ' ' + q.name, run: function () { var p = ZP[q.bi]; ride(p.x, p.y, q.name); }, end: true }; }); }
+  var ZL = zones.filter(function (z) { return z.pens.length; }), BOOTH = {
+    tickets: function () { var had = zooPass(); return { start: 's', nodes: { s: { text: had ? 'Welcome back. Your pass number is ' + had.n + '. It opens every habitat.' : 'Good evening, and welcome. Entry is free. Shall I print your zoo pass?', choices: [{ t: had ? 'Show me my pass' : 'Yes, please', run: issuePass, next: 'p' }, { t: 'What should I see first?', next: 'f' }, { t: 'Not now', end: true }] }, p: { text: function () { var v = zooPass() || issuePass(); return 'Here you are: pass ' + v.n + ', dated ' + v.d + '. It is pinned above the map. Follow the boardwalk to the pond and keep going for the tigers.'; }, choices: [{ t: 'What should I see first?', next: 'f' }, { t: 'Thank you', end: true }] },
+      f: { text: 'Eight favourites live on the first street behind the pond. Where to?', choices: flags.map(function (p) { return { t: p.sp[0].r[1], run: goFlag(p.sp[0].r[1]), end: true }; }).concat([{ t: 'I will walk', end: true }]) } } }; },
+    map: function () { return { start: 's', nodes: { s: { text: 'This is the map stand. The zoo has ' + ZL.length + ' zones and a tram to each one. Which part?', choices: [{ t: 'Wild habitats', next: 'a' }, { t: 'More wild habitats', next: 'b' }, { t: 'Pets, farm, dinosaurs and small animals', next: 'c' }, { t: 'Just looking', end: true }] }, a: { text: 'Hop on. The tram leaves now.', choices: tramChoices(ZL.filter(function (z) { return z.bi < 7; })).concat([{ t: 'Back', next: 's' }]) }, b: { text: 'Hop on. The tram leaves now.', choices: tramChoices(ZL.filter(function (z) { return z.bi >= 7 && z.bi < 13; })).concat([{ t: 'Back', next: 's' }]) }, c: { text: 'Hop on. The tram leaves now.', choices: tramChoices(ZL.filter(function (z) { return z.bi >= 13; })).concat([{ t: 'Back', next: 's' }]) } } }; },
+    cafe: function () { return { start: 's', nodes: { s: { text: 'Savanna Café. What will it be?', choices: [{ t: 'Hot chocolate', next: 'c' }, { t: 'A melon ice pop', next: 'c' }, { t: 'Can I feed the animals?', next: 'n' }, { t: 'Nothing, thanks', end: true }] }, c: { text: 'Coming up. It is only a pretend one, so it will not spill on the boardwalk.', choices: [{ t: 'Thank you', end: true }] }, n: { text: 'Please do not. Zoo keepers plan each animal’s food, and snacks made for people can make animals ill.', choices: [{ t: 'Good to know', end: true }] } } }; },
+    shop: function () { return { start: 's', nodes: { s: { text: 'Hats, plush bears, tiny globes. Nothing here costs anything, it is all make-believe. Would you like to change your own look?', choices: [{ t: 'Open the People page', href: 'people.html' }, { t: 'Which animals have I met?', next: 'm' }, { t: 'Just looking', end: true }] }, m: { text: function () { return 'You have read ' + seenCount() + ' of ' + SP.length + ' plaques. Every tenth, hundredth and thousandth earns a badge.'; }, choices: [{ t: 'Back to the animals', end: true }] } } }; } };
+  KIOSKS.forEach(function (q) { spots.push({ id: 'booth-' + q.k, x: q.x + Math.sin(q.ry) * 118, y: q.y + Math.cos(q.ry) * 118, r: 74, stand: 0, label: { tickets: 'Get your zoo pass', map: 'Ask for a map', cafe: 'Order at the café', shop: 'Look in the shop' }[q.k], use: function () { game.dialogue.open({ name: { tickets: 'Ticket booth', map: 'Map and guides', cafe: 'Savanna Café', shop: 'Zoo shop' }[q.k] }, BOOTH[q.k]()); } }); });
+  paintPass(); if (window.LLL_ZOO_SOUND) LLL_ZOO_SOUND.mount($('zw-cv').parentNode, $('zw-extra'));
 
   /* ---------- the roaming world ---------- */
   var minimap = $('zw-mini'); minimap.height = Math.min(320, Math.round(minimap.width * WORLD.h / WORLD.w)); var mctx = minimap.getContext('2d'), lastT = 0;
@@ -477,8 +534,8 @@
     var dt = Math.min(.05, t - (drawBack.t || t)) || .016; drawBack.t = t;
     drawGround(c, cam, t, cw, ch); drawPlaza(c, t);
     var x0 = cam.x - 20, x1 = cam.x + cw + 20, y0 = cam.y - 20, y1 = cam.y + ch + 20;
-    pens.forEach(function (p) { if (p.x > x1 || p.x + PW < x0 || p.y > y1 || p.y + PH < y0) return; drawPen(c, p, t, dt); });
-    pens.forEach(function (p) { if (p.x > x1 || p.x + PW < x0 || p.y > y1 + 30 || p.y + PH < y0 - 30) return; p.sp.forEach(function (s) { drawSign(c, s, t); }); });
+    pens.forEach(function (p) { if (p.x > x1 || p.x + p.w < x0 || p.y > y1 || p.y + PH < y0) return; drawPen(c, p, t, dt); });
+    pens.forEach(function (p) { if (p.x > x1 || p.x + p.w < x0 || p.y > y1 + 30 || p.y + PH < y0 - 30) return; p.sp.forEach(function (s) { drawSign(c, s, t); }); });
     drawTram(c, t);
   }
   function drawFront(c, cam, t, cw, ch) {
@@ -493,215 +550,14 @@
     drawMini(game ? game.player : { x: 0, y: 0 }, t);
   }
 
-  /* ---------- T24: the 3D zoo ----------
-     The generic 3D room squeezed this very large world into one floor texture and lit it with one lamp per grid cell
-     (about two thousand), which broke the shader: every animal and the floor rendered as unlit navy and maroon.
-     Here the zoo builds its own scene: biome-coloured ground for each zone, paved streets and avenues, clay plinths
-     under every enclosure, trees along the avenues, and upright lit diorama cases for the enclosures nearest the
-     explorer, each showing that enclosure's full-colour animals live (the same drawing as the 2D zoo). */
+  /* ---------- the 3D zoo is built by zoo-scene3d.js from the plan above ---------- */
   function scene3d(k) {
-    var T = k.THREE, sc = k.scene, toV = k.toV, PXu = k.PX;
-    k.backdrop('sky');
-    var U = function (v) { return v / PXu; };
-    /* ground: one slab per zone in its biome colour, then the streets on top */
-    zones.forEach(function (z) {
-      if (!z.pens.length) return; var th = THEME[z.bi] || THEME[0];
-      var m = new T.Mesh(new T.BoxGeometry(U(z.w), .12, U(z.hh)), k.toon('turf', th[1]));
-      var v = toV(z.x + z.w / 2, z.y + z.hh / 2); m.position.set(v.x, -.06, v.z); m.receiveShadow = true; sc.add(m);
-    });
-    var gv = toV(GARDEN.x + GARDEN.w / 2, GARDEN.y + GARDEN.h / 2), gm = new T.Mesh(new T.BoxGeometry(U(GARDEN.w), .12, U(GARDEN.h)), k.toon('turf', '#4f9a4a')); gm.position.set(gv.x, -.06, gv.z); gm.receiveShadow = true; sc.add(gm);
-    var under = new T.Mesh(new T.BoxGeometry(U(WORLD.w) + 2, .5, U(WORLD.h) + 2), k.toon('turf', '#5a9a4c')); under.receiveShadow = true; under.position.set(0, -.4, 0); sc.add(under);
-    var paveM = k.toon('path', '#dcc79e'), avM = k.toon('stone', '#cdbb94'), tunM = k.toon('stone', '#2f6f88'), plazaM = k.toon('stone', '#e3d9c6');
-    streets.forEach(function (st) {
-      var m = new T.Mesh(new T.BoxGeometry(U(st.w), .06, U(st.h)), st.kind === 'avenue' ? avM : st.kind === 'tunnel' ? tunM : st.kind === 'plaza' ? plazaM : paveM);
-      var v = toV(st.x + st.w / 2, st.y + st.h / 2); m.position.set(v.x, .02, v.z); m.receiveShadow = true; sc.add(m);
-    });
-    /* enclosure plinths (instanced): a clay slab per pen in its zone's ground colour with a timber fence rail on the street side */
-    var plG = new T.BoxGeometry(U(PW) - .12, .32, U(PH) - .12), plM = k.toon('stone', '#ffffff');
-    var pl = new T.InstancedMesh(plG, plM, pens.length), railG = new T.BoxGeometry(U(PW) - .1, .32, .1), rail = new T.InstancedMesh(railG, k.toon('wood', '#7a5a34'), pens.length);
-    var mtx = new T.Matrix4(), col = new T.Color();
-    pens.forEach(function (p, i) {
-      var v = toV(p.x + PW / 2, p.y + PH / 2); mtx.makeTranslation(v.x, .16, v.z); pl.setMatrixAt(i, mtx);
-      var th = THEME[p.zone] || THEME[0]; pl.setColorAt(i, col.set(p.cat === 3 ? '#2f7f9a' : p.cat === 2 ? '#2e2b58' : th[0]));
-      var rv = toV(p.x + PW / 2, p.top ? p.y + PH - 4 : p.y + 4); mtx.makeTranslation(rv.x, .48, rv.z); rail.setMatrixAt(i, mtx);
-    });
-    pl.receiveShadow = true; sc.add(pl); sc.add(rail);
-    /* trees (instanced): layered pines in the cold zones, full round crowns elsewhere, flat-topped acacias on the savanna */
-    function crown(kind) {
-      var gs = [], put = function (g, x, y, z) { g = g.index ? g.toNonIndexed() : g; g.deleteAttribute('uv'); g.translate(x, y, z); gs.push(g); }, rk = function (r0, sd) { return k.fx && !LOWT ? k.fx.rock(r0, sd, 2) : new T.IcosahedronGeometry(r0, 1); };
-      if (kind === 'pine') [[.62, .8, 0], [.5, .72, .38], [.36, .62, .76], [.2, .42, 1.12]].forEach(function (q) { put(new T.ConeGeometry(q[0], q[1], 10), 0, .1 + q[2], 0); });
-      else if (kind === 'flat') [[.62, 0, .5, 0], [.5, .42, .42, .1], [.48, -.42, .44, -.12], [.4, .05, .62, -.3]].forEach(function (q, i) { var g = rk(q[0], i * 5 + 2); g.scale(1, .42, 1); put(g, q[1], q[2], q[3]); });
-      else [[.52, 0, .42, 0], [.38, .34, .3, .14], [.38, -.32, .34, -.1], [.34, .04, .34, .36], [.36, -.04, .74, -.06]].forEach(function (q, i) { put(rk(q[0], i * 7 + 3), q[1], q[2], q[3]); });
-      return k.merge(gs);
-    }
-    var LOWT = !k.fx || k.fx.tier === 'low', tr = decor.trees, sets = { pine: [], flat: [], round: [] }; tr.forEach(function (t0) { sets[t0.z === 2 || t0.z === 6 || t0.z === 10 ? 'pine' : t0.z === 1 || t0.z === 9 ? 'flat' : 'round'].push(t0); });
-    k.theme = { frame: 'wood|#7a5a34', frame2: 'iron|#2c3448', pot: 'pot|#c8683f' };
-    var quat = new T.Quaternion(), UPV = new T.Vector3(0, 1, 0), trunkG = new T.CylinderGeometry(.07, .12, .8, 9); trunkG.translate(0, .4, 0);
-    Object.keys(sets).forEach(function (kind) {
-      var L = sets[kind]; if (!L.length) return; var R = rng(77);
-      if (kind !== 'flat') {   /* the Lab's own tree and pine, tinted for the biome, in chunks so that trees behind the camera are not drawn */
-        var ch = {}; L.forEach(function (t0, i) { var v = toV(t0.x, t0.y), s0 = Math.max(.85, Math.min(1.9, (t0.r || 16) / 14)) * (.85 + R() * .35); (ch[Math.floor(v.x / 30) + ',' + Math.floor(v.z / 30)] = ch[Math.floor(v.x / 30) + ',' + Math.floor(v.z / 30)] || []).push({ x: v.x, z: v.z, ry: R() * 6.28, s: s0 * (kind === 'pine' ? .95 : .82), tint: kind === 'pine' ? (t0.z === 2 ? '#4f9a7f' : '#357a58') : t0.z === 8 ? '#3b8490' : ['#4b9a58', '#5eac5a', '#3f8a56', '#7ab858'][i % 4] }); });
-        Object.keys(ch).forEach(function (c) { k.many(kind === 'pine' ? 'pine' : 'tree', ch[c]); }); return;
-      }
-      var trunks = new T.InstancedMesh(trunkG, k.toon('wood', '#6a4526'), L.length), crowns = new T.InstancedMesh(crown(kind), k.toon('leaf', '#ffffff'), L.length);
-      L.forEach(function (t0, i) { var v = toV(t0.x, t0.y), s0 = Math.max(.85, Math.min(1.9, (t0.r || 16) / 14)) * (.85 + R() * .35), py = v.clone(); quat.setFromAxisAngle(UPV, R() * 6.28);
-        mtx.compose(py, quat, new T.Vector3(s0, s0 * 1.5, s0)); trunks.setMatrixAt(i, mtx); py.y = s0 * .75; mtx.compose(py, quat, new T.Vector3(s0, s0, s0)); crowns.setMatrixAt(i, mtx); crowns.setColorAt(i, col.set('#8aa53a')); });
-      trunks.castShadow = crowns.castShadow = crowns.receiveShadow = true; sc.add(trunks); sc.add(crowns);
-    });
-    /* street lamps and benches, planned for the streets from the start and now standing in 3D too */
-    (function () { var cut = function (L, n, f) { var ch = {}; L.forEach(function (q, i) { var v = toV(q.x, q.y), c = Math.floor(v.x / 40) + ',' + Math.floor(v.z / 40); (ch[c] = ch[c] || []).push(f(v, i)); }); Object.keys(ch).forEach(function (c) { k.many(n, ch[c]); }); };
-      cut(decor.lamps, 'lamppost', function (v) { return { x: v.x, z: v.z }; }); cut(decor.benches, 'bench', function (v) { return { x: v.x, z: v.z, ry: Math.PI }; });
-      var halos = []; for (var i = 0; i < 8; i++) { var h = k.halo('#ffc878', 2.3, .4); h.visible = false; sc.add(h); halos.push(h); } var at = decor.lamps.map(function (q) { return toV(q.x, q.y); }), nx = -1;
-      k.tickers.push(function (t) { if (t < nx) return; nx = t + .4; var P = k.playerPos(); at.slice().sort(function (a, b) { return Math.hypot(a.x - P.x, a.z - P.z) - Math.hypot(b.x - P.x, b.z - P.z); }).slice(0, 8).forEach(function (v, i) { halos[i].visible = true; halos[i].position.set(v.x, 2.5, v.z); }); }); })();
-    /* warm lamps that travel with the explorer, so the cases in view are always lit */
-    var lamps = [new T.PointLight('#ffe2b0', 26, 22, 1.6), new T.PointLight('#ffd7a0', 18, 18, 1.6)]; lamps.forEach(function (L) { sc.add(L); });
-    /* ---------- T25: grand entrance gate, ticket booth and plaza ---------- */
-    (function gate() {
-      var P = PLAZA, gx = P.x + P.w / 2, gy = P.y + 690, v = toV(gx, gy), G = new T.Group(); G.position.set(v.x, 0, v.z);
-      var stone = k.toon('stone', '#d9ccb0'), dark = k.toon('roof', '#1a2342'), gold = k.toon('gold', '#d4af37'), wood = k.toon('wood', '#7a5a34');
-      function box(w, h, d, m, x, y, z) { var b = new T.Mesh(new T.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = true; b.receiveShadow = true; G.add(b); return b; }
-      /* twin towers with stepped caps */
-      [-1, 1].forEach(function (s) {
-        box(1.3, 4.6, 1.3, stone, s * 3.2, 2.3, 0); box(1.6, .3, 1.6, gold, s * 3.2, 4.75, 0); box(1.1, .7, 1.1, dark, s * 3.2, 5.25, 0);
-        var cap = new T.Mesh(new T.ConeGeometry(.85, 1.1, 4), k.toon('roof', '#2a3a6a')); cap.position.set(s * 3.2, 6.15, 0); cap.rotation.y = Math.PI / 4; cap.castShadow = true; G.add(cap);
-        var flag = new T.Mesh(new T.BoxGeometry(.6, .38, .04), k.toon('accent', s < 0 ? '#2aa56a' : '#d8b46a')); flag.position.set(s * 3.2 + .32, 7.1, 0); G.add(flag);
-        box(.06, 1.2, .06, gold, s * 3.2, 6.9, 0);
-        /* planters with shrubs either side */
-        var pl0 = k.std('plant'); pl0.position.set(s * 4.7, 0, .7); pl0.scale.setScalar(1.7); G.add(pl0); var ln0 = k.std('lantern'); ln0.position.set(s * 2.45, 3.1, .3); ln0.scale.setScalar(1.5); G.add(ln0); var fm0 = k.std('flame'); fm0.position.copy(ln0.position); fm0.scale.setScalar(1.5); G.add(fm0); var hl0 = k.halo('#ffb45a', 2.6, .45); hl0.position.set(s * 2.45, 3.4, .4); G.add(hl0);
-      });
-      /* the arch: a half ring between the towers, with a lintel board carrying the name */
-      var arch = new T.Mesh(new T.TorusGeometry(2.6, .32, 8, 24, Math.PI), stone); arch.position.set(0, 4.1, 0); arch.castShadow = true; G.add(arch);
-      box(6.4, .9, .5, dark, 0, 4.6, .35);
-      var cv = document.createElement('canvas'); cv.width = 1024; cv.height = 128; var c = cv.getContext('2d');
-      c.fillStyle = '#0b1021'; c.fillRect(0, 0, 1024, 128); c.strokeStyle = '#d4af37'; c.lineWidth = 8; c.strokeRect(8, 8, 1008, 112);
-      c.fillStyle = '#ffe9a8'; c.font = '700 64px Georgia, serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('LAZER WILDLIFE ZOO', 512, 68);
-      var tx = new T.CanvasTexture(cv); tx.colorSpace = T.SRGBColorSpace;
-      var sign = new T.Mesh(new T.PlaneGeometry(6.1, .76), new T.MeshBasicMaterial({ map: tx, toneMapped: false })); sign.position.set(0, 4.6, .61); G.add(sign);
-      /* the name board faces south, toward visitors arriving at the gate */
-      sc.add(G);
-      /* ticket booth with striped awning, window and a gold TICKETS board */
-      var bv = toV(P.x + P.w / 2 - 330, P.y + 760), B = new T.Group(); B.position.set(bv.x, 0, bv.z);
-      var body = new T.Mesh(new T.BoxGeometry(1.8, 1.7, 1.3), k.toon('stone', '#f1e6cc')); body.position.y = .85; body.castShadow = true; B.add(body);
-      var win = new T.Mesh(new T.BoxGeometry(1.1, .6, .05), k.toon('glass', '#9fd8ff')); win.position.set(0, 1.15, -.66); B.add(win);
-      for (var i = 0; i < 6; i++) { var st = new T.Mesh(new T.BoxGeometry(.32, .08, .7), k.toon('accent', i % 2 ? '#fff4dc' : '#c0392b')); st.position.set(-.8 + i * .32, 1.82, -.9); st.rotation.x = -.35; B.add(st); }
-      var roof = new T.Mesh(new T.ConeGeometry(1.45, .8, 4), k.toon('roof', '#2a3a6a')); roof.position.y = 2.25; roof.rotation.y = Math.PI / 4; roof.castShadow = true; B.add(roof);
-      var tl = k.label('TICKETS', { size: 34, color: '#ffe9a8' }); tl.position.set(0, 2.95, 0); B.add(tl); sc.add(B);
-      /* turnstiles in front of the arch */
-      for (var q = -2; q <= 2; q++) { if (!q) continue; var tv = toV(gx + q * 46, gy + 40), ts = new T.Mesh(new T.CylinderGeometry(.12, .16, .9, 8), k.toon('metal', '#c9cfe0')); ts.position.set(tv.x, .45, tv.z); ts.castShadow = true; sc.add(ts); var bar = new T.Mesh(new T.BoxGeometry(.7, .05, .05), gold); bar.position.set(tv.x, .8, tv.z); sc.add(bar); }
-      /* fountain: basin, column and a soft water disc */
-      var fv = toV(FOUNT.x, FOUNT.y), fg = new T.Group(); sc.add(fg); k.fountain(k.build(fg), fv.x, fv.z, 1.75, { frame: 'stone|#d9ccb0', frame2: 'stone|#b8a988' });
-      /* kiosks around the plaza as little clay huts with their own boards */
-      KIOSKS.forEach(function (kk) { var kv = toV(kk.x, kk.y), h = new T.Mesh(new T.BoxGeometry(1.2, 1.1, 1), k.toon('stone', '#efe4cc')); h.position.set(kv.x, .55, kv.z); h.castShadow = true; sc.add(h); var r = new T.Mesh(new T.ConeGeometry(1, .6, 4), k.toon('accent', kk.c)); r.position.set(kv.x, 1.4, kv.z); r.rotation.y = Math.PI / 4; sc.add(r); var lb = k.label(kk.t, { size: 26 }); lb.position.set(kv.x, 2.1, kv.z); sc.add(lb); });
-    })();
-
-    /* ---------- T25: open-air enclosures ----------
-       The nearest enclosures become real 3D exhibits: a barrier to suit the habitat (timber post-and-rail, a stone
-       wall, or glass for water and night houses), habitat props (trees, boulders, a pool, perches) and every animal
-       as a clay figure (the same Blender/clay render the Field Guide uses) standing and moving on the ground. */
-    var LOWQ = !k.fx || k.fx.tier === 'low', N = LOWQ ? 8 : 12, MAXA = LOWQ ? 5 : 8, CW = U(PW), CD = U(PH), pool = [], FL = .34;
-    var BARRIER = { 0: 'timber', 1: 'timber', 2: 'stone', 3: 'glass', 4: 'timber', 5: 'stone', 6: 'stone', 7: 'glass', 8: 'glass', 9: 'timber', 10: 'stone', 11: 'timber', 12: 'glass', 13: 'timber', 14: 'timber', 15: 'timber', 16: 'stone', 17: 'timber', 18: 'stone', 19: 'glass' };
-    var TREE = { 0: 'round', 1: 'flat', 2: 'none', 3: 'none', 4: 'round', 5: 'cactus', 6: 'pine', 7: 'round', 8: 'shroom', 9: 'flat', 10: 'pine', 11: 'round', 12: 'round', 13: 'round', 14: 'round', 15: 'round', 16: 'cycad', 17: 'round', 18: 'cactus', 19: 'none' };
-    var WATER = { 2: 1, 3: 1, 7: 1, 12: 1, 19: 1 };
-    function dispose(g) { g.traverse(function (o) { if (o.geometry) o.geometry.dispose(); if (o.material && o.material.map && o.material.__own) { o.material.map.dispose(); o.material.dispose(); } }); }
-    function mesh(g, geo, m, x, y, z, ry) { var o = new T.Mesh(geo, m); o.position.set(x, y, z); if (ry) o.rotation.y = ry; o.castShadow = true; o.receiveShadow = true; g.add(o); return o; }
-    function buildPen(p) {
-      var g = new T.Group(), R = rng(hash('pen3d' + p.idx)), th = THEME[p.zone] || THEME[0], kind = p.cat === 3 ? 'glass' : p.cat === 2 ? 'glass' : (BARRIER[p.zone] || 'timber');
-      var hw = CW / 2 - .1, hd = CD / 2 - .1, front = p.top ? hd : -hd;   /* local z of the street-side edge */
-      /* habitat ground: a darker inset bed with a soft rim */
-      /* R1: water tanks get a caustic bed; deep-sea tanks (by species) go dark and glow */
-      var deep = p.cat === 3 && p.sp.some(function (q) { return /angler|lantern|jelly|gulper|viperfish|dragonfish|hatchet|vampire squid|giant squid|colossal squid|firefly squid|siphonophore|comb jelly|cookiecutter|deep|abyss|nautilus/i.test(q.r[1] || ''); });
-      mesh(g, new T.BoxGeometry(CW - .5, .06, CD - .5), k.toon(p.cat === 3 ? (deep ? 'abyss' : 'aquabed') : 'turf', p.cat === 3 ? (deep ? '#0d2a44' : '#1d5f78') : p.cat === 2 ? '#262248' : th[0]), 0, FL + .03, 0);
-      /* barrier on all four sides; the street side is lower so the animals stay in view */
-      var wood = k.toon('wood', '#6d4c2c'), stone = k.toon('stone', '#9a8f80'), glass = k.toon('glass', '#bfe9ff'), cap = k.toon('gold', '#d4af37');
-      [[0, -hd, CW, 0], [0, hd, CW, 0], [-hw, 0, CD, 1], [hw, 0, CD, 1]].forEach(function (s) {
-        var len = s[2], isFront = !s[3] && Math.sign(s[1]) === Math.sign(front), hgt = isFront ? .55 : 1.1, along = s[3] ? 'z' : 'x';
-        if (kind === 'timber') {
-          for (var t0 = -len / 2; t0 <= len / 2 + .01; t0 += .8) { var px = along === 'x' ? t0 : s[0], pz = along === 'x' ? s[1] : t0; mesh(g, new T.BoxGeometry(.12, hgt + .1, .12), wood, px, FL + (hgt + .1) / 2, pz); }
-          [.35, .75].forEach(function (f) { if (f * 1.1 > hgt) return; mesh(g, along === 'x' ? new T.BoxGeometry(len, .08, .06) : new T.BoxGeometry(.06, .08, len), wood, s[0], FL + f * hgt + .05, s[1]); });
-        } else if (kind === 'stone') {
-          mesh(g, along === 'x' ? new T.BoxGeometry(len, hgt * .7, .3) : new T.BoxGeometry(.3, hgt * .7, len), stone, s[0], FL + hgt * .35, s[1]);
-          mesh(g, along === 'x' ? new T.BoxGeometry(len + .1, .08, .36) : new T.BoxGeometry(.36, .08, len + .1), k.toon('stone', '#c9bfa8'), s[0], FL + hgt * .7 + .04, s[1]);
-        } else {
-          var gh = isFront ? .9 : 1.5;
-          mesh(g, along === 'x' ? new T.BoxGeometry(len, .22, .26) : new T.BoxGeometry(.26, .22, len), stone, s[0], FL + .11, s[1]);
-          var pane = mesh(g, along === 'x' ? new T.BoxGeometry(len, gh, .04) : new T.BoxGeometry(.04, gh, len), glass, s[0], FL + .22 + gh / 2, s[1]); pane.castShadow = false;
-          mesh(g, along === 'x' ? new T.BoxGeometry(len, .05, .08) : new T.BoxGeometry(.08, .05, len), cap, s[0], FL + .22 + gh, s[1]);
-        }
-      });
-      /* habitat props at the back half, away from the street */
-      var back = -Math.sign(front) || -1, tr = TREE[p.zone] || 'round';
-      if (p.cat === 3 || WATER[p.zone]) { var pw = mesh(g, new T.CylinderGeometry(CW * .22, CW * .24, .08, 20), k.toon('glass', p.cat === 3 ? '#2f8fb0' : '#4fb7cf'), (R() - .5) * CW * .3, FL + .07, back * CD * .12); pw.scale.z = .6; pw.castShadow = false; }
-      if (p.cat === 3) { var vol = mesh(g, new T.BoxGeometry(CW - .6, 1.2, CD - .6), k.toon('glass', deep ? '#123a6a' : '#4fb7e0'), 0, FL + .7, 0); vol.material = vol.material.clone(); vol.material.opacity = deep ? .4 : .22; vol.castShadow = false; }
-      if (p.cat === 3 && k.fx && k.fx.tier !== 'low') {
-        if (!deep) { var rays = k.fx.godRays(CW - .7, 1.25, CD - .7, '#c4f1ff', 4); rays.position.y = FL + .06; g.add(rays); }   /* volumetric shafts through clear water */
-        else {   /* bioluminescence: drifting plankton and larger lure lights, picked up by the bloom pass */
-          var pk = k.fx.plankton(CW - .8, 1.1, CD - .8, '#5ff2ff', 160); pk.position.y = FL + .12; g.add(pk);
-          var lure = k.fx.plankton(CW - .9, 1.0, CD - .9, '#a7ffcf', 14); lure.position.y = FL + .15; lure.material.uniforms.uColor.value.multiplyScalar(1.8); g.add(lure);
-        }
-      }
-      if (p.cat === 2 && k.fx && k.fx.tier !== 'low') { var ff = k.fx.plankton(CW - .8, 1.3, CD - .8, '#ffd36a', 40); ff.position.y = FL + .2; g.add(ff); }   /* the night house: warm glow-worms and fireflies */
-      var leafC = p.cat === 2 ? '#2b7480' : p.zone === 1 || p.zone === 9 ? '#7a9a3a' : '#2f7a46';
-      for (var i = 0, n = tr === 'none' ? 0 : 2 + Math.floor(R() * 2); i < n; i++) {
-        var x = (-.4 + i * .4 + (R() - .5) * .15) * CW, z = back * CD * (.22 + R() * .12), sz = .8 + R() * .5;
-        if (tr === 'cactus') { mesh(g, new T.CylinderGeometry(.12, .14, .9 * sz, 8), k.toon('leaf', '#3f8f4f'), x, FL + .45 * sz, z); mesh(g, new T.CylinderGeometry(.08, .08, .35 * sz, 8), k.toon('leaf', '#3f8f4f'), x + .18, FL + .55 * sz, z); continue; }
-        if (tr === 'shroom') { mesh(g, new T.CylinderGeometry(.06, .08, .5 * sz, 6), k.toon('stone', '#e8dcc8'), x, FL + .25 * sz, z); mesh(g, new T.SphereGeometry(.3 * sz, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), k.toon('glow', ['#7ad0ff', '#5fe0b4', '#ffb87a'][i % 3]), x, FL + .5 * sz, z); continue; }
-        if (tr === 'round' || tr === 'pine') { var to = k.std(tr === 'pine' ? 'pine' : 'tree', tr === 'pine' ? null : { leaf: 'leaf|' + leafC, leafDark: 'leaf|' + (p.cat === 2 ? '#1f5a66' : '#22603a') }); to.position.set(x, FL, z); to.rotation.y = R() * 6; to.scale.setScalar(.72 * sz); g.add(to); continue; }
-        mesh(g, new T.CylinderGeometry(.07, .1, .7 * sz, 6), k.toon('wood', '#5a3a1c'), x, FL + .35 * sz, z);
-        if (tr === 'pine') mesh(g, crown('pine').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#2a6e50'), x, FL + .4 * sz, z);
-        else if (tr === 'flat') mesh(g, crown('flat').scale(.9 * sz, .9 * sz, .9 * sz), k.toon('leaf', '#8aa53a'), x, FL + .5 * sz, z);
-        else if (tr === 'cycad') for (var f = 0; f < 6; f++) { var fr = mesh(g, new T.BoxGeometry(.7 * sz, .04, .14), k.toon('leaf', '#2f8a3a'), x, FL + .75 * sz, z, f * Math.PI / 3); fr.rotation.z = .35; }
-        else { mesh(g, crown('round').scale(.95 * sz, .95 * sz, .95 * sz), k.toon('leaf', leafC), x, FL + .62 * sz, z);
-          if (k.fx && k.fx.tier !== 'low') { var lc = k.fx.leafCards(1.25 * sz, leafC); lc.position.set(x, FL + 1.02 * sz, z); lc.rotation.y = R() * 3; g.add(lc); } }   /* R1: alpha-masked leaf cards soften the crown's outline */
-      }
-      for (var b = 0; b < 2 + Math.floor(R() * 2); b++) { var br = .18 + R() * .2, bg = k.fx && k.fx.tier !== 'low' ? k.fx.rock(br, p.idx * 7 + b, 2) : new T.DodecahedronGeometry(br, 0);   /* R1: displaced rock geometry */
-        var bo = mesh(g, bg, k.toon('stone', p.zone === 5 || p.zone === 18 ? '#a37a4c' : '#7d7a72'), (R() - .5) * CW * .7, FL + .12, back * CD * (.05 + R() * .3)); if (!(k.fx && k.fx.tier !== 'low')) bo.scale.y = .7; }
-      if (p.cat === 1) for (var pp = 0; pp < 2; pp++) { var px0 = (-.25 + pp * .5) * CW; mesh(g, new T.CylinderGeometry(.04, .05, 1.2, 6), k.toon('wood', '#5a3f24'), px0, FL + .6, back * CD * .2); mesh(g, new T.BoxGeometry(.7, .05, .05), k.toon('wood', '#5a3f24'), px0, FL + 1.15, back * CD * .2); }
-      /* the enclosure board on the street side */
-      var lb = k.label(p.label, { size: 24, scale: .0075 }); lb.position.set(0, FL + 1.3, front); g.add(lb); k.bake(g);
-      return g;
-    }
-    /* R2 animals: every animal is a jointed 3D model (ctx.creature). It turns toward where it walks, its feet follow the ground it
-       covers, birds open their wings to fly, fish and whales swim with the whole body, bats and sloths hang from the bough. */
-    function makeAnimal(o) {
-      var c = k.creature(o.sp.r, E.palFor(o.sp.r)); if (!c) return null;
-      var sz = .8 * Math.pow(o.sp.size || .85, 1.15) * (.94 + .12 * (((o.ph || 0) * 7.3) % 1));   /* the longest side of a model is 2.3 units */
-      c.obj.scale.setScalar(sz); c.sz = sz; c.o = o; c.yaw = (o.dir || 1) > 0 ? 0 : Math.PI; c.tilt = 0; return c;
-    }
-    function placeAnimal(c, p, t, dt) {
-      var o = c.o, sp = o.sp, depth = p.top ? (.16 + .66 * o.v) : (.84 - .66 * o.v), v = toV(p.x + 26 + o.u * (PW - 52), p.y + depth * PH), y = FL + .06, m = c.obj, first = c.px == null;
-      var mode = sp.swim ? 'swim' : sp.hang ? 'hang' : sp.air && o.mode === 'fly' ? 'fly' : 'walk';
-      if (sp.swim) y = FL + .2 + .55 * (.5 + .5 * Math.sin((o.ph || 0) + (RM ? 0 : t * .5))); else if (sp.air) { y = FL + 1.19 + (mode === 'fly' ? .5 * Math.sin(Math.min(1, o.fl) * Math.PI) : 0); } else if (sp.hang) y = FL + 1.5;
-      if (first) { c.px = v.x; c.py = y; c.pz = v.z; }
-      var e = first ? 1 : Math.min(1, dt * 7), nx = c.px + (v.x - c.px) * e, ny = c.py + (y - c.py) * e, nz = c.pz + (v.z - c.pz) * e, dx = nx - c.px, dz = nz - c.pz, d = Math.hypot(dx, dz), sp0 = dt > 0 && !first ? d / dt : 0;
-      if (sp0 > .05) { var want = Math.atan2(-dz, dx), q = Math.atan2(Math.sin(want - c.yaw), Math.cos(want - c.yaw)), turn = Math.max(-1, Math.min(1, q)) * Math.min(1, dt * 5); c.yaw += turn; if (dt > 0) c.tilt += ((mode === 'fly' || mode === 'swim' ? turn / dt * .12 : 0) - c.tilt) * Math.min(1, dt * 4); }
-      c.px = nx; c.py = ny; c.pz = nz; m.position.set(nx, ny, nz); m.rotation.set(mode === 'hang' ? Math.PI : c.tilt, c.yaw, 0, 'YXZ');
-      c.update(RM ? 0 : t, RM ? 0 : dt, { v: RM ? 0 : sp0, mode: mode, scale: c.sz });
-    }
-    for (var i = 0; i < N; i++) pool.push({ g: null, pen: null, an: [] });
-    function assign(it, p) {
-      it.pen = p; it.g = buildPen(p); var v = toV(p.x + PW / 2, p.y + PH / 2); it.g.position.set(v.x, 0, v.z); sc.add(it.g);
-      var S0 = sim(p); it.an = S0.ag.slice(0, MAXA).map(makeAnimal).filter(Boolean); it.an.forEach(function (c) { sc.add(c.obj); placeAnimal(c, p, 0, 0); });
-    }
-    function release(it) { if (it.g) { sc.remove(it.g); dispose(it.g); } it.an.forEach(function (c) { sc.remove(c.obj); c.dispose(); }); it.g = null; it.pen = null; it.an = []; }
-    var lastPick = -1, lastMini = -1;
-    k.tickers.push(function (t, dt) {
-      if (!game) return; var P = game.player, pv = toV(P.x, P.y);
-      if (t - lastMini > .2) { lastMini = t; try { drawMini(P, t); } catch (e) {} }
-      lamps[0].position.set(pv.x - 3, pv.y + 5, pv.z - 2); lamps[1].position.set(pv.x + 4, pv.y + 4, pv.z + 3);
-      if (t - lastPick > .5) {
-        lastPick = t;
-        var near = pens.filter(function (p) { return Math.abs(p.x + PW / 2 - P.x) < 1500 && Math.abs(p.y + PH / 2 - P.y) < 1000; })
-          .sort(function (a, b) { return Math.hypot(a.x + PW / 2 - P.x, a.y + PH / 2 - P.y) - Math.hypot(b.x + PW / 2 - P.x, b.y + PH / 2 - P.y); }).slice(0, N);
-        pool.forEach(function (it) { if (it.pen && near.indexOf(it.pen) < 0) release(it); });
-        var built = 0;
-        near.forEach(function (p) { if (built >= 2 || pool.some(function (it) { return it.pen === p; })) return; var it = pool.filter(function (x) { return !x.pen; })[0]; if (!it) return; assign(it, p); built++; });
-      }
-      pool.forEach(function (it) { if (!it.pen) return; var S0 = sim(it.pen); if (!RM) S0.ag.forEach(function (o) { step(o, Math.min(.05, dt), t, S0); }); it.an.forEach(function (c) { placeAnimal(c, it.pen, t, Math.min(.05, dt)); }); });
-    });
+    return window.LLL_ZOO_SCENE(k, { pens: pens, zones: zones, streets: streets, decor: decor, PLAZA: PLAZA, GARDEN: GARDEN, FOUNT: FOUNT, POND: POND, GATEY: GATEY, CX: CX, SIGY: SIGY, PH: PH, SH: SH, AV: AV, ZM: ZM, BANDH: BANDH, WORLD: WORLD, LAKES: LAKES, KIOSKS: KIOSKS, SOLID: SOLID,
+      sim: sim, step: step, game: function () { return game; }, drawMini: drawMini, rng: rng, hash: hash, E: E, visitors: visitors, stepVisitor: stepVisitor, walkable: walkable, IUC: IUC });
   }
 
-  var startP = { x: PLAZA.x + PLAZA.w / 2, y: PLAZA.y + 845 };   /* T25: start just outside the entrance arch, facing it */
-  game = X.Roam.create({ only3d: true, weather: true, canvas: $('zw-cv'), world: WORLD, bounds: walkable, solids: [], npcs: npcs, spots: spots, drawBack: drawBack, drawFront: drawFront, items: items, start: startP, speed: 215, zoom: 1.05, light: false, scene3d: scene3d, camDist: 8.5, camPitch: .42, mood: { sky: '#1b3a66', horizon: '#8fb4d8', fog: '#56708f', fogNear: 30, fogFar: 110, key: '#ffe9c4', keyI: 2.6, fill: '#cfe2ff', fillI: 1.25, ground: '#6a5a3a', stars: false } });
-  try { if (/[?&]gl=force\b/.test(location.search)) window.LLL_ZOO_QA = { pens: pens, PW: PW, PH: PH, game: function () { return game; } }; } catch (e) {}   /* QA only: lets the browser checks stand at a given enclosure */
+  var startP = { x: CX, y: PLAZA.y + PLAZA.h - 95 };   /* the forecourt, looking north through the gate */
+  game = X.Roam.create({ only3d: true, weather: true, canvas: $('zw-cv'), world: WORLD, bounds: walkable, solids: [], npcs: npcs, spots: spots, drawBack: drawBack, drawFront: drawFront, items: items, start: startP, speed: 215, zoom: 1.05, light: false, scene3d: scene3d, camDist: 9, camPitch: .24, mood: { sky: '#1a2f5c', horizon: '#d9a878', fog: '#8d8494', fogNear: 34, fogFar: 105, key: '#ffdcaa', keyI: 2.35, fill: '#a9bfe8', fillI: 1.05, ground: '#5a5236', stars: false } });
+  try { if (/[?&]gl=force\b/.test(location.search)) window.LLL_ZOO_QA = { pens: pens, PH: PH, game: function () { return game; } }; } catch (e) {}   /* QA only: lets the browser checks stand at a given enclosure */
   window.LLL_ZOO_WALK = { species: SP.length, az: { rows: AZ ? AZ.count : 0, own: AZST.own, alias: AZST.alias, covered: AZ ? AZ.rows.filter(function (a) { return AZA[a[0]] && AZA[a[0]].pen; }).length : 0 }, azPlaque: function (slug) { return AZA[slug] && AZA[slug].id; },  pens: pens.length, zones: zones.length, world: WORLD, teleport: function (x, y) { game.teleport(x, y); }, zonePoint: function (i) { return ZP[i]; }, find: function (id) { var s = SPID[id]; if (s) setGuide(s); return !!s; }, inspect: function (id) { var s = SPID[id]; if (s) inspect(s); }, spotOf: function (id) { return SPID[id] && SPID[id].spot; }, state: function () { return { seen: seenCount(), total: SP.length, player: { x: game.player.x, y: game.player.y }, guide: guide && guide.id }; }, game: game, walkable: walkable, ids: SP.map(function (s) { return s.id; }) };
 })();

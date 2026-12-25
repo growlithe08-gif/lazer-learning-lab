@@ -25,7 +25,7 @@
     return { n: n, label: label, text: n === 1 ? 'Lives alone' : label.charAt(0).toUpperCase() + label.slice(1) + ' of ' + n };
   }
   const GROUNDBIRD = /peafowl|fireback|grouse|ptarmigan|partridge|snowcock|monal|tragopan|turkey|capercaillie|rockfowl|bustard|pheasant|rhea|cassowary|ostrich|secretarybird|kakapo|kākāpō|florican|hoopoe|chough/i;
-  const HANG = /sloth|bat\b|flying fox|pipistrelle|fruit bat|koala/i;
+  const HANG = /(^|\s)sloth(?!\s*bear)|\bbat\b(?!-)|flying fox|pipistrelle|fruit bat|koala/i;
   const SEATURTLE = /sea turtle|green sea|hawksbill|leatherback|ridley/i;
   const SWIMMER = a => a === 'fish' || a === 'shark' || a === 'whale' || a === 'octo';
   const SIZE = { pachy: 1.18, hoof: .95, cat: .9, canid: .8, bear: 1, primate: .85, small: .7, bird: .62, raptor: .78, wader: .78, ratite: 1, penguin: .62, fish: .5, shark: 1, whale: 1.1, seal: .85, turtle: .72, croc: 1, snake: 1, lizard: .66, frog: .46, bug: .42, bat: .6, octo: .8 };

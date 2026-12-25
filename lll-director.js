@@ -125,7 +125,7 @@
   }
 
   /* 3D Zoo: entrance crane, then establishing sweeps on tram rides */
-  var REST = [0, 0.42, 8.5];
+  var REST = [0, 0.24, 9];
   function zoo() {
     var tries = 0;
     (function wait() {
@@ -133,7 +133,7 @@
       if (!g || typeof g.view !== 'function') { if (++tries < 80) setTimeout(wait, 250); return; }
       if (!once('zoo')) return;
       var cv = document.getElementById('zw-cv'); if (!cv) return;
-      var go = function () { orbit(g, [1.05, 1.12, 13], REST, 2800); };
+      var go = function () { orbit(g, [0.7, 0.5, 13], REST, 2800); };
       if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); go(); } }, { threshold: .45 });
         io.observe(cv);

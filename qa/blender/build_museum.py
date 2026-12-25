@@ -12,7 +12,8 @@ pi, sin, cos = math.pi, math.sin, math.cos
 def tube(name, role, pts, r, res=6):
     """A lighter tube than the room kits use: 6 sides when thin, 8 when thick, and only as many rings as the bend needs."""
     cu = bpy.data.curves.new(name, 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = r; cu.bevel_resolution = 2 if r > 0.024 else 1; cu.resolution_u = 1 if len(pts) == 2 else 3
-    sp = cu.splines.new('NURBS'); sp.points.add(len(pts) - 1); sp.use_endpoint_u = True; sp.order_u = min(3, len(pts))
+    if len(pts) == 2: sp = cu.splines.new('POLY'); sp.points.add(1)   # a NURBS of two points comes out empty
+    else: sp = cu.splines.new('NURBS'); sp.points.add(len(pts) - 1); sp.use_endpoint_u = True; sp.order_u = 3
     for i, q in enumerate(pts): sp.points[i].co = (*q, 1)
     o = bpy.data.objects.new(name, cu); bpy.context.collection.objects.link(o); bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o
     bpy.ops.object.convert(target='MESH'); return B.finish(B.active(), role)

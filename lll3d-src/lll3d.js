@@ -57,11 +57,12 @@ function toon(role, color) {
   const c = new THREE.Color(color);
   let m;
   if (role === 'glow') m = new THREE.MeshBasicMaterial({ color: c });
+  else if (role === 'pane') m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient(), transparent: true, opacity: 0.55 });
   else if (role === 'glass') m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient(), transparent: true, opacity: 0.62 });
   else if (role === 'water') m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient(), transparent: true, opacity: 0.86 });
   else m = new THREE.MeshToonMaterial({ color: c, gradientMap: gradient() });
   if (role !== 'glow') R1.surface(m, role);   // R1: procedural surface, bump, settled snow, caustics (by role)
-  m.userData.outlineParameters = role === 'glow' || role === 'glass' || role === 'water' ? { visible: false } : { thickness: role === 'eye' ? 0 : 0.0035, color: [0.03, 0.04, 0.09], alpha: 1 };
+  m.userData.outlineParameters = role === 'glow' || role === 'pane' || role === 'glass' || role === 'water' ? { visible: false } : { thickness: role === 'eye' ? 0 : 0.0035, color: [0.03, 0.04, 0.09], alpha: 1 };
   matCache.set(key, m);
   return m;
 }
@@ -74,7 +75,7 @@ function paint(obj, over) {
     if (!o.isMesh) return;
     const r = o.userData.role || roleOf(o.material); o.userData.role = r;
     const hx = /^(.+)__([0-9a-f]{6})$/.exec(r);   // R2 kits: role__rrggbb fixes the colour
-    if (hx) { const k = hx[1]; o.material = (over && over[r]) ? toon(k, over[r]) : k === 'glow' ? lampMat('#' + hx[2]) : toon(k, '#' + hx[2]); }
+    if (hx) { const k = hx[1]; const ov = over && over[r], bar = ov ? ov.indexOf('|') : -1; o.material = ov ? (bar < 0 ? toon(k, ov) : toon(ov.slice(0, bar), ov.slice(bar + 1))) : k === 'glow' ? lampMat('#' + hx[2]) : toon(k, '#' + hx[2]); }
     else { const v = String((over && over[r]) || THEME[r] || PAL[r] || '#cccccc'), i = v.indexOf('|'); o.material = i < 0 ? toon(r, v) : toon(v.slice(0, i), v.slice(i + 1)); }
     o.castShadow = !/^glow/.test(r); o.receiveShadow = true;
   });
@@ -182,9 +183,9 @@ function roam(opts) {
     const geo = new THREE.SphereGeometry(400, 32, 16);
     const mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { a: { value: new THREE.Color(mood.sky) }, b: { value: new THREE.Color(mood.horizon) } },
       vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-      fragmentShader: 'uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ float t = smoothstep(-0.15, 0.6, v.y); gl_FragColor = vec4(mix(b, a, t), 1.0); }' });
+      fragmentShader: 'uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ float t = smoothstep(-0.15, 0.6, v.y); gl_FragColor = vec4(mix(b, a, t), 1.0);\n#include <colorspace_fragment>\n }' });
     mat.userData.outlineParameters = { visible: false };   // the outline pass had been inking the inside of the dome a flat navy
-    scene.add(new THREE.Mesh(geo, mat));
+    const dome = new THREE.Mesh(geo, mat); dome.frustumCulled = false; scene.add(dome); scene.userData.dome = dome;   // it travels with the camera, so very large grounds never walk out of the sky
     if (mood.stars) {
       const n = 700, pos = new Float32Array(n * 3);
       for (let i = 0; i < n; i++) { const u = Math.random() * 2 - 1, th = Math.random() * Math.PI * 2, y = Math.abs(u) * 0.95 + 0.05, r = Math.sqrt(1 - y * y); pos[i * 3] = Math.cos(th) * r * 380; pos[i * 3 + 1] = y * 380; pos[i * 3 + 2] = Math.sin(th) * r * 380; }
@@ -353,12 +354,13 @@ function roam(opts) {
     }
     npcObjs.forEach(o => {
       const d = Math.hypot(o.n.x - P.x, o.n.y - P.y);
+      if ((o.a.visible = d < 1700) === false) return;   // residents far beyond the haze are not drawn
       const want = d < 160 ? Math.atan2(P.x - o.n.x, P.y - o.n.y) : Math.sin(t * 0.3 + o.phase) * 0.6;
       let dh = want - o.a.rotation.y; dh = Math.atan2(Math.sin(dh), Math.cos(dh)); o.a.rotation.y += dh * Math.min(1, dt * 4);
       if (d < 150 && !o.met) { o.met = true; o.a.userData.wave(); } else if (d > 320) o.met = false;   // idle, notice, greet, listen
       o.a.userData.pose(0, false, t + o.phase);
     });
-    spotObjs.forEach(o => { const on = !!(near && near.e === o.s); o.ring.material.opacity += ((on ? 0.95 : 0.28) - o.ring.material.opacity) * Math.min(1, dt * 8); o.ring.scale.setScalar(1 + (on && !RM ? Math.sin(t * 4) * 0.06 : 0)); o.tag.visible = on; });
+    spotObjs.forEach(o => { if ((o.ring.visible = Math.hypot(o.s.x - P.x, o.s.y - P.y) < 1100) === false) { o.tag.visible = false; return; } const on = !!(near && near.e === o.s); o.ring.material.opacity += ((on ? 0.95 : 0.28) - o.ring.material.opacity) * Math.min(1, dt * 8); o.ring.scale.setScalar(1 + (on && !RM ? Math.sin(t * 4) * 0.06 : 0)); o.tag.visible = on; });
     if (target) { const tv = toV(target.x, target.y); playerMarker.position.set(tv.x, tv.y + 0.05, tv.z); playerMarker.visible = true; playerMarker.scale.setScalar(1 + (RM ? 0 : Math.sin(t * 6) * 0.12)); } else playerMarker.visible = false;
     ctx.tickers.forEach(f => f(t, dt));
     if (balls.length) stepBalls(dt, pv);
@@ -379,7 +381,7 @@ function roam(opts) {
       if (u < 1) { u = Math.max(0.12, u); cp.x = pv.x + dx * u; cp.z = pv.z + dz * u; cp.y = Math.min(cp.y + (1 - u) * 1.1, pv.y + 1.1 + camS.dist * 0.42); }
     }
     if (!camPos || RM) camPos = cp.clone(); else camPos.lerp(cp, Math.min(1, dt * 6));
-    camera.position.copy(camPos); camera.lookAt(look);
+    camera.position.copy(camPos); camera.lookAt(look); scene.userData.dome.position.set(camPos.x, 0, camPos.z);
     ctx.cutaways.forEach(c => { c.o.visible = c.show(camera.position); });
     // signs above buildings fade out when the camera is close, so they never fill the screen
     ctx.signs.forEach(sg => { const d = camera.position.distanceTo(sg.getWorldPosition(tmpV)); if (!sg.userData.s0) sg.userData.s0 = sg.scale.clone(); sg.scale.copy(sg.userData.s0).multiplyScalar(Math.max(0.3, Math.min(1, d / 30))); const o = Math.max(0, Math.min(1, (d - 9) / 5)); sg.material.opacity = o; sg.visible = o > 0.02; });
