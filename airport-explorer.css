@@ -29,3 +29,6 @@
 #at-real h3{margin:18px 0 6px;font:700 1.05rem Georgia,serif;color:#f5f2eb}.at-src{margin:0 0 10px;padding-left:1.3em;line-height:1.7}#at-real a{color:#8fbdf3;overflow-wrap:anywhere}
 @media(max-width:640px){.at-bp{grid-template-columns:repeat(2,auto)}.at-facts{grid-template-columns:1fr;gap:2px}.at-facts dd{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){.at-bp,#at-routes button{transition:opacity 160ms ease}@starting-style{.at-bp{transform:none}}#at-routes button:active,#at-pass-back:active{transform:none}}
+/* the site-wide button rules set display and text colour with higher weight, so these two need more */
+html body #at-pass #at-pass-fly[hidden]{display:none!important}
+html body #at-pass #at-routes button[aria-pressed=true],html body #at-pass #at-routes button[aria-pressed=true]:hover{color:#0b1021!important;-webkit-text-fill-color:#0b1021!important}

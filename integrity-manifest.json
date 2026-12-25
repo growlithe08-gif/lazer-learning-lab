@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1704,
+"count": 1709,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -71,8 +71,12 @@
 "sha256": "f8b4dac9787411202b85142444635bf16d886c081e4a48275ee19eb240d2ba90"
 },
 "airport-explorer.css": {
-"bytes": 4589,
-"sha256": "4288adb90277660c06f91ead6f522d4ed183e6e71a6dc7e5edee2562ee2b37da"
+"bytes": 7043,
+"sha256": "a675d06890991a72c0d040f54ace8bd7fe4a9a1efa9535b58b60a55521cd915c"
+},
+"airport-halls-data.js": {
+"bytes": 5430,
+"sha256": "f4a86af7a69bef9db8d409943f72a414b6684dd8ee3249b59f50302b19b98b3e"
 },
 "airport-hub-scenes.js": {
 "bytes": 39428,
@@ -91,12 +95,12 @@
 "sha256": "bbc0fdc25d5ec63e358db7b9efc369215031a4fecc0e888611963010f5a99ac3"
 },
 "airport-terminal.html": {
-"bytes": 8786,
-"sha256": "4565605c9f8529aa5a0a8b2ccd228aab8112b0dc832db8f920e7b8ae72e9da83"
+"bytes": 9783,
+"sha256": "f4bfe6604b575832814a00be118cc106483f89181a1851a4bd42a068ba61c052"
 },
 "airport-terminal.js": {
-"bytes": 27447,
-"sha256": "e74beaec865725f342b301b617581854721047a5be91da319ed2187e8bca2f1d"
+"bytes": 34076,
+"sha256": "7ffe4c46fee1756e155d576f2a50a8ad76089a09dd0ca95e2136c38b0870dfb0"
 },
 "airport-terminals.js": {
 "bytes": 5807,
@@ -1611,8 +1615,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 768223,
-"sha256": "e0d52fc3c58fb12b0f87222c45de7a8852c7e30f9aa462f299ee16411fddc9d5"
+"bytes": 769500,
+"sha256": "3fcd8447294213db451122a64c74072e82ac0d4aa595b65c78cfb6fa45f8c248"
 },
 "departures.html": {
 "bytes": 8239,
@@ -2552,7 +2556,15 @@
 },
 "hangar-data.js": {
 "bytes": 172530,
-"sha256": "61373845586502512401a365711e6c17a6f8c2688e4d4645bd99d049adef9bb2"
+"sha256": "3a380b51d3aa93439333bd469f64ed4dd98375047e1d446e8a517e38e4c55fbb"
+},
+"hangar-hall-data.js": {
+"bytes": 10897,
+"sha256": "c36ff29c3ee5d6b8c32862f398205e2bd12ebd3a8e5048cf95cbecac62c37495"
+},
+"hangar-hall.js": {
+"bytes": 9617,
+"sha256": "a40b3de0d7e61d6a79a464aaa278863957edf4cded43453c26e779824897f1c0"
 },
 "hangar-registry.html": {
 "bytes": 7997,
@@ -2571,16 +2583,16 @@
 "sha256": "afc92ed51a2c2f756e157437a35db7021d285c17096af24132bfaea5dbc742cf"
 },
 "hangar.css": {
-"bytes": 6399,
-"sha256": "449767c56c54efd7f9d4814b8a08ad519fdc3a697c8eeab108e663c10e74fbed"
+"bytes": 11755,
+"sha256": "90ed51d4fb2928696b9e13a69ced93f3c06b4b469ffa3548a21e461729b60b38"
 },
 "hangar.html": {
-"bytes": 6466,
-"sha256": "992980d19b61ebce24d40a87be7ce70b84893b38902dc0918e8619c51411ee2e"
+"bytes": 8487,
+"sha256": "a0dad68c2561ff54b9870238f5970c8774f1b88b471c87cc408eb18c2ccba76e"
 },
 "hangar.js": {
-"bytes": 22289,
-"sha256": "1d1172aba5d8fe5e2893e3257420f735cac1c131e175f24a0039c207e2fac072"
+"bytes": 23282,
+"sha256": "97bf312d06e39c304f543459f9822eff932665ad3fceccb7eac0ca9f49942598"
 },
 "hanukkah-data.js": {
 "bytes": 12422,
@@ -3055,8 +3067,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 103682,
-"sha256": "42afa412924749919758292b86cd5538f6d6fb76b147627783d427901b09ebf4"
+"bytes": 103851,
+"sha256": "eb63855569c60613d2db18603aeec6a4debe0fa6e483a2815b5d2e4d2fc77c70"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -5268,7 +5280,7 @@
 },
 "photo-checker-manifest.js": {
 "bytes": 4925091,
-"sha256": "e403c5b90521610a8c71587b694259747322d964ed431f2d1b2707a121eb4cad"
+"sha256": "89a8223e702b4ac6150082a6863b8fb574a384a6dcc6e9870551e3614ce3136a"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5470,9 +5482,13 @@
 "bytes": 791,
 "sha256": "2937be5569e9cfffbea25cffe4dcdb98330cb236e4e70f2ece29aec2546814ee"
 },
+"room3d-airport-halls.js": {
+"bytes": 25442,
+"sha256": "e1af1f9ae890b1928d4cffd82c552eedfc22913c7f6d90761b88ffed939f4814"
+},
 "room3d-airport.js": {
-"bytes": 50886,
-"sha256": "04d51fb6fd319e1116f5fd89ddecb20a18340d047d78eedd0d12f586913cc39e"
+"bytes": 53468,
+"sha256": "af8155240ff42eeaf89c84ff00f02713527a21fc0337ab1883e87603edef3f56"
 },
 "room3d-gallery.js": {
 "bytes": 62218,
@@ -5481,6 +5497,10 @@
 "room3d-garden.js": {
 "bytes": 13507,
 "sha256": "e128bbe3fee4e5655eb0c1f49f2a874a3f6c2c5a08a9680e604832e1f3a20663"
+},
+"room3d-hangar.js": {
+"bytes": 47387,
+"sha256": "6afb6adbc3bd6e4a832810a88d38d36776ffea098d70ff32f05787186645504e"
 },
 "room3d-library.js": {
 "bytes": 25810,
@@ -5903,8 +5923,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 102398,
-"sha256": "1f140876896cc81c125521132841844028dd993ccd13e3f1f5e22a369818d299"
+"bytes": 102465,
+"sha256": "8151d9d78974dfd0e179c947a9c82fe54f012c5b7144df2c23be4aed6f9cb849"
 },
 "syllabus-search.js": {
 "bytes": 3173,

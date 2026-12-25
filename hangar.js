@@ -81,7 +81,7 @@
         '<p><a href="' + esc(m.room) + '">Open the full operator list in Aircraft &amp; Airlines →</a></p></section>';
     }
     if (m.opc) {
-      out += '<section class="hg-ops"><h3>Operator countries</h3>' + (m.opc.length ? '<ul class="hg-chips hg-flags">' + m.opc.map(function (c) { return '<li><a href="research-log.html?c=' + esc(c) + '"><img src="flags/' + esc(c) + '.png" alt="" width="20" height="14" loading="lazy"> ' + esc(cname(c)) + '</a></li>'; }).join('') + '</ul>' : '<p>' + NS + '</p>') + '<p class="sport-dim">Each country opens its Country Research Log.</p></section>';
+      if (m.opc.length) out += '<section class="hg-ops"><h3>Operator countries</h3>' + ('<ul class="hg-chips hg-flags">' + m.opc.map(function (c) { return '<li><a href="research-log.html?c=' + esc(c) + '"><img src="flags/' + esc(c) + '.png" alt="" width="20" height="14" loading="lazy"> ' + esc(cname(c)) + '</a></li>'; }).join('') + '</ul>') + '<p class="sport-dim">Each country opens its Country Research Log.</p></section>';
     }
     return out;
   }
@@ -95,19 +95,27 @@
   function draw() {
     var q = (document.getElementById('hg-q') || {}).value || ''; q = q.trim().toLowerCase();
     var l = H.filter(function (m) { return (st === 'all' || m.cls === st) && (!q || hay(m).indexOf(q) > -1); });
-    grid.innerHTML = l.map(function (m) { return '<button type="button" class="hg-card" data-id="' + m.id + '"><span class="hg-plate lll-photo-frame">' + clay(m) + photo(m) + '</span><span class="hg-body"><span class="hg-grp">' + esc(m.cls) + '</span><b>' + esc(m.n) + '</b><small>' + (m.intro ? 'In service ' + m.intro : 'Service date ' + NS) + ' · ' + esc(m.origin) + '</small></span></button>'; }).join('');
+    grid.innerHTML = l.map(function (m) { return '<button type="button" class="hg-card" data-id="' + m.id + '"><span class="hg-plate lll-photo-frame">' + clay(m) + photo(m) + '</span><span class="hg-body"><span class="hg-grp">' + esc(m.cls) + '</span><b>' + esc(m.n) + '</b><small>' + (m.intro ? 'In service ' + m.intro + ' · ' : '') + esc(m.origin) + '</small></span></button>'; }).join('');
     document.getElementById('hg-n').textContent = l.length + ' on the floor';
   }
   function num(v, u) { return v == null ? NS : v.toLocaleString('en-GB') + ' ' + u; }
   function mach(v) { return v == null ? '' : ' (about Mach ' + (v / 1235).toFixed(2) + ' at altitude)'; }
-  function rows(m) {
+  /* a field nobody has published, or that does not apply, is left out */
+  function known(v) { return v != null && v !== '' && !/^(not published|not applicable|unknown)\b/i.test(String(v)); }
+  /* "Steel hull; not published" keeps "Steel hull"; "Not published; outside estimates run to X" keeps the estimate */
+  function tidy(v) {
+    if (typeof v !== 'string') return v; v = v.replace(/^not applicable: (.)/i, function (_, c) { return c.toUpperCase(); }).replace(/\s*\([^)]*not published\)/ig, ''); var parts = v.split(/;\s*/), keep = parts.filter(function (q) { return !/not published|not applicable/i.test(q); });
+    if (keep.length === parts.length || !keep.length) return v; var o = keep.join('; '); return o.charAt(0).toUpperCase() + o.slice(1);
+  }
+  function rows(m) { return rowsRaw(m).map(function (r) { return [r[0], tidy(r[1])]; }); }
+  function rowsRaw(m) {
     var ship = m.cls === 'Naval vessel', ground = m.cls === 'Tank';
     return [['First flight', m.first || (m.cls === 'Tank' || m.cls === 'Naval vessel' ? 'Not applicable' : NS)], ['Entered service', m.intro || (m.cls === 'Airliner' ? 'Not yet in service (certification pending)' : NS)], ['Status', m.status], ['Origin', m.origin], ['Crew', m.crew], ['Top speed', num(m.speed, 'km/h') + (m.speed && !ship && !ground ? mach(m.speed) : '')], ['Range', m.range == null ? (m.rnote || (m.cls === 'Naval vessel' ? 'Not published' : NS)) : num(m.range, 'km')], [ship ? 'Displacement' : (ground ? 'Combat weight' : 'Max take-off weight'), num(m.maxw, 'tonnes')],
       ['Engines and power', m.engine], ['Main gun or armament', m.gun], ['Armour thickness', m.armour], ['Accuracy and fire control', m.fire], ['Fuel efficiency', m.fuel], ['Payload', m.payload], ['Avionics and sensors', m.avionics], ['Built', m.built ? (typeof m.built === 'number' ? m.built.toLocaleString('en-GB') : m.built) : NS]];
   }
   function open(id, cmp) {
     var m = byId[id]; if (!m) return; last = document.activeElement;
-    modal.innerHTML = '<div class="hg-m"><button type="button" class="hg-x" data-x aria-label="Close">×</button><div class="hg-big lll-photo-frame">' + photo(m) + '</div><div><span class="hg-grp">' + esc(m.cls) + '</span><h2 id="hg-title">' + esc(m.n) + '</h2><p>' + esc(m.d) + '</p><dl>' + rows(m).map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl>' + operators(m) + '<p class="hg-act"><button type="button" class="hg-btn" data-cmp="' + m.id + '">Compare this machine</button> <a class="hg-btn" href="' + m.room + '">Open in ' + (m.room.indexOf('aircraft') === 0 ? 'Aircraft &amp; Airlines' : 'Military Vehicles') + '</a></p></div></div>';
+    modal.innerHTML = '<div class="hg-m"><button type="button" class="hg-x" data-x aria-label="Close">×</button><div class="hg-big lll-photo-frame">' + photo(m) + '</div><div><span class="hg-grp">' + esc(m.cls) + '</span><h2 id="hg-title">' + esc(m.n) + '</h2><p>' + esc(m.d) + '</p><dl>' + rows(m).filter(function (r) { return known(r[1]); }).map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl>' + operators(m) + '<p class="hg-act"><button type="button" class="hg-btn" data-cmp="' + m.id + '">Compare this machine</button> <a class="hg-btn" href="' + m.room + '">Open in ' + (m.room.indexOf('aircraft') === 0 ? 'Aircraft &amp; Airlines' : 'Military Vehicles') + '</a></p></div></div>';
     modal.hidden = false; modal.querySelector('[data-x]').focus({ preventScroll: true });
     /* T15a: a turntable diorama model of the machine beside its photograph (WebGL only) */
     if (v3) { v3.destroy(); v3 = null; }
@@ -125,8 +133,8 @@
     function bar(v, mx) { return v == null || !mx ? '' : '<i class="hg-bar-i" style="width:' + Math.max(3, Math.round(v / mx * 100)) + '%"></i>'; }
     var num3 = [['Top speed (km/h)', 'speed'], ['Range (km)', 'range'], ['Weight (tonnes)', 'maxw']];
     var out = '<table class="hg-t"><thead><tr><th scope="col">Spec</th><th scope="col">' + esc(a.n) + '</th><th scope="col">' + esc(b.n) + '</th></tr></thead><tbody>';
-    num3.forEach(function (n) { var va = a[n[1]], vb = b[n[1]], mx = Math.max(va || 0, vb || 0); out += '<tr><th scope="row">' + n[0] + '</th><td>' + (va == null ? NS : va.toLocaleString('en-GB')) + bar(va, mx) + '</td><td>' + (vb == null ? NS : vb.toLocaleString('en-GB')) + bar(vb, mx) + '</td></tr>'; });
-    ra.forEach(function (r, i) { if ([4, 5, 6].indexOf(i) > -1) return; out += '<tr><th scope="row">' + r[0] + '</th><td>' + esc(r[1]) + '</td><td>' + esc(rb[i][1]) + '</td></tr>'; });
+    num3.forEach(function (n) { if (a[n[1]] == null && b[n[1]] == null) return; var va = a[n[1]], vb = b[n[1]], mx = Math.max(va || 0, vb || 0); out += '<tr><th scope="row">' + n[0] + '</th><td>' + (va == null ? '' : va.toLocaleString('en-GB')) + bar(va, mx) + '</td><td>' + (vb == null ? '' : vb.toLocaleString('en-GB')) + bar(vb, mx) + '</td></tr>'; });
+    ra.forEach(function (r, i) { if ([4, 5, 6].indexOf(i) > -1 || (!known(r[1]) && !known(rb[i][1]))) return; out += '<tr><th scope="row">' + r[0] + '</th><td>' + (known(r[1]) ? esc(r[1]) : '') + '</td><td>' + (known(rb[i][1]) ? esc(rb[i][1]) : '') + '</td></tr>'; });
     tbl.innerHTML = out + '</tbody></table>';
   }
   bar.addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (!b) return; st = b.dataset.t; [].forEach.call(bar.querySelectorAll('[data-t]'), function (x) { x.setAttribute('aria-pressed', x.dataset.t === st); }); draw(); });
