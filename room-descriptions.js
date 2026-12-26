@@ -145,6 +145,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "An eight-sided hall round a relief of the forces between two large bodies, with the five quiet points where spacecraft and asteroids keep step.",
     youWill: ["Nudge a craft off a saddle, then hold it there", "Follow the halo orbits of Webb, SOHO and Queqiao", "Find out why rocks gather near Jupiter’s path"]
   },
+  "cosmos-space-telescopes.html": {
+    wing: 1, title: "Telescopes in Space",
+    summary: "A dark cleanroom with seventeen space telescopes at about one scale, hung in the order of the light they see. Webb unfolds in the middle.",
+    youWill: ["Find out which light the air blocks", "Test how sharp a mirror can be", "Take Hubble apart"]
+  },
+  "gravitational-waves.html": {
+    wing: 1, title: "Gravitational Waves and Interferometers",
+    summary: "A dark hall round an L-shaped laser bench, where two black holes merge and space ripples like a net.",
+    youWill: ["Make a chirp and listen to it", "Stretch an arm by less than a proton", "Look through all the confirmed waves"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

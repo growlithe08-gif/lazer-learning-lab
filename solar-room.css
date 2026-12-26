@@ -71,3 +71,8 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 @media(max-width:760px){.ic-two{grid-template-columns:minmax(0,1fr)}}
 /* Lagrange Points */
 #lp-stage{margin:0;border-radius:14px 14px 0 0}#lp-stage canvas{height:min(66vh,620px);min-height:350px}#lp-panel{scroll-margin-top:84px}#lp-panel .qr-say{min-height:4.6em}#lp-panel .so-read{margin:12px 0 14px}#lp-drift .qr-stops,#lp-mass .qr-stops{margin:12px 0}#lp-drift .mw-why,#lp-halo .mw-why,#lp-mass .mw-why{min-height:3.2em}
+/* Telescopes in Space */
+#tl-stage{margin:0;border-radius:14px 14px 0 0}#tl-stage canvas{height:min(66vh,620px);min-height:350px}#tl-panel{scroll-margin-top:84px}#tl-panel .qr-say{min-height:3.2em}#tl-sharp .mt-orb{margin-top:16px}#tl-sharp .mw-why{min-height:3.2em}.tl-or{cursor:pointer;outline:none}.tl-or .so-hit{fill:transparent}.tl-or.on .so-hit,.tl-or:focus-visible .so-hit{fill:rgba(216,180,106,.16)}#tl-orbits svg,#tl-years svg{display:block;width:100%;min-width:620px;height:auto}#tl-table>.qr-btn{margin-top:16px}#tl-table th a{color:#f5e6bd}
+@media(hover:hover) and (pointer:fine){.tl-or:hover .so-hit{fill:rgba(216,180,106,.1)}}
+/* Gravitational Waves */
+#gw-stage{margin:0;border-radius:14px 14px 0 0}#gw-stage canvas{height:min(66vh,620px);min-height:350px}#gw-panel{scroll-margin-top:84px}#gw-panel .qr-say{min-height:4.6em}#gw-panel .so-read{margin:0 0 14px}#gw-chirp .mw-why,#gw-light .mw-why{min-height:3.2em}#gw-chirp .mt-orb{margin-top:16px}.gw-dot{fill:#d8b46a;fill-opacity:.62;stroke:#0c1326;stroke-width:.6}.gw-dot.ns{fill:#7fb0ff;fill-opacity:.95}.gw-dot.big{stroke:#fff;stroke-width:2.4;cursor:pointer}#gw-ears svg,#gw-plot svg{display:block;width:100%;min-width:620px;height:auto}#gw-table>.qr-btn{margin-top:16px}

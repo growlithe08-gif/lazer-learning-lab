@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1747,
+"count": 1757,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -479,8 +479,8 @@
 "sha256": "dc1eca4845c96cf4f77c50f47dee2b11f0ef4fb0b75f1a101791a0515d429b7c"
 },
 "atrium-wings-data.js": {
-"bytes": 31500,
-"sha256": "81ac6a63bb046e4c44ef6bf7c6142f86911d3ec5a2ebb696cf630a850f7ab903"
+"bytes": 31615,
+"sha256": "0fb5f82b8fdf3e05071fdfbd4a83a4f3b13f26ea8374cb0be6c8bd05e6565a6b"
 },
 "atrium-wings-render.js": {
 "bytes": 1184,
@@ -951,8 +951,8 @@
 "sha256": "490cd0d8b251d56f1d76248acef40a07d1548061cbee37d2a09579a315404621"
 },
 "beam-high43-site-index.js": {
-"bytes": 594191,
-"sha256": "a59ace0965473d58970e23723da5b0725cc0449dbe1a1610ccbb92f751081907"
+"bytes": 594251,
+"sha256": "e75067b1fbf64089e88cb37fc6593c1017e357ac52e4526b1b80a8f7572079ed"
 },
 "beam-index-lazy.js": {
 "bytes": 1490,
@@ -963,8 +963,8 @@
 "sha256": "c7a52f9528a228eea0699f1a61fd943ec04926ade6418bc23cf026225e7e3ce5"
 },
 "beam-page-data.js": {
-"bytes": 14063,
-"sha256": "61b3a1edaacf270d7e1d9453c4d4ab301429bc5b091501f371bc6c29dd9f168e"
+"bytes": 14246,
+"sha256": "ff52d7eeb9dbc9907049e42b9fc5cb635e3062c2f303eed94be273315219b54c"
 },
 "beam-rag.js": {
 "bytes": 8148,
@@ -1119,8 +1119,8 @@
 "sha256": "889acef69f99f37533c3e5401ff7459e526ac52b6099b85aa4f16bb91370aabe"
 },
 "campus-map.js": {
-"bytes": 33011,
-"sha256": "92d5783dec559fa6bbefb43733f20078fff58146863aaad7d2effed328df9949"
+"bytes": 33082,
+"sha256": "4d23c8ca79bd602b9ed18fb4ab869db9638a5905e6fc53fe1fd800d17b638d33"
 },
 "campus-walk-page.js": {
 "bytes": 10596,
@@ -1503,8 +1503,12 @@
 "sha256": "59aed54b478c12a4c41c46dae3571a481fde75cea438ef7c9122ef1304b4294d"
 },
 "cosmos-space-telescopes.html": {
-"bytes": 8417,
-"sha256": "a6fe0580a79183304413216508e6bc7a8e76a73368e4bb15ad7865f248726ea2"
+"bytes": 10667,
+"sha256": "426d96c61e7395f4b4a237f45e1269b59b5e96891ce9ea507c2154f74bf31bed"
+},
+"cosmos-space-telescopes.js": {
+"bytes": 25328,
+"sha256": "3c7ae070bcc3669f1c3abb45cfda8c679ed715cf9bf300e64008af300a62d632"
 },
 "cota-explorer.js": {
 "bytes": 1938,
@@ -1615,8 +1619,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 777596,
-"sha256": "76e6ef02600996dc86784d270cf7160a8123089615969a8470d037b940692354"
+"bytes": 778573,
+"sha256": "80663096a9e1b1cd5c4a816b9ce64fda39da00751825a2765f6105ec0d67d6b6"
 },
 "departures.html": {
 "bytes": 8239,
@@ -2526,6 +2530,14 @@
 "bytes": 4042,
 "sha256": "9fe23d26040fb4a00b12cc9c76d836072b86e91dfe7cef680c4412bbf2248525"
 },
+"gravitational-waves.html": {
+"bytes": 10787,
+"sha256": "43de8f4e456a5456bd883b8bcb3d9cb6f1c0c697da56feae0f96975f9445d359"
+},
+"gravitational-waves.js": {
+"bytes": 29083,
+"sha256": "f96425e1309d810e7f531d3630bc9a877ec14bd40ba632c51171dd18708dd2b5"
+},
 "hall-miniatures-b.js": {
 "bytes": 38679,
 "sha256": "821e9d604b46073e2a854a313e21478cd85be6f0193e51539bc2173a4286ecc3"
@@ -2771,8 +2783,8 @@
 "sha256": "c7ecbb2b146e4e1d11ffa45227c26c16fa2a7a000192f63d2b5b3cb03aff223a"
 },
 "lab-wing-routes.js": {
-"bytes": 35863,
-"sha256": "b0a724485c0c33284478b5ecc3f386657cffae242a957672d7a02fbfc9b60c94"
+"bytes": 35969,
+"sha256": "37012ec2321fea3f05d2e4b7b7c2963377202f264e0074d9005a24ccdd2aa811"
 },
 "lab-wing-wayfinding.css": {
 "bytes": 906,
@@ -2783,8 +2795,8 @@
 "sha256": "4d9b57600139585c146db6708fd2b7491dc23be5efce1d6329f2d6af92d4a8f2"
 },
 "lagrange-data.js": {
-"bytes": 13812,
-"sha256": "6bce4d8aa1a6122bc1a2d9353bc8f9bfb6b355d3f60c40f067e485f709bd647a"
+"bytes": 13805,
+"sha256": "da58635d29b4424b960bd180c44fdf2bd02d3a36481fa3817b31a52926a01c17"
 },
 "lagrange-model.js": {
 "bytes": 3360,
@@ -3000,7 +3012,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "cf64dd58a07675e44d66db4c59b8399d22d63dda5e93532c6f04fbc928ee3d50"
+"sha256": "2a8f7371d6aa3985110b0e177038e41d9a60e383ff6248292be535ab1ef68fc5"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3099,8 +3111,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 111499,
-"sha256": "ca5f0434dfe0d7409bf60bd4262ad38dde5d5e8fc1c5b9501cc5d1e4269920c0"
+"bytes": 112523,
+"sha256": "3632ac28dd2161b18159ff967ba49d5fe8d64661775f5f2aba8e009d4b4c0030"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -3199,8 +3211,8 @@
 "sha256": "089ae48dfdbf9fd5b388e219a96af04f7a5a11ac3153df2a47dbe08d2f70ae23"
 },
 "lll-slot-paths.js": {
-"bytes": 871549,
-"sha256": "411cf91e59b48f7b837adbc89afbcab63be2a14c31c601861514da561346f025"
+"bytes": 872158,
+"sha256": "357ba5911fdef2da62abe98693c5409f7663ca8940c8df3e63fcbf6b76436a52"
 },
 "lll-smart-fit.js": {
 "bytes": 11407,
@@ -3783,8 +3795,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 118717,
-"sha256": "90d4e34c7fba3167d49b9966898707e790a05923245fea5873d0873d3f70335c"
+"bytes": 119174,
+"sha256": "ba3ee51a7ce48a29244e3faa8d8f1978753f1bc5a5f6ccd6cac2c29390a8514e"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -3895,8 +3907,8 @@
 "sha256": "d510cd86c3ae281e68b6be99284efbcadc36ff4b4d68c28729330fc474acba99"
 },
 "museum-room-index.js": {
-"bytes": 93929,
-"sha256": "c5b4e64f2576c9e0ec7bd93c2eb9f41a7827cd5ce73b59b00228ea41cbcc8609"
+"bytes": 94296,
+"sha256": "a1304f39331c198f2f07fa45ca4eb53635ebc67dfbf2d279e4c0ca10b36771db"
 },
 "music-best-selling-albums-data.js": {
 "bytes": 20897,
@@ -4927,8 +4939,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 170248,
-"sha256": "54e60980bbc6b201848323effed0dd3ce980ea9127efc243ea603188e74d4fcc"
+"bytes": 170960,
+"sha256": "6430a68eca5c4f2adde66e2193519d037ce9b00132d560920ca27a850fe33d1a"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -5323,8 +5335,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 5002234,
-"sha256": "47483fb258faf3afd03858f8be03b40665813506d874e594c7ecd2dc73b44d39"
+"bytes": 5011536,
+"sha256": "9197c0fd0df790423a412f43155a3d1a7867222ff136ef1abd1f0028a003e4fa"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5535,16 +5547,16 @@
 "sha256": "180c57de3649e32cdba08f2b516ed847679376497988d814a49fa621af5e05af"
 },
 "room-descriptions.js": {
-"bytes": 25988,
-"sha256": "e539e389671fc2e7cbaec2914525c2166fc7a07005ed330e13f571b3b332d2d9"
+"bytes": 26678,
+"sha256": "ab4139e4a8fad86836b158d6eed6c16891387b96d902468422ae12b8095aafd4"
 },
 "room-dossiers.js": {
 "bytes": 6594,
 "sha256": "c677de61479f0aaedf460b217893d632510e7df960e4c59e6666dc6dce780706"
 },
 "room-hooks.js": {
-"bytes": 35095,
-"sha256": "1228425f4e9b6dda58b0f163c542344165c27e0c3afc4bffc88ba2b8daff69ec"
+"bytes": 35267,
+"sha256": "4f9a90e3017fed93ca4e3e435fd79c1942efcd5d4a1f6feb746e6e881fb517ee"
 },
 "room-numbers-2026.css": {
 "bytes": 791,
@@ -5630,6 +5642,10 @@
 "bytes": 38868,
 "sha256": "023159f695fdc43140f690ed90fe5e1c46da1dc7bf67af7e27d8e93d0e62e2c6"
 },
+"room3d-scopes.js": {
+"bytes": 31018,
+"sha256": "9f48046226e92d6cb95246e155a6a8959fdcccb2e8bd94c80a6470ff0067c131"
+},
 "room3d-study.js": {
 "bytes": 16975,
 "sha256": "56c0340a49f6fd0a61f841893f3573318be0ea0277fd608c46b44bd5a906e810"
@@ -5646,6 +5662,10 @@
 "bytes": 34342,
 "sha256": "11b17663059581f651262f0f5a37efbc0ae5cf74b121d3c03015d819b51e5ee1"
 },
+"room3d-waves.js": {
+"bytes": 23155,
+"sha256": "b96009d6d9e863f661d2619dc0b46d7bd27549f549e1d3a2acae5608274bc968"
+},
 "save-code.js": {
 "bytes": 11480,
 "sha256": "f062b36d2be908914d70679c7745a258805f6ae580551050e44eecffffbd28bd"
@@ -5661,6 +5681,14 @@
 "scale-data.js": {
 "bytes": 24674,
 "sha256": "5c5e7059cf331651445b78e5e5e1dbbd7f498a96aab37cad0ddc994ab53e80b6"
+},
+"scopes-data.js": {
+"bytes": 20164,
+"sha256": "e99710072bd521eb0211562b023d5a39be79b4e8671a3a310f19861d6d1709dc"
+},
+"scopes-model.js": {
+"bytes": 2931,
+"sha256": "6399916b0b6a1a9d7bba47b415d28d48c105c548c268401b0436f90658e574e1"
 },
 "screen-archive.html": {
 "bytes": 9555,
@@ -5679,8 +5707,8 @@
 "sha256": "b6a9da38742923d21a252abe445693eb947e44fde3930ecb4f552fd2f2a4ce7d"
 },
 "site-directory.html": {
-"bytes": 65692,
-"sha256": "4d01eddc80b3d5011e69bb88a502031c74f3cacf71aa7fa22ce95fd4a09c8c62"
+"bytes": 65902,
+"sha256": "d48fedbb1e453ba7de126b911160e3d0dc25b75e37664ae87e9a4c0c00d0efb3"
 },
 "sky-catalogue-data.js": {
 "bytes": 197325,
@@ -5711,8 +5739,8 @@
 "sha256": "db465dad002df701a7911d81ce6985c7369160cc315e0bf4f2927e92f8113dc1"
 },
 "solar-room.css": {
-"bytes": 15914,
-"sha256": "ba0d7526d0f336daf6f10e16cfbe2f2a3f72e72d4e47955b550886859c4a1bb6"
+"bytes": 17156,
+"sha256": "95aac0f84183ec79c31e32d15fcdaec9b9258d46c721d606aa6ff113f437fdf8"
 },
 "solar-system.html": {
 "bytes": 9267,
@@ -6075,8 +6103,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 106303,
-"sha256": "5f6c44c5c45f23d35ea0fe76432c7d9f483eaca1d19cf2a35148b3c19ceb1abe"
+"bytes": 107218,
+"sha256": "3d71651b451d09e241856fee0f82e0f1d863d35a4821298cd3949797ed320bd3"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -6486,6 +6514,18 @@
 "bytes": 8987,
 "sha256": "d84c4500762073a3a1dbce23f4c07262f22d1fa012e8b6e0b6a824d87f527959"
 },
+"waves-data.js": {
+"bytes": 14401,
+"sha256": "e0eb1d6e7e30afd94b05a393bb63d27883d7ff15aff09958a6919d0c5401d738"
+},
+"waves-list-data.js": {
+"bytes": 15690,
+"sha256": "84b71bc022ad575e5af36aac04538f8a8c40b592d15cc46bae4439f2afe958eb"
+},
+"waves-model.js": {
+"bytes": 2223,
+"sha256": "44e063ad4765f70f5ea232a0ba61c06f5b9150458b07b47f3bd28ab2792c3dc3"
+},
 "wbc-history-data.js": {
 "bytes": 19184,
 "sha256": "3e7dbc057aaee9561a1624fb352a989e0f1ac826087a3f343b561df07642c640"
@@ -6547,8 +6587,8 @@
 "sha256": "520c726b5146b8359cbfa9ef203387e2e0d58e1a39f62c895d0dee039fe31561"
 },
 "wing-experiences-data.js": {
-"bytes": 61103,
-"sha256": "ec95f57dd363f500e8ae931245c6b1424caa01aeaae1c8656a57d4312390f55c"
+"bytes": 61379,
+"sha256": "76992f84b8191d8e028c5494912d5592495afd91fb645d844a444aa0949f367b"
 },
 "wing-experiences.css": {
 "bytes": 4769,

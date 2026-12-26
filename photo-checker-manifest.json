@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T16:49:51.000Z",
+ "generatedAt": "2026-12-26T18:12:12.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15930,
+  "required": 15961,
   "found": 0,
-  "missing": 15930,
+  "missing": 15961,
   "invalid": 0,
   "planned": 0
  },
@@ -78,6 +78,13 @@
    "total": 72,
    "found": 0,
    "missing": 72,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Gravitational Waves and Interferometers": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -183,6 +190,13 @@
    "total": 2198,
    "found": 0,
    "missing": 2198,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Telescopes in Space": {
+   "total": 17,
+   "found": 0,
+   "missing": 17,
    "invalid": 0,
    "planned": 0
   },
@@ -211234,6 +211248,409 @@
    "status": "missing",
    "acceptedPaths": [
     "lagrange-earth-trojans.jpg"
+   ]
+  },
+  {
+   "path": "scope-compton.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Compton Gamma Ray Observatory (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-compton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-compton.jpg"
+   ]
+  },
+  {
+   "path": "scope-fermi.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Fermi (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-fermi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-fermi.jpg"
+   ]
+  },
+  {
+   "path": "scope-chandra.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Chandra (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-chandra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-chandra.jpg"
+   ]
+  },
+  {
+   "path": "scope-xmm.jpg",
+   "section": "Telescopes in Space",
+   "subject": "XMM-Newton (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-xmm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-xmm.jpg"
+   ]
+  },
+  {
+   "path": "scope-xrism.jpg",
+   "section": "Telescopes in Space",
+   "subject": "XRISM (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-xrism.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-xrism.jpg"
+   ]
+  },
+  {
+   "path": "scope-hubble.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Hubble (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-hubble.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-hubble.jpg"
+   ]
+  },
+  {
+   "path": "scope-kepler.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Kepler (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-kepler.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-kepler.jpg"
+   ]
+  },
+  {
+   "path": "scope-tess.jpg",
+   "section": "Telescopes in Space",
+   "subject": "TESS (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-tess.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-tess.jpg"
+   ]
+  },
+  {
+   "path": "scope-gaia.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Gaia (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-gaia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-gaia.jpg"
+   ]
+  },
+  {
+   "path": "scope-euclid.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Euclid (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-euclid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-euclid.jpg"
+   ]
+  },
+  {
+   "path": "scope-webb.jpg",
+   "section": "Telescopes in Space",
+   "subject": "James Webb Space Telescope (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-webb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-webb.jpg"
+   ]
+  },
+  {
+   "path": "scope-roman.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Nancy Grace Roman Space Telescope (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-roman.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-roman.jpg"
+   ]
+  },
+  {
+   "path": "scope-spitzer.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Spitzer (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-spitzer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-spitzer.jpg"
+   ]
+  },
+  {
+   "path": "scope-herschel.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Herschel (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-herschel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-herschel.jpg"
+   ]
+  },
+  {
+   "path": "scope-cobe.jpg",
+   "section": "Telescopes in Space",
+   "subject": "COBE (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-cobe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-cobe.jpg"
+   ]
+  },
+  {
+   "path": "scope-wmap.jpg",
+   "section": "Telescopes in Space",
+   "subject": "WMAP (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-wmap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-wmap.jpg"
+   ]
+  },
+  {
+   "path": "scope-planck.jpg",
+   "section": "Telescopes in Space",
+   "subject": "Planck (one photograph, this subject only)",
+   "exhibit": "Telescopes in Space",
+   "folder": "(site root)",
+   "filename": "scope-planck.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scope-planck.jpg"
+   ]
+  },
+  {
+   "path": "wave-hanford.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "LIGO Hanford (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-hanford.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-hanford.jpg"
+   ]
+  },
+  {
+   "path": "wave-livingston.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "LIGO Livingston (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-livingston.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-livingston.jpg"
+   ]
+  },
+  {
+   "path": "wave-virgo.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "Virgo (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-virgo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-virgo.jpg"
+   ]
+  },
+  {
+   "path": "wave-kagra.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "KAGRA (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-kagra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-kagra.jpg"
+   ]
+  },
+  {
+   "path": "wave-lisa.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "LISA (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-lisa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-lisa.jpg"
+   ]
+  },
+  {
+   "path": "wave-pathfinder.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "LISA Pathfinder (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-pathfinder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-pathfinder.jpg"
+   ]
+  },
+  {
+   "path": "wave-pulsars.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "Pulsar timing (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-pulsars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-pulsars.jpg"
+   ]
+  },
+  {
+   "path": "wave-weber.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "Weber’s bars (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-weber.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-weber.jpg"
+   ]
+  },
+  {
+   "path": "wave-gw150914.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "GW150914 (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-gw150914.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-gw150914.jpg"
+   ]
+  },
+  {
+   "path": "wave-gw170817.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "GW170817 (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-gw170817.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-gw170817.jpg"
+   ]
+  },
+  {
+   "path": "wave-gw190521.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "GW190521 (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-gw190521.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-gw190521.jpg"
+   ]
+  },
+  {
+   "path": "wave-gw231123.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "GW231123 (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-gw231123.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-gw231123.jpg"
+   ]
+  },
+  {
+   "path": "wave-gw250114.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "GW250114 (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-gw250114.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-gw250114.jpg"
+   ]
+  },
+  {
+   "path": "wave-hulse.jpg",
+   "section": "Gravitational Waves and Interferometers",
+   "subject": "Hulse–Taylor pulsar (one photograph, this subject only)",
+   "exhibit": "Gravitational Waves and Interferometers",
+   "folder": "(site root)",
+   "filename": "wave-hulse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wave-hulse.jpg"
    ]
   },
   {

@@ -190,7 +190,7 @@ T(r'^cosmos-first-orbital-launches', [F.rocket], [F.satellite, F.flag, F.globe],
 T(r'^lib-best-selling-books', [F.shelf], [F.openbook, F.book, F.quill], [F.frame]),  # T33-P3 Wing 08
  T(r'^earth-summits', [F.mountain], [F.globe, F.compass, F.pine], [F.frame]),  # T33-P3 Wing 10
  T(r'^destinations', [F.globe], [F.compass, F.ship, F.mapscroll], [F.frame]),  # T33-P2 Wing 18
- T(r'solar|astral|planetary-rings|lagrange', [F.planet], [F.telescope, F.globe, F.satellite], [F.star_deco]),
+ T(r'solar|astral|planetary-rings|lagrange|gravitational', [F.planet], [F.telescope, F.globe, F.satellite], [F.star_deco]),
  T(r'milky-way', [F.astrolabe], [F.planet, F.star_deco, F.satellite], [F.star_deco]),
  T(r'observatory|cosmic|scale', [F.telescope], [F.planet, F.satellite, F.astrolabe], [F.star_deco]),
  T(r'map|atlas|expedition|journeys|departures|breadth|crossroads|connections', [F.globe], [F.mapscroll, F.compass, F.binoculars, F.flag], [F.frame]),
