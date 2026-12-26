@@ -143,9 +143,9 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Switch between visible light, infrared, radio and gamma rays", "Add dark matter until the model matches the measured star speeds", "Turn the Sun back along its orbit to the end of the dinosaurs and beyond"]
   },
   "observatory.html": {
-    wing: 1, title: "The Observatory · Telescope and 88 Constellations",
-    summary: "An art-deco observatory hall with a planetarium dome, a controllable telescope and a case card for each of the 88 IAU constellations.",
-    youWill: ["Aim the telescope and open a constellation card", "Turn the planetarium dome by hemisphere and season", "Read the brightest stars and a Messier selection"]
+    wing: 1, title: "The Observatory",
+    summary: "A round hall under a steel dome, with a brass refractor on an equatorial mount. The sky outside is real: 15,544 catalogue stars, the 88 constellations and the planets, for any latitude and date.",
+    youWill: ["Set the latitude, date and hour and watch the dome turn", "Open any of the 88 constellations or 21 observatories", "Turn up the city lights and count the stars that vanish"]
   },
 
   // (wing numbers follow scripts/campus_map.py)

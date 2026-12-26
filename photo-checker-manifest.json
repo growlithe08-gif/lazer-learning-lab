@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T00:45:57.000Z",
+ "generatedAt": "2026-12-26T08:41:05.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15713,
+  "required": 15822,
   "found": 0,
-  "missing": 15713,
+  "missing": 15822,
   "invalid": 0,
   "planned": 0
  },
@@ -155,6 +155,13 @@
    "total": 20,
    "found": 0,
    "missing": 20,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Observatory": {
+   "total": 109,
+   "found": 0,
+   "missing": 109,
    "invalid": 0,
    "planned": 0
   },
@@ -208371,6 +208378,1423 @@
    "status": "missing",
    "acceptedPaths": [
     "milky-m33.jpg"
+   ]
+  },
+  {
+   "path": "sky-and.jpg",
+   "section": "The Observatory",
+   "subject": "Andromeda (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-and.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-and.jpg"
+   ]
+  },
+  {
+   "path": "sky-ant.jpg",
+   "section": "The Observatory",
+   "subject": "Antlia (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ant.jpg"
+   ]
+  },
+  {
+   "path": "sky-aps.jpg",
+   "section": "The Observatory",
+   "subject": "Apus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-aps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-aps.jpg"
+   ]
+  },
+  {
+   "path": "sky-aqr.jpg",
+   "section": "The Observatory",
+   "subject": "Aquarius (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-aqr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-aqr.jpg"
+   ]
+  },
+  {
+   "path": "sky-aql.jpg",
+   "section": "The Observatory",
+   "subject": "Aquila (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-aql.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-aql.jpg"
+   ]
+  },
+  {
+   "path": "sky-ara.jpg",
+   "section": "The Observatory",
+   "subject": "Ara (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ara.jpg"
+   ]
+  },
+  {
+   "path": "sky-ari.jpg",
+   "section": "The Observatory",
+   "subject": "Aries (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ari.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ari.jpg"
+   ]
+  },
+  {
+   "path": "sky-aur.jpg",
+   "section": "The Observatory",
+   "subject": "Auriga (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-aur.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-aur.jpg"
+   ]
+  },
+  {
+   "path": "sky-boo.jpg",
+   "section": "The Observatory",
+   "subject": "Boötes (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-boo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-boo.jpg"
+   ]
+  },
+  {
+   "path": "sky-cae.jpg",
+   "section": "The Observatory",
+   "subject": "Caelum (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cae.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cae.jpg"
+   ]
+  },
+  {
+   "path": "sky-cam.jpg",
+   "section": "The Observatory",
+   "subject": "Camelopardalis (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cam.jpg"
+   ]
+  },
+  {
+   "path": "sky-cnc.jpg",
+   "section": "The Observatory",
+   "subject": "Cancer (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cnc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cnc.jpg"
+   ]
+  },
+  {
+   "path": "sky-cvn.jpg",
+   "section": "The Observatory",
+   "subject": "Canes Venatici (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cvn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cvn.jpg"
+   ]
+  },
+  {
+   "path": "sky-cma.jpg",
+   "section": "The Observatory",
+   "subject": "Canis Major (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cma.jpg"
+   ]
+  },
+  {
+   "path": "sky-cmi.jpg",
+   "section": "The Observatory",
+   "subject": "Canis Minor (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cmi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cmi.jpg"
+   ]
+  },
+  {
+   "path": "sky-cap.jpg",
+   "section": "The Observatory",
+   "subject": "Capricornus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cap.jpg"
+   ]
+  },
+  {
+   "path": "sky-car.jpg",
+   "section": "The Observatory",
+   "subject": "Carina (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-car.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-car.jpg"
+   ]
+  },
+  {
+   "path": "sky-cas.jpg",
+   "section": "The Observatory",
+   "subject": "Cassiopeia (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cas.jpg"
+   ]
+  },
+  {
+   "path": "sky-cen.jpg",
+   "section": "The Observatory",
+   "subject": "Centaurus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cen.jpg"
+   ]
+  },
+  {
+   "path": "sky-cep.jpg",
+   "section": "The Observatory",
+   "subject": "Cepheus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cep.jpg"
+   ]
+  },
+  {
+   "path": "sky-cet.jpg",
+   "section": "The Observatory",
+   "subject": "Cetus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cet.jpg"
+   ]
+  },
+  {
+   "path": "sky-cha.jpg",
+   "section": "The Observatory",
+   "subject": "Chamaeleon (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cha.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cha.jpg"
+   ]
+  },
+  {
+   "path": "sky-cir.jpg",
+   "section": "The Observatory",
+   "subject": "Circinus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cir.jpg"
+   ]
+  },
+  {
+   "path": "sky-col.jpg",
+   "section": "The Observatory",
+   "subject": "Columba (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-col.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-col.jpg"
+   ]
+  },
+  {
+   "path": "sky-com.jpg",
+   "section": "The Observatory",
+   "subject": "Coma Berenices (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-com.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-com.jpg"
+   ]
+  },
+  {
+   "path": "sky-cra.jpg",
+   "section": "The Observatory",
+   "subject": "Corona Australis (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cra.jpg"
+   ]
+  },
+  {
+   "path": "sky-crb.jpg",
+   "section": "The Observatory",
+   "subject": "Corona Borealis (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-crb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-crb.jpg"
+   ]
+  },
+  {
+   "path": "sky-crv.jpg",
+   "section": "The Observatory",
+   "subject": "Corvus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-crv.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-crv.jpg"
+   ]
+  },
+  {
+   "path": "sky-crt.jpg",
+   "section": "The Observatory",
+   "subject": "Crater (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-crt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-crt.jpg"
+   ]
+  },
+  {
+   "path": "sky-cru.jpg",
+   "section": "The Observatory",
+   "subject": "Crux (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cru.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cru.jpg"
+   ]
+  },
+  {
+   "path": "sky-cyg.jpg",
+   "section": "The Observatory",
+   "subject": "Cygnus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-cyg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-cyg.jpg"
+   ]
+  },
+  {
+   "path": "sky-del.jpg",
+   "section": "The Observatory",
+   "subject": "Delphinus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-del.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-del.jpg"
+   ]
+  },
+  {
+   "path": "sky-dor.jpg",
+   "section": "The Observatory",
+   "subject": "Dorado (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-dor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-dor.jpg"
+   ]
+  },
+  {
+   "path": "sky-dra.jpg",
+   "section": "The Observatory",
+   "subject": "Draco (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-dra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-dra.jpg"
+   ]
+  },
+  {
+   "path": "sky-equ.jpg",
+   "section": "The Observatory",
+   "subject": "Equuleus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-equ.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-equ.jpg"
+   ]
+  },
+  {
+   "path": "sky-eri.jpg",
+   "section": "The Observatory",
+   "subject": "Eridanus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-eri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-eri.jpg"
+   ]
+  },
+  {
+   "path": "sky-for.jpg",
+   "section": "The Observatory",
+   "subject": "Fornax (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-for.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-for.jpg"
+   ]
+  },
+  {
+   "path": "sky-gem.jpg",
+   "section": "The Observatory",
+   "subject": "Gemini (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-gem.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-gem.jpg"
+   ]
+  },
+  {
+   "path": "sky-gru.jpg",
+   "section": "The Observatory",
+   "subject": "Grus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-gru.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-gru.jpg"
+   ]
+  },
+  {
+   "path": "sky-her.jpg",
+   "section": "The Observatory",
+   "subject": "Hercules (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-her.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-her.jpg"
+   ]
+  },
+  {
+   "path": "sky-hor.jpg",
+   "section": "The Observatory",
+   "subject": "Horologium (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-hor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-hor.jpg"
+   ]
+  },
+  {
+   "path": "sky-hya.jpg",
+   "section": "The Observatory",
+   "subject": "Hydra (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-hya.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-hya.jpg"
+   ]
+  },
+  {
+   "path": "sky-hyi.jpg",
+   "section": "The Observatory",
+   "subject": "Hydrus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-hyi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-hyi.jpg"
+   ]
+  },
+  {
+   "path": "sky-ind.jpg",
+   "section": "The Observatory",
+   "subject": "Indus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ind.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ind.jpg"
+   ]
+  },
+  {
+   "path": "sky-lac.jpg",
+   "section": "The Observatory",
+   "subject": "Lacerta (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lac.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lac.jpg"
+   ]
+  },
+  {
+   "path": "sky-leo.jpg",
+   "section": "The Observatory",
+   "subject": "Leo (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-leo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-leo.jpg"
+   ]
+  },
+  {
+   "path": "sky-lmi.jpg",
+   "section": "The Observatory",
+   "subject": "Leo Minor (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lmi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lmi.jpg"
+   ]
+  },
+  {
+   "path": "sky-lep.jpg",
+   "section": "The Observatory",
+   "subject": "Lepus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lep.jpg"
+   ]
+  },
+  {
+   "path": "sky-lib.jpg",
+   "section": "The Observatory",
+   "subject": "Libra (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lib.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lib.jpg"
+   ]
+  },
+  {
+   "path": "sky-lup.jpg",
+   "section": "The Observatory",
+   "subject": "Lupus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lup.jpg"
+   ]
+  },
+  {
+   "path": "sky-lyn.jpg",
+   "section": "The Observatory",
+   "subject": "Lynx (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lyn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lyn.jpg"
+   ]
+  },
+  {
+   "path": "sky-lyr.jpg",
+   "section": "The Observatory",
+   "subject": "Lyra (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lyr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lyr.jpg"
+   ]
+  },
+  {
+   "path": "sky-men.jpg",
+   "section": "The Observatory",
+   "subject": "Mensa (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-men.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-men.jpg"
+   ]
+  },
+  {
+   "path": "sky-mic.jpg",
+   "section": "The Observatory",
+   "subject": "Microscopium (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-mic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-mic.jpg"
+   ]
+  },
+  {
+   "path": "sky-mon.jpg",
+   "section": "The Observatory",
+   "subject": "Monoceros (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-mon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-mon.jpg"
+   ]
+  },
+  {
+   "path": "sky-mus.jpg",
+   "section": "The Observatory",
+   "subject": "Musca (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-mus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-mus.jpg"
+   ]
+  },
+  {
+   "path": "sky-nor.jpg",
+   "section": "The Observatory",
+   "subject": "Norma (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-nor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-nor.jpg"
+   ]
+  },
+  {
+   "path": "sky-oct.jpg",
+   "section": "The Observatory",
+   "subject": "Octans (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-oct.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-oct.jpg"
+   ]
+  },
+  {
+   "path": "sky-oph.jpg",
+   "section": "The Observatory",
+   "subject": "Ophiuchus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-oph.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-oph.jpg"
+   ]
+  },
+  {
+   "path": "sky-ori.jpg",
+   "section": "The Observatory",
+   "subject": "Orion (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ori.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ori.jpg"
+   ]
+  },
+  {
+   "path": "sky-pav.jpg",
+   "section": "The Observatory",
+   "subject": "Pavo (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-pav.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-pav.jpg"
+   ]
+  },
+  {
+   "path": "sky-peg.jpg",
+   "section": "The Observatory",
+   "subject": "Pegasus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-peg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-peg.jpg"
+   ]
+  },
+  {
+   "path": "sky-per.jpg",
+   "section": "The Observatory",
+   "subject": "Perseus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-per.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-per.jpg"
+   ]
+  },
+  {
+   "path": "sky-phe.jpg",
+   "section": "The Observatory",
+   "subject": "Phoenix (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-phe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-phe.jpg"
+   ]
+  },
+  {
+   "path": "sky-pic.jpg",
+   "section": "The Observatory",
+   "subject": "Pictor (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-pic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-pic.jpg"
+   ]
+  },
+  {
+   "path": "sky-psc.jpg",
+   "section": "The Observatory",
+   "subject": "Pisces (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-psc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-psc.jpg"
+   ]
+  },
+  {
+   "path": "sky-psa.jpg",
+   "section": "The Observatory",
+   "subject": "Piscis Austrinus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-psa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-psa.jpg"
+   ]
+  },
+  {
+   "path": "sky-pup.jpg",
+   "section": "The Observatory",
+   "subject": "Puppis (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-pup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-pup.jpg"
+   ]
+  },
+  {
+   "path": "sky-pyx.jpg",
+   "section": "The Observatory",
+   "subject": "Pyxis (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-pyx.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-pyx.jpg"
+   ]
+  },
+  {
+   "path": "sky-ret.jpg",
+   "section": "The Observatory",
+   "subject": "Reticulum (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ret.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ret.jpg"
+   ]
+  },
+  {
+   "path": "sky-sge.jpg",
+   "section": "The Observatory",
+   "subject": "Sagitta (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sge.jpg"
+   ]
+  },
+  {
+   "path": "sky-sgr.jpg",
+   "section": "The Observatory",
+   "subject": "Sagittarius (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sgr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sgr.jpg"
+   ]
+  },
+  {
+   "path": "sky-sco.jpg",
+   "section": "The Observatory",
+   "subject": "Scorpius (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sco.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sco.jpg"
+   ]
+  },
+  {
+   "path": "sky-scl.jpg",
+   "section": "The Observatory",
+   "subject": "Sculptor (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-scl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-scl.jpg"
+   ]
+  },
+  {
+   "path": "sky-sct.jpg",
+   "section": "The Observatory",
+   "subject": "Scutum (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sct.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sct.jpg"
+   ]
+  },
+  {
+   "path": "sky-ser.jpg",
+   "section": "The Observatory",
+   "subject": "Serpens (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ser.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ser.jpg"
+   ]
+  },
+  {
+   "path": "sky-sex.jpg",
+   "section": "The Observatory",
+   "subject": "Sextans (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sex.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sex.jpg"
+   ]
+  },
+  {
+   "path": "sky-tau.jpg",
+   "section": "The Observatory",
+   "subject": "Taurus (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-tau.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-tau.jpg"
+   ]
+  },
+  {
+   "path": "sky-tel.jpg",
+   "section": "The Observatory",
+   "subject": "Telescopium (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-tel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-tel.jpg"
+   ]
+  },
+  {
+   "path": "sky-tri.jpg",
+   "section": "The Observatory",
+   "subject": "Triangulum (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-tri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-tri.jpg"
+   ]
+  },
+  {
+   "path": "sky-tra.jpg",
+   "section": "The Observatory",
+   "subject": "Triangulum Australe (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-tra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-tra.jpg"
+   ]
+  },
+  {
+   "path": "sky-tuc.jpg",
+   "section": "The Observatory",
+   "subject": "Tucana (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-tuc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-tuc.jpg"
+   ]
+  },
+  {
+   "path": "sky-uma.jpg",
+   "section": "The Observatory",
+   "subject": "Ursa Major (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-uma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-uma.jpg"
+   ]
+  },
+  {
+   "path": "sky-umi.jpg",
+   "section": "The Observatory",
+   "subject": "Ursa Minor (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-umi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-umi.jpg"
+   ]
+  },
+  {
+   "path": "sky-vel.jpg",
+   "section": "The Observatory",
+   "subject": "Vela (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-vel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-vel.jpg"
+   ]
+  },
+  {
+   "path": "sky-vir.jpg",
+   "section": "The Observatory",
+   "subject": "Virgo (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-vir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-vir.jpg"
+   ]
+  },
+  {
+   "path": "sky-vol.jpg",
+   "section": "The Observatory",
+   "subject": "Volans (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-vol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-vol.jpg"
+   ]
+  },
+  {
+   "path": "sky-vul.jpg",
+   "section": "The Observatory",
+   "subject": "Vulpecula (the constellation) (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-vul.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-vul.jpg"
+   ]
+  },
+  {
+   "path": "sky-maunakea.jpg",
+   "section": "The Observatory",
+   "subject": "Maunakea Observatories (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-maunakea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-maunakea.jpg"
+   ]
+  },
+  {
+   "path": "sky-alma.jpg",
+   "section": "The Observatory",
+   "subject": "ALMA (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-alma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-alma.jpg"
+   ]
+  },
+  {
+   "path": "sky-paranal.jpg",
+   "section": "The Observatory",
+   "subject": "Paranal Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-paranal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-paranal.jpg"
+   ]
+  },
+  {
+   "path": "sky-rubin.jpg",
+   "section": "The Observatory",
+   "subject": "Vera C. Rubin Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-rubin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-rubin.jpg"
+   ]
+  },
+  {
+   "path": "sky-elt.jpg",
+   "section": "The Observatory",
+   "subject": "Extremely Large Telescope (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-elt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-elt.jpg"
+   ]
+  },
+  {
+   "path": "sky-lapalma.jpg",
+   "section": "The Observatory",
+   "subject": "Roque de los Muchachos (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-lapalma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-lapalma.jpg"
+   ]
+  },
+  {
+   "path": "sky-salt.jpg",
+   "section": "The Observatory",
+   "subject": "Southern African Large Telescope (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-salt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-salt.jpg"
+   ]
+  },
+  {
+   "path": "sky-meerkat.jpg",
+   "section": "The Observatory",
+   "subject": "MeerKAT (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-meerkat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-meerkat.jpg"
+   ]
+  },
+  {
+   "path": "sky-siding.jpg",
+   "section": "The Observatory",
+   "subject": "Siding Spring Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-siding.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-siding.jpg"
+   ]
+  },
+  {
+   "path": "sky-xinglong.jpg",
+   "section": "The Observatory",
+   "subject": "Xinglong Station (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-xinglong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-xinglong.jpg"
+   ]
+  },
+  {
+   "path": "sky-fast.jpg",
+   "section": "The Observatory",
+   "subject": "FAST (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-fast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-fast.jpg"
+   ]
+  },
+  {
+   "path": "sky-hanle.jpg",
+   "section": "The Observatory",
+   "subject": "Indian Astronomical Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-hanle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-hanle.jpg"
+   ]
+  },
+  {
+   "path": "sky-southpole.jpg",
+   "section": "The Observatory",
+   "subject": "South Pole Telescope (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-southpole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-southpole.jpg"
+   ]
+  },
+  {
+   "path": "sky-sofia.jpg",
+   "section": "The Observatory",
+   "subject": "SOFIA (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-sofia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-sofia.jpg"
+   ]
+  },
+  {
+   "path": "sky-palomar.jpg",
+   "section": "The Observatory",
+   "subject": "Palomar Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-palomar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-palomar.jpg"
+   ]
+  },
+  {
+   "path": "sky-wilson.jpg",
+   "section": "The Observatory",
+   "subject": "Mount Wilson Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-wilson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-wilson.jpg"
+   ]
+  },
+  {
+   "path": "sky-yerkes.jpg",
+   "section": "The Observatory",
+   "subject": "Yerkes Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-yerkes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-yerkes.jpg"
+   ]
+  },
+  {
+   "path": "sky-greenwich.jpg",
+   "section": "The Observatory",
+   "subject": "Royal Observatory, Greenwich (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-greenwich.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-greenwich.jpg"
+   ]
+  },
+  {
+   "path": "sky-griffith.jpg",
+   "section": "The Observatory",
+   "subject": "Griffith Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-griffith.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-griffith.jpg"
+   ]
+  },
+  {
+   "path": "sky-jantar.jpg",
+   "section": "The Observatory",
+   "subject": "Jantar Mantar, Jaipur (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-jantar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-jantar.jpg"
+   ]
+  },
+  {
+   "path": "sky-ulughbeg.jpg",
+   "section": "The Observatory",
+   "subject": "Ulugh Beg Observatory (one photograph, this subject only)",
+   "exhibit": "The Observatory",
+   "folder": "(site root)",
+   "filename": "sky-ulughbeg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sky-ulughbeg.jpg"
    ]
   },
   {

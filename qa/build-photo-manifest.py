@@ -58,6 +58,8 @@ for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={}
     add('solar-%s.jpg'%_id,'The Solar System',_nm+' (one photograph, this world only)','The Solar System')
 for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./galaxy-data.js');console.log(JSON.stringify(window.LLL_MILKYWAY.items.map(b=>[b.id,b.name])))"])):
     add('milky-%s.jpg'%_id,'The Milky Way',_nm+' (one photograph or telescope image, this subject only)','The Milky Way')
+for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./observatory-data.js');require('./sky-constellations-data.js');const c=window.LLL_SKYCON;console.log(JSON.stringify(Object.keys(c).map(k=>[k.toLowerCase(),c[k].n+' (the constellation)']).concat(window.LLL_OBSERVE.obs.map(b=>[b.id,b.name]))))"])):
+    add('sky-%s.jpg'%_id,'The Observatory',_nm+' (one photograph, this subject only)','The Observatory')
 # T8cz: one tail-fin-logo slot per airline (aircraft-airlines.html)
 _al=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');const c={window:{}};vm.createContext(c);for(const f of ['aviation-data.js','airlines-directory-data.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);const D=c.window.LLL_AVIATION,X=c.window.LLL_AIR_X;console.log(JSON.stringify(D.airlines.map(a=>[a.id,a.name]).concat(X.fresh.map(a=>[a.id,a.name]))))"]))
 for _id,_nm in _al:

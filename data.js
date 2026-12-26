@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Observatory is rebuilt as a round hall under a riveted steel dome. Set a latitude, a date and an hour, and the dome, the slit and a brass telescope on an equatorial mount turn to the real sky: 15,544 stars from the Hipparcos catalogue, the Milky Way, the Moon and five planets.",
+      "All 88 constellations have new cards with their genitive, code, size, the latitudes that see them, their brightest star, Messier objects, and who drew them and when. Their stars, figures and official borders now come from published catalogues, replacing positions that were typed by hand.",
+      "The Observatory also has 21 observatories from Samarkand to the South Pole, six astronomers, a star chart you can drag, a skyglow slider from the darkest sites to a city centre, a lens-or-mirror lab, a twinkling-star demonstration and the full Messier list.",
+      "The room builds up in five stages, and a small refractor comes apart. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Milky Way is rebuilt as a room you can walk through. A barred spiral hangs over a slate basin with its arms drawn from a 2019 survey of young stars, 157 catalogued star clusters around it, and a lamp that marks the Sun.",
       "A wavelength switcher shows the galaxy and the band across our sky in visible light, infrared, radio and gamma rays, with the two Fermi bubbles. It explains why ordinary telescopes cannot see through the dust to the centre.",
       "In the missing-pull lab you add dark matter until the curve meets 38 measured star speeds. A cosmic-year slider moves the Sun back along its orbit to the end of the dinosaurs, the Cambrian and the birth of the Solar System.",

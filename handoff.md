@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T43.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T44.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 02 in the briefs, The Milky Way, is finished (T43).** Its brief has no companion room; the earlier note that it had one was wrong. The nearest companion, on dark matter and the cosmic microwave background, belongs to the later Wing 15 Room 03 brief. The next batch waits for the user's go-ahead.
+**Wing 01 Room 03 in the briefs, The Observatory, is finished (T44).** Its brief has no companion room. The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -24,9 +24,11 @@ A museum website for students and families that feels made by a professional stu
 | T41 | Study Room (12 carrels, check-in timer, flashcards, comparison with notes, progress shelf) and Exam Hall (24 desks, papers from the site's tables, marking, history); 15 new Wing 06 briefs filed |
 | T42 | The Solar System rebuilt as a walkable orrery (Wing 01 Room 01 and Wing 15 Room 01 briefs merged) and a new room, Orbits, Gaps and the Frost Line, as Wing 01 Room 02 |
 | T43 | The Milky Way rebuilt as a walkable room: measured arms, 157 real star clusters, four wavelengths, dark-matter lab, cosmic-year slider, 20 profiles and 7 people |
+| T44 | The Observatory rebuilt as a domed hall under a real sky: Hipparcos stars, IAU borders, 88 constellation cards, 21 observatories, skyglow, optics lab. Profile pictures in the Solar System and Milky Way rooms, which had never shown, are fixed |
 
 ## Files we are working on now
 None are half-finished.
+- **The Observatory:** `observatory.html`, `observatory.js`, `observatory-data.js` (observatories, people, dated discoveries, sources), `sky-catalogue-data.js` and `sky-constellations-data.js` (made by `scripts/t44/build_sky.js`), `sky-model.js` (time, horizon, planets, Moon, charts, Bortle), `room3d-dome.js`. Pictures: `assets/sky/*.webp` from `scripts/t44/draw_figures.js`; the Milky Way map from `scripts/t44/milky_way_map.py`; 109 photo slots `sky-<id>.jpg`. `sky-model.js` is ready for the later Constellations room (Wing 15 Room 07).
 - **The Milky Way:** `milky-way.html`, `milky-way.js`, `galaxy-data.js` (facts and sources), `galaxy-model.js` (arm fits, disc, bar, dust, sky drawing, rotation sums), `galaxy-clusters-data.js` (Harris clusters, Eilers speeds), `room3d-galaxy.js`. Pictures: `assets/milky/*.webp`, made by `node scripts/t43/draw_figures.js`; 20 photo slots `milky-<id>.jpg`.
 - **New shared part:** `room-dossiers.js` (search, kinds, profile card with numbered sources). Use it for later rooms.
 - **Solar System:** `solar-system.html`, `solar-system.js`, `solar-data.js` (33 profiles, 43 mission dates, history, people, debates, sources), `room3d-orrery.js`.
@@ -36,7 +38,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 03 in the briefs, The Observatory.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 04 in the briefs, Scale of the Universe.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -49,23 +51,27 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The Milky Way:** a barred spiral over a slate basin with brass rings. Arms follow Reid and others (2019); "Arm lines" shows measured parts in gold and extended parts pale. 157 Harris clusters, a Sun marker that switches off, Sagittarius A*.
-- **Wavelength switcher:** visible light, infrared, radio, gamma rays with Fermi bubbles. It changes the model, the long sky wall and the sky strip on the page.
-- **The missing pull:** 38 measured speeds against stars and gas alone, with a slider for the dark halo, in the room and as a chart with a table.
-- **Cosmic year:** the Sun moves back along its orbit to five dated moments; lap length 212, 225 or 240 million years.
-- **Also in the room:** neighbours on one scale, the star S2 round the black hole, a layer model that comes apart, five build stages, a docent.
-- **Below it:** search, 20 profiles, 7 people, ranges, history, four open questions, 30 sources.
-- The room's opening line now says light needs almost 90,000 years to cross the bright disc (it said 100,000). `milky-way-galaxy.js`, with its invented arms, is removed. What's New has four new lines.
+- **The Observatory:** a round hall under a riveted dome whose slit opens and turns, with a brass refractor on an equatorial mount that follows the chosen constellation at any latitude. Latitude, date (1950 to 2049), hour, clock drive, stick figures, official borders, names, solid, see-through or no dome.
+- **Real sky:** 15,544 Hipparcos stars to magnitude 7, IAU borders, 110 Messier objects, the Milky Way, the Moon and five planets. This replaces hand-typed positions, some of which were marked provisional.
+- **Also in the room:** two cutaway telescopes with light rays, a bar chart of 14 observatory heights, a town that lights up with the Bortle class, a small refractor that comes apart, five build stages, a docent.
+- **Below it:** a star chart to drag, with the star-hop from Orion's Belt; the skyglow picture and star count; 88 constellations, 21 observatories and 6 people; a lens-or-mirror lab; a seeing and adaptive-optics drawing; a map; the ten brightest stars; Messier's list; history; open questions.
+- **Fixed in older rooms:** profile pictures in The Solar System (T42) and The Milky Way (T43) had zero height and never showed. `solar-room.css` now gives the frame a size. Earlier checks missed this because they looked for errors and overflow, not for the picture itself.
+- Ten replaced files are removed (old scope, station, sprites, dome and Griffith scripts and styles) with their builder `qa/constellation-stars.py`. What's New has four new lines.
 
 ## What was checked
 All on 26 Dec 2026.
 - **Every page:** 297 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, unlinked photos 0, competitions OK. Photo-label leaks 0 on public pages, static and in the browser; the one hit is `photo-checker.html`, the curators' own tool.
-- **The Milky Way at both widths:** all 27 cards opened with no blank or broken value; search by name, alias and Persian script; four wavelengths; all six dates and five slider positions; lap length; dark-halo slider at six values. Every control under the room is 44 px or taller. Text contrast at least 4.5:1.
-- **Walking:** works without a click on a phone-size screen; all 8 stops can be reached. Every camera view was looked at with reduced motion on.
-- **Figures** were compared with the saved source texts. Light-year conversions were recalculated.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 295 pages), unlinked photos 0, competitions OK.
+- **The Observatory at both widths:** all 115 cards opened with no blank or broken value; search by name, code, star, country and Chinese script; places, dates, hours and a refused date; Bortle classes; three telescope types; seeing; map pins; Messier list; keyboard on the chart. Every control under the room is 44 px or taller. Text contrast at least 4.5:1.
+- **Walking:** works without a click on a phone-size screen; all 7 stops can be reached. The views were looked at with reduced motion on.
+- **The sky:** the Sun at the 2026 equinox, the Moon beside the Sun at the eclipse of 12 August 2026, and Jupiter beside Saturn on 21 December 2020 all come out right. The 3D telescope pointed within 0.1° of the calculated direction in seven tests from 78° south to 78° north.
+- **The catalogue against the museum's older tables:** the borders give the listed area for 87 constellations (the 88th holds the pole, where that sum does not work); 109 of 110 Messier objects fall in the same constellation, and M102 is the disputed one.
+- **Profile pictures** measured and looked at in all three astronomy rooms, at both widths.
 
 ## What failed, or is not verified
+- **Observatory sky:** positions are for the year 2000, about a third of a degree from today's. The Moon is a rough sum, good to about its own width. Skyglow colours, the Milky Way's brightness and the seeing drawing are drawn by eye. The catalogue stops at magnitude 7, so Bortle classes 1 and 2 show too few stars.
+- **Not re-read in T44:** star tales, pronunciations and star patterns for the constellations come from the museum's older files, and the cards show no source for them. Observatory facts rest mostly on Wikipedia, as the source lists show.
+- **M102** is disputed; the chart follows the lists that place it in Draco.
 - **Milky Way model:** arm shapes beyond the measured part are the same curves carried on. Single stars are random. The colours, brightness and dust clumps are drawn by eye. The sky wall is worked out from the model and is not a photograph.
 - **Rotation lab** treats the disc as a ball and uses one halo shape, so its best fit (about 900 billion Suns) is a teaching figure and differs from the published 725 billion.
 - **Cosmic year** assumes a circular orbit at one speed and leaves the arms where they are today.
@@ -89,7 +95,7 @@ All on 26 Dec 2026.
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
 
-1. **Wing 01 Room 03 in the briefs, The Observatory,** then the other room-by-room briefs, in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
+1. **Wing 01 Room 04 in the briefs, Scale of the Universe,** then the other room-by-room briefs, in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Wing 01:** Meteor Showers in the Zeus profile layout (nine showers, parent body, peak date, ZHR, speed, radiant, interactive zenith-hour sky dome, captioned figure under each paragraph), and a new bonus room, Planetary Rings and Shepherd Moons (`2026-12-25-airport-first-meteor-rings-brief.md`).
 3. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 4. **Other rooms:** Michelin, Makers and Moments, Time Machine.
@@ -127,6 +133,7 @@ What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0
 - **Dictionary:** never write the full output of `qa/t25/build-dict.js`; it would change 220 animal entries.
 
 - **Light paper on a dark page:** site rules force `main p`, `main h3` and class-less buttons to pale text with `!important`. Give buttons a class and set paper ink with `!important`; check contrast by number.
+- **Profile pictures:** after making a room with cards, open one and measure the frame (`.ss-fig .hg-plate`), or look at it. A collapsed frame raises no error.
 - **`reach.js` needs `?gl=force`** in the page name, or it times out.
 - **Global CSS overrides button text colours:** a pressed state needs `!important`. **Photo frames:** `lll-smart-fit.js` sets their width inline (329 px on desktop); fit the figure to it.
 - **`rebuild_all.py --checks` seems stuck:** it is the slot check loading every page in turn. Run `rebuild_all.py`, then `qa/check-no-public-slots-dom.js 8798 <pages>` in four parts.
