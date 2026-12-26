@@ -63,7 +63,7 @@ All on 26 Dec 2026.
 - **Gates:** rebuild ok, integrity 0 problems, unlinked photos 0, competitions OK. Photo-label leaks 0 on public pages, static and in the browser; the one hit is `photo-checker.html`, the curators' own tool.
 - **The Milky Way at both widths:** all 27 cards opened with no blank or broken value; search by name, alias and Persian script; four wavelengths; all six dates and five slider positions; lap length; dark-halo slider at six values. Every control under the room is 44 px or taller. Text contrast at least 4.5:1.
 - **Walking:** works without a click on a phone-size screen; all 8 stops can be reached. Every camera view was looked at with reduced motion on.
-- **Figures** were compared with the saved source texts. Fermi's reach, Solar distance and light-year conversions were recalculated.
+- **Figures** were compared with the saved source texts. Light-year conversions were recalculated.
 
 ## What failed, or is not verified
 - **Milky Way model:** arm shapes beyond the measured part are the same curves carried on. Single stars are random. The colours, brightness and dust clumps are drawn by eye. The sky wall is worked out from the model and is not a photograph.
