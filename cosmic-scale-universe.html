@@ -3,65 +3,43 @@
 <head><script src="wing-entry-pre.js"></script><script src="lll-security.js"></script><script src="lll-universal.js"></script>
 <meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Scale of the Universe · Planck to Observable · Lazer Learning Lab</title>
-<meta name="description" content="Slide from the Planck length to the observable universe with a human in the middle.">
-<meta property="og:title" content="Scale of the Universe · Planck to Observable · Lazer Learning Lab">
-<meta property="og:description" content="Slide from the Planck length to the observable universe with a human in the middle.">
+<title>Scale of the Universe · Lazer Learning Lab</title>
+<meta name="description" content="A round hall with a ring that measures one power of ten at a time. Slide from the Planck length to the observable universe, compare any two of 42 things, and find out what “size” means for a proton, a wave or a galaxy.">
+<meta property="og:title" content="Scale of the Universe · Lazer Learning Lab">
+<meta property="og:description" content="A round hall with a ring that measures one power of ten at a time. Slide from the Planck length to the observable universe, compare any two of 42 things, and find out what “size” means for a proton, a wave or a galaxy.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lazer-learning-lab.netlify.app/cosmic-scale-universe.html">
 <script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
 <link rel="icon" href="favicon.svg"/>
 <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css"/>
 <link rel="stylesheet" href="museum-readability-immersion.css"/>
-<link rel="stylesheet" href="cosmic-scale-universe.css"/>
+<link rel="stylesheet" href="explorer.css"><link rel="stylesheet" href="lll3d.css"><link rel="stylesheet" href="quiet-rooms.css"><link rel="stylesheet" href="solar-room.css">
 <link rel="stylesheet" href="beam-high19.css"/>
-<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="scale-art.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
 <link rel="stylesheet" href="lll-t18.css">
 <script defer src="lll-t18.js"></script>
 </head>
 <body>
 <a class="site-skip-link" href="#main">Skip to content</a>
-<main id="main" class="legacy-page-main">
-  <a class="lll-wing-label" href="wing-experiences.html?wing=1" aria-label="Wing 01 · Cosmos &amp; Astronomy"><b>01</b><span>WING · Cosmos &amp; Astronomy</span></a>
-  <header class="csu-hero">
-    <p class="eyebrow">COSMOS · ORDERS OF MAGNITUDE</p>
-    <h1>From Planck length to the observable universe</h1>
-    <p class="lll-lede">Move the slider left toward the smallest length physics commonly discusses, or right toward the largest distance we can observe. The reference at the centre is a human scale (~1.7 m).</p>
-  </header>
+<main id="main" class="legacy-page-main"><a class="lll-wing-label" href="wing-experiences.html?wing=1" aria-label="Wing 01 · Cosmos &amp; Astronomy"><b>01</b><span>WING · Cosmos &amp; Astronomy</span></a><div class="qr eh ss" data-keep-ink>
+<h1>Scale of the Universe</h1>
+<p class="qr-lead ss-lede">The ring in the middle always measures one power of ten. Slide it from the smallest length in physics to the edge of everything we can see. You are close to the middle.</p>
+<div class="lllx-stage" id="su-stage"><canvas id="su-canvas" tabindex="0" role="application" aria-label="Scale of the Universe. Walk with the arrow keys or W A S D, or tap. Press E at an exhibit to use it."></canvas></div>
+<div class="qr-panel ss-clock" id="su-panel"></div>
+<p class="qr-small">Walk with the arrow keys or W A S D, hold Shift to run, drag to look around, scroll to zoom, or tap a place to go there. Q and E turn the camera. On the slider, Page Up and Page Down move one power of ten. Everything is also listed below.</p>
+<section class="qr-card-box" id="su-line" aria-labelledby="su-h1"><h2 id="su-h1">The whole ruler</h2><div id="su-ruler"></div></section>
+<section class="qr-card-box" id="su-ratio" aria-labelledby="su-h2"><h2 id="su-h2">Two things side by side</h2><p class="qr-lead">Pick any two. The sum behind the answer is shown underneath.</p><div id="su-compare"></div></section>
+<section class="qr-card-box" id="su-cards" aria-labelledby="su-h3"><h2 id="su-h3">42 things to measure by</h2><div class="ss-tools"><div class="ss-search"><label class="ss-lab" for="su-find">Search</label><input type="search" id="su-find" autocomplete="off" placeholder="Try atom, whale, galaxy or nano"></div><div id="su-kinds"></div></div><p class="qr-small" id="su-count" role="status"></p><div class="qr-stops ss-list" id="su-list"></div><article class="ss-profile" id="su-card" hidden></article></section>
+<section class="qr-card-box" id="su-mean" aria-labelledby="su-h4"><h2 id="su-h4">What does “size” mean?</h2><p class="qr-lead" id="su-s3">A golf ball has an edge. A proton has none, and the edge of the visible universe moves away while you measure it. So “size” can mean different things.</p><div id="su-size"></div></section>
+<section class="qr-card-box" id="su-matter" aria-labelledby="su-h5"><h2 id="su-h5">Everything has a wavelength</h2><p class="qr-lead" id="su-s4">Louis de Broglie suggested in 1924 that moving matter behaves like a wave. This wavelength changes with speed, so it is not the size of the thing itself.</p><div id="su-wave"></div></section>
+<section class="qr-card-box" id="su-names" aria-labelledby="su-h6"><h2 id="su-h6">Names for powers of ten</h2><p class="qr-lead" id="su-s5">The SI has 24 prefixes. Four of them joined on 18 November 2022, when scientists needed names for even larger and smaller numbers.</p><div id="su-prefix"></div></section>
+<section class="qr-card-box" id="su-past" aria-labelledby="su-h7"><h2 id="su-h7">How people learned to measure it</h2><p class="qr-lead" id="su-s6">Nobody can stretch a tape to a star. Each method reaches a little farther than the last one and is checked against it, like the rungs of a ladder.</p><div id="su-history"></div></section>
+<section class="qr-card-box" id="su-open" aria-labelledby="su-h8"><h2 id="su-h8">Open questions</h2><div class="ss-debs" id="su-debates"></div></section>
+<section class="qr-card-box" id="su-made" aria-labelledby="su-h9" hidden><h2 id="su-h9">How the room was made</h2><p>Sizes and gaps inside the ring follow the numbers on the cards. Lines and small end points on the distance models are drawn thicker than they should be, so that you can see them. The colours are invented where nothing has a colour.</p><div class="qr-panel ss-made" id="su-build" hidden></div></section>
+<section class="qr-card-box" aria-labelledby="su-h10"><h2 id="su-h10">Sources</h2><details class="qr-det"><summary>All sources for this room</summary><ol class="ss-src" id="su-src"></ol></details><p class="qr-small">Read 26 December 2026. Models and animations are toy-style interpretations and not 1:1 with real life.</p></section>
+<p class="qr-small">Also in this wing: <a href="milky-way.html">The Milky Way</a>, <a href="solar-system.html">The Solar System</a> and <a href="cosmos-largest-stars.html">Largest Stars</a>.</p></div></main>
 
-  <section class="csu-stage" aria-label="Scale slider">
-    <div class="csu-readout" aria-live="polite">
-      <p class="csu-name" id="csu-name">Human (reference)</p>
-      <p class="csu-size" id="csu-size">1.7 m</p>
-      <p class="csu-vs" id="csu-vs"></p>
-      <p class="csu-log" id="csu-log"></p>
-    </div>
-
-    <div class="csu-view" aria-hidden="true">
-      <div class="csu-orbwrap"><div class="csu-orb" id="csu-orb"></div><span id="csu-orb-label">selection</span></div>
-      <img class="csu-human sa-bl" src="assets/t23/scale/human.webp" width="109" height="100" alt="Clay explorer, the 1.7 metre human reference">
-      <span class="csu-you">You · 1.7 m</span>
-    </div>
-    <div id="csu-compare" class="csu-compare" aria-live="polite"></div>
-
-    <label class="csu-slider-label" for="csu-slider">Scale · left smaller · right larger · the human is in the middle</label>
-    <input type="range" id="csu-slider" aria-describedby="csu-vs"/>
-    <div class="csu-track" aria-hidden="true"><div class="csu-dots" id="csu-dots"></div><div class="csu-marker" id="csu-marker"></div></div>
-    <div class="csu-axis" aria-hidden="true"><span>Planck length</span><span>Atom</span><span>Human</span><span>Earth</span><span>Observable universe</span></div>
-
-    <h2 class="csu-h">Landmarks on the way</h2>
-    <div class="csu-chips" id="csu-chips"></div>
-    <p class="csu-note">Sizes are rounded teaching values. The axis is logarithmic, split at the human: the left half runs from the Planck length (10⁻³⁵ m) up to 1.7 m, the right half from 1.7 m up to the observable universe (≈10²⁷ m). The picture above is only a visual hint; true ratios are far larger than any screen can show. The Planck length is a theoretical scale, not a measured object size.</p>
-  </section>
-
-  <section class="csu-links">
-    <a href="solar-system.html">The Solar System</a>
-    <a href="map.html?view=astral">Astral View</a>
-    <a href="fact-or-fiction.html">Fact or Fiction</a>
-  </section>
-</main>
-
-<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="scale-art.js"></script><script src="cosmic-scale-universe.js"></script>
+<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="scale-art.js"></script>
 <script src="room-descriptions.js"></script>
 <script defer src="room-descriptions-render.js"></script>
 <script src="beam-config.js"></script>
@@ -69,7 +47,7 @@
 <script defer src="beam-index-lazy.js"></script>
 
 <script defer src="lab-assistant.js"></script>
-<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>21 Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>21 Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script src="lll-iso.js"></script><script defer src="explorer-core.js"></script><script defer src="lll-roam-light.js"></script><script defer src="explorer-roam.js"></script><script defer src="lll3d.js"></script><script defer src="explorer-avatar.js"></script><script defer src="world-map-data.js"></script><script defer src="galaxy-clusters-data.js"></script><script defer src="galaxy-model.js"></script><script defer src="scale-data.js"></script><script defer src="quiet-panel.js"></script><script defer src="room-dossiers.js"></script><script defer src="room3d-quiet.js"></script><script defer src="room3d-globes.js"></script><script defer src="room3d-scale.js"></script><script defer src="cosmic-scale-universe.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
 <script defer src="lll-t8ds-edges.js"></script>
 <script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script><script defer src="campus-map.js"></script><script defer src="room-hooks.js"></script><script defer src="wing-scenes.js"></script><script defer src="wing-entry.js"></script></body>
 </html>

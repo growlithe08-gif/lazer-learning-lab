@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T08:41:05.000Z",
+ "generatedAt": "2026-12-26T14:05:50.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15822,
+  "required": 15864,
   "found": 0,
-  "missing": 15822,
+  "missing": 15864,
   "invalid": 0,
   "planned": 0
  },
@@ -141,6 +141,13 @@
    "total": 335,
    "found": 0,
    "missing": 335,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Scale of the Universe": {
+   "total": 42,
+   "found": 0,
+   "missing": 42,
    "invalid": 0,
    "planned": 0
   },
@@ -209795,6 +209802,552 @@
    "status": "missing",
    "acceptedPaths": [
     "sky-ulughbeg.jpg"
+   ]
+  },
+  {
+   "path": "scale-planck.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Planck length (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-planck.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-planck.jpg"
+   ]
+  },
+  {
+   "path": "scale-proton.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Proton (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-proton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-proton.jpg"
+   ]
+  },
+  {
+   "path": "scale-uranium.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Uranium nucleus (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-uranium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-uranium.jpg"
+   ]
+  },
+  {
+   "path": "scale-compton.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Compton wavelength of the electron (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-compton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-compton.jpg"
+   ]
+  },
+  {
+   "path": "scale-hydrogen.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Hydrogen atom (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-hydrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-hydrogen.jpg"
+   ]
+  },
+  {
+   "path": "scale-water.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Water molecule (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-water.jpg"
+   ]
+  },
+  {
+   "path": "scale-buckyball.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Buckyball (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-buckyball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-buckyball.jpg"
+   ]
+  },
+  {
+   "path": "scale-dna.jpg",
+   "section": "Scale of the Universe",
+   "subject": "DNA double helix (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-dna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-dna.jpg"
+   ]
+  },
+  {
+   "path": "scale-ribosome.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Ribosome (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-ribosome.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-ribosome.jpg"
+   ]
+  },
+  {
+   "path": "scale-virus.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Coronavirus particle (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-virus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-virus.jpg"
+   ]
+  },
+  {
+   "path": "scale-light.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Green light (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-light.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-light.jpg"
+   ]
+  },
+  {
+   "path": "scale-ecoli.jpg",
+   "section": "Scale of the Universe",
+   "subject": "E. coli bacterium (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-ecoli.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-ecoli.jpg"
+   ]
+  },
+  {
+   "path": "scale-rbc.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Red blood cell (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-rbc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-rbc.jpg"
+   ]
+  },
+  {
+   "path": "scale-hair.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Human hair (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-hair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-hair.jpg"
+   ]
+  },
+  {
+   "path": "scale-ovum.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Human egg cell (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-ovum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-ovum.jpg"
+   ]
+  },
+  {
+   "path": "scale-sand.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Grain of sand (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-sand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-sand.jpg"
+   ]
+  },
+  {
+   "path": "scale-golf.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Golf ball (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-golf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-golf.jpg"
+   ]
+  },
+  {
+   "path": "scale-human.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Human being (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-human.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-human.jpg"
+   ]
+  },
+  {
+   "path": "scale-whale.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Blue whale (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-whale.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-whale.jpg"
+   ]
+  },
+  {
+   "path": "scale-eiffel.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Eiffel Tower (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-eiffel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-eiffel.jpg"
+   ]
+  },
+  {
+   "path": "scale-burj.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Burj Khalifa (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-burj.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-burj.jpg"
+   ]
+  },
+  {
+   "path": "scale-everest.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Mount Everest (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-everest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-everest.jpg"
+   ]
+  },
+  {
+   "path": "scale-nstar.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Neutron star (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-nstar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-nstar.jpg"
+   ]
+  },
+  {
+   "path": "scale-reef.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Great Barrier Reef (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-reef.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-reef.jpg"
+   ]
+  },
+  {
+   "path": "scale-moon.jpg",
+   "section": "Scale of the Universe",
+   "subject": "The Moon (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-moon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-moon.jpg"
+   ]
+  },
+  {
+   "path": "scale-earth.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Earth (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-earth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-earth.jpg"
+   ]
+  },
+  {
+   "path": "scale-jupiter.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Jupiter (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-jupiter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-jupiter.jpg"
+   ]
+  },
+  {
+   "path": "scale-lunar.jpg",
+   "section": "Scale of the Universe",
+   "subject": "From the Earth to the Moon (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-lunar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-lunar.jpg"
+   ]
+  },
+  {
+   "path": "scale-sun.jpg",
+   "section": "Scale of the Universe",
+   "subject": "The Sun (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-sun.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-sun.jpg"
+   ]
+  },
+  {
+   "path": "scale-au.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Astronomical unit (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-au.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-au.jpg"
+   ]
+  },
+  {
+   "path": "scale-vy.jpg",
+   "section": "Scale of the Universe",
+   "subject": "VY Canis Majoris (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-vy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-vy.jpg"
+   ]
+  },
+  {
+   "path": "scale-neptune.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Neptune’s orbit (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-neptune.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-neptune.jpg"
+   ]
+  },
+  {
+   "path": "scale-ly.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Light-year (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-ly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-ly.jpg"
+   ]
+  },
+  {
+   "path": "scale-pc.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Parsec (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-pc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-pc.jpg"
+   ]
+  },
+  {
+   "path": "scale-proxima.jpg",
+   "section": "Scale of the Universe",
+   "subject": "To the nearest star (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-proxima.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-proxima.jpg"
+   ]
+  },
+  {
+   "path": "scale-omega.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Omega Centauri (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-omega.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-omega.jpg"
+   ]
+  },
+  {
+   "path": "scale-milkyway.jpg",
+   "section": "Scale of the Universe",
+   "subject": "The Milky Way (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-milkyway.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-milkyway.jpg"
+   ]
+  },
+  {
+   "path": "scale-andromeda.jpg",
+   "section": "Scale of the Universe",
+   "subject": "To the Andromeda Galaxy (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-andromeda.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-andromeda.jpg"
+   ]
+  },
+  {
+   "path": "scale-localgroup.jpg",
+   "section": "Scale of the Universe",
+   "subject": "The Local Group (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-localgroup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-localgroup.jpg"
+   ]
+  },
+  {
+   "path": "scale-laniakea.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Laniakea (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-laniakea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-laniakea.jpg"
+   ]
+  },
+  {
+   "path": "scale-sloan.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Sloan Great Wall (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-sloan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-sloan.jpg"
+   ]
+  },
+  {
+   "path": "scale-universe.jpg",
+   "section": "Scale of the Universe",
+   "subject": "Observable universe (one photograph or microscope image, this subject only)",
+   "exhibit": "Scale of the Universe",
+   "folder": "(site root)",
+   "filename": "scale-universe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scale-universe.jpg"
    ]
   },
   {

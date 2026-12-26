@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Scale of the Universe is rebuilt as a round, stepped hall. A brass ring in the middle always measures one power of ten, and 42 models hang inside it in true proportion, from the Planck length to the observable universe. A ruler of 62 steps runs round the floor.",
+      "A comparator sets any two things side by side, works out how many times bigger one is, and turns it into an everyday picture. A second tool gives the wavelength of an electron, a golf ball or a walking person at any speed.",
+      "Each of the 42 cards says what kind of size it gives: a diameter, a charge radius, a wavelength or a distance today. Values come from the 2022 CODATA list and other named sources. All 24 SI prefixes are on the wall, including the four added in 2022.",
+      "Two old figures are corrected. Laniakea is now given as about 400 million light-years, not 520, and the Milky Way’s bright disc as 87,400, not 100,000. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Observatory is rebuilt as a round hall under a riveted steel dome. Set a latitude, a date and an hour, and the dome, the slit and a brass telescope on an equatorial mount turn to the real sky: 15,544 stars from the Hipparcos catalogue, the Milky Way, the Moon and five planets.",
       "All 88 constellations have new cards with their genitive, code, size, the latitudes that see them, their brightest star, Messier objects, and who drew them and when. Their stars, figures and official borders now come from published catalogues, replacing positions that were typed by hand.",
       "The Observatory also has 21 observatories from Samarkand to the South Pole, six astronomers, a star chart you can drag, a skyglow slider from the darkest sites to a city centre, a lens-or-mirror lab, a twinkling-star demonstration and the full Messier list.",

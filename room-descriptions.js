@@ -122,8 +122,8 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "cosmic-scale-universe.html": {
     wing: 1, title: "Scale of the Universe",
-    summary: "Slider from Planck length to the observable universe with a human reference at the centre — left is smaller, right is larger.",
-    youWill: ["Drag the scale slider", "Compare each step to human height", "Read honest caveats on theoretical vs measured scales"]
+    summary: "A round hall with a ring that always measures one power of ten. Whatever hangs inside it, from a proton to the observable universe, keeps its true proportion.",
+    youWill: ["Slide through 62 powers of ten", "Compare any two of 42 things and see the sum behind the answer", "Find out what size means for a proton, a wave or a galaxy"]
   },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
