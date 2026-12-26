@@ -125,6 +125,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A round hall with a ring that always measures one power of ten. Whatever hangs inside it, from a proton to the observable universe, keeps its true proportion.",
     youWill: ["Slide through 62 powers of ten", "Compare any two of 42 things and see the sum behind the answer", "Find out what size means for a proton, a wave or a galaxy"]
   },
+  "cosmos-meteor-showers.html": {
+    wing: 1, title: "Meteor Showers",
+    summary: "A hilltop deck under the real sky for any night you choose, with twelve meteor showers, the paths of their comets and a minute-long meteor count.",
+    youWill: ["Find the best hour for a shower at your latitude", "Count meteors and work out a rate", "Follow the dust back to its comet"]
+  },
+  "planetary-rings.html": {
+    wing: 1, title: "Planetary Rings and Shepherd Moons",
+    summary: "Eight ring systems on a round table in one low sunbeam, from Saturn to little Chariklo, with a live strip of ring where a small moon opens a gap.",
+    youWill: ["Tip the rings and watch the shadow", "Open a gap with a small moon", "Move a moon inside the Roche limit"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

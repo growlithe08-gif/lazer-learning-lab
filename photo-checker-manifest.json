@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T14:05:50.000Z",
+ "generatedAt": "2026-12-26T15:59:38.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15864,
+  "required": 15903,
   "found": 0,
-  "missing": 15864,
+  "missing": 15903,
   "invalid": 0,
   "planned": 0
  },
@@ -109,6 +109,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Meteor Showers": {
+   "total": 23,
+   "found": 0,
+   "missing": 23,
+   "invalid": 0,
+   "planned": 0
+  },
   "Michelin": {
    "total": 954,
    "found": 0,
@@ -141,6 +148,13 @@
    "total": 335,
    "found": 0,
    "missing": 335,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Planetary Rings and Shepherd Moons": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
    "invalid": 0,
    "planned": 0
   },
@@ -210348,6 +210362,513 @@
    "status": "missing",
    "acceptedPaths": [
     "scale-universe.jpg"
+   ]
+  },
+  {
+   "path": "meteor-quadrantids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Quadrantids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-quadrantids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-quadrantids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-lyrids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Lyrids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-lyrids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-lyrids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-eta-aquariids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Eta Aquariids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-eta-aquariids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-eta-aquariids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-delta-aquariids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Southern Delta Aquariids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-delta-aquariids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-delta-aquariids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-perseids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Perseids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-perseids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-perseids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-draconids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Draconids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-draconids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-draconids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-orionids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Orionids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-orionids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-orionids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-southern-taurids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Southern Taurids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-southern-taurids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-southern-taurids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-northern-taurids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Northern Taurids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-northern-taurids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-northern-taurids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-leonids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Leonids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-leonids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-leonids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-geminids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Geminids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-geminids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-geminids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-ursids.jpg",
+   "section": "Meteor Showers",
+   "subject": "Ursids (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-ursids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-ursids.jpg"
+   ]
+  },
+  {
+   "path": "meteor-swift-tuttle.jpg",
+   "section": "Meteor Showers",
+   "subject": "109P/Swift–Tuttle (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-swift-tuttle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-swift-tuttle.jpg"
+   ]
+  },
+  {
+   "path": "meteor-tempel-tuttle.jpg",
+   "section": "Meteor Showers",
+   "subject": "55P/Tempel–Tuttle (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-tempel-tuttle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-tempel-tuttle.jpg"
+   ]
+  },
+  {
+   "path": "meteor-halley.jpg",
+   "section": "Meteor Showers",
+   "subject": "1P/Halley (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-halley.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-halley.jpg"
+   ]
+  },
+  {
+   "path": "meteor-giacobini.jpg",
+   "section": "Meteor Showers",
+   "subject": "21P/Giacobini–Zinner (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-giacobini.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-giacobini.jpg"
+   ]
+  },
+  {
+   "path": "meteor-encke.jpg",
+   "section": "Meteor Showers",
+   "subject": "2P/Encke (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-encke.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-encke.jpg"
+   ]
+  },
+  {
+   "path": "meteor-tuttle.jpg",
+   "section": "Meteor Showers",
+   "subject": "8P/Tuttle (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-tuttle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-tuttle.jpg"
+   ]
+  },
+  {
+   "path": "meteor-machholz.jpg",
+   "section": "Meteor Showers",
+   "subject": "96P/Machholz 1 (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-machholz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-machholz.jpg"
+   ]
+  },
+  {
+   "path": "meteor-thatcher.jpg",
+   "section": "Meteor Showers",
+   "subject": "C/1861 G1 (Thatcher) (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-thatcher.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-thatcher.jpg"
+   ]
+  },
+  {
+   "path": "meteor-phaethon.jpg",
+   "section": "Meteor Showers",
+   "subject": "3200 Phaethon (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-phaethon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-phaethon.jpg"
+   ]
+  },
+  {
+   "path": "meteor-eh1.jpg",
+   "section": "Meteor Showers",
+   "subject": "2003 EH1 (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-eh1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-eh1.jpg"
+   ]
+  },
+  {
+   "path": "meteor-tg10.jpg",
+   "section": "Meteor Showers",
+   "subject": "2004 TG10 (one photograph, this subject only)",
+   "exhibit": "Meteor Showers",
+   "folder": "(site root)",
+   "filename": "meteor-tg10.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meteor-tg10.jpg"
+   ]
+  },
+  {
+   "path": "rings-saturn.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Saturn (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-saturn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-saturn.jpg"
+   ]
+  },
+  {
+   "path": "rings-jupiter.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Jupiter (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-jupiter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-jupiter.jpg"
+   ]
+  },
+  {
+   "path": "rings-uranus.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Uranus (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-uranus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-uranus.jpg"
+   ]
+  },
+  {
+   "path": "rings-neptune.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Neptune (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-neptune.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-neptune.jpg"
+   ]
+  },
+  {
+   "path": "rings-chariklo.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Chariklo (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-chariklo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-chariklo.jpg"
+   ]
+  },
+  {
+   "path": "rings-haumea.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Haumea (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-haumea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-haumea.jpg"
+   ]
+  },
+  {
+   "path": "rings-quaoar.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Quaoar (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-quaoar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-quaoar.jpg"
+   ]
+  },
+  {
+   "path": "rings-chiron.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Chiron (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-chiron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-chiron.jpg"
+   ]
+  },
+  {
+   "path": "rings-pan.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Pan (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-pan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-pan.jpg"
+   ]
+  },
+  {
+   "path": "rings-daphnis.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Daphnis (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-daphnis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-daphnis.jpg"
+   ]
+  },
+  {
+   "path": "rings-atlas.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Atlas (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-atlas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-atlas.jpg"
+   ]
+  },
+  {
+   "path": "rings-prometheus.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Prometheus (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-prometheus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-prometheus.jpg"
+   ]
+  },
+  {
+   "path": "rings-pandora.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Pandora (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-pandora.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-pandora.jpg"
+   ]
+  },
+  {
+   "path": "rings-cordelia.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Cordelia (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-cordelia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-cordelia.jpg"
+   ]
+  },
+  {
+   "path": "rings-ophelia.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Ophelia (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-ophelia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-ophelia.jpg"
+   ]
+  },
+  {
+   "path": "rings-galatea.jpg",
+   "section": "Planetary Rings and Shepherd Moons",
+   "subject": "Galatea (one photograph, this subject only)",
+   "exhibit": "Planetary Rings and Shepherd Moons",
+   "folder": "(site root)",
+   "filename": "rings-galatea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "rings-galatea.jpg"
    ]
   },
   {

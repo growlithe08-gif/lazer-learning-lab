@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Meteor Showers is rebuilt as a hilltop deck under the real sky. Pick one of twelve showers, a place, an hour and a year from 2026 to 2040, and the room works out how many meteors an hour you could expect, with the Moon and town lights counted in.",
+      "You can count meteors for an hour squeezed into a minute, follow each stream of dust round the Sun, and compare its path with the orbit of its comet. Shower figures come from the International Meteor Organization’s 2027 calendar and orbits from NASA’s Jet Propulsion Laboratory.",
+      "A new room next door, Planetary Rings and Shepherd Moons, shows the rings of Saturn, Jupiter, Uranus, Neptune, Chariklo, Haumea, Quaoar and Chiron in one low sunbeam that throws a true shadow.",
+      "In the new room a small moon opens a gap in a full strip of ring while you watch, and another moon breaks up inside the Roche limit. A table shows five ring edges that keep time with a moon. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Scale of the Universe is rebuilt as a round, stepped hall. A brass ring in the middle always measures one power of ten, and 42 models hang inside it in true proportion, from the Planck length to the observable universe. A ruler of 62 steps runs round the floor.",
       "A comparator sets any two things side by side, works out how many times bigger one is, and turns it into an everyday picture. A second tool gives the wavelength of an electron, a golf ball or a walking person at any speed.",
       "Each of the 42 cards says what kind of size it gives: a diameter, a charge radius, a wavelength or a distance today. Values come from the 2022 CODATA list and other named sources. All 24 SI prefixes are on the wall, including the four added in 2022.",

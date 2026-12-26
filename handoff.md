@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T45.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T46.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 04 in the briefs, Scale of the Universe, is finished (T45).** Its brief has no companion room. The next batch waits for the user's go-ahead.
+**Wing 01 Room 05 in the briefs, Meteor Showers, and its companion room, Planetary Rings and Shepherd Moons, are finished (T46).** The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -26,9 +26,12 @@ A museum website for students and families that feels made by a professional stu
 | T43 | The Milky Way rebuilt as a walkable room: measured arms, 157 real star clusters, four wavelengths, dark-matter lab, cosmic-year slider, 20 profiles and 7 people |
 | T44 | The Observatory rebuilt as a domed hall under a real sky: Hipparcos stars, IAU borders, 88 constellation cards, 21 observatories, skyglow, optics lab. Profile pictures in the Solar System and Milky Way rooms, which had never shown, are fixed |
 | T45 | Scale of the Universe rebuilt as a round, stepped hall: a ring that always measures one power of ten, 42 models in true proportion, a 62-step floor ruler, a comparator, a matter-wave tool, all 24 SI prefixes |
+| T46 | Meteor Showers rebuilt as a hilltop deck under the real sky: twelve showers, rate for any place and year, counting game, streams traced to their comets. New room, Planetary Rings and Shepherd Moons: eight ring systems with a true shadow, a live gap simulation, resonances, Roche limit |
 
 ## Files we are working on now
 None are half-finished.
+- **Meteor Showers:** `cosmos-meteor-showers.html`, `cosmos-meteor-showers.js`, `meteor-data.js` (12 showers, 11 parents, 5 people, storms, sources), `meteor-model.js` (peak dates, rate, moonlight, stream orbits), `room3d-terrace.js`. Pictures `assets/meteor/*.webp` from `scripts/t46/draw_meteor.js`; 23 photo slots `meteor-<id>.jpg`. The old `cosmos-meteor-showers-data.js` is no longer loaded and was left in place.
+- **Planetary Rings and Shepherd Moons:** `planetary-rings.html`, `planetary-rings.js`, `rings-data.js` (8 systems, 8 moons, 6 people, sources), `ring-model.js` (Hill's equations, resonances, Roche limit), `room3d-rings.js`. Pictures `assets/rings/*.webp` from `scripts/t46/draw_rings.js`; 16 photo slots `rings-<id>.jpg`.
 - **Scale of the Universe:** `cosmic-scale-universe.html`, `cosmic-scale-universe.js`, `scale-data.js` (42 things, kinds of size, SI prefixes, history, open questions, sources), `room3d-scale.js`. Pictures: `assets/scale/*.webp` from `scripts/t45/draw_figures.js`; 42 photo slots `scale-<id>.jpg`. `scale-art.js` and `assets/t23/scale` stay because other pages use them. Nothing loads `cosmic-scale-universe.css` or `cosmic-scale-lab.*` any more; they were left in place.
 - **The Observatory:** `observatory.html`, `observatory.js`, `observatory-data.js` (observatories, people, dated discoveries, sources), `sky-catalogue-data.js` and `sky-constellations-data.js` (made by `scripts/t44/build_sky.js`), `sky-model.js` (time, horizon, planets, Moon, charts, Bortle), `room3d-dome.js`. Pictures: `assets/sky/*.webp` from `scripts/t44/draw_figures.js`; the Milky Way map from `scripts/t44/milky_way_map.py`; 109 photo slots `sky-<id>.jpg`. `sky-model.js` is ready for the later Constellations room (Wing 15 Room 07).
 - **The Milky Way:** `milky-way.html`, `milky-way.js`, `galaxy-data.js` (facts and sources), `galaxy-model.js` (arm fits, disc, bar, dust, sky drawing, rotation sums), `galaxy-clusters-data.js` (Harris clusters, Eilers speeds), `room3d-galaxy.js`. Pictures: `assets/milky/*.webp`, made by `node scripts/t43/draw_figures.js`; 20 photo slots `milky-<id>.jpg`.
@@ -40,7 +43,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 05 in the briefs, Meteor Showers, with its companion room, Planetary Rings and Shepherd Moons.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 06 in the briefs, Impact Craters on Earth, with its companion room, Lagrange Points and Halo Orbits.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -53,19 +56,25 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The hall:** a stepped basalt plinth with a brass ring and calipers whose jaws open to the chosen thing. The ring is always one power of ten; smaller rings inside it are truly ten times smaller. A ruler from 10^-35 to 10^27 m runs round the floor, with a moving marker. Eight stands jump to eight parts of the scale. The 24 SI prefixes are on the wall and light up. Calipers come apart; five build stages; a docent.
-- **Controls:** exponent slider (Page Up and Page Down move one power of ten), ten times smaller or larger, next thing, eight jumps, a timed journey, time for light to cross.
-- **Below it:** a clickable ruler, a comparator with a worked-out everyday picture, 42 cards, nine meanings of "size", a de Broglie wavelength tool, a prefix table, history, open questions, sources.
-- **Corrected against the old page:** Laniakea from 520 to about 400 million light-years; the Milky Way's disc from 100,000 to 87,400.
+- **Meteor Showers:** a cedar and basalt deck with the real stars, Moon and radiant for a chosen shower, latitude, hour, sky and year (2026 to 2040). Streaks leave the true radiant. A round table shows the Earth's year and the path of the dust; a case shows meteoroid, meteor, fireball and meteorite; a glass column shows how high meteors burn; an all-sky camera comes apart.
+- **Below it:** a one-minute counting game that gives a ZHR, the rate through the night, a table of the year ahead, a calendar with a day slider, stream paths set beside their parents' orbits, the morning side of the Earth, fireballs, storms, 23 cards and 5 people.
+- **Planetary Rings and Shepherd Moons (new room):** Saturn, Jupiter, Uranus, Neptune, Chariklo, Haumea, Quaoar and Chiron on one table, with a worked-out shadow and a switch between faint rings as they are and turned up. A strip of ring where a moon opens a gap, a Roche table, ice and dust cases, and a Cassini model that comes apart.
+- **Corrected against common belief:** Pandora does not help to shepherd the F ring, and Atlas does not hold the edge of the A ring.
+- The new room has its curator, diorama, wing place, sitemap entry and What's New lines.
 
 ## What was checked
 All on 26 Dec 2026.
-- **Every page:** 297 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 295 pages), unlinked photos 0, competitions OK.
-- **The room at both widths:** all 42 cards opened with a visible picture and no blank or broken value; all 903 pairs in the comparator; every slider, jump and button; targets 44 px or taller; text contrast at least 4.5:1. All 11 stops can be reached, and walking works without a click at phone size.
-- **Proportion:** drawn sizes of Jupiter and the Earth match the data (10.97 to 1). All 42 models were looked at one by one.
+- **Every page:** 298 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 296 pages), unlinked photos 0, competitions OK.
+- **Meteor sums:** peak times agree with IMO's 2027 calendar to within minutes for the Quadrantids, Lyrids, Draconids (27 minutes), Leonids and Ursids. Stream orbits worked out from the radiants come out close to JPL's orbits of the parents (Perseids tilt 113 and 113 degrees, Leonids 163 and 162).
+- **Ring sums:** five resonance places fall within 0.3% of the measured edges. With no moon the simulated ring stays closed; with Daphnis it opens to 25 km.
+- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 180 combinations of shower, place and year; targets 44 px or taller; contrast at least 4.5:1; every stop reachable.
 
 ## What failed, or is not verified
+- **Simulated gap** settles at about 25 km where the real Keeler Gap is 42 km, because collisions are only a gentle drag. The page says so.
+- **Eta Aquariids:** the peak comes out six hours later than IMO's stated hour, on the same day.
+- **Meteor rates** assume the peak rate all night. The dark-sky limits for town and city are round values. The room shows streaks more often than life does.
+- **Ring brightness** when turned up is drawn by eye; the narrowest rings and the moons are drawn too large. Many facts rest on Wikipedia, as the source lists show.
 - **Scale models:** sizes follow the data, but looks are drawn by eye. Colours of atoms, nuclei and galaxies are invented, and the end points and lines on distance models are thicker than true. Many figures rest on Wikipedia, as the source list shows.
 - **Light crossing the universe** is a plain division (93 billion years if space stood still); the page says so.
 - **Observatory sky:** positions are for the year 2000, about a third of a degree from today's. The Moon is a rough sum, good to about its own width. Skyglow colours, the Milky Way's brightness and the seeing drawing are drawn by eye. The catalogue stops at magnitude 7, so Bortle classes 1 and 2 show too few stars.
@@ -95,12 +104,11 @@ All on 26 Dec 2026.
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
 
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
-2. **Wing 01:** Meteor Showers in the Zeus profile layout (nine showers, parent body, peak date, ZHR, speed, radiant, interactive zenith-hour sky dome, captioned figure under each paragraph), and a new companion room, Planetary Rings and Shepherd Moons (`2026-12-25-airport-first-meteor-rings-brief.md`).
-3. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
-4. **Other rooms:** Michelin, Makers and Moments, Time Machine.
-5. **Airports:** three more hubs at a time (12 left), then more hangar machines if wanted.
-6. **Zeus-standard research** for every room's records, with captioned photo slots.
-7. **Backlog:** longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
+2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
+3. **Other rooms:** Michelin, Makers and Moments, Time Machine.
+4. **Airports:** three more hubs at a time (12 left), then more hangar machines if wanted.
+5. **Zeus-standard research** for every room's records, with captioned photo slots.
+6. **Backlog:** longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
 
 What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`).
 
@@ -134,6 +142,7 @@ What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0
 - **Light paper on a dark page:** site rules force `main p`, `main h3` and class-less buttons to pale text with `!important`. Give buttons a class and set paper ink with `!important`; check contrast by number.
 - **Profile pictures:** after making a room with cards, open one and measure the frame (`.ss-fig .hg-plate`), or look at it. A collapsed frame raises no error.
 - **`reach.js` needs `?gl=force`** in the page name, or it times out. It can also time out beside other 3D checks; run it alone.
+- **New room pictures:** a new page needs `assets/t16/room/<page>.webp` and `assets/t21/cast` art, or it raises 404s. Render with `qa/blender/t21/cast.py <page>` and `qa/blender/t16/render_all.py rooms <page>`, then `scripts/t33p3/pack_cast_fixed.py`. Room guides' badges are only backpack, compass, goggles, scarf and star.
 - **Glossary links inside a grid cell** become a grid item of their own and break the line. Wrap the cell's text in a `<span>`.
 - **Global CSS overrides button text colours:** a pressed state needs `!important`. **Photo frames:** `lll-smart-fit.js` sets their width inline (329 px on desktop); fit the figure to it.
 - **`rebuild_all.py --checks` seems stuck:** it is the slot check loading every page in turn. Run `rebuild_all.py`, then `qa/check-no-public-slots-dom.js 8798 <pages>` in four parts.

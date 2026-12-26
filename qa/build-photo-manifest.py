@@ -62,6 +62,9 @@ for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={}
     add('sky-%s.jpg'%_id,'The Observatory',_nm+' (one photograph, this subject only)','The Observatory')
 for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./scale-data.js');console.log(JSON.stringify(window.LLL_SCALE.items.map(b=>[b.id,b.name])))"])):
     add('scale-%s.jpg'%_id,'Scale of the Universe',_nm+' (one photograph or microscope image, this subject only)','Scale of the Universe')
+for _f,_v,_p,_sec in [('meteor-data.js','[...window.LLL_METEORS.showers,...window.LLL_METEORS.parents]','meteor','Meteor Showers'),('rings-data.js','[...window.LLL_RINGS.systems,...window.LLL_RINGS.moons]','rings','Planetary Rings and Shepherd Moons')]:
+    for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./%s');console.log(JSON.stringify(%s.map(b=>[b.id,b.name])))"%(_f,_v)])):
+        add('%s-%s.jpg'%(_p,_id),_sec,_nm+' (one photograph, this subject only)',_sec)
 # T8cz: one tail-fin-logo slot per airline (aircraft-airlines.html)
 _al=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');const c={window:{}};vm.createContext(c);for(const f of ['aviation-data.js','airlines-directory-data.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);const D=c.window.LLL_AVIATION,X=c.window.LLL_AIR_X;console.log(JSON.stringify(D.airlines.map(a=>[a.id,a.name]).concat(X.fresh.map(a=>[a.id,a.name]))))"]))
 for _id,_nm in _al:

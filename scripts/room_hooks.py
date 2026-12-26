@@ -4,6 +4,7 @@ HOOKS = {
  # 01 Cosmos & Astronomy
  'solar-system': 'Jupiter is more than twice as massive as all the other planets put together. How much would you weigh standing on it?',
  'solar-orbits': 'Jupiter goes round the Sun once in almost 12 years, and its steady pull has cleared lanes in the asteroid belt. Where are they?',
+ 'planetary-rings': 'Saturn’s main rings are about 270,000 km across and in most places only about 10 m thick. What keeps them so flat and so sharp?',
  'milky-way': 'Sunlight takes about eight minutes to reach Earth, but light needs almost 90,000 years to cross the bright disc of the Milky Way. Where in the galaxy are we?',
  'observatory': 'The sky is divided into exactly 88 official constellations. Which ones can you see from where you live tonight?',
  'cosmic-scale-universe': 'An atom is mostly empty space. How many steps of ten does it take to get from an atom to the observable universe?',

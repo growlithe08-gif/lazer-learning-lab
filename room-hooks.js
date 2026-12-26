@@ -208,6 +208,7 @@ window.LLL_ROOM_HOOKS = {
 "phys-si-units.html": "The speed of light is exactly 299,792,458 metres per second, because the metre is defined by it. Which other constants fix our units?",
 "phys-thermal-conductivity.html": "Silver conducts heat better than any other pure metal. Which materials in the list beat it?",
 "pit-stop-challenge.html": "A modern F1 crew can change all four tyres in under three seconds. How quick are your reactions?",
+"planetary-rings.html": "Saturn’s main rings are about 270,000 km across and in most places only about 10 m thick. What keeps them so flat and so sharp?",
 "premier-league.html": "The Premier League began in 1992 when England's top clubs broke away from the Football League. Who has won it since?",
 "psychology-lab.html": "The colour you see depends on what surrounds it, so two identical greys can look different. Can you trust your own eyes?",
 "quotes.html": "Many famous quotations were never said by the person they are credited to. Who really said it?",
