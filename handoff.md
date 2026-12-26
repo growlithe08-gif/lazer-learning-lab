@@ -67,8 +67,8 @@ None are half-finished.
 
 ## What was checked
 All on 26 Dec 2026.
-- **Every page at 1280 and 375 px, and the photo-label check in the browser:** still running when this was saved.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static), unlinked photos 0, competitions OK.
+- **Every page:** 299 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 297 pages), unlinked photos 0, competitions OK.
 - **Crater sums:** Meteor Crater comes out 1.6 km wide (real 1.2), the Ries 22 km (24), Chicxulub 140 km with a 12 km body (180).
 - **Lagrange sums:** L1 and L2 of the Sun and the Earth come out 1.498 and 1.508 million km away; a push grows 2.7 times every 23 days. All 15 halo orbits close to within 1 km. Webb's kind of loop takes 180 days (published: about six months) and Queqiao's 14.8 days (published: 14).
 - **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 108 crater combinations; targets 44 px or taller; contrast at least 4.5:1; every stop reachable; both animations and both take-apart models ran.
