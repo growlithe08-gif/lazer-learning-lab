@@ -71,8 +71,8 @@ None are half-finished.
 
 ## What was checked
 All on 26 Dec 2026.
-- **Every page at 1280 and 375 px, and the photo-label check in the browser:** still running when this was saved.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static), unlinked photos 0, competitions OK.
+- **Every page:** 300 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 298 pages), unlinked photos 0, competitions OK.
 - **Optics:** Hubble's finest detail comes out at 0.052 arcseconds (published: about 0.05). The first dark ring lies where theory puts it.
 - **Chirps:** GW170817 lasts 100 seconds from 24 Hz (published: about 100). GW150914 peaks at a strength of 1.3 x 10^-21.
 - **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 81 sharpness and 60 chirp combinations; targets 44 px or taller; contrast at least 4.5:1; every stop reachable; both shows and both take-apart models ran.
