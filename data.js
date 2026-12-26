@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Impact Craters on Earth is rebuilt as a sunken hall round a block of ground cut in half. Play the impact and watch the bowl open, collapse and settle as a simple bowl, a central peak or a ring of peaks. Drill cores and a bench of shocked rock show how people prove an impact.",
+      "You can make your own crater from the size, material, speed and angle of an asteroid, and see the sum behind it. A map and a list hold all 196 proven craters in the Impact Earth database, and fifteen of them have a card. Both replace the old table.",
+      "A new room next door, Lagrange Points and Halo Orbits, has a relief of the forces round the Sun and the Earth, with a pin at each of the five points. Push a spacecraft and see it slide away from L2 or circle round L4, then switch on small corrections to hold it.",
+      "The new room also works out real halo orbits for the Sun and the Earth and for the Moon, and has cards for twelve spacecraft and groups of asteroids, from SOHO and Webb to Jupiter’s Trojans. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Meteor Showers is rebuilt as a hilltop deck under the real sky. Pick one of twelve showers, a place, an hour and a year from 2026 to 2040, and the room works out how many meteors an hour you could expect, with the Moon and town lights counted in.",
       "You can count meteors for an hour squeezed into a minute, follow each stream of dust round the Sun, and compare its path with the orbit of its comet. Shower figures come from the International Meteor Organization’s 2027 calendar and orbits from NASA’s Jet Propulsion Laboratory.",
       "A new room next door, Planetary Rings and Shepherd Moons, shows the rings of Saturn, Jupiter, Uranus, Neptune, Chariklo, Haumea, Quaoar and Chiron in one low sunbeam that throws a true shadow.",

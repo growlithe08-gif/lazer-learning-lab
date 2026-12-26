@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T46.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T47.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 05 in the briefs, Meteor Showers, and its companion room, Planetary Rings and Shepherd Moons, are finished (T46).** The next batch waits for the user's go-ahead.
+**Wing 01 Room 06 in the briefs, Impact Craters on Earth, and its companion room, Lagrange Points and Halo Orbits, are finished (T47).** The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -27,9 +27,12 @@ A museum website for students and families that feels made by a professional stu
 | T44 | The Observatory rebuilt as a domed hall under a real sky: Hipparcos stars, IAU borders, 88 constellation cards, 21 observatories, skyglow, optics lab. Profile pictures in the Solar System and Milky Way rooms, which had never shown, are fixed |
 | T45 | Scale of the Universe rebuilt as a round, stepped hall: a ring that always measures one power of ten, 42 models in true proportion, a 62-step floor ruler, a comparator, a matter-wave tool, all 24 SI prefixes |
 | T46 | Meteor Showers rebuilt as a hilltop deck under the real sky: twelve showers, rate for any place and year, counting game, streams traced to their comets. New room, Planetary Rings and Shepherd Moons: eight ring systems with a true shadow, a live gap simulation, resonances, Roche limit |
+| T47 | Impact Craters rebuilt as a sunken hall round a cut block of ground: three crater shapes that form and settle, a crater maker, a map and list of 196 craters, 15 cards. New room, Lagrange Points and Halo Orbits: a relief of the forces, a drift lab, true halo orbits, a stability test, 12 cards |
 
 ## Files we are working on now
 None are half-finished.
+- **Impact Craters on Earth:** `cosmos-impact-craters.html`, `cosmos-impact-craters.js`, `crater-data.js` (15 craters, 3 people, signs, history, sources), `crater-list-data.js` (196 craters, made by a script from Impact Earth, Wikipedia widths and Wikidata places), `crater-model.js` (size sums and shapes), `room3d-craters.js`. Pictures `assets/craters/*.webp` from `scripts/t47/draw_craters.js`; 15 photo slots `crater-<id>.jpg`. The old `cosmos-impact-craters-data.js` is no longer loaded and was left in place.
+- **Lagrange Points and Halo Orbits:** `lagrange-points.html`, `lagrange-points.js`, `lagrange-data.js` (12 cards, 4 people, start values of the halo orbits, sources), `lagrange-model.js` (three-body sums), `room3d-lagrange.js`. Pictures `assets/lagrange/*.webp` from `scripts/t47/draw_lagrange.js`; 12 photo slots `lagrange-<id>.jpg`.
 - **Meteor Showers:** `cosmos-meteor-showers.html`, `cosmos-meteor-showers.js`, `meteor-data.js` (12 showers, 11 parents, 5 people, storms, sources), `meteor-model.js` (peak dates, rate, moonlight, stream orbits), `room3d-terrace.js`. Pictures `assets/meteor/*.webp` from `scripts/t46/draw_meteor.js`; 23 photo slots `meteor-<id>.jpg`. The old `cosmos-meteor-showers-data.js` is no longer loaded and was left in place.
 - **Planetary Rings and Shepherd Moons:** `planetary-rings.html`, `planetary-rings.js`, `rings-data.js` (8 systems, 8 moons, 6 people, sources), `ring-model.js` (Hill's equations, resonances, Roche limit), `room3d-rings.js`. Pictures `assets/rings/*.webp` from `scripts/t46/draw_rings.js`; 16 photo slots `rings-<id>.jpg`.
 - **Scale of the Universe:** `cosmic-scale-universe.html`, `cosmic-scale-universe.js`, `scale-data.js` (42 things, kinds of size, SI prefixes, history, open questions, sources), `room3d-scale.js`. Pictures: `assets/scale/*.webp` from `scripts/t45/draw_figures.js`; 42 photo slots `scale-<id>.jpg`. `scale-art.js` and `assets/t23/scale` stay because other pages use them. Nothing loads `cosmic-scale-universe.css` or `cosmic-scale-lab.*` any more; they were left in place.
@@ -43,7 +46,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 06 in the briefs, Impact Craters on Earth, with its companion room, Lagrange Points and Halo Orbits.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 07 in the briefs, Telescopes in Space, with its companion room, Gravitational Waves and Interferometers.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -56,21 +59,26 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Meteor Showers:** a cedar and basalt deck with the real stars, Moon and radiant for a chosen shower, latitude, hour, sky and year (2026 to 2040). Streaks leave the true radiant. A round table shows the Earth's year and the path of the dust; a case shows meteoroid, meteor, fireball and meteorite; a glass column shows how high meteors burn; an all-sky camera comes apart.
-- **Below it:** a one-minute counting game that gives a ZHR, the rate through the night, a table of the year ahead, a calendar with a day slider, stream paths set beside their parents' orbits, the morning side of the Earth, fireballs, storms, 23 cards and 5 people.
-- **Planetary Rings and Shepherd Moons (new room):** Saturn, Jupiter, Uranus, Neptune, Chariklo, Haumea, Quaoar and Chiron on one table, with a worked-out shadow and a switch between faint rings as they are and turned up. A strip of ring where a moon opens a gap, a Roche table, ice and dust cases, and a Cassini model that comes apart.
-- **Corrected against common belief:** Pandora does not help to shepherd the F ring, and Atlas does not hold the edge of the A ring.
+- **Impact Craters on Earth:** a sunken hall with layered walls. A block of ground cut in half forms a simple bowl, a central peak or a ring of peaks, with a play button and a stage slider. World map, six drill cores, shocked-rock bench, three real craters drawn on the floor to one scale, and a drill rig that comes apart.
+- **Below it:** which shape forms on the Earth, Mars and the Moon; a crater maker with its sum shown; a pin map; a list of 196 craters with search and four orders; 15 cards and 3 people.
+- **Lagrange Points and Halo Orbits (new room):** an eight-sided hall with a relief of the forces and five pins, a halo orbit in a glass box, Jupiter's Trojans, a panel of who is where, and a Webb model that comes apart.
+- **Below it:** push a craft at any of the five points of three systems, with or without corrections; halo and Lissajous paths; a mass slider that shows where L4 stops holding; a table of distances; 12 cards and 4 people.
 - The new room has its curator, diorama, wing place, sitemap entry and What's New lines.
 
 ## What was checked
 All on 26 Dec 2026.
-- **Every page:** 298 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 296 pages), unlinked photos 0, competitions OK.
-- **Meteor sums:** peak times agree with IMO's 2027 calendar to within minutes for the Quadrantids, Lyrids, Draconids (27 minutes), Leonids and Ursids. Stream orbits worked out from the radiants come out close to JPL's orbits of the parents (Perseids tilt 113 and 113 degrees, Leonids 163 and 162).
-- **Ring sums:** five resonance places fall within 0.3% of the measured edges. With no moon the simulated ring stays closed; with Daphnis it opens to 25 km.
-- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 180 combinations of shower, place and year; targets 44 px or taller; contrast at least 4.5:1; every stop reachable.
+- **Every page at 1280 and 375 px, and the photo-label check in the browser:** still running when this was saved.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static), unlinked photos 0, competitions OK.
+- **Crater sums:** Meteor Crater comes out 1.6 km wide (real 1.2), the Ries 22 km (24), Chicxulub 140 km with a 12 km body (180).
+- **Lagrange sums:** L1 and L2 of the Sun and the Earth come out 1.498 and 1.508 million km away; a push grows 2.7 times every 23 days. All 15 halo orbits close to within 1 km. Webb's kind of loop takes 180 days (published: about six months) and Queqiao's 14.8 days (published: 14).
+- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 108 crater combinations; targets 44 px or taller; contrast at least 4.5:1; every stop reachable; both animations and both take-apart models ran.
 
 ## What failed, or is not verified
+- **Crater shapes** are drawn by hand from published cross-sections, with heights stretched; the movement between stages is an artist's version. The crater maker uses one density of ground and leaves out air and sea.
+- **Crater list:** 18 of 196 craters have no place on the map and 5 have no width, because the sources read gave none. Wikidata refused the last lookups (too many requests). Upper-limit ages are sorted last.
+- **passc.net,** the old Earth Impact Database, is now a gambling site. Never link it; the room uses impact.uwo.ca's Impact Earth database.
+- **Relief in the Lagrange hall** gives the small body 3 parts in 100 of the mass so that all five points can be seen. Paths near L1 and L2 are scaled to fit it.
+- **Lagrange cards:** the spacecraft pictures are simple drawings. NASA and ESA use different words for SOHO's path; the card says so. The dates for Roman, Euclid's arrival, Webb's arrival and Aditya-L1 rest on Wikipedia. The paper on 2020 XL5 was read only as a search excerpt (its site was down).
 - **Simulated gap** settles at about 25 km where the real Keeler Gap is 42 km, because collisions are only a gentle drag. The page says so.
 - **Eta Aquariids:** the peak comes out six hours later than IMO's stated hour, on the same day.
 - **Meteor rates** assume the peak rate all night. The dark-sky limits for town and city are round values. The room shows streaks more often than life does.

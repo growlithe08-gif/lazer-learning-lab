@@ -1,0 +1,16 @@
+/* Sums for Lagrange Points and Halo Orbits: the circular restricted three-body problem. A frame turns with the two large bodies, which stand still at
+   (-mu, 0) and (1 - mu, 0). Lengths in units of their distance, time in units of one lap / 2 pi. mu = the small body's share of the mass. */
+(function (root) {
+  'use strict';
+  function U(x, y, z, m) { var a = Math.sqrt((x + m) * (x + m) + y * y + z * z), b = Math.sqrt((x - 1 + m) * (x - 1 + m) + y * y + z * z); return (x * x + y * y) / 2 + (1 - m) / a + m / b; }
+  function acc(s, m, o) { var x = s[0], y = s[1], z = s[2], a = (x + m) * (x + m) + y * y + z * z, b = (x - 1 + m) * (x - 1 + m) + y * y + z * z, p = (1 - m) / (a * Math.sqrt(a)), q = m / (b * Math.sqrt(b)); o[0] = s[3]; o[1] = s[4]; o[2] = s[5]; o[3] = 2 * s[4] + x - p * (x + m) - q * (x - 1 + m); o[4] = -2 * s[3] + y - p * y - q * y; o[5] = -p * z - q * z; return o; }
+  var K = [0, 1, 2, 3].map(function () { return new Float64Array(6); }), t1 = new Float64Array(6);
+  function step(s, h, m) { var i; acc(s, m, K[0]); for (i = 0; i < 6; i++) t1[i] = s[i] + h / 2 * K[0][i]; acc(t1, m, K[1]); for (i = 0; i < 6; i++) t1[i] = s[i] + h / 2 * K[1][i]; acc(t1, m, K[2]); for (i = 0; i < 6; i++) t1[i] = s[i] + h * K[2][i]; acc(t1, m, K[3]); for (i = 0; i < 6; i++) s[i] += h / 6 * (K[0][i] + 2 * K[1][i] + 2 * K[2][i] + K[3][i]); return s; }
+  /* step length that shrinks near either body */
+  function hop(s, m, h) { var b = Math.hypot(s[0] - 1 + m, s[1], s[2]), a = Math.hypot(s[0] + m, s[1], s[2]); return Math.min(h, 0.03 * Math.sqrt(b * b * b / m), 0.03 * Math.sqrt(a * a * a / (1 - m))); }
+  function run(s, T, m, h, n) { var S = Float64Array.from(s), t = 0, out = [[S[0], S[1], S[2]]], next = T / n, k = 1; while (t < T - 1e-12) { var d = Math.min(hop(S, m, h), next * k - t); if (d < 1e-9) d = 1e-9; step(S, d, m); t += d; if (t >= next * k - 1e-9) { out.push([S[0], S[1], S[2]]); k++; } } return { path: out, end: S }; }
+  function points(m) { var f = function (x) { var a = Math.abs(x + m), b = Math.abs(x - 1 + m); return x - (1 - m) * (x + m) / (a * a * a) - m * (x - 1 + m) / (b * b * b); }, sol = function (lo, hi) { var fl = f(lo); for (var i = 0; i < 200; i++) { var c = (lo + hi) / 2, v = f(c); if ((v > 0) === (fl > 0)) lo = c; else hi = c; } return (lo + hi) / 2; }, e = 1e-9; return [[sol(-m + e, 1 - m - e), 0], [sol(1 - m + e, 2), 0], [sol(-2, -m - e), 0], [0.5 - m, Math.sqrt(3) / 2], [0.5 - m, -Math.sqrt(3) / 2]]; }
+  /* how fast a small push grows at a point: e-folding time in laps, or null when it stays small */
+  function growth(x, y, m) { var a = Math.hypot(x + m, y), b = Math.hypot(x - 1 + m, y), a3 = (1 - m) / Math.pow(a, 3), b3 = m / Math.pow(b, 3), a5 = 3 * (1 - m) / Math.pow(a, 5), b5 = 3 * m / Math.pow(b, 5), xx = 1 - a3 - b3 + a5 * (x + m) * (x + m) + b5 * (x - 1 + m) * (x - 1 + m), yy = 1 - a3 - b3 + (a5 + b5) * y * y, xy = a5 * (x + m) * y + b5 * (x - 1 + m) * y, B = 4 - xx - yy, C = xx * yy - xy * xy, D = B * B - 4 * C, L = D >= 0 ? (-B + Math.sqrt(D)) / 2 : null; if (L === null) { var re = Math.sqrt((Math.sqrt(C) - B / 2) / 2); return re > 1e-9 ? 1 / re / (2 * Math.PI) : null; } return L > 1e-12 ? 1 / Math.sqrt(L) / (2 * Math.PI) : null; }
+  root.LLL_L5 = { U: U, step: step, hop: hop, run: run, points: points, growth: growth };
+})(typeof window !== 'undefined' ? window : globalThis);

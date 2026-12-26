@@ -25,7 +25,7 @@ R=[
  (r'fossils|lost-worlds','Dig Boss','khaki field shirt, pith helmet and brush','pith','#8a6d3b','#e6d3a3','brush'),
  (r'observatory','Griffith Astronomer','observatory frock coat and brass telescope','cap-astro','#1d2b53','#d4af37','telescope'),
  (r'milky-way','Galactic Cartographer','star-chart cape and brass dividers','cap-astro','#1b2350','#d8b46a','telescope'),
- (r'astral|solar|cosmic|planetary-rings','Astronomer Docent','star-chart coat and brass astrolabe','cap-astro','#16224a','#d4af37','astrolabe'),
+ (r'astral|solar|cosmic|planetary-rings|lagrange','Astronomer Docent','star-chart coat and brass astrolabe','cap-astro','#16224a','#d4af37','astrolabe'),
  (r'flavour','Flavour Chemist','chef\'s whites, toque and tasting flask','toque','#f4f2eb','#d8b46a','flask'),
  (r'michelin','Michelin Sommelier','black waistcoat, apron and tasting cup','none','#1b1b1f','#a6192e','tastevin'),
  (r'culture-culinary','Culinary Guide','chef\'s whites and wooden spoon','toque','#f4f2eb','#c0392b','ladle'),

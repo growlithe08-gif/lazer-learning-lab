@@ -62,7 +62,7 @@ for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={}
     add('sky-%s.jpg'%_id,'The Observatory',_nm+' (one photograph, this subject only)','The Observatory')
 for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./scale-data.js');console.log(JSON.stringify(window.LLL_SCALE.items.map(b=>[b.id,b.name])))"])):
     add('scale-%s.jpg'%_id,'Scale of the Universe',_nm+' (one photograph or microscope image, this subject only)','Scale of the Universe')
-for _f,_v,_p,_sec in [('meteor-data.js','[...window.LLL_METEORS.showers,...window.LLL_METEORS.parents]','meteor','Meteor Showers'),('rings-data.js','[...window.LLL_RINGS.systems,...window.LLL_RINGS.moons]','rings','Planetary Rings and Shepherd Moons')]:
+for _f,_v,_p,_sec in [('meteor-data.js','[...window.LLL_METEORS.showers,...window.LLL_METEORS.parents]','meteor','Meteor Showers'),('rings-data.js','[...window.LLL_RINGS.systems,...window.LLL_RINGS.moons]','rings','Planetary Rings and Shepherd Moons'),('crater-data.js','window.LLL_CRATERS.craters','crater','Impact Craters on Earth'),('lagrange-data.js','window.LLL_LAGRANGE.items','lagrange','Lagrange Points and Halo Orbits')]:
     for _id,_nm in json.loads(subprocess.check_output(['node','-e',"global.window={};require('./%s');console.log(JSON.stringify(%s.map(b=>[b.id,b.name])))"%(_f,_v)])):
         add('%s-%s.jpg'%(_p,_id),_sec,_nm+' (one photograph, this subject only)',_sec)
 # T8cz: one tail-fin-logo slot per airline (aircraft-airlines.html)

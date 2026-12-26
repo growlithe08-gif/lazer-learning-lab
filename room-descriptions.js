@@ -135,6 +135,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Eight ring systems on a round table in one low sunbeam, from Saturn to little Chariklo, with a live strip of ring where a small moon opens a gap.",
     youWill: ["Tip the rings and watch the shadow", "Open a gap with a small moon", "Move a moon inside the Roche limit"]
   },
+  "cosmos-impact-craters.html": {
+    wing: 1, title: "Impact Craters on Earth",
+    summary: "A sunken hall with a block of ground cut in half, where a crater forms in front of you. A map and a list show the 196 proven craters on Earth.",
+    youWill: ["Watch a bowl collapse into a peak or a ring", "Make a crater from an asteroid’s size, speed and angle", "Read the proof in shocked rock"]
+  },
+  "lagrange-points.html": {
+    wing: 1, title: "Lagrange Points and Halo Orbits",
+    summary: "An eight-sided hall round a relief of the forces between two large bodies, with the five quiet points where spacecraft and asteroids keep step.",
+    youWill: ["Nudge a craft off a saddle, then hold it there", "Follow the halo orbits of Webb, SOHO and Queqiao", "Find out why rocks gather near Jupiter’s path"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

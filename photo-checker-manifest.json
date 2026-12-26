@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T15:59:38.000Z",
+ "generatedAt": "2026-12-26T16:49:51.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15903,
+  "required": 15930,
   "found": 0,
-  "missing": 15903,
+  "missing": 15930,
   "invalid": 0,
   "planned": 0
  },
@@ -88,10 +88,24 @@
    "invalid": 0,
    "planned": 0
   },
+  "Impact Craters on Earth": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "In Memoriam": {
    "total": 47,
    "found": 0,
    "missing": 47,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Lagrange Points and Halo Orbits": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -210869,6 +210883,357 @@
    "status": "missing",
    "acceptedPaths": [
     "rings-galatea.jpg"
+   ]
+  },
+  {
+   "path": "crater-vredefort.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Vredefort (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-vredefort.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-vredefort.jpg"
+   ]
+  },
+  {
+   "path": "crater-chicxulub.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Chicxulub (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-chicxulub.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-chicxulub.jpg"
+   ]
+  },
+  {
+   "path": "crater-sudbury.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Sudbury (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-sudbury.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-sudbury.jpg"
+   ]
+  },
+  {
+   "path": "crater-popigai.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Popigai (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-popigai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-popigai.jpg"
+   ]
+  },
+  {
+   "path": "crater-manicouagan.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Manicouagan (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-manicouagan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-manicouagan.jpg"
+   ]
+  },
+  {
+   "path": "crater-acraman.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Acraman (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-acraman.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-acraman.jpg"
+   ]
+  },
+  {
+   "path": "crater-chesapeake.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Chesapeake Bay (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-chesapeake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-chesapeake.jpg"
+   ]
+  },
+  {
+   "path": "crater-woodleigh.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Woodleigh (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-woodleigh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-woodleigh.jpg"
+   ]
+  },
+  {
+   "path": "crater-ries.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Nördlinger Ries (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-ries.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-ries.jpg"
+   ]
+  },
+  {
+   "path": "crater-kara.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Kara (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-kara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-kara.jpg"
+   ]
+  },
+  {
+   "path": "crater-barringer.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Meteor Crater (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-barringer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-barringer.jpg"
+   ]
+  },
+  {
+   "path": "crater-wolfe-creek.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Wolfe Creek (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-wolfe-creek.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-wolfe-creek.jpg"
+   ]
+  },
+  {
+   "path": "crater-lonar.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Lonar (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-lonar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-lonar.jpg"
+   ]
+  },
+  {
+   "path": "crater-bosumtwi.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Bosumtwi (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-bosumtwi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-bosumtwi.jpg"
+   ]
+  },
+  {
+   "path": "crater-tswaing.jpg",
+   "section": "Impact Craters on Earth",
+   "subject": "Tswaing (one photograph, this subject only)",
+   "exhibit": "Impact Craters on Earth",
+   "folder": "(site root)",
+   "filename": "crater-tswaing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crater-tswaing.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-soho.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "SOHO (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-soho.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-soho.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-dscovr.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "DSCOVR (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-dscovr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-dscovr.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-aditya.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Aditya-L1 (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-aditya.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-aditya.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-isee3.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "ISEE-3 (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-isee3.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-isee3.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-webb.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "James Webb Space Telescope (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-webb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-webb.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-euclid.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Euclid (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-euclid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-euclid.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-gaia.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Gaia (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-gaia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-gaia.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-roman.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Roman Space Telescope (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-roman.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-roman.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-queqiao.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Queqiao (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-queqiao.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-queqiao.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-trojans.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Jupiter’s Trojans (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-trojans.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-trojans.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-lucy.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "Lucy (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-lucy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-lucy.jpg"
+   ]
+  },
+  {
+   "path": "lagrange-earth-trojans.jpg",
+   "section": "Lagrange Points and Halo Orbits",
+   "subject": "The Earth’s Trojans (one photograph, this subject only)",
+   "exhibit": "Lagrange Points and Halo Orbits",
+   "folder": "(site root)",
+   "filename": "lagrange-earth-trojans.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lagrange-earth-trojans.jpg"
    ]
   },
   {

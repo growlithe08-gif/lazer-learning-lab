@@ -64,3 +64,10 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 /* Planetary Rings */
 #pr-stage{margin:0;border-radius:14px 14px 0 0}#pr-stage canvas{height:min(66vh,620px);min-height:350px}#pr-panel{scroll-margin-top:84px}#pr-panel .qr-say{min-height:3em}#pr-panel .so-read{margin:12px 0 14px}#pr-map svg{display:block;width:100%;min-width:860px;height:auto}#pr-roche svg{display:block;width:100%;min-width:620px;height:auto}.pr-body{fill:#3a4a78}.pr-ring{cursor:pointer;outline:none}.pr-ring:focus-visible .so-hit{fill:none;stroke:#fff;stroke-width:3}.pr-ml{stroke:#8fb4dc;stroke-width:1.5}.pr-md{fill:#8fb4dc}.pr-in{fill:#26345f}.pr-lim{stroke:#ffb072;stroke-width:3.5}
 @media(hover:hover) and (pointer:fine){.pr-ring:hover .so-hit{fill:rgba(255,255,255,.1)}}
+/* Impact Craters */
+#ic-stage{margin:0;border-radius:14px 14px 0 0}#ic-stage canvas{height:min(66vh,620px);min-height:350px}#ic-panel{scroll-margin-top:84px}#ic-panel .qr-say{min-height:4.6em}#ic-panel .so-read{margin:12px 0 14px}
+.ic-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px;align-items:start}.ic-pin .d{fill:#d8b46a;fill-opacity:.8;stroke:#0c1326;stroke-width:.7}.ic-pin{outline:none}.ic-pin.big{cursor:pointer}.ic-pin.big .d{fill:#fff;fill-opacity:.95;stroke:#d8b46a;stroke-width:1.6}.ic-pin.on .d{fill:#ff9a4a;stroke:#fff;stroke-width:2.4}.ic-pin:focus-visible .d{stroke:#fff;stroke-width:4}.ic-tab .ic-none{display:none!important}#ic-sizes svg{display:block;width:100%;min-width:620px;height:auto}#ic-table>.qr-btn{margin-top:16px}
+@media(min-width:761px){.ic-tab .ic-none{display:table-cell!important}}
+@media(max-width:760px){.ic-two{grid-template-columns:minmax(0,1fr)}}
+/* Lagrange Points */
+#lp-stage{margin:0;border-radius:14px 14px 0 0}#lp-stage canvas{height:min(66vh,620px);min-height:350px}#lp-panel{scroll-margin-top:84px}#lp-panel .qr-say{min-height:4.6em}#lp-panel .so-read{margin:12px 0 14px}#lp-drift .qr-stops,#lp-mass .qr-stops{margin:12px 0}#lp-drift .mw-why,#lp-halo .mw-why,#lp-mass .mw-why{min-height:3.2em}
