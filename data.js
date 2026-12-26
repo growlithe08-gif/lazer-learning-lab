@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Largest Stars is rebuilt as a round hall lit by the star in its middle. Choose one of twelve giants, see it cut open and boiling, and draw the paths of our planets right across it. A small model shows how Betelgeuse dimmed behind its own dust.",
+      "Nobody knows the size of a giant star exactly, so the room shows every published figure side by side, from the lowest to the highest. You can also work out a size from a star’s light and heat. The list of 348 large stars now has search and sorting.",
+      "A new room next door, Pulsars, Magnetars and Neutron Stars, has a pulsar that sweeps its beams like a lighthouse, a neutron star above a city, a cracked magnetar and Jocelyn Bell’s aerials of 1967.",
+      "In the new room you can hear famous pulsars beat, tap any of 2,799 real ones on a chart, make your own and squeeze a star until it collapses. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Telescopes in Space is rebuilt as a dark cleanroom. Seventeen space telescopes hang at about one scale in the order of the light they see, from Compton for gamma rays to Planck for microwaves. Webb unfolds from its rocket shape, and Hubble comes apart.",
       "Below it you can see which kinds of light the air stops, test how sharp a mirror can be with star patterns worked out from its shape, and find out why X-ray mirrors look like tubes. The list of all space telescopes now has search and sorting.",
       "A new room next door, Gravitational Waves and Interferometers, has a laser bench in the shape of an L. Let two black holes merge and watch the net of space, a ring of beads and the light sensor react together.",

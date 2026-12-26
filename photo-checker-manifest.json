@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T18:12:12.000Z",
+ "generatedAt": "2026-12-26T19:06:06.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15961,
+  "required": 15985,
   "found": 0,
-  "missing": 15961,
+  "missing": 15985,
   "invalid": 0,
   "planned": 0
  },
@@ -179,6 +179,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Pulsars, Magnetars and Neutron Stars": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Scale of the Universe": {
    "total": 42,
    "found": 0,
@@ -197,6 +204,13 @@
    "total": 17,
    "found": 0,
    "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Largest Stars": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -211651,6 +211665,318 @@
    "status": "missing",
    "acceptedPaths": [
     "wave-hulse.jpg"
+   ]
+  },
+  {
+   "path": "star-stephenson.jpg",
+   "section": "The Largest Stars",
+   "subject": "Stephenson 2-18 (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-stephenson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-stephenson.jpg"
+   ]
+  },
+  {
+   "path": "star-nml.jpg",
+   "section": "The Largest Stars",
+   "subject": "NML Cygni (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-nml.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-nml.jpg"
+   ]
+  },
+  {
+   "path": "star-woh.jpg",
+   "section": "The Largest Stars",
+   "subject": "WOH G64 (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-woh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-woh.jpg"
+   ]
+  },
+  {
+   "path": "star-vycma.jpg",
+   "section": "The Largest Stars",
+   "subject": "VY Canis Majoris (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-vycma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-vycma.jpg"
+   ]
+  },
+  {
+   "path": "star-hr5171.jpg",
+   "section": "The Largest Stars",
+   "subject": "HR 5171 A (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-hr5171.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-hr5171.jpg"
+   ]
+  },
+  {
+   "path": "star-rwcep.jpg",
+   "section": "The Largest Stars",
+   "subject": "RW Cephei (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-rwcep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-rwcep.jpg"
+   ]
+  },
+  {
+   "path": "star-uyscuti.jpg",
+   "section": "The Largest Stars",
+   "subject": "UY Scuti (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-uyscuti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-uyscuti.jpg"
+   ]
+  },
+  {
+   "path": "star-mucep.jpg",
+   "section": "The Largest Stars",
+   "subject": "Mu Cephei (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-mucep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-mucep.jpg"
+   ]
+  },
+  {
+   "path": "star-betelgeuse.jpg",
+   "section": "The Largest Stars",
+   "subject": "Betelgeuse (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-betelgeuse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-betelgeuse.jpg"
+   ]
+  },
+  {
+   "path": "star-antares.jpg",
+   "section": "The Largest Stars",
+   "subject": "Antares (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-antares.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-antares.jpg"
+   ]
+  },
+  {
+   "path": "star-rhocas.jpg",
+   "section": "The Largest Stars",
+   "subject": "Rho Cassiopeiae (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-rhocas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-rhocas.jpg"
+   ]
+  },
+  {
+   "path": "star-vvcep.jpg",
+   "section": "The Largest Stars",
+   "subject": "VV Cephei A (one photograph, this subject only)",
+   "exhibit": "The Largest Stars",
+   "folder": "(site root)",
+   "filename": "star-vvcep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "star-vvcep.jpg"
+   ]
+  },
+  {
+   "path": "neutron-crab.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "Crab Pulsar (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-crab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-crab.jpg"
+   ]
+  },
+  {
+   "path": "neutron-cp1919.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "PSR B1919+21 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-cp1919.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-cp1919.jpg"
+   ]
+  },
+  {
+   "path": "neutron-vela.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "Vela Pulsar (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-vela.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-vela.jpg"
+   ]
+  },
+  {
+   "path": "neutron-geminga.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "Geminga (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-geminga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-geminga.jpg"
+   ]
+  },
+  {
+   "path": "neutron-first-ms.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "PSR B1937+21 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-first-ms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-first-ms.jpg"
+   ]
+  },
+  {
+   "path": "neutron-fastest.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "PSR J1748−2446ad (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-fastest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-fastest.jpg"
+   ]
+  },
+  {
+   "path": "neutron-heavy.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "PSR J0740+6620 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-heavy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-heavy.jpg"
+   ]
+  },
+  {
+   "path": "neutron-planets.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "PSR B1257+12 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-planets.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-planets.jpg"
+   ]
+  },
+  {
+   "path": "neutron-sgr1806.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "SGR 1806−20 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-sgr1806.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-sgr1806.jpg"
+   ]
+  },
+  {
+   "path": "neutron-sgr0526.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "SGR 0526−66 (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-sgr0526.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-sgr0526.jpg"
+   ]
+  },
+  {
+   "path": "neutron-hulse.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "Hulse–Taylor pulsar (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-hulse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-hulse.jpg"
+   ]
+  },
+  {
+   "path": "neutron-double.jpg",
+   "section": "Pulsars, Magnetars and Neutron Stars",
+   "subject": "The Double Pulsar (one photograph, this subject only)",
+   "exhibit": "Pulsars, Magnetars and Neutron Stars",
+   "folder": "(site root)",
+   "filename": "neutron-double.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "neutron-double.jpg"
    ]
   },
   {

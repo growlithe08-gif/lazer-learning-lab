@@ -155,6 +155,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A dark hall round an L-shaped laser bench, where two black holes merge and space ripples like a net.",
     youWill: ["Make a chirp and listen to it", "Stretch an arm by less than a proton", "Look through all the confirmed waves"]
   },
+  "cosmos-largest-stars.html": {
+    wing: 1, title: "The Largest Stars",
+    summary: "A round hall lit by one giant star at a time, cut open, with the paths of our planets drawn across it. Twelve giants stand along the wall on one scale.",
+    youWill: ["Put a giant in the place of the Sun", "Compare every published size of twelve stars", "Work out a size from light and heat"]
+  },
+  "neutron-stars.html": {
+    wing: 1, title: "Pulsars, Magnetars and Neutron Stars",
+    summary: "A dark bay where a pulsar sweeps its beams like a lighthouse, with a chart of 2,799 real pulsars, a magnetar and a neutron star that comes apart.",
+    youWill: ["Hear famous pulsars beat", "Make your own pulsar and find its place on the chart", "Squeeze a star until it becomes a neutron star"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

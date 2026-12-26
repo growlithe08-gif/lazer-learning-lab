@@ -76,3 +76,8 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 @media(hover:hover) and (pointer:fine){.tl-or:hover .so-hit{fill:rgba(216,180,106,.1)}}
 /* Gravitational Waves */
 #gw-stage{margin:0;border-radius:14px 14px 0 0}#gw-stage canvas{height:min(66vh,620px);min-height:350px}#gw-panel{scroll-margin-top:84px}#gw-panel .qr-say{min-height:4.6em}#gw-panel .so-read{margin:0 0 14px}#gw-chirp .mw-why,#gw-light .mw-why{min-height:3.2em}#gw-chirp .mt-orb{margin-top:16px}.gw-dot{fill:#d8b46a;fill-opacity:.62;stroke:#0c1326;stroke-width:.6}.gw-dot.ns{fill:#7fb0ff;fill-opacity:.95}.gw-dot.big{stroke:#fff;stroke-width:2.4;cursor:pointer}#gw-ears svg,#gw-plot svg{display:block;width:100%;min-width:620px;height:auto}#gw-table>.qr-btn{margin-top:16px}
+/* The Largest Stars */
+#ls-stage{margin:0;border-radius:14px 14px 0 0}#ls-stage canvas{height:min(66vh,620px);min-height:350px}#ls-panel{scroll-margin-top:84px}#ls-panel .qr-say{min-height:3.2em}#ls-panel .so-read{margin:14px 0}#ls-bands .mw-why{min-height:3.2em}#ls-bands svg{display:block;width:100%;min-width:640px;height:auto}#ls-heat .mt-orb{margin-top:16px}#ls-table>.qr-btn{margin-top:16px}#ls-table th a{color:#f5e6bd}
+/* Pulsars, Magnetars and Neutron Stars */
+#ns-stage{margin:0;border-radius:14px 14px 0 0}#ns-stage canvas{height:min(66vh,620px);min-height:350px}#ns-panel{scroll-margin-top:84px}#ns-panel .qr-say{min-height:4.6em}#ns-panel .so-read{margin:0 0 14px}#ns-map .mw-why{min-height:4.6em}#ns-make .mw-why,#ns-squeeze .mw-why{min-height:3.2em}#ns-q h3{margin-top:26px}
+#ls-bands .ls-narrow svg{min-width:0}#ls-bands .ls-narrow .so-lab{font-size:13.5px}#ls-bands .ls-narrow .so-ax{font-size:14px}

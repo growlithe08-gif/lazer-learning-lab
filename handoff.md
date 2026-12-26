@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T48.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T49.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 07 in the briefs, Telescopes in Space, and its companion room, Gravitational Waves and Interferometers, are finished (T48).** The next batch waits for the user's go-ahead.
+**Wing 01 Room 08 in the briefs, The Largest Stars, and its companion room, Pulsars, Magnetars and Neutron Stars, are finished (T49).** The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -29,9 +29,12 @@ A museum website for students and families that feels made by a professional stu
 | T46 | Meteor Showers rebuilt as a hilltop deck under the real sky: twelve showers, rate for any place and year, counting game, streams traced to their comets. New room, Planetary Rings and Shepherd Moons: eight ring systems with a true shadow, a live gap simulation, resonances, Roche limit |
 | T47 | Impact Craters rebuilt as a sunken hall round a cut block of ground: three crater shapes that form and settle, a crater maker, a map and list of 196 craters, 15 cards. New room, Lagrange Points and Halo Orbits: a relief of the forces, a drift lab, true halo orbits, a stability test, 12 cards |
 | T48 | Telescopes in Space rebuilt as a cleanroom with 17 craft at about one scale: Webb unfolds, Hubble comes apart, air chart, sharpness test, X-ray mirrors, 114 telescopes listed. New room, Gravitational Waves and Interferometers: an L-shaped laser bench, a merger show, a chirp lab with sound, 285 waves on a chart |
+| T49 | The Largest Stars rebuilt as a round hall lit by one of twelve giants, cut open and boiling, with planets' paths, every published size side by side, a size sum and 348 stars listed. New room, Pulsars, Magnetars and Neutron Stars: a sweeping pulsar, 2,799 real pulsars on a chart, make-your-own pulsar, a squeeze tool, 31 magnetars |
 
 ## Files we are working on now
 None are half-finished.
+- **The Largest Stars:** `cosmos-largest-stars.html`, `cosmos-largest-stars.js`, `stars-data.js` (12 stars with every size found, 3 people, sources), `cosmos-largest-stars-data.js` (the list of 348, unchanged, still loaded), `room3d-stars.js`. Pictures `assets/stars/*.webp` from `scripts/t49/shoot_stars.js`, cropped to 1000 by 570 at (300, 185); 12 photo slots `star-<id>.jpg`.
+- **Pulsars, Magnetars and Neutron Stars:** `neutron-stars.html`, `neutron-stars.js`, `neutron-data.js` (12 stars, 4 profiles, sources), `pulsar-list-data.js` (2,799 pulsars from the ATNF catalogue 2.7.0 and 31 magnetars from McGill, made by a script), `pulsar-model.js` (magnet, age, power, squeeze), `room3d-neutron.js`. Pictures `assets/neutron/*.webp` from `scripts/t49/draw_neutron.js`; 12 photo slots `neutron-<id>.jpg`.
 - **Telescopes in Space:** `cosmos-space-telescopes.html`, `cosmos-space-telescopes.js`, `scopes-data.js` (17 craft, 3 people, sources), `cosmos-space-telescopes-data.js` (the list, unchanged, still loaded), `scopes-model.js` (sharpness and star patterns), `room3d-scopes.js` (`LLL_ROOM3D.CRAFT` holds the 15 hanging models plus Hubble, in metres). Pictures `assets/scopes/*.webp` from `scripts/t48/shoot_scopes.js`, cropped to 1000 by 570; 17 photo slots `scope-<id>.jpg`.
 - **Gravitational Waves and Interferometers:** `gravitational-waves.html`, `gravitational-waves.js`, `waves-data.js` (14 cards, 5 people, sources), `waves-list-data.js` (285 events, made by a script), `waves-model.js` (chirp sums), `room3d-waves.js`. Pictures `assets/waves/*.webp` from `scripts/t48/draw_waves.js`; 14 photo slots `wave-<id>.jpg`.
 - **Impact Craters on Earth:** `cosmos-impact-craters.html`, `cosmos-impact-craters.js`, `crater-data.js` (15 craters, 3 people, signs, history, sources), `crater-list-data.js` (196 craters, made by a script from Impact Earth, Wikipedia widths and Wikidata places), `crater-model.js` (size sums and shapes), `room3d-craters.js`. Pictures `assets/craters/*.webp` from `scripts/t47/draw_craters.js`; 15 photo slots `crater-<id>.jpg`. The old `cosmos-impact-craters-data.js` is no longer loaded and was left in place.
@@ -49,7 +52,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 08 in the briefs, The Largest Stars, with its companion room, Pulsars, Magnetars and Neutron Stars.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 09 in the briefs, The Brightest Stars, with its companion room, Stellar Spectra and the Hertzsprung–Russell Diagram.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -62,23 +65,24 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Telescopes in Space:** a dark cleanroom. Craft hang in the order of the light they see, from gamma rays to microwaves. Webb unfolds in the middle, Hubble comes apart, a wall shows what the air lets through, a bench shows how X-rays are focused.
-- **Below it:** the air chart, a sharpness test with worked-out star patterns, an X-ray angle slider, orbits, working years, the searchable list, 17 cards and 3 people.
-- **Gravitational Waves and Interferometers (new room):** an L-shaped laser bench with hanging mirrors, a net of space with two bodies, a ring of beads, LISA, Weber's bar, and a hung mirror that comes apart. One button runs a merger through all of them.
-- **Below it:** a chirp lab with sound, arm and strain sums, how light shows a change, three frequency ranges, a map, all 285 confirmed waves, 14 cards and 5 people.
-- **Fixed from T47:** Gaia's card in the Lagrange room linked to a page that does not exist. It now opens the Milky Way.
+- **The Largest Stars:** a round hall. Twelve giants stand along the wall on one scale, and the chosen one hangs in the middle, cut open. The paths of the planets, the smallest and largest estimate and the dust can each be switched on. A small model shows Betelgeuse in February 2020. A telescope comes apart.
+- **Below it:** every published size side by side, a size sum from light, heat and distance, 12 cards, 3 people, and the list of 348 stars with search and sorting.
+- **Pulsars, Magnetars and Neutron Stars (new room):** a dark bay with a tilted pulsar, a neutron star over a city, a cracked magnetar, two stars in orbit, Jocelyn Bell's aerials of 1967 and a neutron star that comes apart.
+- **Below it:** a chart of 2,799 real pulsars that answers a tap, a pulsar maker, a squeeze tool, the beat of each star as sound, 12 cards, 4 profiles and all listed magnetars.
 - The new room has its curator, diorama, wing place, sitemap entry and What's New lines.
 
 ## What was checked
 All on 26 Dec 2026.
-- **Every page:** 300 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 298 pages), unlinked photos 0, competitions OK.
-- **Optics:** Hubble's finest detail comes out at 0.052 arcseconds (published: about 0.05). The first dark ring lies where theory puts it.
-- **Chirps:** GW170817 lasts 100 seconds from 24 Hz (published: about 100). GW150914 peaks at a strength of 1.3 x 10^-21.
-- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 81 sharpness and 60 chirp combinations; targets 44 px or taller; contrast at least 4.5:1; every stop reachable; both shows and both take-apart models ran.
-- **Links on cards** in every data file point to pages that exist.
+- **Every page:** 301 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 299 pages), unlinked photos 0, competitions OK.
+- **Pulsar numbers:** the 10 famous pulsars that are in the ATNF list with a slow-down match it. SGR 0526-66 follows the McGill list.
+- **Sums:** the Crab comes out at 380 million tesla and SGR 1806-20 at about 200 thousand million tesla, as the catalogues give.
+- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; targets 44 px or taller; contrast at least 4.5:1; every stop reachable (16 and 8); both take-apart models and all five build stages ran; nothing moves under reduced motion.
 
 ## What failed, or is not verified
+- **Largest Stars:** sizes of giant stars are uncertain and sources disagree; the room shows the range. Surfaces, colours, dust and the inside of the stars are drawn by eye. Most facts rest on Wikipedia, as the source list shows.
+- **Neutron stars:** beams, field lines, cracks and layers are drawn by eye, and the pulsar turns far slower than a real one. Magnet and age use the usual simple formulas, so the Crab comes out about 1,260 years old. Distances of SGR 1806-20 differ between sources; the card gives both. The beat was started and stopped in tests but not listened to.
+- **Build stages swap materials:** never read `mesh.material.userData` in a ticker; keep a list of the uniforms (this raised an error in the star hall, now fixed).
 - **Craft models:** sizes follow published figures for 12 craft. Compton, XRISM, Spitzer, Roman and Gaia's sunshade are sized by eye. Details are simplified.
 - **Air chart:** how far down each kind of light gets is drawn by eye; what is stopped follows NASA.
 - **Chirps** use the simplest formula. The last moments and the ringing are a rough rule, so strengths there are approximate. The sound was started and stopped in tests but not listened to.

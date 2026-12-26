@@ -13,7 +13,8 @@ HOOKS = {
  'cosmos-impact-craters': 'Vredefort in South Africa was about 300 km across and about 2,023 million years old. Where did the other rocks from space land?',
  'cosmos-space-telescopes': 'Webb’s sunshield is about 21 m long, yet it flew inside a rocket less than 5 m wide. How do you pack a telescope like that?',
  'gravitational-waves': 'In 2015 two black holes shook a detector by less than the width of a proton. How can anyone measure that?',
- 'cosmos-largest-stars': 'The biggest radius in the Milky Way list is about 1,840 times the Sun\u2019s. Which stars come close?',
+ 'cosmos-largest-stars': 'One star was called the largest of all until someone measured its distance again. It shrank by almost half. How does a star shrink on paper?',
+ 'neutron-stars': 'In 1967 a student found a signal from space that beat like a clock. Her team called it LGM-1, for little green men. What was it?',
  'cosmos-brightest-stars': 'Sirius shines at magnitude \u22121.46, the brightest star in the night sky. Which 93 stars follow it?',
  'cosmos-first-orbital-launches': 'Sputnik 1 reached orbit on 4 October 1957. Which countries followed on rockets of their own?',
  # 02 Matter, Physics & Chemistry
