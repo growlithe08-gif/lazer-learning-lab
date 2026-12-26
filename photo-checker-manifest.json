@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-25T22:21:36.000Z",
+ "generatedAt": "2026-12-26T00:45:57.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15693,
+  "required": 15713,
   "found": 0,
-  "missing": 15693,
+  "missing": 15713,
   "invalid": 0,
   "planned": 0
  },
@@ -148,6 +148,13 @@
    "total": 2198,
    "found": 0,
    "missing": 2198,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Milky Way": {
+   "total": 20,
+   "found": 0,
+   "missing": 20,
    "invalid": 0,
    "planned": 0
   },
@@ -208104,6 +208111,266 @@
    "acceptedPaths": [
     "animal-palau-kingfisher-rusty-capped-kingfisher.jpg",
     "palau-kingfisher-rusty-capped-kingfisher.jpg"
+   ]
+  },
+  {
+   "path": "milky-whole.jpg",
+   "section": "The Milky Way",
+   "subject": "The Milky Way (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-whole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-whole.jpg"
+   ]
+  },
+  {
+   "path": "milky-bar.jpg",
+   "section": "The Milky Way",
+   "subject": "The bar and bulge (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-bar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-bar.jpg"
+   ]
+  },
+  {
+   "path": "milky-thin-disc.jpg",
+   "section": "The Milky Way",
+   "subject": "The thin disc (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-thin-disc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-thin-disc.jpg"
+   ]
+  },
+  {
+   "path": "milky-thick-disc.jpg",
+   "section": "The Milky Way",
+   "subject": "The thick disc (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-thick-disc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-thick-disc.jpg"
+   ]
+  },
+  {
+   "path": "milky-scutum.jpg",
+   "section": "The Milky Way",
+   "subject": "Scutum–Centaurus Arm (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-scutum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-scutum.jpg"
+   ]
+  },
+  {
+   "path": "milky-sagittarius.jpg",
+   "section": "The Milky Way",
+   "subject": "Sagittarius–Carina Arm (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-sagittarius.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-sagittarius.jpg"
+   ]
+  },
+  {
+   "path": "milky-local.jpg",
+   "section": "The Milky Way",
+   "subject": "The Local Arm (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-local.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-local.jpg"
+   ]
+  },
+  {
+   "path": "milky-perseus.jpg",
+   "section": "The Milky Way",
+   "subject": "Perseus Arm (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-perseus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-perseus.jpg"
+   ]
+  },
+  {
+   "path": "milky-norma.jpg",
+   "section": "The Milky Way",
+   "subject": "Norma and Outer Arm (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-norma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-norma.jpg"
+   ]
+  },
+  {
+   "path": "milky-gas.jpg",
+   "section": "The Milky Way",
+   "subject": "Gas and dust (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-gas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-gas.jpg"
+   ]
+  },
+  {
+   "path": "milky-sgra.jpg",
+   "section": "The Milky Way",
+   "subject": "Sagittarius A* (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-sgra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-sgra.jpg"
+   ]
+  },
+  {
+   "path": "milky-halo.jpg",
+   "section": "The Milky Way",
+   "subject": "Star clusters and stellar halo (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-halo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-halo.jpg"
+   ]
+  },
+  {
+   "path": "milky-dark.jpg",
+   "section": "The Milky Way",
+   "subject": "The dark halo (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-dark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-dark.jpg"
+   ]
+  },
+  {
+   "path": "milky-bubbles.jpg",
+   "section": "The Milky Way",
+   "subject": "The Fermi bubbles (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-bubbles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-bubbles.jpg"
+   ]
+  },
+  {
+   "path": "milky-home.jpg",
+   "section": "The Milky Way",
+   "subject": "Our place in it (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-home.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-home.jpg"
+   ]
+  },
+  {
+   "path": "milky-lmc.jpg",
+   "section": "The Milky Way",
+   "subject": "Large Magellanic Cloud (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-lmc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-lmc.jpg"
+   ]
+  },
+  {
+   "path": "milky-smc.jpg",
+   "section": "The Milky Way",
+   "subject": "Small Magellanic Cloud (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-smc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-smc.jpg"
+   ]
+  },
+  {
+   "path": "milky-sgr-dwarf.jpg",
+   "section": "The Milky Way",
+   "subject": "Sagittarius Dwarf (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-sgr-dwarf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-sgr-dwarf.jpg"
+   ]
+  },
+  {
+   "path": "milky-m31.jpg",
+   "section": "The Milky Way",
+   "subject": "Andromeda Galaxy (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-m31.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-m31.jpg"
+   ]
+  },
+  {
+   "path": "milky-m33.jpg",
+   "section": "The Milky Way",
+   "subject": "Triangulum Galaxy (one photograph or telescope image, this subject only)",
+   "exhibit": "The Milky Way",
+   "folder": "(site root)",
+   "filename": "milky-m33.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "milky-m33.jpg"
    ]
   },
   {

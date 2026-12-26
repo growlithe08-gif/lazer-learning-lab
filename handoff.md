@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T42.zip` (25 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T43.zip` (26 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 01, The Solar System, and its companion room are finished (T42).** The user answered "Keep wings and start": the site keeps its 21 wings, and new rooms go into the wing with the same subject. The next batch waits for the user's go-ahead.
+**Wing 01 Room 02 in the briefs, The Milky Way, is finished (T43).** Its brief has no companion room; the earlier note that it had one was wrong. The nearest companion, on dark matter and the cosmic microwave background, belongs to the later Wing 15 Room 03 brief. The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -23,9 +23,12 @@ A museum website for students and families that feels made by a professional stu
 | T40 | Airport: Changi (Jewel), Heathrow T5, Haneda T3, working check-in, security and gates. Hangar: walkable hall, six machines, build slider, take-apart slider, sourced cards |
 | T41 | Study Room (12 carrels, check-in timer, flashcards, comparison with notes, progress shelf) and Exam Hall (24 desks, papers from the site's tables, marking, history); 15 new Wing 06 briefs filed |
 | T42 | The Solar System rebuilt as a walkable orrery (Wing 01 Room 01 and Wing 15 Room 01 briefs merged) and a new room, Orbits, Gaps and the Frost Line, as Wing 01 Room 02 |
+| T43 | The Milky Way rebuilt as a walkable room: measured arms, 157 real star clusters, four wavelengths, dark-matter lab, cosmic-year slider, 20 profiles and 7 people |
 
 ## Files we are working on now
 None are half-finished.
+- **The Milky Way:** `milky-way.html`, `milky-way.js`, `galaxy-data.js` (facts and sources), `galaxy-model.js` (arm fits, disc, bar, dust, sky drawing, rotation sums), `galaxy-clusters-data.js` (Harris clusters, Eilers speeds), `room3d-galaxy.js`. Pictures: `assets/milky/*.webp`, made by `node scripts/t43/draw_figures.js`; 20 photo slots `milky-<id>.jpg`.
+- **New shared part:** `room-dossiers.js` (search, kinds, profile card with numbered sources). Use it for later rooms.
 - **Solar System:** `solar-system.html`, `solar-system.js`, `solar-data.js` (33 profiles, 43 mission dates, history, people, debates, sources), `room3d-orrery.js`.
 - **Orbits, Gaps and the Frost Line:** `solar-orbits.html`, `solar-orbits.js`, `kirkwood-data.js` (1,620 real asteroid distances), `room3d-orbits.js`.
 - **Shared by both:** `solar-kepler.js` (planet places 1800 to 2050 from JPL elements), `room3d-globes.js` (painted globes, rings, lumpy bodies; reuse these for later astronomy rooms), `solar-room.css`, plus the T41 kit (`room3d-quiet.js`, `quiet-panel.js`, `quiet-rooms.css`).
@@ -33,7 +36,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 02 in the briefs, The Milky Way, with its companion room.
+1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 03 in the briefs, The Observatory.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -46,22 +49,27 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The Solar System:** a brass orrery with every planet in its real direction for any day from 1950 to 2049; four scale modes (readable, true distances, true sizes, logarithmic); play, speed, day by day, and 43 mission dates with a blinking beacon; class filter. Around it: eight globes on tilted stands, cases for dwarf planets, moons, and asteroids and comets, three spacecraft, a wall of true sizes and a floor line of true distances. Saturn comes apart. 2D view shows the planets too.
-- **Below it:** search, 33 profiles and six astronomers, a comparison that marks only the larger figure, the weight and jump lab (W = m × g, 20 worlds), history from Babylon to Newton, five open questions.
-- **Corrected:** Haumea's gravity 0.40 to 0.35 m/s² and Makemake's 0.50 to 0.40 (JPL).
-- **Orbits, Gaps and the Frost Line:** a live tilted ellipse with sliders for e, i, Ω and ω and eight real presets; twelve equal-area slices; the asteroid chart with the 3:1, 5:2, 7:3 and 2:1 gaps; a movable frost line; five published frost-line estimates; a model of the six elements that comes apart.
-- Curator and room picture for the new room rendered with `bpy` 5.3.1 (works on Python 3.13).
-- What's New has five new lines.
+- **The Milky Way:** a barred spiral over a slate basin with brass rings. Arms follow Reid and others (2019); "Arm lines" shows measured parts in gold and extended parts pale. 157 Harris clusters, a Sun marker that switches off, Sagittarius A*.
+- **Wavelength switcher:** visible light, infrared, radio, gamma rays with Fermi bubbles. It changes the model, the long sky wall and the sky strip on the page.
+- **The missing pull:** 38 measured speeds against stars and gas alone, with a slider for the dark halo, in the room and as a chart with a table.
+- **Cosmic year:** the Sun moves back along its orbit to five dated moments; lap length 212, 225 or 240 million years.
+- **Also in the room:** neighbours on one scale, the star S2 round the black hole, a layer model that comes apart, five build stages, a docent.
+- **Below it:** search, 20 profiles, 7 people, ranges, history, four open questions, 30 sources.
+- The room's opening line now says light needs almost 90,000 years to cross the bright disc (it said 100,000). `milky-way-galaxy.js`, with its invented arms, is removed. What's New has four new lines.
 
 ## What was checked
-All on 25 Dec 2026.
+All on 26 Dec 2026.
 - **Every page:** 297 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 295 pages), unlinked photos 0, competitions OK.
-- **Both new rooms at both widths:** every profile opened with no blank or broken value, search (including a name in Devanagari), mission dates, play and pause, comparison, weight lab, orbit presets, all four gaps, frost line. Every control under the rooms is 44 px or taller. Text contrast at least 4.5:1.
-- **Walking:** works without a click; all 16 and 5 stops can be reached. Reduced motion holds the orbit still. The 2D view was opened.
-- **Planet places** were compared with known events (see the limits below). Kepler periods agree with the listed years to within 1%.
+- **Gates:** rebuild ok, integrity 0 problems, unlinked photos 0, competitions OK. Photo-label leaks 0 on public pages, static and in the browser; the one hit is `photo-checker.html`, the curators' own tool.
+- **The Milky Way at both widths:** all 27 cards opened with no blank or broken value; search by name, alias and Persian script; four wavelengths; all six dates and five slider positions; lap length; dark-halo slider at six values. Every control under the room is 44 px or taller. Text contrast at least 4.5:1.
+- **Walking:** works without a click on a phone-size screen; all 8 stops can be reached. Every camera view was looked at with reduced motion on.
+- **Figures** were compared with the saved source texts. Fermi's reach, Solar distance and light-year conversions were recalculated.
 
 ## What failed, or is not verified
+- **Milky Way model:** arm shapes beyond the measured part are the same curves carried on. Single stars are random. The colours, brightness and dust clumps are drawn by eye. The sky wall is worked out from the model and is not a photograph.
+- **Rotation lab** treats the disc as a ball and uses one halo shape, so its best fit (about 900 billion Suns) is a teaching figure and differs from the published 725 billion.
+- **Cosmic year** assumes a circular orbit at one speed and leaves the arms where they are today.
+- **Gaia's fourth data set** came out on 2 December 2026; the figures here predate it. Several distances and widths rest on Wikipedia, as the source lists show.
 - **Orbits are simple two-body sums.** The planets matched a known equinox, the Mars opposition of October 2020 and Pluto in July 2015. Halley's Comet is right near its 1986 return and drifts decades away from it; it is shown only from 1950 to 2050.
 - **Trojan, Kuiper Belt and Oort Cloud dots** are illustrations. Asteroid-belt dots use real distances but evenly spread directions.
 - **Three dates rest on Wikipedia alone or with one other page:** Venera 7, Mariner 9, Hayabusa's return. JAXA's own feature page gives July 2010 for Hayabusa where other sources give 13 June.
@@ -81,7 +89,7 @@ All on 25 Dec 2026.
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
 
-1. **Wing 01 Room 02 in the briefs, The Milky Way,** then the other room-by-room briefs, in the order above, each with its companion room. The landing page brief comes last, because its room counts depend on the rest.
+1. **Wing 01 Room 03 in the briefs, The Observatory,** then the other room-by-room briefs, in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Wing 01:** Meteor Showers in the Zeus profile layout (nine showers, parent body, peak date, ZHR, speed, radiant, interactive zenith-hour sky dome, captioned figure under each paragraph), and a new bonus room, Planetary Rings and Shepherd Moons (`2026-12-25-airport-first-meteor-rings-brief.md`).
 3. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 4. **Other rooms:** Michelin, Makers and Moments, Time Machine.

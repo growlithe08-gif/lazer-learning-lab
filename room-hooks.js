@@ -172,7 +172,7 @@ window.LLL_ROOM_HOOKS = {
 "michelin.html": "The first Michelin Guide, in 1900, was a free booklet for French motorists. How did it become the world's best-known restaurant guide?",
 "mid-autumn-festival.html": "In the best-known telling, the archer Hou Yi shot down nine of ten suns and was given the elixir of immortality. How did Chang’e end up on the Moon?",
 "military-vehicles.html": "The first tanks went into battle in 1916. How have armoured vehicles changed since?",
-"milky-way.html": "Sunlight takes about eight minutes to reach Earth, but light needs about 100,000 years to cross the Milky Way. Where in the galaxy are we?",
+"milky-way.html": "Sunlight takes about eight minutes to reach Earth, but light needs almost 90,000 years to cross the bright disc of the Milky Way. Where in the galaxy are we?",
 "mlb.html": "A regulation baseball has 108 double stitches. Which franchises have won the most World Series?",
 "moments.html": "Some days change everything that comes after them. Which moments mattered most?",
 "motogp.html": "The Grand Prix motorcycle world championship began in 1949, a year before Formula One. Who has won the most titles?",

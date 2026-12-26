@@ -139,8 +139,8 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "milky-way.html": {
     wing: 1, title: "The Milky Way",
-    summary: "Our home galaxy as a glowing diorama on a plinth: a golden core and bar, four spiral arms, dust lanes, nebulae and star clusters, with markers you can tap.",
-    youWill: ["See where the solar system sits in the disc", "Tap the arm markers and the central bar", "Walk next door to the Observatory for the 88 constellations"]
+    summary: "A model of our galaxy hangs over a slate basin. Its spiral arms follow a 2019 survey, and its 157 star clusters stand where the catalogue puts them.",
+    youWill: ["Switch between visible light, infrared, radio and gamma rays", "Add dark matter until the model matches the measured star speeds", "Turn the Sun back along its orbit to the end of the dinosaurs and beyond"]
   },
   "observatory.html": {
     wing: 1, title: "The Observatory · Telescope and 88 Constellations",

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Milky Way is rebuilt as a room you can walk through. A barred spiral hangs over a slate basin with its arms drawn from a 2019 survey of young stars, 157 catalogued star clusters around it, and a lamp that marks the Sun.",
+      "A wavelength switcher shows the galaxy and the band across our sky in visible light, infrared, radio and gamma rays, with the two Fermi bubbles. It explains why ordinary telescopes cannot see through the dust to the centre.",
+      "In the missing-pull lab you add dark matter until the curve meets 38 measured star speeds. A cosmic-year slider moves the Sun back along its orbit to the end of the dinosaurs, the Cambrian and the birth of the Solar System.",
+      "The room has 20 profiles of parts, spiral arms and neighbour galaxies and seven people cards, all searchable, with sources and a note where estimates differ. The room builds up in five stages, and a model of the galaxy’s layers comes apart. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Solar System is rebuilt as a room you can walk through. A brass orrery shows the real direction of every planet on any day from 1950 to 2049, with four scale modes: readable, true distances, true sizes and logarithmic. A list of 43 landmark days jumps to the dates of space missions, from Mariner 2 in 1962 to BepiColombo in November 2026.",
       "The room has 33 profiles: the Sun, eight planets, five dwarf planets, eight moons, six asteroids and comets, and five regions. Each has sourced figures, dates of discovery and visits, and a note where accounts differ. A search box finds them by name, spacecraft or kind, and six astronomers have cards of their own.",
       "Two worlds can be set side by side, with the larger figure marked in each row. The weight and jump lab now covers 20 worlds. Haumea’s gravity is corrected from 0.40 to 0.35 m/s² and Makemake’s from 0.50 to 0.40, to match NASA’s Jet Propulsion Laboratory.",
