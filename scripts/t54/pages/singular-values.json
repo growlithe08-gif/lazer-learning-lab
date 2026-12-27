@@ -1,0 +1,54 @@
+{
+ "p": "sg",
+ "title": "Singular Values, Condition Numbers and Least Squares",
+ "desc": "Turn, stretch, turn. See how three moves build every matrix, shrink a picture, reveal shaky answers and find the best line through a cloud of points.",
+ "lede": "Every matrix turns a circle into an ellipse, perhaps a very flat one. The two axes of that ellipse tell you what the matrix keeps, what it nearly loses and how far you can trust the answer.",
+ "sections": [
+  [
+   "jig",
+   "Turn, stretch, turn",
+   "Follow a circle through the three moves. The orange and the green arrow stay at a right angle all the way.",
+   "The orange arrow gets the longer stretch, the green one the shorter."
+  ],
+  [
+   "pic",
+   "A picture from a few layers",
+   "Our little boat is a table of 24 × 24 brightness values. Add one layer after another. How many do you need to recognise it?",
+   "Each layer is one column times one row."
+  ],
+  [
+   "wobble",
+   "How far can the answer run?",
+   "Two lines cross in one point. Each line may be off by a hair. The orange patch shows where the crossing could be.",
+   "Below, your own browser solves equations with the Hilbert matrix. The right answer is always 1."
+  ],
+  [
+   "fit",
+   "Find the best line",
+   "Move the line until the orange squares are as small as possible in total. Then compare it with the best line there is.",
+   "The squares have the same scale on both sides, so their areas can be compared."
+  ],
+  [
+   "floor",
+   "Straight down is shortest",
+   "The blue point floats above a floor. Which point on the floor is nearest to it?",
+   "That point is the answer that least squares gives."
+  ]
+ ],
+ "find": "Try Ceres, picture or Gauss",
+ "made": "The ring, rods, tiles and plumb line are models. The boat picture and the points are our own. The calculations run in your browser with about 16 digits.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "linear-algebra",
+   "Linear Algebra, Matrices and Vector Spaces"
+  ],
+  [
+   "calculus",
+   "Calculus, Limits and Infinite Series"
+  ]
+ ],
+ "data": "singular-data.js",
+ "scene": "room3d-singular.js",
+ "script": "singular-values.js"
+}

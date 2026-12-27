@@ -170,7 +170,7 @@ WINGS = [
 # Every room's wing. Pages not listed stay in Wing 0 (Atrium & Visitor Services).
 ROOMS = {
     1: 'solar-system solar-orbits milky-way observatory cosmic-scale-universe cosmos-meteor-showers planetary-rings cosmos-impact-craters lagrange-points cosmos-space-telescopes gravitational-waves cosmos-largest-stars neutron-stars cosmos-brightest-stars stellar-spectra cosmos-first-orbital-launches orbital-mechanics',
-    2: 'periodic-table allotropes-lattices nobel-science-history failed-experiments number-theory sieve-remainders algebra groups-discriminants geometry curvature-symmetry calculus limits-series phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity phys-crust-elements',
+    2: 'periodic-table allotropes-lattices nobel-science-history failed-experiments number-theory sieve-remainders algebra groups-discriminants geometry curvature-symmetry calculus limits-series linear-algebra singular-values phys-hardness phys-lasers phys-particles phys-si-units phys-refractive-indices phys-heat-capacities phys-thermal-conductivity phys-crust-elements',
     3: 'animals animals-az animal fossils lost-worlds wild-fastest-animals wild-heaviest-land-mammals wild-largest-birds wild-largest-fish',
     4: 'innovation fact-or-fiction interdisciplinary-lab arcade-classics tech-transistors tech-game-consoles tech-video-games tech-best-selling-phones tech-largest-companies tech-programming-languages',
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes world-time-zones world-festivals halloween lunar-new-year mid-autumn-festival holi obon dia-de-los-muertos hanukkah',

@@ -1,0 +1,54 @@
+{
+ "p": "la",
+ "title": "Linear Algebra, Matrices and Vector Spaces",
+ "desc": "Four numbers that bend a whole grid, arrows that refuse to turn and red and black rods from ancient China. See what a matrix does before you calculate with it.",
+ "lede": "A matrix looks like a small table of numbers. It is really a set of instructions for moving every point of a plane, or of a space with a thousand dimensions.",
+ "sections": [
+  [
+   "map",
+   "Move the whole grid",
+   "Change the four numbers and watch where the letter F goes. The two columns tell you where the orange and the yellow arrow land.",
+   "Gold means the right way round. Red means the letter has been flipped over."
+  ],
+  [
+   "eigen",
+   "Arrows that do not turn",
+   "Send a ring of arrows through the matrix. Most of them turn. Which ones keep their direction?",
+   "The matrix is the one you set in the panel above."
+  ],
+  [
+   "rods",
+   "Take one column from another",
+   "Three equations, set out in columns as in the Nine Chapters. Multiply a column or take one away from another until only one unknown is left.",
+   "Red rods are positive and black rods are negative."
+  ],
+  [
+   "rank",
+   "What survives?",
+   "A cube of points goes through a 3 × 3 matrix. How many dimensions come out, and how many are lost?",
+   "The two numbers always add up to three."
+  ],
+  [
+   "square",
+   "Make it square",
+   "Take away from the blue arrow the part that lies along the orange one. The green arrow that is left stands at a right angle.",
+   "This is one step of the Gram–Schmidt method."
+  ]
+ ],
+ "find": "Try matrix, area or Gauss",
+ "made": "The grid, cage and ring are models. The rods follow the old system for writing numbers, but the task on the board is our own.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "singular-values",
+   "Singular Values, Condition Numbers and Least Squares"
+  ],
+  [
+   "limits-series",
+   "Limits, Power Series and the Gibbs Spike"
+  ]
+ ],
+ "data": "linear-data.js",
+ "scene": "room3d-linear.js",
+ "script": "linear-algebra.js"
+}

@@ -191,5 +191,53 @@
   "news": [
    "Next door, Limits, Power Series and the Gibbs Spike turns the definition of a limit into a game of demand and answer, shows why some power series hit an invisible wall, and zooms ten million times into a curve that has no slope anywhere. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "linear-algebra",
+  "title": "Linear Algebra, Matrices and Vector Spaces",
+  "data": "linear-data.js",
+  "script": "linear-algebra.js",
+  "var": "LLL_LINEAR",
+  "slot": "linear",
+  "hook": "Four numbers can bend a whole sheet of squared paper. Which arrows on it will still point the same way?",
+  "sum": "A brass grid leans and folds as you change four numbers. Beside it, red and black rods solve three equations at once, as they did in ancient China.",
+  "will": [
+   "Bend a grid with four numbers",
+   "Find the arrows that never turn",
+   "Solve three equations with counting rods"
+  ],
+  "art": [
+   "chalkboard",
+   "chart",
+   "globe",
+   "book"
+  ],
+  "news": [
+   "Linear Algebra, Matrices and Vector Spaces shows what a matrix does before you calculate with it: a hinged grid, a cage whose volume is the determinant, a ring that finds the arrows that do not turn, and counting rods from the Nine Chapters."
+  ]
+ },
+ {
+  "f": "singular-values",
+  "title": "Singular Values, Condition Numbers and Least Squares",
+  "data": "singular-data.js",
+  "script": "singular-values.js",
+  "var": "LLL_SINGULAR",
+  "slot": "singular",
+  "hook": "How many numbers do you need to describe a picture so that people still recognise it?",
+  "sum": "Turn, stretch, turn: three moves make every matrix. With them you can shrink a picture, spot a shaky answer and find a lost dwarf planet.",
+  "will": [
+   "Rebuild a picture layer by layer",
+   "Watch a crossing run away",
+   "Fit the best line by hand"
+  ],
+  "art": [
+   "chart",
+   "easel",
+   "telescope",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Singular Values, Condition Numbers and Least Squares rebuilds a picture layer by layer, shows why some answers wobble, and lets you fit a line by hand and compare it with the best one. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

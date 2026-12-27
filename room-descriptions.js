@@ -240,6 +240,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Name a demand and find the answer that meets it. See a smooth curve hit an invisible wall, and build a square wave whose spikes refuse to go away.",
     youWill: ["Play the game of ε and δ", "Find the wall that nobody can see", "Zoom ten million times into a curve"]
   },
+  "linear-algebra.html": {
+    wing: 2, title: "Linear Algebra, Matrices and Vector Spaces",
+    summary: "A brass grid leans and folds as you change four numbers. Beside it, red and black rods solve three equations at once, as they did in ancient China.",
+    youWill: ["Bend a grid with four numbers", "Find the arrows that never turn", "Solve three equations with counting rods"]
+  },
+  "singular-values.html": {
+    wing: 2, title: "Singular Values, Condition Numbers and Least Squares",
+    summary: "Turn, stretch, turn: three moves make every matrix. With them you can shrink a picture, spot a shaky answer and find a lost dwarf planet.",
+    youWill: ["Rebuild a picture layer by layer", "Watch a crossing run away", "Fit the best line by hand"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

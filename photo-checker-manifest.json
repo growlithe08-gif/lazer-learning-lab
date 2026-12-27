@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T10:52:44.000Z",
+ "generatedAt": "2026-12-27T11:05:51.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17217,
+  "required": 17240,
   "found": 0,
-  "missing": 17217,
+  "missing": 17240,
   "invalid": 0,
   "planned": 0
  },
@@ -186,6 +186,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Linear Algebra, Matrices and Vector Spaces": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Makers & Moments": {
    "total": 1574,
    "found": 0,
@@ -281,6 +288,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Singular Values, Condition Numbers and Least Squares": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -214734,6 +214748,305 @@
    "status": "missing",
    "acceptedPaths": [
     "limits-rough.jpg"
+   ]
+  },
+  {
+   "path": "linear-arrays.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Columns on a counting board (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-arrays.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-arrays.jpg"
+   ]
+  },
+  {
+   "path": "linear-elimination.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Why it is named after Gauss (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-elimination.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-elimination.jpg"
+   ]
+  },
+  {
+   "path": "linear-cramer.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Cramer’s rule (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-cramer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-cramer.jpg"
+   ]
+  },
+  {
+   "path": "linear-matrix.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "What a matrix does (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-matrix.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-matrix.jpg"
+   ]
+  },
+  {
+   "path": "linear-determinant.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "One number for the area (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-determinant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-determinant.jpg"
+   ]
+  },
+  {
+   "path": "linear-eigen.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Arrows that do not turn (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-eigen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-eigen.jpg"
+   ]
+  },
+  {
+   "path": "linear-pagerank.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "A web page’s own arrow (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-pagerank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-pagerank.jpg"
+   ]
+  },
+  {
+   "path": "linear-rotation.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "When nothing stays put (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-rotation.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-rotation.jpg"
+   ]
+  },
+  {
+   "path": "linear-defective.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "One arrow is missing (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-defective.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-defective.jpg"
+   ]
+  },
+  {
+   "path": "linear-space.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Eight rules for arrows (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-space.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-space.jpg"
+   ]
+  },
+  {
+   "path": "linear-rank.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "What survives and what is lost (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-rank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-rank.jpg"
+   ]
+  },
+  {
+   "path": "linear-gram.jpg",
+   "section": "Linear Algebra, Matrices and Vector Spaces",
+   "subject": "Making arrows square (one photograph, this subject only)",
+   "exhibit": "Linear Algebra, Matrices and Vector Spaces",
+   "folder": "(site root)",
+   "filename": "linear-gram.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "linear-gram.jpg"
+   ]
+  },
+  {
+   "path": "singular-svd.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "Every matrix in three moves (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-svd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-svd.jpg"
+   ]
+  },
+  {
+   "path": "singular-lowrank.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "A picture from a few layers (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-lowrank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-lowrank.jpg"
+   ]
+  },
+  {
+   "path": "singular-pca.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "The long axis of a cloud (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-pca.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-pca.jpg"
+   ]
+  },
+  {
+   "path": "singular-faces.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "Faces made of faces (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-faces.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-faces.jpg"
+   ]
+  },
+  {
+   "path": "singular-films.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "Guessing which film you like (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-films.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-films.jpg"
+   ]
+  },
+  {
+   "path": "singular-condition.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "How much an answer can wobble (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-condition.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-condition.jpg"
+   ]
+  },
+  {
+   "path": "singular-hilbert.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "A harmless-looking troublemaker (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-hilbert.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-hilbert.jpg"
+   ]
+  },
+  {
+   "path": "singular-kahan.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "One standard for all computers (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-kahan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-kahan.jpg"
+   ]
+  },
+  {
+   "path": "singular-squares.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "Least squares (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-squares.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-squares.jpg"
+   ]
+  },
+  {
+   "path": "singular-ceres.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "Lost behind the Sun (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-ceres.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-ceres.jpg"
+   ]
+  },
+  {
+   "path": "singular-projection.jpg",
+   "section": "Singular Values, Condition Numbers and Least Squares",
+   "subject": "The shadow is the best answer (one photograph, this subject only)",
+   "exhibit": "Singular Values, Condition Numbers and Least Squares",
+   "folder": "(site root)",
+   "filename": "singular-projection.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "singular-projection.jpg"
    ]
   },
   {
