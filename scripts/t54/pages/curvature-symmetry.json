@@ -1,0 +1,54 @@
+{
+ "p": "cv",
+ "title": "Curvature, Model Worlds and Repeating Patterns",
+ "desc": "Why no world map is right, how a disc can hold an endless world and why every wallpaper belongs to one of 17 types. Bend a surface, peel a ball and print your own pattern.",
+ "lede": "Paper bends, but it does not like to stretch. That simple fact explains bad world maps, stiff pizza slices and two very strange maps of a saddle-shaped world.",
+ "sections": [
+  [
+   "bends",
+   "Two bends make a curvature",
+   "Every surface bends along two directions at right angles. Set both bends, and multiply them.",
+   "A bend below zero goes the other way. The larger the number, the sharper the bend."
+  ],
+  [
+   "peel",
+   "Peel a ball",
+   "Cut the skin of a ball into strips and lay them flat. Do more strips help to close the gaps?",
+   "A sheet of paper has K = 0 and a ball does not. Only stretching could close the gaps."
+  ],
+  [
+   "discs",
+   "Two maps of one world",
+   "Both discs show the same triangle in the saddle world. One map keeps lines straight, the other keeps angles true.",
+   "The angles written next to the corners are measured in each drawing."
+  ],
+  [
+   "turns",
+   "Which turns fit a pattern?",
+   "Take a pattern that repeats in two directions. Through what part of a full turn can you rotate it so that it fits onto itself?",
+   "The rule: 2 × cos(360° / n) must be a whole number."
+  ],
+  [
+   "prints",
+   "Print all seventeen",
+   "One small leaf, copied by sliding, turning and mirroring. There are exactly 17 types of pattern that repeat in two directions.",
+   "Red leaves are turned copies, blue leaves are mirror images. The red frame shows one piece that repeats."
+  ]
+ ],
+ "find": "Try pizza, disc or Escher",
+ "made": "The surfaces, discs and tiles are models. The discs are drawn exactly, down to a few rows of tiles. Real tiles go on without end.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "geometry",
+   "Geometry, Symmetry and Non-Euclidean Spaces"
+  ],
+  [
+   "algebra",
+   "Algebra, Equations and Abstract Structures"
+  ]
+ ],
+ "data": "curvature-data.js",
+ "scene": "room3d-geometry.js\"></script><script defer src=\"room3d-curvature.js",
+ "script": "curvature-symmetry.js"
+}

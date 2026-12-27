@@ -200,6 +200,36 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Six bays of oak and slate, one for each prize. Turn the year, and every medal splits into the shares of its winners, from 1901 to 2026.",
     youWill: ["Open a card for any of 1,028 laureates", "See how long they waited for the prize", "Meet people who refused it or were left out"]
   },
+  "number-theory.html": {
+    wing: 2, title: "Number Theory, Primes and Modular Arithmetic",
+    summary: "A hall of whole numbers. A board of gold pegs shows the primes, threads on a clock draw hearts and stars, and any number up to a million million comes apart.",
+    youWill: ["Draw patterns by multiplying on a circle", "Take any number apart into primes", "Find sums of two primes, and see what nobody can prove"]
+  },
+  "sieve-remainders.html": {
+    wing: 2, title: "Sieves, Remainders and Clock Puzzles",
+    summary: "A bench hall for what is left over. Two remainders find a hidden number, a rectangle is cut into squares, and two jugs measure exactly one litre.",
+    youWill: ["Find a number from its remainders", "Follow Euclid’s method step by step", "Solve a Chinese puzzle that is over 1,500 years old"]
+  },
+  "algebra.html": {
+    wing: 2, title: "Algebra, Equations and Abstract Structures",
+    summary: "Turn and flip a numbered shape, fill the missing corner of a square, and find where Omar Khayyam’s two curves cross. A tower shows how a few simple rules build on each other.",
+    youWill: ["See when the order of two moves matters", "Solve an equation with a picture", "Find out why degree five has no formula"]
+  },
+  "groups-discriminants.html": {
+    wing: 2, title: "Group Tables, Discriminants and the Fifth Degree",
+    summary: "Coloured tables where nothing repeats, one number that tells how many solutions there are, and a red block of 60 that cannot be split.",
+    youWill: ["Read the table of a small group", "See two solutions meet and vanish", "Finish a small Latin square"]
+  },
+  "geometry.html": {
+    wing: 2, title: "Geometry, Symmetry and Non-Euclidean Spaces",
+    summary: "One triangle on three surfaces: a flat sheet, a ball and a saddle. Around it stand sliding triangles from China, a temple puzzle from Japan and a disc that holds an endless world.",
+    youWill: ["Make a triangle with three right angles", "Prove a famous rule by sliding two pieces", "Solve a puzzle from a Japanese temple"]
+  },
+  "curvature-symmetry.html": {
+    wing: 2, title: "Curvature, Model Worlds and Repeating Patterns",
+    summary: "Bend a surface two ways and read its curvature. Peel a ball, compare two maps of a saddle world, and print all 17 kinds of repeating pattern.",
+    youWill: ["Find out why no world map is quite right", "See one triangle on two strange maps", "Print all 17 kinds of wallpaper"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

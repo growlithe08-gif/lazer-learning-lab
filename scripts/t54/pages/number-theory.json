@@ -1,0 +1,60 @@
+{
+ "p": "nt",
+ "title": "Number Theory, Primes and Modular Arithmetic",
+ "desc": "Threads on a clock that draw hearts and stars, a sieve that leaves only the primes and a machine that takes any number apart. The story of whole numbers, from Euclid to today.",
+ "lede": "Whole numbers look simple, and they hide some of the hardest questions there are. Join the points on a circle, take a number apart, and hunt for primes.",
+ "sections": [
+  [
+   "wheel",
+   "Threads on a clock",
+   "Put the numbers 0 to n − 1 round a circle. Join each number k to a × k. When you pass the last point, start again at 0.",
+   "Change the multiplier and the number of points in the panel above."
+  ],
+  [
+   "factor",
+   "Take a number apart",
+   "Every whole number above 1 is a product of primes, and there is only one way to do it.",
+   "Works up to 1,000,000,000,000."
+  ],
+  [
+   "sieve",
+   "Shake out the primes",
+   "Cross out the multiples of each prime. What is left is prime.",
+   "The gold numbers are prime. The colours show which prime crossed a number out first."
+  ],
+  [
+   "powers",
+   "Round and round",
+   "Start at 1 and keep multiplying by the same number on a circle with a prime number of points. You always come home to 1.",
+   "This is Fermat’s little theorem. The small figures below count the steps."
+  ],
+  [
+   "goldbach",
+   "Two primes make an even number",
+   "Can every even number above 2 be written as two primes added together? So far yes, but there is no proof.",
+   "Checking many numbers is not a proof. Whether the pattern goes on for ever is an open question."
+  ],
+  [
+   "fives",
+   "Ramanujan’s fives",
+   "In how many ways can you split a number into a sum? The answers look wild, and yet there is a rhythm in them.",
+   ""
+  ]
+ ],
+ "find": "Try prime, clock or Fermat",
+ "made": "The boards and wheels are models. The thread colours only help to tell the threads apart. The spiral shows the numbers from 1 to 625, starting in the middle.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "sieve-remainders",
+   "Sieves, Remainders and Clock Puzzles"
+  ],
+  [
+   "failed-experiments",
+   "Failed Experiments and Null Results"
+  ]
+ ],
+ "data": "numbers-data.js",
+ "scene": "room3d-numbers.js",
+ "script": "number-theory.js"
+}

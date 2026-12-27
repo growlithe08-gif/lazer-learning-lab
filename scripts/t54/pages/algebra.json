@@ -1,0 +1,54 @@
+{
+ "p": "ag",
+ "title": "Algebra, Equations and Abstract Structures",
+ "desc": "Turn and flip a numbered shape, fill the missing corner of a square and see why equations of degree five have no formula. Algebra from Babylon and Baghdad to Emmy Noether.",
+ "lede": "Algebra started with one missing number. It grew into the study of rules: what happens when you combine two things, and does the order matter?",
+ "sections": [
+  [
+   "order",
+   "Does the order matter?",
+   "Turn the shape and then flip it. Start again, flip it first and then turn it. Do the numbers end up in the same place?",
+   "Choose the shape in the panel above. The flip always goes over the dashed upright line. Read moves from right to left: r s means flip first, then turn."
+  ],
+  [
+   "square",
+   "The missing corner",
+   "A square and some strips have a known area. How long is the side of the square? Fill in the corner and you can read it off.",
+   "x can also be negative. The old books looked only for positive answers."
+  ],
+  [
+   "curves",
+   "Where two curves cross",
+   "Omar Khayyam solved cubic equations without a formula. He drew a parabola and a half circle, and measured where they cross.",
+   "The curves are x² = b·y and a half circle with width c. They give the answer to x³ + b²x = b²c."
+  ],
+  [
+   "degrees",
+   "A formula for every degree?",
+   "Up to degree four there is a formula with roots that always works. After that, there is none.",
+   ""
+  ],
+  [
+   "rules",
+   "Which rules hold?",
+   "Take a set of things and a way to combine them. The more rules hold, the higher it stands on the tower.",
+   "A commutative monoid is a monoid in which the order does not matter."
+  ]
+ ],
+ "find": "Try square, cubic or Galois",
+ "made": "The polygon, slabs and tower are models. The tower shows the main steps only. From the ring upwards there are two operations, adding and multiplying.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "groups-discriminants",
+   "Group Tables, Discriminants and the Fifth Degree"
+  ],
+  [
+   "sieve-remainders",
+   "Sieves, Remainders and Clock Puzzles"
+  ]
+ ],
+ "data": "algebra-data.js",
+ "scene": "room3d-algebra.js",
+ "script": "algebra.js"
+}

@@ -1,0 +1,54 @@
+{
+ "p": "gd",
+ "title": "Group Tables, Discriminants and the Fifth Degree",
+ "desc": "Coloured tables in which nothing repeats, one number that tells how many solutions there are and a block of 60 that cannot be split. Why equations of degree five have no formula.",
+ "lede": "Every small group fits on a square table. Counting solutions takes a single number. And one stubborn block of 60 explains why there is no formula for degree five.",
+ "sections": [
+  [
+   "table",
+   "Read the table",
+   "Choose one member for the left and one for the right. Where the row and the column meet, you find the answer.",
+   "r is a turn of the triangle, s is a flip, and e changes nothing. Read moves from right to left: r s means flip first, then turn."
+  ],
+  [
+   "quad",
+   "Two, one or none",
+   "For x² + bx + c = 0, the number b² − 4c tells you how many solutions there are.",
+   ""
+  ],
+  [
+   "cubic",
+   "Three or one",
+   "For x³ + px + q = 0, the telling number is −4p³ − 27q². On the map, the gold area is where three solutions live.",
+   "Move the orange point across the edge of the gold area and watch two solutions meet and vanish."
+  ],
+  [
+   "apart",
+   "Take the swaps apart",
+   "An equation can be solved with roots if the swaps of its solutions come apart in steps where the order does not matter.",
+   "The figures count the swaps that are left after each cut."
+  ],
+  [
+   "puzzle",
+   "A small Latin square",
+   "The table of a group is a Latin square. Can you finish one?",
+   "Each puzzle can be solved."
+  ]
+ ],
+ "find": "Try table, cubic or sudoku",
+ "made": "The tables and curves are models. On the map, only the part with p from −4.2 upwards is shown. The towers show the number of swaps, not real blocks.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "algebra",
+   "Algebra, Equations and Abstract Structures"
+  ],
+  [
+   "number-theory",
+   "Number Theory, Primes and Modular Arithmetic"
+  ]
+ ],
+ "data": "groups-data.js",
+ "scene": "room3d-groups.js",
+ "script": "groups-discriminants.js"
+}

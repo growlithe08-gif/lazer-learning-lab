@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-lab-wing="02" data-lab-page="sieve-remainders.html">
+<head><script src="wing-entry-pre.js"></script><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sieves, Remainders and Clock Puzzles · Lazer Learning Lab</title>
+<meta name="description" content="Tell me two remainders and I name your number. Euclid’s method step by step, a sieve for primes, an old Chinese puzzle and two jugs that measure one litre.">
+<meta property="og:title" content="Sieves, Remainders and Clock Puzzles · Lazer Learning Lab">
+<meta property="og:description" content="Tell me two remainders and I name your number. Euclid’s method step by step, a sieve for primes, an old Chinese puzzle and two jugs that measure one litre.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/sieve-remainders.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css"/>
+<link rel="stylesheet" href="museum-readability-immersion.css"/>
+<link rel="stylesheet" href="explorer.css"><link rel="stylesheet" href="lll3d.css"><link rel="stylesheet" href="quiet-rooms.css"><link rel="stylesheet" href="solar-room.css">
+<link rel="stylesheet" href="beam-high19.css"/>
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body>
+<a class="site-skip-link" href="#main">Skip to content</a>
+<main id="main" class="legacy-page-main"><a class="lll-wing-label" href="wing-experiences.html?wing=2" aria-label="Wing 02 · Matter, Physics &amp; Chemistry"><b>02</b><span>WING · Matter, Physics &amp; Chemistry</span></a><div class="qr eh ss" data-keep-ink>
+<h1>Sieves, Remainders and Clock Puzzles</h1>
+<p class="qr-lead ss-lede">What is left over can be more useful than the answer. Here remainders find hidden numbers, common factors and exactly one litre of water.</p>
+<div class="lllx-stage mk-stage" id="sr-stage"><canvas id="sr-canvas" tabindex="0" role="application" aria-label="Sieves, Remainders and Clock Puzzles. Walk with the arrow keys or W A S D, or tap. Press E at an exhibit to use it."></canvas></div>
+<div class="qr-panel ss-clock mk-panel" id="sr-panel"></div>
+<p class="qr-small">Walk with the arrow keys or W A S D, hold Shift to run, drag to look around, scroll to zoom, or tap a place to go there. Q and E turn the camera. Everything is also listed below.</p>
+<section class="qr-card-box" id="sr-one" aria-labelledby="sr-h1"><h2 id="sr-h1">Two clocks, one number</h2><p class="qr-lead" id="sr-s1">Count a number by fives and by sevens and note what is left. Below 35, those two remainders belong to one number only.</p><div id="sr-grid"></div><p class="qr-small">Set the clocks in the panel above. The gold square is the answer.</p></section>
+<section class="qr-card-box" id="sr-two" aria-labelledby="sr-h2"><h2 id="sr-h2">Euclid’s method, step by step</h2><p class="qr-lead" id="sr-s2">Divide, keep the remainder, and divide again. The last remainder that is not zero is the largest common factor. The columns x and y show how to build it from a and b.</p><div id="sr-euclid"></div><p class="qr-small">In the picture, each colour is one step. The highlighted row holds the answer.</p></section>
+<section class="qr-card-box" id="sr-three" aria-labelledby="sr-h3"><h2 id="sr-h3">The sieve, to any limit</h2><p class="qr-lead" id="sr-s3">Each prime starts at its own square, because everything smaller has gone already. Stop when the square passes the limit.</p><div id="sr-sieve"></div><p class="qr-small">The colours show which prime crossed a number out first.</p></section>
+<section class="qr-card-box" id="sr-four" aria-labelledby="sr-h4"><h2 id="sr-h4">Sunzi’s puzzle</h2><p class="qr-lead" id="sr-s4">A Chinese book from the 3rd to 5th century asks how many things there are, if they leave 2 by threes, 3 by fives and 2 by sevens.</p><div id="sr-sunzi"></div><p class="qr-small">The orange dots are the ones left over.</p></section>
+<section class="qr-card-box" id="sr-five" aria-labelledby="sr-h5"><h2 id="sr-h5">One litre from two jugs</h2><p class="qr-lead" id="sr-s5">You have a jug for 3 litres, a jug for 5 litres and all the water you want. You may only fill a jug, empty it or pour it into the other.</p><div id="sr-jugs"></div><p class="qr-small">Any two jug sizes that share no factor would do.</p></section>
+<section class="qr-card-box" id="sr-cards" aria-labelledby="sr-hc"><h2 id="sr-hc">Up close</h2><div class="ss-tools"><div class="ss-search"><label class="ss-lab" for="sr-find">Search</label><input type="search" id="sr-find" autocomplete="off" placeholder="Try sieve, Euclid or Sunzi"></div><div id="sr-kinds"></div></div><p class="qr-small" id="sr-count" role="status"></p><div class="qr-stops ss-list" id="sr-list"></div><article class="ss-profile" id="sr-card" hidden></article></section>
+<section class="qr-card-box" id="sr-past" aria-labelledby="sr-hp"><h2 id="sr-hp">What happened when</h2><div id="sr-history"></div></section>
+<section class="qr-card-box" id="sr-open" aria-labelledby="sr-hq"><h2 id="sr-hq">Good questions</h2><div class="ss-debs" id="sr-debates"></div></section>
+<section class="qr-card-box" id="sr-made" aria-labelledby="sr-hm" hidden><h2 id="sr-hm">How the room was made</h2><p>The boards, beads and jugs are models. On the stairs, the white block is the square of each prime, and the flat dark blocks are numbers a smaller prime has crossed out already.</p><div class="qr-panel ss-made" id="sr-build" hidden></div></section>
+<section class="qr-card-box" aria-labelledby="sr-hs"><h2 id="sr-hs">Sources</h2><details class="qr-det"><summary>All sources for this room</summary><ol class="ss-src" id="sr-src"></ol></details><p class="qr-small">Read 27 December 2026. Models and animations are toy-style interpretations and not 1:1 with real life.</p></section>
+<p class="qr-small">Next door: <a href="number-theory.html">Number Theory, Primes and Modular Arithmetic</a>, <a href="failed-experiments.html">Failed Experiments and Null Results</a>.</p></div></main>
+
+<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="scale-art.js"></script>
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+
+<script defer src="lab-assistant.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>21 Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script src="lll-iso.js"></script><script defer src="explorer-core.js"></script><script defer src="lll-roam-light.js"></script><script defer src="explorer-roam.js"></script><script defer src="lll3d.js"></script><script defer src="explorer-avatar.js"></script><script defer src="remainders-data.js"></script><script defer src="quiet-panel.js"></script><script defer src="room-dossiers.js"></script><script defer src="room3d-quiet.js"></script><script defer src="room3d-mathhall.js"></script><script defer src="room3d-remainders.js"></script><script defer src="room-math-kit.js"></script><script defer src="sieve-remainders.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script><script defer src="campus-map.js"></script><script defer src="room-hooks.js"></script><script defer src="wing-scenes.js"></script><script defer src="wing-entry.js"></script></body>
+</html>

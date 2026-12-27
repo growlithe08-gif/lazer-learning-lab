@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T09:29:51.000Z",
+ "generatedAt": "2026-12-27T10:31:47.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17108,
+  "required": 17192,
   "found": 0,
-  "missing": 17108,
+  "missing": 17192,
   "invalid": 0,
   "planned": 0
  },
@@ -15,6 +15,13 @@
    "total": 154,
    "found": 0,
    "missing": 154,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Algebra, Equations and Abstract Structures": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -60,6 +67,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Curvature, Model Worlds and Repeating Patterns": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
   "F1 team livery": {
    "total": 25,
    "found": 0,
@@ -102,10 +116,24 @@
    "invalid": 0,
    "planned": 0
   },
+  "Geometry, Symmetry and Non-Euclidean Spaces": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "Gravitational Waves and Interferometers": {
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Group Tables, Discriminants and the Fifth Degree": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -193,6 +221,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Number Theory, Primes and Modular Arithmetic": {
+   "total": 17,
+   "found": 0,
+   "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
   "Orbital Mechanics and Hohmann Transfers": {
    "total": 12,
    "found": 0,
@@ -225,6 +260,13 @@
    "total": 42,
    "found": 0,
    "missing": 42,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Sieves, Remainders and Clock Puzzles": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -213261,6 +213303,1098 @@
    "status": "missing",
    "acceptedPaths": [
     "nullresult-register.jpg"
+   ]
+  },
+  {
+   "path": "number-primes.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "What a prime is (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-primes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-primes.jpg"
+   ]
+  },
+  {
+   "path": "number-factorisation.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "One way to build every number (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-factorisation.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-factorisation.jpg"
+   ]
+  },
+  {
+   "path": "number-infinite.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Primes never run out (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-infinite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-infinite.jpg"
+   ]
+  },
+  {
+   "path": "number-clock.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Clock arithmetic (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-clock.jpg"
+   ]
+  },
+  {
+   "path": "number-sunzi.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Counting by threes, fives and sevens (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-sunzi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-sunzi.jpg"
+   ]
+  },
+  {
+   "path": "number-kuttaka.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "The pulveriser (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-kuttaka.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-kuttaka.jpg"
+   ]
+  },
+  {
+   "path": "number-wilson.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Wilson’s theorem (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-wilson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-wilson.jpg"
+   ]
+  },
+  {
+   "path": "number-little.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Fermat’s little theorem (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-little.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-little.jpg"
+   ]
+  },
+  {
+   "path": "number-totient.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Euler’s totient, φ(n) (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-totient.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-totient.jpg"
+   ]
+  },
+  {
+   "path": "number-gaussbook.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Gauss’s great book (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-gaussbook.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-gaussbook.jpg"
+   ]
+  },
+  {
+   "path": "number-partitions.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Ramanujan’s fives (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-partitions.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-partitions.jpg"
+   ]
+  },
+  {
+   "path": "number-composite.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Numbers with the most divisors (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-composite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-composite.jpg"
+   ]
+  },
+  {
+   "path": "number-lasttheorem.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Fermat’s Last Theorem (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-lasttheorem.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-lasttheorem.jpg"
+   ]
+  },
+  {
+   "path": "number-goldbach.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Goldbach’s conjecture (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-goldbach.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-goldbach.jpg"
+   ]
+  },
+  {
+   "path": "number-twins.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "Twin primes (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-twins.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-twins.jpg"
+   ]
+  },
+  {
+   "path": "number-riemann.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "The Riemann hypothesis (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-riemann.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-riemann.jpg"
+   ]
+  },
+  {
+   "path": "number-ulam.jpg",
+   "section": "Number Theory, Primes and Modular Arithmetic",
+   "subject": "The Ulam spiral (one photograph, this subject only)",
+   "exhibit": "Number Theory, Primes and Modular Arithmetic",
+   "folder": "(site root)",
+   "filename": "number-ulam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "number-ulam.jpg"
+   ]
+  },
+  {
+   "path": "remainder-sieve.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "The sieve of Eratosthenes (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-sieve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-sieve.jpg"
+   ]
+  },
+  {
+   "path": "remainder-square.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Why start at the square? (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-square.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-square.jpg"
+   ]
+  },
+  {
+   "path": "remainder-root.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Why stop at the root? (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-root.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-root.jpg"
+   ]
+  },
+  {
+   "path": "remainder-euclid.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Euclid’s algorithm (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-euclid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-euclid.jpg"
+   ]
+  },
+  {
+   "path": "remainder-rectangle.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Squares in a rectangle (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-rectangle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-rectangle.jpg"
+   ]
+  },
+  {
+   "path": "remainder-lame.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "The slowest pairs (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-lame.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-lame.jpg"
+   ]
+  },
+  {
+   "path": "remainder-bezout.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Bézout’s identity (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-bezout.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-bezout.jpg"
+   ]
+  },
+  {
+   "path": "remainder-inverse.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Dividing on a clock (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-inverse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-inverse.jpg"
+   ]
+  },
+  {
+   "path": "remainder-crt.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "The Chinese remainder theorem (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-crt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-crt.jpg"
+   ]
+  },
+  {
+   "path": "remainder-sunzi.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Sunzi’s puzzle (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-sunzi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-sunzi.jpg"
+   ]
+  },
+  {
+   "path": "remainder-dayan.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Qin Jiushao’s Dayan method (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-dayan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-dayan.jpg"
+   ]
+  },
+  {
+   "path": "remainder-today.jpg",
+   "section": "Sieves, Remainders and Clock Puzzles",
+   "subject": "Remainders at work today (one photograph, this subject only)",
+   "exhibit": "Sieves, Remainders and Clock Puzzles",
+   "folder": "(site root)",
+   "filename": "remainder-today.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "remainder-today.jpg"
+   ]
+  },
+  {
+   "path": "algebra-clay.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Equations on clay (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-clay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-clay.jpg"
+   ]
+  },
+  {
+   "path": "algebra-aljabr.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "The book that gave algebra its name (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-aljabr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-aljabr.jpg"
+   ]
+  },
+  {
+   "path": "algebra-square.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Completing the square (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-square.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-square.jpg"
+   ]
+  },
+  {
+   "path": "algebra-negative.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Rules for zero and debts (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-negative.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-negative.jpg"
+   ]
+  },
+  {
+   "path": "algebra-arrays.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Equations in columns (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-arrays.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-arrays.jpg"
+   ]
+  },
+  {
+   "path": "algebra-conics.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Omar Khayyam’s crossing curves (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-conics.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-conics.jpg"
+   ]
+  },
+  {
+   "path": "algebra-cubic.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "The secret formula (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-cubic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-cubic.jpg"
+   ]
+  },
+  {
+   "path": "algebra-quartic.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "One degree higher (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-quartic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-quartic.jpg"
+   ]
+  },
+  {
+   "path": "algebra-quintic.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "The wall at degree five (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-quintic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-quintic.jpg"
+   ]
+  },
+  {
+   "path": "algebra-symmetry.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Turns and flips (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-symmetry.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-symmetry.jpg"
+   ]
+  },
+  {
+   "path": "algebra-groups.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "What a group is (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-groups.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-groups.jpg"
+   ]
+  },
+  {
+   "path": "algebra-table.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "The table of a group (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-table.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-table.jpg"
+   ]
+  },
+  {
+   "path": "algebra-rings.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Rings and ideals (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-rings.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-rings.jpg"
+   ]
+  },
+  {
+   "path": "algebra-fields.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Fields (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-fields.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-fields.jpg"
+   ]
+  },
+  {
+   "path": "algebra-vectors.jpg",
+   "section": "Algebra, Equations and Abstract Structures",
+   "subject": "Vector spaces and modules (one photograph, this subject only)",
+   "exhibit": "Algebra, Equations and Abstract Structures",
+   "folder": "(site root)",
+   "filename": "algebra-vectors.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algebra-vectors.jpg"
+   ]
+  },
+  {
+   "path": "groups-table.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "A table that holds a whole group (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-table.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-table.jpg"
+   ]
+  },
+  {
+   "path": "groups-latin.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "No row repeats itself (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-latin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-latin.jpg"
+   ]
+  },
+  {
+   "path": "groups-z4.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Four quarter turns (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-z4.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-z4.jpg"
+   ]
+  },
+  {
+   "path": "groups-v4.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Klein’s four-group (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-v4.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-v4.jpg"
+   ]
+  },
+  {
+   "path": "groups-s3.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "The first group where order matters (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-s3.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-s3.jpg"
+   ]
+  },
+  {
+   "path": "groups-discriminant.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "One number tells how many (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-discriminant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-discriminant.jpg"
+   ]
+  },
+  {
+   "path": "groups-cubic.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Three solutions or one (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-cubic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-cubic.jpg"
+   ]
+  },
+  {
+   "path": "groups-casus.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "The detour through the impossible (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-casus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-casus.jpg"
+   ]
+  },
+  {
+   "path": "groups-swap.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Swapping the solutions (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-swap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-swap.jpg"
+   ]
+  },
+  {
+   "path": "groups-ladder.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Taking a group apart (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-ladder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-ladder.jpg"
+   ]
+  },
+  {
+   "path": "groups-five.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Where five gets stuck (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-five.jpg"
+   ]
+  },
+  {
+   "path": "groups-sudoku.jpg",
+   "section": "Group Tables, Discriminants and the Fifth Degree",
+   "subject": "Latin squares in the paper (one photograph, this subject only)",
+   "exhibit": "Group Tables, Discriminants and the Fifth Degree",
+   "folder": "(site root)",
+   "filename": "groups-sudoku.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "groups-sudoku.jpg"
+   ]
+  },
+  {
+   "path": "geometry-elements.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Euclid’s Elements (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-elements.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-elements.jpg"
+   ]
+  },
+  {
+   "path": "geometry-ropes.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Altars laid out with cords (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-ropes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-ropes.jpg"
+   ]
+  },
+  {
+   "path": "geometry-zhao.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Zhao Shuang’s diagram (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-zhao.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-zhao.jpg"
+   ]
+  },
+  {
+   "path": "geometry-liuhui.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Closing in on a circle (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-liuhui.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-liuhui.jpg"
+   ]
+  },
+  {
+   "path": "geometry-sangaku.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Puzzles hung in temples (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-sangaku.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-sangaku.jpg"
+   ]
+  },
+  {
+   "path": "geometry-conics.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Cutting a cone (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-conics.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-conics.jpg"
+   ]
+  },
+  {
+   "path": "geometry-perspective.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Lines that meet far away (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-perspective.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-perspective.jpg"
+   ]
+  },
+  {
+   "path": "geometry-sphere.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Triangles on a ball (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-sphere.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-sphere.jpg"
+   ]
+  },
+  {
+   "path": "geometry-parallel.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "The long doubt (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-parallel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-parallel.jpg"
+   ]
+  },
+  {
+   "path": "geometry-hyperbolic.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "A new world out of nothing (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-hyperbolic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-hyperbolic.jpg"
+   ]
+  },
+  {
+   "path": "geometry-disc.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "A whole world in a disc (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-disc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-disc.jpg"
+   ]
+  },
+  {
+   "path": "geometry-riemann.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Riemann’s lecture (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-riemann.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-riemann.jpg"
+   ]
+  },
+  {
+   "path": "geometry-platonic.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Five perfect solids (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-platonic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-platonic.jpg"
+   ]
+  },
+  {
+   "path": "geometry-archimedean.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Thirteen more (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-archimedean.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-archimedean.jpg"
+   ]
+  },
+  {
+   "path": "geometry-wallpaper.jpg",
+   "section": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "subject": "Seventeen ways to repeat (one photograph, this subject only)",
+   "exhibit": "Geometry, Symmetry and Non-Euclidean Spaces",
+   "folder": "(site root)",
+   "filename": "geometry-wallpaper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "geometry-wallpaper.jpg"
+   ]
+  },
+  {
+   "path": "curvature-kappa.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Two bends in every surface (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-kappa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-kappa.jpg"
+   ]
+  },
+  {
+   "path": "curvature-egregium.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "The remarkable theorem (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-egregium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-egregium.jpg"
+   ]
+  },
+  {
+   "path": "curvature-maps.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Why every world map is wrong (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-maps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-maps.jpg"
+   ]
+  },
+  {
+   "path": "curvature-pizza.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "The pizza trick (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-pizza.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-pizza.jpg"
+   ]
+  },
+  {
+   "path": "curvature-pseudosphere.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "A trumpet with constant curvature (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-pseudosphere.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-pseudosphere.jpg"
+   ]
+  },
+  {
+   "path": "curvature-klein.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "The disc with straight lines (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-klein.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-klein.jpg"
+   ]
+  },
+  {
+   "path": "curvature-poincare.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "The disc with true angles (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-poincare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-poincare.jpg"
+   ]
+  },
+  {
+   "path": "curvature-restriction.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Why crystals avoid five (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-restriction.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-restriction.jpg"
+   ]
+  },
+  {
+   "path": "curvature-quasi.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "The crystal that should not exist (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-quasi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-quasi.jpg"
+   ]
+  },
+  {
+   "path": "curvature-penrose.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Penrose tiles (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-penrose.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-penrose.jpg"
+   ]
+  },
+  {
+   "path": "curvature-girih.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Girih tiles (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-girih.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-girih.jpg"
+   ]
+  },
+  {
+   "path": "curvature-seventeen.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "All seventeen (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-seventeen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-seventeen.jpg"
+   ]
+  },
+  {
+   "path": "curvature-escher.jpg",
+   "section": "Curvature, Model Worlds and Repeating Patterns",
+   "subject": "Escher’s notebooks (one photograph, this subject only)",
+   "exhibit": "Curvature, Model Worlds and Repeating Patterns",
+   "folder": "(site root)",
+   "filename": "curvature-escher.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "curvature-escher.jpg"
    ]
   },
   {

@@ -1,0 +1,147 @@
+[
+ {
+  "f": "number-theory",
+  "title": "Number Theory, Primes and Modular Arithmetic",
+  "data": "numbers-data.js",
+  "script": "number-theory.js",
+  "var": "LLL_NUMBERS",
+  "slot": "number",
+  "hook": "Cross out every second number, then every third, then every fifth. Which numbers are still standing, and do they ever run out?",
+  "sum": "A hall of whole numbers. A board of gold pegs shows the primes, threads on a clock draw hearts and stars, and any number up to a million million comes apart.",
+  "will": [
+   "Draw patterns by multiplying on a circle",
+   "Take any number apart into primes",
+   "Find sums of two primes, and see what nobody can prove"
+  ],
+  "art": [
+   "chalkboard",
+   "hourglass",
+   "book",
+   "chart"
+  ],
+  "news": [
+   "A new room, Number Theory, Primes and Modular Arithmetic, opens the mathematics part of Wing 02. Threads on a clock draw hearts and stars, a sieve board leaves only the primes, and any number up to a million million comes apart into its factors.",
+   "The room says plainly what is proved and what is not. Goldbach’s question and twin primes are open. For the Riemann hypothesis, it reports the computer-checked proof announced in November 2026 and what the Clay Mathematics Institute says about it."
+  ]
+ },
+ {
+  "f": "sieve-remainders",
+  "title": "Sieves, Remainders and Clock Puzzles",
+  "data": "remainders-data.js",
+  "script": "sieve-remainders.js",
+  "var": "LLL_REMAINDERS",
+  "slot": "remainder",
+  "hook": "Think of a number below 35. Tell me only what is left when you count it by fives and by sevens. How do I know your number?",
+  "sum": "A bench hall for what is left over. Two remainders find a hidden number, a rectangle is cut into squares, and two jugs measure exactly one litre.",
+  "will": [
+   "Find a number from its remainders",
+   "Follow Euclid’s method step by step",
+   "Solve a Chinese puzzle that is over 1,500 years old"
+  ],
+  "art": [
+   "hourglass",
+   "scroll",
+   "chalkboard",
+   "lamp"
+  ],
+  "news": [
+   "Next door, Sieves, Remainders and Clock Puzzles finds your secret number from two remainders. It also shows every step of Euclid’s method, runs the sieve to any limit up to 400, and lets you measure one litre with two jugs. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "algebra",
+  "title": "Algebra, Equations and Abstract Structures",
+  "data": "algebra-data.js",
+  "script": "algebra.js",
+  "var": "LLL_ALGEBRA",
+  "slot": "algebra",
+  "hook": "Turn a triangle and then flip it. Now flip it first and then turn it. Do you end up in the same place?",
+  "sum": "Turn and flip a numbered shape, fill the missing corner of a square, and find where Omar Khayyam’s two curves cross. A tower shows how a few simple rules build on each other.",
+  "will": [
+   "See when the order of two moves matters",
+   "Solve an equation with a picture",
+   "Find out why degree five has no formula"
+  ],
+  "art": [
+   "chalkboard",
+   "scroll",
+   "book",
+   "case"
+  ],
+  "news": [
+   "Algebra, Equations and Abstract Structures goes from Babylonian clay tablets to Emmy Noether. Turn and flip a numbered triangle or square, complete the square in words, in a picture or in symbols, and solve a cubic with Omar Khayyam’s curves."
+  ]
+ },
+ {
+  "f": "groups-discriminants",
+  "title": "Group Tables, Discriminants and the Fifth Degree",
+  "data": "groups-data.js",
+  "script": "groups-discriminants.js",
+  "var": "LLL_GROUPS",
+  "slot": "groups",
+  "hook": "There is a formula for equations with x squared, x cubed and x to the fourth. Why did nobody ever find one for x to the fifth?",
+  "sum": "Coloured tables where nothing repeats, one number that tells how many solutions there are, and a red block of 60 that cannot be split.",
+  "will": [
+   "Read the table of a small group",
+   "See two solutions meet and vanish",
+   "Finish a small Latin square"
+  ],
+  "art": [
+   "chart",
+   "chalkboard",
+   "book",
+   "frame"
+  ],
+  "news": [
+   "Next door, Group Tables, Discriminants and the Fifth Degree shows why no colour repeats in the table of a group, how one number tells you how many solutions an equation has, and why a block of 60 swaps stops any formula for degree five. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "geometry",
+  "title": "Geometry, Symmetry and Non-Euclidean Spaces",
+  "data": "geometry-data.js",
+  "script": "geometry.js",
+  "var": "LLL_GEOMETRY",
+  "slot": "geometry",
+  "hook": "Can a triangle have three right angles? Yes, if you draw it large enough on a ball. Where would you start?",
+  "sum": "One triangle on three surfaces: a flat sheet, a ball and a saddle. Around it stand sliding triangles from China, a temple puzzle from Japan and a disc that holds an endless world.",
+  "will": [
+   "Make a triangle with three right angles",
+   "Prove a famous rule by sliding two pieces",
+   "Solve a puzzle from a Japanese temple"
+  ],
+  "art": [
+   "case",
+   "globe",
+   "chalkboard",
+   "scroll"
+  ],
+  "news": [
+   "Geometry, Symmetry and Non-Euclidean Spaces draws one triangle on a flat sheet, on a ball and on a saddle, and shows how its corners add up. Slide Zhao Shuang’s pieces to prove the rule of the right triangle, and solve a puzzle from a temple tablet."
+  ]
+ },
+ {
+  "f": "curvature-symmetry",
+  "title": "Curvature, Model Worlds and Repeating Patterns",
+  "data": "curvature-data.js",
+  "script": "curvature-symmetry.js",
+  "var": "LLL_CURVATURE",
+  "slot": "curvature",
+  "hook": "Fold a slice of pizza along its length and the tip stops drooping. What does that have to do with bad world maps?",
+  "sum": "Bend a surface two ways and read its curvature. Peel a ball, compare two maps of a saddle world, and print all 17 kinds of repeating pattern.",
+  "will": [
+   "Find out why no world map is quite right",
+   "See one triangle on two strange maps",
+   "Print all 17 kinds of wallpaper"
+  ],
+  "art": [
+   "globe",
+   "chart",
+   "scroll",
+   "case"
+  ],
+  "news": [
+   "Next door, Curvature, Model Worlds and Repeating Patterns explains why no flat map of the Earth can be right, shows the same triangle on the discs of Klein and Poincaré, and prints all 17 kinds of repeating pattern. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
+ }
+]

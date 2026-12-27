@@ -2,7 +2,8 @@
 import re,sys,html
 sys.path.insert(0,'scripts');import campus_map as C
 DONE={ # words from the brief's title -> page
-'Meteor Showers':'cosmos-meteor-showers','Planetary Rings':'planetary-rings','Impact Craters':'cosmos-impact-craters','Lagrange Points':'lagrange-points','Telescopes in Space':'cosmos-space-telescopes','Gravitational Waves & Interferometers':'gravitational-waves','The Largest Stars':'cosmos-largest-stars','Pulsars, Magnetars':'neutron-stars','The Brightest Stars':'cosmos-brightest-stars','Stellar Spectra':'stellar-spectra','First into Orbit':'cosmos-first-orbital-launches','Orbital Mechanics & Hohmann':'orbital-mechanics','Periodic Table (':'periodic-table','Allotropes':'allotropes-lattices','Nobel Prize Hall':'nobel-science-history','Failed Experiments':'failed-experiments'}
+'Meteor Showers':'cosmos-meteor-showers','Planetary Rings':'planetary-rings','Impact Craters':'cosmos-impact-craters','Lagrange Points':'lagrange-points','Telescopes in Space':'cosmos-space-telescopes','Gravitational Waves & Interferometers':'gravitational-waves','The Largest Stars':'cosmos-largest-stars','Pulsars, Magnetars':'neutron-stars','The Brightest Stars':'cosmos-brightest-stars','Stellar Spectra':'stellar-spectra','First into Orbit':'cosmos-first-orbital-launches','Orbital Mechanics & Hohmann':'orbital-mechanics','Periodic Table (':'periodic-table','Allotropes':'allotropes-lattices','Nobel Prize Hall':'nobel-science-history','Failed Experiments':'failed-experiments',
+'Number Theory, Primes':'number-theory','Sieve of Eratosthenes':'sieve-remainders','Algebra, Equations':'algebra','Cayley Group':'groups-discriminants','Geometry, Symmetry':'geometry','Gaussian Curvature (K':'curvature-symmetry'}
 EXTRA_DONE=[('Airport Terminal: three hubs (Changi, Heathrow, Haneda)','airport-terminal'),('Planes, tanks and ships: Hangar','hangar'),('Study Room','study-room'),('Exam Hall','exam'),('Solar System (also Wing 15 Room 01) + Orbits, Gaps and the Frost Line','solar-system, solar-orbits'),('The Milky Way','milky-way'),('The Observatory','observatory'),('Scale of the Universe','cosmic-scale-universe'),('Questboard, World Museum, Library, Musicals theatre','questboard, gallery, library, musicals'),('Campus Walk and Map, 21 wing entrances, Zoo, Grand Atrium','')]
 F=[('2026-12-25-every-room-briefs.md',0),('2026-12-25-wing06-rooms-13-27-briefs.md',0),('2026-12-25-wings06-19-table-landing-briefs.md',0)]
 NEW={'Number Theory':'n','Algebra, Equations':'n','Geometry, Symmetry':'n','Calculus, Limits':'n','Probability, Statistics':'n','Combinatorics, Graph':'n','Topology, Knots':'n','Logic, Set Theory':'n','Algorithms, Computability':'n','Street Food, Hawker Craft':'n'}
@@ -37,7 +38,7 @@ for r in rows:
         w=k;out.append('\n**'+('Brief wing %02d'%k if k<90 else 'At the Table, vinyl and wrestling')+(' → site wing '+SITE[k] if k in SITE else '')+'**')if not(k==91) else None
     a=page(r[1],r[3] if len(r)>3 else '');b=page(r[2]) if r[2] else ''
     if r[1]=='Periodic Table' and k==2: a='periodic-table'
-    if k>=12 and k<90: a=b=''
+    if k>=12 and k<90 and k!=17: a=b=''
     if k==15 and r[0][1]==1: a,b='solar-system','solar-orbits'
     cnt[0]+=bool(a)+bool(b);cnt[1]+=1+bool(r[2])
     num='%02d '%r[0][1] if k<90 else ''

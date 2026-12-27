@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T53.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T54.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Nobel Prize Hall and Laureate Archive (Wing 02 Room 03 on the site) and its companion room, Failed Experiments and Null Results (Room 04), are finished (T53).** Seven new briefs arrived on 27 December and are filed. The next batch waits for the user's go-ahead.
+**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra and Geometry, each with its companion room (Wing 02 Rooms 05 to 10).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Next: Calculus and its companion.
 
 | Batch | What is done |
 |---|---|
@@ -34,6 +34,7 @@ A museum website for students and families that feels made by a professional stu
 | T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 | T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
+| T54 | First six mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). 83 cards, 61 people |
 
 ## Still open for the user
 **Please check these gaps**
@@ -53,7 +54,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **18 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **24 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
@@ -288,9 +289,9 @@ A museum website for students and families that feels made by a professional stu
 - 10 ⬜ Natural Hazards, Remote Sensing & Earth Observation · ⬜ NDVI Spectral Reflectance, InSAR Phase-Unwrapping Deformation & Tsunami Shallow-Water Celerity
 
 **Brief wing 17 → site wing 2 (user, 27 Dec)**
-- 01 ⬜ Number Theory, Primes & Modular Arithmetic · ⬜ Sieve of Eratosthenes, Euclidean Algorithm Bézout Coefficients & Chinese Remainder Lattice
-- 02 ⬜ Algebra, Equations & Abstract Structures · ⬜ Cayley Group Multiplication Tables, Polynomial Discriminants & Galois Solvability by Radicals
-- 03 ⬜ Geometry, Symmetry & Non-Euclidean Spaces · ⬜ Gaussian Curvature (K = κ_1 κ_2), Parallel-Postulate Models & Wallpaper Symmetry Groups
+- 01 ✅ Number Theory, Primes & Modular Arithmetic (`number-theory.html`) · ✅ Sieve of Eratosthenes, Euclidean Algorithm Bézout Coefficients & Chinese Remainder Lattice (`sieve-remainders.html`)
+- 02 ✅ Algebra, Equations & Abstract Structures (`algebra.html`) · ✅ Cayley Group Multiplication Tables, Polynomial Discriminants & Galois Solvability by Radicals (`groups-discriminants.html`)
+- 03 ✅ Geometry, Symmetry & Non-Euclidean Spaces (`geometry.html`) · ✅ Gaussian Curvature (K = κ_1 κ_2), Parallel-Postulate Models & Wallpaper Symmetry Groups (`curvature-symmetry.html`)
 - 04 ⬜ Calculus, Limits & Infinite Series · ⬜ Epsilon–Delta Limits, Taylor Radius of Convergence & Fourier Partial-Sum Gibbs Overshoot
 - 05 ⬜ Linear Algebra, Matrices & Vector Spaces · ⬜ Singular Value Decomposition (U Σ V^T), Condition Numbers & Least-Squares Projection
 - 06 ⬜ Probability, Statistics & Inference · ⬜ Bayes' Theorem Base-Rate Trees, Central Limit Convolution & Confidence-Interval Coverage
@@ -359,7 +360,19 @@ A museum website for students and families that feels made by a professional stu
 ## Limits
 **Every limit known today, grouped by room. The ones from the latest batch come first.** Bold words name the limit.
 
-### Latest batch: Nobel Prize Hall, Failed Experiments and Null Results (T53)
+### Latest batch: mathematics rooms (T54)
+- **The Riemann hypothesis is not called "unproven", although the brief asked for that.** On 20 November 2026 Levent Alpöge announced a proof written with an AI model and checked by a computer. The Lean community confirmed the check, and the Clay Mathematics Institute calls it "a moment of enormous historic significance". The room says this and adds that people are still working to understand the proof. Goldbach and twin primes are called open. **Look again before launch, because this news is moving.**
+- **Most facts rest on Wikipedia.** MacTutor, which the briefs name first, is not on this environment's list of allowed websites, so it could not be read. The user can add `mathshistory.st-andrews.ac.uk` in the environment settings.
+- **Twin primes:** the gap of 246 is the figure for 2014. A post on social media speaks of 240 today; no solid source was found.
+- **Tartaglia:** "Fontana" is often given as his family name, but his Wikipedia page calls it disputed. It is searchable and not shown as a legal name.
+- **Triangles on the saddle** in the 3D room are drawn by eye. The numbers on the slate wall and in the tools are exact.
+- **The two-posts picture** in Geometry exaggerates the bend. The angles written on it are right for a ground of length 1.
+- **Peeling a ball:** 36 per cent is exact for strips of this shape and for nothing else.
+- **Number tools have ends:** factors up to 1,000,000,000,000; Euclid up to 999,999; the sieve up to 400; partitions up to 59.
+- **Exhibits, colours and card pictures** are our own drawings, not copies of historic objects.
+- **Firecrawl's credits ran out on 27 December** and come back daily. Wikipedia itself allows this shared connection only about one article in several minutes. The page-reading helper works.
+
+### Nobel Prize Hall, Failed Experiments and Null Results (T53)
 - **Nobel records:** names, years, shares, citations and workplaces come unchanged from the official Nobel Prize data (API 2.1), read through Firecrawl because this machine cannot reach the site itself. Five laureates (three of them organisations) have no birthplace or seat there, so the continent filter leaves them out.
 - **Continent of birth** follows today's borders and says nothing about citizenship. Abdulrazak Gurnah was set to Africa by hand; the official data gives no place.
 - **Names:** other scripts and spellings come from Wikidata. 41 cards show a birth or legal name; those names were chosen by hand and not checked one by one against a second source. Four laureates use a better-known form than the official data (C. V. Raman, W. B. Yeats, J. M. G. Le Clézio, Ilya Frank), and "Sir" is left out.
@@ -457,6 +470,11 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **All mathematics rooms** share `room-math-kit.js` (sliders, number fields, slate charts, tables, camera row, cards, the walk) and `room3d-mathhall.js` (hall, plinths, slate wall, desk, cameras). A room needs a page description `scripts/t54/pages/<page>.json`, a data file, a scene `room3d-*.js`, a script, card drawings `scripts/t54/cards/<page>.js` and an entry in `scripts/t54/rooms.json`. Then run `scripts/t54/make_pages.py <page>`, `node scripts/t54/draw_cards.js <page> <folder>`, `scripts/t54/register.py`, render the art, and rebuild.
+- **Number Theory:** `number-theory.*`, `numbers-data.js`, `room3d-numbers.js`; pictures `assets/numbers/`, slots `number-<id>.jpg`. **Sieves:** `sieve-remainders.*`, `remainders-data.js`, `room3d-remainders.js`; `assets/remainders/`, `remainder-<id>.jpg`.
+- **Algebra:** `algebra.*`, `algebra-data.js`, `room3d-algebra.js`; `assets/algebra/`, `algebra-<id>.jpg`. **Group Tables:** `groups-discriminants.*`, `groups-data.js`, `room3d-groups.js`; `assets/groups/`, `groups-<id>.jpg`.
+- **Geometry:** `geometry.*`, `geometry-data.js`, `room3d-geometry.js` (also the hyperbolic drawing tools); `assets/geometry/`, `geometry-<id>.jpg`. **Curvature:** `curvature-symmetry.*`, `curvature-data.js`, `room3d-curvature.js` (all 17 pattern types); `assets/curvature/`, `curvature-<id>.jpg`.
+- **Ledger of briefs:** add a finished room to `DONE` in `scripts/t54/brief_ledger.py` and run it.
 - **Nobel Prize Hall:** `nobel-science-history.html`, `nobel-hall-room.js`, `nobel-records-data.js` (1,028 laureates, 1,036 awards, 710 citations, made by `scripts/t53/build_nobel.py`), `nobel-room-data.js` (waits, stories, rules, four people left out, sources), `room3d-laureate.js` (`LLL_ROOM3D.medalFace` draws the medals). Pictures `assets/laureates/medal-<p c m l e k>.webp`. `winners-nobel.js` is still used by other pages.
 - **Failed Experiments and Null Results:** `failed-experiments.html`, `failed-experiments.js`, `nulls-data.js` (13 cards, 15 tests, 7 people, sources), `room3d-nulls.js`. Pictures `assets/nulls/*.webp`. Both picture sets come from `scripts/t53/draw_cards.js`; 13 photo slots `nullresult-<id>.jpg`.
 - **Shared cards:** `room-dossiers.js` can now show a long list in steps (`max`, "Show more"), share one picture between cards (`pic`), use another photo name (`photo`) and rename the figures heading (`rowsTitle`).
@@ -494,26 +512,24 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Nobel Prize Hall:** six bays of oak and slate stand in a half circle. Turn the year, and each medal splits into that year's shares while a board names the winners. A light runs round a floor ring of 126 years. A medal and diploma come apart, Nobel's will lies on a desk, and a row of rods shows the growing wait.
-- **Below it:** filters by prize, decade, share, continent and special case; a wall of all 1,036 awards cut into shares; the wait chart; laureates by continent; unusual prizes; how the prize works; three questions. The economics prize is named in full and set apart from the five in Nobel's will.
-- **Failed Experiments and Null Results (new room):** the sandstone of 1887 floats and turns in front of a slate wall with the expected and the measured shift. Round it: burning metal on a balance, bent flasks, N-rays, hanging plates, polywater, cold fusion, a loose cable and a file drawer.
-- **Below it:** the shift explorer, fifteen tests side by side, a noise-and-repeats explorer, a hundred repeated studies, 13 cards and 7 people.
-- **Banner pictures:** the ones for Allotropes and Failed Experiments had a black box round them. They are now see-through.
-- **Briefs:** all text received on 27 December is saved word for word.
+- **Ledger:** this file now lists every brief ever sent, room by room, ticked or open, and 146 rooms that no brief covers.
+- **Briefs:** five new ones (Probability, Combinatorics, Topology, Logic, Algorithms) are saved word for word in `qa/briefs/2026-12-27-maths-second-set-briefs.md`.
+- **Six new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources.
+- **A shared kit** for all mathematics halls, so the next rooms go faster.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 305 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 303 pages), unlinked photos 0, competitions OK. `qa/check-figures.py` could not run here (its Python version of Playwright is not installed).
-- **Official records:** the shares of every prize add up to one. 1,036 awards match the museum's older list one for one.
-- **Both rooms at both widths:** all 1,032 cards of the Nobel hall and all 20 of the new room opened with no blank or broken value; every filter, every year from 1901 to 2026, every wait and all 15 tests; targets 44 px or taller; contrast at least 4.5:1; card frames measured (480 px wide on desktop, 313 px on a phone).
-- **Search** finds people by other scripts and names: 屠呦呦, محفوظ, Zimmerman, Skłodowska, UNHCR.
-- **3D:** all stops reachable (11 and 12), both rooms accepted at 375 px, both take-apart models and all five build stages ran, nothing moves under reduced motion.
-- **Numbering:** Wing 02 runs from Room 01 to Room 12 without a gap, and no "bonus" or "+1" label was found.
+- **Every page:** 309 finished pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
+- **All six rooms at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 144 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone.
+- **3D in all six:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
+- **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
+- **Numbering:** Wing 02 runs from Room 01 to Room 18 without a gap.
 
 ## What comes next, in this order
-Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
+Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
+0. **Rest of the mathematics set:** Calculus, Linear Algebra (older brief), Probability, Combinatorics, Topology, Logic, Algorithms, each with its companion; then Biochemistry, Street Food and Wok, Wrestling roles.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 3. **Other rooms:** Michelin, Makers and Moments, Time Machine.

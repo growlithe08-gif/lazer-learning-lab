@@ -1,0 +1,54 @@
+{
+ "p": "sr",
+ "title": "Sieves, Remainders and Clock Puzzles",
+ "desc": "Tell me two remainders and I name your number. Euclid’s method step by step, a sieve for primes, an old Chinese puzzle and two jugs that measure one litre.",
+ "lede": "What is left over can be more useful than the answer. Here remainders find hidden numbers, common factors and exactly one litre of water.",
+ "sections": [
+  [
+   "grid",
+   "Two clocks, one number",
+   "Count a number by fives and by sevens and note what is left. Below 35, those two remainders belong to one number only.",
+   "Set the clocks in the panel above. The gold square is the answer."
+  ],
+  [
+   "euclid",
+   "Euclid’s method, step by step",
+   "Divide, keep the remainder, and divide again. The last remainder that is not zero is the largest common factor. The columns x and y show how to build it from a and b.",
+   "In the picture, each colour is one step. The highlighted row holds the answer."
+  ],
+  [
+   "sieve",
+   "The sieve, to any limit",
+   "Each prime starts at its own square, because everything smaller has gone already. Stop when the square passes the limit.",
+   "The colours show which prime crossed a number out first."
+  ],
+  [
+   "sunzi",
+   "Sunzi’s puzzle",
+   "A Chinese book from the 3rd to 5th century asks how many things there are, if they leave 2 by threes, 3 by fives and 2 by sevens.",
+   "The orange dots are the ones left over."
+  ],
+  [
+   "jugs",
+   "One litre from two jugs",
+   "You have a jug for 3 litres, a jug for 5 litres and all the water you want. You may only fill a jug, empty it or pour it into the other.",
+   "Any two jug sizes that share no factor would do."
+  ]
+ ],
+ "find": "Try sieve, Euclid or Sunzi",
+ "made": "The boards, beads and jugs are models. On the stairs, the white block is the square of each prime, and the flat dark blocks are numbers a smaller prime has crossed out already.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "number-theory",
+   "Number Theory, Primes and Modular Arithmetic"
+  ],
+  [
+   "failed-experiments",
+   "Failed Experiments and Null Results"
+  ]
+ ],
+ "data": "remainders-data.js",
+ "scene": "room3d-remainders.js",
+ "script": "sieve-remainders.js"
+}

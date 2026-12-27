@@ -3631,6 +3631,13 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Geometry, Symmetry and Non-Euclidean Spaces draws one triangle on a flat sheet, on a ball and on a saddle, and shows how its corners add up. Slide Zhao Shuang’s pieces to prove the rule of the right triangle, and solve a puzzle from a temple tablet.",
+      "Next door, Curvature, Model Worlds and Repeating Patterns explains why no flat map of the Earth can be right, shows the same triangle on the discs of Klein and Poincaré, and prints all 17 kinds of repeating pattern. Models and animations are toy-style interpretations and not 1:1 with real life.",
+      "A new room, Number Theory, Primes and Modular Arithmetic, opens the mathematics part of Wing 02. Threads on a clock draw hearts and stars, a sieve board leaves only the primes, and any number up to a million million comes apart into its factors.",
+      "The room says plainly what is proved and what is not. Goldbach’s question and twin primes are open. For the Riemann hypothesis, it reports the computer-checked proof announced in November 2026 and what the Clay Mathematics Institute says about it.",
+      "Next door, Sieves, Remainders and Clock Puzzles finds your secret number from two remainders. It also shows every step of Euclid’s method, runs the sieve to any limit up to 400, and lets you measure one litre with two jugs. Models and animations are toy-style interpretations and not 1:1 with real life.",
+      "Algebra, Equations and Abstract Structures goes from Babylonian clay tablets to Emmy Noether. Turn and flip a numbered triangle or square, complete the square in words, in a picture or in symbols, and solve a cubic with Omar Khayyam’s curves.",
+      "Next door, Group Tables, Discriminants and the Fifth Degree shows why no colour repeats in the table of a group, how one number tells you how many solutions an equation has, and why a block of 60 swaps stops any formula for degree five. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Nobel Prize Hall is rebuilt in oak, slate and brass, with a bay for each of the six prizes. Turn the year from 1901 to 2026, and every medal splits into the true shares of its winners.",
       "Every one of the 1,028 laureates now has a card with the official citation. You can search in any script, filter by prize, decade, share or continent, and see how the wait from discovery to prize has grown.",
       "A new room next door, Failed Experiments and Null Results, has the floating stone of 1887 in its middle. Round it stand N-rays, polywater, cold fusion, Pasteur’s flasks and the loose cable that made neutrinos look too fast.",

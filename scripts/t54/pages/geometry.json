@@ -1,0 +1,60 @@
+{
+ "p": "ge",
+ "title": "Geometry, Symmetry and Non-Euclidean Spaces",
+ "desc": "A triangle with three right angles, four pieces that prove a famous rule and a disc that holds an endless world. Geometry from rope-stretchers and temple puzzles to curved space.",
+ "lede": "The corners of a triangle add up to 180 degrees. On a flat sheet, that is. On a ball it is more, on a saddle it is less, and both make perfect sense.",
+ "sections": [
+  [
+   "corners",
+   "How much do three corners make?",
+   "Draw a triangle with three equal sides on a flat sheet, on a ball and on a saddle. Make it larger and watch the corners.",
+   "The side is measured in units of the ball’s radius. The saddle world is drawn as a map in a disc, so its straight lines look bent."
+  ],
+  [
+   "zhao",
+   "Two squares into one",
+   "Zhao Shuang put four equal triangles round a small square. Slide two of them, and the same area becomes the squares of the two short sides.",
+   "The area never changes, because only the pieces move."
+  ],
+  [
+   "circles",
+   "A puzzle from the temple",
+   "Three circles stand on a line and touch each other. You know the two outer ones. How large is the small one between them?",
+   "After a tablet of 1824 from Gunma in Japan."
+  ],
+  [
+   "pi",
+   "Closing in on π",
+   "Start with six sides inside a circle and keep doubling. The area of the polygon comes closer and closer to that of the circle.",
+   "The circle has the radius 1, so its area is π."
+  ],
+  [
+   "lid",
+   "Two posts and a lid",
+   "Put up two posts of the same height at right angles to the ground, and join their tops. Are the two upper corners right angles as well?",
+   "Omar Khayyam and Giovanni Girolamo Saccheri studied this shape."
+  ],
+  [
+   "solids",
+   "Why only five?",
+   "Regular faces meet at a corner. If the angles there add up to less than 360 degrees, the corner closes into a solid.",
+   "At exactly 360 degrees, the shapes lie flat and tile the floor. Above that, they fit only in the saddle world."
+  ]
+ ],
+ "find": "Try circle, Euclid or saddle",
+ "made": "The surfaces, solids and tablets are models. The triangles on the saddle are drawn by eye. The numbers on the slate wall are worked out exactly.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "curvature-symmetry",
+   "Curvature, Model Worlds and Repeating Patterns"
+  ],
+  [
+   "groups-discriminants",
+   "Group Tables, Discriminants and the Fifth Degree"
+  ]
+ ],
+ "data": "geometry-data.js",
+ "scene": "room3d-geometry.js",
+ "script": "geometry.js"
+}
