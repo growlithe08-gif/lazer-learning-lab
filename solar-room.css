@@ -168,3 +168,4 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 .wa-nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #3a4a6e;border-radius:22px;color:#f4ecd8;text-decoration:none;background:#121a2b}
 .wa-nav a::before{content:counter(n);color:#d8b46a;font-weight:700}
 .wa-nav a:hover{border-color:#d8b46a}
+.hd-log{margin:12px 0 0;padding-left:20px;color:#dfe5f3}

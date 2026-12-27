@@ -529,6 +529,70 @@
   ]
  },
  {
+  "f": "phys-hardness",
+  "cast": [
+   "Stone Tester",
+   "leather apron, goggles and a small hammer",
+   "goggles",
+   "#3a3d45",
+   "#d8b46a",
+   "wrench"
+  ],
+  "title": "The Hardness Scale",
+  "data": "hardness-data.js",
+  "script": "hardness-room.js",
+  "var": "LLL_HARDNESS",
+  "slot": "hardness",
+  "hook": "x",
+  "sum": "Ten crystals from talc to diamond on a ramp that shows how far apart they really are, a scratch bench, a diamond stamp and a mystery stone.",
+  "will": [
+   "Scratch any stone with any other",
+   "Press a diamond into steel",
+   "Name a mystery stone"
+  ],
+  "art": [
+   "case",
+   "pedestal",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "The Hardness Scale is a walkable hall now: ten crystals from talc to diamond, a scratch bench for stones, coins and knives, the diamond stamp of the Vickers test and a mystery stone to name."
+  ]
+ },
+ {
+  "f": "fracture-cleavage",
+  "cast": [
+   "Stone Splitter",
+   "goggles, gloves and a steel hammer",
+   "goggles",
+   "#26385e",
+   "#d8b46a",
+   "wrench"
+  ],
+  "title": "Fracture, Cleavage and Tenacity",
+  "data": "fracture-data.js",
+  "script": "fracture-cleavage.js",
+  "var": "LLL_FRACTURE",
+  "slot": "fracture",
+  "hook": "Diamond is the hardest stone, and one good tap can split it. How does that fit together?",
+  "sum": "A hammer that splits seven minerals along their true planes, pages of mica, black volcanic glass and six samples that bend, stretch, shatter and spring back.",
+  "will": [
+   "Split a crystal with one tap",
+   "Find the best direction to pull",
+   "See why scratched glass is weak"
+  ],
+  "art": [
+   "case",
+   "wrench",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Fracture, Cleavage and Tenacity splits seven minerals along their true planes and shows why the hardest stone can break with one tap. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
+ },
+ {
   "f": "street-food",
   "wing": 9,
   "after": "culture-culinary",

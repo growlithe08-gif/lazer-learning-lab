@@ -31,6 +31,8 @@ R=[
  (r'culture-culinary','Culinary Guide','chef\'s whites and wooden spoon','toque','#f4f2eb','#c0392b','ladle'),
  (r'hangar|aircraft|airport|departures|airports-atlas|military','Hangar Chief Mechanic','oil-stained coveralls and torque wrench','cap','#2c5282','#f6ad55','wrench'),
  (r'^(number-theory|sieve-remainders|algebra|groups-discriminants|geometry|curvature-symmetry|calculus|limits-series|linear-algebra|singular-values|probability|bayes-intervals|combinatorics|euler-flows|topology|knot-moves|logic|diagonal-paradox|algorithms|halting-growth|biochemistry|enzyme-kinetics)\.html','Mathematician','waistcoat, scarf and a slate of sums','glasses','#4a3826','#d8b46a','book'),
+ (r'^phys-hardness\.html','Stone Tester','leather apron, goggles and a small hammer','goggles','#3a3d45','#d8b46a','wrench'),
+ (r'^fracture-cleavage\.html','Stone Splitter','goggles, gloves and a steel hammer','goggles','#26385e','#d8b46a','wrench'),
  (r'^street-food\.html','Hawker Cook','short jacket, apron and a big ladle','none','#a6322a','#f4f2eb','ladle'),
  (r'^wok-hei\.html','Wok Keeper','leather apron, goggles and a ladle','goggles','#3a4048','#d8b46a','ladle'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),

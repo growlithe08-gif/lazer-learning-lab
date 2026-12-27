@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Hardness Scale is a walkable hall now: ten crystals from talc to diamond, a scratch bench for stones, coins and knives, the diamond stamp of the Vickers test and a mystery stone to name.",
+      "Next door, Fracture, Cleavage and Tenacity splits seven minerals along their true planes and shows why the hardest stone can break with one tap. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Wrestling Room has a walkable hall with a ring of true size. Roles and Ways to Wrestle lets you set up a match between seven styles and four roles, with 16 cards and 25 wrestlers.",
       "Also in the Wrestling Room, Five Acts and the Safe Fall stretches a match like a story and works out why a flat fall hurts less. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "At the Table has a hawker hall: Street Food, Hawker Craft and High-Heat Wok Cookery. Put seven ingredients into the wok in the right order, choose dishes by pan and fire, and follow the turning spit from the Ottoman Empire to Puebla and Berlin.",

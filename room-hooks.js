@@ -139,6 +139,7 @@ window.LLL_ROOM_HOOKS = {
 "food-scoville.html": "Pepper X rates 2,693,000 Scoville heat units. How hot is pure capsaicin?",
 "food-wine-production.html": "Italy made 5,088,500 tonnes of wine in 2021, more than any other country. Which countries come next?",
 "fossils.html": "Birds are living dinosaurs: they descend from the same group as Tyrannosaurus rex. What else does the rock record show?",
+"fracture-cleavage.html": "Diamond is the hardest stone, and one good tap can split it. How does that fit together?",
 "gallery.html": "Many ancient Greek marble statues were once brightly painted. What did the masterworks look like when they were new?",
 "geometry.html": "Can a triangle have three right angles? Yes, if you draw it large enough on a ball. Where would you start?",
 "giro-d-italia.html": "The Giro d'Italia leader wears pink, the colour of the newspaper that founded the race. Who has won it?",

@@ -310,6 +310,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Test tubes that fill up to a limit, four parts of haemoglobin that help each other, and a chain that bends only where its atoms have room.",
     youWill: ["Fill an enzyme until it can go no faster", "See how blood unloads oxygen", "Bend a chain and draw its map"]
   },
+  "phys-hardness.html": {
+    wing: 2, title: "The Hardness Scale",
+    summary: "Ten crystals from talc to diamond on a ramp that shows how far apart they really are, a scratch bench, a diamond stamp and a mystery stone.",
+    youWill: ["Scratch any stone with any other", "Press a diamond into steel", "Name a mystery stone"]
+  },
+  "fracture-cleavage.html": {
+    wing: 2, title: "Fracture, Cleavage and Tenacity",
+    summary: "A hammer that splits seven minerals along their true planes, pages of mica, black volcanic glass and six samples that bend, stretch, shatter and spring back.",
+    youWill: ["Split a crystal with one tap", "Find the best direction to pull", "See why scratched glass is weak"]
+  },
   "street-food.html": {
     wing: 9, title: "Street Food, Hawker Craft and High-Heat Wok Cookery",
     summary: "A hawker hall with a wok over a jet flame, a charcoal grill, flying dough and a turning spit, and 23 dishes and markets from Singapore to Nigeria.",

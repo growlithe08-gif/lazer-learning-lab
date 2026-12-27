@@ -24,6 +24,7 @@ new=[x for r in A for x in r.get('news',[]) if js(x) not in s]
 if new: s=s.replace(a,a+''.join('      %s,\n'%js(x) for x in new));wr('data.js',s)
 s=rd('beam-page-data.js')
 for r in R:
+    if '"%s.html":['%r['f'] in s and '"%s"'%r['data'] not in s: a='"%s.html":['%r['f'];s=s.replace(a,a+'"%s","%s",'%(r['data'],r['script']),1)
     if '"%s.html":['%r['f'] not in s: a='"failed-experiments.html":[';s=s.replace(a,'"%s.html":["%s","%s"],'%(r['f'],r['data'],r['script'])+a,1)
 for r in X:
     if '"%s"'%r['data'] not in s: a='"failed-experiments.html":[';assert s.count(a)==1 and '"%s.html":['%r['f'] not in s;s=s.replace(a,'"%s.html":["%s","%s"],'%(r['f'],r['data'],r['script'])+a)

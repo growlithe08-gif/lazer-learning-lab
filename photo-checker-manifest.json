@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T14:48:29.000Z",
+ "generatedAt": "2026-12-27T15:08:17.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17433,
+  "required": 17465,
   "found": 0,
-  "missing": 17433,
+  "missing": 17465,
   "invalid": 0,
   "planned": 0
  },
@@ -155,6 +155,13 @@
    "total": 269,
    "found": 0,
    "missing": 269,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Fracture, Cleavage and Tenacity": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -407,6 +414,13 @@
    "total": 8,
    "found": 0,
    "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Hardness Scale": {
+   "total": 19,
+   "found": 0,
+   "missing": 19,
    "invalid": 0,
    "planned": 0
   },
@@ -217661,6 +217675,422 @@
    "status": "missing",
    "acceptedPaths": [
     "ringarts-bump.jpg"
+   ]
+  },
+  {
+   "path": "hardness-talc.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Talc (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-talc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-talc.jpg"
+   ]
+  },
+  {
+   "path": "hardness-gypsum.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Gypsum (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-gypsum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-gypsum.jpg"
+   ]
+  },
+  {
+   "path": "hardness-calcite.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Calcite (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-calcite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-calcite.jpg"
+   ]
+  },
+  {
+   "path": "hardness-fluorite.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Fluorite (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-fluorite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-fluorite.jpg"
+   ]
+  },
+  {
+   "path": "hardness-apatite.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Apatite (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-apatite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-apatite.jpg"
+   ]
+  },
+  {
+   "path": "hardness-feldspar.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Orthoclase (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-feldspar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-feldspar.jpg"
+   ]
+  },
+  {
+   "path": "hardness-quartz.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Quartz (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-quartz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-quartz.jpg"
+   ]
+  },
+  {
+   "path": "hardness-topaz.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Topaz (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-topaz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-topaz.jpg"
+   ]
+  },
+  {
+   "path": "hardness-corundum.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Corundum (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-corundum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-corundum.jpg"
+   ]
+  },
+  {
+   "path": "hardness-diamond.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Diamond (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-diamond.jpg"
+   ]
+  },
+  {
+   "path": "hardness-press.jpg",
+   "section": "The Hardness Scale",
+   "subject": "The diamond stamp (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-press.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-press.jpg"
+   ]
+  },
+  {
+   "path": "hardness-ball.jpg",
+   "section": "The Hardness Scale",
+   "subject": "The steel ball (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-ball.jpg"
+   ]
+  },
+  {
+   "path": "hardness-rockwell.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Two Rockwells (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-rockwell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-rockwell.jpg"
+   ]
+  },
+  {
+   "path": "hardness-bounce.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Let it bounce (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-bounce.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-bounce.jpg"
+   ]
+  },
+  {
+   "path": "hardness-grind.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Grinding it down (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-grind.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-grind.jpg"
+   ]
+  },
+  {
+   "path": "hardness-kyanite.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Two in one (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-kyanite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-kyanite.jpg"
+   ]
+  },
+  {
+   "path": "hardness-carbide.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Boron carbide (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-carbide.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-carbide.jpg"
+   ]
+  },
+  {
+   "path": "hardness-nitride.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Boron nitride (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-nitride.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-nitride.jpg"
+   ]
+  },
+  {
+   "path": "hardness-lonsdaleite.jpg",
+   "section": "The Hardness Scale",
+   "subject": "Harder than diamond? (one photograph, this subject only)",
+   "exhibit": "The Hardness Scale",
+   "folder": "(site root)",
+   "filename": "hardness-lonsdaleite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hardness-lonsdaleite.jpg"
+   ]
+  },
+  {
+   "path": "fracture-mica.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Pages of stone (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-mica.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-mica.jpg"
+   ]
+  },
+  {
+   "path": "fracture-feldspar.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Two smooth sides (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-feldspar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-feldspar.jpg"
+   ]
+  },
+  {
+   "path": "fracture-halite.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Cubes from cubes (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-halite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-halite.jpg"
+   ]
+  },
+  {
+   "path": "fracture-calcite.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Aslant for ever (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-calcite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-calcite.jpg"
+   ]
+  },
+  {
+   "path": "fracture-fluorite.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Knock off the corners (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-fluorite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-fluorite.jpg"
+   ]
+  },
+  {
+   "path": "fracture-cullinan.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "One tap, 3,106 carats (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-cullinan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-cullinan.jpg"
+   ]
+  },
+  {
+   "path": "fracture-conchoidal.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Like a seashell (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-conchoidal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-conchoidal.jpg"
+   ]
+  },
+  {
+   "path": "fracture-hackly.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Jagged like torn metal (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-hackly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-hackly.jpg"
+   ]
+  },
+  {
+   "path": "fracture-splintery.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Like wood (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-splintery.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-splintery.jpg"
+   ]
+  },
+  {
+   "path": "fracture-uneven.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Rough and earthy (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-uneven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-uneven.jpg"
+   ]
+  },
+  {
+   "path": "fracture-gold.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "One gram, one square metre (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-gold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-gold.jpg"
+   ]
+  },
+  {
+   "path": "fracture-jade.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "Tough jade (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-jade.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-jade.jpg"
+   ]
+  },
+  {
+   "path": "fracture-crack.jpg",
+   "section": "Fracture, Cleavage and Tenacity",
+   "subject": "The crack decides (one photograph, this subject only)",
+   "exhibit": "Fracture, Cleavage and Tenacity",
+   "folder": "(site root)",
+   "filename": "fracture-crack.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fracture-crack.jpg"
    ]
   },
   {

@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra, Geometry, Calculus, Linear Algebra, Probability, Combinatorics, Topology, Logic and Algorithms, each with its companion room (Wing 02 Rooms 05 to 24).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Biochemistry and its companion are finished too (Rooms 33 and 34). **At the Table** has two new rooms after The Culinary World: Street Food and the wok room. The Wrestling Room now opens with a walkable ring hall that holds both rooms of the wrestling roles brief. With that, every brief of 27 December is built. Next: the older briefs, from Wing 02 onward (first Hardness Scale and what follows it).
+**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra, Geometry, Calculus, Linear Algebra, Probability, Combinatorics, Topology, Logic and Algorithms, each with its companion room (Wing 02 Rooms 05 to 24).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Biochemistry and its companion are finished too (Rooms 33 and 34). **At the Table** has two new rooms after The Culinary World: Street Food and the wok room. The Wrestling Room now opens with a walkable ring hall that holds both rooms of the wrestling roles brief. With that, every brief of 27 December is built. The older briefs have begun with the Hardness Scale and its companion. Next: Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (brief wing 02, Room 04), then the rest of brief wing 02.
 
 | Batch | What is done |
 |---|---|
@@ -35,6 +35,7 @@ A museum website for students and families that feels made by a professional stu
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 | T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
 | T54 | First twenty mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). **Calculus** (cutting line to tangent, bars, slopes and areas, equal slices, π from Kerala, four endless sums) and **Limits, Power Series and the Gibbs Spike** (ε and δ as a game, power series and their wall, waves, a curve without a slope, Achilles). **Linear Algebra** (a matrix that bends a grid, arrows that do not turn, counting rods, rank, one Gram–Schmidt step) and **Singular Values, Condition Numbers and Least Squares** (turn, stretch, turn; a picture in layers; a wobbling crossing; the Hilbert matrix; a line to fit). **Probability** (Galton board, nine shapes of chance, urns, a square of chances, the tea experiment, a weather chain) and **Base Rates, Averages and Confidence Intervals** (a thousand people and a test, averages that grow bells, intervals that miss, a belief about a coin, twenty useless sweets). **Combinatorics** (seven bridges, teams and podiums, the number triangle in colour, the cheapest net, colouring, random crowds) and **Euler’s Number, Twin Maps and Bottlenecks** (eight solids, a frame with holes, a map and its twin, flow and cut). **Topology** (a strip with an ant and scissors, a square to glue, a sorter for surfaces, seven knots and links, the number of knots) and **Three Moves, Three Colours and Loops** (Reidemeister moves, colouring by hand, crossings to turn over, linking number, loops on a doughnut and a ball). **Logic** (your own sentences with switches and truth tables, all 256 classic arguments, Hilbert’s hotel, sizes of infinity, nine axioms to switch off) and **The Diagonal, the Paradox and the Secret Numbers** (the missing row, a catalogue of catalogues, formulas as numbers and back, Gödel’s sentence and its three conditions). **Algorithms** (five Turing machines, four sorts, shortest ways, halving, the fewest coins, a sorter for hard tasks) and **Halting, Growth and Hard Puzzles** (five kinds of growth, a machine to build, the judge and the contrary program, 3-SAT as clique, vertex cover and subset sum, the 3n + 1 question). **Biochemistry** (a protein motor, twenty side chains, a chain to type and weigh, three pictures of an enzyme, three blockers, EC classes, energy of one sugar) and **Enzyme Speed, Teamwork and Bending Chains** (Michaelis–Menten, noisy measurements, oxygen in blood, a computed map of bends). In At the Table: **Street Food, Hawker Craft and High-Heat Wok Cookery** (put ingredients in the right order, pans and fires, steel against iron, burner power, the journey of the spit) and **Seasoned Steel, Dancing Drops and the Breath of the Wok** (flame, portion and tossing, layers on steel, a drop on a hot plate, smoking oils). In the Wrestling Room: a hall with a ring of true size, jointed toy wrestlers in seven styles, masks, four roles, the five acts on a brass rail and a cut-open floor for falls; match-up builder, crowd curve and fall calculator, 16 cards, 25 wrestlers. 275 cards, 212 people |
+| T55 (in work, not yet in a zip) | **The Hardness Scale** rebuilt as a basalt hall: ten crystals on a ramp that changes from rank to real measurements, a scratch bench for 16 things, the Vickers stamp, a mystery stone, kyanite, superhard materials and the table of 32 materials. New room, **Fracture, Cleavage and Tenacity:** seven minerals split along their true planes, a pull from any side, six ways to give way, crack lengths, the Cullinan split |
 
 ## Still open for the user
 **Please check these gaps**
@@ -54,7 +55,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **44 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **46 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
@@ -79,7 +80,7 @@ A museum website for students and families that feels made by a professional stu
 **Brief wing 02**
 - 01 ✅ Periodic Table (`periodic-table.html`) · ✅ Allotropes & Crystal Lattices (`allotropes-lattices.html`)
 - 02 ✅ Nobel Prize Hall & Laureate Archive (`nobel-science-history.html`) · ✅ Failed Experiments & Null Results (`failed-experiments.html`)
-- 03 ⬜ The Hardness Scale · ⬜ Fracture, Cleavage & Tenacity
+- 03 ✅ The Hardness Scale (`phys-hardness.html`) · ✅ Fracture, Cleavage & Tenacity (`fracture-cleavage.html`)
 - 04 ⬜ Lasers of Every Kind · ⬜ Masers, Optical Cavities & Atomic Clocks
 - 05 ⬜ The Particle Zoo · ⬜ Cloud Chambers, Bubble Chambers & Particle Detectors
 - 06 ⬜ Units of Measurement · ⬜ Dimensional Analysis & Unit Conversion Failures
@@ -397,6 +398,13 @@ A museum website for students and families that feels made by a professional stu
 - **Exhibits, colours and card pictures** are our own drawings, not copies of historic objects.
 - **Firecrawl's credits ran out on 27 December** and come back daily. Wikipedia itself allows this shared connection only about one article in several minutes. The page-reading helper works.
 
+### The Hardness Scale and Fracture, Cleavage and Tenacity (T55)
+- **Everyday picks** (fingernail 2.5, copper coin 3.5, knife or glass 5.5, file 6.5) follow the brief. Wikipedia gives copper 2.5 to 3 and ordinary steel 4 to 4.5; the page says so.
+- **Kyanite:** the source gives two sets of numbers for the hardness along the blade; both are shown.
+- **Diamond’s toughness** is 5.3 on one page and 7 to 10 on another. The room uses 5.3.
+- **Cleavage explorer** is a flat cut, so minerals with three or four planes show two. The crack sum leaves out that metals stretch first.
+- **Examples for flexible and elastic:** gypsum comes from its own page; elastic mica is general knowledge.
+
 ### Nobel Prize Hall, Failed Experiments and Null Results (T53)
 - **Nobel records:** names, years, shares, citations and workplaces come unchanged from the official Nobel Prize data (API 2.1), read through Firecrawl because this machine cannot reach the site itself. Five laureates (three of them organisations) have no birthplace or seat there, so the continent filter leaves them out.
 - **Continent of birth** follows today's borders and says nothing about citizenship. Abdulrazak Gurnah was set to Africa by hand; the official data gives no place.
@@ -508,6 +516,7 @@ None are half-finished.
 - **Algorithms:** `algorithms.*`, `algorithms-data.js`, `room3d-algorithms.js`; `assets/algorithms/`, `algorithms-<id>.jpg`. **Halting:** `halting-growth.*`, `halting-data.js`, `room3d-halting.js`; `assets/halting/`, `halting-<id>.jpg`.
 - **Biochemistry:** `biochemistry.*`, `biochem-data.js`, `room3d-biochem.js`; `assets/biochem/`, `biochem-<id>.jpg`. **Enzyme speed:** `enzyme-kinetics.*`, `kinetics-data.js`, `room3d-kinetics.js` (`R3.KIN` builds the chain and finds collisions); `assets/kinetics/`, `kinetics-<id>.jpg`.
 - **Street Food:** `street-food.*`, `streetfood-data.js`, `room3d-streetfood.js`; `assets/streetfood/`, `streetfood-<id>.jpg`. **Wok room:** `wok-hei.*`, `wokhei-data.js`, `room3d-wokhei.js` (`R3.WH.sim` works out the wok second by second); `assets/wokhei/`, `wokhei-<id>.jpg`.
+- **Hardness Scale:** `phys-hardness.html`, `hardness-room.js`, `hardness-data.js`, `phys-hardness-data.js` (the old table, unchanged); `assets/hardness/`, `hardness-<id>.jpg`. **Fracture:** `fracture-cleavage.*`, `fracture-data.js`; `assets/fracture/`, `fracture-<id>.jpg`. Both halls are in `room3d-hardness.js` (`R3.GEM` builds crystals, `R3.CLV` the planes).
 - **Ring hall:** `wrestling-arts.js`, `wrestling-arts-data.js`, `room3d-wrestling.js` (`R3.WRA.figure` is a jointed toy person that can be reused; `WRA.fall`, `WRA.mood`); `assets/ringarts/`, `ringarts-<id>.jpg`. `scripts/t54/add_wrestling.py` puts the hall into `wrestling.html`; change its text there and run it again.
 - **Rooms outside Wing 02** made with this kit carry `wing` and `after` in `scripts/t54/rooms.json` and `wing` in their page file.
 - **Ledger of briefs:** add a finished room to `DONE` in `scripts/t54/brief_ledger.py` and run it.
@@ -552,6 +561,7 @@ None are half-finished.
 - **Briefs:** five new ones (Probability, Combinatorics, Topology, Logic, Algorithms) are saved word for word in `qa/briefs/2026-12-27-maths-second-set-briefs.md`.
 - **Twenty-two new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns; Calculus; Limits, Power Series and the Gibbs Spike; Linear Algebra; Singular Values, Condition Numbers and Least Squares. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources; Probability; Base Rates, Averages and Confidence Intervals; Combinatorics; Euler’s Number, Twin Maps and Bottlenecks; Topology; Three Moves, Three Colours and Loops; Logic; The Diagonal, the Paradox and the Secret Numbers; Algorithms; Halting, Growth and Hard Puzzles; Biochemistry; Enzyme Speed, Teamwork and Bending Chains.
 - **Two new rooms in At the Table (Wing 09):** Street Food, Hawker Craft and High-Heat Wok Cookery; Seasoned Steel, Dancing Drops and the Breath of the Wok.
+- **The Hardness Scale** rebuilt and **Fracture, Cleavage and Tenacity** new, in Wing 02 (after the zip T54).
 - **A ring hall inside the Wrestling Room:** Roles and Ways to Wrestle; Five Acts and the Safe Fall.
 - **A shared kit** for all mathematics halls, so the next rooms go faster.
 
@@ -559,8 +569,8 @@ None are half-finished.
 All on 27 Dec 2026.
 - **Every page:** 329 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
 - **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
-- **All twenty-four rooms and the ring hall at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 574 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone (301 px in the Wrestling Room).
-- **3D in all twenty-five halls:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
+- **All twenty-six rooms and the ring hall at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 614 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone (301 px in the Wrestling Room).
+- **3D in all twenty-seven halls:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
 - **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
 - **Numbering:** Wing 02 runs from Room 01 to Room 34 without a gap.
 
