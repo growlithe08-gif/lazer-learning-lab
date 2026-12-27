@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Combinatorics, Graph Theory and Networks lets you walk the seven bridges of Königsberg, count teams and podiums, colour the number triangle, lay the cheapest net between eight towns and watch a random crowd become one.",
+      "Next door, Euler’s Number, Twin Maps and Bottlenecks counts corners, edges and faces of eight solids, cuts holes into a frame, turns a map into its twin and finds the narrowest place in a net of pipes. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Probability, Statistics and Inference brings a Galton board, two urns, nine shapes of chance you can change, Ronald Fisher’s tea experiment and a weather chain after Andrey Markov. Eighteen people stand behind it, from Fermat and Pascal to C. R. Rao.",
       "Next door, Base Rates, Averages and Confidence Intervals shows with a thousand tiles why a good test can still raise mostly false alarms, how averages grow into bells, and what the 95 per cent of an interval really mean. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Linear Algebra, Matrices and Vector Spaces shows what a matrix does before you calculate with it: a hinged grid, a cage whose volume is the determinant, a ring that finds the arrows that do not turn, and counting rods from the Nine Chapters.",

@@ -1,0 +1,48 @@
+{
+ "p": "ef",
+ "title": "Euler’s Number, Twin Maps and Bottlenecks",
+ "desc": "Count the corners, edges and faces of eight solids, cut holes, turn a map inside out and find the narrow place in a net of pipes.",
+ "lede": "Some numbers do not care about size or shape. One of them sees holes. Another finds the narrowest place in a whole network.",
+ "sections": [
+  [
+   "solid",
+   "It is always two",
+   "Choose a solid and count. Corners minus edges plus faces.",
+   "Dark blue faces have five sides."
+  ],
+  [
+   "holes",
+   "Now cut a hole",
+   "The frame is made of small cubes. Each hole goes right through. Watch what happens to the number.",
+   ""
+  ],
+  [
+   "twin",
+   "A map and its twin",
+   "Put a dot in every country and join neighbours across the border. You get a second map.",
+   "Yellow is the map, blue is its twin."
+  ],
+  [
+   "pipes",
+   "The narrow place",
+   "Water runs from the spring S to the town T. How much gets through? Change a pipe, or find the cheapest way to cut the town off.",
+   "The numbers show what flows and what would fit."
+  ]
+ ],
+ "find": "Try cube, hole or railway",
+ "made": "The solids, frame, maps and pipes are models. The maps and the pipes are our own and show no real place.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "combinatorics",
+   "Combinatorics, Graph Theory and Networks"
+  ],
+  [
+   "geometry",
+   "Geometry, Symmetry and Non-Euclidean Spaces"
+  ]
+ ],
+ "data": "eulerflows-data.js",
+ "scene": "room3d-eulerflows.js",
+ "script": "euler-flows.js"
+}

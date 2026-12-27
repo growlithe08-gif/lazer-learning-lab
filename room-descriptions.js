@@ -260,6 +260,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A thousand tiles show why most alarms can be false. Averages turn into bells, some intervals miss, and a belief about a bent coin grows with every toss.",
     youWill: ["Sort a thousand people by their test", "Catch the intervals that miss", "Learn how a bent coin really falls"]
   },
+  "combinatorics.html": {
+    wing: 2, title: "Combinatorics, Graph Theory and Networks",
+    summary: "A little town with seven bridges, a triangle of numbers that five countries found, and networks that never lie flat. Count, connect and colour.",
+    youWill: ["Try to cross seven bridges once each", "Shuffle the letters of your own name", "Watch a crowd suddenly become connected"]
+  },
+  "euler-flows.html": {
+    wing: 2, title: "Euler’s Number, Twin Maps and Bottlenecks",
+    summary: "A brass and blue solid turns in the middle. Around it, a frame with holes, a cube with a twin inside and a net of pipes with one narrow place.",
+    youWill: ["Count eight solids", "Cut holes and watch the number fall", "Cut a town off from its water"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

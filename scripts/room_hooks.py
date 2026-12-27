@@ -36,6 +36,8 @@ HOOKS = {
  'singular-values': 'How many numbers do you need to describe a picture so that people still recognise it?',
  'probability': 'Can somebody really taste whether the milk or the tea went into the cup first? How would you find out?',
  'bayes-intervals': 'A very good test says that you have a very rare illness. How worried should you be?',
+ 'combinatorics': 'Seven bridges, one walk, no bridge twice. Why did nobody in Königsberg ever manage it?',
+ 'euler-flows': 'Count the corners, edges and faces of a football. Why does the answer always lead to the number two?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

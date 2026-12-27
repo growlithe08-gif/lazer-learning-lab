@@ -1,0 +1,60 @@
+{
+ "p": "cb",
+ "title": "Combinatorics, Graph Theory and Networks",
+ "desc": "Try to cross the seven bridges of Königsberg, count podiums and teams, colour a network and watch a crowd become connected.",
+ "lede": "How many ways are there? Can everyone be reached? Which colours clash? None of it needs a ruler or a clock, and yet it runs timetables, maps and the internet.",
+ "sections": [
+  [
+   "bridges",
+   "Seven bridges, one walk",
+   "Cross every bridge exactly once. Red bridges are used up. On the right is the same town as Euler saw it: four dots and seven lines.",
+   "The number in each dot tells you how many bridges end there."
+  ],
+  [
+   "ways",
+   "How many ways?",
+   "Choose a few things from many. Does the order count? May you take the same one again?",
+   ""
+  ],
+  [
+   "tri",
+   "The triangle in colour",
+   "Add the two numbers above to get the next one. Then colour each number by its remainder.",
+   "The first row is the single 1 at the top."
+  ],
+  [
+   "tree",
+   "The cheapest net",
+   "Connect all eight towns. The numbers tell you how much cable each line needs.",
+   "Press a line to add it or take it away."
+  ],
+  [
+   "colour",
+   "No neighbours alike",
+   "Give every dot a colour so that no line joins two equal ones. Use as few colours as you can.",
+   ""
+  ],
+  [
+   "random",
+   "When does a crowd become one?",
+   "Sixty people, and friendships fall from the sky. Move the slider slowly past one friend each.",
+   "The links are drawn by chance in your browser."
+  ]
+ ],
+ "find": "Try triangle, bridges or Erdős",
+ "made": "The town, towns and frames are models. The map is simplified, and the houses are invented. The eight towns are our own.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "euler-flows",
+   "Euler’s Number, Twin Maps and Bottlenecks"
+  ],
+  [
+   "probability",
+   "Probability, Statistics and Inference"
+  ]
+ ],
+ "data": "combinatorics-data.js",
+ "scene": "room3d-combinatorics.js",
+ "script": "combinatorics.js"
+}

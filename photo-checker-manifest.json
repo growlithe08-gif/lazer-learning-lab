@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T11:17:17.000Z",
+ "generatedAt": "2026-12-27T11:29:31.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17261,
+  "required": 17284,
   "found": 0,
-  "missing": 17261,
+  "missing": 17284,
   "invalid": 0,
   "planned": 0
  },
@@ -67,6 +67,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Combinatorics, Graph Theory and Networks": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "Country dossiers": {
    "total": 2870,
    "found": 0,
@@ -85,6 +92,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Euler’s Number, Twin Maps and Bottlenecks": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -215334,6 +215348,305 @@
    "status": "missing",
    "acceptedPaths": [
     "bayes-many.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-triangle.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "One triangle, many finders (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-triangle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-triangle.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-order.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Does the order count? (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-order.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-order.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-pigeon.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Two Londoners with the same hair (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-pigeon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-pigeon.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-catalan.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Brackets, hexagons and branches (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-catalan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-catalan.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-sieve.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Counting nobody twice (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-sieve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-sieve.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-bridges.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Seven bridges (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-bridges.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-bridges.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-icosian.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Around the world (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-icosian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-icosian.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-cables.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "The cheapest net (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-cables.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-cables.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-cayley.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "How many trees? (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-cayley.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-cayley.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-four.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Four colours are enough (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-four.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-flat.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "The two troublemakers (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-flat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-flat.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-pairs.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Can everyone be matched? (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-pairs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-pairs.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-giant.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "Suddenly everyone is connected (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-giant.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-small.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "A letter to a stranger (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-small.jpg"
+   ]
+  },
+  {
+   "path": "combinatorics-hubs.jpg",
+   "section": "Combinatorics, Graph Theory and Networks",
+   "subject": "A few with very many friends (one photograph, this subject only)",
+   "exhibit": "Combinatorics, Graph Theory and Networks",
+   "folder": "(site root)",
+   "filename": "combinatorics-hubs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "combinatorics-hubs.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-two.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "Always two (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-two.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-holes.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "Every hole takes two away (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-holes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-holes.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-missing.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "The missing degrees (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-missing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-missing.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-twin.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "Solids with a twin (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-twin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-twin.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-map.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "A map turned inside out (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-map.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-map.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-flow.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "As much as the narrowest place allows (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-flow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-flow.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-rail.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "Trains behind the Iron Curtain (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-rail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-rail.jpg"
+   ]
+  },
+  {
+   "path": "eulerflows-back.jpg",
+   "section": "Euler’s Number, Twin Maps and Bottlenecks",
+   "subject": "Sending some of it back (one photograph, this subject only)",
+   "exhibit": "Euler’s Number, Twin Maps and Bottlenecks",
+   "folder": "(site root)",
+   "filename": "eulerflows-back.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eulerflows-back.jpg"
    ]
   },
   {

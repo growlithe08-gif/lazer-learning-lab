@@ -287,5 +287,53 @@
   "news": [
    "Next door, Base Rates, Averages and Confidence Intervals shows with a thousand tiles why a good test can still raise mostly false alarms, how averages grow into bells, and what the 95 per cent of an interval really mean. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "combinatorics",
+  "title": "Combinatorics, Graph Theory and Networks",
+  "data": "combinatorics-data.js",
+  "script": "combinatorics.js",
+  "var": "LLL_COMBINATORICS",
+  "slot": "combinatorics",
+  "hook": "Seven bridges, one walk, no bridge twice. Why did nobody in Königsberg ever manage it?",
+  "sum": "A little town with seven bridges, a triangle of numbers that five countries found, and networks that never lie flat. Count, connect and colour.",
+  "will": [
+   "Try to cross seven bridges once each",
+   "Shuffle the letters of your own name",
+   "Watch a crowd suddenly become connected"
+  ],
+  "art": [
+   "mapscroll",
+   "chart",
+   "chessboard",
+   "chalkboard"
+  ],
+  "news": [
+   "Combinatorics, Graph Theory and Networks lets you walk the seven bridges of Königsberg, count teams and podiums, colour the number triangle, lay the cheapest net between eight towns and watch a random crowd become one."
+  ]
+ },
+ {
+  "f": "euler-flows",
+  "title": "Euler’s Number, Twin Maps and Bottlenecks",
+  "data": "eulerflows-data.js",
+  "script": "euler-flows.js",
+  "var": "LLL_EULERFLOWS",
+  "slot": "eulerflows",
+  "hook": "Count the corners, edges and faces of a football. Why does the answer always lead to the number two?",
+  "sum": "A brass and blue solid turns in the middle. Around it, a frame with holes, a cube with a twin inside and a net of pipes with one narrow place.",
+  "will": [
+   "Count eight solids",
+   "Cut holes and watch the number fall",
+   "Cut a town off from its water"
+  ],
+  "art": [
+   "pyramid",
+   "chart",
+   "blueprint",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Euler’s Number, Twin Maps and Bottlenecks counts corners, edges and faces of eight solids, cuts holes into a frame, turns a map into its twin and finds the narrowest place in a net of pipes. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]
