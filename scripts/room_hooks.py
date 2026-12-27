@@ -30,6 +30,8 @@ HOOKS = {
  'groups-discriminants': 'There is a formula for equations with x squared, x cubed and x to the fourth. Why did nobody ever find one for x to the fifth?',
  'geometry': 'Can a triangle have three right angles? Yes, if you draw it large enough on a ball. Where would you start?',
  'curvature-symmetry': 'Fold a slice of pizza along its length and the tip stops drooping. What does that have to do with bad world maps?',
+ 'calculus': 'Add 1, then a half, then a third, then a quarter, and so on for ever. Will the sum ever pass 20?',
+ 'limits-series': 'Achilles runs ten times as fast as the tortoise, but the tortoise has a head start. Can he ever catch it?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

@@ -230,6 +230,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Bend a surface two ways and read its curvature. Peel a ball, compare two maps of a saddle world, and print all 17 kinds of repeating pattern.",
     youWill: ["Find out why no world map is quite right", "See one triangle on two strange maps", "Print all 17 kinds of wallpaper"]
   },
+  "calculus.html": {
+    wing: 2, title: "Calculus, Limits and Infinite Series",
+    summary: "A rail swings from two points of a curve to one, bars fill the space beneath, and a small machine measures a leaf by walking round it. Slopes, areas and sums that never end.",
+    youWill: ["Watch a cutting line become a tangent", "Fill an area with bars, up to a thousand", "Work out π the way they did in Kerala"]
+  },
+  "limits-series.html": {
+    wing: 2, title: "Limits, Power Series and the Gibbs Spike",
+    summary: "Name a demand and find the answer that meets it. See a smooth curve hit an invisible wall, and build a square wave whose spikes refuse to go away.",
+    youWill: ["Play the game of ε and δ", "Find the wall that nobody can see", "Zoom ten million times into a curve"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

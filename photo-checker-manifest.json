@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T10:31:47.000Z",
+ "generatedAt": "2026-12-27T10:52:44.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17192,
+  "required": 17217,
   "found": 0,
-  "missing": 17192,
+  "missing": 17217,
   "invalid": 0,
   "planned": 0
  },
@@ -50,6 +50,13 @@
    "total": 28,
    "found": 0,
    "missing": 28,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Calculus, Limits and Infinite Series": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -169,6 +176,13 @@
    "total": 16,
    "found": 0,
    "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Limits, Power Series and the Gibbs Spike": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -214395,6 +214409,331 @@
    "status": "missing",
    "acceptedPaths": [
     "curvature-escher.jpg"
+   ]
+  },
+  {
+   "path": "calculus-slope.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "The slope at one point (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-slope.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-slope.jpg"
+   ]
+  },
+  {
+   "path": "calculus-fluxions.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Newton’s fluxions (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-fluxions.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-fluxions.jpg"
+   ]
+  },
+  {
+   "path": "calculus-notation.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Leibniz’s signs (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-notation.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-notation.jpg"
+   ]
+  },
+  {
+   "path": "calculus-quarrel.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Who was first? (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-quarrel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-quarrel.jpg"
+   ]
+  },
+  {
+   "path": "calculus-parabola.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Archimedes fills a curve (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-parabola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-parabola.jpg"
+   ]
+  },
+  {
+   "path": "calculus-zugeng.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Equal slices, equal volume (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-zugeng.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-zugeng.jpg"
+   ]
+  },
+  {
+   "path": "calculus-fourth.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Sums of fourth powers (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-fourth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-fourth.jpg"
+   ]
+  },
+  {
+   "path": "calculus-riemann.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Riemann’s strips (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-riemann.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-riemann.jpg"
+   ]
+  },
+  {
+   "path": "calculus-lebesgue.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Lebesgue counts coins (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-lebesgue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-lebesgue.jpg"
+   ]
+  },
+  {
+   "path": "calculus-fundamental.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "The great link (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-fundamental.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-fundamental.jpg"
+   ]
+  },
+  {
+   "path": "calculus-planimeter.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "A machine that measures area (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-planimeter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-planimeter.jpg"
+   ]
+  },
+  {
+   "path": "calculus-kerala.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "The Kerala series (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-kerala.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-kerala.jpg"
+   ]
+  },
+  {
+   "path": "calculus-enri.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "Circle sums from Edo (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-enri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-enri.jpg"
+   ]
+  },
+  {
+   "path": "calculus-harmonic.jpg",
+   "section": "Calculus, Limits and Infinite Series",
+   "subject": "The sum that never stops (one photograph, this subject only)",
+   "exhibit": "Calculus, Limits and Infinite Series",
+   "folder": "(site root)",
+   "filename": "calculus-harmonic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calculus-harmonic.jpg"
+   ]
+  },
+  {
+   "path": "limits-epsilon.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "A promise about closeness (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-epsilon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-epsilon.jpg"
+   ]
+  },
+  {
+   "path": "limits-bolzano.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "An idea nobody read (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-bolzano.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-bolzano.jpg"
+   ]
+  },
+  {
+   "path": "limits-jump.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "When there is no limit (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-jump.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-jump.jpg"
+   ]
+  },
+  {
+   "path": "limits-zeno.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "Achilles and the tortoise (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-zeno.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-zeno.jpg"
+   ]
+  },
+  {
+   "path": "limits-taylor.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "Curves from powers (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-taylor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-taylor.jpg"
+   ]
+  },
+  {
+   "path": "limits-radius.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "The invisible wall (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-radius.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-radius.jpg"
+   ]
+  },
+  {
+   "path": "limits-analytic.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "Not every smooth curve plays along (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-analytic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-analytic.jpg"
+   ]
+  },
+  {
+   "path": "limits-fourier.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "Everything from waves (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-fourier.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-fourier.jpg"
+   ]
+  },
+  {
+   "path": "limits-gibbs.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "The spike that stays (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-gibbs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-gibbs.jpg"
+   ]
+  },
+  {
+   "path": "limits-machine.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "Michelson’s machine (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-machine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-machine.jpg"
+   ]
+  },
+  {
+   "path": "limits-rough.jpg",
+   "section": "Limits, Power Series and the Gibbs Spike",
+   "subject": "The curve without a slope (one photograph, this subject only)",
+   "exhibit": "Limits, Power Series and the Gibbs Spike",
+   "folder": "(site root)",
+   "filename": "limits-rough.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "limits-rough.jpg"
    ]
   },
   {

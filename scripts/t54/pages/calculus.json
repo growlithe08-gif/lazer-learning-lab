@@ -1,0 +1,60 @@
+{
+ "p": "ca",
+ "title": "Calculus, Limits and Infinite Series",
+ "desc": "Watch a cutting line turn into a tangent, fill the space under a curve with bars and add up sums that never end. Calculus from Archimedes and Kerala to Newton and Leibniz.",
+ "lede": "How steep is a curve at one point? How large is a shape with curved edges? Both questions have the same answer: get closer and closer, and see where it leads.",
+ "sections": [
+  [
+   "slopes",
+   "From two points to one",
+   "The orange line cuts the curve at two points. Make the step between them smaller, and the line turns into the green tangent.",
+   "Set the curve, the point and the step in the panel above."
+  ],
+  [
+   "strips",
+   "Fill it with bars",
+   "Cut the area under a curve into upright bars and add them up. More bars, better sum.",
+   "The bars can touch the curve on the left, on the right or in the middle."
+  ],
+  [
+   "link",
+   "The great link",
+   "The upper curve shows how much there is. The lower curve adds it all up. How steep the lower one is tells you how high the upper one is.",
+   "This is the fundamental theorem of calculus."
+  ],
+  [
+   "slices",
+   "Equal slices, equal volume",
+   "A ball on the left. On the right, a cylinder with two cones cut out of it. Slice both at the same height. Which slice is larger?",
+   "Zu Chongzhi and Zu Geng used the same principle with a different second solid."
+  ],
+  [
+   "pi",
+   "π from Kerala",
+   "1 − 1/3 + 1/5 − 1/7 and so on comes closer and closer to a quarter of π. It is slow. A small correction at the end makes it fast.",
+   "The correction N / (4N² + 1) belongs to the Kerala school."
+  ],
+  [
+   "sums",
+   "Does it ever stop growing?",
+   "In all four sums the parts shrink to nothing. Three of the sums settle down. One does not.",
+   "So shrinking parts are needed, but they are not enough."
+  ]
+ ],
+ "find": "Try slope, area or Kerala",
+ "made": "The rail, bars and discs are models. The planimeter is simplified, and its wheel is larger than in a real one. All numbers in the tools are worked out as you move the sliders.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "limits-series",
+   "Limits, Power Series and the Gibbs Spike"
+  ],
+  [
+   "curvature-symmetry",
+   "Curvature, Model Worlds and Repeating Patterns"
+  ]
+ ],
+ "data": "calculus-data.js",
+ "scene": "room3d-calculus.js",
+ "script": "calculus.js"
+}

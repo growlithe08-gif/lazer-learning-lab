@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Calculus, Limits and Infinite Series lets you slide two points of a curve together until the line between them becomes the tangent, fill an area with up to a thousand bars, and work out π with the endless sum from Kerala. Newton and Leibniz share the room with Zu Chongzhi, Madhava and Takebe Katahiro.",
+      "Next door, Limits, Power Series and the Gibbs Spike turns the definition of a limit into a game of demand and answer, shows why some power series hit an invisible wall, and zooms ten million times into a curve that has no slope anywhere. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Geometry, Symmetry and Non-Euclidean Spaces draws one triangle on a flat sheet, on a ball and on a saddle, and shows how its corners add up. Slide Zhao Shuang’s pieces to prove the rule of the right triangle, and solve a puzzle from a temple tablet.",
       "Next door, Curvature, Model Worlds and Repeating Patterns explains why no flat map of the Earth can be right, shows the same triangle on the discs of Klein and Poincaré, and prints all 17 kinds of repeating pattern. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "A new room, Number Theory, Primes and Modular Arithmetic, opens the mathematics part of Wing 02. Threads on a clock draw hearts and stars, a sieve board leaves only the primes, and any number up to a million million comes apart into its factors.",

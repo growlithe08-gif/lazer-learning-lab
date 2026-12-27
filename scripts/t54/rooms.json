@@ -143,5 +143,53 @@
   "news": [
    "Next door, Curvature, Model Worlds and Repeating Patterns explains why no flat map of the Earth can be right, shows the same triangle on the discs of Klein and Poincaré, and prints all 17 kinds of repeating pattern. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "calculus",
+  "title": "Calculus, Limits and Infinite Series",
+  "data": "calculus-data.js",
+  "script": "calculus.js",
+  "var": "LLL_CALCULUS",
+  "slot": "calculus",
+  "hook": "Add 1, then a half, then a third, then a quarter, and so on for ever. Will the sum ever pass 20?",
+  "sum": "A rail swings from two points of a curve to one, bars fill the space beneath, and a small machine measures a leaf by walking round it. Slopes, areas and sums that never end.",
+  "will": [
+   "Watch a cutting line become a tangent",
+   "Fill an area with bars, up to a thousand",
+   "Work out π the way they did in Kerala"
+  ],
+  "art": [
+   "chart",
+   "chalkboard",
+   "hourglass",
+   "book"
+  ],
+  "news": [
+   "Calculus, Limits and Infinite Series lets you slide two points of a curve together until the line between them becomes the tangent, fill an area with up to a thousand bars, and work out π with the endless sum from Kerala. Newton and Leibniz share the room with Zu Chongzhi, Madhava and Takebe Katahiro."
+  ]
+ },
+ {
+  "f": "limits-series",
+  "title": "Limits, Power Series and the Gibbs Spike",
+  "data": "limits-data.js",
+  "script": "limits-series.js",
+  "var": "LLL_LIMITS",
+  "slot": "limits",
+  "hook": "Achilles runs ten times as fast as the tortoise, but the tortoise has a head start. Can he ever catch it?",
+  "sum": "Name a demand and find the answer that meets it. See a smooth curve hit an invisible wall, and build a square wave whose spikes refuse to go away.",
+  "will": [
+   "Play the game of ε and δ",
+   "Find the wall that nobody can see",
+   "Zoom ten million times into a curve"
+  ],
+  "art": [
+   "hourglass",
+   "chart",
+   "chalkboard",
+   "lamp"
+  ],
+  "news": [
+   "Next door, Limits, Power Series and the Gibbs Spike turns the definition of a limit into a game of demand and answer, shows why some power series hit an invisible wall, and zooms ten million times into a curve that has no slope anywhere. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

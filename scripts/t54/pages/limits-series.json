@@ -1,0 +1,54 @@
+{
+ "p": "lm",
+ "title": "Limits, Power Series and the Gibbs Spike",
+ "desc": "A demand and an answer, a smooth hill with an invisible wall and a spike that no number of waves can flatten. What “closer and closer” really means.",
+ "lede": "“Closer and closer” sounds simple. Here you find out what it promises, where it stops working, and why a square wave never loses its spikes.",
+ "sections": [
+  [
+   "gate",
+   "A demand and an answer",
+   "ε is the demand: how close must the result be? δ is your answer: how close do you start? Keep the curve inside the golden ribbon while x is inside the gate.",
+   "The value at the point itself does not count. That is why there is an open ring on the curve."
+  ],
+  [
+   "wall",
+   "The invisible wall",
+   "Build a curve from powers of x. The more powers you allow, the better it fits. But some curves have a wall, and past it nothing helps.",
+   "The dashed lines show how far each series works."
+  ],
+  [
+   "spike",
+   "A square made of waves",
+   "Add up sine waves until they look like a square wave. Then zoom in on the corner.",
+   "The spike gets narrower with every wave, but it does not get lower."
+  ],
+  [
+   "rough",
+   "Zoom in on a curve without a slope",
+   "This curve has no gaps and no jumps. And yet, however far you zoom in, it never looks like a straight line.",
+   "Drawn with the sum of 0.55ⁿ · cos(13ⁿ π x), as far as your screen can show it."
+  ],
+  [
+   "zeno",
+   "Will Achilles catch up?",
+   "The tortoise has a start of 100 metres. Achilles runs ten times as fast. Every time he reaches the place where it was, it has moved on.",
+   "The steps get so small that all of them together take only a finite time."
+  ]
+ ],
+ "find": "Try limit, wave or Zeno",
+ "made": "The slate, wheels and track are models. The wheels show the first five waves only. Achilles and the tortoise are not to scale.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "calculus",
+   "Calculus, Limits and Infinite Series"
+  ],
+  [
+   "number-theory",
+   "Number Theory, Primes and Modular Arithmetic"
+  ]
+ ],
+ "data": "limits-data.js",
+ "scene": "room3d-limits.js",
+ "script": "limits-series.js"
+}
