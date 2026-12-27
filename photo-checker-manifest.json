@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T01:06:52.000Z",
+ "generatedAt": "2026-12-27T01:54:24.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 16018,
+  "required": 16046,
   "found": 0,
-  "missing": 16018,
+  "missing": 16046,
   "invalid": 0,
   "planned": 0
  },
@@ -57,6 +57,13 @@
    "total": 25,
    "found": 0,
    "missing": 25,
+   "invalid": 0,
+   "planned": 0
+  },
+  "First into Orbit": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
    "invalid": 0,
    "planned": 0
   },
@@ -162,6 +169,13 @@
    "total": 64,
    "found": 0,
    "missing": 64,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Orbital Mechanics and Hohmann Transfers": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -212420,6 +212434,370 @@
    "status": "missing",
    "acceptedPaths": [
     "spectral-whites.jpg"
+   ]
+  },
+  {
+   "path": "orbit-sputnik-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Sputnik 1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-sputnik-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-sputnik-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-explorer-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Explorer 1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-explorer-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-explorer-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-vostok-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Vostok 1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-vostok-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-vostok-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-mercury-atlas-6.jpg",
+   "section": "First into Orbit",
+   "subject": "Mercury-Atlas 6 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-mercury-atlas-6.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-mercury-atlas-6.jpg"
+   ]
+  },
+  {
+   "path": "orbit-vostok-6.jpg",
+   "section": "First into Orbit",
+   "subject": "Vostok 6 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-vostok-6.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-vostok-6.jpg"
+   ]
+  },
+  {
+   "path": "orbit-asterix.jpg",
+   "section": "First into Orbit",
+   "subject": "Astérix (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-asterix.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-asterix.jpg"
+   ]
+  },
+  {
+   "path": "orbit-ohsumi.jpg",
+   "section": "First into Orbit",
+   "subject": "Ohsumi (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-ohsumi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-ohsumi.jpg"
+   ]
+  },
+  {
+   "path": "orbit-dong-fang-hong-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Dong Fang Hong 1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-dong-fang-hong-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-dong-fang-hong-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-prospero.jpg",
+   "section": "First into Orbit",
+   "subject": "Prospero (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-prospero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-prospero.jpg"
+   ]
+  },
+  {
+   "path": "orbit-rohini.jpg",
+   "section": "First into Orbit",
+   "subject": "Rohini RS-1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-rohini.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-rohini.jpg"
+   ]
+  },
+  {
+   "path": "orbit-ofeq-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Ofeq 1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-ofeq-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-ofeq-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-omid.jpg",
+   "section": "First into Orbit",
+   "subject": "Omid (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-omid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-omid.jpg"
+   ]
+  },
+  {
+   "path": "orbit-kwangmyongsong-3-2.jpg",
+   "section": "First into Orbit",
+   "subject": "Kwangmyŏngsŏng-3 Unit 2 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-kwangmyongsong-3-2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-kwangmyongsong-3-2.jpg"
+   ]
+  },
+  {
+   "path": "orbit-naro-1.jpg",
+   "section": "First into Orbit",
+   "subject": "Naro-1 (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-naro-1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-naro-1.jpg"
+   ]
+  },
+  {
+   "path": "orbit-humanity-star.jpg",
+   "section": "First into Orbit",
+   "subject": "Humanity Star (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-humanity-star.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-humanity-star.jpg"
+   ]
+  },
+  {
+   "path": "orbit-nuri.jpg",
+   "section": "First into Orbit",
+   "subject": "Nuri (one photograph, this subject only)",
+   "exhibit": "First into Orbit",
+   "folder": "(site root)",
+   "filename": "orbit-nuri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "orbit-nuri.jpg"
+   ]
+  },
+  {
+   "path": "transfer-ellipse.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Kepler’s first law (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-ellipse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-ellipse.jpg"
+   ]
+  },
+  {
+   "path": "transfer-areas.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Kepler’s second law (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-areas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-areas.jpg"
+   ]
+  },
+  {
+   "path": "transfer-harmony.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Kepler’s third law (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-harmony.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-harmony.jpg"
+   ]
+  },
+  {
+   "path": "transfer-vis-viva.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "The speed rule (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-vis-viva.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-vis-viva.jpg"
+   ]
+  },
+  {
+   "path": "transfer-forward.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Push forward (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-forward.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-forward.jpg"
+   ]
+  },
+  {
+   "path": "transfer-backward.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Push backward (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-backward.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-backward.jpg"
+   ]
+  },
+  {
+   "path": "transfer-sideways.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Push sideways (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-sideways.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-sideways.jpg"
+   ]
+  },
+  {
+   "path": "transfer-hohmann.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Hohmann transfer (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-hohmann.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-hohmann.jpg"
+   ]
+  },
+  {
+   "path": "transfer-bi-elliptic.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "Bi-elliptic transfer (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-bi-elliptic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-bi-elliptic.jpg"
+   ]
+  },
+  {
+   "path": "transfer-mars.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "The road to Mars (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-mars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-mars.jpg"
+   ]
+  },
+  {
+   "path": "transfer-geostationary.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "The orbit that stands still (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-geostationary.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-geostationary.jpg"
+   ]
+  },
+  {
+   "path": "transfer-rocket-sum.jpg",
+   "section": "Orbital Mechanics and Hohmann Transfers",
+   "subject": "The rocket equation (one photograph, this subject only)",
+   "exhibit": "Orbital Mechanics and Hohmann Transfers",
+   "folder": "(site root)",
+   "filename": "transfer-rocket-sum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "transfer-rocket-sum.jpg"
    ]
   },
   {

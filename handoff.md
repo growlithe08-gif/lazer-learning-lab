@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T50.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T51.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 09 in the briefs, The Brightest Stars, and its companion room, Stellar Spectra and the Hertzsprung–Russell Diagram, are finished (T50).** The next batch waits for the user's go-ahead.
+**Wing 01 Room 10 in the briefs, First into Orbit, and its companion room, Orbital Mechanics and Hohmann Transfers, are finished (T51). That completes the Wing 01 briefs.** The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -31,9 +31,13 @@ A museum website for students and families that feels made by a professional stu
 | T48 | Telescopes in Space rebuilt as a cleanroom with 17 craft at about one scale: Webb unfolds, Hubble comes apart, air chart, sharpness test, X-ray mirrors, 114 telescopes listed. New room, Gravitational Waves and Interferometers: an L-shaped laser bench, a merger show, a chirp lab with sound, 285 waves on a chart |
 | T49 | The Largest Stars rebuilt as a round hall lit by one of twelve giants, cut open and boiling, with planets' paths, every published size side by side, a size sum and 348 stars listed. New room, Pulsars, Magnetars and Neutron Stars: a sweeping pulsar, 2,799 real pulsars on a chart, make-your-own pulsar, a squeeze tool, 31 magnetars |
 | T50 | The Brightest Stars rebuilt as a long hall where twenty stars hang at their true (logarithmic) depth and slide to 10 parsecs on a switch; both rankings, a brightness calculator, a latitude tool. New room, Stellar Spectra and the Hertzsprung–Russell Diagram: 7,005 real stars on a glass staircase, a temperature dial, five computed star lives, a mystery spectrum |
+| T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
 
 ## Files we are working on now
 None are half-finished.
+- **First into Orbit:** `cosmos-first-orbital-launches.html`, `cosmos-first-orbital-launches.js`, `orbit-first-data.js` (16 flights, 16 rocket heights, 6 people, sources), `cosmos-first-orbital-launches-data.js` (table of 17, unchanged, still loaded), `room3d-launch.js` (`LLL_ROOM3D.SHIPS` holds the rocket shapes). Needs `world-map-data.js` for the land on the globe. Pictures `assets/firsts/*.webp` from `scripts/t51/draw_cards.js`; 16 photo slots `orbit-<id>.jpg`.
+- **Orbital Mechanics and Hohmann Transfers:** `orbital-mechanics.html`, `orbital-mechanics.js`, `orbits-data.js` (12 ideas, 3 people, sources), `room3d-transfer.js`. Pictures `assets/orbits/*.webp` from the same script; 12 photo slots `transfer-<id>.jpg`.
+- **Shared by both:** `orbit-model.js` (orbit speed, laps, Newton's cannon, Hohmann and bi-elliptic transfers, Kepler's equation, rocket equation).
 - **The Brightest Stars:** `cosmos-brightest-stars.html`, `cosmos-brightest-stars.js`, `bright-data.js` (20 stars and the Sun, 3 people, sources), `cosmos-brightest-stars-data.js` (the list of 94, unchanged, still loaded), `room3d-bright.js`. Pictures `assets/bright/*.webp` from `scripts/t50/draw_cards.js`; 21 photo slots `bright-<id>.jpg`.
 - **Stellar Spectra and the Hertzsprung–Russell Diagram:** `stellar-spectra.html`, `stellar-spectra.js`, `spectra-data.js` (12 cards, 6 people, sources), `spectra-model.js` (colour to temperature, visible light, dark lines, drawing a strip), `hr-list-data.js` (7,005 stars and five star lives, made by `scripts/t50/build_hr.py`; **CC BY-SA 4.0**, keep the credit), `room3d-spectra.js`. Pictures `assets/spectra/*.webp` from the same script; 12 photo slots `spectral-<id>.jpg`.
 - **The Largest Stars:** `cosmos-largest-stars.html`, `cosmos-largest-stars.js`, `stars-data.js` (12 stars with every size found, 3 people, sources), `cosmos-largest-stars-data.js` (the list of 348, unchanged, still loaded), `room3d-stars.js`. Pictures `assets/stars/*.webp` from `scripts/t49/shoot_stars.js`, cropped to 1000 by 570 at (300, 185); 12 photo slots `star-<id>.jpg`.
@@ -55,7 +59,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 01 Room 10 in the briefs, First into Orbit, with its companion room, Orbital Mechanics and Hohmann Transfers.
+1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 01 in the briefs, Periodic Table, with its companion room, Allotropes and Crystal Lattices.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -68,21 +72,25 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The Brightest Stars:** twenty stars hang on brass rails, each as deep in the hall as it is far away. A switch slides them all to 10 parsecs. Round them: three double stars in orbit, a brass magnitude arc, a star map and Clark's telescope, which comes apart.
-- **Below it:** both rankings side by side, a calculator for any two stars, a distance slider, what rises at any latitude, 21 cards, 3 people and the list of 94 with search and sorting.
-- **Stellar Spectra and the Hertzsprung–Russell Diagram (new room):** a glass staircase with 7,005 real stars, ten class strips, a prism bench, Annie Jump Cannon's desk, stars in proportion and a spectroscope that comes apart.
-- **Below it:** a temperature dial with a live spectrum, a map that names any star you tap, five star lives, a mystery spectrum, the table of classes, 12 cards and 6 people.
+- **First into Orbit:** a round concrete hall. Sixteen rockets stand on one scale. The Earth hangs in the tracks of the first flights, each with its true height, shape and tilt. Six satellites stand on a ring table, Newton's cannon fires at any speed, and a Vostok capsule comes apart.
+- **Below it:** filters by decade and tilt with a height chart, a world map of what each flight passed over, the cannon, a comparison of height and speed, 16 cards, 6 people and the table of every country's first launch.
+- **Orbital Mechanics and Hohmann Transfers (new room):** a brass table where a bead rides between two orbits, Kepler's three laws as moving models, three kinds of push, a fuel gauge, a cost chart and a three-stage rocket that comes apart.
+- **Below it:** seven journeys and a calculator, fly-it-yourself, Kepler's laws, the rocket equation, 12 cards and 3 people.
+- **South Korea:** the brief named Nuri (2022). Naro-1 reached orbit first, in 2013, with a Russian first stage. Both have a card that says so.
 - The new room has its curator, diorama, wing place, sitemap entry and What's New lines.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 302 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 300 pages), unlinked photos 0, competitions OK.
-- **Brightness sums:** from 10 parsecs, 13 of the 20 stars come within 0.2 of the published figure. The others are far, dusty, varying or listed star by star.
-- **Colour and light sums:** the Sun comes out at 4.82 (published 4.83), Sirius 1.47 (1.43), Spica -3.60 (-3.5).
-- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; 484 pairs in the calculator; targets 44 px or taller; contrast at least 4.5:1; all 8 stops in each room reachable; both take-apart models and all five build stages ran; nothing moves under reduced motion.
+- **Every page:** 303 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 301 pages), unlinked photos 0, competitions OK.
+- **Orbits:** the lap times of 14 flights, worked out from their heights, agree with the published ones to within 1.3 minutes. No track is tilted less than the latitude of its launch site.
+- **Transfers:** 300 km to geostationary costs 3.89 km a second (published 3.88). Three pushes start to win at 11.94 and always win from 15.58 times the width, as published. Flying the two pushes by hand costs exactly the calculated minimum.
+- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; all 25 filter pairs; targets 44 px or taller; contrast at least 4.5:1; all stops reachable (11 and 10); both take-apart models and all five build stages ran; nothing moves under reduced motion.
 
 ## What failed, or is not verified
+- **First into Orbit:** rocket shapes, colours and stage lengths are simplified; only total heights are sourced. Shavit uses the height of the later Shavit 2. Nuri's tilt is worked out from its height. No orbit figures were found for Naro-1's satellite, so it has no track. For Dong Fang Hong 1 the height and lap time in the source differ by 1.3 minutes; the card says so. Most facts rest on Wikipedia.
+- **World tracks** leave out the slow drift of real orbits, so later laps are approximate.
+- **Orbital Mechanics:** all sums use round orbits, two bodies and pushes that take no time. Journeys between planets leave out the pull of the planets. The 9.4 km a second for reaching low orbit is a round, unsourced value and the page calls it one. The rocket equation leaves out empty tanks.
 - **Brightest Stars:** brightness from 10 parsecs is worked out without dust, so published figures for far stars (Rigel, Betelgeuse) are brighter; the cards give both. Betelgeuse is set at 150 parsecs, the middle of its range. Sources disagree on when Sirius loses first place. Most facts rest on Wikipedia.
 - **Spectra:** the places of the dark lines are real, but how dark they are is drawn by hand from the descriptions of the classes. Star lives come from the formulas of Hurley, Pols and Tout (2000), run with cosmic-popsynth; a real star of 15 Suns ends smaller and hotter or cooler depending on the model. The star list misses many faint neighbours.
 - **The Strasbourg data centre (VizieR, CDS)** could not be reached on 27 December, directly or through Firecrawl.

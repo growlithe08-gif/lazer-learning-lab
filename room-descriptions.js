@@ -175,6 +175,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A staircase of glass carries 7,005 real stars, hot to the left and bright at the top. Round it stand a prism, ten rainbows and Annie Jump Cannon’s desk.",
     youWill: ["Turn a star’s temperature and watch its dark lines change", "Follow a star from birth to its end", "Name a mystery spectrum"]
   },
+  "cosmos-first-orbital-launches.html": {
+    wing: 1, title: "First into Orbit",
+    summary: "A round launch hall with sixteen rockets on one scale. In the middle the Earth hangs in the true tracks of the first flights.",
+    youWill: ["Follow the first flights over a map of the world", "Fire Newton’s cannon", "Take a Vostok capsule apart"]
+  },
+  "orbital-mechanics.html": {
+    wing: 1, title: "Orbital Mechanics and Hohmann Transfers",
+    summary: "A workshop round a big brass table, where a bead rides from one orbit to another and lamps glow where the engine fires.",
+    youWill: ["Plan a journey between two orbits", "Fly a transfer yourself", "See why a rocket is nearly all fuel"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

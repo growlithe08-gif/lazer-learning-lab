@@ -17,7 +17,8 @@ HOOKS = {
  'neutron-stars': 'In 1967 a student found a signal from space that beat like a clock. Her team called it LGM-1, for little green men. What was it?',
  'cosmos-brightest-stars': 'Put all bright stars at the same distance, and Sirius drops from first place to sixteenth. Which star takes over?',
  'stellar-spectra': 'Hidden in every star’s light is a pattern of dark lines, like a bar code. What does it give away?',
- 'cosmos-first-orbital-launches': 'Sputnik 1 reached orbit on 4 October 1957. Which countries followed on rockets of their own?',
+ 'cosmos-first-orbital-launches': 'In 1961 one pilot flew 187 km high and was back in 15 minutes. Another went hardly higher and flew round the whole Earth. What made the difference?',
+ 'orbital-mechanics': 'To catch a spacecraft ahead of you, you must brake. Why does slowing down let you overtake?',
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',
  'nobel-science-history': 'Marie Curie is the only person to win Nobel Prizes in two different sciences. Who else has won the prize twice?',

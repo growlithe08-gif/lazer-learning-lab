@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "First into Orbit is rebuilt as a round launch hall. Sixteen rockets from Sputnik’s to Germany’s Spectrum stand on one scale, and the Earth hangs in the true tracks of the first flights. A Vostok capsule comes apart.",
+      "Below the hall you can see which lands each first flight passed over, compare how high they flew, and fire Newton’s cannon to find out why height is not enough to stay up.",
+      "A new room next door, Orbital Mechanics and Hohmann Transfers, has a brass table where a bead rides from one orbit to another, moving models of Kepler’s three laws, a fuel gauge and a three-stage rocket that comes apart.",
+      "In the new room you can plan journeys as far as Neptune, compare two pushes with three, fly a transfer yourself and see why a rocket is nearly all fuel. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Brightest Stars is rebuilt as a long hall where twenty stars hang as deep as they are far away. One switch slides them all to the same distance: Deneb and Rigel swell up, and Sirius drops from first place to sixteenth.",
       "Below the hall you can compare the light of any two stars, carry a star away until it fades, and see which bright stars rise at your latitude. Three double stars go round each other, and Clark’s telescope of 1862 comes apart.",
       "A new room next door, Stellar Spectra and the Hertzsprung–Russell Diagram, has a staircase of glass with 7,005 real stars on it, a prism that takes sunlight apart and Annie Jump Cannon’s desk.",
