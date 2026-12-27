@@ -1,6 +1,6 @@
 # Handoff
 
-Read this first, then `CLAUDE.md`, `PRODUCT.md`, `DESIGN.md` and the user's briefs, saved word for word in `qa/briefs/`. `README.md` is an old log; where it disagrees with this file, this file wins. Rewrite this file after every response.
+Read this first, then `CLAUDE.md`, `PRODUCT.md`, `DESIGN.md` and the user's briefs, saved word for word in `qa/briefs/`. `README.md` is an old log; where it disagrees with this file, this file wins. Rewrite this file after every response that changes files.
 
 ## Goal
 A museum website for students and families that feels made by a professional studio. No flat graphics in any walkable room. One set of shared models everywhere; only the theme differs, and every room gets the same effort. Rich, sourced data, and no guessing.
@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T54.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T56.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra, Geometry, Calculus, Linear Algebra, Probability, Combinatorics, Topology, Logic and Algorithms, each with its companion room (Wing 02 Rooms 05 to 24).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Biochemistry and its companion are finished too (Rooms 33 and 34). **At the Table** has two new rooms after The Culinary World: Street Food and the wok room. The Wrestling Room now opens with a walkable ring hall that holds both rooms of the wrestling roles brief. With that, every brief of 27 December is built. The older briefs have begun with the Hardness Scale and its companion. Next: Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (brief wing 02, Room 04), then the rest of brief wing 02.
+**Finished in this batch (T56):** Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (Wing 02, Rooms 29 and 30); The Referee and Officials Room with Sightlines, Reaction Time and Advantage (Wing 06, Rooms 37 and 38); Medicines, Drugs and Treatment Modalities with Pharmacokinetics, Receptor Binding and Therapeutic Windows (Wing 11, Rooms 11 and 12). The approved prompt-audit changes are in `CLAUDE.md` and the project skills. The user asked to **stop and report** after this run. **Next in the queue:** CAF Champions League (Wing 06 Room 28) and the UEFA European Championship (Room 29), briefs in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`; then the rest of brief wing 02, from The Particle Zoo.
 
 | Batch | What is done |
 |---|---|
@@ -35,12 +35,13 @@ A museum website for students and families that feels made by a professional stu
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 | T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
 | T54 | First twenty mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). **Calculus** (cutting line to tangent, bars, slopes and areas, equal slices, π from Kerala, four endless sums) and **Limits, Power Series and the Gibbs Spike** (ε and δ as a game, power series and their wall, waves, a curve without a slope, Achilles). **Linear Algebra** (a matrix that bends a grid, arrows that do not turn, counting rods, rank, one Gram–Schmidt step) and **Singular Values, Condition Numbers and Least Squares** (turn, stretch, turn; a picture in layers; a wobbling crossing; the Hilbert matrix; a line to fit). **Probability** (Galton board, nine shapes of chance, urns, a square of chances, the tea experiment, a weather chain) and **Base Rates, Averages and Confidence Intervals** (a thousand people and a test, averages that grow bells, intervals that miss, a belief about a coin, twenty useless sweets). **Combinatorics** (seven bridges, teams and podiums, the number triangle in colour, the cheapest net, colouring, random crowds) and **Euler’s Number, Twin Maps and Bottlenecks** (eight solids, a frame with holes, a map and its twin, flow and cut). **Topology** (a strip with an ant and scissors, a square to glue, a sorter for surfaces, seven knots and links, the number of knots) and **Three Moves, Three Colours and Loops** (Reidemeister moves, colouring by hand, crossings to turn over, linking number, loops on a doughnut and a ball). **Logic** (your own sentences with switches and truth tables, all 256 classic arguments, Hilbert’s hotel, sizes of infinity, nine axioms to switch off) and **The Diagonal, the Paradox and the Secret Numbers** (the missing row, a catalogue of catalogues, formulas as numbers and back, Gödel’s sentence and its three conditions). **Algorithms** (five Turing machines, four sorts, shortest ways, halving, the fewest coins, a sorter for hard tasks) and **Halting, Growth and Hard Puzzles** (five kinds of growth, a machine to build, the judge and the contrary program, 3-SAT as clique, vertex cover and subset sum, the 3n + 1 question). **Biochemistry** (a protein motor, twenty side chains, a chain to type and weigh, three pictures of an enzyme, three blockers, EC classes, energy of one sugar) and **Enzyme Speed, Teamwork and Bending Chains** (Michaelis–Menten, noisy measurements, oxygen in blood, a computed map of bends). In At the Table: **Street Food, Hawker Craft and High-Heat Wok Cookery** (put ingredients in the right order, pans and fires, steel against iron, burner power, the journey of the spit) and **Seasoned Steel, Dancing Drops and the Breath of the Wok** (flame, portion and tossing, layers on steel, a drop on a hot plate, smoking oils). In the Wrestling Room: a hall with a ring of true size, jointed toy wrestlers in seven styles, masks, four roles, the five acts on a brass rail and a cut-open floor for falls; match-up builder, crowd curve and fall calculator, 16 cards, 25 wrestlers. 275 cards, 212 people |
-| T55 (in work, not yet in a zip) | **The Hardness Scale** rebuilt as a basalt hall: ten crystals on a ramp that changes from rank to real measurements, a scratch bench for 16 things, the Vickers stamp, a mystery stone, kyanite, superhard materials and the table of 32 materials. New room, **Fracture, Cleavage and Tenacity:** seven minerals split along their true planes, a pull from any side, six ways to give way, crack lengths, the Cullinan split |
+| T55 | **The Hardness Scale** rebuilt as a basalt hall: ten crystals on a ramp that changes from rank to real measurements, a scratch bench for 16 things, the Vickers stamp, a mystery stone, kyanite, superhard materials and the table of 32 materials. New room, **Fracture, Cleavage and Tenacity:** seven minerals split along their true planes, a pull from any side, six ways to give way, crack lengths, the Cullinan split |
+| T56 | **Lasers of Every Kind** rebuilt: a bench where twelve lasers take turns, a doubling crystal, atoms on three or four steps, flashes, an electron slalom, safety classes and all 66 kinds. New: **Masers, Optical Cavities and Atomic Clocks** (two mirrors to move, ammonia maser, atom fountain, box of light, comb, a race of four clocks). New: **The Referee and Officials Room** (13 sports, 108 signals drawn and acted out by a jointed toy official, 76 of them in the exact words of the rule books, crews, tools, duties, a guessing game) and **Sightlines, Reaction Time and Advantage** (offside from the side line, a real reaction test, whistle or wait, the diagonal, a finish camera). New: **Medicines, Drugs and Treatment Modalities** (49 medicines, 9 ways to treat, drawers by ATC letter, name endings, seven ways in) and **Pharmacokinetics, Receptor Binding and Therapeutic Windows** (keys and blockers, the toll at the liver, half-lives, the window, all in made-up units) |
 
 ## Still open for the user
 **Please check these gaps**
 1. **Rooms without a brief:** many rooms on the site were never named in any brief. They are listed under "Rooms on the site that no brief covers" below, by wing. Wings 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 and 21 are nearly empty of briefs under their own site numbers.
-2. **Wing 06 Rooms 28 and 29** (CAF Champions League and the European Championship): never sent.
+2. **Wing 06 Rooms 28 and 29:** the briefs arrived on 27 December and are filed. No older draft for these two places was ever filed, so nothing had to be replaced.
 3. **Linear Algebra** was built from its older brief (wing 17, Room 05), because the message of 27 December left it out. Send a new brief only if you want something changed.
 4. **Media, Information Literacy and Archival Preservation** (brief wing 19, Room 10): its companion is named in the introduction but has no text of its own.
 5. **Doubles:** some briefs ask for a topic that already has a finished room (Periodic Table again in brief wing 13; Solar System, Stars, Telescopes and Spaceflight in brief wing 15). They will be merged into the finished rooms, as decided, unless the user says otherwise.
@@ -364,8 +365,21 @@ A museum website for students and families that feels made by a professional stu
 ## Limits
 **Every limit known today, grouped by room. The ones from the latest batch come first.** Bold words name the limit.
 
-### Latest batch: mathematics rooms (T54)
-- **The Riemann hypothesis is not called "unproven", although the brief asked for that.** On 20 November 2026 Levent Alpöge announced a proof written with an AI model and checked by a computer. The Lean community confirmed the check, and the Clay Mathematics Institute calls it "a moment of enormous historic significance". The room says this and adds that people are still working to understand the proof. Goldbach and twin primes are called open. **Look again before launch, because this news is moving.**
+**For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
+
+### Latest batch: Lasers, Officials, Medicines (T56)
+- **Sources the briefs name that were not read:** NIST and RP Photonics (lasers); World Aquatics, ITF, ICC playing conditions, FIA and the MMA rules (officials); the WHO list itself, the ATC index, PubChem, DrugBank and HSA Singapore (medicines). Those facts come from Wikipedia. Firecrawl's daily credits ran out during the work; they return on 28 December at about 17:00 UTC.
+- **Rule books read directly:** IFAB Law 5, MCC Law 2, FIVB hand signals (**2017 edition**), FIH 2026, IJF January 2026 and three World Rugby signals. **Only read as search excerpts:** FIBA 2024, FIVB rules 2025–2028, World Rugby's other signals, World Boxing (February 2024) and World Athletics (December 2021 edition).
+- **Signals left out because no text was found:** football's advantage, free kick and penalty signals (IFAB shows them only as pictures), the badminton service judge, Olympic wrestling, MMA hand signals, some FIBA signals.
+- **Read only in a page summary, not word for word:** some dates in Medicines (Löfgren 1943, Mahalanabis 1971, Mathé 1958, the surgery and radiation dates, the 208 and 523 names of the WHO list) and in the racing flags (red, white, black, chequered).
+- **Therapeutic index figures** are left out, because the page carries an accuracy tag. Ether has no entry, because its history page was not found.
+- **The ammonia maser** is dated 1953, as its page says; the brief says 1954. The card names both.
+- **The quantum cascade laser** stands at 5 µm as an example. The section with its exact range carries an accuracy tag.
+- **The toy official** has short arms and simple hands. The words under each picture are the authority.
+- **Medicines:** no doses, no way of making or getting anything. The notice stands at the top of both pages, on every plaque and card, and at the end.
+
+### Mathematics rooms (T54)
+- **The Riemann hypothesis: wording checked again on 27 December 2026 and left as it is.** The user asked for softer words unless a primary formal-proof archive confirms the proof. It does: the Lean FRO and the Mathlib Initiative wrote on 21 November 2026, "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct" (leanprover-community.github.io/blog/posts/riemann-hypothesis/). The Clay Mathematics Institute's notice of 23 December calls it "formally verified". There is no journal review yet, and mathematicians are still working to understand the proof; the room says so. Wikipedia still has a sentence that no proof has been accepted. **Look again before launch.**
 - **Most facts rest on Wikipedia.** MacTutor, which the briefs name first, is not on this environment's list of allowed websites, so it could not be read. The user can add `mathshistory.st-andrews.ac.uk` in the environment settings.
 - **Twin primes:** the gap of 246 is the figure for 2014. A post on social media speaks of 240 today; no solid source was found.
 - **Tartaglia:** "Fontana" is often given as his family name, but his Wikipedia page calls it disputed. It is searchable and not shown as a legal name.
@@ -506,6 +520,10 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Lasers:** `phys-lasers.html`, `lasers-room.js`, `lasers-data.js` (the table of 66 stays in `phys-lasers-data.js`). **Masers:** `masers-clocks.*`, `masers-data.js`. Both halls: `room3d-lasers.js`. Pictures `assets/lasers/`, `assets/masers/`; slots `lasers-<id>.jpg`, `masers-<id>.jpg`.
+- **Officials:** `referee-room.*`, `officials-data.js` (`LLL_SPORTS` holds crews, tools, duties and signals; a pose names two arms from `R3.OFF.A`). **Sightlines:** `sightlines.*`, `sightlines-data.js`. Both halls: `room3d-officials.js`, which uses the jointed figure in `room3d-wrestling.js` (new options `legs` and `sleeve`). Pictures `assets/officials/`, `assets/sight/`.
+- **Medicines:** `medicines.*`, `medicines-data.js`. **Pharmacokinetics:** `pharmacokinetics.*`, `pharmaco-data.js`. Both halls: `room3d-medicines.js`. Pictures `assets/medicines/`, `assets/pharmaco/`.
+- **Shared parts changed:** `room-dossiers.js` and `room-math-kit.js` take an optional `notice`, `scripts/t54/make_pages.py` too; `room3d-mathhall.js` takes an optional `top` colour for the plinths; new styles at the end of `solar-room.css`.
 - **All mathematics rooms** share `room-math-kit.js` (sliders, number fields, slate charts, tables, camera row, cards, the walk) and `room3d-mathhall.js` (hall, plinths, slate wall, desk, cameras). A room needs a page description `scripts/t54/pages/<page>.json`, a data file, a scene `room3d-*.js`, a script, card drawings `scripts/t54/cards/<page>.js` and an entry in `scripts/t54/rooms.json`. Then run `scripts/t54/make_pages.py <page>`, `node scripts/t54/draw_cards.js <page> <folder>`, `scripts/t54/register.py`, render the art, and rebuild.
 - **Number Theory:** `number-theory.*`, `numbers-data.js`, `room3d-numbers.js`; pictures `assets/numbers/`, slots `number-<id>.jpg`. **Sieves:** `sieve-remainders.*`, `remainders-data.js`, `room3d-remainders.js`; `assets/remainders/`, `remainder-<id>.jpg`.
 - **Algebra:** `algebra.*`, `algebra-data.js`, `room3d-algebra.js`; `assets/algebra/`, `algebra-<id>.jpg`. **Group Tables:** `groups-discriminants.*`, `groups-data.js`, `room3d-groups.js`; `assets/groups/`, `groups-<id>.jpg`.
@@ -560,62 +578,36 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Prompt audit** written into this file (see below); no other file changed.
-- **Ledger:** this file now lists every brief ever sent, room by room, ticked or open, and 146 rooms that no brief covers.
-- **Briefs:** five new ones (Probability, Combinatorics, Topology, Logic, Algorithms) are saved word for word in `qa/briefs/2026-12-27-maths-second-set-briefs.md`.
-- **Twenty-two new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns; Calculus; Limits, Power Series and the Gibbs Spike; Linear Algebra; Singular Values, Condition Numbers and Least Squares. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources; Probability; Base Rates, Averages and Confidence Intervals; Combinatorics; Euler’s Number, Twin Maps and Bottlenecks; Topology; Three Moves, Three Colours and Loops; Logic; The Diagonal, the Paradox and the Secret Numbers; Algorithms; Halting, Growth and Hard Puzzles; Biochemistry; Enzyme Speed, Teamwork and Bending Chains.
-- **Two new rooms in At the Table (Wing 09):** Street Food, Hawker Craft and High-Heat Wok Cookery; Seasoned Steel, Dancing Drops and the Breath of the Wok.
-- **The Hardness Scale** rebuilt and **Fracture, Cleavage and Tenacity** new, in Wing 02 (after the zip T54).
-- **A ring hall inside the Wrestling Room:** Roles and Ways to Wrestle; Five Acts and the Safe Fall.
-- **A shared kit** for all mathematics halls, so the next rooms go faster.
+- **Prompt audit:** proposals 2, 3, 4, 5, 8, 9, 10, 11 and 13 applied, with both copies under `reference/degraded/`, and decisions 14 to 17 in `CLAUDE.md`. Nothing under `~/.claude` was touched.
+- **Briefs filed word for word** in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`.
+- **One room rebuilt, five new** (see T56 above), with 139 picture cards and 55 people.
+- **What's New:** six lines under Week of December 30, 2026.
+- **Names** of the new people were compared with Wikidata, shared and English labels. Eight headlines now carry the better-known form (for example Percy Lavon Julian).
+- **Ledger:** 464 rooms asked for, 52 built.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 330 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
-- **All twenty-six rooms and the ring hall at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 614 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone (301 px in the Wrestling Room).
-- **3D in all twenty-seven halls:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
-- **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
-- **Numbering:** Wing 02 runs from Room 01 to Room 35 without a gap; the Hardness Scale is Room 27 and Fracture, Cleavage and Tenacity Room 28.
+- **Prompt audit:** 9 files changed, 73 relative links in them, 0 broken.
+- **The six rooms at 1280 and 375 px:** every slider, button and choice; no blank or broken value, 0 script errors, 0 sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on a computer and 313 px on a phone.
+- **3D in all six halls:** all 8 stops reachable, accepted at 375 px, five build stages, the take-apart model, things move, and nothing moves under reduced motion.
+- **Used like a visitor:** sport switch through all 13 sports, search, filters, guessing game, reaction test, whistle or wait, offside.
+- **Looked at:** top, an open card and the end of each page at both widths.
+- **Slot check** on the six pages: 0 leaks. **Labels:** no "bonus" and no "+1" on them. **Duplicate ids:** none in 33 pages.
+- **Numbering:** Wing 02 Rooms 01 to 36, Wing 06 Rooms 01 to 38, Wing 11 Rooms 01 to 12, without a gap. CAF stays Room 28 and the European Championship Room 29.
+- **Untouched:** terms, privacy and cookies pages.
+- **Every page:** 335 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,057 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 
-## Prompt audit of 27 December 2026 (proposed, nothing applied)
-`/doctor prompt-audit` checked the instructions Claude loads in this project, against Claude Opus 5.6. **No instruction file was changed. The proposals are untested.** `CLAUDE.md`, the five project skills, the five project subagents, `session-start-hook` and `deep-research` were read in full. The other 15 synced skills and the plugins were only searched for signal words. Git history was not used (git 2.43; the guide needs 2.45).
-
-**Waiting for the user's decision**
-1. **`CLAUDE.md:57`** says to ask before each batch. The user allowed work without asking on 27 December. Suggested: "Continue from batch to batch; ask only before something irreversible or public."
-2. **`CLAUDE.md:39`** allows scripts only up to `t35`, but the work uses `scripts/t39` to `t54`. Only the user can widen this.
-3. **`CLAUDE.md:5`** asks for a new handoff after every response, plain questions included. Suggested: after every response that changes files.
-4. **Two copies of the same skills:** Impeccable (project 4.13.2, plugin 4.13.1) and Emil Kowalski's differ slightly; the other three match.
-5. **`deep-research:123`** warns of timeouts after a second research round. Not known if that is real.
-6. **Impeccable's `craft`** is an outdated alias (`SKILL.md:47, 78`). Harmless.
-
-**Proposed changes in this project**
-- **`CLAUDE.md:40`:** `qa/build-az.py` no longer exists. Name `qa/build-az-pages.py` and `qa/build-az-taxa.py` instead (assumed to be its successors).
-- **Taste Skill lite (`design-taste-frontend-lite/SKILL.md`):** `assets/layout`, `effects`, `components`, `objects`, `moments` and `scenes` are missing, so its own steps at lines 189, 224, 234 and 252 cannot run. Add a note after line 18 that sends full page builds to the `taste-skill` plugin, or install the missing folders.
-- **`emil-design-eng/SKILL.md:635, 674`:** drop the link to `../choreograph/SKILL.md`, which does not exist. Keep the rule: one entrance per container, non-uniform delays.
-- **`figma-use/SKILL.md:24, 26, 28, 106, 289`:** four linked skills are not in the project. Point to them as skills of the Figma MCP server.
-- **`figma-use/SKILL.md:32, 73, 343`:** plain wording instead of "IMPORTANT", "you MUST" and "used to be enumerated here".
-- **`impeccable/SKILL.md:13`:** drop "Finish the job. No hedging, no shortcuts:".
-- **`.claude/agents/impeccable-asset-producer.md:18`:** drop "generate first, plan never". Same text in `reference/degraded/asset-producer.md:14`.
-- **`.claude/agents/impeccable-documenter.md:23-24`:** state the rule without the incident. Same text in `reference/degraded/documenter.md:19-20`.
-
-**Proposed changes under `~/.claude` (these affect every project and may be overwritten by a sync or a new container)**
-- **`session-start-hook/SKILL.md:98`:** remove the `async` line from the template; it contradicts lines 79 and 181. Lines 61, 156, 162, 166: plain wording.
-- **`deep-research/SKILL.md:10, 60, 123`:** use subagents only for large, independent parts, use as few as needed, and drop the sentence Claude must repeat to itself.
-
-**Plugins (noted only):** `using-superpowers:11, 15` pushes skill loading at "even a 1% chance"; `brainstorming:306-321` blocks building until a design is approved, which clashes with working on without asking; `verification-before-completion:14-35` asks for every check again before each claim.
-
-## What failed
-- **Not confirmed on real devices or in High graphics.** All tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
-- **Firecrawl:** the daily credits ran out on 27 December. Facts were read directly from Wikipedia, some only in a page summary (named under "Limits").
-- **Sources not found:** the first hawker centre of Singapore and its licences; the MacTutor site is not on the list of allowed hosts.
-- **Prompt audit:** no proposal has been applied or tested.
+## Prompt audit of 27 December 2026: what is left
+Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their effect on daily work has not been measured.
+- **Left alone on the user's word** (they lie under `~/.claude` and may be overwritten by a sync): `session-start-hook/SKILL.md:98` (remove the `async` line, which contradicts lines 79 and 181) and `:61, 156, 162, 166` (plain wording); `deep-research/SKILL.md:10, 60, 123`.
+- **Still open, harmless:** two copies of Impeccable and Emil Kowalski's skill (project and plugin); the outdated alias `craft` in Impeccable; whether the timeout warning in `deep-research:123` is real.
+- **An update of a vendor's skill** (Taste, Emil, Figma, Impeccable) would undo the changes made in this project.
 
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **The newest briefs are done:** mathematics, Biochemistry, Street Food and Wrestling roles.
-   **Start here:** Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (brief wing 02, Room 04; full text in `qa/briefs/2026-12-25-every-room-briefs.md`, right after the Hardness Scale). The Hardness Scale and its companion are on GitHub but in no zip yet; they belong to T55.
+0. **Start here:** CAF Champions League (Wing 06 Room 28), then the UEFA European Championship (Room 29). The rooms exist (`caf-champions-league.html`, `euro.html`); their new briefs are in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`.
+   Then brief wing 02 from Room 05: The Particle Zoo with Cloud Chambers, Bubble Chambers and Particle Detectors (`qa/briefs/2026-12-25-every-room-briefs.md`, right after Lasers).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 3. **Other rooms:** Michelin, Makers and Moments, Time Machine.
@@ -634,6 +626,7 @@ What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0
 - **Names:** a legal name that only adds middle names is hidden but searchable. Hulk Hogan is Terry Gene Bollea. Birth names of transgender and non-binary people are left out on purpose.
 - **F1:** Mercedes' 2026 total is 736, checked against formula1.com.
 - Models are never 1:1 and the site says so. Do not recreate specific existing games.
+- Scripts allowed since 27 December: `scripts/t35` to `scripts/t54`. New rooms keep using `scripts/t54`.
 - Leave alone: terms, privacy and cookies pages; "names read 9 December 2026" in `data.js`; the Dec 9 changelog order; "Republic of Singapore"; the 195-country research; "Read 23 December 2026" source dates.
 - The user declined to provide the Netlify token and the Perplexity key. Never ask again.
 
