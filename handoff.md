@@ -557,6 +557,7 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
+- **Prompt audit** written into this file (see below); no other file changed.
 - **Ledger:** this file now lists every brief ever sent, room by room, ticked or open, and 146 rooms that no brief covers.
 - **Briefs:** five new ones (Probability, Combinatorics, Topology, Logic, Algorithms) are saved word for word in `qa/briefs/2026-12-27-maths-second-set-briefs.md`.
 - **Twenty-two new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns; Calculus; Limits, Power Series and the Gibbs Spike; Linear Algebra; Singular Values, Condition Numbers and Least Squares. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources; Probability; Base Rates, Averages and Confidence Intervals; Combinatorics; Euler’s Number, Twin Maps and Bottlenecks; Topology; Three Moves, Three Colours and Loops; Logic; The Diagonal, the Paradox and the Secret Numbers; Algorithms; Halting, Growth and Hard Puzzles; Biochemistry; Enzyme Speed, Teamwork and Bending Chains.
@@ -574,10 +575,44 @@ All on 27 Dec 2026.
 - **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
 - **Numbering:** Wing 02 runs from Room 01 to Room 35 without a gap; the Hardness Scale is Room 27 and Fracture, Cleavage and Tenacity Room 28.
 
+## Prompt audit of 27 December 2026 (proposed, nothing applied)
+`/doctor prompt-audit` checked the instructions Claude loads in this project, against Claude Opus 5.6. **No instruction file was changed. The proposals are untested.** `CLAUDE.md`, the five project skills, the five project subagents, `session-start-hook` and `deep-research` were read in full. The other 15 synced skills and the plugins were only searched for signal words. Git history was not used (git 2.43; the guide needs 2.45).
+
+**Waiting for the user's decision**
+1. **`CLAUDE.md:57`** says to ask before each batch. The user allowed work without asking on 27 December. Suggested: "Continue from batch to batch; ask only before something irreversible or public."
+2. **`CLAUDE.md:39`** allows scripts only up to `t35`, but the work uses `scripts/t39` to `t54`. Only the user can widen this.
+3. **`CLAUDE.md:5`** asks for a new handoff after every response, plain questions included. Suggested: after every response that changes files.
+4. **Two copies of the same skills:** Impeccable (project 4.13.2, plugin 4.13.1) and Emil Kowalski's differ slightly; the other three match.
+5. **`deep-research:123`** warns of timeouts after a second research round. Not known if that is real.
+6. **Impeccable's `craft`** is an outdated alias (`SKILL.md:47, 78`). Harmless.
+
+**Proposed changes in this project**
+- **`CLAUDE.md:40`:** `qa/build-az.py` no longer exists. Name `qa/build-az-pages.py` and `qa/build-az-taxa.py` instead (assumed to be its successors).
+- **Taste Skill lite (`design-taste-frontend-lite/SKILL.md`):** `assets/layout`, `effects`, `components`, `objects`, `moments` and `scenes` are missing, so its own steps at lines 189, 224, 234 and 252 cannot run. Add a note after line 18 that sends full page builds to the `taste-skill` plugin, or install the missing folders.
+- **`emil-design-eng/SKILL.md:635, 674`:** drop the link to `../choreograph/SKILL.md`, which does not exist. Keep the rule: one entrance per container, non-uniform delays.
+- **`figma-use/SKILL.md:24, 26, 28, 106, 289`:** four linked skills are not in the project. Point to them as skills of the Figma MCP server.
+- **`figma-use/SKILL.md:32, 73, 343`:** plain wording instead of "IMPORTANT", "you MUST" and "used to be enumerated here".
+- **`impeccable/SKILL.md:13`:** drop "Finish the job. No hedging, no shortcuts:".
+- **`.claude/agents/impeccable-asset-producer.md:18`:** drop "generate first, plan never". Same text in `reference/degraded/asset-producer.md:14`.
+- **`.claude/agents/impeccable-documenter.md:23-24`:** state the rule without the incident. Same text in `reference/degraded/documenter.md:19-20`.
+
+**Proposed changes under `~/.claude` (these affect every project and may be overwritten by a sync or a new container)**
+- **`session-start-hook/SKILL.md:98`:** remove the `async` line from the template; it contradicts lines 79 and 181. Lines 61, 156, 162, 166: plain wording.
+- **`deep-research/SKILL.md:10, 60, 123`:** use subagents only for large, independent parts, use as few as needed, and drop the sentence Claude must repeat to itself.
+
+**Plugins (noted only):** `using-superpowers:11, 15` pushes skill loading at "even a 1% chance"; `brainstorming:306-321` blocks building until a design is approved, which clashes with working on without asking; `verification-before-completion:14-35` asks for every check again before each claim.
+
+## What failed
+- **Not confirmed on real devices or in High graphics.** All tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
+- **Firecrawl:** the daily credits ran out on 27 December. Facts were read directly from Wikipedia, some only in a page summary (named under "Limits").
+- **Sources not found:** the first hawker centre of Singapore and its licences; the MacTutor site is not on the list of allowed hosts.
+- **Prompt audit:** no proposal has been applied or tested.
+
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
 0. **The newest briefs are done:** mathematics, Biochemistry, Street Food and Wrestling roles.
+   **Start here:** Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (brief wing 02, Room 04; full text in `qa/briefs/2026-12-25-every-room-briefs.md`, right after the Hardness Scale). The Hardness Scale and its companion are on GitHub but in no zip yet; they belong to T55.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 3. **Other rooms:** Michelin, Makers and Moments, Time Machine.
