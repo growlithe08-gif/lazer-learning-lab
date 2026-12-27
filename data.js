@@ -3631,6 +3631,9 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "In the Hangar, the B-52 card now gives both first flights: the YB-52 prototype on 15 April 1952 and the first production model, the B-52A, in 1954.",
+      "Natural Disasters, Hazard Physics and Preparedness is new in Earth, Oceans and Climate: a shake table, a hillside in the rain, a coast with mangroves, 39 past events from Lisbon to the haze over Singapore, and a go-bag to pack. It is not a warning service; it links to the official ones.",
+      "Next door, Return-Period Probability, Intensity Scales and Building-Resilience Mechanics shows why a 100-year flood can come twice, what one step of magnitude means and how a swinging ball calms a tower. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Medicines, Drugs and Treatment Modalities is new in the Human Body wing: how 49 medicines work, what their names and codes mean, seven ways into the body and nine ways to treat. For learning only, not medical advice.",
       "Next door, Pharmacokinetics, Receptor Binding and Therapeutic Windows follows a medicine through the body: keys and locks, the toll at the liver, half-lives and the window between too little and too much, all in made-up units. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Referee and Officials Room is new: a switch for thirteen sports, 108 signals drawn and acted out, most of them in the exact words of the rule books, plus crews, tools and duties.",

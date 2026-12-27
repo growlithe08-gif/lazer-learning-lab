@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T17:37:59.000Z",
+ "generatedAt": "2026-12-27T19:20:41.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17604,
+  "required": 17683,
   "found": 0,
-  "missing": 17604,
+  "missing": 17683,
   "invalid": 0,
   "planned": 0
  },
@@ -319,6 +319,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Natural Disasters, Hazard Physics and Preparedness": {
+   "total": 64,
+   "found": 0,
+   "missing": 64,
+   "invalid": 0,
+   "planned": 0
+  },
   "Nobel Prize Hall": {
    "total": 1028,
    "found": 0,
@@ -372,6 +379,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -219940,6 +219954,1033 @@
    "status": "missing",
    "acceptedPaths": [
     "pharmaco-clearance.jpg"
+   ]
+  },
+  {
+   "path": "hazards-quake.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Earthquakes (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-quake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-quake.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tsunami.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Tsunamis (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tsunami.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tsunami.jpg"
+   ]
+  },
+  {
+   "path": "hazards-volcano.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Volcanic eruptions (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-volcano.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-volcano.jpg"
+   ]
+  },
+  {
+   "path": "hazards-flow.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Pyroclastic flows (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-flow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-flow.jpg"
+   ]
+  },
+  {
+   "path": "hazards-lahar.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Lahars (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-lahar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-lahar.jpg"
+   ]
+  },
+  {
+   "path": "hazards-slide.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Landslides and debris flows (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-slide.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-slide.jpg"
+   ]
+  },
+  {
+   "path": "hazards-sinkhole.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Sinkholes (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-sinkhole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-sinkhole.jpg"
+   ]
+  },
+  {
+   "path": "hazards-valdivia.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Valdivia, Chile, 1960 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-valdivia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-valdivia.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tohoku.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Tōhoku, Japan, 2011 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tohoku.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tohoku.jpg"
+   ]
+  },
+  {
+   "path": "hazards-ocean.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Indian Ocean, 2004 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-ocean.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-ocean.jpg"
+   ]
+  },
+  {
+   "path": "hazards-kobe.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Kobe, Japan, 1995 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-kobe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-kobe.jpg"
+   ]
+  },
+  {
+   "path": "hazards-mexico.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Mexico City, 1985 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-mexico.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-mexico.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tangshan.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Tangshan, China, 1976 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tangshan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tangshan.jpg"
+   ]
+  },
+  {
+   "path": "hazards-haiti.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Haiti, 2010 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-haiti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-haiti.jpg"
+   ]
+  },
+  {
+   "path": "hazards-lisbon.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Lisbon, Portugal, 1755 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-lisbon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-lisbon.jpg"
+   ]
+  },
+  {
+   "path": "hazards-nias.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Felt in Singapore, 2005 and 2007 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-nias.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-nias.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tambora.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Tambora, Indonesia, 1815 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tambora.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tambora.jpg"
+   ]
+  },
+  {
+   "path": "hazards-krakatoa.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Krakatoa, Indonesia, 1883 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-krakatoa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-krakatoa.jpg"
+   ]
+  },
+  {
+   "path": "hazards-pelee.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Mount Pelée, Martinique, 1902 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-pelee.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-pelee.jpg"
+   ]
+  },
+  {
+   "path": "hazards-helens.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Mount St. Helens, USA, 1980 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-helens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-helens.jpg"
+   ]
+  },
+  {
+   "path": "hazards-armero.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Armero, Colombia, 1985 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-armero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-armero.jpg"
+   ]
+  },
+  {
+   "path": "hazards-pinatubo.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Pinatubo, Philippines, 1991 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-pinatubo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-pinatubo.jpg"
+   ]
+  },
+  {
+   "path": "hazards-yungay.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Huascarán, Peru, 1970 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-yungay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-yungay.jpg"
+   ]
+  },
+  {
+   "path": "hazards-vargas.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Vargas, Venezuela, 1999 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-vargas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-vargas.jpg"
+   ]
+  },
+  {
+   "path": "hazards-guatemala.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The hole in Guatemala City, 2010 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-guatemala.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-guatemala.jpg"
+   ]
+  },
+  {
+   "path": "hazards-hold.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Drop, cover, hold on (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-hold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-hold.jpg"
+   ]
+  },
+  {
+   "path": "hazards-high.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Go to high ground (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-high.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-high.jpg"
+   ]
+  },
+  {
+   "path": "hazards-cyclone.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Hurricanes, typhoons, cyclones (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-cyclone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-cyclone.jpg"
+   ]
+  },
+  {
+   "path": "hazards-surge.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Storm surge (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-surge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-surge.jpg"
+   ]
+  },
+  {
+   "path": "hazards-flood.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "River floods and flash floods (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-flood.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-flood.jpg"
+   ]
+  },
+  {
+   "path": "hazards-drought.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Drought (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-drought.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-drought.jpg"
+   ]
+  },
+  {
+   "path": "hazards-heat.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Heatwaves (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-heat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-heat.jpg"
+   ]
+  },
+  {
+   "path": "hazards-snow.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Blizzards and ice storms (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-snow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-snow.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tornado.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Tornadoes (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tornado.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tornado.jpg"
+   ]
+  },
+  {
+   "path": "hazards-thunder.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Thunderstorms and lightning (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-thunder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-thunder.jpg"
+   ]
+  },
+  {
+   "path": "hazards-bhola.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Bhola, East Pakistan, 1970 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-bhola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-bhola.jpg"
+   ]
+  },
+  {
+   "path": "hazards-katrina.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Katrina, USA, 2005 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-katrina.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-katrina.jpg"
+   ]
+  },
+  {
+   "path": "hazards-haiyan.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Haiyan, Philippines, 2013 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-haiyan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-haiyan.jpg"
+   ]
+  },
+  {
+   "path": "hazards-nargis.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Nargis, Myanmar, 2008 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-nargis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-nargis.jpg"
+   ]
+  },
+  {
+   "path": "hazards-galveston.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Galveston, USA, 1900 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-galveston.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-galveston.jpg"
+   ]
+  },
+  {
+   "path": "hazards-china.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "China, 1931 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-china.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-china.jpg"
+   ]
+  },
+  {
+   "path": "hazards-northsea.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The North Sea, 1953 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-northsea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-northsea.jpg"
+   ]
+  },
+  {
+   "path": "hazards-orchard.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Orchard Road, Singapore, 2010 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-orchard.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-orchard.jpg"
+   ]
+  },
+  {
+   "path": "hazards-vamei.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Vamei, near Singapore, 2001 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-vamei.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-vamei.jpg"
+   ]
+  },
+  {
+   "path": "hazards-europe.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Europe, 2003 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-europe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-europe.jpg"
+   ]
+  },
+  {
+   "path": "hazards-tristate.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The Tri-State Tornado, USA, 1925 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-tristate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-tristate.jpg"
+   ]
+  },
+  {
+   "path": "hazards-joplin.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Joplin, USA, 2011 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-joplin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-joplin.jpg"
+   ]
+  },
+  {
+   "path": "hazards-saturia.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Daulatpur and Saturia, Bangladesh, 1989 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-saturia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-saturia.jpg"
+   ]
+  },
+  {
+   "path": "hazards-iran.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Iran, 1972 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-iran.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-iran.jpg"
+   ]
+  },
+  {
+   "path": "hazards-icestorm.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Canada and the USA, 1998 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-icestorm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-icestorm.jpg"
+   ]
+  },
+  {
+   "path": "hazards-dust.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The Dust Bowl, USA, 1930s (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-dust.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-dust.jpg"
+   ]
+  },
+  {
+   "path": "hazards-cross.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Do not cross flood water (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-cross.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-cross.jpg"
+   ]
+  },
+  {
+   "path": "hazards-indoors.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "When thunder roars (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-indoors.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-indoors.jpg"
+   ]
+  },
+  {
+   "path": "hazards-cool.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Keep cool (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-cool.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-cool.jpg"
+   ]
+  },
+  {
+   "path": "hazards-wildfire.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Wildfires (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-wildfire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-wildfire.jpg"
+   ]
+  },
+  {
+   "path": "hazards-peat.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Peat fires and haze (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-peat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-peat.jpg"
+   ]
+  },
+  {
+   "path": "hazards-blacksat.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Black Saturday, Australia, 2009 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-blacksat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-blacksat.jpg"
+   ]
+  },
+  {
+   "path": "hazards-peshtigo.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Peshtigo, USA, 1871 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-peshtigo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-peshtigo.jpg"
+   ]
+  },
+  {
+   "path": "hazards-haze97.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The haze of 1997 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-haze97.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-haze97.jpg"
+   ]
+  },
+  {
+   "path": "hazards-haze13.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The haze of 2013 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-haze13.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-haze13.jpg"
+   ]
+  },
+  {
+   "path": "hazards-haze15.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The haze of 2015 (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-haze15.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-haze15.jpg"
+   ]
+  },
+  {
+   "path": "hazards-filter.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "Breathing in the haze (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-filter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-filter.jpg"
+   ]
+  },
+  {
+   "path": "hazards-gobag.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The go-bag (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-gobag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-gobag.jpg"
+   ]
+  },
+  {
+   "path": "hazards-plan.jpg",
+   "section": "Natural Disasters, Hazard Physics and Preparedness",
+   "subject": "The family plan (one photograph, this subject only)",
+   "exhibit": "Natural Disasters, Hazard Physics and Preparedness",
+   "folder": "(site root)",
+   "filename": "hazards-plan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hazards-plan.jpg"
+   ]
+  },
+  {
+   "path": "resilience-hundred.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The 100-year flood (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-hundred.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-hundred.jpg"
+   ]
+  },
+  {
+   "path": "resilience-memory.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Rivers have no memory (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-memory.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-memory.jpg"
+   ]
+  },
+  {
+   "path": "resilience-rank.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Where the number comes from (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-rank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-rank.jpg"
+   ]
+  },
+  {
+   "path": "resilience-thousand.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "For whom is 1 in 100 enough? (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-thousand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-thousand.jpg"
+   ]
+  },
+  {
+   "path": "resilience-magnitude.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Magnitude: one number for a quake (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-magnitude.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-magnitude.jpg"
+   ]
+  },
+  {
+   "path": "resilience-richter.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The Richter scale (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-richter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-richter.jpg"
+   ]
+  },
+  {
+   "path": "resilience-intensity.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Intensity: what you felt (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-intensity.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-intensity.jpg"
+   ]
+  },
+  {
+   "path": "resilience-soil.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Soft ground (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-soil.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-soil.jpg"
+   ]
+  },
+  {
+   "path": "resilience-resonance.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Resonance (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-resonance.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-resonance.jpg"
+   ]
+  },
+  {
+   "path": "resilience-damper.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The tuned mass damper (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-damper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-damper.jpg"
+   ]
+  },
+  {
+   "path": "resilience-taipei.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The ball in Taipei 101 (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-taipei.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-taipei.jpg"
+   ]
+  },
+  {
+   "path": "resilience-citicorp.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The tower that was mended at night (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-citicorp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-citicorp.jpg"
+   ]
+  },
+  {
+   "path": "resilience-wall.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The shear wall (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-wall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-wall.jpg"
+   ]
+  },
+  {
+   "path": "resilience-isolator.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "Rubber feet (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-isolator.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-isolator.jpg"
+   ]
+  },
+  {
+   "path": "resilience-beat.jpg",
+   "section": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "subject": "The beat of a building (one photograph, this subject only)",
+   "exhibit": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+   "folder": "(site root)",
+   "filename": "resilience-beat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "resilience-beat.jpg"
    ]
   },
   {

@@ -220,7 +220,7 @@
     const queryWords = [...new Set(words(q).map(stem))].filter(w=>w.length>2);
     if (queryWords.length<2) return null;
     try {
-      knowledgePromise ||= window.BEAM_KNOWLEDGE ? Promise.resolve(window.BEAM_KNOWLEDGE) : Promise.reject(Error('index unavailable'));   // T37: beam-knowledge.json is not shipped; asking for it was a failed request
+      knowledgePromise ||= window.BEAM_KNOWLEDGE ? Promise.resolve(window.BEAM_KNOWLEDGE) : Promise.reject(Error('index unavailable'));   // an index from another script, if there is one; the usual source is beam-rag.js
       const data = await knowledgePromise;
       const results = [];
       for (const entry of data.entries||[]) {

@@ -872,5 +872,73 @@
   "news": [
    "Next door, Pharmacokinetics, Receptor Binding and Therapeutic Windows follows a medicine through the body: keys and locks, the toll at the liver, half-lives and the window between too little and too much, all in made-up units. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "natural-hazards",
+  "wing": 10,
+  "after": "earth-volcanic-eruptions",
+  "cast": [
+   "Preparedness Warden",
+   "sturdy jacket, backpack and a rolled map",
+   "backpack",
+   "#8a3f2c",
+   "#d8b46a",
+   "map"
+  ],
+  "title": "Natural Disasters, Hazard Physics and Preparedness",
+  "data": "hazards-data.js",
+  "script": "hazards.js",
+  "var": "LLL_HAZARDS",
+  "slot": "hazards",
+  "hook": "A tower on rubber feet stays calm in most earthquakes. In which one does it sway even more?",
+  "sum": "A shake table with two towers, a hillside that rain loosens, a whirling funnel, a coast with mangroves and a shelf from which you pack a go-bag. Past events and general advice only.",
+  "will": [
+   "Shake two towers",
+   "Look up 39 past disasters",
+   "Pack a bag for three days"
+  ],
+  "art": [
+   "pedestal",
+   "case",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "Natural Disasters, Hazard Physics and Preparedness is new in Earth, Oceans and Climate: a shake table, a hillside in the rain, a coast with mangroves, 39 past events from Lisbon to the haze over Singapore, and a go-bag to pack. It is not a warning service; it links to the official ones."
+  ]
+ },
+ {
+  "f": "return-periods",
+  "wing": 10,
+  "after": "natural-hazards",
+  "cast": [
+   "Return-Period Clerk",
+   "waistcoat, scarf and a brass pointer",
+   "scarf",
+   "#26385e",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+  "data": "resilience-data.js",
+  "script": "return-periods.js",
+  "var": "LLL_RESILIENCE",
+  "slot": "resilience",
+  "hook": "A 100-year flood came last year. Are we safe now for 99 years?",
+  "sum": "Two towers in the wind, one with a heavy golden ball inside, a board of two hundred years, a landscape of shaking and small houses on a moving table.",
+  "will": [
+   "Work out the chance of a rare flood",
+   "Calm a tower with a ball",
+   "See which house sways most"
+  ],
+  "art": [
+   "pedestal",
+   "chart",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Return-Period Probability, Intensity Scales and Building-Resilience Mechanics shows why a 100-year flood can come twice, what one step of magnitude means and how a swinging ball calms a tower. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

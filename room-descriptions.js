@@ -360,6 +360,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A lock in the skin of a cell with keys that turn, stick or block, a glass path through the liver, seven glasses that halve and a window to hit. Made-up units, for learning only.",
     youWill: ["Push a blocker out of a lock", "Follow beads through the liver", "Keep a curve inside its window"]
   },
+  "natural-hazards.html": {
+    wing: 10, title: "Natural Disasters, Hazard Physics and Preparedness",
+    summary: "A shake table with two towers, a hillside that rain loosens, a whirling funnel, a coast with mangroves and a shelf from which you pack a go-bag. Past events and general advice only.",
+    youWill: ["Shake two towers", "Look up 39 past disasters", "Pack a bag for three days"]
+  },
+  "return-periods.html": {
+    wing: 10, title: "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics",
+    summary: "Two towers in the wind, one with a heavy golden ball inside, a board of two hundred years, a landscape of shaking and small houses on a moving table.",
+    youWill: ["Work out the chance of a rare flood", "Calm a tower with a ball", "See which house sways most"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
