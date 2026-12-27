@@ -30,7 +30,7 @@
   }
   var W = 1500, H = 400;
   var sec = S.mount('station-timenpc', S.head('⏳', 'Time Machine Guides', 'Six guides keep our timeline by region (' + T.length + ' entries in all). Walk up, press E, and choose an era with the number keys or a click. Entries are the timeline’s own text.') +
-    '<div class="st-bar"><strong id="tn-count"></strong><span class="st-meter" style="flex:1;min-width:120px"><i id="tn-bar" style="width:0"></i></span></div><div class="st-stage" id="tn-stage"><canvas id="tn-cv" aria-label="A hall of six era guides"></canvas></div><p class="st-note">Regions are assigned from each entry’s place text. Where an entry names no single region it is filed under World.</p>');
+    '<div class="st-bar"><strong id="tn-count"></strong><span class="st-meter" style="flex:1;min-width:120px"><i id="tn-bar" style="width:0"></i></span></div><div class="st-stage" id="tn-stage"><canvas id="tn-cv" aria-label="A hall of six era guides"></canvas></div><p class="st-out" id="tn-say" role="status" aria-live="polite">Two year clocks stand in the hall. Press E at one to turn it to the next year.</p><p class="st-note">Regions are assigned from each entry’s place text. Where an entry names no single region it is filed under World.</p>');
   var $ = function (i) { return sec.querySelector('#' + i); };
   function paint() { var n = S.list('timenpc', 'guides').length; $('tn-count').textContent = n + ' / 6 guides met · ' + S.list('timenpc', 'events').length + ' entries visited'; $('tn-bar').style.width = (n / 6 * 100) + '%'; }
   paint(); document.addEventListener('lllx:change', paint);
@@ -42,5 +42,5 @@
     names.forEach(function (n, i) { c.fillStyle = '#D4AF37'; c.font = '600 14px system-ui'; c.textAlign = 'center'; c.fillText(n, 130 + i * 250, 80); c.fillStyle = '#1b2440'; c.fillRect(130 + i * 250 - 40, 90, 80, 100); c.strokeStyle = '#D4AF37'; c.strokeRect(130 + i * 250 - 40, 90, 80, 100); });
   }
   var R3 = window.LLL_ROOM3D, room3d = R3 && R3.timehall ? { mood: R3.timehallMood, camPitch: .22, camDist: 7.8, camBox: [null, null, -.9, null], scene3d: function (k) { return R3.timehall(k, { names: names }); } } : {};   /* R2: room3d-time.js */
-  window.LLL_TIME_ROAM = X.Roam.create(Object.assign({ canvas: $('tn-cv'), host: $('tn-stage'), world: { w: W, h: H }, start: { x: 700, y: 340 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 220 && y < 380; }, solids: [], npcs: npcs, spots: [], drawBack: back, zoom: 1.1 }, room3d));
+  window.LLL_TIME_ROAM = X.Roam.create(Object.assign({ canvas: $('tn-cv'), host: $('tn-stage'), world: { w: W, h: H }, start: { x: 700, y: 340 }, bounds: function (x, y) { return x > 30 && x < W - 30 && y > 220 && y < 380; }, solids: [], npcs: npcs, spots: [[254, 0, 'Turn the first year'], [1256, 1, 'Turn the second year']].map(function (q) { return { id: 'year' + q[1], x: q[0], y: 244, r: 46, label: q[2], use: function () { var A = window.LLL_ANCHOR; if (!A) return; var y = A.next(q[1]); $('tn-say').textContent = (q[1] ? 'Second' : 'First') + ' year: ' + y + '. The entries stand below, in The Same Year.'; } }; }), drawBack: back, zoom: 1.1 }, room3d));
 })();

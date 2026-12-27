@@ -3631,6 +3631,11 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Time Machine has a new part, The Same Year. Choose one or two years and compare what the Lab’s own rooms hold for them in ten tracks, from science and architecture to music, food and law, each entry with its source. Two year clocks in the hall turn the years. Models and animations are toy-style interpretations and not 1:1 with real life.",
+      "At the Table explains how the MICHELIN Guide works: its history since 1900, ten questions from the inspector’s desk, the distinctions, the first editions and Singapore’s hawker stars. Two reading desks stand in the Restaurant Walk.",
+      "Moments in the Making shows what stood before and what followed each of the thirteen breakthroughs, and links to the original paper or document for twelve of them.",
+      "The Memorial Garden has 173 new short biographies, and eleven dates of passing were corrected.",
+      "Profile cards: 19 lines that only repeated a name with its middle names are gone but can still be searched, 40 cards can be found by their original script, and 177 empty “N/A” cells were removed from tables.",
       "Every hub in the Airport Terminal has a hall of its own now. Fourteen are new: Incheon, Doha, Zurich, Munich, Hong Kong, Amsterdam, Frankfurt, Paris, Sydney, Dubai, Los Angeles, San Francisco, New York and Istanbul, each with its own roof, landmark, runway lengths and sources. Boards and gates show examples, not live flights. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Simulation Arena has a hall with a big tactical table. Football, basketball, badminton, tennis, volleyball, rugby union, cricket, track and field, swimming, field hockey and judo take turns on it. In Watch you go through moves and rules step by step; in Play you try 32 drills with real field measures and made-up opponents. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "In the Hangar, the B-52 card now gives both first flights: the YB-52 prototype on 15 April 1952 and the first production model, the B-52A, in 1954.",

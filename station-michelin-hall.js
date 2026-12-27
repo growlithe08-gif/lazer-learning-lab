@@ -52,6 +52,7 @@
     }
   }
   var spots = tables.map(function (t, i) { return { id: 'mh' + i, x: t.x, y: 260, r: 38, label: 'Open ' + t.r.name, use: function () { open(t); } }; });
+  [['book', 590, 'Open the red guide', 'hist'], ['desk', 910, 'Sit at the inspector’s desk', 'insp']].forEach(function (q) { spots.push({ id: 'mh-' + q[0], x: q[1], y: 582, r: 44, label: q[2], use: function () { if (window.LLL_MICHELIN_GUIDE) window.LLL_MICHELIN_GUIDE.open(q[3]); } }); });
   function back(c) {
     var R = window.LLL_ROOM, I = window.LLL_ISO; if (!R || !I) { c.fillStyle = '#140d10'; c.fillRect(0, 0, W, H); return; }
     R.wall(c, 0, 0, W, 160, '#3a2128');
