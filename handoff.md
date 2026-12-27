@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T51.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T52.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 01 Room 10 in the briefs, First into Orbit, and its companion room, Orbital Mechanics and Hohmann Transfers, are finished (T51). That completes the Wing 01 briefs.** The next batch waits for the user's go-ahead.
+**Wing 02 Room 01 in the briefs, Periodic Table, and its companion room, Allotropes and Crystal Lattices, are finished (T52).** The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -32,9 +32,12 @@ A museum website for students and families that feels made by a professional stu
 | T49 | The Largest Stars rebuilt as a round hall lit by one of twelve giants, cut open and boiling, with planets' paths, every published size side by side, a size sum and 348 stars listed. New room, Pulsars, Magnetars and Neutron Stars: a sweeping pulsar, 2,799 real pulsars on a chart, make-your-own pulsar, a squeeze tool, 31 magnetars |
 | T50 | The Brightest Stars rebuilt as a long hall where twenty stars hang at their true (logarithmic) depth and slide to 10 parsecs on a switch; both rankings, a brightness calculator, a latitude tool. New room, Stellar Spectra and the Hertzsprung–Russell Diagram: 7,005 real stars on a glass staircase, a temperature dial, five computed star lives, a mystery spectrum |
 | T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
+| T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 
 ## Files we are working on now
 None are half-finished.
+- **Periodic Table:** `periodic-table.html`, `periodic-table-room.js` (hall, views, chart, extra card facts), `elements-room-data.js` (people, history, questions, reaction kinds, sample colours, sources), `element-physics-data.js` (118 rows and the discovery timeline, first made by `scripts/t52/build_elements.py`, names then tidied by hand), `room3d-elements.js`. Still used and unchanged: `station-bench.js`, `bench-chem-data.js`, `element-hazards.js`, `element-discoverers-data.js`, and the flat table, tummy test and card in `script.js`. Links such as `#Fe`, `?mode=tummy` and `#station-bench` still work. The photo slots `element-<name>.jpg` and the discoverers' portraits are as before.
+- **Allotropes and Crystal Lattices:** `allotropes-lattices.html`, `allotropes-lattices.js`, `allotropes-data.js` (21 cards, 6 people, sources), `lattice-model.js` (every model worked out from measured cell sizes), `room3d-lattice.js`. Pictures `assets/lattices/*.webp` from `scripts/t52/draw_cards.js`; 21 photo slots `lattice-<id>.jpg`.
 - **First into Orbit:** `cosmos-first-orbital-launches.html`, `cosmos-first-orbital-launches.js`, `orbit-first-data.js` (16 flights, 16 rocket heights, 6 people, sources), `cosmos-first-orbital-launches-data.js` (table of 17, unchanged, still loaded), `room3d-launch.js` (`LLL_ROOM3D.SHIPS` holds the rocket shapes). Needs `world-map-data.js` for the land on the globe. Pictures `assets/firsts/*.webp` from `scripts/t51/draw_cards.js`; 16 photo slots `orbit-<id>.jpg`.
 - **Orbital Mechanics and Hohmann Transfers:** `orbital-mechanics.html`, `orbital-mechanics.js`, `orbits-data.js` (12 ideas, 3 people, sources), `room3d-transfer.js`. Pictures `assets/orbits/*.webp` from the same script; 12 photo slots `transfer-<id>.jpg`.
 - **Shared by both:** `orbit-model.js` (orbit speed, laps, Newton's cannon, Hohmann and bi-elliptic transfers, Kepler's equation, rocket equation).
@@ -59,7 +62,7 @@ None are half-finished.
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
 ## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 01 in the briefs, Periodic Table, with its companion room, Allotropes and Crystal Lattices.
+1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 02 in the briefs, Nobel Prize Hall and Laureate Archive, with its companion room, Failed Experiments and Null Results.
 2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
 3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
 
@@ -72,22 +75,26 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **First into Orbit:** a round concrete hall. Sixteen rockets stand on one scale. The Earth hangs in the tracks of the first flights, each with its true height, shape and tilt. Six satellites stand on a ring table, Newton's cannon fires at any speed, and a Vostok capsule comes apart.
-- **Below it:** filters by decade and tilt with a height chart, a world map of what each flight passed over, the cannon, a comparison of height and speed, 16 cards, 6 people and the table of every country's first launch.
-- **Orbital Mechanics and Hohmann Transfers (new room):** a brass table where a bead rides between two orbits, Kepler's three laws as moving models, three kinds of push, a fuel gauge, a cost chart and a three-stage rocket that comes apart.
-- **Below it:** seven journeys and a calculator, fly-it-yourself, Kepler's laws, the rocket equation, 12 cards and 3 people.
-- **South Korea:** the brief named Nuri (2022). Naro-1 reached orbit first, in 2013, with a Russian first stage. Both have a card that says so.
-- The new room has its curator, diorama, wing place, sitemap entry and What's New lines.
+- **Periodic Table:** a curved hall of nine steps and eighteen columns with a lit bay and a sealed sample for each element. The chosen element lifts out and its electrons circle on a stand. Mendeleev's cards, an X-ray tube, a mixing bench and a sealed sample that comes apart stand round it.
+- **Below it:** the flat table follows the same colouring. The chart shows how size, ionisation energy and electronegativity repeat. Reaction kinds, five people, a history and four questions are new. The mixing bench and the safety desk kept their text and still give no amounts or methods.
+- **Allotropes and Crystal Lattices (new room):** two turntables on a long table, 14 lattices on a cabinet, organ pipes that catch tin pest, two lamps that light if a form conducts, and a giant pencil that comes apart.
+- **Below it:** a two-way comparison, a temperature slider for tin and sulfur, a lattice viewer with a quiz, a packing table, 21 cards and 6 people.
+- **Old fault fixed:** discoverers' names on the element cards were pale on cream and could not be read. They are now dark brown.
+- **Colours:** the noble gases and halogens lost their violet tint, here and wherever `data.js` colours are used.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 303 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 301 pages), unlinked photos 0, competitions OK.
-- **Orbits:** the lap times of 14 flights, worked out from their heights, agree with the published ones to within 1.3 minutes. No track is tilted less than the latitude of its launch site.
-- **Transfers:** 300 km to geostationary costs 3.89 km a second (published 3.88). Three pushes start to win at 11.94 and always win from 15.58 times the width, as published. Flying the two pushes by hand costs exactly the calculated minimum.
-- **Both rooms at both widths:** every card opened with a visible picture and no blank or broken value; every control; all 25 filter pairs; targets 44 px or taller; contrast at least 4.5:1; all stops reachable (11 and 10); both take-apart models and all five build stages ran; nothing moves under reduced motion.
+- **Full-site sweep:** still running when this was committed; see the next commit.
+- **Element figures:** two sets of data were compared for all 118 elements. The state at 25 °C worked out from melting and boiling points agrees with the listed state for every element that has one. Electron counts add up to the atomic number for all 118.
+- **Both group 3 layouts** give 118 separate places, in the hall and in the flat table.
+- **Models:** bond lengths and angles come out as published: diamond 154 pm and 109.5°, graphite 142 pm and 120°, the sulfur ring 205 pm and 108°, ozone 127.8 pm and 117°.
+- **Both rooms at both widths:** all 118 element cards and all 27 cards of the new room opened with no blank or broken value; every control; all 196 pairs of forms; targets 44 px or taller; contrast at least 4.5:1; all stops reachable; both take-apart models and all five build stages ran; nothing moves under reduced motion.
 
 ## What failed, or is not verified
+- **Periodic Table:** weights, melting and boiling points, density and electronegativity come from Wikipedia's list of elements. CIAAW's and NIST's own pages were not read. Ionisation energies, radii and configurations come from the mendeleev package. Sources differ on some melting points and on the electronegativity of about a dozen heavy metals; the page says so. Values for the heaviest elements are predictions and marked as such. First ionisation energy is missing for 109 to 118.
+- **Discovery dates** in the new part of the card come from one Wikipedia timeline and differ from the older credits for about 20 elements. The card says so. The older discovery texts were not re-read.
+- **Samples** are coloured by eye, and every grey metal looks alike. You cannot pick an element by tapping its bay in 3D; the list, the flat table and the chart do that.
+- **Allotropes:** red phosphorus is a chance arrangement and violet phosphorus is shown only as the outline of its cell. Bond lengths of tin and black phosphorus were worked out from the cell. Where no figure was found, the row is left out. Every model is enlarged to fit, so sizes cannot be compared between models. Most facts rest on Wikipedia.
 - **First into Orbit:** rocket shapes, colours and stage lengths are simplified; only total heights are sourced. Shavit uses the height of the later Shavit 2. Nuri's tilt is worked out from its height. No orbit figures were found for Naro-1's satellite, so it has no track. For Dong Fang Hong 1 the height and lap time in the source differ by 1.3 minutes; the card says so. Most facts rest on Wikipedia.
 - **World tracks** leave out the slow drift of real orbits, so later laps are approximate.
 - **Orbital Mechanics:** all sums use round orbits, two bodies and pushes that take no time. Journeys between planets leave out the pull of the planets. The 9.4 km a second for reaching low orbit is a round, unsourced value and the page calls it one. The rocket equation leaves out empty tanks.

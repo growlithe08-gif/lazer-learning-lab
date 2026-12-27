@@ -185,6 +185,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A workshop round a big brass table, where a bead rides from one orbit to another and lamps glow where the engine fires.",
     youWill: ["Plan a journey between two orbits", "Fly a transfer yourself", "See why a rocket is nearly all fuel"]
   },
+  "periodic-table.html": {
+    wing: 2, title: "Periodic Table",
+    summary: "A stepped hall of slate and oak with 118 lit bays, one sample for each element. Heat them all from 0 to 6,000 K and see what melts.",
+    youWill: ["Colour the table by family, size or state", "Open the card of any element", "Try the mixing bench on paper"]
+  },
+  "allotropes-lattices.html": {
+    wing: 2, title: "Allotropes and Crystal Lattices",
+    summary: "A workshop where two forms of an element turn side by side on a long table. Behind them stand all 14 crystal lattices.",
+    youWill: ["Compare diamond with graphite", "Chill tin until it crumbles", "Name a crystal system by its shape"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Periodic Table is rebuilt as a stepped hall of slate and oak with 118 lit bays. One slider heats every sample from 0 to 6,000 K, and the table can be coloured by family, state, block, size, ionisation energy or electronegativity.",
+      "Every element’s card now has its measurements, its electrons and the dates when it was first seen and first held in pure form. A switch shows both answers to the question of what belongs in group 3. The mixing bench, the safety desk and the tummy test are still there.",
+      "A new room next door, Allotropes and Crystal Lattices, sets two forms of an element side by side on a long table: diamond and graphite, white and black phosphorus, oxygen and ozone. Behind them stand all 14 crystal lattices.",
+      "In the new room you can test which forms conduct, chill tin organ pipes until they crumble, turn every lattice and name its crystal system. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "First into Orbit is rebuilt as a round launch hall. Sixteen rockets from Sputnik’s to Germany’s Spectrum stand on one scale, and the Earth hangs in the true tracks of the first flights. A Vostok capsule comes apart.",
       "Below the hall you can see which lands each first flight passed over, compare how high they flew, and fire Newton’s cannon to find out why height is not enough to stay up.",
       "A new room next door, Orbital Mechanics and Hohmann Transfers, has a brass table where a bead rides from one orbit to another, moving models of Kepler’s three laws, a fuel gauge and a three-stage rocket that comes apart.",
@@ -4971,8 +4975,8 @@ const ELEMENT_CATEGORIES = [
   { id: "post-transition", label: "Post-transition metal", color: "#a9e34b", blurb: "Softer, lower-melting metals found after the transition metals." },
   { id: "metalloid", label: "Metalloid", color: "#38d9a9", blurb: "In between metals and non-metals, and the stars of semiconductors." },
   { id: "nonmetal", label: "Reactive nonmetal", color: "#4dabf7", blurb: "Essential for life and chemistry, including hydrogen, carbon, nitrogen, and oxygen." },
-  { id: "halogen", label: "Halogen", color: "#7c8cff", blurb: "Very reactive non-metals that form salts with metals." },
-  { id: "noble", label: "Noble gas", color: "#c77dff", blurb: "Almost completely unreactive gases, famous for glowing in lights." },
+  { id: "halogen", label: "Halogen", color: "#8ab4ff", blurb: "Very reactive non-metals that form salts with metals." },
+  { id: "noble", label: "Noble gas", color: "#a5e9f2", blurb: "Almost completely unreactive gases, famous for glowing in lights." },
   { id: "lanthanide", label: "Lanthanide", color: "#ff8ac0", blurb: "Rare-earth metals used in magnets, lasers, and screens. Also called inner transition metals." },
   { id: "actinide", label: "Actinide", color: "#d6577f", blurb: "Radioactive metals, including uranium and plutonium. Also called inner transition metals." },
   { id: "unknown", label: "Unknown properties", color: "#9aa3b5", blurb: "Superheavy, short-lived elements: too few atoms have been made to study their chemistry." }

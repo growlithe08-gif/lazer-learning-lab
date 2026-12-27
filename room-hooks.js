@@ -8,6 +8,7 @@ window.LLL_ROOM_HOOKS = {
 "airport-terminal.html": "Some airports serve more than 80 million passengers a year. How are terminals designed to move them?",
 "airports-atlas.html": "Every major airport has a three-letter IATA code. Can you guess the airport from its code?",
 "alliances.html": "NATO's founding treaty was signed in 1949 by twelve countries. How do alliances form and grow?",
+"allotropes-lattices.html": "Diamond and the tip of a pencil are made of the same atoms. Why does one scratch glass and the other rub off on paper?",
 "anatomy.html": "An adult human skeleton has 206 bones, and a newborn has more. Where do the extra bones go?",
 "animal.html": "Every species has a scientific name in two parts, a system Carl Linnaeus made standard in the 1750s. What does this animal's name tell you?",
 "animal-atlas.html": "Some animals live on a single island and nowhere else on Earth. Which species are found in only one country?",

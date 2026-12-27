@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T01:54:24.000Z",
+ "generatedAt": "2026-12-27T03:25:15.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 16046,
+  "required": 16067,
   "found": 0,
-  "missing": 16046,
+  "missing": 16067,
   "invalid": 0,
   "planned": 0
  },
@@ -15,6 +15,13 @@
    "total": 154,
    "found": 0,
    "missing": 154,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Allotropes and Crystal Lattices": {
+   "total": 21,
+   "found": 0,
+   "missing": 21,
    "invalid": 0,
    "planned": 0
   },
@@ -212798,6 +212805,279 @@
    "status": "missing",
    "acceptedPaths": [
     "transfer-rocket-sum.jpg"
+   ]
+  },
+  {
+   "path": "lattice-diamond.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Diamond (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-diamond.jpg"
+   ]
+  },
+  {
+   "path": "lattice-graphite.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Graphite (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-graphite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-graphite.jpg"
+   ]
+  },
+  {
+   "path": "lattice-graphene.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Graphene (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-graphene.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-graphene.jpg"
+   ]
+  },
+  {
+   "path": "lattice-c60.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Buckyball (C₆₀) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-c60.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-c60.jpg"
+   ]
+  },
+  {
+   "path": "lattice-white.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "White phosphorus (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-white.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-white.jpg"
+   ]
+  },
+  {
+   "path": "lattice-red.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Red phosphorus (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-red.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-red.jpg"
+   ]
+  },
+  {
+   "path": "lattice-violet.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Violet phosphorus (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-violet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-violet.jpg"
+   ]
+  },
+  {
+   "path": "lattice-black.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Black phosphorus (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-black.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-black.jpg"
+   ]
+  },
+  {
+   "path": "lattice-rings.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Sulfur rings (S₈) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-rings.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-rings.jpg"
+   ]
+  },
+  {
+   "path": "lattice-chains.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Sulfur chains (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-chains.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-chains.jpg"
+   ]
+  },
+  {
+   "path": "lattice-oxygen.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Oxygen (O₂) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-oxygen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-oxygen.jpg"
+   ]
+  },
+  {
+   "path": "lattice-ozone.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Ozone (O₃) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-ozone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-ozone.jpg"
+   ]
+  },
+  {
+   "path": "lattice-whitetin.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "White tin (β) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-whitetin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-whitetin.jpg"
+   ]
+  },
+  {
+   "path": "lattice-greytin.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Grey tin (α) (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-greytin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-greytin.jpg"
+   ]
+  },
+  {
+   "path": "lattice-triclinic.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Triclinic (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-triclinic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-triclinic.jpg"
+   ]
+  },
+  {
+   "path": "lattice-monoclinic.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Monoclinic (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-monoclinic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-monoclinic.jpg"
+   ]
+  },
+  {
+   "path": "lattice-orthorhombic.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Orthorhombic (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-orthorhombic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-orthorhombic.jpg"
+   ]
+  },
+  {
+   "path": "lattice-tetragonal.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Tetragonal (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-tetragonal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-tetragonal.jpg"
+   ]
+  },
+  {
+   "path": "lattice-trigonal.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Trigonal (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-trigonal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-trigonal.jpg"
+   ]
+  },
+  {
+   "path": "lattice-hexagonal.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Hexagonal (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-hexagonal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-hexagonal.jpg"
+   ]
+  },
+  {
+   "path": "lattice-cubic.jpg",
+   "section": "Allotropes and Crystal Lattices",
+   "subject": "Cubic (one photograph, this subject only)",
+   "exhibit": "Allotropes and Crystal Lattices",
+   "folder": "(site root)",
+   "filename": "lattice-cubic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lattice-cubic.jpg"
    ]
   },
   {

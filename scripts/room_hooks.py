@@ -21,6 +21,7 @@ HOOKS = {
  'orbital-mechanics': 'To catch a spacecraft ahead of you, you must brake. Why does slowing down let you overtake?',
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',
+ 'allotropes-lattices': 'Diamond and the tip of a pencil are made of the same atoms. Why does one scratch glass and the other rub off on paper?',
  'nobel-science-history': 'Marie Curie is the only person to win Nobel Prizes in two different sciences. Who else has won the prize twice?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
