@@ -17,8 +17,8 @@ window.LLL_ROOM_DESCRIPTIONS = {
     youWill: ["Shape an orbit and watch Kepler\u2019s second law", "Find the gaps in the asteroid belt", "Move the frost line between the planets"]
   },  "sports-sim.html": {
     wing: 6, title: "The Multi-Sport Simulation Arena",
-    summary: "Thirteen arcade simulations under one roof: karting and F1 on the 23 GPS-traced circuits, football, basketball, boxing, cycling, tennis, NFL, NHL, MLB, field hockey, cricket, chess and Olympic athletics, each with the basic rules it follows.",
-    youWill: ["Pick a sport from the tabs", "Race a Formula 1 circuit in a kart", "Play chess against the arena computer"]
+    summary: "A big tactical table in a walkable hall. Eleven sports take turns on it: watch moves and rules step by step, then try a free kick, a serve, a dive or a hand-off yourself. Seven small games stand beside it, from karting on the 23 circuits of 2026 to chess.",
+    youWill: ["Stop an attack in the very moment of the pass", "Bend a free kick round a wall", "Change your seat at the table"]
   },
   "f1.html": {
     wing: 19, title: "Formula 1",

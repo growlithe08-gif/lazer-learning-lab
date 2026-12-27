@@ -438,6 +438,9 @@
   });
   SIMS.push(window.LLL_CHESS_SIM ? window.LLL_CHESS_SIM : null);
   SIMS = SIMS.filter(Boolean);
+  /* Watch and Play: eleven sports have a hall of their own (sport-lab.js). They take the place of the small game with the same name; without that script the small games stay */
+  var LAB = window.LLL_SPORTLAB && window.LLL_SPORTLAB.mount ? window.LLL_SPORTLAB : null, lab = null;
+  if (LAB) { var ORD = ['kart', 'football', 'basketball', 'badminton', 'tennis', 'volleyball', 'rugby', 'cricket', 'athletics', 'swimming', 'hockey', 'judo', 'boxing', 'cycling', 'nfl', 'nhl', 'mlb', 'chess'], old = {}; SIMS.forEach(function (x) { old[x.id] = x; }); SIMS = ORD.map(function (i) { return LAB.S[i] ? { id: i, name: LAB.S[i].name, icon: LAB.S[i].icon, lab: true } : old[i]; }).filter(Boolean).concat(SIMS.filter(function (x) { return ORD.indexOf(x.id) < 0; })); }
 
   /* ---------- shell: tabs, canvas, pad, loop ---------- */
   var q = new URLSearchParams(location.search), cur = null, state = {}, keys = {};
@@ -449,6 +452,8 @@
   function pick(id) {
     var x = SIMS.find(function (s) { return s.id === id; }) || SIMS[0]; cur = x; state = { opts: {} };
     root.querySelectorAll('[data-sim]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.sim === x.id)); b.tabIndex = b.dataset.sim === x.id ? 0 : -1; });
+    var small = root.querySelector('.ss-stage'), rl = document.getElementById('sl-rules'); small.hidden = !!x.lab; if (rl) rl.hidden = !x.lab;
+    if (x.lab) { if (!lab) lab = LAB.mount(document.getElementById('sl-host'), x.id); lab.open(x.id); return; } if (lab) lab.close();
     var o = root.querySelector('.ss-opts'); o.innerHTML = x.opts ? x.opts() : ''; o.hidden = !x.opts;
     o.querySelectorAll('[data-opt]').forEach(function (el) { if (q.get(el.dataset.opt) && x.id === q.get('sim')) el.value = q.get(el.dataset.opt); state.opts[el.dataset.opt] = el.value; el.addEventListener('change', function () { state.opts[el.dataset.opt] = el.value; x.init(state, state.opts); syncUrl(x); cv.focus(); }); });
     root.querySelector('.ss-name').textContent = x.icon + ' ' + x.name; live.textContent = x.blurb;
@@ -461,7 +466,7 @@
   root.querySelector('.ss-tabs').addEventListener('keydown', function (e) { if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return; var bs = Array.prototype.slice.call(root.querySelectorAll('[data-sim]')), i = bs.findIndex(function (b) { return b.getAttribute('aria-selected') === 'true'; }); var n = bs[(i + (e.key === 'ArrowRight' ? 1 : -1) + bs.length) % bs.length]; n.focus(); n.click(); e.preventDefault(); });
   var MAP = { ArrowLeft: 'left', a: 'left', A: 'left', ArrowRight: 'right', d: 'right', D: 'right', ArrowUp: 'up', w: 'up', W: 'up', ArrowDown: 'down', s: 'down', S: 'down', ' ': 'a', Enter: 'a', Shift: 'b', b: 'b', B: 'b' };
   function inPlay() { return document.activeElement === cv || root.contains(document.activeElement) && !document.activeElement.matches('select,[role=tab]'); }
-  document.addEventListener('keydown', function (e) { var k = MAP[e.key]; if (!k || !inPlay()) return; e.preventDefault(); if (!keys[k] && cur.press) cur.press(state, k); keys[k] = true; });
+  document.addEventListener('keydown', function (e) { var k = MAP[e.key]; if (!k || cur.lab || !inPlay()) return; e.preventDefault(); if (!keys[k] && cur.press) cur.press(state, k); keys[k] = true; });
   document.addEventListener('keyup', function (e) { var k = MAP[e.key]; if (k) keys[k] = false; });
   root.querySelectorAll('.ss-pad [data-k]').forEach(function (b) {
     var k = b.dataset.k, on = function (e) { e.preventDefault(); if (!keys[k] && cur.press) cur.press(state, k); keys[k] = true; b.classList.add('is-down'); }, off = function () { keys[k] = false; b.classList.remove('is-down'); };
@@ -471,7 +476,7 @@
   cv.addEventListener('pointerdown', function (e) { cv.focus(); var r = cv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W, y = (e.clientY - r.top) / r.height * H; if (cur.click) cur.click(state, x, y); else if (cur.press) cur.press(state, 'a'); });
   var lastT = 0, visible = true;
   if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(cv);
-  function frame(t) { FS = clamp(.5 / Math.max(.2, cv.clientWidth / W), 1, 1.45); var dt = Math.min(.05, (t - lastT) / 1000 || 0); lastT = t; if (visible && !document.hidden && cur) { cur.update(state, dt, keys); g.save(); cur.draw(state, g); g.restore(); } requestAnimationFrame(frame); }
+  function frame(t) { FS = clamp(.5 / Math.max(.2, cv.clientWidth / W), 1, 1.45); var dt = Math.min(.05, (t - lastT) / 1000 || 0); lastT = t; if (visible && !document.hidden && cur && !cur.lab) { cur.update(state, dt, keys); g.save(); cur.draw(state, g); g.restore(); } requestAnimationFrame(frame); }
   pick(q.get('sim') || SIMS[0].id); requestAnimationFrame(frame);
   window.LLL_SPORTS_SIM = { list: SIMS.map(function (s) { return s.id; }), pick: pick, state: function () { return state; } };
 })();
