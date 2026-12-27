@@ -350,6 +350,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A field with lines of sight, a lamp and a whistle, a waiting dial, a diagonal to follow and a camera that cuts time into slices.",
     youWill: ["See offside from the side line", "Measure your reaction time", "Decide between whistle and advantage"]
   },
+  "medicines.html": {
+    wing: 11, title: "Medicines, Drugs and Treatment Modalities",
+    summary: "A cabinet with fourteen drawers, an antibody, a message in a bubble of fat, four ways to treat without a tablet and seven ways into the body. For learning only, not medical advice.",
+    youWill: ["Find out how 49 medicines work", "Read the code of a medicine", "Compare nine ways to treat"]
+  },
+  "pharmacokinetics.html": {
+    wing: 11, title: "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+    summary: "A lock in the skin of a cell with keys that turn, stick or block, a glass path through the liver, seven glasses that halve and a window to hit. Made-up units, for learning only.",
+    youWill: ["Push a blocker out of a lock", "Follow beads through the liver", "Keep a curve inside its window"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

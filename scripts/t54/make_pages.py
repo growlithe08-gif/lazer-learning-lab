@@ -22,6 +22,8 @@ for n in sys.argv[1:]:
 <section class="qr-card-box" id="@-made" aria-labelledby="@-hm" hidden><h2 id="@-hm">How the room was made</h2><p>%s</p><div class="qr-panel ss-made" id="@-build" hidden></div></section>
 <section class="qr-card-box" aria-labelledby="@-hs"><h2 id="@-hs">Sources</h2><details class="qr-det"><summary>All sources for this room</summary><ol class="ss-src" id="@-src"></ol></details><p class="qr-small">Read %s. Models and animations are toy-style interpretations and not 1:1 with real life.</p></section>
 '''.replace('@',p)%(html.escape(c['find']),E(c['made']),c['read'])+'<p class="qr-small">Next door: '+', '.join('<a href="%s.html">%s</a>'%(a,E(b)) for a,b in c['next'])+'.</p>'
+    if c.get('notice'):
+        q='<p class="md-note" role="note">%s</p>'%E(c['notice']);main=main.replace('<div class="lllx-stage',q+'<div class="lllx-stage',1)+q
     a=s.index('<h1>');b=s.index('</div></main>');s=s[:a]+main+s[b:]
     s=s.replace('<script defer src="nulls-data.js"></script>','<script defer src="%s"></script>'%c['data']).replace('<script defer src="room3d-nulls.js"></script><script defer src="failed-experiments.js"></script>','<script defer src="room3d-mathhall.js"></script><script defer src="%s"></script><script defer src="room-math-kit.js"></script><script defer src="%s"></script>'%(c['scene'],c['script']))
     if c.get('wing'):

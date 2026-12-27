@@ -3,7 +3,7 @@ import re,sys,html
 sys.path.insert(0,'scripts');import campus_map as C
 DONE={ # words from the brief's title -> page
 'Meteor Showers':'cosmos-meteor-showers','Planetary Rings':'planetary-rings','Impact Craters':'cosmos-impact-craters','Lagrange Points':'lagrange-points','Telescopes in Space':'cosmos-space-telescopes','Gravitational Waves & Interferometers':'gravitational-waves','The Largest Stars':'cosmos-largest-stars','Pulsars, Magnetars':'neutron-stars','The Brightest Stars':'cosmos-brightest-stars','Stellar Spectra':'stellar-spectra','First into Orbit':'cosmos-first-orbital-launches','Orbital Mechanics & Hohmann':'orbital-mechanics','Periodic Table (':'periodic-table','Allotropes':'allotropes-lattices','Nobel Prize Hall':'nobel-science-history','Failed Experiments':'failed-experiments',
-'Number Theory, Primes':'number-theory','Sieve of Eratosthenes':'sieve-remainders','Algebra, Equations':'algebra','Cayley Group':'groups-discriminants','Geometry, Symmetry':'geometry','Gaussian Curvature (K':'curvature-symmetry','Calculus, Limits':'calculus','Epsilon–Delta Limits':'limits-series','Linear Algebra, Matrices':'linear-algebra','Singular Value Decomposition':'singular-values','Probability, Statistics':'probability','Bayes':'bayes-intervals','Combinatorics, Graph':'combinatorics','Euler Characteristic':'euler-flows','Topology, Knots':'topology','Reidemeister Moves':'knot-moves','Logic, Set Theory':'logic','Cantor Diagonalization':'diagonal-paradox','Algorithms, Computability':'algorithms','Turing Machine State':'halting-growth','Biochemistry, Enzymes':'biochemistry','Michaelis':'enzyme-kinetics','Street Food, Hawker Craft':'street-food','Wok Seasoning':'wok-hei','Alignment Roles':'wrestling','Match Pacing Arcs':'wrestling','The Hardness Scale':'phys-hardness','Fracture, Cleavage':'fracture-cleavage'}
+'Number Theory, Primes':'number-theory','Sieve of Eratosthenes':'sieve-remainders','Algebra, Equations':'algebra','Cayley Group':'groups-discriminants','Geometry, Symmetry':'geometry','Gaussian Curvature (K':'curvature-symmetry','Calculus, Limits':'calculus','Epsilon–Delta Limits':'limits-series','Linear Algebra, Matrices':'linear-algebra','Singular Value Decomposition':'singular-values','Probability, Statistics':'probability','Bayes':'bayes-intervals','Combinatorics, Graph':'combinatorics','Euler Characteristic':'euler-flows','Topology, Knots':'topology','Reidemeister Moves':'knot-moves','Logic, Set Theory':'logic','Cantor Diagonalization':'diagonal-paradox','Algorithms, Computability':'algorithms','Turing Machine State':'halting-growth','Biochemistry, Enzymes':'biochemistry','Michaelis':'enzyme-kinetics','Street Food, Hawker Craft':'street-food','Wok Seasoning':'wok-hei','Alignment Roles':'wrestling','Match Pacing Arcs':'wrestling','The Hardness Scale':'phys-hardness','Fracture, Cleavage':'fracture-cleavage','Lasers of Every Kind':'phys-lasers','Masers, Optical Cavities':'masers-clocks','Referee & Officials':'referee-room','Sightlines, Reaction':'sightlines','Medicines, Drugs & Treatment':'medicines','Pharmacokinetics, Receptor':'pharmacokinetics'}
 EXTRA_DONE=[('Airport Terminal: three hubs (Changi, Heathrow, Haneda)','airport-terminal'),('Planes, tanks and ships: Hangar','hangar'),('Study Room','study-room'),('Exam Hall','exam'),('Solar System (also Wing 15 Room 01) + Orbits, Gaps and the Frost Line','solar-system, solar-orbits'),('The Milky Way','milky-way'),('The Observatory','observatory'),('Scale of the Universe','cosmic-scale-universe'),('Questboard, World Museum, Library, Musicals theatre','questboard, gallery, library, musicals'),('Campus Walk and Map, 21 wing entrances, Zoo, Grand Atrium','')]
 F=[('2026-12-25-every-room-briefs.md',0),('2026-12-25-wing06-rooms-13-27-briefs.md',0),('2026-12-25-wings06-19-table-landing-briefs.md',0)]
 NEW={'Number Theory':'n','Algebra, Equations':'n','Geometry, Symmetry':'n','Calculus, Limits':'n','Probability, Statistics':'n','Combinatorics, Graph':'n','Topology, Knots':'n','Logic, Set Theory':'n','Algorithms, Computability':'n','Street Food, Hawker Craft':'n'}
@@ -26,6 +26,8 @@ for f,_ in F:
 i=next(n for n,r in enumerate(rows) if r[0]==(13,6));rows.insert(i+1,[(13,7),'Biochemistry, Enzymes & Biomolecules','Michaelis–Menten Kinetics, Allosteric Cooperativity & Ramachandran Angles',''])
 rows=[r if r[0]!=(19,10) else [r[0],r[1],'Signal vs. Noise, Metadata Schemas and Preservation (named in the introduction only)',''] for r in rows]
 rows=[r for r in rows if not ('Street Food, Hawker Craft' in r[1])]+[[(91,1),'At the Table — Street Food, Hawker Craft & High-Heat Wok Cookery','Wok Seasoning, Leidenfrost Cushioning & Wok Hei Pyrolysis',''],[(91,2),'Wrestling Room — Alignment Roles & In-Ring Archetypes','Match Pacing Arcs & Safe Breakfall Force Distribution','']]
+i=max(n for n,r in enumerate(rows) if r[0]==(6,27));rows[i+1:i+1]=[[(6,28),'CAF Champions League (brief of 27 December)','',''],[(6,29),'UEFA European Championship (brief of 27 December)','','']]
+rows+=[[(91,3),'The Referee & Officials Room','Sightlines, Reaction Latency & Advantage-Window Timing',''],[(91,4),'Medicines, Drugs & Treatment Modalities','Pharmacokinetics, Receptor Binding & Therapeutic Window Curves','']]
 def page(t,raw=''):
     for k,v in DONE.items():
         if k in t or (k in raw and k.endswith('(')): return v
@@ -35,7 +37,7 @@ SITE={8:'8',9:'9',10:'20',11:'14',12:'2',13:'2',14:'3 and 11',15:'1',16:'10',17:
 for r in rows:
     k=r[0][0]
     if k!=w:
-        w=k;out.append('\n**'+('Brief wing %02d'%k if k<90 else 'At the Table, vinyl and wrestling')+(' → site wing '+SITE[k] if k in SITE else '')+'**')if not(k==91) else None
+        w=k;out.append('\n**'+('Brief wing %02d'%k if k<90 else 'At the Table, vinyl, wrestling, officials and medicines')+(' → site wing '+SITE[k] if k in SITE else '')+'**')if not(k==91) else None
     a=page(r[1],r[3] if len(r)>3 else '');b=page(r[2]) if r[2] else ''
     if r[1]=='Periodic Table' and k==2: a='periodic-table'
     if k>=12 and k<90 and k!=17 and r[0]!=(13,7): a=b=''
@@ -56,7 +58,6 @@ for wn,ss in C.ROOMS.items():
         t=html.unescape(re.search(r'<title>(.*?)</title>',open(q+'.html').read())[1]).split(' — ')[0].split(' · ')[0].split(' | ')[0]
         if q in built or q+'.html' in text or q+'-data' in text or t.lower() in low: continue
         miss.append(t)
-    if wn==6: miss+=['CAF Champions League (Room 28)','European Championship (Room 29)']
     if miss: nob.append((wn,next(w[1] for w in C.WINGS if w[0]==wn),miss))
 nb='\n\n### Rooms on the site that no brief covers\n**%d rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.\n'%sum(len(x[2]) for x in nob)+'\n'.join('- **%02d %s (%d):** %s'%(w,n,len(m),'; '.join(m)) for w,n,m in nob)
 A,B='<!-- ledger start -->','<!-- ledger end -->';s=open('handoff.md').read()

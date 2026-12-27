@@ -55,7 +55,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **46 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **52 of 464 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
@@ -81,7 +81,7 @@ A museum website for students and families that feels made by a professional stu
 - 01 ✅ Periodic Table (`periodic-table.html`) · ✅ Allotropes & Crystal Lattices (`allotropes-lattices.html`)
 - 02 ✅ Nobel Prize Hall & Laureate Archive (`nobel-science-history.html`) · ✅ Failed Experiments & Null Results (`failed-experiments.html`)
 - 03 ✅ The Hardness Scale (`phys-hardness.html`) · ✅ Fracture, Cleavage & Tenacity (`fracture-cleavage.html`)
-- 04 ⬜ Lasers of Every Kind · ⬜ Masers, Optical Cavities & Atomic Clocks
+- 04 ✅ Lasers of Every Kind (`phys-lasers.html`) · ✅ Masers, Optical Cavities & Atomic Clocks (`masers-clocks.html`)
 - 05 ⬜ The Particle Zoo · ⬜ Cloud Chambers, Bubble Chambers & Particle Detectors
 - 06 ⬜ Units of Measurement · ⬜ Dimensional Analysis & Unit Conversion Failures
 - 07 ⬜ Refractive Indices · ⬜ Metamaterials, Cloaking & Negative Refraction
@@ -161,6 +161,8 @@ A museum website for students and families that feels made by a professional stu
 - 25 ⬜ UEFA Conference League · ⬜ Coefficient Redistribution, National-Association Pathways & Cross-Border Fixture Travel
 - 26 ⬜ Copa Libertadores · ⬜ High-Altitude Stadiums, Air Density & South American Knockout Travel
 - 27 ⬜ AFC Champions League Elite · ⬜ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue
+- 28 ⬜ CAF Champions League (brief of 27 December) · no companion in the brief
+- 29 ⬜ UEFA European Championship (brief of 27 December) · no companion in the brief
 - 30 ⬜ Copa América · ⬜ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations
 - 31 ⬜ Africa Cup of Nations · ⬜ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat
 - 32 ⬜ AFC Asian Cup · ⬜ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers
@@ -325,7 +327,7 @@ A museum website for students and families that feels made by a professional stu
 - 09 ⬜ Cartography, Map Projections & Urban Geography · ⬜ Tissot's Indicatrix Distortion Ellipses, Geodetic Datums (WGS 84 vs. SVY21) & Urban Central-Place Hexagons
 - 10 ⬜ Media, Information Literacy & Archival Preservation · ⬜ Signal vs. Noise, Metadata Schemas and Preservation (named in the introduction only)
 
-**At the Table, vinyl and wrestling**
+**At the Table, vinyl, wrestling, officials and medicines**
 - ⬜ At the Table — Wine Styles, Service & Production-to-Cellar Pipeline · ⬜ Tannin–Protein Binding, Acid–Fat Cutting & Residual-Sugar Balance
 - ⬜ At the Table — Cheese Families, Affinage & Board Pairing · ⬜ Casein Coagulation, Rennet vs. Acid Curds & Rind Flora Ripening
 - ⬜ At the Table — Fermented Drinks: Beer, Cider, Perry, Mead, Rice Wines & Kombucha · ⬜ Parallel Multiple Fermentation (Kōji / Nuruk / Qū) vs. Single-Step Sugar Fermentation
@@ -337,10 +339,11 @@ A museum website for students and families that feels made by a professional stu
 - ⬜ Wrestling Room — Regional Ring Lineages · ⬜ Two-Out-of-Three Falls, Round-Clock Recovery & Kayfabe Heat-Cycle Geometry
 - ✅ At the Table — Street Food, Hawker Craft & High-Heat Wok Cookery (`street-food.html`) · ✅ Wok Seasoning, Leidenfrost Cushioning & Wok Hei Pyrolysis (`wok-hei.html`)
 - ✅ Wrestling Room — Alignment Roles & In-Ring Archetypes (`wrestling.html`) · ✅ Match Pacing Arcs & Safe Breakfall Force Distribution (`wrestling.html`)
+- ✅ The Referee & Officials Room (`referee-room.html`) · ✅ Sightlines, Reaction Latency & Advantage-Window Timing (`sightlines.html`)
+- ✅ Medicines, Drugs & Treatment Modalities (`medicines.html`) · ✅ Pharmacokinetics, Receptor Binding & Therapeutic Window Curves (`pharmacokinetics.html`)
 
 ### Rooms on the site that no brief covers
-**146 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
-- **06 Sports & Champions (2):** CAF Champions League (Room 28); European Championship (Room 29)
+**144 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
 - **07 People & Legacies (3):** The Oldest People Ever Verified; The Moonwalkers; Time Person of the Year
 - **08 Library, Language & Connections (7):** Virtual Dictionary; Quotes; The Connections Institute; Discovery Crossroads; The Best-Selling Books; The Most Spoken Languages; Christmas Characters & Santa’s Reindeer
 - **09 At the Table (8):** The Five Flavour Profiles & Culinary Pairing Lab; Cultural Culinary Routes; Coffee Producers; Wine Producers; Cocoa Production by Country; Rice Production by Country; Potato Production by Country; The Scoville Scale

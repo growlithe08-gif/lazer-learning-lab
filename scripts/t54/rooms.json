@@ -804,5 +804,73 @@
   "news": [
    "Next door, Sightlines, Reaction Time and Advantage shows why one step to the side changes offside, measures how fast you react and asks: whistle or wait? Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "medicines",
+  "wing": 11,
+  "after": "med-largest-hospitals",
+  "cast": [
+   "Museum Pharmacist",
+   "white coat, goggles and a stoppered flask",
+   "goggles",
+   "#eef2f4",
+   "#3a9f7f",
+   "flask"
+  ],
+  "title": "Medicines, Drugs and Treatment Modalities",
+  "data": "medicines-data.js",
+  "script": "medicines.js",
+  "var": "LLL_MEDICINES",
+  "slot": "medicines",
+  "hook": "Why do some medicines come as a tablet and others only as an injection?",
+  "sum": "A cabinet with fourteen drawers, an antibody, a message in a bubble of fat, four ways to treat without a tablet and seven ways into the body. For learning only, not medical advice.",
+  "will": [
+   "Find out how 49 medicines work",
+   "Read the code of a medicine",
+   "Compare nine ways to treat"
+  ],
+  "art": [
+   "flask",
+   "case",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "Medicines, Drugs and Treatment Modalities is new in the Human Body wing: how 49 medicines work, what their names and codes mean, seven ways into the body and nine ways to treat. For learning only, not medical advice."
+  ]
+ },
+ {
+  "f": "pharmacokinetics",
+  "wing": 11,
+  "after": "medicines",
+  "cast": [
+   "Curve Reader",
+   "navy coat, compass and a pointer",
+   "compass",
+   "#26385e",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+  "data": "pharmaco-data.js",
+  "script": "pharmacokinetics.js",
+  "var": "LLL_PHARMACO",
+  "slot": "pharmaco",
+  "hook": "You swallow something, and hardly any of it arrives. Where did the rest go?",
+  "sum": "A lock in the skin of a cell with keys that turn, stick or block, a glass path through the liver, seven glasses that halve and a window to hit. Made-up units, for learning only.",
+  "will": [
+   "Push a blocker out of a lock",
+   "Follow beads through the liver",
+   "Keep a curve inside its window"
+  ],
+  "art": [
+   "pedestal",
+   "chart",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Pharmacokinetics, Receptor Binding and Therapeutic Windows follows a medicine through the body: keys and locks, the toll at the liver, half-lives and the window between too little and too much, all in made-up units. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

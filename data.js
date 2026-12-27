@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Medicines, Drugs and Treatment Modalities is new in the Human Body wing: how 49 medicines work, what their names and codes mean, seven ways into the body and nine ways to treat. For learning only, not medical advice.",
+      "Next door, Pharmacokinetics, Receptor Binding and Therapeutic Windows follows a medicine through the body: keys and locks, the toll at the liver, half-lives and the window between too little and too much, all in made-up units. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Referee and Officials Room is new: a switch for thirteen sports, 108 signals drawn and acted out, most of them in the exact words of the rule books, plus crews, tools and duties.",
       "Next door, Sightlines, Reaction Time and Advantage shows why one step to the side changes offside, measures how fast you react and asks: whistle or wait? Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Lasers of Every Kind is a walkable hall now: a laser bench where twelve lasers take turns, a crystal that doubles light, atoms on three or four steps, flashes of light and all 66 kinds in one table.",

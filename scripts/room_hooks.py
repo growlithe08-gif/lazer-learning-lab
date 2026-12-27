@@ -52,6 +52,8 @@ HOOKS = {
  'masers-clocks': 'A clock on a table runs faster than one on the floor. How could anyone notice?',
  'referee-room': 'One arm straight up: a try, a bye or ippon? It depends on the sport. How many signals can you read?',
  'sightlines': 'Two players are exactly level, and the assistant still sees one ahead. Why?',
+ 'medicines': 'Why do some medicines come as a tablet and others only as an injection?',
+ 'pharmacokinetics': 'You swallow something, and hardly any of it arrives. Where did the rest go?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

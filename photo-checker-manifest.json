@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T17:15:11.000Z",
+ "generatedAt": "2026-12-27T17:37:59.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17530,
+  "required": 17604,
   "found": 0,
-  "missing": 17530,
+  "missing": 17604,
   "invalid": 0,
   "planned": 0
  },
@@ -277,6 +277,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Medicines, Drugs and Treatment Modalities": {
+   "total": 60,
+   "found": 0,
+   "missing": 60,
+   "invalid": 0,
+   "planned": 0
+  },
   "Meteor Showers": {
    "total": 23,
    "found": 0,
@@ -337,6 +344,13 @@
    "total": 335,
    "found": 0,
    "missing": 335,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Pharmacokinetics, Receptor Binding and Therapeutic Windows": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -218964,6 +218978,968 @@
    "status": "missing",
    "acceptedPaths": [
     "sight-stopnow.jpg"
+   ]
+  },
+  {
+   "path": "medicines-paracetamol.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Paracetamol (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-paracetamol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-paracetamol.jpg"
+   ]
+  },
+  {
+   "path": "medicines-morphine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Morphine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-morphine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-morphine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-aspirin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Acetylsalicylic acid (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-aspirin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-aspirin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ibuprofen.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Ibuprofen (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ibuprofen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ibuprofen.jpg"
+   ]
+  },
+  {
+   "path": "medicines-prednisolone.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Prednisolone (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-prednisolone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-prednisolone.jpg"
+   ]
+  },
+  {
+   "path": "medicines-amoxicillin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Amoxicillin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-amoxicillin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-amoxicillin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-penicillin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Penicillin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-penicillin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-penicillin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ciprofloxacin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Ciprofloxacin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ciprofloxacin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ciprofloxacin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-aciclovir.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Aciclovir (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-aciclovir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-aciclovir.jpg"
+   ]
+  },
+  {
+   "path": "medicines-zidovudine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Zidovudine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-zidovudine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-zidovudine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-oseltamivir.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Oseltamivir (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-oseltamivir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-oseltamivir.jpg"
+   ]
+  },
+  {
+   "path": "medicines-fluconazole.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Fluconazole (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-fluconazole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-fluconazole.jpg"
+   ]
+  },
+  {
+   "path": "medicines-artemether.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Artemether and lumefantrine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-artemether.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-artemether.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ivermectin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Ivermectin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ivermectin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ivermectin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-atenolol.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Atenolol (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-atenolol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-atenolol.jpg"
+   ]
+  },
+  {
+   "path": "medicines-amlodipine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Amlodipine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-amlodipine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-amlodipine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-enalapril.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Enalapril (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-enalapril.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-enalapril.jpg"
+   ]
+  },
+  {
+   "path": "medicines-atorvastatin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Atorvastatin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-atorvastatin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-atorvastatin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-warfarin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Warfarin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-warfarin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-warfarin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-heparin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Heparin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-heparin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-heparin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-insulin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Insulin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-insulin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-insulin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-metformin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Metformin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-metformin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-metformin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-levothyroxine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Levothyroxine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-levothyroxine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-levothyroxine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-salbutamol.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Salbutamol (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-salbutamol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-salbutamol.jpg"
+   ]
+  },
+  {
+   "path": "medicines-budesonide.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Budesonide (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-budesonide.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-budesonide.jpg"
+   ]
+  },
+  {
+   "path": "medicines-omeprazole.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Omeprazole (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-omeprazole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-omeprazole.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ors.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Oral rehydration salts (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ors.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ors.jpg"
+   ]
+  },
+  {
+   "path": "medicines-levodopa.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Levodopa (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-levodopa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-levodopa.jpg"
+   ]
+  },
+  {
+   "path": "medicines-diazepam.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Diazepam (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-diazepam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-diazepam.jpg"
+   ]
+  },
+  {
+   "path": "medicines-fluoxetine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Fluoxetine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-fluoxetine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-fluoxetine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-chlorpromazine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Chlorpromazine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-chlorpromazine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-chlorpromazine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-lithium.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Lithium (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-lithium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-lithium.jpg"
+   ]
+  },
+  {
+   "path": "medicines-sumatriptan.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Sumatriptan (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-sumatriptan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-sumatriptan.jpg"
+   ]
+  },
+  {
+   "path": "medicines-methotrexate.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Methotrexate (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-methotrexate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-methotrexate.jpg"
+   ]
+  },
+  {
+   "path": "medicines-cisplatin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Cisplatin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-cisplatin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-cisplatin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-imatinib.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Imatinib (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-imatinib.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-imatinib.jpg"
+   ]
+  },
+  {
+   "path": "medicines-trastuzumab.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Trastuzumab (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-trastuzumab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-trastuzumab.jpg"
+   ]
+  },
+  {
+   "path": "medicines-pembrolizumab.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Pembrolizumab (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-pembrolizumab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-pembrolizumab.jpg"
+   ]
+  },
+  {
+   "path": "medicines-rituximab.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Rituximab (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-rituximab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-rituximab.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ciclosporin.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Ciclosporin (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ciclosporin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ciclosporin.jpg"
+   ]
+  },
+  {
+   "path": "medicines-adalimumab.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Adalimumab (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-adalimumab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-adalimumab.jpg"
+   ]
+  },
+  {
+   "path": "medicines-propofol.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Propofol (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-propofol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-propofol.jpg"
+   ]
+  },
+  {
+   "path": "medicines-lidocaine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Lidocaine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-lidocaine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-lidocaine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-ketamine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Ketamine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-ketamine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-ketamine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-naloxone.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Naloxone (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-naloxone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-naloxone.jpg"
+   ]
+  },
+  {
+   "path": "medicines-acetylcysteine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Acetylcysteine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-acetylcysteine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-acetylcysteine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-adrenaline.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Epinephrine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-adrenaline.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-adrenaline.jpg"
+   ]
+  },
+  {
+   "path": "medicines-atropine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Atropine (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-atropine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-atropine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-nusinersen.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Nusinersen (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-nusinersen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-nusinersen.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-small.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Small molecules (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-small.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-biologic.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Biologics and antibodies (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-biologic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-biologic.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-vaccine.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Vaccines and toxoids (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-vaccine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-vaccine.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-nucleic.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "mRNA and gene therapy (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-nucleic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-nucleic.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-cell.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Cell therapies (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-cell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-cell.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-surgery.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Surgery (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-surgery.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-surgery.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-radiation.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Radiation therapy (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-radiation.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-radiation.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-rehab.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Rehabilitation (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-rehab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-rehab.jpg"
+   ]
+  },
+  {
+   "path": "medicines-way-talk.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "Psychotherapy (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-way-talk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-way-talk.jpg"
+   ]
+  },
+  {
+   "path": "medicines-lnp.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "The fat bubble (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-lnp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-lnp.jpg"
+   ]
+  },
+  {
+   "path": "medicines-helpers.jpg",
+   "section": "Medicines, Drugs and Treatment Modalities",
+   "subject": "The helpers in a tablet (one photograph, this subject only)",
+   "exhibit": "Medicines, Drugs and Treatment Modalities",
+   "folder": "(site root)",
+   "filename": "medicines-helpers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "medicines-helpers.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-adme.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "In, around, changed, out (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-adme.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-adme.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-firstpass.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The toll at the liver (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-firstpass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-firstpass.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-p450.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The liver’s workbench (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-p450.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-p450.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-barrier.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The wall around the brain (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-barrier.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-barrier.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-volume.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "Where did it go? (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-volume.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-volume.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-loop.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "Round and round (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-loop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-loop.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-agonist.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The key that turns (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-agonist.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-agonist.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-partial.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The key that sticks (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-partial.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-partial.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-antagonist.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The key that only blocks (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-antagonist.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-antagonist.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-inverse.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The key that turns back (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-inverse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-inverse.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-halflife.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "Half, and half again (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-halflife.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-halflife.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-steady.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The bathtub (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-steady.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-steady.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-window.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "Between too little and too much (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-window.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-window.jpg"
+   ]
+  },
+  {
+   "path": "pharmaco-clearance.jpg",
+   "section": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "subject": "The washing machine (one photograph, this subject only)",
+   "exhibit": "Pharmacokinetics, Receptor Binding and Therapeutic Windows",
+   "folder": "(site root)",
+   "filename": "pharmaco-clearance.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pharmaco-clearance.jpg"
    ]
   },
   {

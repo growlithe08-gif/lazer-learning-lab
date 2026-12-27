@@ -137,6 +137,8 @@ T(r'^fracture-cleavage', [F.case], [F.wrench, F.frame, F.chalkboard], [F.frame])
 T(r'^masers-clocks', [F.pedestal], [F.chart, F.frame, F.chalkboard], [F.frame]),
 T(r'^referee-room', [F.trophy], [F.pedestal, F.chart, F.chalkboard], [F.frame]),
 T(r'^sightlines', [F.pedestal], [F.chart, F.frame, F.chalkboard], [F.frame]),
+T(r'^medicines', [F.flask], [F.case, F.chart, F.chalkboard], [F.frame]),
+T(r'^pharmacokinetics', [F.pedestal], [F.chart, F.frame, F.chalkboard], [F.frame]),
 T(r'^failed-experiments', [F.flask], [F.bulb, F.chalkboard, F.case], [F.frame]),
 T(r'^allotropes-lattices', [F.periodic], [F.flask, F.case, F.bulb], [F.frame]),
 T(r'^phys-hardness', [F.mountain], [F.wrench, F.flask, F.case], [F.frame]),
