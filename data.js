@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Lasers of Every Kind is a walkable hall now: a laser bench where twelve lasers take turns, a crystal that doubles light, atoms on three or four steps, flashes of light and all 66 kinds in one table.",
+      "Next door, Masers, Optical Cavities and Atomic Clocks explains what a second is, with two mirrors to move, an atom fountain and a race between four clocks. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Hardness Scale is a walkable hall now: ten crystals from talc to diamond, a scratch bench for stones, coins and knives, the diamond stamp of the Vickers test and a mystery stone to name.",
       "Next door, Fracture, Cleavage and Tenacity splits seven minerals along their true planes and shows why the hardest stone can break with one tap. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Wrestling Room has a walkable hall with a ring of true size. Roles and Ways to Wrestle lets you set up a match between seven styles and four roles, with 16 cards and 25 wrestlers.",

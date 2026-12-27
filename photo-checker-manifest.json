@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T15:08:17.000Z",
+ "generatedAt": "2026-12-27T16:59:27.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17465,
+  "required": 17494,
   "found": 0,
-  "missing": 17465,
+  "missing": 17494,
   "invalid": 0,
   "planned": 0
  },
@@ -228,6 +228,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Lasers of Every Kind": {
+   "total": 17,
+   "found": 0,
+   "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
   "Library covers": {
    "total": 16,
    "found": 0,
@@ -260,6 +267,13 @@
    "total": 1574,
    "found": 0,
    "missing": 1574,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Masers, Optical Cavities and Atomic Clocks": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -218091,6 +218105,383 @@
    "status": "missing",
    "acceptedPaths": [
     "fracture-crack.jpg"
+   ]
+  },
+  {
+   "path": "lasers-ruby.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Ruby laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-ruby.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-ruby.jpg"
+   ]
+  },
+  {
+   "path": "lasers-yag.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Nd:YAG laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-yag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-yag.jpg"
+   ]
+  },
+  {
+   "path": "lasers-sapphire.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Titanium sapphire laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-sapphire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-sapphire.jpg"
+   ]
+  },
+  {
+   "path": "lasers-hene.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Helium–neon laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-hene.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-hene.jpg"
+   ]
+  },
+  {
+   "path": "lasers-argon.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Argon ion laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-argon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-argon.jpg"
+   ]
+  },
+  {
+   "path": "lasers-co2.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Carbon dioxide laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-co2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-co2.jpg"
+   ]
+  },
+  {
+   "path": "lasers-arf.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Excimer laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-arf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-arf.jpg"
+   ]
+  },
+  {
+   "path": "lasers-diode.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Laser diode (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-diode.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-diode.jpg"
+   ]
+  },
+  {
+   "path": "lasers-qcl.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Quantum cascade laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-qcl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-qcl.jpg"
+   ]
+  },
+  {
+   "path": "lasers-fibre.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Fibre laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-fibre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-fibre.jpg"
+   ]
+  },
+  {
+   "path": "lasers-dye.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Dye laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-dye.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-dye.jpg"
+   ]
+  },
+  {
+   "path": "lasers-xfel.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Free-electron laser (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-xfel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-xfel.jpg"
+   ]
+  },
+  {
+   "path": "lasers-levels.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "More at the top than at the bottom (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-levels.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-levels.jpg"
+   ]
+  },
+  {
+   "path": "lasers-giant.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "The giant pulse (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-giant.jpg"
+   ]
+  },
+  {
+   "path": "lasers-lock.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Waves that keep step (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-lock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-lock.jpg"
+   ]
+  },
+  {
+   "path": "lasers-double.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "Red in, violet out (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-double.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-double.jpg"
+   ]
+  },
+  {
+   "path": "lasers-safety.jpg",
+   "section": "Lasers of Every Kind",
+   "subject": "What the numbers on a laser mean (one photograph, this subject only)",
+   "exhibit": "Lasers of Every Kind",
+   "folder": "(site root)",
+   "filename": "lasers-safety.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lasers-safety.jpg"
+   ]
+  },
+  {
+   "path": "masers-ammonia.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The ammonia maser (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-ammonia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-ammonia.jpg"
+   ]
+  },
+  {
+   "path": "masers-hydrogen.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The hydrogen maser (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-hydrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-hydrogen.jpg"
+   ]
+  },
+  {
+   "path": "masers-space.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "Masers among the stars (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-space.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-space.jpg"
+   ]
+  },
+  {
+   "path": "masers-cavity.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "Two mirrors, one wave (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-cavity.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-cavity.jpg"
+   ]
+  },
+  {
+   "path": "masers-comb.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The frequency comb (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-comb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-comb.jpg"
+   ]
+  },
+  {
+   "path": "masers-quartz.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The quartz clock (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-quartz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-quartz.jpg"
+   ]
+  },
+  {
+   "path": "masers-caesium.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "What a second is (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-caesium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-caesium.jpg"
+   ]
+  },
+  {
+   "path": "masers-fountain.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The caesium fountain (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-fountain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-fountain.jpg"
+   ]
+  },
+  {
+   "path": "masers-strontium.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The strontium clock (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-strontium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-strontium.jpg"
+   ]
+  },
+  {
+   "path": "masers-ytterbium.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "Ytterbium and aluminium (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-ytterbium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-ytterbium.jpg"
+   ]
+  },
+  {
+   "path": "masers-satellite.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "Clocks that fly (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-satellite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-satellite.jpg"
+   ]
+  },
+  {
+   "path": "masers-leap.jpg",
+   "section": "Masers, Optical Cavities and Atomic Clocks",
+   "subject": "The leap second (one photograph, this subject only)",
+   "exhibit": "Masers, Optical Cavities and Atomic Clocks",
+   "folder": "(site root)",
+   "filename": "masers-leap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "masers-leap.jpg"
    ]
   },
   {

@@ -330,6 +330,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A wok whose flame, portion and tossing you can set, three plates of steel, a drop that floats on its own steam and a shelf of oils that begin to smoke.",
     youWill: ["Find the breath of the wok", "Watch steel turn blue and black", "Make a drop of water dance"]
   },
+  "phys-lasers.html": {
+    wing: 2, title: "Lasers of Every Kind",
+    summary: "A dark hall with a laser bench on which twelve lasers take turns, atoms that climb steps, flashes, a crystal that changes colours and an electron slalom.",
+    youWill: ["Switch between twelve lasers", "Lift atoms until light grows", "Turn invisible light green"]
+  },
+  "masers-clocks.html": {
+    wing: 2, title: "Masers, Optical Cavities and Atomic Clocks",
+    summary: "Two mirrors with a wave between them, an ammonia maser, a fountain of caesium atoms, a box of light full of strontium and a comb that counts light.",
+    youWill: ["Make a wave fit between two mirrors", "Find the beat of caesium", "Let four clocks race for a billion years"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

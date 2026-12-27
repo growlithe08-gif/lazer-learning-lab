@@ -35,6 +35,8 @@ R=[
  (r'^fracture-cleavage\.html','Stone Splitter','goggles, gloves and a steel hammer','goggles','#26385e','#d8b46a','wrench'),
  (r'^street-food\.html','Hawker Cook','short jacket, apron and a big ladle','none','#a6322a','#f4f2eb','ladle'),
  (r'^wok-hei\.html','Wok Keeper','leather apron, goggles and a ladle','goggles','#3a4048','#d8b46a','ladle'),
+ (r'^phys-lasers\.html','Laser Technician','dark lab coat, goggles and a small mirror','goggles','#23262e','#d8b46a','flask'),
+ (r'^masers-clocks\.html','Keeper of the Clocks','waistcoat, compass and a brass clock','compass','#26385e','#d8b46a','astrolabe'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

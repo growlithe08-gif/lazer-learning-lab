@@ -672,5 +672,69 @@
    "The Wrestling Room has a walkable hall with a ring of true size. Roles and Ways to Wrestle lets you set up a match between seven styles and four roles, with 16 cards and 25 wrestlers.",
    "Also in the Wrestling Room, Five Acts and the Safe Fall stretches a match like a story and works out why a flat fall hurts less. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "phys-lasers",
+  "cast": [
+   "Laser Technician",
+   "dark lab coat, goggles and a small mirror",
+   "goggles",
+   "#23262e",
+   "#d8b46a",
+   "flask"
+  ],
+  "title": "Lasers of Every Kind",
+  "data": "lasers-data.js",
+  "script": "lasers-room.js",
+  "var": "LLL_LASERS",
+  "slot": "lasers",
+  "hook": "Most laser beams are invisible to us. How would you know that one is there?",
+  "sum": "A dark hall with a laser bench on which twelve lasers take turns, atoms that climb steps, flashes, a crystal that changes colours and an electron slalom.",
+  "will": [
+   "Switch between twelve lasers",
+   "Lift atoms until light grows",
+   "Turn invisible light green"
+  ],
+  "art": [
+   "pedestal",
+   "flask",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "Lasers of Every Kind is a walkable hall now: a laser bench where twelve lasers take turns, a crystal that doubles light, atoms on three or four steps, flashes of light and all 66 kinds in one table."
+  ]
+ },
+ {
+  "f": "masers-clocks",
+  "cast": [
+   "Keeper of the Clocks",
+   "waistcoat, compass and a brass clock",
+   "compass",
+   "#26385e",
+   "#d8b46a",
+   "astrolabe"
+  ],
+  "title": "Masers, Optical Cavities and Atomic Clocks",
+  "data": "masers-data.js",
+  "script": "masers-clocks.js",
+  "var": "LLL_MASERS",
+  "slot": "masers",
+  "hook": "A clock on a table runs faster than one on the floor. How could anyone notice?",
+  "sum": "Two mirrors with a wave between them, an ammonia maser, a fountain of caesium atoms, a box of light full of strontium and a comb that counts light.",
+  "will": [
+   "Make a wave fit between two mirrors",
+   "Find the beat of caesium",
+   "Let four clocks race for a billion years"
+  ],
+  "art": [
+   "pedestal",
+   "chart",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Masers, Optical Cavities and Atomic Clocks explains what a second is, with two mirrors to move, an atom fountain and a race between four clocks. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]
