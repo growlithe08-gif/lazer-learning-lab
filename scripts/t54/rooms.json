@@ -736,5 +736,73 @@
   "news": [
    "Next door, Masers, Optical Cavities and Atomic Clocks explains what a second is, with two mirrors to move, an atom fountain and a race between four clocks. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "referee-room",
+  "wing": 6,
+  "after": "continental-hall",
+  "cast": [
+   "Head of Officials",
+   "striped shirt, whistle and two cards",
+   "cap",
+   "#14161c",
+   "#e6c52a",
+   "whistle"
+  ],
+  "title": "The Referee and Officials Room",
+  "data": "officials-data.js",
+  "script": "referee-room.js",
+  "var": "LLL_OFFICIALS",
+  "slot": "officials",
+  "hook": "One arm straight up: a try, a bye or ippon? It depends on the sport. How many signals can you read?",
+  "sum": "A tray of whistles, cards and flags, a plinth on which a toy official acts out 108 signals from thirteen sports, a review desk and a plan of who stands where.",
+  "will": [
+   "Switch between thirteen sports",
+   "Learn signals in the words of the rule books",
+   "Guess what an official means"
+  ],
+  "art": [
+   "trophy",
+   "pedestal",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "The Referee and Officials Room is new: a switch for thirteen sports, 108 signals drawn and acted out, most of them in the exact words of the rule books, plus crews, tools and duties."
+  ]
+ },
+ {
+  "f": "sightlines",
+  "wing": 6,
+  "after": "referee-room",
+  "cast": [
+   "Assistant Referee",
+   "bright shirt, goggles and a flag",
+   "goggles",
+   "#e6c52a",
+   "#14161c",
+   "stopwatch"
+  ],
+  "title": "Sightlines, Reaction Time and Advantage",
+  "data": "sightlines-data.js",
+  "script": "sightlines.js",
+  "var": "LLL_SIGHT",
+  "slot": "sight",
+  "hook": "Two players are exactly level, and the assistant still sees one ahead. Why?",
+  "sum": "A field with lines of sight, a lamp and a whistle, a waiting dial, a diagonal to follow and a camera that cuts time into slices.",
+  "will": [
+   "See offside from the side line",
+   "Measure your reaction time",
+   "Decide between whistle and advantage"
+  ],
+  "art": [
+   "pedestal",
+   "chart",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Sightlines, Reaction Time and Advantage shows why one step to the side changes offside, measures how fast you react and asks: whistle or wait? Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

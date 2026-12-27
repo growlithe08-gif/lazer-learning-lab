@@ -340,6 +340,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Two mirrors with a wave between them, an ammonia maser, a fountain of caesium atoms, a box of light full of strontium and a comb that counts light.",
     youWill: ["Make a wave fit between two mirrors", "Find the beat of caesium", "Let four clocks race for a billion years"]
   },
+  "referee-room.html": {
+    wing: 6, title: "The Referee and Officials Room",
+    summary: "A tray of whistles, cards and flags, a plinth on which a toy official acts out 108 signals from thirteen sports, a review desk and a plan of who stands where.",
+    youWill: ["Switch between thirteen sports", "Learn signals in the words of the rule books", "Guess what an official means"]
+  },
+  "sightlines.html": {
+    wing: 6, title: "Sightlines, Reaction Time and Advantage",
+    summary: "A field with lines of sight, a lamp and a whistle, a waiting dial, a diagonal to follow and a camera that cuts time into slices.",
+    youWill: ["See offside from the side line", "Measure your reaction time", "Decide between whistle and advantage"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

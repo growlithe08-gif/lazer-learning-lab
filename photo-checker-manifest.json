@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T16:59:27.000Z",
+ "generatedAt": "2026-12-27T17:15:11.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17494,
+  "required": 17530,
   "found": 0,
-  "missing": 17494,
+  "missing": 17530,
   "invalid": 0,
   "planned": 0
  },
@@ -382,6 +382,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Sightlines, Reaction Time and Advantage": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Singular Values, Condition Numbers and Least Squares": {
    "total": 11,
    "found": 0,
@@ -456,6 +463,13 @@
    "total": 109,
    "found": 0,
    "missing": 109,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Referee and Officials Room": {
+   "total": 24,
+   "found": 0,
+   "missing": 24,
    "invalid": 0,
    "planned": 0
   },
@@ -218482,6 +218496,474 @@
    "status": "missing",
    "acceptedPaths": [
     "masers-leap.jpg"
+   ]
+  },
+  {
+   "path": "officials-whistle.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The whistle (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-whistle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-whistle.jpg"
+   ]
+  },
+  {
+   "path": "officials-cards.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Yellow and red (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-cards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-cards.jpg"
+   ]
+  },
+  {
+   "path": "officials-flag.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The flag (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-flag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-flag.jpg"
+   ]
+  },
+  {
+   "path": "officials-shotclock.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The shot clock (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-shotclock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-shotclock.jpg"
+   ]
+  },
+  {
+   "path": "officials-startgun.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The start signal (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-startgun.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-startgun.jpg"
+   ]
+  },
+  {
+   "path": "officials-photofinish.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The photo finish (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-photofinish.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-photofinish.jpg"
+   ]
+  },
+  {
+   "path": "officials-hawkeye.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Hawk-Eye (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-hawkeye.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-hawkeye.jpg"
+   ]
+  },
+  {
+   "path": "officials-var.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The video assistant (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-var.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-var.jpg"
+   ]
+  },
+  {
+   "path": "officials-goalline.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Goal or no goal (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-goalline.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-goalline.jpg"
+   ]
+  },
+  {
+   "path": "officials-drs.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Asking the third umpire (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-drs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-drs.jpg"
+   ]
+  },
+  {
+   "path": "officials-safetycar.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "The safety car (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-safetycar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-safetycar.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-football.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Football (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-football.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-football.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-basketball.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Basketball (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-basketball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-basketball.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-volleyball.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Volleyball (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-volleyball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-volleyball.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-rugby.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Rugby union (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-rugby.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-rugby.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-tennis.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Tennis (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-tennis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-tennis.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-cricket.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Cricket (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-cricket.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-cricket.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-badminton.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Badminton (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-badminton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-badminton.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-swimming.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Swimming (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-swimming.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-swimming.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-athletics.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Track and field (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-athletics.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-athletics.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-hockey.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Field hockey (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-hockey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-hockey.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-judo.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Judo (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-judo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-judo.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-ring.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Boxing, MMA and wrestling (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-ring.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-ring.jpg"
+   ]
+  },
+  {
+   "path": "officials-s-motorsport.jpg",
+   "section": "The Referee and Officials Room",
+   "subject": "Motorsport race control (one photograph, this subject only)",
+   "exhibit": "The Referee and Officials Room",
+   "folder": "(site root)",
+   "filename": "officials-s-motorsport.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "officials-s-motorsport.jpg"
+   ]
+  },
+  {
+   "path": "sight-parallax.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "The trick with the thumb (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-parallax.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-parallax.jpg"
+   ]
+  },
+  {
+   "path": "sight-offside.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "In line with the last defender (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-offside.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-offside.jpg"
+   ]
+  },
+  {
+   "path": "sight-diagonal.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "The diagonal (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-diagonal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-diagonal.jpg"
+   ]
+  },
+  {
+   "path": "sight-robots.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Cameras that see limbs (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-robots.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-robots.jpg"
+   ]
+  },
+  {
+   "path": "sight-reaction.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "A fifth of a second (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-reaction.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-reaction.jpg"
+   ]
+  },
+  {
+   "path": "sight-flashlag.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "The flash that lags (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-flashlag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-flashlag.jpg"
+   ]
+  },
+  {
+   "path": "sight-falsestart.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Faster than thought (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-falsestart.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-falsestart.jpg"
+   ]
+  },
+  {
+   "path": "sight-sound.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "The whistle takes its time (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-sound.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-sound.jpg"
+   ]
+  },
+  {
+   "path": "sight-slit.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Only one line (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-slit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-slit.jpg"
+   ]
+  },
+  {
+   "path": "sight-advantage.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Let them play (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-advantage.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-advantage.jpg"
+   ]
+  },
+  {
+   "path": "sight-ballnotenough.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Having the ball is not enough (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-ballnotenough.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-ballnotenough.jpg"
+   ]
+  },
+  {
+   "path": "sight-stopnow.jpg",
+   "section": "Sightlines, Reaction Time and Advantage",
+   "subject": "Stop at once (one photograph, this subject only)",
+   "exhibit": "Sightlines, Reaction Time and Advantage",
+   "folder": "(site root)",
+   "filename": "sight-stopnow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sight-stopnow.jpg"
    ]
   },
   {

@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Referee and Officials Room is new: a switch for thirteen sports, 108 signals drawn and acted out, most of them in the exact words of the rule books, plus crews, tools and duties.",
+      "Next door, Sightlines, Reaction Time and Advantage shows why one step to the side changes offside, measures how fast you react and asks: whistle or wait? Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Lasers of Every Kind is a walkable hall now: a laser bench where twelve lasers take turns, a crystal that doubles light, atoms on three or four steps, flashes of light and all 66 kinds in one table.",
       "Next door, Masers, Optical Cavities and Atomic Clocks explains what a second is, with two mirrors to move, an atom fountain and a race between four clocks. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Hardness Scale is a walkable hall now: ten crystals from talc to diamond, a scratch bench for stones, coins and knives, the diamond stamp of the Vickers test and a mystery stone to name.",

@@ -176,7 +176,7 @@ ROOMS = {
     5: 'countries atlas-comparison-lab map global-breadth research-log field-notes-challenge world-land-borders world-capitals world-elevation-extremes world-time-zones world-festivals halloween lunar-new-year mid-autumn-festival holi obon dia-de-los-muertos hanukkah',
     6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
-        'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
+        'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall referee-room sightlines'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab people-oldest-verified people-apollo-astronauts people-time-person',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam lib-best-selling-books lang-most-spoken christmas-characters',
     9: 'michelin flavour-lab culture-culinary street-food wok-hei food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production food-scoville',
@@ -212,7 +212,7 @@ NAV_NAMES = {'gallery.html': 'Masterworks Gallery',   # short door names, where 
              'soundtracks.html': 'Soundtrack Listening Room', 'destinations.html': 'Destinations Atlas'}
 # Wing 06 room list grouped by sport (every Wing 06 room appears in exactly one group).
 GROUPS = {6: [
-    ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall'),
+    ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall referee-room sightlines'),
     ('Olympics', 'olympics'),
     ('Football: clubs', 'premier-league la-liga serie-a bundesliga ligue-1 efl champions-league europa-league conference-league copa-libertadores afc-champions-league caf-champions-league'),
     ('Football: national teams', 'fifa-world-cup euro copa-america afcon asian-cup'),

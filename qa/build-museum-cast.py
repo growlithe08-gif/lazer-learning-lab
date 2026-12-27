@@ -37,6 +37,8 @@ R=[
  (r'^wok-hei\.html','Wok Keeper','leather apron, goggles and a ladle','goggles','#3a4048','#d8b46a','ladle'),
  (r'^phys-lasers\.html','Laser Technician','dark lab coat, goggles and a small mirror','goggles','#23262e','#d8b46a','flask'),
  (r'^masers-clocks\.html','Keeper of the Clocks','waistcoat, compass and a brass clock','compass','#26385e','#d8b46a','astrolabe'),
+ (r'^referee-room\.html','Head of Officials','striped shirt, whistle and two cards','cap','#14161c','#e6c52a','whistle'),
+ (r'^sightlines\.html','Assistant Referee','bright shirt, goggles and a flag','goggles','#e6c52a','#14161c','stopwatch'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),
