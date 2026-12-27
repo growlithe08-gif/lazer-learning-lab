@@ -6,8 +6,7 @@ SKIP_DIRS = {'.claude', 'qa', 'scripts', 'tools', 'beam-server', 'lll3d-src', 'n
 SKIP_FILES = {'.mcp.json', '.gitignore', 'AWARDS-30-PROVISIONAL-FULL-DATASET.json', 'AWARDS-30-PROVISIONAL-FULL-DATASET.csv', 'MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv'}
 AUDIT = lambda f: f.lower().endswith('.csv') or (f.startswith(('AWARDS-', 'MISSING-')) and f.endswith('.json'))   # raw working audit dumps; see KEEP below
 REF = ''   # text of every page and script, to keep an audit file a page still reads
-for _f in os.listdir(ROOT):
-    if _f.endswith(('.html', '.js')): REF += open(os.path.join(ROOT, _f), encoding='utf8', errors='ignore').read()
+REF = '\n'.join(open(os.path.join(ROOT, _f), encoding='utf8', errors='ignore').read() for _f in os.listdir(ROOT) if _f.endswith(('.html', '.js')))
 n = 0; size = 0
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     for dp, dns, fns in os.walk(ROOT):
