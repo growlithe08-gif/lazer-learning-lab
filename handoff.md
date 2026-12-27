@@ -84,7 +84,8 @@ None are half-finished.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Full-site sweep:** still running when this was committed; see the next commit.
+- **Every page:** 304 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow. After that only a few names, one margin and the indexes changed; both rooms were tested again.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 302 pages), unlinked photos 0, competitions OK.
 - **Element figures:** two sets of data were compared for all 118 elements. The state at 25 °C worked out from melting and boiling points agrees with the listed state for every element that has one. Electron counts add up to the atomic number for all 118.
 - **Both group 3 layouts** give 118 separate places, in the hall and in the flat table.
 - **Models:** bond lengths and angles come out as published: diamond 154 pm and 109.5°, graphite 142 pm and 120°, the sulfur ring 205 pm and 108°, ozone 127.8 pm and 117°.
