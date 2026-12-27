@@ -34,6 +34,106 @@ A museum website for students and families that feels made by a professional stu
 | T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 
+## Still open for the user
+**Questions to answer**
+1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 02 in the briefs, Nobel Prize Hall and Laureate Archive, with its companion room, Failed Experiments and Null Results.
+2. **Mathematics** (17 in the new briefs) has no wing on the site. Which wing should it go in?
+
+**Briefs to send again**
+3. **Wing 06 Rooms 28 and 29:** never sent.
+4. **Wing 13 Room 07:** the start is missing.
+5. **Street Food, Hawker Craft & High-Heat Wok Cookery:** stops at "Global street-food and high-heat traditions:".
+6. **Wrestling "Alignment Roles & In-Ring Archetypes":** named in the numbering brief, never sent.
+
+**Only the owner can do these**
+7. **Contact address:** replace `corrections@[your-domain]` in `policy.html` before launch.
+8. **Photos:** the curators' `.jpg` files are only on the user's computer.
+9. **Repository:** GitHub reports it as public. Only the owner can change that, if it is not wanted.
+10. **Real devices:** try the site on a phone and a laptop. Every test so far ran on a software graphics card.
+
+## Limits
+**Every limit known today, grouped by room. The ones from the latest batch come first.** Bold words name the limit.
+
+### Latest batch: Periodic Table, Allotropes and Crystal Lattices (T52)
+- **Second-hand figures:** most facts in both rooms come from Wikipedia. CIAAW's and NIST's own pages were not read. Ionisation energies, radii and electron configurations come from the mendeleev package.
+- **Sources differ:** on some melting points and on the electronegativity of about a dozen heavy metals. The page says so.
+- **Predicted values:** figures for the heaviest elements are predictions and are marked as such.
+- **Missing values:** there is no first ionisation energy for elements 109 to 118.
+- **Discovery dates:** the new ones come from one Wikipedia timeline and differ from the older credits for about 20 elements. The cards say so. The older discovery texts were not re-read.
+- **Sample colours:** chosen by eye. Every grey metal looks alike.
+- **No tapping in 3D:** you cannot pick an element by tapping its bay in the hall. Use the list, the flat table or the chart.
+- **Red phosphorus:** shown as a chance arrangement, because it has no fixed pattern.
+- **Violet phosphorus:** shown only as the outline of its cell, without its 84 atoms.
+- **Worked-out bond lengths:** those of tin and black phosphorus were calculated from the size of the cell.
+- **Left-out rows:** where no figure was found, the comparison leaves the row or cell empty.
+- **Model sizes:** every model is enlarged to fit, so sizes cannot be compared between models.
+
+### Whole site
+- **Speed on real phones and laptops is unknown.** Everything ran on a software graphics card. High graphics was not looked at.
+- **The full test script** `qa/run-all.sh` (about 35 minutes) was not run in any batch.
+- **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide.
+- **Contact address:** `policy.html` (`id="project-contact"`) still shows `corrections@[your-domain]`. The owner replaces it before launch.
+- **Sport lists:** about 960 people have no name in any shared Wikidata label, so they are counted but not listed.
+- **Beam function:** `netlify/functions/beam.mjs` expects a `beam-knowledge.json` that is not shipped. Nothing calls it and it is not in the zip.
+- **Unwritten texts:** Musicals: 93 longer dossiers and revision notes are not written; 54 of 93 articles are fetched. Makers: 793 people, about 300 with text of their own.
+- **Terms questions** ("Which term does this describe?") exist for nine wings only.
+- **Some wings lean on few sets of data** (Wing 16 has two), so their papers are less varied. All 21 wings still filled a 40-question paper with no repeats when tested.
+- **12 airports still share the older general hall.** Haneda follows its architects (white hanging roof), not the brief's timber vault.
+- **The catalogue gives 1952 as the B-52's first flight;** the Air Force page says the B-52A flew in 1954. Needs a source.
+- **Impeccable's launcher did not run** in the T40 batch ("Permission denied"), so critique was by hand again. Figma was not used.
+
+### First into Orbit, Orbital Mechanics
+- **First into Orbit:** rocket shapes, colours and stage lengths are simplified; only total heights are sourced. Shavit uses the height of the later Shavit 2. Nuri's tilt is worked out from its height. No orbit figures were found for Naro-1's satellite, so it has no track. For Dong Fang Hong 1 the height and lap time in the source differ by 1.3 minutes; the card says so. Most facts rest on Wikipedia.
+- **World tracks** leave out the slow drift of real orbits, so later laps are approximate.
+- **Orbital Mechanics:** all sums use round orbits, two bodies and pushes that take no time. Journeys between planets leave out the pull of the planets. The 9.4 km a second for reaching low orbit is a round, unsourced value and the page calls it one. The rocket equation leaves out empty tanks.
+
+### Stars: Brightest, Spectra, Largest, Neutron
+- **Brightest Stars:** brightness from 10 parsecs is worked out without dust, so published figures for far stars (Rigel, Betelgeuse) are brighter; the cards give both. Betelgeuse is set at 150 parsecs, the middle of its range. Sources disagree on when Sirius loses first place. Most facts rest on Wikipedia.
+- **Spectra:** the places of the dark lines are real, but how dark they are is drawn by hand from the descriptions of the classes. Star lives come from the formulas of Hurley, Pols and Tout (2000), run with cosmic-popsynth; a real star of 15 Suns ends smaller and hotter or cooler depending on the model. The star list misses many faint neighbours.
+- **Largest Stars:** sizes of giant stars are uncertain and sources disagree; the room shows the range. Surfaces, colours, dust and the inside of the stars are drawn by eye. Most facts rest on Wikipedia, as the source list shows.
+- **Neutron stars:** beams, field lines, cracks and layers are drawn by eye, and the pulsar turns far slower than a real one. Magnet and age use the usual simple formulas, so the Crab comes out about 1,260 years old. Distances of SGR 1806-20 differ between sources; the card gives both. The beat was started and stopped in tests but not listened to.
+
+### Telescopes, Gravitational Waves
+- **Craft models:** sizes follow published figures for 12 craft. Compton, XRISM, Spitzer, Roman and Gaia's sunshade are sized by eye. Details are simplified.
+- **Air chart:** how far down each kind of light gets is drawn by eye; what is stopped follows NASA.
+- **Chirps** use the simplest formula. The last moments and the ringing are a rough rule, so strengths there are approximate. The sound was started and stopped in tests but not listened to.
+- **Catalogue of waves:** the list on Wikipedia has slips. Three names and one swapped pair of numbers were put right; the masses of GW190425, one mass of GW241011 and the final mass of GW240915_105151 are left out.
+- **Hung mirror** follows the idea of the real suspensions, not a plan.
+
+### Impact Craters, Lagrange Points
+- **Crater shapes** are drawn by hand from published cross-sections, with heights stretched; the movement between stages is an artist's version. The crater maker uses one density of ground and leaves out air and sea.
+- **Crater list:** 18 of 196 craters have no place on the map and 5 have no width, because the sources read gave none. Wikidata refused the last lookups (too many requests). Upper-limit ages are sorted last.
+- **Relief in the Lagrange hall** gives the small body 3 parts in 100 of the mass so that all five points can be seen. Paths near L1 and L2 are scaled to fit it.
+- **Lagrange cards:** the spacecraft pictures are simple drawings. NASA and ESA use different words for SOHO's path; the card says so. The dates for Roman, Euclid's arrival, Webb's arrival and Aditya-L1 rest on Wikipedia. The paper on 2020 XL5 was read only as a search excerpt (its site was down).
+
+### Meteor Showers, Planetary Rings
+- **Simulated gap** settles at about 25 km where the real Keeler Gap is 42 km, because collisions are only a gentle drag. The page says so.
+- **Eta Aquariids:** the peak comes out six hours later than IMO's stated hour, on the same day.
+- **Meteor rates** assume the peak rate all night. The dark-sky limits for town and city are round values. The room shows streaks more often than life does.
+- **Ring brightness** when turned up is drawn by eye; the narrowest rings and the moons are drawn too large. Many facts rest on Wikipedia, as the source lists show.
+
+### Scale of the Universe, Observatory, Milky Way
+- **Scale models:** sizes follow the data, but looks are drawn by eye. Colours of atoms, nuclei and galaxies are invented, and the end points and lines on distance models are thicker than true. Many figures rest on Wikipedia, as the source list shows.
+- **Light crossing the universe** is a plain division (93 billion years if space stood still); the page says so.
+- **Observatory sky:** positions are for the year 2000, about a third of a degree from today's. The Moon is a rough sum, good to about its own width. Skyglow colours, the Milky Way's brightness and the seeing drawing are drawn by eye. The catalogue stops at magnitude 7, so Bortle classes 1 and 2 show too few stars.
+- **Not re-read in T44:** star tales, pronunciations and star patterns for the constellations come from the museum's older files, and the cards show no source for them. Observatory facts rest mostly on Wikipedia, as the source lists show.
+- **M102** is disputed; the chart follows the lists that place it in Draco.
+- **Milky Way model:** arm shapes beyond the measured part are the same curves carried on. Single stars are random. The colours, brightness and dust clumps are drawn by eye. The sky wall is worked out from the model and is not a photograph.
+- **Rotation lab** treats the disc as a ball and uses one halo shape, so its best fit (about 900 billion Suns) is a teaching figure and differs from the published 725 billion.
+- **Cosmic year** assumes a circular orbit at one speed and leaves the arms where they are today.
+- **Gaia's fourth data set** came out on 2 December 2026; the figures here predate it. Several distances and widths rest on Wikipedia, as the source lists show.
+
+### Solar System, Orbits and the Frost Line
+- **Orbits are simple two-body sums.** The planets matched a known equinox, the Mars opposition of October 2020 and Pluto in July 2015. Halley's Comet is right near its 1986 return and drifts decades away from it; it is shown only from 1950 to 2050.
+- **Trojan, Kuiper Belt and Oort Cloud dots** are illustrations. Asteroid-belt dots use real distances but evenly spread directions.
+- **Three dates rest on Wikipedia alone or with one other page:** Venera 7, Mariner 9, Hayabusa's return. JAXA's own feature page gives July 2010 for Hayabusa where other sources give 13 June.
+
+### Sources and tools to watch
+- **The Strasbourg data centre (VizieR, CDS)** could not be reached on 27 December, directly or through Firecrawl.
+- **Wikipedia's own servers refuse this address** (too many requests). Use the Wikipedia tool in Firecrawl; it returns whole articles at once.
+- **passc.net,** the old Earth Impact Database, is now a gambling site. Never link it; the room uses impact.uwo.ca's Impact Earth database.
+- **Build stages swap materials:** never read `mesh.material.userData` in a ticker; keep a list of the uniforms (this raised an error in the star hall, now fixed).
+
 ## Files we are working on now
 None are half-finished.
 - **Periodic Table:** `periodic-table.html`, `periodic-table-room.js` (hall, views, chart, extra card facts), `elements-room-data.js` (people, history, questions, reaction kinds, sample colours, sources), `element-physics-data.js` (118 rows and the discovery timeline, first made by `scripts/t52/build_elements.py`, names then tidied by hand), `room3d-elements.js`. Still used and unchanged: `station-bench.js`, `bench-chem-data.js`, `element-hazards.js`, `element-discoverers-data.js`, and the flat table, tummy test and card in `script.js`. Links such as `#Fe`, `?mode=tummy` and `#station-bench` still work. The photo slots `element-<name>.jpg` and the discoverers' portraits are as before.
@@ -61,11 +161,6 @@ None are half-finished.
 - **Profile pictures:** `assets/solar/*.webp`, made by `node scripts/t42/shoot_globes.js` from the room's own models. Each profile also has a `solar-<id>.jpg` photo slot (33, listed for the curators).
 - **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
 
-## Open questions for the user
-1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 02 in the briefs, Nobel Prize Hall and Laureate Archive, with its companion room, Failed Experiments and Null Results.
-2. **Mathematics** (17 in the new briefs) has no wing on the site. Where should it go?
-3. **Briefs that are missing or cut off:** Wing 06 Rooms 28 and 29 (never sent); Wing 13 Room 07 (its start is missing); Street Food, Hawker Craft & High-Heat Wok Cookery (stops at "Global street-food and high-heat traditions:"); Wrestling "Alignment Roles & In-Ring Archetypes" (named in the numbering brief, never sent).
-
 ## Where the new briefs' rooms go (decided: keep the 21 wings)
 08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. Merge topics that already have a room (Periodic Table, National Dishes, Mythology, Languages). Never overwrite the rooms now in those slots.
 
@@ -90,60 +185,6 @@ All on 27 Dec 2026.
 - **Both group 3 layouts** give 118 separate places, in the hall and in the flat table.
 - **Models:** bond lengths and angles come out as published: diamond 154 pm and 109.5°, graphite 142 pm and 120°, the sulfur ring 205 pm and 108°, ozone 127.8 pm and 117°.
 - **Both rooms at both widths:** all 118 element cards and all 27 cards of the new room opened with no blank or broken value; every control; all 196 pairs of forms; targets 44 px or taller; contrast at least 4.5:1; all stops reachable; both take-apart models and all five build stages ran; nothing moves under reduced motion.
-
-## What failed, or is not verified
-- **Periodic Table:** weights, melting and boiling points, density and electronegativity come from Wikipedia's list of elements. CIAAW's and NIST's own pages were not read. Ionisation energies, radii and configurations come from the mendeleev package. Sources differ on some melting points and on the electronegativity of about a dozen heavy metals; the page says so. Values for the heaviest elements are predictions and marked as such. First ionisation energy is missing for 109 to 118.
-- **Discovery dates** in the new part of the card come from one Wikipedia timeline and differ from the older credits for about 20 elements. The card says so. The older discovery texts were not re-read.
-- **Samples** are coloured by eye, and every grey metal looks alike. You cannot pick an element by tapping its bay in 3D; the list, the flat table and the chart do that.
-- **Allotropes:** red phosphorus is a chance arrangement and violet phosphorus is shown only as the outline of its cell. Bond lengths of tin and black phosphorus were worked out from the cell. Where no figure was found, the row is left out. Every model is enlarged to fit, so sizes cannot be compared between models. Most facts rest on Wikipedia.
-- **First into Orbit:** rocket shapes, colours and stage lengths are simplified; only total heights are sourced. Shavit uses the height of the later Shavit 2. Nuri's tilt is worked out from its height. No orbit figures were found for Naro-1's satellite, so it has no track. For Dong Fang Hong 1 the height and lap time in the source differ by 1.3 minutes; the card says so. Most facts rest on Wikipedia.
-- **World tracks** leave out the slow drift of real orbits, so later laps are approximate.
-- **Orbital Mechanics:** all sums use round orbits, two bodies and pushes that take no time. Journeys between planets leave out the pull of the planets. The 9.4 km a second for reaching low orbit is a round, unsourced value and the page calls it one. The rocket equation leaves out empty tanks.
-- **Brightest Stars:** brightness from 10 parsecs is worked out without dust, so published figures for far stars (Rigel, Betelgeuse) are brighter; the cards give both. Betelgeuse is set at 150 parsecs, the middle of its range. Sources disagree on when Sirius loses first place. Most facts rest on Wikipedia.
-- **Spectra:** the places of the dark lines are real, but how dark they are is drawn by hand from the descriptions of the classes. Star lives come from the formulas of Hurley, Pols and Tout (2000), run with cosmic-popsynth; a real star of 15 Suns ends smaller and hotter or cooler depending on the model. The star list misses many faint neighbours.
-- **The Strasbourg data centre (VizieR, CDS)** could not be reached on 27 December, directly or through Firecrawl.
-- **Largest Stars:** sizes of giant stars are uncertain and sources disagree; the room shows the range. Surfaces, colours, dust and the inside of the stars are drawn by eye. Most facts rest on Wikipedia, as the source list shows.
-- **Neutron stars:** beams, field lines, cracks and layers are drawn by eye, and the pulsar turns far slower than a real one. Magnet and age use the usual simple formulas, so the Crab comes out about 1,260 years old. Distances of SGR 1806-20 differ between sources; the card gives both. The beat was started and stopped in tests but not listened to.
-- **Build stages swap materials:** never read `mesh.material.userData` in a ticker; keep a list of the uniforms (this raised an error in the star hall, now fixed).
-- **Craft models:** sizes follow published figures for 12 craft. Compton, XRISM, Spitzer, Roman and Gaia's sunshade are sized by eye. Details are simplified.
-- **Air chart:** how far down each kind of light gets is drawn by eye; what is stopped follows NASA.
-- **Chirps** use the simplest formula. The last moments and the ringing are a rough rule, so strengths there are approximate. The sound was started and stopped in tests but not listened to.
-- **Catalogue of waves:** the list on Wikipedia has slips. Three names and one swapped pair of numbers were put right; the masses of GW190425, one mass of GW241011 and the final mass of GW240915_105151 are left out.
-- **Hung mirror** follows the idea of the real suspensions, not a plan.
-- **Wikipedia's own servers refuse this address** (too many requests). Use the Wikipedia tool in Firecrawl; it returns whole articles at once.
-- **Crater shapes** are drawn by hand from published cross-sections, with heights stretched; the movement between stages is an artist's version. The crater maker uses one density of ground and leaves out air and sea.
-- **Crater list:** 18 of 196 craters have no place on the map and 5 have no width, because the sources read gave none. Wikidata refused the last lookups (too many requests). Upper-limit ages are sorted last.
-- **passc.net,** the old Earth Impact Database, is now a gambling site. Never link it; the room uses impact.uwo.ca's Impact Earth database.
-- **Relief in the Lagrange hall** gives the small body 3 parts in 100 of the mass so that all five points can be seen. Paths near L1 and L2 are scaled to fit it.
-- **Lagrange cards:** the spacecraft pictures are simple drawings. NASA and ESA use different words for SOHO's path; the card says so. The dates for Roman, Euclid's arrival, Webb's arrival and Aditya-L1 rest on Wikipedia. The paper on 2020 XL5 was read only as a search excerpt (its site was down).
-- **Simulated gap** settles at about 25 km where the real Keeler Gap is 42 km, because collisions are only a gentle drag. The page says so.
-- **Eta Aquariids:** the peak comes out six hours later than IMO's stated hour, on the same day.
-- **Meteor rates** assume the peak rate all night. The dark-sky limits for town and city are round values. The room shows streaks more often than life does.
-- **Ring brightness** when turned up is drawn by eye; the narrowest rings and the moons are drawn too large. Many facts rest on Wikipedia, as the source lists show.
-- **Scale models:** sizes follow the data, but looks are drawn by eye. Colours of atoms, nuclei and galaxies are invented, and the end points and lines on distance models are thicker than true. Many figures rest on Wikipedia, as the source list shows.
-- **Light crossing the universe** is a plain division (93 billion years if space stood still); the page says so.
-- **Observatory sky:** positions are for the year 2000, about a third of a degree from today's. The Moon is a rough sum, good to about its own width. Skyglow colours, the Milky Way's brightness and the seeing drawing are drawn by eye. The catalogue stops at magnitude 7, so Bortle classes 1 and 2 show too few stars.
-- **Not re-read in T44:** star tales, pronunciations and star patterns for the constellations come from the museum's older files, and the cards show no source for them. Observatory facts rest mostly on Wikipedia, as the source lists show.
-- **M102** is disputed; the chart follows the lists that place it in Draco.
-- **Milky Way model:** arm shapes beyond the measured part are the same curves carried on. Single stars are random. The colours, brightness and dust clumps are drawn by eye. The sky wall is worked out from the model and is not a photograph.
-- **Rotation lab** treats the disc as a ball and uses one halo shape, so its best fit (about 900 billion Suns) is a teaching figure and differs from the published 725 billion.
-- **Cosmic year** assumes a circular orbit at one speed and leaves the arms where they are today.
-- **Gaia's fourth data set** came out on 2 December 2026; the figures here predate it. Several distances and widths rest on Wikipedia, as the source lists show.
-- **Orbits are simple two-body sums.** The planets matched a known equinox, the Mars opposition of October 2020 and Pluto in July 2015. Halley's Comet is right near its 1986 return and drifts decades away from it; it is shown only from 1950 to 2050.
-- **Trojan, Kuiper Belt and Oort Cloud dots** are illustrations. Asteroid-belt dots use real distances but evenly spread directions.
-- **Three dates rest on Wikipedia alone or with one other page:** Venera 7, Mariner 9, Hayabusa's return. JAXA's own feature page gives July 2010 for Hayabusa where other sources give 13 June.
-- **Some wings lean on few sets of data** (Wing 16 has two), so their papers are less varied. All 21 wings still filled a 40-question paper with no repeats when tested.
-- **Terms questions** ("Which term does this describe?") exist for nine wings only.
-- **Impeccable's launcher did not run** in the T40 batch ("Permission denied"), so critique was by hand again. Figma was not used.
-- **12 airports still share the older general hall.** Haneda follows its architects (white hanging roof), not the brief's timber vault.
-- **The catalogue gives 1952 as the B-52's first flight;** the Air Force page says the B-52A flew in 1954. Needs a source.
-- **Speed on real phones and laptops is unknown.** Everything ran on a software graphics card. High graphics was not looked at.
-- **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide.
-- **Contact address:** `policy.html` (`id="project-contact"`) still shows `corrections@[your-domain]`. The owner replaces it before launch.
-- About 960 people in the sport lists have no name in any shared Wikidata label, so they are counted but not listed.
-- `netlify/functions/beam.mjs` expects a `beam-knowledge.json` that is not shipped. Nothing calls it and it is not in the zip.
-- Musicals: 93 longer dossiers and revision notes are not written; 54 of 93 articles are fetched. Makers: 793 people, about 300 with text of their own.
-- `qa/run-all.sh` (about 35 minutes) was not run.
 
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
