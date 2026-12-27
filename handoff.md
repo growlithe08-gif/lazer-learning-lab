@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T56.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T57.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T56):** Lasers of Every Kind with Masers, Optical Cavities and Atomic Clocks (Wing 02, Rooms 29 and 30); The Referee and Officials Room with Sightlines, Reaction Time and Advantage (Wing 06, Rooms 37 and 38); Medicines, Drugs and Treatment Modalities with Pharmacokinetics, Receptor Binding and Therapeutic Windows (Wing 11, Rooms 11 and 12). The approved prompt-audit changes are in `CLAUDE.md` and the project skills. The user asked to **stop and report** after this run. **Next in the queue:** CAF Champions League (Wing 06 Room 28) and the UEFA European Championship (Room 29), briefs in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`; then the rest of brief wing 02, from The Particle Zoo.
+**Finished in this batch (T57): all 19 briefs of the evening of 27 December.** Two new rooms in Wing 10, Watch and Play for eleven sports, halls of their own for every airport hub, the profile-card audit, Michelin, Makers, Moments and the Time Machine, and the two clean-up points. The user asked to **stop and report** after this run. **Next in the queue:** CAF Champions League (Wing 06 Room 28) and the UEFA European Championship (Room 29), briefs in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`; then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -37,6 +37,7 @@ A museum website for students and families that feels made by a professional stu
 | T54 | First twenty mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). **Calculus** (cutting line to tangent, bars, slopes and areas, equal slices, π from Kerala, four endless sums) and **Limits, Power Series and the Gibbs Spike** (ε and δ as a game, power series and their wall, waves, a curve without a slope, Achilles). **Linear Algebra** (a matrix that bends a grid, arrows that do not turn, counting rods, rank, one Gram–Schmidt step) and **Singular Values, Condition Numbers and Least Squares** (turn, stretch, turn; a picture in layers; a wobbling crossing; the Hilbert matrix; a line to fit). **Probability** (Galton board, nine shapes of chance, urns, a square of chances, the tea experiment, a weather chain) and **Base Rates, Averages and Confidence Intervals** (a thousand people and a test, averages that grow bells, intervals that miss, a belief about a coin, twenty useless sweets). **Combinatorics** (seven bridges, teams and podiums, the number triangle in colour, the cheapest net, colouring, random crowds) and **Euler’s Number, Twin Maps and Bottlenecks** (eight solids, a frame with holes, a map and its twin, flow and cut). **Topology** (a strip with an ant and scissors, a square to glue, a sorter for surfaces, seven knots and links, the number of knots) and **Three Moves, Three Colours and Loops** (Reidemeister moves, colouring by hand, crossings to turn over, linking number, loops on a doughnut and a ball). **Logic** (your own sentences with switches and truth tables, all 256 classic arguments, Hilbert’s hotel, sizes of infinity, nine axioms to switch off) and **The Diagonal, the Paradox and the Secret Numbers** (the missing row, a catalogue of catalogues, formulas as numbers and back, Gödel’s sentence and its three conditions). **Algorithms** (five Turing machines, four sorts, shortest ways, halving, the fewest coins, a sorter for hard tasks) and **Halting, Growth and Hard Puzzles** (five kinds of growth, a machine to build, the judge and the contrary program, 3-SAT as clique, vertex cover and subset sum, the 3n + 1 question). **Biochemistry** (a protein motor, twenty side chains, a chain to type and weigh, three pictures of an enzyme, three blockers, EC classes, energy of one sugar) and **Enzyme Speed, Teamwork and Bending Chains** (Michaelis–Menten, noisy measurements, oxygen in blood, a computed map of bends). In At the Table: **Street Food, Hawker Craft and High-Heat Wok Cookery** (put ingredients in the right order, pans and fires, steel against iron, burner power, the journey of the spit) and **Seasoned Steel, Dancing Drops and the Breath of the Wok** (flame, portion and tossing, layers on steel, a drop on a hot plate, smoking oils). In the Wrestling Room: a hall with a ring of true size, jointed toy wrestlers in seven styles, masks, four roles, the five acts on a brass rail and a cut-open floor for falls; match-up builder, crowd curve and fall calculator, 16 cards, 25 wrestlers. 275 cards, 212 people |
 | T55 | **The Hardness Scale** rebuilt as a basalt hall: ten crystals on a ramp that changes from rank to real measurements, a scratch bench for 16 things, the Vickers stamp, a mystery stone, kyanite, superhard materials and the table of 32 materials. New room, **Fracture, Cleavage and Tenacity:** seven minerals split along their true planes, a pull from any side, six ways to give way, crack lengths, the Cullinan split |
 | T56 | **Lasers of Every Kind** rebuilt: a bench where twelve lasers take turns, a doubling crystal, atoms on three or four steps, flashes, an electron slalom, safety classes and all 66 kinds. New: **Masers, Optical Cavities and Atomic Clocks** (two mirrors to move, ammonia maser, atom fountain, box of light, comb, a race of four clocks). New: **The Referee and Officials Room** (13 sports, 108 signals drawn and acted out by a jointed toy official, 76 of them in the exact words of the rule books, crews, tools, duties, a guessing game) and **Sightlines, Reaction Time and Advantage** (offside from the side line, a real reaction test, whistle or wait, the diagonal, a finish camera). New: **Medicines, Drugs and Treatment Modalities** (49 medicines, 9 ways to treat, drawers by ATC letter, name endings, seven ways in) and **Pharmacokinetics, Receptor Binding and Therapeutic Windows** (keys and blockers, the toll at the liver, half-lives, the window, all in made-up units) |
+| T57 | New: **Natural Disasters, Hazard Physics and Preparedness** and **Return-Period Probability, Intensity Scales and Building Resilience** (Wing 10, Rooms 12 and 13). **Simulation Arena:** football, basketball, field hockey, rugby, badminton, tennis, volleyball, cricket, athletics, swimming and judo, with 45 sequences to watch and 32 drills to play on courts of the right size. **Airport Terminal:** 14 more halls, so all 17 hubs have their own; Zurich and San Francisco are new. **Profile audit** with a script. **Michelin:** How the Guide Works and two desks in the hall. **Makers:** 173 new biographies. **Moments:** before and after, original documents. **Time Machine:** The Same Year, 773 sourced entries in ten tracks, two year clocks in the hall |
 
 ## Still open for the user
 **Please check these gaps**
@@ -56,10 +57,13 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **52 of 464 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **54 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
-- ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
+- ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
+- ✅ Eleven sports simulators with Watch and Play (`sports-sim`)
+- ✅ Michelin, Makers, Moments and Time Machine upgrades (`michelin, makers, moments, time-machine`)
+- ✅ Eight-rule profile-card audit with a script (`qa/tools/names_audit.js`)
 - ✅ Planes, tanks and ships: Hangar (`hangar`)
 - ✅ Study Room (`study-room`)
 - ✅ Exam Hall (`exam`)
@@ -342,6 +346,7 @@ A museum website for students and families that feels made by a professional stu
 - ✅ Wrestling Room — Alignment Roles & In-Ring Archetypes (`wrestling.html`) · ✅ Match Pacing Arcs & Safe Breakfall Force Distribution (`wrestling.html`)
 - ✅ The Referee & Officials Room (`referee-room.html`) · ✅ Sightlines, Reaction Latency & Advantage-Window Timing (`sightlines.html`)
 - ✅ Medicines, Drugs & Treatment Modalities (`medicines.html`) · ✅ Pharmacokinetics, Receptor Binding & Therapeutic Window Curves (`pharmacokinetics.html`)
+- ✅ Natural Disasters, Hazard Physics & Preparedness (site wing 10) (`natural-hazards.html`) · ✅ Return-Period Probability, Intensity Scales & Building Resilience (`return-periods.html`)
 
 ### Rooms on the site that no brief covers
 **144 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
@@ -367,7 +372,20 @@ A museum website for students and families that feels made by a professional stu
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Lasers, Officials, Medicines (T56)
+### Latest batch: hazards, simulators, airports, audit, Michelin to Time Machine (T57)
+- **Hazards:** the official pages the brief names (USGS, NOAA, Smithsonian, NEA, SCDF) cannot be opened from this machine. The room links to them, but the facts come from Wikipedia. "Drop, cover and hold on", the family plan and some advice lines carry no source number: they are the brief's own wording. The mangrove and slope tools use toy values. The rooms show no live alerts.
+- **Simulators:** speeds, reaction times and opponents are invented so that every drill can be won. Some measures come from the brief alone, because the page read did not give them: the FIBA backboard, the tennis tramlines, the swimming flags, the hockey circle of 14.63 m. The judo rule on yuko rests on one page. The simulators belong to the arena; the sport rooms link to it.
+- **Airports:** facts come from Wikipedia. Where a page disagrees with itself, the card says so (Incheon's opening, Schiphol's height, Frankfurt's Terminal 3, Sydney's long runway). **The brief says The Orchard opened in 2022; the page says 10 November 2023, and the card follows the page.** San Francisco's double-cantilever roof is modelled from the brief; no page read describes it. The brief asked for Zurich and San Francisco, which the site did not have; New York and Istanbul, which no brief named, got halls as well so that none is left on the general hall. Boards and gates are examples, never live.
+- **B-52:** the exact day of the B-52A's first flight (the brief's 5 August 1954) could not be confirmed, because the Air Force and Boeing pages cannot be opened here. The card gives 15 April 1952 for the prototype and 1954 for the B-52A.
+- **Profile audit, before and after:** 299,968 names in 69 files. Rule 1 (headline) 1, 1: one entry in the women's football list is called only "m" and needs a person to look. Rule 2 (only middle names added) 18, 0. Rule 3 (repeats the headline) 1, 0. Rule 4 (transgender and non-binary people) 0 confirmed, 0; seven entries share a name with someone else and were compared by hand by birth year where there was one; three (two called Fred, one Onyx) have too little to compare. Rule 5: 40 cards got their original script, 84 of the 409 people on room cards still have no second spelling. Rule 6 (empty words) 180, 2; the two left stand for "no such salt" in the chemistry table. Rule 7 (no source) 0, 0. Rule 8 0, 0 on the rooms looked at. People without a shared label in Wikidata: 0 of 308.
+- **Four legal names left for a person to decide:** M. C. Escher, Lord Byron, Neto and Danhausen (initials or titles spelled out).
+- **Michelin:** the first year is given only for guides whose year was read; Brazil and Mexico are missing for that reason. The brief lists value for money among the five questions. The guide's newer pages name harmony of flavours in its place; the room says so. Pages of the guide itself were read as search excerpts, not in full.
+- **Makers:** the 173 texts are short and use only what Wikidata and the archive line state. Eleven dates of passing were corrected by Wikidata. Eichmann stays on 1 June 1962 although Wikidata says 31 May: he died around midnight.
+- **Moments:** Trevithick has no original document, because no page read names one. Röntgen's has no link. Several links to libraries were taken from Wikipedia and could not be opened from here.
+- **The Same Year:** ten tracks, 773 entries. Before 1500 there is little. Dates such as "2nd century" sit in the middle of the period for sorting only. The fourteen World Wonders and the hall's older timeline are left out, because their rows carry no source link.
+- **Found on the way, not changed:** in Constitutions in Force (`law-constitutions-data.js`) all names link to a picture of the flag instead of the article.
+
+### Lasers, Officials, Medicines (T56)
 - **Sources the briefs name that were not read:** NIST and RP Photonics (lasers); World Aquatics, ITF, ICC playing conditions, FIA and the MMA rules (officials); the WHO list itself, the ATC index, PubChem, DrugBank and HSA Singapore (medicines). Those facts come from Wikipedia. Firecrawl's daily credits ran out during the work; they return on 28 December at about 17:00 UTC.
 - **Rule books read directly:** IFAB Law 5, MCC Law 2, FIVB hand signals (**2017 edition**), FIH 2026, IJF January 2026 and three World Rugby signals. **Only read as search excerpts:** FIBA 2024, FIVB rules 2025–2028, World Rugby's other signals, World Boxing (February 2024) and World Athletics (December 2021 edition).
 - **Signals left out because no text was found:** football's advantage, free kick and penalty signals (IFAB shows them only as pictures), the badminton service judge, Olympic wrestling, MMA hand signals, some FIBA signals.
@@ -458,12 +476,10 @@ A museum website for students and families that feels made by a professional stu
 - **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide.
 - **Contact address:** `policy.html` (`id="project-contact"`) still shows `corrections@[your-domain]`. The owner replaces it before launch.
 - **Sport lists:** about 960 people have no name in any shared Wikidata label, so they are counted but not listed.
-- **Beam function:** `netlify/functions/beam.mjs` expects a `beam-knowledge.json` that is not shipped. Nothing calls it and it is not in the zip.
-- **Unwritten texts:** Musicals: 93 longer dossiers and revision notes are not written; 54 of 93 articles are fetched. Makers: 793 people, about 300 with text of their own.
+- **Unwritten texts:** Musicals: 93 longer dossiers and revision notes are not written; 54 of 93 articles are fetched. Makers: 363 people, 358 with a text; the five without one are perpetrators and stand only in the list.
 - **Terms questions** ("Which term does this describe?") exist for nine wings only.
 - **Some wings lean on few sets of data** (Wing 16 has two), so their papers are less varied. All 21 wings still filled a 40-question paper with no repeats when tested.
-- **12 airports still share the older general hall.** Haneda follows its architects (white hanging roof), not the brief's timber vault.
-- **The catalogue gives 1952 as the B-52's first flight;** the Air Force page says the B-52A flew in 1954. Needs a source.
+- **Haneda's hall** follows its architects (white hanging roof), not the brief's timber vault.
 - **Impeccable's launcher did not run** in the T40 batch ("Permission denied"), so critique was by hand again. Figma was not used.
 
 ### First into Orbit, Orbital Mechanics
@@ -520,6 +536,12 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Hazards:** `natural-hazards.html`, `hazards.js`, `hazards-data.js`; **return periods:** `return-periods.*`, `resilience-data.js`; both halls `room3d-hazards.js`; pictures `assets/hazards/`, `assets/resilience/`.
+- **Simulators:** `sport-lab.js` (page part), `sport-lab-core.js` (flight and bodies), `sport-lab-a.js`, `-b.js`, `-c.js` (the sports), `room3d-sportlab.js`, `sports-sim.*`.
+- **Airports:** `room3d-airport-halls.js` (three halls), `room3d-airport-halls2.js` (fourteen), `airport-halls-data.js` (facts and sources), `airport-hubs-data.js`, `airport-hub-scenes.js`.
+- **Name audit:** `qa/tools/names_audit.js` (reads only, prints counts for each rule; `--list 20` shows cases) and `qa/tools/names_audit_wikidata.py` (makes the two optional lists; keep the `gender` one outside the repository).
+- **Michelin:** `station-michelin-guide.js`, desks in `room3d-michelin.js`. **Makers:** texts in `scripts/t54/makers/bios.txt`, shipped in `makers-moments-evergreen-data.js`. **Moments:** `was`, `then`, `orig` in `moments-before-data.js`. **Time Machine:** `station-anchors.js`, `time-anchors-data.js`, clocks in `room3d-time.js`. After a room's history changes, run `node scripts/t54/build_anchors.cjs`.
+- **Beam's function:** `netlify/functions/beam.mjs` now uses `beam-rag.js` and the passages in `/beam-rag/`, like the page does.
 - **Lasers:** `phys-lasers.html`, `lasers-room.js`, `lasers-data.js` (the table of 66 stays in `phys-lasers-data.js`). **Masers:** `masers-clocks.*`, `masers-data.js`. Both halls: `room3d-lasers.js`. Pictures `assets/lasers/`, `assets/masers/`; slots `lasers-<id>.jpg`, `masers-<id>.jpg`.
 - **Officials:** `referee-room.*`, `officials-data.js` (`LLL_SPORTS` holds crews, tools, duties and signals; a pose names two arms from `R3.OFF.A`). **Sightlines:** `sightlines.*`, `sightlines-data.js`. Both halls: `room3d-officials.js`, which uses the jointed figure in `room3d-wrestling.js` (new options `legs` and `sleeve`). Pictures `assets/officials/`, `assets/sight/`.
 - **Medicines:** `medicines.*`, `medicines-data.js`. **Pharmacokinetics:** `pharmacokinetics.*`, `pharmaco-data.js`. Both halls: `room3d-medicines.js`. Pictures `assets/medicines/`, `assets/pharmaco/`.
@@ -578,24 +600,21 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Prompt audit:** proposals 2, 3, 4, 5, 8, 9, 10, 11 and 13 applied, with both copies under `reference/degraded/`, and decisions 14 to 17 in `CLAUDE.md`. Nothing under `~/.claude` was touched.
-- **Briefs filed word for word** in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`.
-- **One room rebuilt, five new** (see T56 above), with 139 picture cards and 55 people.
-- **What's New:** six lines under Week of December 30, 2026.
-- **Names** of the new people were compared with Wikidata, shared and English labels. Eight headlines now carry the better-known form (for example Percy Lavon Julian).
-- **Ledger:** 464 rooms asked for, 52 built.
+- **All 19 briefs** are filed word for word in `qa/briefs/2026-12-27-hazards-simulators-airports-audit-briefs.md` and built (see T57 above). The two clean-up points, the B-52 dates and Beam's missing file, are settled.
+- **What's New:** new lines under Week of December 30, 2026.
+- **Hub texts brought up to date:** Frankfurt (Terminal 2 closed in June 2026, Terminal 3 open), New York (Terminal 6), Istanbul (concourses).
 
 ## What was checked
-All on 27 Dec 2026.
-- **Prompt audit:** 9 files changed, 73 relative links in them, 0 broken.
-- **The six rooms at 1280 and 375 px:** every slider, button and choice; no blank or broken value, 0 script errors, 0 sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on a computer and 313 px on a phone.
-- **3D in all six halls:** all 8 stops reachable, accepted at 375 px, five build stages, the take-apart model, things move, and nothing moves under reduced motion.
-- **Used like a visitor:** sport switch through all 13 sports, search, filters, guessing game, reaction test, whistle or wait, offside.
-- **Looked at:** top, an open card and the end of each page at both widths.
-- **Slot check** on the six pages: 0 leaks. **Labels:** no "bonus" and no "+1" on them. **Duplicate ids:** none in 33 pages.
-- **Numbering:** Wing 02 Rooms 01 to 36, Wing 06 Rooms 01 to 38, Wing 11 Rooms 01 to 12, without a gap. CAF stays Room 28 and the European Championship Room 29.
-- **Untouched:** terms, privacy and cookies pages.
-- **Every page:** 335 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,057 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+All on 27 Dec 2026, at 1280 and 375 px unless noted.
+- **Hazard rooms:** all stops reachable, accepted at 375 px, contrast, targets and frames in order, 0 errors; 19 of 20 names match Wikidata.
+- **Simulators:** 23,000 random attempts without an error, every drill can be won; keys, drag and reset; stops reachable; accepted at 375 px (address `sports-sim.html?sim=tennis`).
+- **Airports:** all 14 new halls looked at from two places; in each all 19 stops can be reached; accepted at 375 px; without WebGL 0 errors on the four pages tried.
+- **Names:** `names_check.js` 0 wrong; cards in Geometry, Street Food and Wrestling: 0 empty fields, 0 weak contrast.
+- **Michelin, Moments, Makers, Time Machine:** every chapter and button, 0 errors, 0 sideways overflow, no duplicate ids, contrast at least 4.5:1; all stops reachable; accepted at 375 px.
+- **Beam:** 50 of 50 questions; the function was tried with a mocked provider.
+- **Photo labels:** 0 leaks on the six pages changed last.
+- **Every page:** 337 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,074 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+- **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
 Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their effect on daily work has not been measured.
@@ -609,11 +628,9 @@ Follow the full wording in `qa/briefs/`, not this summary. The user has allowed 
 0. **Start here:** CAF Champions League (Wing 06 Room 28), then the UEFA European Championship (Room 29). The rooms exist (`caf-champions-league.html`, `euro.html`); their new briefs are in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`.
    Then brief wing 02 from Room 05: The Particle Zoo with Cloud Chambers, Bubble Chambers and Particle Detectors (`qa/briefs/2026-12-25-every-room-briefs.md`, right after Lasers).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
-2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
-3. **Other rooms:** Michelin, Makers and Moments, Time Machine.
-4. **Airports:** three more hubs at a time (12 left), then more hangar machines if wanted.
-5. **Zeus-standard research** for every room's records, with captioned photo slots.
-6. **Backlog:** longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
+2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
+3. **Zeus-standard research** for every room's records, with captioned photo slots.
+4. **Backlog:** longer musicals, page weight (`f1.html` 5.5 MB), real-device test, Sports Arena, Four Seasons room, campus snow, re-rendered page dioramas.
 
 What's New lines go under "Week of December 30, 2026" (`data.js`, `PATCH_NOTES[0]`).
 
