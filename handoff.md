@@ -557,7 +557,7 @@ None are half-finished.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 327 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Every page:** 329 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
 - **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
 - **All twenty-four rooms and the ring hall at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 574 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone (301 px in the Wrestling Room).
 - **3D in all twenty-five halls:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
