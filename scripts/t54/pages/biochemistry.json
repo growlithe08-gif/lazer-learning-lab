@@ -1,0 +1,60 @@
+{
+ "p": "bi",
+ "title": "Biochemistry, Enzymes and Biomolecules",
+ "desc": "Watch a motor made of protein, type a chain of building blocks, block an enzyme in three ways and follow the energy of one sugar.",
+ "lede": "Everything that lives is busy chemistry: cutting, joining, carrying and pumping, millions of times per second, at body temperature and in water.",
+ "sections": [
+  [
+   "chain",
+   "Twenty building blocks",
+   "All proteins are chains of these twenty. Pick one above, or type a chain of your own.",
+   "Grey stands for carbon, red for oxygen, blue for nitrogen and yellow for sulphur."
+  ],
+  [
+   "motor",
+   "A motor of protein",
+   "Protons turn a ring, the ring turns a shaft, and the shaft makes ATP, the fuel of the cell.",
+   "The size of the ring differs from one living thing to another."
+  ],
+  [
+   "fit",
+   "How does an enzyme hold on?",
+   "Three pictures for the same moment. Move the slider and compare.",
+   ""
+  ],
+  [
+   "block",
+   "Three ways to stop an enzyme",
+   "Many medicines and poisons block an enzyme. Compare the curve with and without the blocker.",
+   "The numbers are made up. Each step of the slider adds the same amount."
+  ],
+  [
+   "seven",
+   "Seven kinds of work",
+   "Each enzyme has a number. The first digit says what kind of work it does.",
+   ""
+  ],
+  [
+   "burn",
+   "What one sugar gives you",
+   "Follow a molecule of glucose from your blood to the last bit of carbon dioxide.",
+   "These are the best possible numbers. Real cells get a little less."
+  ]
+ ],
+ "find": "Try enzyme, blood, stomach or Menten",
+ "made": "The motor, ribbons, enzyme and membrane are models, many million times larger than the real ones. The colours are chosen.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "enzyme-kinetics",
+   "Enzyme Speed, Teamwork and Bending Chains"
+  ],
+  [
+   "periodic-table",
+   "Periodic Table"
+  ]
+ ],
+ "data": "biochem-data.js",
+ "scene": "room3d-biochem.js",
+ "script": "biochemistry.js"
+}

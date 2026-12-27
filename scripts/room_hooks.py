@@ -44,6 +44,8 @@ HOOKS = {
  'diagonal-paradox': 'The barber shaves everyone who does not shave himself. Who shaves the barber?',
  'algorithms': 'Think of any number from 1 to 1,000. How many questions does a computer need to find it?',
  'halting-growth': 'One more disc on the tower, and the work doubles. How long would sixty-four discs take?',
+ 'biochemistry': 'There is a motor in your body that turns a hundred times per second. What is it made of?',
+ 'enzyme-kinetics': 'Blood holds on to oxygen in your lungs and lets go in your muscles. How does it know where it is?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

@@ -479,5 +479,53 @@
   "news": [
    "Next door, Halting, Growth and Hard Puzzles compares five kinds of growth, lets you build a two-state machine, shows why no judge of programs can exist and turns one puzzle into three others. With it, the ten mathematics topics each have two rooms. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "biochemistry",
+  "title": "Biochemistry, Enzymes and Biomolecules",
+  "data": "biochem-data.js",
+  "script": "biochemistry.js",
+  "var": "LLL_BIOCHEM",
+  "slot": "biochem",
+  "hook": "There is a motor in your body that turns a hundred times per second. What is it made of?",
+  "sum": "A protein motor turns in a slab of membrane, an enzyme closes round its guest, and a cabinet holds the twenty building blocks of all living things.",
+  "will": [
+   "Type a protein chain and weigh it",
+   "Stop an enzyme in three ways",
+   "Follow the energy of one sugar"
+  ],
+  "art": [
+   "flask",
+   "dna",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "Biochemistry, Enzymes and Biomolecules has a turning ATP motor, a helix and a pleated sheet, a slab of cell membrane and all twenty side chains. Type a chain, block an enzyme in three ways and follow one sugar to its last bit of energy."
+  ]
+ },
+ {
+  "f": "enzyme-kinetics",
+  "title": "Enzyme Speed, Teamwork and Bending Chains",
+  "data": "kinetics-data.js",
+  "script": "enzyme-kinetics.js",
+  "var": "LLL_KINETICS",
+  "slot": "kinetics",
+  "hook": "Blood holds on to oxygen in your lungs and lets go in your muscles. How does it know where it is?",
+  "sum": "Test tubes that fill up to a limit, four parts of haemoglobin that help each other, and a chain that bends only where its atoms have room.",
+  "will": [
+   "Fill an enzyme until it can go no faster",
+   "See how blood unloads oxygen",
+   "Bend a chain and draw its map"
+  ],
+  "art": [
+   "flask",
+   "chart",
+   "heart",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Enzyme Speed, Teamwork and Bending Chains fits the law of Michaelis and Menten to noisy measurements, shows why haemoglobin works in a team, and works out Ramachandran’s map of possible bends from the sizes of the atoms. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

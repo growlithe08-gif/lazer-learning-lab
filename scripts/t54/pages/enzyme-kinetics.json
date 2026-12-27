@@ -1,0 +1,48 @@
+{
+ "p": "ek",
+ "title": "Enzyme Speed, Teamwork and Bending Chains",
+ "desc": "Fill an enzyme until it can go no faster, see how blood unloads oxygen and bend a protein chain until its atoms collide.",
+ "lede": "Why does an enzyme have a top speed? Why does blood give its oxygen to the muscles and not keep it? And how can a chain of thousands of atoms find its shape?",
+ "sections": [
+  [
+   "speed",
+   "More work, more speed, up to a point",
+   "Change the top speed and the liking of the enzyme for its substance. The curve always has the same shape.",
+   "Km is the amount at which the enzyme runs at half its top speed."
+  ],
+  [
+   "line",
+   "The trouble with the straight line",
+   "Eight measurements, each a little off. Fit the curve directly, or turn it into a straight line first. Which comes closer to the truth?",
+   "The true values are 100 for Vmax and 5 for Km."
+  ],
+  [
+   "blood",
+   "How blood lets go",
+   "Myoglobin works alone, haemoglobin has four parts that help each other. See what that does for a muscle.",
+   "Oxygen is measured as pressure: about 100 in the lungs and 20 to 40 in the muscles."
+  ],
+  [
+   "bend",
+   "Bend the chain",
+   "Turn the two hinges and watch the map. Red lines show atoms that come too close.",
+   "The map is worked out in your browser from bond lengths and the sizes of the atoms. It is not a copy."
+  ]
+ ],
+ "find": "Try Hill, muscle or Ramachandran",
+ "made": "The curves, test tubes, haemoglobin and chain are models. The measurements in the second part are made up at random.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "biochemistry",
+   "Biochemistry, Enzymes and Biomolecules"
+  ],
+  [
+   "periodic-table",
+   "Periodic Table"
+  ]
+ ],
+ "data": "kinetics-data.js",
+ "scene": "room3d-kinetics.js",
+ "script": "enzyme-kinetics.js"
+}

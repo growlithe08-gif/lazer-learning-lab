@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Biochemistry, Enzymes and Biomolecules has a turning ATP motor, a helix and a pleated sheet, a slab of cell membrane and all twenty side chains. Type a chain, block an enzyme in three ways and follow one sugar to its last bit of energy.",
+      "Next door, Enzyme Speed, Teamwork and Bending Chains fits the law of Michaelis and Menten to noisy measurements, shows why haemoglobin works in a team, and works out Ramachandran’s map of possible bends from the sizes of the atoms. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Algorithms, Computability and Complexity runs five Turing machines on a paper tape, sorts bars in four ways, finds shortest routes the way Edsger Dijkstra did, and sorts tasks by how hard they are. Twelve people stand behind it, from al-Khwarizmi and Ada Lovelace to Andrew Yao.",
       "Next door, Halting, Growth and Hard Puzzles compares five kinds of growth, lets you build a two-state machine, shows why no judge of programs can exist and turns one puzzle into three others. With it, the ten mathematics topics each have two rooms. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Logic, Set Theory and Foundations reads your own sentences and lights a lamp when they are true, tests all 256 classic arguments and shows a counterexample when one fails, runs Hilbert’s hotel and lets you switch off any of the nine axioms.",

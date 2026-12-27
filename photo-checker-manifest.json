@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T12:05:04.000Z",
+ "generatedAt": "2026-12-27T14:17:24.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17356,
+  "required": 17384,
   "found": 0,
-  "missing": 17356,
+  "missing": 17384,
   "invalid": 0,
   "planned": 0
  },
@@ -67,6 +67,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Biochemistry, Enzymes and Biomolecules": {
+   "total": 19,
+   "found": 0,
+   "missing": 19,
+   "invalid": 0,
+   "planned": 0
+  },
   "Calculus, Limits and Infinite Series": {
    "total": 14,
    "found": 0,
@@ -99,6 +106,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Enzyme Speed, Teamwork and Bending Chains": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -216625,6 +216639,370 @@
    "status": "missing",
    "acceptedPaths": [
     "halting-sum.jpg"
+   ]
+  },
+  {
+   "path": "biochem-helix.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A spiral staircase (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-helix.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-helix.jpg"
+   ]
+  },
+  {
+   "path": "biochem-sheet.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A pleated skirt (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-sheet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-sheet.jpg"
+   ]
+  },
+  {
+   "path": "biochem-insulin.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "The first protein that could be read (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-insulin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-insulin.jpg"
+   ]
+  },
+  {
+   "path": "biochem-myoglobin.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "The first protein in three dimensions (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-myoglobin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-myoglobin.jpg"
+   ]
+  },
+  {
+   "path": "biochem-haemoglobin.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Four that work together (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-haemoglobin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-haemoglobin.jpg"
+   ]
+  },
+  {
+   "path": "biochem-fold.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Guessing the shape by computer (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-fold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-fold.jpg"
+   ]
+  },
+  {
+   "path": "biochem-yeast.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Life without life (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-yeast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-yeast.jpg"
+   ]
+  },
+  {
+   "path": "biochem-lock.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Lock, key and glove (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-lock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-lock.jpg"
+   ]
+  },
+  {
+   "path": "biochem-seven.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Seven kinds of helpers (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-seven.jpg"
+   ]
+  },
+  {
+   "path": "biochem-catalase.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A bubble machine (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-catalase.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-catalase.jpg"
+   ]
+  },
+  {
+   "path": "biochem-pepsin.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "At home in acid (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-pepsin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-pepsin.jpg"
+   ]
+  },
+  {
+   "path": "biochem-carbonic.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "As fast as it gets (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-carbonic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-carbonic.jpg"
+   ]
+  },
+  {
+   "path": "biochem-amylase.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Bread turns sweet (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-amylase.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-amylase.jpg"
+   ]
+  },
+  {
+   "path": "biochem-membrane.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A wall of fat (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-membrane.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-membrane.jpg"
+   ]
+  },
+  {
+   "path": "biochem-sugar.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Same sugar, different chain (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-sugar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-sugar.jpg"
+   ]
+  },
+  {
+   "path": "biochem-dna.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "The recipe book (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-dna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-dna.jpg"
+   ]
+  },
+  {
+   "path": "biochem-krebs.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A wheel that never stands still (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-krebs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-krebs.jpg"
+   ]
+  },
+  {
+   "path": "biochem-atp.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "A motor of protein (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-atp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-atp.jpg"
+   ]
+  },
+  {
+   "path": "biochem-mitchell.jpg",
+   "section": "Biochemistry, Enzymes and Biomolecules",
+   "subject": "Nobody believed him (one photograph, this subject only)",
+   "exhibit": "Biochemistry, Enzymes and Biomolecules",
+   "folder": "(site root)",
+   "filename": "biochem-mitchell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biochem-mitchell.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-law.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "More, but not for ever (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-law.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-law.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-turnover.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "Lazy and hasty enzymes (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-turnover.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-turnover.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-double.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "The straight line that misleads (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-double.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-double.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-hill.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "The S-shaped curve (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-hill.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-hill.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-bohr.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "Give more where it is needed (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-bohr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-bohr.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-models.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "All at once or one by one? (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-models.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-models.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-switch.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "A handle on the outside (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-switch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-switch.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-peptide.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "A stiff plate (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-peptide.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-peptide.jpg"
+   ]
+  },
+  {
+   "path": "kinetics-map.jpg",
+   "section": "Enzyme Speed, Teamwork and Bending Chains",
+   "subject": "The map from Madras (one photograph, this subject only)",
+   "exhibit": "Enzyme Speed, Teamwork and Bending Chains",
+   "folder": "(site root)",
+   "filename": "kinetics-map.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "kinetics-map.jpg"
    ]
   },
   {

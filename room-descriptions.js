@@ -300,6 +300,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Five curves race upwards, a small box always switches itself off, and one puzzle dresses up as three others.",
     youWill: ["Build a machine with two states", "Outwit a judge of programs", "Turn a puzzle into a party, a museum and a sum"]
   },
+  "biochemistry.html": {
+    wing: 2, title: "Biochemistry, Enzymes and Biomolecules",
+    summary: "A protein motor turns in a slab of membrane, an enzyme closes round its guest, and a cabinet holds the twenty building blocks of all living things.",
+    youWill: ["Type a protein chain and weigh it", "Stop an enzyme in three ways", "Follow the energy of one sugar"]
+  },
+  "enzyme-kinetics.html": {
+    wing: 2, title: "Enzyme Speed, Teamwork and Bending Chains",
+    summary: "Test tubes that fill up to a limit, four parts of haemoglobin that help each other, and a chain that bends only where its atoms have room.",
+    youWill: ["Fill an enzyme until it can go no faster", "See how blood unloads oxygen", "Bend a chain and draw its map"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

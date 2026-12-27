@@ -153,3 +153,5 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 .hg-cl li{padding:10px 14px;border-radius:12px;background:#1b2740;border-left:5px solid #7cc9a0}
 .hg-cl li.no{border-left-color:#ff6a4a}
 .hg-cl b.y{color:#9ee0bd}.hg-cl b.n{color:#ffab8a;font-weight:500}
+.bi-chain{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0 4px}
+.bi-chain span{min-width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.86rem;color:#14100a}
