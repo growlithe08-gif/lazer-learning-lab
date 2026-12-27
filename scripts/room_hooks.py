@@ -15,7 +15,8 @@ HOOKS = {
  'gravitational-waves': 'In 2015 two black holes shook a detector by less than the width of a proton. How can anyone measure that?',
  'cosmos-largest-stars': 'One star was called the largest of all until someone measured its distance again. It shrank by almost half. How does a star shrink on paper?',
  'neutron-stars': 'In 1967 a student found a signal from space that beat like a clock. Her team called it LGM-1, for little green men. What was it?',
- 'cosmos-brightest-stars': 'Sirius shines at magnitude \u22121.46, the brightest star in the night sky. Which 93 stars follow it?',
+ 'cosmos-brightest-stars': 'Put all bright stars at the same distance, and Sirius drops from first place to sixteenth. Which star takes over?',
+ 'stellar-spectra': 'Hidden in every star’s light is a pattern of dark lines, like a bar code. What does it give away?',
  'cosmos-first-orbital-launches': 'Sputnik 1 reached orbit on 4 October 1957. Which countries followed on rockets of their own?',
  # 02 Matter, Physics & Chemistry
  'periodic-table': 'Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?',

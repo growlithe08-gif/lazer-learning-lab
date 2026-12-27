@@ -165,6 +165,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A dark bay where a pulsar sweeps its beams like a lighthouse, with a chart of 2,799 real pulsars, a magnetar and a neutron star that comes apart.",
     youWill: ["Hear famous pulsars beat", "Make your own pulsar and find its place on the chart", "Squeeze a star until it becomes a neutron star"]
   },
+  "cosmos-brightest-stars.html": {
+    wing: 1, title: "The Brightest Stars",
+    summary: "A long, dark hall where twenty stars hang on brass rails, each as deep in the hall as it is far away. One switch slides them all to the same distance.",
+    youWill: ["Find out which bright stars are near and which are powerful", "Compare the light of any two stars", "See which stars rise above your home"]
+  },
+  "stellar-spectra.html": {
+    wing: 1, title: "Stellar Spectra and the Hertzsprung–Russell Diagram",
+    summary: "A staircase of glass carries 7,005 real stars, hot to the left and bright at the top. Round it stand a prism, ten rainbows and Annie Jump Cannon’s desk.",
+    youWill: ["Turn a star’s temperature and watch its dark lines change", "Follow a star from birth to its end", "Name a mystery spectrum"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Brightest Stars is rebuilt as a long hall where twenty stars hang as deep as they are far away. One switch slides them all to the same distance: Deneb and Rigel swell up, and Sirius drops from first place to sixteenth.",
+      "Below the hall you can compare the light of any two stars, carry a star away until it fades, and see which bright stars rise at your latitude. Three double stars go round each other, and Clark’s telescope of 1862 comes apart.",
+      "A new room next door, Stellar Spectra and the Hertzsprung–Russell Diagram, has a staircase of glass with 7,005 real stars on it, a prism that takes sunlight apart and Annie Jump Cannon’s desk.",
+      "In the new room you can turn a star’s temperature and watch its rainbow change, follow a star from birth to its end and name a mystery spectrum. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Largest Stars is rebuilt as a round hall lit by the star in its middle. Choose one of twelve giants, see it cut open and boiling, and draw the paths of our planets right across it. A small model shows how Betelgeuse dimmed behind its own dust.",
       "Nobody knows the size of a giant star exactly, so the room shows every published figure side by side, from the lowest to the highest. You can also work out a size from a star’s light and heat. The list of 348 large stars now has search and sorting.",
       "A new room next door, Pulsars, Magnetars and Neutron Stars, has a pulsar that sweeps its beams like a lighthouse, a neutron star above a city, a cracked magnetar and Jocelyn Bell’s aerials of 1967.",

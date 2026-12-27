@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-26T19:06:06.000Z",
+ "generatedAt": "2026-12-27T01:06:52.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 15985,
+  "required": 16018,
   "found": 0,
-  "missing": 15985,
+  "missing": 16018,
   "invalid": 0,
   "planned": 0
  },
@@ -200,10 +200,24 @@
    "invalid": 0,
    "planned": 0
   },
+  "Stellar Spectra and the Hertzsprung–Russell Diagram": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Telescopes in Space": {
    "total": 17,
    "found": 0,
    "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Brightest Stars": {
+   "total": 21,
+   "found": 0,
+   "missing": 21,
    "invalid": 0,
    "planned": 0
   },
@@ -211977,6 +211991,435 @@
    "status": "missing",
    "acceptedPaths": [
     "neutron-double.jpg"
+   ]
+  },
+  {
+   "path": "bright-sirius.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Sirius (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-sirius.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-sirius.jpg"
+   ]
+  },
+  {
+   "path": "bright-canopus.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Canopus (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-canopus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-canopus.jpg"
+   ]
+  },
+  {
+   "path": "bright-alpha-cen.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Alpha Centauri (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-alpha-cen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-alpha-cen.jpg"
+   ]
+  },
+  {
+   "path": "bright-arcturus.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Arcturus (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-arcturus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-arcturus.jpg"
+   ]
+  },
+  {
+   "path": "bright-vega.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Vega (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-vega.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-vega.jpg"
+   ]
+  },
+  {
+   "path": "bright-capella.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Capella (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-capella.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-capella.jpg"
+   ]
+  },
+  {
+   "path": "bright-rigel.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Rigel (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-rigel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-rigel.jpg"
+   ]
+  },
+  {
+   "path": "bright-procyon.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Procyon (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-procyon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-procyon.jpg"
+   ]
+  },
+  {
+   "path": "bright-achernar.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Achernar (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-achernar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-achernar.jpg"
+   ]
+  },
+  {
+   "path": "bright-betelgeuse.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Betelgeuse (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-betelgeuse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-betelgeuse.jpg"
+   ]
+  },
+  {
+   "path": "bright-hadar.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Hadar (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-hadar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-hadar.jpg"
+   ]
+  },
+  {
+   "path": "bright-altair.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Altair (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-altair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-altair.jpg"
+   ]
+  },
+  {
+   "path": "bright-acrux.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Acrux (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-acrux.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-acrux.jpg"
+   ]
+  },
+  {
+   "path": "bright-aldebaran.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Aldebaran (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-aldebaran.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-aldebaran.jpg"
+   ]
+  },
+  {
+   "path": "bright-antares.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Antares (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-antares.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-antares.jpg"
+   ]
+  },
+  {
+   "path": "bright-spica.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Spica (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-spica.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-spica.jpg"
+   ]
+  },
+  {
+   "path": "bright-pollux.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Pollux (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-pollux.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-pollux.jpg"
+   ]
+  },
+  {
+   "path": "bright-fomalhaut.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Fomalhaut (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-fomalhaut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-fomalhaut.jpg"
+   ]
+  },
+  {
+   "path": "bright-deneb.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Deneb (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-deneb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-deneb.jpg"
+   ]
+  },
+  {
+   "path": "bright-mimosa.jpg",
+   "section": "The Brightest Stars",
+   "subject": "Mimosa (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-mimosa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-mimosa.jpg"
+   ]
+  },
+  {
+   "path": "bright-sun.jpg",
+   "section": "The Brightest Stars",
+   "subject": "The Sun (one photograph, this subject only)",
+   "exhibit": "The Brightest Stars",
+   "folder": "(site root)",
+   "filename": "bright-sun.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bright-sun.jpg"
+   ]
+  },
+  {
+   "path": "spectral-o.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class O (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-o.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-o.jpg"
+   ]
+  },
+  {
+   "path": "spectral-b.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class B (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-b.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-b.jpg"
+   ]
+  },
+  {
+   "path": "spectral-a.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class A (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-a.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-a.jpg"
+   ]
+  },
+  {
+   "path": "spectral-f.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class F (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-f.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-f.jpg"
+   ]
+  },
+  {
+   "path": "spectral-g.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class G (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-g.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-g.jpg"
+   ]
+  },
+  {
+   "path": "spectral-k.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class K (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-k.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-k.jpg"
+   ]
+  },
+  {
+   "path": "spectral-m.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Class M (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-m.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-m.jpg"
+   ]
+  },
+  {
+   "path": "spectral-lty.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Classes L, T and Y (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-lty.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-lty.jpg"
+   ]
+  },
+  {
+   "path": "spectral-dwarfs.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "The main sequence (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-dwarfs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-dwarfs.jpg"
+   ]
+  },
+  {
+   "path": "spectral-giants.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Red giants (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-giants.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-giants.jpg"
+   ]
+  },
+  {
+   "path": "spectral-supergiants.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "Supergiants (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-supergiants.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-supergiants.jpg"
+   ]
+  },
+  {
+   "path": "spectral-whites.jpg",
+   "section": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "subject": "White dwarfs (one photograph, this subject only)",
+   "exhibit": "Stellar Spectra and the Hertzsprung–Russell Diagram",
+   "folder": "(site root)",
+   "filename": "spectral-whites.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "spectral-whites.jpg"
    ]
   },
   {
