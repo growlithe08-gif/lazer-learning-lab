@@ -36,21 +36,325 @@ A museum website for students and families that feels made by a professional stu
 | T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
 
 ## Still open for the user
-**Questions to answer**
-1. **Go-ahead for the next batch.** Suggested: Number Theory, Primes and Modular Arithmetic, with its companion room on the sieve, Euclid's algorithm and the Chinese remainder lattice (Wing 02, after the last room there).
-2. **Order of the new briefs.** They arrived together. Suggested order: Number Theory, Algebra, Geometry, Calculus, Biochemistry, Street Food, Wrestling, then back to the Wing 02 rooms that still wait (The Hardness Scale is next in the older list).
-
-**Briefs to send again**
-3. **Wing 06 Rooms 28 and 29:** never sent.
-4. **Wing 13 Room 07:** the start is missing.
+**Please check these gaps**
+1. **Rooms without a brief:** many rooms on the site were never named in any brief. They are listed under "Rooms on the site that no brief covers" below, by wing. Wings 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 and 21 are nearly empty of briefs under their own site numbers.
+2. **Wing 06 Rooms 28 and 29** (CAF Champions League and the European Championship): never sent.
+3. **Linear Algebra, Matrices and Vector Spaces** (brief wing 17, Room 05): the nine other maths rooms were sent again on 27 December, this one was not. The earlier version is complete and will be used.
+4. **Media, Information Literacy and Archival Preservation** (brief wing 19, Room 10): its companion is named in the introduction but has no text of its own.
+5. **Doubles:** some briefs ask for a topic that already has a finished room (Periodic Table again in brief wing 13; Solar System, Stars, Telescopes and Spaceflight in brief wing 15). They will be merged into the finished rooms, as decided, unless the user says otherwise.
 
 **Only the owner can do these**
-5. **Contact address:** replace `corrections@[your-domain]` in `policy.html` before launch.
-6. **Photos:** the curators' `.jpg` files are only on the user's computer. The Nobel hall now lists one portrait slot for each of the 1,028 laureates (`laureate-<name>.jpg`).
-7. **Repository:** GitHub reports it as public. Only the owner can change that, if it is not wanted.
-8. **Real devices:** try the site on a phone and a laptop. Every test so far ran on a software graphics card.
+6. **Contact address:** replace `corrections@[your-domain]` in `policy.html` before launch.
+7. **Photos:** the curators' `.jpg` files are only on the user's computer.
+8. **Repository:** GitHub reports it as public. Only the owner can change that, if it is not wanted.
+9. **Real devices:** try the site on a phone and a laptop. Every test so far ran on a software graphics card.
 
-**Settled by the new briefs:** Mathematics goes in Wing 02. Street Food and the Wrestling roles brief have been sent in full.
+**Settled:** Mathematics goes in Wing 02. The Biochemistry brief of 27 December replaces the one whose start was missing (brief wing 13, Room 07). Street Food and the Wrestling roles brief are complete. **The user has allowed work to continue from batch to batch without asking (27 December).** Order: the maths rooms, Biochemistry, Street Food, Wrestling, then the remaining briefs from Wing 02 onward, the landing page last.
+
+## Every brief so far, and what is built
+<!-- ledger start -->
+✅ built and checked, ⬜ still to build. **18 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+
+**Built from earlier briefs that carry no room number**
+- ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
+- ✅ Planes, tanks and ships: Hangar (`hangar`)
+- ✅ Study Room (`study-room`)
+- ✅ Exam Hall (`exam`)
+- ✅ Solar System (also Wing 15 Room 01) + Orbits, Gaps and the Frost Line (`solar-system, solar-orbits`)
+- ✅ The Milky Way (`milky-way`)
+- ✅ The Observatory (`observatory`)
+- ✅ Scale of the Universe (`cosmic-scale-universe`)
+- ✅ Questboard, World Museum, Library, Musicals theatre (`questboard, gallery, library, musicals`)
+- ✅ Campus Walk and Map, 21 wing entrances, Zoo, Grand Atrium
+
+**Brief wing 01**
+- 05 ✅ Meteor Showers (`cosmos-meteor-showers.html`) · ✅ Planetary Rings & Shepherd Moons (`planetary-rings.html`)
+- 06 ✅ Impact Craters on Earth (`cosmos-impact-craters.html`) · ✅ Lagrange Points & Halo Orbits (`lagrange-points.html`)
+- 07 ✅ Telescopes in Space (`cosmos-space-telescopes.html`) · ✅ Gravitational Waves & Interferometers (`gravitational-waves.html`)
+- 08 ✅ The Largest Stars (`cosmos-largest-stars.html`) · ✅ Pulsars, Magnetars & Neutron Stars (`neutron-stars.html`)
+- 09 ✅ The Brightest Stars (`cosmos-brightest-stars.html`) · ✅ Stellar Spectra & The Hertzsprung–Russell Diagram (`stellar-spectra.html`)
+- 10 ✅ First into Orbit (`cosmos-first-orbital-launches.html`) · ✅ Orbital Mechanics & Hohmann Transfers (`orbital-mechanics.html`)
+
+**Brief wing 02**
+- 01 ✅ Periodic Table (`periodic-table.html`) · ✅ Allotropes & Crystal Lattices (`allotropes-lattices.html`)
+- 02 ✅ Nobel Prize Hall & Laureate Archive (`nobel-science-history.html`) · ✅ Failed Experiments & Null Results (`failed-experiments.html`)
+- 03 ⬜ The Hardness Scale · ⬜ Fracture, Cleavage & Tenacity
+- 04 ⬜ Lasers of Every Kind · ⬜ Masers, Optical Cavities & Atomic Clocks
+- 05 ⬜ The Particle Zoo · ⬜ Cloud Chambers, Bubble Chambers & Particle Detectors
+- 06 ⬜ Units of Measurement · ⬜ Dimensional Analysis & Unit Conversion Failures
+- 07 ⬜ Refractive Indices · ⬜ Metamaterials, Cloaking & Negative Refraction
+- 08 ⬜ Heat Capacities · ⬜ Phase Transitions, Latent Heat & Supercooling
+- 09 ⬜ Thermal Conductivity · ⬜ Superfluidity, Cryogenics & Absolute Zero
+- 10 ⬜ Elements in Earth's Crust · ⬜ Goldschmidt Geochemical Classification & Ore Deposits
+
+**Brief wing 03**
+- 01 ⬜ Wildlife Institute · ⬜ Animal Locomotion & Biomechanics
+- 02 ⬜ Animals A–Z · ⬜ Animal Camouflage, Mimicry & Warning Signals
+- 03 ⬜ Animal profile · ⬜ Sensory Worlds & Animal Perception (Umwelt)
+- 04 ⬜ Fossil Files · ⬜ Taphonomy, Lagerstätten & How Fossils Form
+- 05 ⬜ The Lost Worlds · ⬜ Mass Extinctions & Post-Crisis Recoveries
+- 06 ⬜ The Fastest Animals · ⬜ Drag, Reynolds Number & Streamlining in Nature
+- 07 ⬜ The Heaviest Land Mammals · ⬜ Square–Cube Law & Megafaunal Scaling Limits
+- 08 ⬜ The Largest Birds · ⬜ Hollow Bones, Air Sacs & Avian Flight Mechanics
+- 09 ⬜ The Largest Fish · ⬜ Buoyancy, Swim Bladders & Cartilaginous Lift
+
+**Brief wing 04**
+- 01 ⬜ The Innovation Archive · ⬜ Patents, Priority Disputes & Independent Co-Invention
+- 02 ⬜ Fact or Fiction · ⬜ Primary Sources, Hoaxes & How Claims Get Checked
+- 03 ⬜ Interdisciplinary Lab · ⬜ Systems Feedback Loops & Emergent Complexity
+- 04 ⬜ Arcade & Fighting Game Classics Hall · ⬜ CRT Raster Displays, Scanlines & Sprite Hardware
+- 05 ⬜ Transistor Counts · ⬜ Photolithography, EUV Optics & Silicon Cleanrooms
+- 06 ⬜ Best-Selling Game Consoles · ⬜ Cartridges, Optical Discs & Flash Storage in Consoles
+- 07 ⬜ Best-Selling Video Games · ⬜ Game Engines, Physics Loops & Frame Pacing
+- 08 ⬜ The Best-Selling Mobile Phones · ⬜ Cellular Generations, Base Stations & Handover Physics
+- 09 ⬜ The Largest Technology Companies · ⬜ Subsea Fibre Cables, Data Centres & Internet Exchange Points
+- 10 ⬜ A Timeline of Programming Languages · ⬜ Compilers, Interpreters & Virtual Machines
+
+**Brief wing 05**
+- 01 ⬜ 195 Country Research Logs · ⬜ Sovereignty, Microstates & International Recognition Criteria
+- 02 ⬜ The Atlas Comparison Lab · Compare Countries · ⬜ Map Projections, Area Distortion & The Tissot Indicatrix
+- 03 ⬜ World Map · ⬜ Prime Meridians, Geodetic Datums & How Earth Gets Gridded
+- 04 ⬜ Global Breadth · ⬜ Sampling Bias, Geographic Balance & How Global Datasets Skew
+- 05 ⬜ Research Log · ⬜ Archival Citation Trails, Revisions & Primary Evidence Logs
+- 06 ⬜ The World Discovery Challenge · ⬜ Spaced Repetition, Retrieval Practice & The Testing Effect
+- 07 ⬜ Land Borders · ⬜ Enclaves, Exclaves, Condominiums & Tripoints
+- 08 ⬜ Capitals by Population · ⬜ Planned Capitals, Split Seats & Capital Relocations
+- 09 ⬜ Highest and Lowest Points · ⬜ Hypsometry, Vertical Datum & How Elevations Get Measured
+- 10 ⬜ Time Zones by Country · ⬜ Solar Time, Equation of Time & The International Date Line
+- 11 ⬜ Festivals Around the World · ⬜ Lunisolar, Solar & Lunar Calendars and How Festival Dates Drift
+- 12 ⬜ Halloween: Traditions, Characters, Films & Music · ⬜ Cross-Quarter Days, Harvest Thresholds & Autumn Lantern Customs
+- 13 ⬜ Lunar New Year & the Twelve Animals · ⬜ Sexagenary Cycles, Heavenly Stems & Earthly Branches
+- 14 ⬜ Mid-Autumn Festival: Chang’e, Hou Yi & the Moon · ⬜ Harvest Moons, Ecliptic Tilt & Autumn Moonrise Timing
+- 15 ⬜ Holi: the Festival of Colours · ⬜ Natural Botanical Pigments, Mordants & Dye Chemistry
+- 16 ⬜ Obon: the Festival of the Ancestors · ⬜ Traditional Timber Lanterns, Paper Screens & Night-River Optics
+- 17 ⬜ Día de los Muertos: the Day of the Dead · ⬜ Cut-Paper Craft, Natural Marigold Pigments & Tiered Altar Geometry
+- 18 ⬜ Hanukkah: the Festival of Lights · ⬜ Olive-Oil Lamps, Wicks & Capillary Flame Physics
+- 19 ⬜ Smithsonian Virtual Museum · ⬜ Open-Access Museum Digitization, 3D Photogrammetry & Provenance Standards
+
+**Brief wing 06**
+- 01 ⬜ Simulation Arena · ⬜ Sports Analytics, Expected Goals (xG) & Win-Probability Models
+- 02 ⬜ Cross-Sport Glossary · ⬜ Scoring Systems, Tiebreakers & Tournament Brackets
+- 03 ⬜ Venues Atlas · ⬜ Stadium Acoustics, Retractable Roofs & Bowl Sightlines
+- 04 ⬜ The Olympic Games · ⬜ Photo-Finish Slit Cameras, Electronic Timing & False-Start Sensors
+- 05 ⬜ FIFA World Cup · ⬜ Footballs, Panel Aerodynamics & Knuckleball Wake Physics
+- 06 ⬜ Premier League · ⬜ Goal-Line Technology, Semi-Automated Offside & Multi-Camera Optical Tracking
+- 07 ⬜ La Liga · ⬜ Positional Play (Juego de Posición), Pressing Traps & Half-Space Geometry
+- 08 ⬜ Serie A · ⬜ Catenaccio, Libero Sweepers & Rest-Defence Marking
+- 09 ⬜ Bundesliga · ⬜ Gegenpressing, Vertical Transition Speed & 50+1 Club Governance
+- 10 ⬜ Ligue 1 · ⬜ Youth Academies, Clairefontaine Development & Player Export Pipelines
+- 11 ⬜ English Football League · ⬜ Promotion, Relegation & The Football Pyramid Economics
+- 12 ⬜ NBA · ⬜ Shot-Clock Geometry, Three-Point Spacing & Salary-Cap Aprons
+- 13 ⬜ MLB · ⬜ Pitch Design, Seam-Shifted Wake & Statcast Ball-Flight Physics
+- 14 ⬜ NFL · ⬜ Route Trees, Coverage Shells & Clock-Management Math
+- 15 ⬜ NHL · ⬜ Ice-Sheet Refrigeration, Skate-Blade Glide & Slapshot Flex Physics
+- 16 ⬜ Tennis · ⬜ Court Surfaces, Restitution Coefficients & String-Bed Snapback Physics
+- 17 ⬜ Cricket: T20 World Cup and IPL · ⬜ Swing Bowling, Pitch Deterioration & Duckworth–Lewis–Stern (DLS) Resource Math
+- 18 ⬜ World Boxing Championship · ⬜ Punch Biomechanics, Glove Padding & 10-Point Must Scoring Math
+- 19 ⬜ Professional Wrestling Hall · ⬜ Ring-Mat Spring Suspension, Bump Force Distribution & Match-Structure Pacing
+- 20 ⬜ UFC Championship Room · ⬜ Takedown Leverage, Joint-Lock Torque & Unified Rules Judging
+- 21 ⬜ Athlete Registry · ⬜ Name Authority Control, Transliteration & Cross-Language Entity Resolution
+- 22 ⬜ Field Hockey World Cups · ⬜ Water-Based Synthetic Turf, Bow-Curve Sticks & Drag-Flick Mechanics
+- 23 ⬜ UEFA Champions League · ⬜ Swiss-Model League Phases, Coefficient Seeding & Away-Goals Abolition
+- 24 ⬜ UEFA Europa League · ⬜ Two-Legged Knockout Ties, Extra-Time Fatigue & Squad Rotation Math
+- 25 ⬜ UEFA Conference League · ⬜ Coefficient Redistribution, National-Association Pathways & Cross-Border Fixture Travel
+- 26 ⬜ Copa Libertadores · ⬜ High-Altitude Stadiums, Air Density & South American Knockout Travel
+- 27 ⬜ AFC Champions League Elite · ⬜ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue
+- 30 ⬜ Copa América · ⬜ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations
+- 31 ⬜ Africa Cup of Nations · ⬜ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat
+- 32 ⬜ AFC Asian Cup · ⬜ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers
+- 33 ⬜ WNBA Championship · ⬜ Basketball Size-6 vs. Size-7 Ball Physics, Arc Geometry & WNBA Collective Bargaining Structure
+- 34 ⬜ EuroLeague · ⬜ FIBA vs. NBA Court Geometry, Goaltending Rules & Final Four Single-Weekend Variance
+- 35 ⬜ World Chess Championship · ⬜ Elo Rating Math, Time-Control Increment Curves & Opening-Tree Transpositions
+- 36 ⬜ Continental Champions · ⬜ Intercontinental Club Brackets, Calendar-Year vs. Split-Season Alignment & Confederation Slot Math
+
+**Brief wing 07**
+- 01 ⬜ People Registry · ⬜ Biographical Dates, Old Style vs. New Style Calendars & Lifespan Verification
+- 02 ⬜ In Memoriam · ⬜ Obituaries, Archival Necrologies & How Historical Legacies Get Reassessed
+- 03 ⬜ Makers and Moments — All Weeks of 2026 · ⬜ ISO 8601 Week Numbering, Leap Weeks & Annual Editorial Ledgers
+- 04 ⬜ Makers of the Moment · ⬜ Peer Review, Preprint Servers & How Contemporary Research Gets Verified
+- 05 ⬜ Moments in the Making · ⬜ Time Capsules, Contemporary Collecting & Archiving Living History
+- 06 ⬜ Weekly Makers and Moments · ⬜ Editorial Fact-Checking, Errata Ledgers & Weekly Release Cadence
+- 08 ⬜ Mythical Creatures of the World · ⬜ Composite Anatomy, Fossil Bones & How Mythical Beasts Were Reconstructed
+- 07 ⬜ Accessibility, Empathy & Culture Lab · ⬜ Contrast Ratios, Tactile Paving & Universal Design Standards
+- 09 ⬜ Folklore & Fairy Tales Around the World · ⬜ Tale-Type Indexing (ATU), Motif Numbers & Oral Transmission Drift
+- 10 ⬜ Languages & Writing Systems of the World · ⬜ Decipherment, Bilingual Stelae & Lost-Script Cryptanalysis
+
+**Brief wing 08 → site wing 8**
+- 01 ⬜ The Story Museum · ⬜ Narrative Architecture, Frame Tales & Non-Linear Story Structures
+- 02 ⬜ Literary Classics & Great Books · ⬜ Literary Translation, Meter Preservation & Competing Editions
+- 03 ⬜ Poetry, Verse Forms & Poetics · ⬜ Acoustic Prosody, Quantitative vs. Stress Meter & Tone-Pattern Verse
+- 04 ⬜ Drama, Theatre & Stage Traditions · ⬜ Stage Acoustics, Proscenium Sightlines & Revolving-Stage Mechanics
+- 05 ⬜ Philosophy & History of Ideas · ⬜ Formal Logic, Syllogisms & Thought-Experiment Structure
+- 06 ⬜ Children's Literature & Illustrated Books · ⬜ Picture-Book Page Turns, Gutter Geometry & Woodblock/Lithograph Colour Separation
+- 07 ⬜ Comics, Manga & Graphic Novels · ⬜ Panel Closure, Reading Direction & Screentone Halftone Physics
+- 08 ⬜ Essays, Letters, Diaries & Non-Fiction Prose · ⬜ Paper-Making, Rag Pulp, Iron-Gall Ink & Archival Letterfolding
+- 09 ⬜ Reference Works, Encyclopedias & Libraries · ⬜ Classification Schemes, Card Catalogues & Knowledge-Tree Architecture
+- 10 ⬜ Speculative, Science Fiction & Mystery Traditions · ⬜ Locked-Room Geometry, Fair-Play Clue Graphs & Scientific Extrapolation
+
+**Brief wing 09 → site wing 9**
+- 01 ⬜ National Dishes of the World · ⬜ Maillard Browning, Caramelization & Simmer-Emulsion Kitchen Physics
+- 02 ⬜ Spices, Herbs & Aromatic Trade Routes · ⬜ Volatile Essential Oils, Fat vs. Water Solubility & Tempering (Tadka / Tumis) Physics
+- 03 ⬜ Fermented Foods, Pickles & Preservation Traditions · ⬜ Water Activity (a_w), Salt Brines & Lactic-Acid pH Thresholds
+- 04 ⬜ Breads, Flatbreads & Staple Grains of the World · ⬜ Gluten Networks, Starch Gelatinization & Clay-Oven Hearth Heat
+- 05 ⬜ Tea, Coffee, Cacao & Botanical Infusions · ⬜ Extraction Yield, Grind-Size Surface Area & Water Mineral Buffering
+- 06 ⬜ Noodles, Pasta & Dumplings of the World · ⬜ Alkaline Kansui Salts, Extrusion Dies & Pleated Wrapper Steam Physics
+- 07 ⬜ Street Food, Hawker Centres & Night Markets · ⬜ Wok Hei Burner Flux, Exhaust Plumes & Communal Stall Acoustics
+- 08 ⬜ Sweets, Confectionery & Pastry Craft · ⬜ Sucrose Phase Diagrams, Chocolate Polymorphs & Laminated Butter Layers
+- 09 ⬜ Kitchen Tools, Vessels & Cooking Hearths · ⬜ Thermal Conductivity, Volumetric Heat Capacity & Radiative Hearth Geometry
+- 10 ⬜ Dining Customs, Tableware & Shared Meals · ⬜ Chopstick Lever Mechanics, Ceramic Glazes & Communal Serving Geometry
+
+**Brief wing 10 → site wing 20**
+- 01 ⬜ World Music Atlas & Musical Instruments · ⬜ Hornbostel–Sachs Classification, Resonator Bodies & Harmonic Overtones
+- 02 ⬜ Scales, Tuning Systems & Musical Intervals · ⬜ The Pythagorean Comma, Wolf Fifths & Well-Temperament Circulations
+- 03 ⬜ Rhythm, Meter & Time Cycles Around the World · ⬜ Polyrhythm, Euclidean Pulse Spacing & Timeline Bell Patterns
+- 04 ⬜ Musical Notation, Scores & Graphic Systems · ⬜ Pitch-vs.-Time Grids, Tablature Fingerings & Engraved Score Legibility
+- 05 ⬜ Vocal Traditions, Choirs & Oral Song · ⬜ Vocal Tract Formants, Overtone Filtering & Choir Intonation Locking
+- 06 ⬜ Recording Formats, Microphones & Studio Acoustics · ⬜ Polar Pickup Patterns, Room RT60 Decay & Analog-to-Digital Sampling
+- 07 ⬜ Dance, Movement & Choreographic Traditions · ⬜ Labanotation, Centre-of-Mass Turning Physics & Floor-Spring Biomechanics
+- 08 ⬜ Electronic Music, Synthesizers & Digital Audio · ⬜ Subtractive Filters, FM Sidebands & MIDI Serial Protocol Timing
+- 09 ⬜ Film Scores, Sound Design & Foley Craft · ⬜ Optical Soundtracks, Timecode Frame Sync & Acoustic Foley Pit Surfaces
+- 10 ⬜ Concert Halls, Opera Houses & Architectural Acoustics · ⬜ Schroeder Diffusers, Early Decay Time (EDT) & Lateral Energy Fraction
+
+**Brief wing 11 → site wing 14**
+- 01 ⬜ World Painting & Masterworks Gallery · ⬜ Mineral Pigments, Binders, Ground Preparation & Infrared Underdrawing
+- 02 ⬜ Sculpture, Carving & Cast Bronze Traditions · ⬜ Lost-Wax Bronze Casting, Piece-Mould Metallurgy & Stone Tool Marks
+- 03 ⬜ Printmaking, Woodblock, Etching & Lithography · ⬜ Matrix Polarity, Registration Marks (Kentō) & Ink-Film Transfer Physics
+- 04 ⬜ Ceramics, Porcelain & Kiln Traditions · ⬜ Clay Vitrification, Reduction Firing & Glaze Chemistry (Seger Cones & Celadon Iron)
+- 05 ⬜ Textiles, Weaving, Dyeing & Dress Traditions · ⬜ Loom Shed Geometry, Warp/Weft Interlacements & Resist-Dye Diffusion
+- 06 ⬜ Architecture, Structural Systems & Sacred Spaces · ⬜ Catenary Thrust Lines, Timber Joinery (Dougong / Kigumi) & Passive Tropical Ventilation
+- 07 ⬜ Photography, Optics & Darkroom History · ⬜ Aperture Diffraction, Silver-Halide Characteristic Curves & Scheimpflug Tilt-Shift Optics
+- 08 ⬜ Calligraphy, Typography & Book Arts · ⬜ Punchcutting, Movable Type Metallurgy & Grid Proportion Systems
+- 09 ⬜ Glasswork, Mosaics & Stained Glass · ⬜ Soda–Lime–Silica Viscosity, Gold-Ruby Nanoparticles & Tessera Tilt Optics
+- 10 ⬜ Design, Industrial Craft & Everyday Objects · ⬜ Ergonomic Grip Geometry, Draft Angles & Injection-Mould Parting Lines
+
+**Brief wing 12 → site wing 2**
+- 01 ⬜ Classical Mechanics, Motion & Forces · ⬜ Free-Body Diagrams, Non-Inertial Frames & Coriolis Deflection
+- 02 ⬜ Thermodynamics, Heat Engines & Entropy · ⬜ Maxwell–Boltzmann Speed Distributions, Statistical Microstates & Maxwell's Demon
+- 03 ⬜ Electricity, Magnetism & Maxwell's Equations · ⬜ Waveguides, Impedance Matching & Hertzian Dipole Radiation
+- 04 ⬜ Optics, Waves & Photonics · ⬜ Thin-Film Interference, Bragg Gratings & Total Internal Reflection in Optical Fibres
+- 05 ⬜ Quantum Mechanics, Wavefunctions & Atomic Structure · ⬜ Bell Inequalities, Entanglement & Quantum Decoherence Scales
+- 06 ⬜ Relativity, Spacetime & Gravitation · ⬜ Gravitational Redshift, Satellite Clock Synchronization & LIGO Interferometry
+- 07 ⬜ Nuclear, Particle Physics & The Standard Model · ⬜ Cloud Chambers, Magnetic Track Curvature & Binding Energy per Nucleon
+- 08 ⬜ Condensed Matter, Semiconductors & Superconductivity · ⬜ Bravais Crystal Lattices, Brillouin Zones & Cooper-Pair Flux Pinning
+- 09 ⬜ Fluid Mechanics, Turbulence & Aerodynamics · ⬜ Boundary-Layer Separation, Kutta–Joukowski Circulation & Kolmogorov Energy Cascades
+- 10 ⬜ Acoustics, Vibrations & Resonance · ⬜ Chladni Nodal Plates, Driven Damped Q-Factors & Acoustic Metamaterial Bandgaps
+
+**Brief wing 13 → site wing 2**
+- 01 ⬜ Periodic Table & Chemical Elements · ⬜ Aufbau Orbital Filling, Relativistic Heavy-Element Shifts & Island-of-Stability Nuclear Shells
+- 02 ⬜ Chemical Bonding, VSEPR Shapes & Molecular Symmetry · ⬜ Molecular Orbital Diagrams, Hybridization Limits & Point-Group Character Tables
+- 03 ⬜ Chemical Reactions, Kinetics & Equilibrium · ⬜ Transition-State Theory, Activation Barriers & Catalytic Reaction Coordinates
+- 04 ⬜ Acids, Bases, pH & Electrochemistry · ⬜ Titration Buffer Regions, Pourbaix Stability Diagrams & Nernst Half-Cell Potentials
+- 05 ⬜ Organic Chemistry, Functional Groups & Synthesis · ⬜ Stereochemistry, Cahn–Ingold–Prelog Priority & Retrosynthetic Disconnection
+- 06 ⬜ Analytical Chemistry, Spectroscopy & Chromatography · ⬜ Michaelis–Menten Enzyme Kinetics, Allosteric Cooperativity & Ramachandran Backbone Angles
+- 07 ⬜ Biochemistry, Enzymes & Biomolecules · ⬜ Michaelis–Menten Kinetics, Allosteric Cooperativity & Ramachandran Angles
+- 08 ⬜ Polymers, Materials Chemistry & Alloys · ⬜ Binary Phase Diagrams, Lever-Rule Microstructures & Glass-Transition (T_g) Viscoelasticity
+- 09 ⬜ Atmospheric, Environmental & Geochemistry · ⬜ Henry's Law Gas Partitioning, Carbonate Buffering & Radiometric Decay Clocks
+- 10 ⬜ Green Chemistry, Catalysis & Sustainable Processes · ⬜ Atom Economy, E-Factor Waste Accounting & Supercritical Fluid Phase Envelopes
+
+**Brief wing 14 → site wing 3 and 11**
+- 01 ⬜ Cell Biology, Organelles & Microscopy · ⬜ Abbe Diffraction Limit, Fluorescence Stokes Shifts & Cryo-EM Resolution
+- 02 ⬜ Genetics, DNA Replication & Gene Regulation · ⬜ Genetic Code Redundancy, Wobble Pairing & Epigenetic Chromatin Remodelling
+- 03 ⬜ Evolution, Natural Selection & Phylogenetics · ⬜ Hardy–Weinberg Equilibrium, Genetic Drift & Molecular-Clock Calibration
+- 04 ⬜ Microbiology, Viruses & Immunology · ⬜ Baltimore Viral Classification, V(D)J Recombination & Herd-Immunity Thresholds
+- 05 ⬜ Botany, Plant Physiology & Photosynthesis · ⬜ C3, C4 & CAM Carbon Fixation, RuBisCO Photorespiration & Cohesion–Tension Xylem Sap
+- 06 ⬜ Zoology, Animal Physiology & Comparative Anatomy · ⬜ Countercurrent Heat & Gas Exchange, Kleiber's Metabolic Scaling & Circulatory Circuit Topology
+- 07 ⬜ Ecology, Biomes & Food Webs · ⬜ Lindeman's 10% Trophic Transfer, Lotka–Volterra Predator–Prey Cycles & Island Biogeography
+- 08 ⬜ Neurobiology, Neurons & Sensory Systems · ⬜ Hodgkin–Huxley Action Potentials, Nernst–Goldman Membrane Potentials & Saltatory Myelination
+- 09 ⬜ Developmental Biology, Morphogenesis & Regeneration · ⬜ French-Flag Morphogen Gradients, Turing Reaction–Diffusion Patterns & Hox Colinearity
+- 10 ⬜ Palaeontology, Fossilization & Deep-Time Life · ⬜ Taphonomic Preservation Bias, Biostratigraphic Index Fossils & Mass-Extinction Selectivity
+
+**Brief wing 15 → site wing 1**
+- 01 ✅ Solar System, Planets & Small Bodies (`solar-system.html`) · ✅ Keplerian Orbital Elements, Kirkwood Resonances & Frost-Line Condensation (`solar-orbits.html`)
+- 02 ⬜ Stars, Stellar Evolution & The H–R Diagram · ⬜ Hydrostatic Equilibrium, p–p Chain vs. CNO Cycle & Chandrasekhar Degeneracy
+- 03 ⬜ Galaxies, Large-Scale Structure & Cosmology · ⬜ Friedmann Expansion Equations, Cosmic Microwave Background Acoustic Peaks & Rotation-Curve Dark Matter
+- 04 ⬜ Exoplanets, Astrobiology & Habitability · ⬜ Transit Photometry Depth, Radial-Velocity Doppler Wobble & Transmission Spectroscopy
+- 05 ⬜ Telescopes, Observatories & Multi-Wavelength Astronomy · ⬜ Angular Resolution (1.22 λ / D), Adaptive-Optics Wavefronts & Radio Baseline Interferometry
+- 06 ⬜ Spaceflight, Rockets & Orbital Mechanics · ⬜ Tsiolkovsky Mass Ratios, Hohmann vs. Bi-Elliptic Transfers & Oberth Burn Geometry
+- 07 ⬜ Constellations, Sky Cultures & Celestial Navigation · ⬜ Axial Precession, Spherical-Triangle Sight Reduction & Star-Compass Azimuths
+- 08 ⬜ Timekeeping, Calendars & Astronomical Cycles · ⬜ Equation of Time, Metonic Intercalation & Atomic Caesium Hyperfine Transitions
+- 09 ⬜ Eclipses, Transits & Celestial Mechanics · ⬜ Saros Cycles, Lunar-Node Inclination (5.145°) & Umbral–Antumbral Cone Geometry
+- 10 ⬜ Space Weather, Magnetospheres & Aurorae · ⬜ Parker Spiral Solar Wind, Magnetopause Pressure Balance & Forbidden-Line Auroral Emissions
+
+**Brief wing 16 → site wing 10**
+- 01 ⬜ Plate Tectonics, Earthquakes & Fault Systems · ⬜ P- and S-Wave Travel-Time Curves, Moment Magnitude (M_w) Scaling & Elastic Rebound
+- 02 ⬜ Volcanoes, Magma Systems & Igneous Rocks · ⬜ Bowen's Reaction Series, Silica-Chain Viscosity & Plinian Column Buoyancy
+- 03 ⬜ Minerals, Crystals & Gemology · ⬜ Mohs Relative Scratch Scaling, Bragg X-Ray Diffraction & Pleochroic Birefringence
+- 04 ⬜ Atmosphere, Weather Systems & Meteorology · ⬜ Geostrophic Wind Balance, Clausius–Clapeyron Moisture Scaling & Skew-T Thermodynamic Soundings
+- 05 ⬜ Oceans, Currents & Marine Geology · ⬜ Ekman Spiral Transport, Thermohaline Overturning & Deep-Water vs. Shallow-Water Wave Dispersion
+- 06 ⬜ Rivers, Glaciers & Landform Geomorphology · ⬜ Hjulström Sediment Thresholds, Meander Sinuosity & Glen's Flow Law for Glacial Ice
+- 07 ⬜ Climate Systems, Paleoclimate & Carbon Cycles · ⬜ Milankovitch Orbital Forcing, Radiative Equilibrium (T_e) & Ice-Core δ¹⁸O Thermometry
+- 08 ⬜ Soil Science, Pedology & Nutrient Cycles · ⬜ USDA Soil-Texture Triangles, Cation Exchange Capacity (CEC) & Nitrogen-Fixation Stoichiometry
+- 09 ⬜ Hydrology, Groundwater & Watersheds · ⬜ Darcy's Law Hydraulic Conductivity, Confined vs. Unconfined Drawdown & Rational-Method Urban Runoff
+- 10 ⬜ Natural Hazards, Remote Sensing & Earth Observation · ⬜ NDVI Spectral Reflectance, InSAR Phase-Unwrapping Deformation & Tsunami Shallow-Water Celerity
+
+**Brief wing 17 → site wing 2 (user, 27 Dec)**
+- 01 ⬜ Number Theory, Primes & Modular Arithmetic · ⬜ Sieve of Eratosthenes, Euclidean Algorithm Bézout Coefficients & Chinese Remainder Lattice
+- 02 ⬜ Algebra, Equations & Abstract Structures · ⬜ Cayley Group Multiplication Tables, Polynomial Discriminants & Galois Solvability by Radicals
+- 03 ⬜ Geometry, Symmetry & Non-Euclidean Spaces · ⬜ Gaussian Curvature (K = κ_1 κ_2), Parallel-Postulate Models & Wallpaper Symmetry Groups
+- 04 ⬜ Calculus, Limits & Infinite Series · ⬜ Epsilon–Delta Limits, Taylor Radius of Convergence & Fourier Partial-Sum Gibbs Overshoot
+- 05 ⬜ Linear Algebra, Matrices & Vector Spaces · ⬜ Singular Value Decomposition (U Σ V^T), Condition Numbers & Least-Squares Projection
+- 06 ⬜ Probability, Statistics & Inference · ⬜ Bayes' Theorem Base-Rate Trees, Central Limit Convolution & Confidence-Interval Coverage
+- 07 ⬜ Combinatorics, Graph Theory & Networks · ⬜ Euler Characteristic (V − E + F = 2), Planar Duals & Max-Flow Min-Cut Networks
+- 08 ⬜ Topology, Knots & Manifolds · ⬜ Reidemeister Moves, Tricolourability & Fundamental Group Loops
+- 09 ⬜ Logic, Set Theory & Foundations of Mathematics · ⬜ Cantor Diagonalization, Russell's Paradox & Gödel Arithmetization
+- 10 ⬜ Algorithms, Computability & Complexity · ⬜ Turing Machine State Tapes, Asymptotic Growth Curves & NP-Completeness Reductions
+
+**Brief wing 18 → site wing 12 and 4**
+- 01 ⬜ Mechanical Engineering, Simple Machines & Mechanisms · ⬜ Involute Gear Tooth Profiles, Four-Bar Grashof Linkages & Cam Dwell Kinematics
+- 02 ⬜ Civil Engineering, Bridges & Geotechnical Foundations · ⬜ Beam Bending Moment Diagrams, Soil Consolidation Settlement & Suspension Cable Catenaries
+- 03 ⬜ Electrical Engineering, Circuits & Power Grids · ⬜ Three-Phase Phasor Balance, Transformer Impedance & High-Voltage Transmission Losses
+- 04 ⬜ Computer Architecture, Digital Logic & Microprocessors · ⬜ Ripple-Carry vs. Carry-Lookahead Adders, Pipelined Hazards & Cache Associativity
+- 05 ⬜ Control Systems, Robotics & Mechatronics · ⬜ PID Feedback Damping, Denavit–Hartenberg Arm Kinematics & Kalman State Estimation
+- 06 ⬜ Aerospace Engineering, Flight & Propulsion · ⬜ Brayton Turbofan Bypass Ratios, Breguet Range Equation & Stability Axes (Roll, Pitch, Yaw)
+- 07 ⬜ Chemical & Process Engineering · ⬜ McCabe–Thiele Distillation Trays, Shell-and-Tube LMTD Heat Exchangers & CSTR vs. PFR Residence Times
+- 08 ⬜ Biomedical Engineering, Prosthetics & Medical Imaging · ⬜ Beer–Lambert X-Ray Attenuation, Larmor MRI Precession & Pulse-Echo Ultrasound Impedance
+- 09 ⬜ Telecommunications, Information Theory & Wireless Networks · ⬜ Shannon–Hartley Channel Capacity, Hamming Error-Correction Parity & OFDM Subcarrier Orthogonality
+- 10 ⬜ Energy Systems, Renewables & Grid Storage · ⬜ Shockley–Queisser Bandgap Limits, Betz Wind-Rotor Ceiling & Round-Trip Storage Efficiency
+
+**Brief wing 19 → site wing 8, 13, 17 and 21**
+- 01 ⬜ World Philosophy, Ethics & Epistemology · ⬜ Valid vs. Sound Syllogisms, Epistemic Justification Loops & Normative Decision Matrices
+- 02 ⬜ World Religions, Sacred Texts & Ritual Architecture · ⬜ Sacred-Space Orientation Geometry, Acoustic Reverberation & Manuscript Transmission Lineages
+- 03 ⬜ World Literature, Poetics & Narrative Forms · ⬜ Prosodic Meter Systems, Narrative Focalization & Oral-Formulaic Memory Architecture
+- 04 ⬜ World History, Historiography & Primary Sources · ⬜ Archival Provenance Chains, Radiocarbon vs. Documentary Cross-Dating & Source Corroboration Matrices
+- 05 ⬜ Archaeology, Excavation & Material Culture · ⬜ Harris Matrix Stratigraphy, Typological Seriation & Lidar Sub-Canopy Survey
+- 06 ⬜ Linguistics, Writing Systems & World Languages · ⬜ Articulatory Vowel Trapezoids, Comparative Sound Laws & Grapheme-to-Phoneme Script Taxonomy
+- 07 ⬜ Law, Constitutions & Civic Institutions · ⬜ Separation-of-Powers Checks, Burden-of-Proof Standards & Proportional vs. Majoritarian Seat Allocation
+- 08 ⬜ Economics, Trade Networks & Monetary Systems · ⬜ Comparative Advantage Opportunity Ratios, Quantity Equation (M V = P Y) & Double-Entry Balance-Sheet Clearing
+- 09 ⬜ Cartography, Map Projections & Urban Geography · ⬜ Tissot's Indicatrix Distortion Ellipses, Geodetic Datums (WGS 84 vs. SVY21) & Urban Central-Place Hexagons
+- 10 ⬜ Media, Information Literacy & Archival Preservation · ⬜ Signal vs. Noise, Metadata Schemas and Preservation (named in the introduction only)
+
+**At the Table, vinyl and wrestling**
+- ⬜ At the Table — Wine Styles, Service & Production-to-Cellar Pipeline · ⬜ Tannin–Protein Binding, Acid–Fat Cutting & Residual-Sugar Balance
+- ⬜ At the Table — Cheese Families, Affinage & Board Pairing · ⬜ Casein Coagulation, Rennet vs. Acid Curds & Rind Flora Ripening
+- ⬜ At the Table — Fermented Drinks: Beer, Cider, Perry, Mead, Rice Wines & Kombucha · ⬜ Parallel Multiple Fermentation (Kōji / Nuruk / Qū) vs. Single-Step Sugar Fermentation
+- ⬜ At the Table — Distilled Spirits, Fortified Hybrids, Liqueurs & Bitters · ⬜ Pot-Still Congener Retention vs. Column-Still Rectification & Charred-Oak Extraction
+- ⬜ At the Table — Tea, Coffee & Bean-to-Bar Chocolate Flights · ⬜ Polyphenol Oxidation, Maillard Roast Curves & Cocoa-Butter Polymorphs
+- ⬜ At the Table — Luxury Tasting Flights, Pasture-Raised & Age-Transformed Craft · ⬜ Fatty-Acid Melting Curves, Dry-Aging Enzymatic Proteolysis & Glutamate × Inosinate Umami Synergy
+- ⬜ At the Table — Fermented Condiments & Umami Pantry · ⬜ Halophilic Proteolysis, Acetic-Acid Acetobacter Oxidation & Glutamate–Salt Balance
+- ⬜ Wing 10 · Music — Vinyl Records, Turntables & Physical Playback Formats · ⬜ RIAA Equalization Curve, 45°/45° Stereo Groove Modulation & Inner-Groove Distortion
+- ⬜ Wrestling Room — Regional Ring Lineages · ⬜ Two-Out-of-Three Falls, Round-Clock Recovery & Kayfabe Heat-Cycle Geometry
+- ⬜ At the Table — Street Food, Hawker Craft & High-Heat Wok Cookery · ⬜ Wok Seasoning, Leidenfrost Cushioning & Wok Hei Pyrolysis
+- ⬜ Wrestling Room — Alignment Roles & In-Ring Archetypes · ⬜ Match Pacing Arcs & Safe Breakfall Force Distribution
+
+### Rooms on the site that no brief covers
+**146 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
+- **06 Sports & Champions (2):** CAF Champions League (Room 28); European Championship (Room 29)
+- **07 People & Legacies (3):** The Oldest People Ever Verified; The Moonwalkers; Time Person of the Year
+- **08 Library, Language & Connections (7):** Virtual Dictionary; Quotes; The Connections Institute; Discovery Crossroads; The Best-Selling Books; The Most Spoken Languages; Christmas Characters & Santa’s Reindeer
+- **09 At the Table (8):** The Five Flavour Profiles & Culinary Pairing Lab; Cultural Culinary Routes; Coffee Producers; Wine Producers; Cocoa Production by Country; Rice Production by Country; Potato Production by Country; The Scoville Scale
+- **10 Earth, Oceans & Climate (11):** Astral Earth; Summits Above 8,000 Metres; The Seven Summits; Islands of the World; Longest River Systems; Great Lakes of the World; Deserts of the World; The Five Oceans; The Deepest Trenches; Great Earthquakes; The Largest Volcanic Eruptions
+- **11 Human Body, Mind & Medicine (9):** Conditions & Diseases; Psychology & Cognitive Illusions Lab; The Bones of the Skeleton; Hormones of the Body; Causes of Death Worldwide; Life Expectancy by Country; Child Mortality; Doctors per Person; The Largest Hospitals
+- **12 Engineering, Aviation & Megastructures (9):** Hangar Registry; Aircraft & Airlines; Airline Alliances; The Architecture Archive; Airport Atlas; The Tallest Buildings; The Longest Suspension Bridges; The Longest Tunnels; The Tallest Dams
+- **13 Time Machine & Chronicles (9):** Chronicle Corridor; Parallel Histories; The Oldest Cities; The Oldest Universities; The Largest Cities in History; The Far Future; The Longest-Reigning Monarchs; The Oldest Buildings Still Standing; The Pyramids of Egypt
+- **14 Visual Arts & World Museum of Antiquities (10):** Record Prices for Paintings; The Most-Visited Art Museums; The Largest Art Museums; The Tallest Statues; Record Prices for Sculptures; Record Prices for Photographs; Stolen Paintings; Giant Stones of the Ancient World; The Pyramids of Egypt; The Paintings of Vermeer
+- **15 Screen, Awards & Prizes (21):** Academy Awards Complete Ledger; The Screen Archive; Awards Ceremony Archive; 30 Awards; Eight Awards Rooms; Eight Awards; Historical Awards Research; 2026 Awards Category Research; Active Award Categories; 30 remaining awards; Awards Gap Ledger; Actor & Critics Choice 2025–2026; Award Categories; Awards Coverage Desk; Awards Inventory Explorer; Awards provenance & catalogue QA; Booker Prize; International Booker Prize; Golden Globes 2024–2026; Oscars & BAFTA Film 2024–2025; Pritzker Architecture Prize
+- **16 Conquerors, Empires & Military History (10):** Conquerors, Empires & Great Campaigns; Military Vehicles & Forces; The Largest Empires; The Deadliest Wars; Armed Forces of the World; Battles by Casualties; Military Spending; Aircraft Carriers in Service; The Nuclear-Armed States; The Arms Trade
+- **17 Global Brands & Industry (10):** Iconic Global Companies; Economic Sciences Time Gallery; Global Brands Hall; The World’s Stock Exchanges; The Largest Banks; Money of the World; The Oldest Companies; The Most Valuable Brands; The Largest Companies by Revenue; Trillion-Dollar Companies
+- **18 Destinations & Journeys (9):** Wonders of the World; Expedition Route Studio; Global Expeditions; Global Learning Journeys; Destinations Atlas: Parks, Aquariums, Zoos & Cruise Lines; The Most Visited Countries; The Most Visited Museums; The Most Visited Cities; World Heritage in Danger
+- **19 Motorsport, Cycling & Endurance (9):** Circuit of the Americas; Mexico City Grand Prix 2026; Lights Out & Pit Stop Challenge; MotoGP World Championship; MotoGP Heritage Paddock; World Rally Championship; Tour de France; Giro d'Italia; Vuelta a España
+- **20 Music, Theatre & Performing Arts (10):** Broadway Design Gallery; Tony Awards 2025–2026; 2026 Latin Grammy Categories; Soundtrack, Classical & Film Score Listening Room; Best-Selling Albums; Best-Selling Singles; Highest-Grossing Concert Tours; The Best-Selling Music Artists; The Longest-Running Broadway Shows; Christmas Songs
+- **21 Laws, Treaties & World Order (9):** Alliances; The Peace Laureates Hall; Independence Days; Constitutions of the World; International Courts; Members of the United Nations; The Rome Statute; The UN Security Council; Members of the European Union
+<!-- ledger end -->
 
 ## Limits
 **Every limit known today, grouped by room. The ones from the latest batch come first.** Bold words name the limit.
@@ -179,7 +483,7 @@ None are half-finished.
 - **Orbits, Gaps and the Frost Line:** `solar-orbits.html`, `solar-orbits.js`, `kirkwood-data.js` (1,620 real asteroid distances), `room3d-orbits.js`.
 - **Shared by both:** `solar-kepler.js` (planet places 1800 to 2050 from JPL elements), `room3d-globes.js` (painted globes, rings, lumpy bodies; reuse these for later astronomy rooms), `solar-room.css`, plus the T41 kit (`room3d-quiet.js`, `quiet-panel.js`, `quiet-rooms.css`).
 - **Profile pictures:** `assets/solar/*.webp`, made by `node scripts/t42/shoot_globes.js` from the room's own models. Each profile also has a `solar-<id>.jpg` photo slot (33, listed for the curators).
-- **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). `2026-12-27-nobel-maths-biochem-streetfood-wrestling-briefs.md` (Nobel, done; Number Theory, Algebra, Geometry, Calculus, Biochemistry, Street Food, Wrestling roles). All in `qa/briefs/`.
+- **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). `2026-12-27-nobel-maths-biochem-streetfood-wrestling-briefs.md` (Nobel, done; Number Theory, Algebra, Geometry, Calculus, Biochemistry, Street Food, Wrestling roles), `2026-12-27-maths-second-set-briefs.md` (Probability, Combinatorics, Topology, Logic, Algorithms). All in `qa/briefs/`.
 
 ## Where the new briefs' rooms go (decided: keep the 21 wings)
 08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. Merge topics that already have a room (Periodic Table, National Dishes, Mythology, Languages). Never overwrite the rooms now in those slots.

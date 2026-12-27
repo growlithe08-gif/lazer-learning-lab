@@ -1,0 +1,63 @@
+# Writes the ledger of every brief into handoff.md, between the two marks. Add a finished room to DONE, then run: python3 scripts/t54/brief_ledger.py
+import re,sys,html
+sys.path.insert(0,'scripts');import campus_map as C
+DONE={ # words from the brief's title -> page
+'Meteor Showers':'cosmos-meteor-showers','Planetary Rings':'planetary-rings','Impact Craters':'cosmos-impact-craters','Lagrange Points':'lagrange-points','Telescopes in Space':'cosmos-space-telescopes','Gravitational Waves & Interferometers':'gravitational-waves','The Largest Stars':'cosmos-largest-stars','Pulsars, Magnetars':'neutron-stars','The Brightest Stars':'cosmos-brightest-stars','Stellar Spectra':'stellar-spectra','First into Orbit':'cosmos-first-orbital-launches','Orbital Mechanics & Hohmann':'orbital-mechanics','Periodic Table (':'periodic-table','Allotropes':'allotropes-lattices','Nobel Prize Hall':'nobel-science-history','Failed Experiments':'failed-experiments'}
+EXTRA_DONE=[('Airport Terminal: three hubs (Changi, Heathrow, Haneda)','airport-terminal'),('Planes, tanks and ships: Hangar','hangar'),('Study Room','study-room'),('Exam Hall','exam'),('Solar System (also Wing 15 Room 01) + Orbits, Gaps and the Frost Line','solar-system, solar-orbits'),('The Milky Way','milky-way'),('The Observatory','observatory'),('Scale of the Universe','cosmic-scale-universe'),('Questboard, World Museum, Library, Musicals theatre','questboard, gallery, library, musicals'),('Campus Walk and Map, 21 wing entrances, Zoo, Grand Atrium','')]
+F=[('2026-12-25-every-room-briefs.md',0),('2026-12-25-wing06-rooms-13-27-briefs.md',0),('2026-12-25-wings06-19-table-landing-briefs.md',0)]
+NEW={'Number Theory':'n','Algebra, Equations':'n','Geometry, Symmetry':'n','Calculus, Limits':'n','Probability, Statistics':'n','Combinatorics, Graph':'n','Topology, Knots':'n','Logic, Set Theory':'n','Algorithms, Computability':'n','Street Food, Hawker Craft':'n'}
+rows=[];seen=set()
+for f,_ in F:
+    for l in open('qa/briefs/'+f).read().split('\n'):
+        m=re.match(r'^\s*(1|2)\.\s+(.*)$',l)
+        if not m: continue
+        t=re.sub(r'\s*\((`[^)]*`|[\w.-]+\.html)[^)]*\)','',m[2].strip()).replace('`','').replace(' | Lazer Learning Lab','')
+        if re.search(r'Controls &|Verification Gate|Assets,|Deep [Rr]esearch|^3D Arch|^Interactive (Study|Exam)|^Visuals',t): continue
+        a=re.match(r'(?:Final Bonus Room — )?Wing (\d+) · Room (\d+)(?: —|:) (.*)',t)
+        raw=m[2]
+        if m[1]=='1' and a:
+            key=(int(a[1]),int(a[2]));
+            if key in seen: rows_skip=True;continue
+            rows_skip=False;seen.add(key);rows.append([key,a[3],'',raw])
+        elif m[1]=='1' and re.match(r'(At the Table|Wing 10 · Music|Wrestling Room) — ',t): rows_skip=False;rows.append([(90,len(rows)),t,'',raw])
+        elif m[1]=='2' and t.startswith('Companion') and rows and not rows_skip: rows[-1][2]=t.split('— ',1)[1];rows[-1].append(raw)
+        elif m[1]=='1': rows_skip=True
+i=next(n for n,r in enumerate(rows) if r[0]==(13,6));rows.insert(i+1,[(13,7),'Biochemistry, Enzymes & Biomolecules','Michaelis–Menten Kinetics, Allosteric Cooperativity & Ramachandran Angles',''])
+rows=[r if r[0]!=(19,10) else [r[0],r[1],'Signal vs. Noise, Metadata Schemas and Preservation (named in the introduction only)',''] for r in rows]
+rows=[r for r in rows if not ('Street Food, Hawker Craft' in r[1])]+[[(91,1),'At the Table — Street Food, Hawker Craft & High-Heat Wok Cookery','Wok Seasoning, Leidenfrost Cushioning & Wok Hei Pyrolysis',''],[(91,2),'Wrestling Room — Alignment Roles & In-Ring Archetypes','Match Pacing Arcs & Safe Breakfall Force Distribution','']]
+def page(t,raw=''):
+    for k,v in DONE.items():
+        if k in t or (k in raw and k.endswith('(')): return v
+    return ''
+names={0:''};cnt=[0,0];out=[];w=None
+SITE={8:'8',9:'9',10:'20',11:'14',12:'2',13:'2',14:'3 and 11',15:'1',16:'10',17:'2 (user, 27 Dec)',18:'12 and 4',19:'8, 13, 17 and 21'}
+for r in rows:
+    k=r[0][0]
+    if k!=w:
+        w=k;out.append('\n**'+('Brief wing %02d'%k if k<90 else 'At the Table, vinyl and wrestling')+(' → site wing '+SITE[k] if k in SITE else '')+'**')if not(k==91) else None
+    a=page(r[1],r[3] if len(r)>3 else '');b=page(r[2]) if r[2] else ''
+    if r[1]=='Periodic Table' and k==2: a='periodic-table'
+    if k>=12 and k<90: a=b=''
+    if k==15 and r[0][1]==1: a,b='solar-system','solar-orbits'
+    cnt[0]+=bool(a)+bool(b);cnt[1]+=1+bool(r[2])
+    num='%02d '%r[0][1] if k<90 else ''
+    f=lambda t,p:('✅ '+t+' (`'+p+'.html`)' if p else '⬜ '+t)
+    out.append('- '+num+f(r[1],a)+(' · '+f(r[2],b) if r[2] else ' · no companion in the brief'))
+covered={v for v in DONE.values()}|{'solar-system','solar-orbits','milky-way','observatory','cosmic-scale-universe'}
+print('rooms asked for',cnt[1],'done',cnt[0])
+if '--print' in sys.argv: print('\n'.join(out))
+# rooms on the site that no brief names
+import glob
+text=' '.join(open(f).read() for f in glob.glob('qa/briefs/*.md'));low=text.lower();built={x for v in DONE.values() for x in v.split()}|{'solar-orbits','sports-sim','in-memoriam','library','languages','mythology'};nob=[]
+for wn,ss in C.ROOMS.items():
+    miss=[]
+    for q in ss.split():
+        t=html.unescape(re.search(r'<title>(.*?)</title>',open(q+'.html').read())[1]).split(' — ')[0].split(' · ')[0].split(' | ')[0]
+        if q in built or q+'.html' in text or q+'-data' in text or t.lower() in low: continue
+        miss.append(t)
+    if wn==6: miss+=['CAF Champions League (Room 28)','European Championship (Room 29)']
+    if miss: nob.append((wn,next(w[1] for w in C.WINGS if w[0]==wn),miss))
+nb='\n\n### Rooms on the site that no brief covers\n**%d rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.\n'%sum(len(x[2]) for x in nob)+'\n'.join('- **%02d %s (%d):** %s'%(w,n,len(m),'; '.join(m)) for w,n,m in nob)
+A,B='<!-- ledger start -->','<!-- ledger end -->';s=open('handoff.md').read()
+x=A+'\n✅ built and checked, ⬜ still to build. **%d of %d rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.\n\n**Built from earlier briefs that carry no room number**\n'%(cnt[0],cnt[1])+'\n'.join('- ✅ '+t+(' (`'+p+'`)' if p else '') for t,p in EXTRA_DONE)+'\n'+'\n'.join(out)+nb+'\n'+B
+if A in s: s=s[:s.index(A)]+x+s[s.index(B)+len(B):];open('handoff.md','w').write(s)
