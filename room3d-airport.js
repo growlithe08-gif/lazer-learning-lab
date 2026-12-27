@@ -26,7 +26,7 @@
     day: { sky: '#3f86d8', horizon: '#d6ecfb', fog: '#cfe3f2', key: '#fff3dc', keyI: 2.4, fill: '#e3efff', fillI: 1.5, ground: '#94908a', stars: false },
     night: { sky: '#0c1436', horizon: '#31457f', fog: '#1c2850', key: '#cdd8ff', keyI: 1.2, fill: '#aebcf0', fillI: 1.25, ground: '#6f6a78', stars: true }
   };
-  var TIME = { LHR: 'dawn', JFK: 'dusk', HND: 'day', DXB: 'dusk', CDG: 'dawn', FRA: 'day', SYD: 'day', ICN: 'night', LAX: 'dusk', AMS: 'day', HKG: 'night', DOH: 'night', IST: 'dusk', MUC: 'day', SIN: 'dusk' };
+  var TIME = { LHR: 'dawn', JFK: 'dusk', HND: 'day', DXB: 'dusk', CDG: 'dawn', FRA: 'day', SYD: 'day', ICN: 'night', LAX: 'dusk', AMS: 'day', HKG: 'night', DOH: 'night', IST: 'dusk', MUC: 'day', ZRH: 'day', SFO: 'dawn', SIN: 'dusk' };
   R3.airportMood = function (iata, hash) { var k = TIME[iata] || ['dusk', 'dawn', 'day', 'night'][hash % 4]; return Object.assign({ fogNear: 45, fogFar: 170 }, SKY[k], { night: k === 'night' }); };
 
   /* ---------------------------------------------------------------- roofs */
@@ -234,7 +234,7 @@
 
     /* landmark on its dais, or the Jewel garden */
     var lg = new T.Group(), lb = k.build(lg); lg.position.set(X(900), 0, Z(d.isSG ? 545 : 555)); sc.add(lg);
-    if (d.isSG) (HL ? HL.mark : jewel)(lb, k); else { b.cyl(2.75, 2.85, 0.16, 'stone|#e6dfd0', lg.position.x, 0, lg.position.z, 64).scale.z = 0.62; b.torus(2.8, 0.03, 'gold', lg.position.x, 0.15, lg.position.z, { rx: PI / 2, seg: 72 }).scale.y = 0.62; lg.position.y = 0.16; (HL ? HL.mark : LM[d.hub] || globe)(lb, k, d); }
+    if (d.isSG) (HL ? HL.mark : jewel)(lb, k); else { b.cyl(2.75, 2.85, 0.16, 'stone|#e6dfd0', lg.position.x, 0, lg.position.z, 64).scale.z = 0.62; b.torus(2.8, 0.03, 'gold', lg.position.x, 0.15, lg.position.z, { rx: PI / 2, seg: 72 }).scale.y = 0.62; lg.position.y = 0.16; ((HL && HL.mark) || LM[d.hub] || globe)(lb, k, d); }
     k.bake(lg);
 
     /* departures board, live */

@@ -150,6 +150,8 @@
       g.save(); g.beginPath(); g.rect(mx - 5, mt, 10, mb - mt); g.clip(); g.fillStyle = '#2f6fd0'; for (var sy = mt - 20; sy < mb; sy += 18) { g.beginPath(); g.moveTo(mx - 5, sy); g.lineTo(mx + 5, sy - 8); g.lineTo(mx + 5, sy); g.lineTo(mx - 5, sy + 8); g.fill(); } g.restore();
       for (var gs = 0; gs < 4; gs++) { var gy = mt + 24 + gs * 26, sd = gs % 2 ? 1 : -1; g.fillStyle = '#e9eef6'; g.fillRect(mx + (sd > 0 ? 5 : -27), gy, 22, 3); g.fillStyle = ['#c0392b', '#2f6fd0', '#e0b03a', '#3f7f3a'][gs]; g.fillRect(mx + (sd > 0 ? 12 : -22), gy + 3, 12, 12); }
       ell(g, mx, mt + 4, 14, 5, '#2f7a3a'); g.fillStyle = '#ffffff'; g.fillRect(mx - 1, mt - 26, 2, 26); g.fillStyle = '#2f6fd0'; g.fillRect(mx + 1, mt - 26, 16, 6); g.fillStyle = '#ffffff'; g.fillRect(mx + 1, mt - 20, 16, 6); },
+    ZRH: function (g, t) { g.fillStyle = '#4a5160'; g.fillRect(800, 470, 200, 12); g.fillStyle = '#eef1f7'; g.beginPath(); g.roundRect(820, 420, 160, 56, 16); g.fill(); g.fillStyle = '#22304f'; g.fillRect(834, 432, 132, 22); g.fillStyle = '#c8202c'; g.fillRect(820, 458, 160, 6); },
+    SFO: function (g, t) { g.strokeStyle = '#dfe6f0'; g.lineWidth = 8; g.beginPath(); for (var i = 0; i <= 60; i++) { var u = Math.abs(i / 30 - 1), y = 452 - (u < .42 ? 46 * Math.cos(u / .42 * Math.PI / 2) : 30 * Math.sin((u - .42) / .58 * Math.PI * .75)); g[i ? 'lineTo' : 'moveTo'](780 + i * 4, y); } g.stroke(); g.fillStyle = '#b8c2d2'; [850, 950].forEach(function (x) { g.fillRect(x - 4, 452, 8, 40); }); },
     SIN: null
   };
   function RM_PULSE(t) { return (Math.sin(t * 2) + 1) / 2; }
@@ -168,7 +170,9 @@
     HKG: { term: 'T1', gates: ['A', 'B'], accent: '#e0453f', acc2: '#3a1412', floor: 'blue', roof: 'wave', mark: 'Skyline wall and junk sail', fact: 'Hong Kong International Airport at Chek Lap Kok opened in 1998 on reclaimed land.' },
     DOH: { term: 'Main', gates: ['A', 'B'], accent: '#a23a62', acc2: '#2c1020', floor: 'star', roof: 'glass', mark: 'Lamp Bear', fact: 'Lamp Bear by the artist Urs Fischer, a giant yellow teddy bear beneath a lamp, stands in Hamad International Airport, which opened in 2014.' },
     IST: { term: 'Main', gates: ['A', 'B'], accent: '#d2412f', acc2: '#3a140e', floor: 'tile', roof: 'dome', mark: 'Dome on tulip columns', fact: 'Istanbul Airport opened in 2018 and took over all passenger flights from Atatürk Airport in April 2019.' },
-    MUC: { term: 'T2', gates: ['G', 'H'], accent: '#3a86e0', acc2: '#10284a', floor: 'alpine', roof: 'lattice', mark: 'Alpine skyline and striped pole', fact: 'Munich Airport opened in May 1992, replacing the older airport at Riem.' }
+    MUC: { term: 'T2', gates: ['G', 'H'], accent: '#3a86e0', acc2: '#10284a', floor: 'alpine', roof: 'lattice', mark: 'Alpine skyline and striped pole', fact: 'Munich Airport opened in May 1992, replacing the older airport at Riem.' },
+    ZRH: { term: 'Airside', gates: ['A', 'B'], accent: '#c8202c', acc2: '#3a0f12', floor: 'alpine', roof: 'glass', mark: 'A Skymetro car in its tunnel', fact: 'The Skymetro is a train without wheels: it floats on a cushion of air and is pulled by a cable.' },
+    SFO: { term: 'Intl', gates: ['A', 'G'], accent: '#2f86b8', acc2: '#0e2c3e', floor: 'blue', roof: 'wave', mark: 'The wing roof in small', fact: 'The International Terminal opened in December 2000.' }
   };
   var ordN = function (n) { return n; };
   window.LLL_HUBSCENE = {
