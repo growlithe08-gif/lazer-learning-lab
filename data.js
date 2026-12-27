@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Wrestling Room has a walkable hall with a ring of true size. Roles and Ways to Wrestle lets you set up a match between seven styles and four roles, with 16 cards and 25 wrestlers.",
+      "Also in the Wrestling Room, Five Acts and the Safe Fall stretches a match like a story and works out why a flat fall hurts less. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "At the Table has a hawker hall: Street Food, Hawker Craft and High-Heat Wok Cookery. Put seven ingredients into the wok in the right order, choose dishes by pan and fire, and follow the turning spit from the Ottoman Empire to Puebla and Berlin.",
       "Next door, Seasoned Steel, Dancing Drops and the Breath of the Wok shows why a black wok does not stick, why water dances on a hot pan and what flame, portion and tossing have to do with the smoky taste. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Biochemistry, Enzymes and Biomolecules has a turning ATP motor, a helix and a pleated sheet, a slab of cell membrane and all twenty side chains. Type a chain, block an enzyme in three ways and follow one sugar to its last bit of energy.",

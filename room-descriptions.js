@@ -361,7 +361,7 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
   "wrestling.html": {
     wing: 6, title: "Professional Wrestling Hall",
-    summary: "The roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
+    summary: "A ring of true size with seven ways to wrestle, four roles, the five acts of a match and the physics of a safe fall. Below it, the roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
     youWill: ["Search more than 5,700 wrestlers and see every title they held", "Read the WWE Hall of Fame class by class", "Learn the rules of 30 match types, each with a checked notable match"]
   },
   "ufc.html": {

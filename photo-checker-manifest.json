@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T14:37:49.000Z",
+ "generatedAt": "2026-12-27T14:48:29.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17417,
+  "required": 17433,
   "found": 0,
-  "missing": 17417,
+  "missing": 17433,
   "invalid": 0,
   "planned": 0
  },
@@ -456,6 +456,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Wrestling Room: roles, five acts and the safe fall": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
    "invalid": 0,
    "planned": 0
   }
@@ -217446,6 +217453,214 @@
    "status": "missing",
    "acceptedPaths": [
     "wokhei-smoke.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-face.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The face (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-face.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-face.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-heel.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The heel (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-heel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-heel.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-tweener.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The tweener (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-tweener.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-tweener.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-jobber.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The one who loses (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-jobber.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-jobber.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-luchador.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Luchador (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-luchador.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-luchador.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-flyer.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "High-flyer (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-flyer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-flyer.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-power.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Powerhouse (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-power.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-power.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-giant.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Giant (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-giant.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-tech.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Technician (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-tech.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-tech.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-brawler.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Brawler (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-brawler.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-brawler.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-striker.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Striker (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-striker.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-striker.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-kayfabe.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The open secret (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-kayfabe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-kayfabe.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-stake.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Mask against hair (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-stake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-stake.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-sell.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Selling (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-sell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-sell.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-ring.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "The ring (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-ring.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-ring.jpg"
+   ]
+  },
+  {
+   "path": "ringarts-bump.jpg",
+   "section": "Wrestling Room: roles, five acts and the safe fall",
+   "subject": "Falling well (one photograph, this subject only)",
+   "exhibit": "Wrestling Room: roles, five acts and the safe fall",
+   "folder": "(site root)",
+   "filename": "ringarts-bump.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ringarts-bump.jpg"
    ]
   },
   {

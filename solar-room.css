@@ -161,3 +161,10 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 .sf-order li span{flex:1}.sf-order li span::before{content:counter(o) ". ";opacity:.75}
 .sf-order button{min-width:44px;min-height:44px}
 .sf-order button:disabled{opacity:.35}
+.wa-hall{margin-top:1.6rem}
+.wa-hall .qr{max-width:none;padding:0}
+.wa-nav ol{list-style:none;counter-reset:n;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0}
+.wa-nav li{counter-increment:n}
+.wa-nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #3a4a6e;border-radius:22px;color:#f4ecd8;text-decoration:none;background:#121a2b}
+.wa-nav a::before{content:counter(n);color:#d8b46a;font-weight:700}
+.wa-nav a:hover{border-color:#d8b46a}

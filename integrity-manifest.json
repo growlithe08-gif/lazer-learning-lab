@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1898,
+"count": 1901,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1011,8 +1011,8 @@
 "sha256": "c7a52f9528a228eea0699f1a61fd943ec04926ade6418bc23cf026225e7e3ce5"
 },
 "beam-page-data.js": {
-"bytes": 16369,
-"sha256": "6298175e3efca9aa3b3b08748036ae0f8e278c16395f87c039c456ab93e68cf2"
+"bytes": 16433,
+"sha256": "d3c38524b8447b53b82ac2d40022cfebe9b168e918f874b8554e4eec73e5de7e"
 },
 "beam-rag.js": {
 "bytes": 8148,
@@ -1731,8 +1731,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 790305,
-"sha256": "77246b1e15e6795688e69260d8175ba158db513be437ac8507466e8957e100fe"
+"bytes": 790716,
+"sha256": "59e50c14a86d2acd4d433cd3b4f994f29fcc6618a1d22c16ee4c1e3b7c97a969"
 },
 "departures.html": {
 "bytes": 8239,
@@ -3256,7 +3256,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "7c23c09758cc8394a5d15bab1c95db0eaedf083ada52a7504a4298bb1320aacd"
+"sha256": "9f7e4c6ece95da7f4d9f5b84a067e291399aa8916d9ec411a4026c70024caf9d"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3355,8 +3355,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 129301,
-"sha256": "4a3b98ac34de2661a96a74bd76abdc2842e230af31a243bfef79fbe3e5b63d16"
+"bytes": 129787,
+"sha256": "90e7daf69005211c7af55490cbbce8bdb46608a83730931355353486386255fe"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -3455,8 +3455,8 @@
 "sha256": "089ae48dfdbf9fd5b388e219a96af04f7a5a11ac3153df2a47dbe08d2f70ae23"
 },
 "lll-slot-paths.js": {
-"bytes": 915004,
-"sha256": "0db6e215e7628acfeee2da9700434b5b279b6e60415710a5e51fd13d26a7af2f"
+"bytes": 915362,
+"sha256": "83fcfd130f98e1e79e706e922251beac7fd43cffe90c50f231c7d0503bd764fa"
 },
 "lll-smart-fit.js": {
 "bytes": 11407,
@@ -5219,8 +5219,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 190187,
-"sha256": "a11583b77480d3da18f329a2c2e0b82b08bed2ea48422208a5aff9ea0473f099"
+"bytes": 190314,
+"sha256": "ebdf50691e7725f76980779519978a4df1b5fdc89bd29813762b1e5d02c7cb9f"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -5655,8 +5655,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 5488232,
-"sha256": "88562b8afce17db4ffb1c0364d92ca5e54eb2af649acf090c9c1137b4c75c035"
+"bytes": 5493883,
+"sha256": "6547f0cb05d777b7679af988e6a637c26f8422d20312aff37743d64a41c9b675"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5891,8 +5891,8 @@
 "sha256": "180c57de3649e32cdba08f2b516ed847679376497988d814a49fa621af5e05af"
 },
 "room-descriptions.js": {
-"bytes": 39792,
-"sha256": "c7889da527e774640994dbd27956dc111ff4a40e9136b610fca51d3e198d4d53"
+"bytes": 39919,
+"sha256": "b53eed97db0f7750b61cd02d619eaf38c6ac13fc14bfbe8c38875245a62d8dd9"
 },
 "room-dossiers.js": {
 "bytes": 7072,
@@ -6154,6 +6154,10 @@
 "bytes": 17064,
 "sha256": "688e38f9e03e6a93e86fe9bcf68adaeb71ad804f3a0a2711d617f9e27c0c3aae"
 },
+"room3d-wrestling.js": {
+"bytes": 23409,
+"sha256": "17e6aa7a97cc4dd150cc533d9fea2a281586a24216bf1549f86894bf4ad5cf39"
+},
 "save-code.js": {
 "bytes": 11480,
 "sha256": "f062b36d2be908914d70679c7745a258805f6ae580551050e44eecffffbd28bd"
@@ -6247,8 +6251,8 @@
 "sha256": "db465dad002df701a7911d81ce6985c7369160cc315e0bf4f2927e92f8113dc1"
 },
 "solar-room.css": {
-"bytes": 31311,
-"sha256": "dd52eaad14188f72965ff7ee3df0c1acf9fdf9fb8dab0be3557f701cfb6d2ecc"
+"bytes": 31802,
+"sha256": "75329d67d628bc8406f8e9e8972377d4e6f0b9ebab7f9e302ca290c6f95422be"
 },
 "solar-system.html": {
 "bytes": 9267,
@@ -6643,8 +6647,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 124091,
-"sha256": "b1d0a3d6ea89219f7caeb2278c04ce5e453ee11b073a465cd987fbe1b485329c"
+"bytes": 124418,
+"sha256": "420183ccaee3b50740cec408fa6039fcada78163faebe73f740b68a70d5e80fd"
 },
 "syllabus-search.js": {
 "bytes": 3173,
@@ -7546,9 +7550,17 @@
 "bytes": 5841,
 "sha256": "9d7096c082084c3f3a346f7cdb1c0b23fd81c6c7709a2bba89d81c3801f8b18b"
 },
+"wrestling-arts-data.js": {
+"bytes": 14014,
+"sha256": "49dda429bc5455095c2a78acf63d0f03e64a6552b58251085b87e94c4f846ab7"
+},
+"wrestling-arts.js": {
+"bytes": 13696,
+"sha256": "553d943bd9e2d23300676ecf2e2d96dd4fcbe5746791975e6651e6b58c6ba953"
+},
 "wrestling.html": {
-"bytes": 12824,
-"sha256": "0baf784019b000077ff5447dd79d705ab84df8aac482d39bf3afe412c5ed4f90"
+"bytes": 17692,
+"sha256": "845edab1e508aebabdce25e1307a1f69b7b41a494eeea0dc8c99e87ada80c7d0"
 },
 "wrestling.js": {
 "bytes": 13698,
