@@ -310,6 +310,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Test tubes that fill up to a limit, four parts of haemoglobin that help each other, and a chain that bends only where its atoms have room.",
     youWill: ["Fill an enzyme until it can go no faster", "See how blood unloads oxygen", "Bend a chain and draw its map"]
   },
+  "street-food.html": {
+    wing: 9, title: "Street Food, Hawker Craft and High-Heat Wok Cookery",
+    summary: "A hawker hall with a wok over a jet flame, a charcoal grill, flying dough and a turning spit, and 23 dishes and markets from Singapore to Nigeria.",
+    youWill: ["Cook three dishes in the right order", "Compare steel with iron", "Follow the spit round the world"]
+  },
+  "wok-hei.html": {
+    wing: 9, title: "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+    summary: "A wok whose flame, portion and tossing you can set, three plates of steel, a drop that floats on its own steam and a shelf of oils that begin to smoke.",
+    youWill: ["Find the breath of the wok", "Watch steel turn blue and black", "Make a drop of water dance"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

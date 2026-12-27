@@ -179,7 +179,7 @@ ROOMS = {
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab people-oldest-verified people-apollo-astronauts people-time-person',
     8: 'library dictionary languages mythology quotes connections discovery-crossroads exam lib-best-selling-books lang-most-spoken christmas-characters',
-    9: 'michelin flavour-lab culture-culinary food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production food-scoville',
+    9: 'michelin flavour-lab culture-culinary street-food wok-hei food-coffee-production food-wine-production food-national-dishes food-cocoa-production food-rice-production food-potato-production food-scoville',
     10: 'astral earth-summits-8000 earth-seven-summits earth-islands earth-rivers earth-lakes earth-deserts earth-oceans earth-trenches earth-earthquakes earth-volcanic-eruptions',
     11: 'anatomy conditions psychology-lab body-bones body-hormones med-causes-of-death med-life-expectancy med-child-mortality med-doctors med-largest-hospitals',
     12: 'hangar hangar-registry aircraft-airlines airline-alliances architecture airport-terminal airports-atlas departures eng-tallest-buildings eng-suspension-bridges eng-longest-tunnels eng-tallest-dams',

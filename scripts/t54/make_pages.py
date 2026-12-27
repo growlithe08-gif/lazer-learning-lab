@@ -24,5 +24,7 @@ for n in sys.argv[1:]:
 '''.replace('@',p)%(html.escape(c['find']),E(c['made']),c['read'])+'<p class="qr-small">Next door: '+', '.join('<a href="%s.html">%s</a>'%(a,E(b)) for a,b in c['next'])+'.</p>'
     a=s.index('<h1>');b=s.index('</div></main>');s=s[:a]+main+s[b:]
     s=s.replace('<script defer src="nulls-data.js"></script>','<script defer src="%s"></script>'%c['data']).replace('<script defer src="room3d-nulls.js"></script><script defer src="failed-experiments.js"></script>','<script defer src="room3d-mathhall.js"></script><script defer src="%s"></script><script defer src="room-math-kit.js"></script><script defer src="%s"></script>'%(c['scene'],c['script']))
+    if c.get('wing'):
+        w,wn=c['wing'];wn=E(wn);s=s.replace('data-lab-wing="02"','data-lab-wing="%02d"'%w);s=re.sub(r'<a class="lll-wing-label".*?</a>','<a class="lll-wing-label" href="wing-experiences.html?wing=%d" aria-label="Wing %02d · %s"><b>%02d</b><span>WING · %s</span></a>'%(w,w,wn,w,wn),s,count=1,flags=re.S)
     assert 'nulls' not in s and 'nx-' not in s,n
     open(n+'.html','w').write(s);print(n,len(s))

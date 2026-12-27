@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T14:17:24.000Z",
+ "generatedAt": "2026-12-27T14:37:49.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17384,
+  "required": 17417,
   "found": 0,
-  "missing": 17384,
+  "missing": 17417,
   "invalid": 0,
   "planned": 0
  },
@@ -347,6 +347,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Seasoned Steel, Dancing Drops and the Breath of the Wok": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Sieves, Remainders and Clock Puzzles": {
    "total": 12,
    "found": 0,
@@ -372,6 +379,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Street Food, Hawker Craft and High-Heat Wok Cookery": {
+   "total": 23,
+   "found": 0,
+   "missing": 23,
    "invalid": 0,
    "planned": 0
   },
@@ -217003,6 +217017,435 @@
    "status": "missing",
    "acceptedPaths": [
     "kinetics-map.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-ckt.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Char kway teow (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-ckt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-ckt.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-hokkien.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Hokkien mee (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-hokkien.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-hokkien.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-chicken.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Hainanese chicken rice (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-chicken.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-chicken.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-laksa.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Laksa (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-laksa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-laksa.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-prata.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Roti prata (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-prata.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-prata.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-satay.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Satay (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-satay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-satay.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-bakchor.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Bak chor mee (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-bakchor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-bakchor.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-soya.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "A star for two dollars (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-soya.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-soya.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-claypot.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Claypot rice (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-claypot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-claypot.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-oyster.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Oyster omelette (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-oyster.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-oyster.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-yakitori.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Yakitori (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-yakitori.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-yakitori.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-takoyaki.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Takoyaki (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-takoyaki.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-takoyaki.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-padseeew.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Pad see ew (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-padseeew.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-padseeew.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-somtam.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Som tam (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-somtam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-somtam.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-tortilla.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Tortillas from the comal (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-tortilla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-tortilla.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-pastor.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Tacos al pastor (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-pastor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-pastor.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-doner.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Doner kebab (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-doner.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-doner.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-tandoor.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Bread from the tandoor (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-tandoor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-tandoor.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-suya.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Suya (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-suya.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-suya.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-centre.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Under one roof (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-centre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-centre.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-daipaidong.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "The big licence (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-daipaidong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-daipaidong.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-night.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Night markets of Taiwan (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-night.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-night.jpg"
+   ]
+  },
+  {
+   "path": "streetfood-yatai.jpg",
+   "section": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "subject": "Yatai (one photograph, this subject only)",
+   "exhibit": "Street Food, Hawker Craft and High-Heat Wok Cookery",
+   "folder": "(site root)",
+   "filename": "streetfood-yatai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "streetfood-yatai.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-blue.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "Steel turns blue (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-blue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-blue.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-skin.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "A skin of oil (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-skin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-skin.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-net.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "Why linseed oil dries (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-net.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-net.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-metal.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "From clay to metal (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-metal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-metal.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-drop.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "The dancing drop (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-drop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-drop.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-iron.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "Hotter, but slower (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-iron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-iron.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-brown.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "Brown tastes good (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-brown.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-brown.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-hei.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "The breath of the wok (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-hei.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-hei.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-bao.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "Chao and bao (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-bao.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-bao.jpg"
+   ]
+  },
+  {
+   "path": "wokhei-smoke.jpg",
+   "section": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "subject": "When oil begins to smoke (one photograph, this subject only)",
+   "exhibit": "Seasoned Steel, Dancing Drops and the Breath of the Wok",
+   "folder": "(site root)",
+   "filename": "wokhei-smoke.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wokhei-smoke.jpg"
    ]
   },
   {

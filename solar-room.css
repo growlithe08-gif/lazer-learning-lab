@@ -155,3 +155,9 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 .hg-cl b.y{color:#9ee0bd}.hg-cl b.n{color:#ffab8a;font-weight:500}
 .bi-chain{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0 4px}
 .bi-chain span{min-width:28px;height:28px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:.86rem;color:#14100a}
+.sf-order{list-style:none;margin:14px 0 0;padding:0;counter-reset:o}
+.sf-order li{counter-increment:o;display:flex;align-items:center;gap:8px;padding:4px 0 4px 12px;border-left:5px solid #7cc9a0;margin:4px 0}
+.sf-order li.raw{border-color:#7fb0ff}.sf-order li.burnt{border-color:#ff6a4a}
+.sf-order li span{flex:1}.sf-order li span::before{content:counter(o) ". ";opacity:.75}
+.sf-order button{min-width:44px;min-height:44px}
+.sf-order button:disabled{opacity:.35}

@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "At the Table has a hawker hall: Street Food, Hawker Craft and High-Heat Wok Cookery. Put seven ingredients into the wok in the right order, choose dishes by pan and fire, and follow the turning spit from the Ottoman Empire to Puebla and Berlin.",
+      "Next door, Seasoned Steel, Dancing Drops and the Breath of the Wok shows why a black wok does not stick, why water dances on a hot pan and what flame, portion and tossing have to do with the smoky taste. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Biochemistry, Enzymes and Biomolecules has a turning ATP motor, a helix and a pleated sheet, a slab of cell membrane and all twenty side chains. Type a chain, block an enzyme in three ways and follow one sugar to its last bit of energy.",
       "Next door, Enzyme Speed, Teamwork and Bending Chains fits the law of Michaelis and Menten to noisy measurements, shows why haemoglobin works in a team, and works out Ramachandran’s map of possible bends from the sizes of the atoms. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Algorithms, Computability and Complexity runs five Turing machines on a paper tape, sorts bars in four ways, finds shortest routes the way Edsger Dijkstra did, and sorts tasks by how hard they are. Twelve people stand behind it, from al-Khwarizmi and Ada Lovelace to Andrew Yao.",
