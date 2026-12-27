@@ -1,0 +1,60 @@
+{
+ "p": "pb",
+ "title": "Probability, Statistics and Inference",
+ "desc": "Drop thousands of balls through a Galton board, draw from urns, compare the shapes of chance and find out whether a tea drinker is guessing.",
+ "lede": "One ball bounces left or right without any plan. A thousand balls make the same hill every time. This hall is about that surprise, and about what you may conclude from it.",
+ "sections": [
+  [
+   "board",
+   "A thousand small accidents",
+   "Each ball meets ten pins and goes left or right at each of them. Where do most of them land?",
+   "The blue curve is the bell curve with the same average and the same spread."
+  ],
+  [
+   "shapes",
+   "The shapes of chance",
+   "Choose a kind of chance and change it. Watch the average, the middle value and the peak: they are not always in the same place.",
+   "For curves, the area under the curve gives the chance, not the height."
+  ],
+  [
+   "urn",
+   "Put it back or keep it?",
+   "Draw balls from an urn with your eyes closed. Does it matter whether you put each one back?",
+   "The more balls the urn holds, the smaller the difference."
+  ],
+  [
+   "square",
+   "One square, four cases",
+   "The square stands for everyone. Cut it once upright and once across, and the areas are chances.",
+   "Two things are independent if the cut across runs straight through."
+  ],
+  [
+   "tea",
+   "Is she guessing?",
+   "Eight cups of tea. In four of them the milk went in first. Pick the four, as Muriel Bristol did.",
+   "The cups are mixed anew each time."
+  ],
+  [
+   "markov",
+   "Tomorrow depends on today",
+   "How likely is it that the weather stays as it is? Set it, and let many days go by.",
+   "This weather is made up. Real forecasts work differently."
+  ]
+ ],
+ "find": "Try Student, bell curve or Kolmogorov",
+ "made": "The board, urns, square and ring are models. The balls and the weather come from your browser’s random numbers.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "bayes-intervals",
+   "Base Rates, Averages and Confidence Intervals"
+  ],
+  [
+   "singular-values",
+   "Singular Values, Condition Numbers and Least Squares"
+  ]
+ ],
+ "data": "probability-data.js",
+ "scene": "room3d-probability.js",
+ "script": "probability.js"
+}

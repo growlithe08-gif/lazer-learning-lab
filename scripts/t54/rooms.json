@@ -239,5 +239,53 @@
   "news": [
    "Next door, Singular Values, Condition Numbers and Least Squares rebuilds a picture layer by layer, shows why some answers wobble, and lets you fit a line by hand and compare it with the best one. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "probability",
+  "title": "Probability, Statistics and Inference",
+  "data": "probability-data.js",
+  "script": "probability.js",
+  "var": "LLL_PROBABILITY",
+  "slot": "probability",
+  "hook": "Can somebody really taste whether the milk or the tea went into the cup first? How would you find out?",
+  "sum": "Steel balls tumble through a pinboard and always pile up into the same hill. Draw from urns, compare nine shapes of chance and judge a famous tea test.",
+  "will": [
+   "Drop ten thousand balls",
+   "Draw from two urns with your eyes closed",
+   "Taste eight cups of tea"
+  ],
+  "art": [
+   "chart",
+   "cup",
+   "coins",
+   "chalkboard"
+  ],
+  "news": [
+   "Probability, Statistics and Inference brings a Galton board, two urns, nine shapes of chance you can change, Ronald Fisher’s tea experiment and a weather chain after Andrey Markov. Eighteen people stand behind it, from Fermat and Pascal to C. R. Rao."
+  ]
+ },
+ {
+  "f": "bayes-intervals",
+  "title": "Base Rates, Averages and Confidence Intervals",
+  "data": "bayes-data.js",
+  "script": "bayes-intervals.js",
+  "var": "LLL_BAYES",
+  "slot": "bayes",
+  "hook": "A very good test says that you have a very rare illness. How worried should you be?",
+  "sum": "A thousand tiles show why most alarms can be false. Averages turn into bells, some intervals miss, and a belief about a bent coin grows with every toss.",
+  "will": [
+   "Sort a thousand people by their test",
+   "Catch the intervals that miss",
+   "Learn how a bent coin really falls"
+  ],
+  "art": [
+   "chart",
+   "tablet",
+   "coins",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Base Rates, Averages and Confidence Intervals shows with a thousand tiles why a good test can still raise mostly false alarms, how averages grow into bells, and what the 95 per cent of an interval really mean. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra, Geometry, Calculus and Linear Algebra, each with its companion room (Wing 02 Rooms 05 to 14).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Next: Probability and its companion, then Combinatorics.
+**The mathematics rooms of Wing 02 are being built in pairs (T54). Finished: Number Theory, Algebra, Geometry, Calculus, Linear Algebra and Probability, each with its companion room (Wing 02 Rooms 05 to 16).** Work goes on without waiting for a go-ahead, as the user allowed on 27 December. Next: Combinatorics and its companion, then Topology.
 
 | Batch | What is done |
 |---|---|
@@ -34,7 +34,7 @@ A museum website for students and families that feels made by a professional stu
 | T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
 | T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
-| T54 | First ten mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). **Calculus** (cutting line to tangent, bars, slopes and areas, equal slices, π from Kerala, four endless sums) and **Limits, Power Series and the Gibbs Spike** (ε and δ as a game, power series and their wall, waves, a curve without a slope, Achilles). **Linear Algebra** (a matrix that bends a grid, arrows that do not turn, counting rods, rank, one Gram–Schmidt step) and **Singular Values, Condition Numbers and Least Squares** (turn, stretch, turn; a picture in layers; a wobbling crossing; the Hilbert matrix; a line to fit). 131 cards, 105 people |
+| T54 | First twelve mathematics rooms, all in walnut, slate and brass. **Number Theory** (threads on a clock, factor finder, sieve board, powers, Goldbach, partitions) and **Sieves, Remainders and Clock Puzzles** (two clocks, Euclid step by step, sieve to 400, Sunzi, two jugs). **Algebra** (turn and flip a triangle or square, missing corner, Khayyam’s curves, a formula for each degree, which rules hold) and **Group Tables, Discriminants and the Fifth Degree** (three group tables, solution counts, taking swaps apart, Latin squares). **Geometry** (three surfaces, Zhao Shuang’s pieces, temple puzzle, π by polygons, posts and a lid, five solids) and **Curvature, Model Worlds and Repeating Patterns** (two bends, peeling a ball, two discs, turns that fit, all 17 patterns). **Calculus** (cutting line to tangent, bars, slopes and areas, equal slices, π from Kerala, four endless sums) and **Limits, Power Series and the Gibbs Spike** (ε and δ as a game, power series and their wall, waves, a curve without a slope, Achilles). **Linear Algebra** (a matrix that bends a grid, arrows that do not turn, counting rods, rank, one Gram–Schmidt step) and **Singular Values, Condition Numbers and Least Squares** (turn, stretch, turn; a picture in layers; a wobbling crossing; the Hilbert matrix; a line to fit). **Probability** (Galton board, nine shapes of chance, urns, a square of chances, the tea experiment, a weather chain) and **Base Rates, Averages and Confidence Intervals** (a thousand people and a test, averages that grow bells, intervals that miss, a belief about a coin, twenty useless sweets). 152 cards, 129 people |
 
 ## Still open for the user
 **Please check these gaps**
@@ -54,7 +54,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **28 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **30 of 458 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: three hubs (Changi, Heathrow, Haneda) (`airport-terminal`)
@@ -294,7 +294,7 @@ A museum website for students and families that feels made by a professional stu
 - 03 ✅ Geometry, Symmetry & Non-Euclidean Spaces (`geometry.html`) · ✅ Gaussian Curvature (K = κ_1 κ_2), Parallel-Postulate Models & Wallpaper Symmetry Groups (`curvature-symmetry.html`)
 - 04 ✅ Calculus, Limits & Infinite Series (`calculus.html`) · ✅ Epsilon–Delta Limits, Taylor Radius of Convergence & Fourier Partial-Sum Gibbs Overshoot (`limits-series.html`)
 - 05 ✅ Linear Algebra, Matrices & Vector Spaces (`linear-algebra.html`) · ✅ Singular Value Decomposition (U Σ V^T), Condition Numbers & Least-Squares Projection (`singular-values.html`)
-- 06 ⬜ Probability, Statistics & Inference · ⬜ Bayes' Theorem Base-Rate Trees, Central Limit Convolution & Confidence-Interval Coverage
+- 06 ✅ Probability, Statistics & Inference (`probability.html`) · ✅ Bayes' Theorem Base-Rate Trees, Central Limit Convolution & Confidence-Interval Coverage (`bayes-intervals.html`)
 - 07 ⬜ Combinatorics, Graph Theory & Networks · ⬜ Euler Characteristic (V − E + F = 2), Planar Duals & Max-Flow Min-Cut Networks
 - 08 ⬜ Topology, Knots & Manifolds · ⬜ Reidemeister Moves, Tricolourability & Fundamental Group Loops
 - 09 ⬜ Logic, Set Theory & Foundations of Mathematics · ⬜ Cantor Diagonalization, Russell's Paradox & Gödel Arithmetization
@@ -373,6 +373,9 @@ A museum website for students and families that feels made by a professional stu
 - **Planimeter:** the wheel turns are not simulated; the arms and the traced edge are.
 - **Counting-rod task:** the three equations are our own; no worked example from the Nine Chapters could be read.
 - **Years that sources give differently:** the word “matrix” (1848 or 1850), Cayley’s work on matrices (1856 or 1858), and least squares by Legendre (1805 or 1806). The room leaves out the first two and uses 1805.
+- **Intervals** use a known spread, so the 95 per cent is exact; the t-curve is shown in the Probability room, not used here.
+- **3D Galton board** shows 100 balls; with more balls each one stands for one per cent.
+- **The weather, illness, test, coin and sweets are made up**, and the pages say so.
 - **Number tools have ends:** factors up to 1,000,000,000,000; Euclid up to 999,999; the sieve up to 400; partitions up to 59.
 - **Exhibits, colours and card pictures** are our own drawings, not copies of historic objects.
 - **Firecrawl's credits ran out on 27 December** and come back daily. Wikipedia itself allows this shared connection only about one article in several minutes. The page-reading helper works.
@@ -481,6 +484,7 @@ None are half-finished.
 - **Geometry:** `geometry.*`, `geometry-data.js`, `room3d-geometry.js` (also the hyperbolic drawing tools); `assets/geometry/`, `geometry-<id>.jpg`. **Curvature:** `curvature-symmetry.*`, `curvature-data.js`, `room3d-curvature.js` (all 17 pattern types); `assets/curvature/`, `curvature-<id>.jpg`.
 - **Calculus:** `calculus.*`, `calculus-data.js`, `room3d-calculus.js`; `assets/calculus/`, `calculus-<id>.jpg`. **Limits:** `limits-series.*`, `limits-data.js`, `room3d-limits.js`; `assets/limits/`, `limits-<id>.jpg`.
 - **Linear Algebra:** `linear-algebra.*`, `linear-data.js`, `room3d-linear.js`; `assets/linear/`, `linear-<id>.jpg`. **Singular values:** `singular-values.*`, `singular-data.js`, `room3d-singular.js`; `assets/singular/`, `singular-<id>.jpg`.
+- **Probability:** `probability.*`, `probability-data.js`, `room3d-probability.js`; `assets/probability/`, `probability-<id>.jpg`. **Base rates:** `bayes-intervals.*`, `bayes-data.js`, `room3d-bayes.js`; `assets/bayes/`, `bayes-<id>.jpg`.
 - **Ledger of briefs:** add a finished room to `DONE` in `scripts/t54/brief_ledger.py` and run it.
 - **Nobel Prize Hall:** `nobel-science-history.html`, `nobel-hall-room.js`, `nobel-records-data.js` (1,028 laureates, 1,036 awards, 710 citations, made by `scripts/t53/build_nobel.py`), `nobel-room-data.js` (waits, stories, rules, four people left out, sources), `room3d-laureate.js` (`LLL_ROOM3D.medalFace` draws the medals). Pictures `assets/laureates/medal-<p c m l e k>.webp`. `winners-nobel.js` is still used by other pages.
 - **Failed Experiments and Null Results:** `failed-experiments.html`, `failed-experiments.js`, `nulls-data.js` (13 cards, 15 tests, 7 people, sources), `room3d-nulls.js`. Pictures `assets/nulls/*.webp`. Both picture sets come from `scripts/t53/draw_cards.js`; 13 photo slots `nullresult-<id>.jpg`.
@@ -521,22 +525,22 @@ None are half-finished.
 ## What changed in the latest response
 - **Ledger:** this file now lists every brief ever sent, room by room, ticked or open, and 146 rooms that no brief covers.
 - **Briefs:** five new ones (Probability, Combinatorics, Topology, Logic, Algorithms) are saved word for word in `qa/briefs/2026-12-27-maths-second-set-briefs.md`.
-- **Ten new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns; Calculus; Limits, Power Series and the Gibbs Spike; Linear Algebra; Singular Values, Condition Numbers and Least Squares. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources.
+- **Twelve new rooms in Wing 02:** Number Theory; Sieves, Remainders and Clock Puzzles; Algebra; Group Tables, Discriminants and the Fifth Degree; Geometry; Curvature, Model Worlds and Repeating Patterns; Calculus; Limits, Power Series and the Gibbs Spike; Linear Algebra; Singular Values, Condition Numbers and Least Squares. Each has a walkable hall with five exhibits, five or six tools, cards, people, dates, questions and sources; Probability; Base Rates, Averages and Confidence Intervals.
 - **A shared kit** for all mathematics halls, so the next rooms go faster.
 
 ## What was checked
 All on 27 Dec 2026.
 - **Every page:** 309 finished pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
 - **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
-- **All ten rooms at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 236 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone.
-- **3D in all ten:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
+- **All twelve rooms at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 281 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone.
+- **3D in all twelve:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
 - **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
-- **Numbering:** Wing 02 runs from Room 01 to Room 22 without a gap.
+- **Numbering:** Wing 02 runs from Room 01 to Room 24 without a gap.
 
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Rest of the mathematics set:** Probability, Combinatorics, Topology, Logic, Algorithms, each with its companion; then Biochemistry, Street Food and Wok, Wrestling roles.
+0. **Rest of the mathematics set:** Combinatorics, Topology, Logic, Algorithms, each with its companion; then Biochemistry, Street Food and Wok, Wrestling roles.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **Sports simulators:** Watch and Play modes, one sport at a time; then the eight-rule profile-card audit.
 3. **Other rooms:** Michelin, Makers and Moments, Time Machine.

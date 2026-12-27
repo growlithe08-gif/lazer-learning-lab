@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Probability, Statistics and Inference brings a Galton board, two urns, nine shapes of chance you can change, Ronald Fisher’s tea experiment and a weather chain after Andrey Markov. Eighteen people stand behind it, from Fermat and Pascal to C. R. Rao.",
+      "Next door, Base Rates, Averages and Confidence Intervals shows with a thousand tiles why a good test can still raise mostly false alarms, how averages grow into bells, and what the 95 per cent of an interval really mean. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Linear Algebra, Matrices and Vector Spaces shows what a matrix does before you calculate with it: a hinged grid, a cage whose volume is the determinant, a ring that finds the arrows that do not turn, and counting rods from the Nine Chapters.",
       "Next door, Singular Values, Condition Numbers and Least Squares rebuilds a picture layer by layer, shows why some answers wobble, and lets you fit a line by hand and compare it with the best one. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Calculus, Limits and Infinite Series lets you slide two points of a curve together until the line between them becomes the tangent, fill an area with up to a thousand bars, and work out π with the endless sum from Kerala. Newton and Leibniz share the room with Zu Chongzhi, Madhava and Takebe Katahiro.",

@@ -1,0 +1,54 @@
+{
+ "p": "by",
+ "title": "Base Rates, Averages and Confidence Intervals",
+ "desc": "A good test, a rare illness and many false alarms. See why with a thousand people, watch averages turn into bells and catch the intervals that miss.",
+ "lede": "A test is right in 95 of 100 cases, and yours says you are ill. Should you be worried? It depends on something the test does not tell you.",
+ "sections": [
+  [
+   "people",
+   "A thousand people take the test",
+   "Change how common the illness is and how good the test is. How many of the positive results are real?",
+   "Dark orange: ill and found. Dark red: ill and missed. Yellow: healthy, but alarmed. Blue: healthy and cleared."
+  ],
+  [
+   "mean",
+   "Averages grow bells",
+   "Start with a lopsided chance. Take one value, then the average of several. What happens to the shape?",
+   "The blue line is the bell curve with the same average and spread."
+  ],
+  [
+   "cover",
+   "Which intervals miss?",
+   "The true value is fixed, and only you can see it. Every row is a new sample with its own interval. Red ones have missed.",
+   "The 95 per cent belongs to the method, not to a single interval."
+  ],
+  [
+   "belief",
+   "A belief that learns",
+   "Somebody hands you a bent coin. Toss it and watch what you should believe about its chance of heads.",
+   "At the start, every chance from 0 to 100 per cent counts as equally likely, unless you choose otherwise."
+  ],
+  [
+   "twenty",
+   "Twenty useless sweets",
+   "None of these sweets does anything. Test all twenty anyway. How often does one of them look like a miracle?",
+   "Each test raises a false alarm in 5 of 100 cases."
+  ]
+ ],
+ "find": "Try base rate, Neyman or drug test",
+ "made": "The tray, tree and racks are models. The illness, the test and the coin are made up. For your own health, ask a doctor.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "probability",
+   "Probability, Statistics and Inference"
+  ],
+  [
+   "singular-values",
+   "Singular Values, Condition Numbers and Least Squares"
+  ]
+ ],
+ "data": "bayes-data.js",
+ "scene": "room3d-bayes.js",
+ "script": "bayes-intervals.js"
+}

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T11:05:51.000Z",
+ "generatedAt": "2026-12-27T11:17:17.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17240,
+  "required": 17261,
   "found": 0,
-  "missing": 17240,
+  "missing": 17261,
   "invalid": 0,
   "planned": 0
  },
@@ -50,6 +50,13 @@
    "total": 28,
    "found": 0,
    "missing": 28,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Base Rates, Averages and Confidence Intervals": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -267,6 +274,13 @@
    "total": 16,
    "found": 0,
    "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Probability, Statistics and Inference": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -215047,6 +215061,279 @@
    "status": "missing",
    "acceptedPaths": [
     "singular-projection.jpg"
+   ]
+  },
+  {
+   "path": "probability-points.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "A game broken off (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-points.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-points.jpg"
+   ]
+  },
+  {
+   "path": "probability-axioms.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Three rules are enough (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-axioms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-axioms.jpg"
+   ]
+  },
+  {
+   "path": "probability-kicks.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Kicked by a horse (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-kicks.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-kicks.jpg"
+   ]
+  },
+  {
+   "path": "probability-bell.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "The bell curve (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-bell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-bell.jpg"
+   ]
+  },
+  {
+   "path": "probability-student.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "The curve from the brewery (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-student.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-student.jpg"
+   ]
+  },
+  {
+   "path": "probability-quartet.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Same numbers, different pictures (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-quartet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-quartet.jpg"
+   ]
+  },
+  {
+   "path": "probability-large.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Patience pays (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-large.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-large.jpg"
+   ]
+  },
+  {
+   "path": "probability-galton.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "The Galton board (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-galton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-galton.jpg"
+   ]
+  },
+  {
+   "path": "probability-tea.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "The lady and the tea (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-tea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-tea.jpg"
+   ]
+  },
+  {
+   "path": "probability-pvalue.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "What a p-value does not say (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-pvalue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-pvalue.jpg"
+   ]
+  },
+  {
+   "path": "probability-bayes.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Changing your mind (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-bayes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-bayes.jpg"
+   ]
+  },
+  {
+   "path": "probability-onegin.jpg",
+   "section": "Probability, Statistics and Inference",
+   "subject": "Twenty thousand letters of a poem (one photograph, this subject only)",
+   "exhibit": "Probability, Statistics and Inference",
+   "folder": "(site root)",
+   "filename": "probability-onegin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "probability-onegin.jpg"
+   ]
+  },
+  {
+   "path": "bayes-rare.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Two towns, one test (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-rare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-rare.jpg"
+   ]
+  },
+  {
+   "path": "bayes-drug.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "A drug test that is 99 per cent right (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-drug.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-drug.jpg"
+   ]
+  },
+  {
+   "path": "bayes-theorem.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "The rule behind it (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-theorem.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-theorem.jpg"
+   ]
+  },
+  {
+   "path": "bayes-author.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Who had it first? (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-author.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-author.jpg"
+   ]
+  },
+  {
+   "path": "bayes-turing.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Weighing clues in wartime (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-turing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-turing.jpg"
+   ]
+  },
+  {
+   "path": "bayes-clt.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Why bells are everywhere (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-clt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-clt.jpg"
+   ]
+  },
+  {
+   "path": "bayes-root.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Four times the work, half the error (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-root.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-root.jpg"
+   ]
+  },
+  {
+   "path": "bayes-interval.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "What “95 per cent” means (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-interval.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-interval.jpg"
+   ]
+  },
+  {
+   "path": "bayes-many.jpg",
+   "section": "Base Rates, Averages and Confidence Intervals",
+   "subject": "Ask often enough (one photograph, this subject only)",
+   "exhibit": "Base Rates, Averages and Confidence Intervals",
+   "folder": "(site root)",
+   "filename": "bayes-many.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bayes-many.jpg"
    ]
   },
   {

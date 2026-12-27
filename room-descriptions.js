@@ -250,6 +250,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Turn, stretch, turn: three moves make every matrix. With them you can shrink a picture, spot a shaky answer and find a lost dwarf planet.",
     youWill: ["Rebuild a picture layer by layer", "Watch a crossing run away", "Fit the best line by hand"]
   },
+  "probability.html": {
+    wing: 2, title: "Probability, Statistics and Inference",
+    summary: "Steel balls tumble through a pinboard and always pile up into the same hill. Draw from urns, compare nine shapes of chance and judge a famous tea test.",
+    youWill: ["Drop ten thousand balls", "Draw from two urns with your eyes closed", "Taste eight cups of tea"]
+  },
+  "bayes-intervals.html": {
+    wing: 2, title: "Base Rates, Averages and Confidence Intervals",
+    summary: "A thousand tiles show why most alarms can be false. Averages turn into bells, some intervals miss, and a belief about a bent coin grows with every toss.",
+    youWill: ["Sort a thousand people by their test", "Catch the intervals that miss", "Learn how a bent coin really falls"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-lab-wing="02" data-lab-page="bayes-intervals.html">
+<head><script src="wing-entry-pre.js"></script><script src="lll-security.js"></script><script src="lll-universal.js"></script>
+<meta charset="utf-8"/><script src="lll-tab-pause.js"></script><script src="lll-fold.js"></script><script src="lll-checker-gate.js"></script><link rel="stylesheet" href="lll-fit.css"><script defer src="lll-fit.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Base Rates, Averages and Confidence Intervals · Lazer Learning Lab</title>
+<meta name="description" content="A good test, a rare illness and many false alarms. See why with a thousand people, watch averages turn into bells and catch the intervals that miss.">
+<meta property="og:title" content="Base Rates, Averages and Confidence Intervals · Lazer Learning Lab">
+<meta property="og:description" content="A good test, a rare illness and many false alarms. See why with a thousand people, watch averages turn into bells and catch the intervals that miss.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lazer-learning-lab.netlify.app/bayes-intervals.html">
+<script src="lll-image-index.js"></script><script src="lll-photo-guard.js"></script><link rel="stylesheet" href="lll-profile-modal.css"><script defer src="lll-profile-modal.js"></script>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css"/>
+<link rel="stylesheet" href="museum-readability-immersion.css"/>
+<link rel="stylesheet" href="explorer.css"><link rel="stylesheet" href="lll3d.css"><link rel="stylesheet" href="quiet-rooms.css"><link rel="stylesheet" href="solar-room.css">
+<link rel="stylesheet" href="beam-high19.css"/>
+<link rel="stylesheet" href="lll-immersive.css"><link rel="stylesheet" href="lll-theme.css"><link rel="stylesheet" href="lll-wing-skin.css"><link rel="stylesheet" href="lll-t8dp-polish.css">
+<link rel="stylesheet" href="lll-t18.css">
+<script defer src="lll-t18.js"></script>
+</head>
+<body>
+<a class="site-skip-link" href="#main">Skip to content</a>
+<main id="main" class="legacy-page-main"><a class="lll-wing-label" href="wing-experiences.html?wing=2" aria-label="Wing 02 · Matter, Physics &amp; Chemistry"><b>02</b><span>WING · Matter, Physics &amp; Chemistry</span></a><div class="qr eh ss" data-keep-ink>
+<h1>Base Rates, Averages and Confidence Intervals</h1>
+<p class="qr-lead ss-lede">A test is right in 95 of 100 cases, and yours says you are ill. Should you be worried? It depends on something the test does not tell you.</p>
+<div class="lllx-stage mk-stage" id="by-stage"><canvas id="by-canvas" tabindex="0" role="application" aria-label="Base Rates, Averages and Confidence Intervals. Walk with the arrow keys or W A S D, or tap. Press E at an exhibit to use it."></canvas></div>
+<div class="qr-panel ss-clock mk-panel" id="by-panel"></div>
+<p class="qr-small">Walk with the arrow keys or W A S D, hold Shift to run, drag to look around, scroll to zoom, or tap a place to go there. Q and E turn the camera. Everything is also listed below.</p>
+<section class="qr-card-box" id="by-one" aria-labelledby="by-h1"><h2 id="by-h1">A thousand people take the test</h2><p class="qr-lead" id="by-s1">Change how common the illness is and how good the test is. How many of the positive results are real?</p><div id="by-people"></div><p class="qr-small">Dark orange: ill and found. Dark red: ill and missed. Yellow: healthy, but alarmed. Blue: healthy and cleared.</p></section>
+<section class="qr-card-box" id="by-two" aria-labelledby="by-h2"><h2 id="by-h2">Averages grow bells</h2><p class="qr-lead" id="by-s2">Start with a lopsided chance. Take one value, then the average of several. What happens to the shape?</p><div id="by-mean"></div><p class="qr-small">The blue line is the bell curve with the same average and spread.</p></section>
+<section class="qr-card-box" id="by-three" aria-labelledby="by-h3"><h2 id="by-h3">Which intervals miss?</h2><p class="qr-lead" id="by-s3">The true value is fixed, and only you can see it. Every row is a new sample with its own interval. Red ones have missed.</p><div id="by-cover"></div><p class="qr-small">The 95 per cent belongs to the method, not to a single interval.</p></section>
+<section class="qr-card-box" id="by-four" aria-labelledby="by-h4"><h2 id="by-h4">A belief that learns</h2><p class="qr-lead" id="by-s4">Somebody hands you a bent coin. Toss it and watch what you should believe about its chance of heads.</p><div id="by-belief"></div><p class="qr-small">At the start, every chance from 0 to 100 per cent counts as equally likely, unless you choose otherwise.</p></section>
+<section class="qr-card-box" id="by-five" aria-labelledby="by-h5"><h2 id="by-h5">Twenty useless sweets</h2><p class="qr-lead" id="by-s5">None of these sweets does anything. Test all twenty anyway. How often does one of them look like a miracle?</p><div id="by-twenty"></div><p class="qr-small">Each test raises a false alarm in 5 of 100 cases.</p></section>
+<section class="qr-card-box" id="by-cards" aria-labelledby="by-hc"><h2 id="by-hc">Up close</h2><div class="ss-tools"><div class="ss-search"><label class="ss-lab" for="by-find">Search</label><input type="search" id="by-find" autocomplete="off" placeholder="Try base rate, Neyman or drug test"></div><div id="by-kinds"></div></div><p class="qr-small" id="by-count" role="status"></p><div class="qr-stops ss-list" id="by-list"></div><article class="ss-profile" id="by-card" hidden></article></section>
+<section class="qr-card-box" id="by-past" aria-labelledby="by-hp"><h2 id="by-hp">What happened when</h2><div id="by-history"></div></section>
+<section class="qr-card-box" id="by-open" aria-labelledby="by-hq"><h2 id="by-hq">Good questions</h2><div class="ss-debs" id="by-debates"></div></section>
+<section class="qr-card-box" id="by-made" aria-labelledby="by-hm" hidden><h2 id="by-hm">How the room was made</h2><p>The tray, tree and racks are models. The illness, the test and the coin are made up. For your own health, ask a doctor.</p><div class="qr-panel ss-made" id="by-build" hidden></div></section>
+<section class="qr-card-box" aria-labelledby="by-hs"><h2 id="by-hs">Sources</h2><details class="qr-det"><summary>All sources for this room</summary><ol class="ss-src" id="by-src"></ol></details><p class="qr-small">Read 27 December 2026. Models and animations are toy-style interpretations and not 1:1 with real life.</p></section>
+<p class="qr-small">Next door: <a href="probability.html">Probability, Statistics and Inference</a>, <a href="singular-values.html">Singular Values, Condition Numbers and Least Squares</a>.</p></div></main>
+
+<script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="scale-art.js"></script>
+<script src="room-descriptions.js"></script>
+<script defer src="room-descriptions-render.js"></script>
+<script src="beam-config.js"></script>
+<script src="beam-knowledge-local.js"></script>
+<script defer src="beam-index-lazy.js"></script>
+
+<script defer src="lab-assistant.js"></script>
+<script defer src="lll-contrast-fix.js"></script><footer class="lll-site-footer"><nav aria-label="Museum links"><a href="index.html">Observatory<small>Grand Atrium</small></a><a href="wings.html">Curriculum<small>21 Wings</small></a><a href="site-directory.html">Syllabus<small>All rooms</small></a><a href="updates.html">Archives<small>What's New</small></a><a href="passport.html">Field Notes<small>My Passport</small></a><a href="about.html">About</a><a href="manual.html">Visitor manual</a><a href="policy.html">Editorial policy</a></nav><p>Lazer Learning Lab · The Immersive Museum</p></footer><script src="lll-theme.js"></script><script defer src="lll-disclaimer.js"></script><script defer src="lll-polish.js"></script><script defer src="lll-immersive.js"></script><script defer src="museum-cast.js"></script><link rel="stylesheet" href="dictionary-inline.css"><script defer src="dictionary-data.js"></script><script defer src="dictionary-inline.js"></script><script defer src="lll-beta-notice.js"></script><script defer src="lll-nys.js"></script><script src="lll-iso.js"></script><script defer src="explorer-core.js"></script><script defer src="lll-roam-light.js"></script><script defer src="explorer-roam.js"></script><script defer src="lll3d.js"></script><script defer src="explorer-avatar.js"></script><script defer src="bayes-data.js"></script><script defer src="quiet-panel.js"></script><script defer src="room-dossiers.js"></script><script defer src="room3d-quiet.js"></script><script defer src="room3d-mathhall.js"></script><script defer src="room3d-bayes.js"></script><script defer src="room-math-kit.js"></script><script defer src="bayes-intervals.js"></script><script defer src="lll-wing-skin.js"></script><script defer src="lll-wing-hero.js"></script><script defer src="lll-t8dp-header.js"></script>
+<script defer src="lll-t8ds-edges.js"></script>
+<script defer src="lll-life.js"></script><script defer src="lll-smart-fit.js"></script><script defer src="campus-map.js"></script><script defer src="room-hooks.js"></script><script defer src="wing-scenes.js"></script><script defer src="wing-entry.js"></script></body>
+</html>
