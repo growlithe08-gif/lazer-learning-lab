@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Algorithms, Computability and Complexity runs five Turing machines on a paper tape, sorts bars in four ways, finds shortest routes the way Edsger Dijkstra did, and sorts tasks by how hard they are. Twelve people stand behind it, from al-Khwarizmi and Ada Lovelace to Andrew Yao.",
+      "Next door, Halting, Growth and Hard Puzzles compares five kinds of growth, lets you build a two-state machine, shows why no judge of programs can exist and turns one puzzle into three others. With it, the ten mathematics topics each have two rooms. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Logic, Set Theory and Foundations reads your own sentences and lights a lamp when they are true, tests all 256 classic arguments and shows a counterexample when one fails, runs Hilbert’s hotel and lets you switch off any of the nine axioms.",
       "Next door, The Diagonal, the Paradox and the Secret Numbers finds the row missing from any list of lights, runs into Russell’s paradox with a red catalogue and packs formulas into numbers the way Kurt Gödel did. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Topology, Knots and Manifolds has a strip with an ant and scissors, a square you can glue into a Klein bottle, a sorter for every closed surface and a gallery of knots whose drawings are worked out from the real curves.",

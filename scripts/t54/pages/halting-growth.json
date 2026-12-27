@@ -1,0 +1,54 @@
+{
+ "p": "hg",
+ "title": "Halting, Growth and Hard Puzzles",
+ "desc": "See how fast work can grow, build your own tiny machine, fool a judge of programs and turn one hard puzzle into three others.",
+ "lede": "Some tasks are slow because we do them badly. Others are slow because of what they are. And at the very end are those that nobody can ever finish.",
+ "sections": [
+  [
+   "grow",
+   "When the work explodes",
+   "Move the slider and compare five kinds of growth. The last one starts harmless.",
+   "The times assume a computer that does a thousand million steps per second."
+  ],
+  [
+   "tiny",
+   "Build a tiny machine",
+   "Two states, one tape, and you write the rules. Can you leave four ones behind and still stop?",
+   "Each line of the picture is one step. The white mark is the head."
+  ],
+  [
+   "judge",
+   "The judge and the contrary program",
+   "Suppose there were a judge that could tell of every program whether it stops. Then somebody writes a program that always does the opposite.",
+   ""
+  ],
+  [
+   "turn",
+   "One puzzle, three costumes",
+   "Set x, y and z so that every line has at least one green word. Then see the same puzzle as a different one.",
+   "If you could solve any of the costumes quickly, you could solve the first one quickly too."
+  ],
+  [
+   "hail",
+   "Up and down like hail",
+   "Halve even numbers. Multiply odd ones by three and add one. Does it always end at 1?",
+   ""
+  ]
+ ],
+ "find": "Try growth, judge or beaver",
+ "made": "The towers, rings and boxes are models. The machine, the puzzles and the numbers are worked out in your browser.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "algorithms",
+   "Algorithms, Computability and Complexity"
+  ],
+  [
+   "diagonal-paradox",
+   "The Diagonal, the Paradox and the Secret Numbers"
+  ]
+ ],
+ "data": "halting-data.js",
+ "scene": "room3d-halting.js",
+ "script": "halting-growth.js"
+}

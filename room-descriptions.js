@@ -290,6 +290,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Three tricks that shook mathematics: a row that is missing from every list, a catalogue that may neither list itself nor leave itself out, and a sentence turned into a number.",
     youWill: ["Catch the row that is always missing", "Get lost in a catalogue of catalogues", "Turn a formula into a number and back"]
   },
+  "algorithms.html": {
+    wing: 2, title: "Algorithms, Computability and Complexity",
+    summary: "A paper tape runs under a brass head, bars sort themselves and a net of towns gives up its shortest way. See what machines can do, and what they never will.",
+    youWill: ["Run a Turing machine step by step", "Race four ways of sorting", "Find the shortest way between towns"]
+  },
+  "halting-growth.html": {
+    wing: 2, title: "Halting, Growth and Hard Puzzles",
+    summary: "Five curves race upwards, a small box always switches itself off, and one puzzle dresses up as three others.",
+    youWill: ["Build a machine with two states", "Outwit a judge of programs", "Turn a puzzle into a party, a museum and a sum"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

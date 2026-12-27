@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T11:53:21.000Z",
+ "generatedAt": "2026-12-27T12:05:04.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17330,
+  "required": 17356,
   "found": 0,
-  "missing": 17330,
+  "missing": 17356,
   "invalid": 0,
   "planned": 0
  },
@@ -22,6 +22,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Algorithms, Computability and Complexity": {
+   "total": 17,
+   "found": 0,
+   "missing": 17,
    "invalid": 0,
    "planned": 0
   },
@@ -162,6 +169,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Halting, Growth and Hard Puzzles": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -216273,6 +216287,344 @@
    "status": "missing",
    "acceptedPaths": [
     "diagonal-sentence.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-word.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "A name turned into a word (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-word.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-word.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-noteg.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Note G (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-noteg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-noteg.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-compiler.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Letting the computer translate (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-compiler.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-compiler.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-bubble.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Slow but simple (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-bubble.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-bubble.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-merge.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Cut, sort, zip together (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-merge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-merge.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-quick.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Smaller left, larger right (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-quick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-quick.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-halve.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Always look in the middle (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-halve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-halve.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-cafe.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Twenty minutes in a café (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-cafe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-cafe.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-bellman.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Solve each small part once (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-bellman.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-bellman.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-turing.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "A machine made of thought (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-turing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-turing.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-halt.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Will it ever stop? (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-halt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-halt.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-thesis.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Two roads, one place (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-thesis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-thesis.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-beaver.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "The busiest beaver (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-beaver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-beaver.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-pnp.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Finding and checking (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-pnp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-pnp.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-salesman.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "The long round trip (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-salesman.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-salesman.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-karp.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "Twenty-one of a kind (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-karp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-karp.jpg"
+   ]
+  },
+  {
+   "path": "algorithms-quantum.jpg",
+   "section": "Algorithms, Computability and Complexity",
+   "subject": "What a quantum computer could do (one photograph, this subject only)",
+   "exhibit": "Algorithms, Computability and Complexity",
+   "folder": "(site root)",
+   "filename": "algorithms-quantum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "algorithms-quantum.jpg"
+   ]
+  },
+  {
+   "path": "halting-bigo.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "The big O (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-bigo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-bigo.jpg"
+   ]
+  },
+  {
+   "path": "halting-double.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "One more, twice the work (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-double.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-double.jpg"
+   ]
+  },
+  {
+   "path": "halting-halting.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "The contrary program (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-halting.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-halting.jpg"
+   ]
+  },
+  {
+   "path": "halting-beaver.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "How long can a small machine run? (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-beaver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-beaver.jpg"
+   ]
+  },
+  {
+   "path": "halting-sat.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "The mother of hard puzzles (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-sat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-sat.jpg"
+   ]
+  },
+  {
+   "path": "halting-reduce.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "Changing costumes (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-reduce.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-reduce.jpg"
+   ]
+  },
+  {
+   "path": "halting-clique.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "Everybody knows everybody (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-clique.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-clique.jpg"
+   ]
+  },
+  {
+   "path": "halting-cover.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "Guards at the crossings (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-cover.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-cover.jpg"
+   ]
+  },
+  {
+   "path": "halting-sum.jpg",
+   "section": "Halting, Growth and Hard Puzzles",
+   "subject": "Does it add up? (one photograph, this subject only)",
+   "exhibit": "Halting, Growth and Hard Puzzles",
+   "folder": "(site root)",
+   "filename": "halting-sum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "halting-sum.jpg"
    ]
   },
   {

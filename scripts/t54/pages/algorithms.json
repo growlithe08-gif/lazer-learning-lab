@@ -1,0 +1,60 @@
+{
+ "p": "am",
+ "title": "Algorithms, Computability and Complexity",
+ "desc": "Run a Turing machine, sort bars in four ways, find the shortest way between towns and see which puzzles nobody can solve quickly.",
+ "lede": "An algorithm is a recipe so exact that a machine can follow it. Some are quick, some are hopelessly slow, and for some questions there can never be one.",
+ "sections": [
+  [
+   "tape",
+   "A machine with a tape",
+   "The head reads one square, writes a sign, moves and changes its state. That is all it can do, and it is enough for everything a computer does.",
+   "A gap on the tape is an empty square."
+  ],
+  [
+   "sort",
+   "Four ways to put things in order",
+   "All four end the same way. How many comparisons do they need?",
+   "Orange marks the places being looked at."
+  ],
+  [
+   "way",
+   "The shortest way",
+   "Dijkstra’s method spreads out from the start like ripples on water and always goes on from the nearest town.",
+   "Yellow towns are finished. Nothing shorter can turn up for them."
+  ],
+  [
+   "guess",
+   "Halve it again",
+   "Think of a number from 1 to 1,000. How often must a computer ask until it knows?",
+   ""
+  ],
+  [
+   "coins",
+   "The fewest coins",
+   "A greedy till always takes the largest coin first. Is that always best? A table finds the truth.",
+   "Each amount is worked out once, from the smaller ones."
+  ],
+  [
+   "hard",
+   "How hard is that?",
+   "Choose a task. Can it be done quickly, or can only the answer be checked quickly?",
+   "“Quickly” means that the work does not explode when the task grows."
+  ]
+ ],
+ "find": "Try Turing, sort, café or beaver",
+ "made": "The machine, bars, towns and rings are models. Towns, distances and coins are our own.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "halting-growth",
+   "Halting, Growth and Hard Puzzles"
+  ],
+  [
+   "logic",
+   "Logic, Set Theory and Foundations"
+  ]
+ ],
+ "data": "algorithms-data.js",
+ "scene": "room3d-algorithms.js",
+ "script": "algorithms.js"
+}

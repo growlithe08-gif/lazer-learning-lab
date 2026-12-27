@@ -431,5 +431,53 @@
   "news": [
    "Next door, The Diagonal, the Paradox and the Secret Numbers finds the row missing from any list of lights, runs into Russell’s paradox with a red catalogue and packs formulas into numbers the way Kurt Gödel did. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "algorithms",
+  "title": "Algorithms, Computability and Complexity",
+  "data": "algorithms-data.js",
+  "script": "algorithms.js",
+  "var": "LLL_ALGORITHMS",
+  "slot": "algorithms",
+  "hook": "Think of any number from 1 to 1,000. How many questions does a computer need to find it?",
+  "sum": "A paper tape runs under a brass head, bars sort themselves and a net of towns gives up its shortest way. See what machines can do, and what they never will.",
+  "will": [
+   "Run a Turing machine step by step",
+   "Race four ways of sorting",
+   "Find the shortest way between towns"
+  ],
+  "art": [
+   "computer",
+   "tablet",
+   "chart",
+   "chalkboard"
+  ],
+  "news": [
+   "Algorithms, Computability and Complexity runs five Turing machines on a paper tape, sorts bars in four ways, finds shortest routes the way Edsger Dijkstra did, and sorts tasks by how hard they are. Twelve people stand behind it, from al-Khwarizmi and Ada Lovelace to Andrew Yao."
+  ]
+ },
+ {
+  "f": "halting-growth",
+  "title": "Halting, Growth and Hard Puzzles",
+  "data": "halting-data.js",
+  "script": "halting-growth.js",
+  "var": "LLL_HALTING",
+  "slot": "halting",
+  "hook": "One more disc on the tower, and the work doubles. How long would sixty-four discs take?",
+  "sum": "Five curves race upwards, a small box always switches itself off, and one puzzle dresses up as three others.",
+  "will": [
+   "Build a machine with two states",
+   "Outwit a judge of programs",
+   "Turn a puzzle into a party, a museum and a sum"
+  ],
+  "art": [
+   "chart",
+   "hourglass",
+   "computer",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Halting, Growth and Hard Puzzles compares five kinds of growth, lets you build a two-state machine, shows why no judge of programs can exist and turns one puzzle into three others. With it, the ten mathematics topics each have two rooms. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]
