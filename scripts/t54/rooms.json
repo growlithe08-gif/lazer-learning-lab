@@ -335,5 +335,53 @@
   "news": [
    "Next door, Euler’s Number, Twin Maps and Bottlenecks counts corners, edges and faces of eight solids, cuts holes into a frame, turns a map into its twin and finds the narrowest place in a net of pipes. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "topology",
+  "title": "Topology, Knots and Manifolds",
+  "data": "topology-data.js",
+  "script": "topology.js",
+  "var": "LLL_TOPOLOGY",
+  "slot": "topology",
+  "hook": "An ant walks along a strip of paper and never crosses the edge. How can it end up on the other side?",
+  "sum": "A brass strip with one side, a glass bottle without an inside, knots that never come undone and three rings that hold only together.",
+  "will": [
+   "Cut a one-sided strip in half",
+   "Glue a square into a Klein bottle",
+   "Tell a real knot from a tangle"
+  ],
+  "art": [
+   "scroll",
+   "flask",
+   "globe",
+   "chalkboard"
+  ],
+  "news": [
+   "Topology, Knots and Manifolds has a strip with an ant and scissors, a square you can glue into a Klein bottle, a sorter for every closed surface and a gallery of knots whose drawings are worked out from the real curves."
+  ]
+ },
+ {
+  "f": "knot-moves",
+  "title": "Three Moves, Three Colours and Loops",
+  "data": "knotmoves-data.js",
+  "script": "knot-moves.js",
+  "var": "LLL_KNOTMOVES",
+  "slot": "knotmoves",
+  "hook": "You have pulled at a knot for an hour. How could you ever be sure that it cannot be undone?",
+  "sum": "Three small moves make every tangle. Three colours can prove that a knot is real. And a rubber band shows the difference between a ball and a doughnut.",
+  "will": [
+   "Play the three Reidemeister moves",
+   "Test a knot with three colours",
+   "Count how often two rings are linked"
+  ],
+  "art": [
+   "globe",
+   "easel",
+   "tablet",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, Three Moves, Three Colours and Loops lets you play the Reidemeister moves, colour a knot by Ralph Fox’s rule, turn its crossings over, count linked rings and pull loops tight on a ball and a doughnut. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T11:29:31.000Z",
+ "generatedAt": "2026-12-27T11:43:35.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17284,
+  "required": 17308,
   "found": 0,
-  "missing": 17284,
+  "missing": 17308,
   "invalid": 0,
   "planned": 0
  },
@@ -379,6 +379,20 @@
    "total": 33,
    "found": 0,
    "missing": 33,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Three Moves, Three Colours and Loops": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Topology, Knots and Manifolds": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -215647,6 +215661,318 @@
    "status": "missing",
    "acceptedPaths": [
     "eulerflows-back.jpg"
+   ]
+  },
+  {
+   "path": "topology-cup.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "A cup is a doughnut (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-cup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-cup.jpg"
+   ]
+  },
+  {
+   "path": "topology-word.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Where the name comes from (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-word.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-word.jpg"
+   ]
+  },
+  {
+   "path": "topology-strip.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "A strip with only one side (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-strip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-strip.jpg"
+   ]
+  },
+  {
+   "path": "topology-cut.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "What the scissors do (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-cut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-cut.jpg"
+   ]
+  },
+  {
+   "path": "topology-bottle.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "A bottle without an inside (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-bottle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-bottle.jpg"
+   ]
+  },
+  {
+   "path": "topology-list.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "All closed surfaces (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-list.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-list.jpg"
+   ]
+  },
+  {
+   "path": "topology-trefoil.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "The simplest real knot (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-trefoil.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-trefoil.jpg"
+   ]
+  },
+  {
+   "path": "topology-eight.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Its own mirror image (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-eight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-eight.jpg"
+   ]
+  },
+  {
+   "path": "topology-rings.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Together or not at all (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-rings.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-rings.jpg"
+   ]
+  },
+  {
+   "path": "topology-hopf.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Two rings of a chain (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-hopf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-hopf.jpg"
+   ]
+  },
+  {
+   "path": "topology-atoms.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Knots in the ether (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-atoms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-atoms.jpg"
+   ]
+  },
+  {
+   "path": "topology-protein.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "Knots inside your body (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-protein.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-protein.jpg"
+   ]
+  },
+  {
+   "path": "topology-jones.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "A number trick for knots (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-jones.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-jones.jpg"
+   ]
+  },
+  {
+   "path": "topology-poincare.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "The million-dollar ball (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-poincare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-poincare.jpg"
+   ]
+  },
+  {
+   "path": "topology-space.jpg",
+   "section": "Topology, Knots and Manifolds",
+   "subject": "What shape is the universe? (one photograph, this subject only)",
+   "exhibit": "Topology, Knots and Manifolds",
+   "folder": "(site root)",
+   "filename": "topology-space.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "topology-space.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-moves.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "Three moves for everything (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-moves.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-moves.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-writhe.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "The odd one out (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-writhe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-writhe.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-colour.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "Three colours tell on a knot (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-colour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-colour.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-blind.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "What the test does not see (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-blind.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-blind.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-conway.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "The knot a student solved (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-conway.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-conway.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-link.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "Counting links (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-link.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-link.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-ball.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "No loop can hold on to a ball (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-ball.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-ring.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "Two ways round a doughnut (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-ring.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-ring.jpg"
+   ]
+  },
+  {
+   "path": "knotmoves-group.jpg",
+   "section": "Three Moves, Three Colours and Loops",
+   "subject": "Loops you can add (one photograph, this subject only)",
+   "exhibit": "Three Moves, Three Colours and Loops",
+   "folder": "(site root)",
+   "filename": "knotmoves-group.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "knotmoves-group.jpg"
    ]
   },
   {

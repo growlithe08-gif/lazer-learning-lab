@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Topology, Knots and Manifolds has a strip with an ant and scissors, a square you can glue into a Klein bottle, a sorter for every closed surface and a gallery of knots whose drawings are worked out from the real curves.",
+      "Next door, Three Moves, Three Colours and Loops lets you play the Reidemeister moves, colour a knot by Ralph Fox’s rule, turn its crossings over, count linked rings and pull loops tight on a ball and a doughnut. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Combinatorics, Graph Theory and Networks lets you walk the seven bridges of Königsberg, count teams and podiums, colour the number triangle, lay the cheapest net between eight towns and watch a random crowd become one.",
       "Next door, Euler’s Number, Twin Maps and Bottlenecks counts corners, edges and faces of eight solids, cuts holes into a frame, turns a map into its twin and finds the narrowest place in a net of pipes. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Probability, Statistics and Inference brings a Galton board, two urns, nine shapes of chance you can change, Ronald Fisher’s tea experiment and a weather chain after Andrey Markov. Eighteen people stand behind it, from Fermat and Pascal to C. R. Rao.",

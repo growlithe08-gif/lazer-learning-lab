@@ -270,6 +270,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A brass and blue solid turns in the middle. Around it, a frame with holes, a cube with a twin inside and a net of pipes with one narrow place.",
     youWill: ["Count eight solids", "Cut holes and watch the number fall", "Cut a town off from its water"]
   },
+  "topology.html": {
+    wing: 2, title: "Topology, Knots and Manifolds",
+    summary: "A brass strip with one side, a glass bottle without an inside, knots that never come undone and three rings that hold only together.",
+    youWill: ["Cut a one-sided strip in half", "Glue a square into a Klein bottle", "Tell a real knot from a tangle"]
+  },
+  "knot-moves.html": {
+    wing: 2, title: "Three Moves, Three Colours and Loops",
+    summary: "Three small moves make every tangle. Three colours can prove that a knot is real. And a rubber band shows the difference between a ball and a doughnut.",
+    youWill: ["Play the three Reidemeister moves", "Test a knot with three colours", "Count how often two rings are linked"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

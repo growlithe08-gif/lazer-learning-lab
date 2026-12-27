@@ -1,0 +1,54 @@
+{
+ "p": "tp",
+ "title": "Topology, Knots and Manifolds",
+ "desc": "Send an ant round a one-sided strip, cut it, glue a square into a Klein bottle and sort surfaces by their holes. Then look at knots that no pulling can undo.",
+ "lede": "Topology does not care how long or how round something is. You may bend and stretch as you like. Only tearing and gluing are forbidden.",
+ "sections": [
+  [
+   "strip",
+   "A strip and an ant",
+   "Choose the number of half twists and let the ant walk. Then take the scissors.",
+   "The ant is red. Each colour is a separate band."
+  ],
+  [
+   "glue",
+   "Glue a square",
+   "Glue opposite edges of a square, just as in an old computer game where you leave on the right and come back on the left. Walk about and watch the letter.",
+   "A letter that comes back the wrong way round means: this surface has only one side."
+  ],
+  [
+   "sort",
+   "Sort any surface",
+   "Give a ball handles or crosscaps. Two numbers are enough to say what you have.",
+   "A crosscap is a hole whose edge is glued to itself crosswise."
+  ],
+  [
+   "knots",
+   "Knots and links",
+   "Pick one. Is there really a knot in it, or does it only look like one?",
+   "The drawings are worked out from the real curves."
+  ],
+  [
+   "many",
+   "How many knots are there?",
+   "The list grows fast with the number of crossings.",
+   "Mirror images are counted once, and knots made of smaller knots are left out."
+  ]
+ ],
+ "find": "Try ant, bottle, trefoil or Perelman",
+ "made": "The strip, bottle, knots and surfaces are models. The glass of the bottle has to pass through itself, because our space has only three dimensions.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "knot-moves",
+   "Three Moves, Three Colours and Loops"
+  ],
+  [
+   "geometry",
+   "Geometry, Symmetry and Non-Euclidean Spaces"
+  ]
+ ],
+ "data": "topology-data.js",
+ "scene": "room3d-topology.js",
+ "script": "topology.js"
+}

@@ -1,0 +1,48 @@
+{
+ "p": "kv",
+ "title": "Three Moves, Three Colours and Loops",
+ "desc": "Play the three Reidemeister moves, test a knot with three colours, count how often two rings are linked and pull loops tight on a ball and a doughnut.",
+ "lede": "How can you be sure that a knot will never come undone? You cannot try for ever. You need something that no pulling can change.",
+ "sections": [
+  [
+   "move",
+   "Three moves",
+   "Choose a move and slide it slowly. These three are enough to turn any drawing of a knot into any other drawing of the same knot.",
+   ""
+  ],
+  [
+   "colour",
+   "The test with three colours",
+   "Colour every piece of string. At each crossing, the three pieces that meet must be all the same or all different.",
+   "A piece runs from one under-pass to the next."
+  ],
+  [
+   "link",
+   "How often are they linked?",
+   "Wind one ring round the other and count the crossings with plus and minus.",
+   "Count both rings in the direction in which they are drawn."
+  ],
+  [
+   "loops",
+   "Can you pull it tight?",
+   "A loop on a doughnut goes round so many times and through so many times. On a ball there is nothing to hold on to.",
+   "The loop may slide, but it must never leave the surface."
+  ]
+ ],
+ "find": "Try colour, loop or Fox",
+ "made": "The rope, knots, ball and doughnut are models. Crossings and strands are worked out from the real curves.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "topology",
+   "Topology, Knots and Manifolds"
+  ],
+  [
+   "euler-flows",
+   "Euler’s Number, Twin Maps and Bottlenecks"
+  ]
+ ],
+ "data": "knotmoves-data.js",
+ "scene": "room3d-topology.js\"></script><script defer src=\"room3d-knotmoves.js",
+ "script": "knot-moves.js"
+}
