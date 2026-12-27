@@ -30,7 +30,7 @@ R=[
  (r'michelin','Michelin Sommelier','black waistcoat, apron and tasting cup','none','#1b1b1f','#a6192e','tastevin'),
  (r'culture-culinary','Culinary Guide','chef\'s whites and wooden spoon','toque','#f4f2eb','#c0392b','ladle'),
  (r'hangar|aircraft|airport|departures|airports-atlas|military','Hangar Chief Mechanic','oil-stained coveralls and torque wrench','cap','#2c5282','#f6ad55','wrench'),
- (r'periodic|allotropes|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
+ (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),
  (r'gallery|tony|screen|musicals|soundtrack|cota','Louvre-style Curator','smart jacket, beret and gallery pointer','beret','#2b2b35','#e8e0cf','pointer'),

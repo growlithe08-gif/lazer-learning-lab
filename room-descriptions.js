@@ -195,6 +195,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A workshop where two forms of an element turn side by side on a long table. Behind them stand all 14 crystal lattices.",
     youWill: ["Compare diamond with graphite", "Chill tin until it crumbles", "Name a crystal system by its shape"]
   },
+  "nobel-science-history.html": {
+    wing: 2, title: "Nobel Prize Hall and Laureate Archive",
+    summary: "Six bays of oak and slate, one for each prize. Turn the year, and every medal splits into the shares of its winners, from 1901 to 2026.",
+    youWill: ["Open a card for any of 1,028 laureates", "See how long they waited for the prize", "Meet people who refused it or were left out"]
+  },
+  "failed-experiments.html": {
+    wing: 2, title: "Failed Experiments and Null Results",
+    summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
+    youWill: ["Compare what was expected with what was measured", "Find out when “nothing” counts as an answer", "Take the instrument of 1887 apart"]
+  },
   "awards-active-categories.html": {
     wing: 15, title: "Active Award Categories",
     summary: "Index of currently active major award programmes and headline categories for teaching and navigation.",

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Nobel Prize Hall is rebuilt in oak, slate and brass, with a bay for each of the six prizes. Turn the year from 1901 to 2026, and every medal splits into the true shares of its winners.",
+      "Every one of the 1,028 laureates now has a card with the official citation. You can search in any script, filter by prize, decade, share or continent, and see how the wait from discovery to prize has grown.",
+      "A new room next door, Failed Experiments and Null Results, has the floating stone of 1887 in its middle. Round it stand N-rays, polywater, cold fusion, Pasteur’s flasks and the loose cable that made neutrinos look too fast.",
+      "In the new room you can set fifteen real tests of the aether side by side, find out when “nothing” counts as an answer, and see what happened when 100 studies were repeated. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "The Periodic Table is rebuilt as a stepped hall of slate and oak with 118 lit bays. One slider heats every sample from 0 to 6,000 K, and the table can be coloured by family, state, block, size, ionisation energy or electronegativity.",
       "Every element’s card now has its measurements, its electrons and the dates when it was first seen and first held in pure form. A switch shows both answers to the question of what belongs in group 3. The mixing bench, the safety desk and the tummy test are still there.",
       "A new room next door, Allotropes and Crystal Lattices, sets two forms of an element side by side on a long table: diamond and graphite, white and black phosphorus, oxygen and ozone. Behind them stand all 14 crystal lattices.",

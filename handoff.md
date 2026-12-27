@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T52.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T53.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Wing 02 Room 01 in the briefs, Periodic Table, and its companion room, Allotropes and Crystal Lattices, are finished (T52).** The next batch waits for the user's go-ahead.
+**Nobel Prize Hall and Laureate Archive (Wing 02 Room 03 on the site) and its companion room, Failed Experiments and Null Results (Room 04), are finished (T53).** Seven new briefs arrived on 27 December and are filed. The next batch waits for the user's go-ahead.
 
 | Batch | What is done |
 |---|---|
@@ -33,28 +33,44 @@ A museum website for students and families that feels made by a professional stu
 | T50 | The Brightest Stars rebuilt as a long hall where twenty stars hang at their true (logarithmic) depth and slide to 10 parsecs on a switch; both rankings, a brightness calculator, a latitude tool. New room, Stellar Spectra and the Hertzsprung–Russell Diagram: 7,005 real stars on a glass staircase, a temperature dial, five computed star lives, a mystery spectrum |
 | T51 | First into Orbit rebuilt as a round launch hall: sixteen rockets on one scale, the Earth in the true tracks of the first flights, a map of what each flew over, Newton's cannon. New room, Orbital Mechanics and Hohmann Transfers: a brass transfer table, two- and three-push calculator, fly-it-yourself, Kepler's laws, rocket equation |
 | T52 | Periodic Table rebuilt as a stepped slate-and-oak hall with 118 lit bays: a temperature slider from 0 to 6,000 K, six colourings, group and block spotlights, the group 3 switch, a trend chart, and measurements, electrons and discovery dates in every element's card. New room, Allotropes and Crystal Lattices: 14 forms of five elements as ball-and-stick models in pairs, tin pest, a conduction test, all 14 Bravais lattices with a quiz |
+| T53 | Nobel Prize Hall rebuilt in oak, slate and brass: six bays whose medals split into the true shares of any year from 1901 to 2026, a searchable card with the official citation for all 1,028 laureates, filters by prize, decade, share, continent and special case, a chart of the wait from discovery to prize. New room, Failed Experiments and Null Results: the floating stone of 1887, eight benches of famous failures, fifteen real aether tests on one scale, a noise-and-repeats explorer, 13 cards |
 
 ## Still open for the user
 **Questions to answer**
-1. **Go-ahead for the next batch.** Suggested: Wing 02 Room 02 in the briefs, Nobel Prize Hall and Laureate Archive, with its companion room, Failed Experiments and Null Results.
-2. **Mathematics** (17 in the new briefs) has no wing on the site. Which wing should it go in?
+1. **Go-ahead for the next batch.** Suggested: Number Theory, Primes and Modular Arithmetic, with its companion room on the sieve, Euclid's algorithm and the Chinese remainder lattice (Wing 02, after the last room there).
+2. **Order of the new briefs.** They arrived together. Suggested order: Number Theory, Algebra, Geometry, Calculus, Biochemistry, Street Food, Wrestling, then back to the Wing 02 rooms that still wait (The Hardness Scale is next in the older list).
 
 **Briefs to send again**
 3. **Wing 06 Rooms 28 and 29:** never sent.
 4. **Wing 13 Room 07:** the start is missing.
-5. **Street Food, Hawker Craft & High-Heat Wok Cookery:** stops at "Global street-food and high-heat traditions:".
-6. **Wrestling "Alignment Roles & In-Ring Archetypes":** named in the numbering brief, never sent.
 
 **Only the owner can do these**
-7. **Contact address:** replace `corrections@[your-domain]` in `policy.html` before launch.
-8. **Photos:** the curators' `.jpg` files are only on the user's computer.
-9. **Repository:** GitHub reports it as public. Only the owner can change that, if it is not wanted.
-10. **Real devices:** try the site on a phone and a laptop. Every test so far ran on a software graphics card.
+5. **Contact address:** replace `corrections@[your-domain]` in `policy.html` before launch.
+6. **Photos:** the curators' `.jpg` files are only on the user's computer. The Nobel hall now lists one portrait slot for each of the 1,028 laureates (`laureate-<name>.jpg`).
+7. **Repository:** GitHub reports it as public. Only the owner can change that, if it is not wanted.
+8. **Real devices:** try the site on a phone and a laptop. Every test so far ran on a software graphics card.
+
+**Settled by the new briefs:** Mathematics goes in Wing 02. Street Food and the Wrestling roles brief have been sent in full.
 
 ## Limits
 **Every limit known today, grouped by room. The ones from the latest batch come first.** Bold words name the limit.
 
-### Latest batch: Periodic Table, Allotropes and Crystal Lattices (T52)
+### Latest batch: Nobel Prize Hall, Failed Experiments and Null Results (T53)
+- **Nobel records:** names, years, shares, citations and workplaces come unchanged from the official Nobel Prize data (API 2.1), read through Firecrawl because this machine cannot reach the site itself. Five laureates (three of them organisations) have no birthplace or seat there, so the continent filter leaves them out.
+- **Continent of birth** follows today's borders and says nothing about citizenship. Abdulrazak Gurnah was set to Africa by hand; the official data gives no place.
+- **Names:** other scripts and spellings come from Wikidata. 41 cards show a birth or legal name; those names were chosen by hand and not checked one by one against a second source. Four laureates use a better-known form than the official data (C. V. Raman, W. B. Yeats, J. M. G. Le Clézio, Ilya Frank), and "Sir" is left out.
+- **The wait from discovery to prize** is a sample of 99 prizes, not all of them: every science prize from a year ending in 1, 4 or 7 whose official "Facts" page dates the work. Many dates are rounded or a whole decade. Gabor's date (1947) is from Wikipedia, because the official page says 1951. Laveran (1907) is left out, because the official page says 1889 and other accounts differ. The Harvard list of prize-winning papers is offline until 4 January 2027 and could make this complete.
+- **Extra remarks** exist for about 25 laureates only. Everyone else has the official record without a story.
+- **Medals** are our own designs. The hall and the ring of years are invented.
+- **Fringe-shift curve:** the expected shift is worked out with a simple formula (2Lv²/λc²). It agrees with the published values to within 5 per cent, except for Piccard and Stahel (0.10 against 0.13). When a real test is chosen, the published value is shown.
+- **Measured bands** are published upper limits, taken from one Wikipedia table. No single readings are shown.
+- **The noise explorer** uses invented numbers and says so.
+- **The hundred studies:** 35 lit squares stand for 36 per cent of 97.
+- **Bench models** are simplified. The balance tips far more than a real one would.
+- **Most facts in Failed Experiments rest on Wikipedia.**
+- **Old Nobel files** `nobel-laureate-hall.*`, `nobel-science-history.js`, `nobel-science-history.css` and `nobel-year-status.js` are no longer loaded and were left in place.
+
+### Periodic Table, Allotropes and Crystal Lattices (T52)
 - **Second-hand figures:** most facts in both rooms come from Wikipedia. CIAAW's and NIST's own pages were not read. Ionisation energies, radii and electron configurations come from the mendeleev package.
 - **Sources differ:** on some melting points and on the electronegativity of about a dozen heavy metals. The page says so.
 - **Predicted values:** figures for the heaviest elements are predictions and are marked as such.
@@ -69,6 +85,7 @@ A museum website for students and families that feels made by a professional stu
 - **Model sizes:** every model is enlarged to fit, so sizes cannot be compared between models.
 
 ### Whole site
+- **Black boxes round banner pictures:** 148 older rooms' banner pictures (`assets/t16/room/<page>.webp`) were saved without transparency, so a black box can show behind the small room model. They need to be rendered again and saved with their transparency (about 12 seconds each). Never convert these pictures to RGB.
 - **Speed on real phones and laptops is unknown.** Everything ran on a software graphics card. High graphics was not looked at.
 - **The full test script** `qa/run-all.sh` (about 35 minutes) was not run in any batch.
 - **Live Beam** has only run against a mocked AI provider. `BEAM_SERVER_URL` in `beam-config.js` is empty, so the site runs the offline guide.
@@ -136,6 +153,9 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Nobel Prize Hall:** `nobel-science-history.html`, `nobel-hall-room.js`, `nobel-records-data.js` (1,028 laureates, 1,036 awards, 710 citations, made by `scripts/t53/build_nobel.py`), `nobel-room-data.js` (waits, stories, rules, four people left out, sources), `room3d-laureate.js` (`LLL_ROOM3D.medalFace` draws the medals). Pictures `assets/laureates/medal-<p c m l e k>.webp`. `winners-nobel.js` is still used by other pages.
+- **Failed Experiments and Null Results:** `failed-experiments.html`, `failed-experiments.js`, `nulls-data.js` (13 cards, 15 tests, 7 people, sources), `room3d-nulls.js`. Pictures `assets/nulls/*.webp`. Both picture sets come from `scripts/t53/draw_cards.js`; 13 photo slots `nullresult-<id>.jpg`.
+- **Shared cards:** `room-dossiers.js` can now show a long list in steps (`max`, "Show more"), share one picture between cards (`pic`), use another photo name (`photo`) and rename the figures heading (`rowsTitle`).
 - **Periodic Table:** `periodic-table.html`, `periodic-table-room.js` (hall, views, chart, extra card facts), `elements-room-data.js` (people, history, questions, reaction kinds, sample colours, sources), `element-physics-data.js` (118 rows and the discovery timeline, first made by `scripts/t52/build_elements.py`, names then tidied by hand), `room3d-elements.js`. Still used and unchanged: `station-bench.js`, `bench-chem-data.js`, `element-hazards.js`, `element-discoverers-data.js`, and the flat table, tummy test and card in `script.js`. Links such as `#Fe`, `?mode=tummy` and `#station-bench` still work. The photo slots `element-<name>.jpg` and the discoverers' portraits are as before.
 - **Allotropes and Crystal Lattices:** `allotropes-lattices.html`, `allotropes-lattices.js`, `allotropes-data.js` (21 cards, 6 people, sources), `lattice-model.js` (every model worked out from measured cell sizes), `room3d-lattice.js`. Pictures `assets/lattices/*.webp` from `scripts/t52/draw_cards.js`; 21 photo slots `lattice-<id>.jpg`.
 - **First into Orbit:** `cosmos-first-orbital-launches.html`, `cosmos-first-orbital-launches.js`, `orbit-first-data.js` (16 flights, 16 rocket heights, 6 people, sources), `cosmos-first-orbital-launches-data.js` (table of 17, unchanged, still loaded), `room3d-launch.js` (`LLL_ROOM3D.SHIPS` holds the rocket shapes). Needs `world-map-data.js` for the land on the globe. Pictures `assets/firsts/*.webp` from `scripts/t51/draw_cards.js`; 16 photo slots `orbit-<id>.jpg`.
@@ -159,7 +179,7 @@ None are half-finished.
 - **Orbits, Gaps and the Frost Line:** `solar-orbits.html`, `solar-orbits.js`, `kirkwood-data.js` (1,620 real asteroid distances), `room3d-orbits.js`.
 - **Shared by both:** `solar-kepler.js` (planet places 1800 to 2050 from JPL elements), `room3d-globes.js` (painted globes, rings, lumpy bodies; reuse these for later astronomy rooms), `solar-room.css`, plus the T41 kit (`room3d-quiet.js`, `quiet-panel.js`, `quiet-rooms.css`).
 - **Profile pictures:** `assets/solar/*.webp`, made by `node scripts/t42/shoot_globes.js` from the room's own models. Each profile also has a `solar-<id>.jpg` photo slot (33, listed for the curators).
-- **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). All in `qa/briefs/`.
+- **Next briefs, in the order received:** `2026-12-25-every-room-briefs.md` (Wing 01 to Wing 06 Room 12), `2026-12-25-wing06-rooms-13-27-briefs.md`, `2026-12-25-wings06-19-table-landing-briefs.md` (Wing 06 Room 27 onward, At the Table, vinyl, wrestling, landing page). `2026-12-27-nobel-maths-biochem-streetfood-wrestling-briefs.md` (Nobel, done; Number Theory, Algebra, Geometry, Calculus, Biochemistry, Street Food, Wrestling roles). All in `qa/briefs/`.
 
 ## Where the new briefs' rooms go (decided: keep the 21 wings)
 08 stays 08; 09 stays 09; 10 music to Wing 20; 11 arts to 14; 12 physics and 13 chemistry to 02; 14 biology to 03 and 11; 15 astronomy to 01; 16 Earth to 10; 18 engineering to 12 and 04; 19 humanities to 08, 13, 17 and 21. Merge topics that already have a room (Periodic Table, National Dishes, Mythology, Languages). Never overwrite the rooms now in those slots.
@@ -170,21 +190,22 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Periodic Table:** a curved hall of nine steps and eighteen columns with a lit bay and a sealed sample for each element. The chosen element lifts out and its electrons circle on a stand. Mendeleev's cards, an X-ray tube, a mixing bench and a sealed sample that comes apart stand round it.
-- **Below it:** the flat table follows the same colouring. The chart shows how size, ionisation energy and electronegativity repeat. Reaction kinds, five people, a history and four questions are new. The mixing bench and the safety desk kept their text and still give no amounts or methods.
-- **Allotropes and Crystal Lattices (new room):** two turntables on a long table, 14 lattices on a cabinet, organ pipes that catch tin pest, two lamps that light if a form conducts, and a giant pencil that comes apart.
-- **Below it:** a two-way comparison, a temperature slider for tin and sulfur, a lattice viewer with a quiz, a packing table, 21 cards and 6 people.
-- **Old fault fixed:** discoverers' names on the element cards were pale on cream and could not be read. They are now dark brown.
-- **Colours:** the noble gases and halogens lost their violet tint, here and wherever `data.js` colours are used.
+- **Nobel Prize Hall:** six bays of oak and slate stand in a half circle. Turn the year, and each medal splits into that year's shares while a board names the winners. A light runs round a floor ring of 126 years. A medal and diploma come apart, Nobel's will lies on a desk, and a row of rods shows the growing wait.
+- **Below it:** filters by prize, decade, share, continent and special case; a wall of all 1,036 awards cut into shares; the wait chart; laureates by continent; unusual prizes; how the prize works; three questions. The economics prize is named in full and set apart from the five in Nobel's will.
+- **Failed Experiments and Null Results (new room):** the sandstone of 1887 floats and turns in front of a slate wall with the expected and the measured shift. Round it: burning metal on a balance, bent flasks, N-rays, hanging plates, polywater, cold fusion, a loose cable and a file drawer.
+- **Below it:** the shift explorer, fifteen tests side by side, a noise-and-repeats explorer, a hundred repeated studies, 13 cards and 7 people.
+- **Banner pictures:** the ones for Allotropes and Failed Experiments had a black box round them. They are now see-through.
+- **Briefs:** all text received on 27 December is saved word for word.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 304 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow. After that only a few names, one margin and the indexes changed; both rooms were tested again.
-- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 302 pages), unlinked photos 0, competitions OK.
-- **Element figures:** two sets of data were compared for all 118 elements. The state at 25 °C worked out from melting and boiling points agrees with the listed state for every element that has one. Electron counts add up to the atomic number for all 118.
-- **Both group 3 layouts** give 118 separate places, in the hall and in the flat table.
-- **Models:** bond lengths and angles come out as published: diamond 154 pm and 109.5°, graphite 142 pm and 120°, the sulfur ring 205 pm and 108°, ozone 127.8 pm and 117°.
-- **Both rooms at both widths:** all 118 element cards and all 27 cards of the new room opened with no blank or broken value; every control; all 196 pairs of forms; targets 44 px or taller; contrast at least 4.5:1; all stops reachable; both take-apart models and all five build stages ran; nothing moves under reduced motion.
+- **Every page:** 305 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on 303 pages), unlinked photos 0, competitions OK. `qa/check-figures.py` could not run here (its Python version of Playwright is not installed).
+- **Official records:** the shares of every prize add up to one. 1,036 awards match the museum's older list one for one.
+- **Both rooms at both widths:** all 1,032 cards of the Nobel hall and all 20 of the new room opened with no blank or broken value; every filter, every year from 1901 to 2026, every wait and all 15 tests; targets 44 px or taller; contrast at least 4.5:1; card frames measured (480 px wide on desktop, 313 px on a phone).
+- **Search** finds people by other scripts and names: 屠呦呦, محفوظ, Zimmerman, Skłodowska, UNHCR.
+- **3D:** all stops reachable (11 and 12), both rooms accepted at 375 px, both take-apart models and all five build stages ran, nothing moves under reduced motion.
+- **Numbering:** Wing 02 runs from Room 01 to Room 12 without a gap, and no "bonus" or "+1" label was found.
 
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. Ask before starting each batch.
