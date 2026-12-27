@@ -567,12 +567,12 @@ None are half-finished.
 
 ## What was checked
 All on 27 Dec 2026.
-- **Every page:** 329 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
+- **Every page:** 330 pages at 1280 and 375 px, 0 JavaScript errors, 0 sideways overflow.
 - **Gates:** rebuild ok, integrity 0 problems, photo-label leaks 0 (static, and in the browser on every page), unlinked photos 0, competitions OK.
 - **All twenty-six rooms and the ring hall at 1280 and 375 px:** every slider at both ends and in the middle, every number field with wrong input, every button and choice, all 614 cards; no blank or broken value, no sideways overflow, targets 44 px or taller, contrast at least 4.5:1, card frames 480 px wide on desktop and 313 px on a phone (301 px in the Wrestling Room).
 - **3D in all twenty-seven halls:** all 8 stops reachable, accepted at 375 px, all five build stages and the take-apart model ran, things move, and nothing moves under reduced motion.
 - **The mathematics:** the 17 pattern types were tested by program: each is closed, uses only rigid moves and has the right turn. All three Latin square puzzles can be solved.
-- **Numbering:** Wing 02 runs from Room 01 to Room 34 without a gap.
+- **Numbering:** Wing 02 runs from Room 01 to Room 35 without a gap; the Hardness Scale is Room 27 and Fracture, Cleavage and Tenacity Room 28.
 
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
