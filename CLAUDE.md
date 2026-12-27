@@ -1,8 +1,8 @@
 # Lazer Learning Lab: instructions for Claude
 
-## Handoff after every response (user's standing rule)
+## Handoff after every response that changes files (user's standing rule)
 
-At the end of **every** response, overwrite `handoff.md` in the repo root. Commit it together with that response's other changes.
+At the end of every response that changes files, overwrite `handoff.md` in the repo root. Commit it together with that response's other changes.
 
 It must cover these sections:
 
@@ -10,7 +10,7 @@ It must cover these sections:
 - **Where we are now**
 - **Files we are working on now**
 - **What changed**
-- **What failed** (include anything only partly fixed or not yet verified)
+- **Limits** (include anything only partly fixed or not yet verified)
 - **What comes next**
 
 Keep it accurate: list only work that a check actually confirmed, never work that was merely attempted.
@@ -36,8 +36,8 @@ When the user asks for a fix, check it in Playwright (1280 and 375 px) before yo
 
 **Scripts**
 
-- Allowed: `scripts/rebuild_all.py`, `scripts/build_campus.py`, `scripts/t30`, `scripts/t33p3`, `scripts/t34`, `scripts/t35`. Checking tools are in `qa/tools`.
-- Never rerun `qa/build-az.py`, `qa/build-regulations.py`, a standalone `qa/build-museum-cast.py`, or other data-overwriting `qa/build-*.py`.
+- Allowed: `scripts/rebuild_all.py`, `scripts/build_campus.py`, `scripts/t30`, `scripts/t33p3`, `scripts/t34`, and `scripts/t35` through `scripts/t54`. Checking tools are in `qa/tools`.
+- Never rerun `qa/build-az-pages.py`, `qa/build-az-taxa.py`, `qa/build-regulations.py`, a standalone `qa/build-museum-cast.py`, or other data-overwriting `qa/build-*.py`.
 
 **Visual identity**
 
@@ -54,5 +54,5 @@ When the user asks for a fix, check it in Playwright (1280 and 375 px) before yo
 **Workflow**
 
 - On "report": stop and give a detailed report.
-- Ask for decisions before starting the next batch.
+- Continue from batch to batch; ask only before something irreversible or public.
 - End commit messages with the attribution lines that the current session gives you. Do not reuse a session link from an older chat.

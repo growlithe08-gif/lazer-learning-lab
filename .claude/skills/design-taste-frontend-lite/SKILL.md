@@ -17,6 +17,10 @@ figma.com and x.ai are the bar (in words: `layout-v4.md` section 1).
 
 `<skill>` is this folder. It needs Node 22+ and Chrome, Edge or Chromium (ffmpeg optional).
 
+This lite copy has no `assets/layout`, `assets/effects`, `assets/components`, `assets/objects`,
+`assets/moments` or `assets/scenes`. For a full page build, which needs them, use the full
+`taste-skill` instead. Use this copy for its tokens, cards, diagrams, grounds, motion and copy rules.
+
 ## House rules
 
 These nine win over everything else in this skill.
