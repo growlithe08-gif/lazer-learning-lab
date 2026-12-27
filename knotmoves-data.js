@@ -17,7 +17,7 @@
       { name: 'Kurt Reidemeister', role: 'Mathematician', life: '1893–1971', s: 'kr', alias: 'Kurt Werner Friedrich Reidemeister', text: 'He came to knots in Vienna. His book of 1932 was called simply “Knot Theory”.' },
       { name: 'Henri Poincaré', role: 'Mathematician and physicist', life: '1854–1912', s: 'hp fg', alias: 'Jules Henri Poincaré', text: 'He was the first to turn loops into algebra.' },
       { name: 'Ralph Fox', role: 'Mathematician', life: '1913–1973', s: 'rf', alias: 'Ralph Hartzler Fox', text: 'He made knots popular at Princeton. John Milnor and Barry Mazur were among his 21 doctoral students.' },
-      { name: 'Lisa Piccirillo', role: 'Mathematician', life: '', s: 'lp', alias: '', text: 'She finished her doctorate in Austin, Texas, in 2019, one year after she had solved the Conway knot.' }],
+      { name: 'Lisa Piccirillo', role: 'Mathematician', life: 'doctorate 2019', s: 'lp', alias: '', text: 'She finished her doctorate in Austin, Texas, in 2019, one year after she had solved the Conway knot.' }],
     history: [['1895', 'Henri Poincaré introduces the group of loops.', 'fg'], ['1926', 'James Alexander and Garland Briggs describe the three moves.', 'rm'], ['1927', 'Kurt Reidemeister does so independently.', 'rm'], ['2018', 'Lisa Piccirillo solves the question of the Conway knot.', 'lp']],
     debates: [['Why are the moves named after Reidemeister?', 'Alexander and Briggs were a year earlier.', 'rm', 'Both found them without knowing of each other, and the name Reidemeister stuck.', 'rm']] };
 })();

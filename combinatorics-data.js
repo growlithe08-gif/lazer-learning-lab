@@ -21,7 +21,7 @@
       it('hubs', 'A few with very many friends', 'd', 'scale free network barabasi albert power law hubs', ['In some networks a few points have a huge number of links and most have hardly any. Citations and web links are well-known examples.', 'sf'], [['Seen in citations by', 'Derek de Solla Price, 1965', 'sf'], ['Much discussed since', 'Albert-László Barabási and Réka Albert, 1999', 'sf']])],
     people: [
       { name: 'Pingala', role: 'Scholar of verse', life: 'About 3rd–2nd century BC', s: 'pi', alias: 'पिङ्गल Piṅgala', text: 'He sorted the long and short syllables of Sanskrit poems. His book is the oldest known on the subject.' },
-      { name: 'Al-Karaji', role: 'Mathematician and engineer', life: 'About 953 – about 1029', s: 'ak', alias: 'الكرجي al-Karkhi', text: 'He worked in Baghdad. The book in which he described the triangle is lost today.' },
+      { name: 'Al-Karaji', role: 'Mathematician and engineer', life: 'About 953 – about 1029', s: 'ak', alias: 'الكرجي al-Karkhi بوبکر محمد بن حسن کرجیا', text: 'He worked in Baghdad. The book in which he described the triangle is lost today.' },
       { name: 'Jia Xian', role: 'Mathematician', life: 'About 1010–1070', s: 'jx', alias: '贾宪 賈憲 Chia Hsien', text: 'He used the triangle to work out square and cube roots.' },
       { name: 'Yang Hui', role: 'Mathematician', life: 'About 1238–1298', s: 'yh', alias: '楊輝 杨辉', text: 'In China the triangle bears his name, though he himself gave the credit to Jia Xian.' },
       { name: 'Blaise Pascal', role: 'Mathematician and thinker', life: '1623–1662', s: 'bp pt', alias: '', text: 'His book on the triangle came out three years after his death.' },

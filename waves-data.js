@@ -24,9 +24,9 @@
     ],
     people: [
       { name: 'Rainer Weiss', alias: 'rai nobel mit', role: 'Physicist', life: '1932–2025', text: 'He invented the laser method that LIGO uses. As a student he once dropped out of MIT and came back as a technician. He also led the science group of the COBE satellite.', s: 'wei' },
-      { name: 'Kip Thorne', legal: 'Kip Stephen Thorne', alias: 'nobel caltech gravitation', role: 'Physicist', life: '2017: Nobel Prize, shared', text: 'He worked out what the waves should look like, helped to found LIGO, and wrote books about black holes for everyone.', s: 'tho dre' },
-      { name: 'Barry Barish', legal: 'Barry Clark Barish', alias: 'nobel caltech', role: 'Physicist', life: '2017: Nobel Prize, shared', text: 'He shared the prize for decisive work on LIGO and the discovery of the waves.', s: 'bar' },
-      { name: 'Ronald Drever', legal: 'Ronald William Prest Drever', alias: 'ron drever scotland', role: 'Physicist', life: '1931–2017', text: 'A founder of LIGO from Scotland. He helped to invent the way in which its laser is held steady. He died seven months before his colleagues won the Nobel Prize.', s: 'dre' },
+      { name: 'Kip Thorne', alias: 'nobel caltech gravitation Kip Stephen Thorne', role: 'Physicist', life: '2017: Nobel Prize, shared', text: 'He worked out what the waves should look like, helped to found LIGO, and wrote books about black holes for everyone.', s: 'tho dre' },
+      { name: 'Barry Barish', alias: 'nobel caltech Barry Clark Barish', role: 'Physicist', life: '2017: Nobel Prize, shared', text: 'He shared the prize for decisive work on LIGO and the discovery of the waves.', s: 'bar' },
+      { name: 'Ronald Drever', alias: 'ron drever scotland Ronald William Prest Drever', role: 'Physicist', life: '1931–2017', text: 'A founder of LIGO from Scotland. He helped to invent the way in which its laser is held steady. He died seven months before his colleagues won the Nobel Prize.', s: 'dre' },
       { name: 'Joseph Weber', alias: 'joe weber bars', role: 'Physicist', life: '1919–2000', text: 'He built the first detectors for gravitational waves. He believed that he had felt them, but nobody could repeat it.', s: 'web' }
     ],
     ears: [['Pulsar timing', 1e-9, 1e-6, 'Giant black holes, millions of Suns', 'pta'], ['LISA', 1e-4, 1e-1, 'Large black holes, close pairs of stars', 'lis'], ['LIGO, Virgo and KAGRA', 1e1, 1e3, 'Black holes of a few to a hundred Suns, and neutron stars', 'vir fir']],
