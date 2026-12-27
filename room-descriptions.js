@@ -280,6 +280,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Three small moves make every tangle. Three colours can prove that a knot is real. And a rubber band shows the difference between a ball and a doughnut.",
     youWill: ["Play the three Reidemeister moves", "Test a knot with three colours", "Count how often two rings are linked"]
   },
+  "logic.html": {
+    wing: 2, title: "Logic, Set Theory and Foundations",
+    summary: "A switchboard that lights up only when a sentence is true, a hotel without an end and a rack with the nine rules that hold up mathematics.",
+    youWill: ["Type a sentence and test every case", "Find room in a full hotel", "Take one rule away from mathematics"]
+  },
+  "diagonal-paradox.html": {
+    wing: 2, title: "The Diagonal, the Paradox and the Secret Numbers",
+    summary: "Three tricks that shook mathematics: a row that is missing from every list, a catalogue that may neither list itself nor leave itself out, and a sentence turned into a number.",
+    youWill: ["Catch the row that is always missing", "Get lost in a catalogue of catalogues", "Turn a formula into a number and back"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

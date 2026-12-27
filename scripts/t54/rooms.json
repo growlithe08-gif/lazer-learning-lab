@@ -383,5 +383,53 @@
   "news": [
    "Next door, Three Moves, Three Colours and Loops lets you play the Reidemeister moves, colour a knot by Ralph Fox’s rule, turn its crossings over, count linked rings and pull loops tight on a ball and a doughnut. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "logic",
+  "title": "Logic, Set Theory and Foundations",
+  "data": "logic-data.js",
+  "script": "logic.js",
+  "var": "LLL_LOGIC",
+  "slot": "logic",
+  "hook": "A hotel has endless rooms and every one is taken. Can you still get a bed for the night?",
+  "sum": "A switchboard that lights up only when a sentence is true, a hotel without an end and a rack with the nine rules that hold up mathematics.",
+  "will": [
+   "Type a sentence and test every case",
+   "Find room in a full hotel",
+   "Take one rule away from mathematics"
+  ],
+  "art": [
+   "bulb",
+   "openbook",
+   "lamp",
+   "chalkboard"
+  ],
+  "news": [
+   "Logic, Set Theory and Foundations reads your own sentences and lights a lamp when they are true, tests all 256 classic arguments and shows a counterexample when one fails, runs Hilbert’s hotel and lets you switch off any of the nine axioms."
+  ]
+ },
+ {
+  "f": "diagonal-paradox",
+  "title": "The Diagonal, the Paradox and the Secret Numbers",
+  "data": "diagonal-data.js",
+  "script": "diagonal-paradox.js",
+  "var": "LLL_DIAGONAL",
+  "slot": "diagonal",
+  "hook": "The barber shaves everyone who does not shave himself. Who shaves the barber?",
+  "sum": "Three tricks that shook mathematics: a row that is missing from every list, a catalogue that may neither list itself nor leave itself out, and a sentence turned into a number.",
+  "will": [
+   "Catch the row that is always missing",
+   "Get lost in a catalogue of catalogues",
+   "Turn a formula into a number and back"
+  ],
+  "art": [
+   "scroll",
+   "tablet",
+   "openbook",
+   "chalkboard"
+  ],
+  "news": [
+   "Next door, The Diagonal, the Paradox and the Secret Numbers finds the row missing from any list of lights, runs into Russell’s paradox with a red catalogue and packs formulas into numbers the way Kurt Gödel did. Models and animations are toy-style interpretations and not 1:1 with real life."
+  ]
  }
 ]

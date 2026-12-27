@@ -1,0 +1,54 @@
+{
+ "p": "lo",
+ "title": "Logic, Set Theory and Foundations",
+ "desc": "Flip switches, test any of 256 arguments, find room in a full hotel with endless rooms and take one axiom out of mathematics.",
+ "lede": "What does it mean that something must be true? This hall looks at the ground on which all other rooms of mathematics stand.",
+ "sections": [
+  [
+   "table",
+   "Every case at once",
+   "Type a sentence with p, q and r. The table shows for each case whether it is true.",
+   "Write and, or, not. An arrow -> means “if … then”, and = means “exactly when”."
+  ],
+  [
+   "argue",
+   "Is that a good argument?",
+   "Put together two assumptions and a conclusion. If it can go wrong, you see a counterexample.",
+   "There are 256 arguments of this kind. A dot stands for an animal."
+  ],
+  [
+   "hotel",
+   "The full hotel",
+   "Every room is taken. Can you still find room?",
+   ""
+  ],
+  [
+   "size",
+   "Which infinity is it?",
+   "Choose a collection. Can it be written as an endless list with first, second, third and so on?",
+   ""
+  ],
+  [
+   "axioms",
+   "Take one away",
+   "These nine rules carry nearly all of mathematics. Switch one off. What do you lose?",
+   "The rules are given in plain words, not in their exact form."
+  ]
+ ],
+ "find": "Try hotel, axiom or Gödel",
+ "made": "The switchboard, hotel, ladder and rack are models. A real hotel has an end.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "diagonal-paradox",
+   "The Diagonal, the Paradox and the Secret Numbers"
+  ],
+  [
+   "topology",
+   "Topology, Knots and Manifolds"
+  ]
+ ],
+ "data": "logic-data.js",
+ "scene": "room3d-logic.js",
+ "script": "logic.js"
+}

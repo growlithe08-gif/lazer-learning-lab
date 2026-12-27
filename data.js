@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Logic, Set Theory and Foundations reads your own sentences and lights a lamp when they are true, tests all 256 classic arguments and shows a counterexample when one fails, runs Hilbert’s hotel and lets you switch off any of the nine axioms.",
+      "Next door, The Diagonal, the Paradox and the Secret Numbers finds the row missing from any list of lights, runs into Russell’s paradox with a red catalogue and packs formulas into numbers the way Kurt Gödel did. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Topology, Knots and Manifolds has a strip with an ant and scissors, a square you can glue into a Klein bottle, a sorter for every closed surface and a gallery of knots whose drawings are worked out from the real curves.",
       "Next door, Three Moves, Three Colours and Loops lets you play the Reidemeister moves, colour a knot by Ralph Fox’s rule, turn its crossings over, count linked rings and pull loops tight on a ball and a doughnut. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "Combinatorics, Graph Theory and Networks lets you walk the seven bridges of Königsberg, count teams and podiums, colour the number triangle, lay the cheapest net between eight towns and watch a random crowd become one.",

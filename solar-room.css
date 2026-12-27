@@ -134,3 +134,12 @@ path.so-sl{fill:#d8b46a;fill-opacity:.32;stroke:#10162a;stroke-width:2;cursor:po
 .cb-net{position:relative}
 .cb-dot{position:absolute;white-space:nowrap;overflow-wrap:normal;word-break:keep-all;width:46px;height:46px;min-width:46px;margin:-23px 0 0 -23px;padding:0;border:3px solid #fff;border-radius:50%;color:#10131c;font:700 1rem/1 inherit;font-family:inherit;cursor:pointer}
 .cb-dot[hidden]{display:none}
+.lo-now td,.lo-now th{background:rgba(226,180,92,.2)}
+.lo-sen{margin:0 0 12px;padding-left:1.3em;line-height:1.6}
+.lo-ax{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.lo-axb{text-align:left;padding:14px 16px;border:1px solid #d8b46a;border-radius:14px;background:#22304c;color:#f0eee4;display:flex;flex-direction:column;gap:5px;cursor:pointer;font:inherit;line-height:1.45;white-space:normal}
+.lo-axb b{color:#ffd591}
+.lo-axb.off{background:#171c28;border-color:#5b6b8c;border-style:dashed}
+.lo-axb.off b{text-decoration:line-through;color:#c9b48a}
+@media (max-width:760px){.lo-ax{grid-template-columns:1fr}}
+.dp-keys button{min-width:48px;font-size:1.1rem}

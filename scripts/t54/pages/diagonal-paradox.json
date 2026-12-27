@@ -1,0 +1,48 @@
+{
+ "p": "dp",
+ "title": "The Diagonal, the Paradox and the Secret Numbers",
+ "desc": "Find the row that is missing from every list, get lost in a catalogue of catalogues and turn formulas into numbers and back.",
+ "lede": "Three short tricks shook mathematics to its roots. You can play all of them here, and each one turns something upon itself.",
+ "sections": [
+  [
+   "diag",
+   "The row that is always missing",
+   "Here are the first rows of an endless list. Go down the diagonal and turn every light over. You get a row that is not in the list.",
+   "Change lights or put the missing row into the list. A new row will be missing at once."
+  ],
+  [
+   "cat",
+   "The catalogue of catalogues",
+   "Some books mention themselves, others do not. The red catalogue should list exactly those that do not mention themselves. Should it list itself?",
+   ""
+  ],
+  [
+   "code",
+   "Formulas as numbers",
+   "Build a formula. Each sign has a number, and the primes hold them in order. The result can always be read back.",
+   "The numbers for the signs follow Ernest Nagel and James Newman."
+  ],
+  [
+   "self",
+   "A sentence about itself",
+   "Gödel built a sentence that says: “Nobody can prove me with these rules.” Can the rules prove it?",
+   "The theorem has three conditions. Switch one off and see how to escape."
+  ]
+ ],
+ "find": "Try diagonal, barber or number",
+ "made": "The board, books, towers and ring are models. An endless list does not fit into a hall, so you only see its beginning.",
+ "read": "27 December 2026",
+ "next": [
+  [
+   "logic",
+   "Logic, Set Theory and Foundations"
+  ],
+  [
+   "number-theory",
+   "Number Theory, Primes and Modular Arithmetic"
+  ]
+ ],
+ "data": "diagonal-data.js",
+ "scene": "room3d-diagonal.js",
+ "script": "diagonal-paradox.js"
+}

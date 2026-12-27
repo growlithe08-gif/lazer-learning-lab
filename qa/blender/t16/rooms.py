@@ -125,6 +125,8 @@ T(r'^combinatorics', [F.mapscroll], [F.chart, F.chessboard, F.chalkboard], [F.fr
 T(r'^euler-flows', [F.pyramid], [F.chart, F.blueprint, F.chalkboard], [F.frame]),
 T(r'^topology', [F.scroll], [F.flask, F.globe, F.chalkboard], [F.frame]),
 T(r'^knot-moves', [F.globe], [F.easel, F.tablet, F.chalkboard], [F.frame]),
+T(r'^logic', [F.bulb], [F.openbook, F.lamp, F.chalkboard], [F.frame]),
+T(r'^diagonal-paradox', [F.scroll], [F.tablet, F.openbook, F.chalkboard], [F.frame]),
 T(r'^failed-experiments', [F.flask], [F.bulb, F.chalkboard, F.case], [F.frame]),
 T(r'^allotropes-lattices', [F.periodic], [F.flask, F.case, F.bulb], [F.frame]),
 T(r'^phys-hardness', [F.mountain], [F.wrench, F.flask, F.case], [F.frame]),

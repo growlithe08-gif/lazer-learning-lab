@@ -40,6 +40,8 @@ HOOKS = {
  'euler-flows': 'Count the corners, edges and faces of a football. Why does the answer always lead to the number two?',
  'topology': 'An ant walks along a strip of paper and never crosses the edge. How can it end up on the other side?',
  'knot-moves': 'You have pulled at a knot for an hour. How could you ever be sure that it cannot be undone?',
+ 'logic': 'A hotel has endless rooms and every one is taken. Can you still get a bed for the night?',
+ 'diagonal-paradox': 'The barber shaves everyone who does not shave himself. Who shaves the barber?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

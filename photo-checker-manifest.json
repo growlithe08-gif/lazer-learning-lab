@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T11:43:35.000Z",
+ "generatedAt": "2026-12-27T11:53:21.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17308,
+  "required": 17330,
   "found": 0,
-  "missing": 17308,
+  "missing": 17330,
   "invalid": 0,
   "planned": 0
  },
@@ -214,6 +214,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Logic, Set Theory and Foundations": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
   "Makers & Moments": {
    "total": 1574,
    "found": 0,
@@ -351,6 +358,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Diagonal, the Paradox and the Secret Numbers": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -215973,6 +215987,292 @@
    "status": "missing",
    "acceptedPaths": [
     "knotmoves-group.jpg"
+   ]
+  },
+  {
+   "path": "logic-socrates.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Socrates must die (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-socrates.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-socrates.jpg"
+   ]
+  },
+  {
+   "path": "logic-fire.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Smoke on the hill (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-fire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-fire.jpg"
+   ]
+  },
+  {
+   "path": "logic-boole.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Thinking as arithmetic (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-boole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-boole.jpg"
+   ]
+  },
+  {
+   "path": "logic-table.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "The truth table (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-table.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-table.jpg"
+   ]
+  },
+  {
+   "path": "logic-hotel.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "A full hotel with room for you (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-hotel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-hotel.jpg"
+   ]
+  },
+  {
+   "path": "logic-sizes.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Some infinities are larger (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-sizes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-sizes.jpg"
+   ]
+  },
+  {
+   "path": "logic-between.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Is there something in between? (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-between.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-between.jpg"
+   ]
+  },
+  {
+   "path": "logic-zfc.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Nine rules for everything (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-zfc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-zfc.jpg"
+   ]
+  },
+  {
+   "path": "logic-choice.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "One sock from every pair (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-choice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-choice.jpg"
+   ]
+  },
+  {
+   "path": "logic-page.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "One plus one, after hundreds of pages (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-page.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-page.jpg"
+   ]
+  },
+  {
+   "path": "logic-complete.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "What logic can do (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-complete.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-complete.jpg"
+   ]
+  },
+  {
+   "path": "logic-incomplete.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "What no system can do (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-incomplete.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-incomplete.jpg"
+   ]
+  },
+  {
+   "path": "logic-number.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "A sentence as a number (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-number.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-number.jpg"
+   ]
+  },
+  {
+   "path": "logic-forcing.jpg",
+   "section": "Logic, Set Theory and Foundations",
+   "subject": "Building another universe (one photograph, this subject only)",
+   "exhibit": "Logic, Set Theory and Foundations",
+   "folder": "(site root)",
+   "filename": "logic-forcing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "logic-forcing.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-diagonal.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "Down the diagonal (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-diagonal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-diagonal.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-again.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "The trick comes back (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-again.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-again.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-russell.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "The set of all sets that … (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-russell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-russell.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-letter.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "A letter that hurt (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-letter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-letter.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-barber.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "The barber of the village (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-barber.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-barber.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-repair.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "How it was repaired (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-repair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-repair.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-number.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "Packing a formula (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-number.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-number.jpg"
+   ]
+  },
+  {
+   "path": "diagonal-sentence.jpg",
+   "section": "The Diagonal, the Paradox and the Secret Numbers",
+   "subject": "The sentence nobody can prove (one photograph, this subject only)",
+   "exhibit": "The Diagonal, the Paradox and the Secret Numbers",
+   "folder": "(site root)",
+   "filename": "diagonal-sentence.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "diagonal-sentence.jpg"
    ]
   },
   {
