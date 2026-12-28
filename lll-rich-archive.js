@@ -47,7 +47,7 @@
   }
   function photo(file, alt, cap) {
     var has = !window.lllImageExists || window.lllImageExists(file);
-    return '<figure class="myr-fig"><div class="frame">' + (has ? '<img src="' + esc(file) + '" alt="' + esc(alt) + '" loading="lazy" onerror="this.onerror=null;this.parentNode.innerHTML=\'<div class=ph></div>\'">' : '<div class="ph"></div>') +
+    return '<figure class="myr-fig"><div class="frame">' + (has ? '<img src="' + esc(file) + '" alt="' + esc(alt) + '" loading="lazy" data-fail="ph">' : '<div class="ph"></div>') +
       '</div>' + (cap ? '<figcaption>' + esc(cap) + '</figcaption>' : '') + '</figure>';
   }
   function block(b, d) {

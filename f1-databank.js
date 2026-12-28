@@ -40,8 +40,8 @@
   var drvHead = function (i, r) {
     var iso = isoOf(r[2]), yrs = [];
     Object.keys(D.stand || {}).forEach(function (y) { var d = D.stand[y].d; if (d && d[0] && d[0][0] === i && +y < +(D.through[0] || 9999)) yrs.push(y); });
-    var sub = (iso ? '<img class="f1d-flag" src="flags/' + iso + '.png" alt="" onerror="this.remove()"> ' : '') + esc(natN(r[2])) + ' · born ' + esc(r[3] || 'date not recorded') + (r[5] ? ' in ' + esc(r[5]) : '') + (r[4] ? ' · died ' + esc(r[4]) : '');
-    return '<div class="f1d-head"><div class="f1d-ph"><img src="f1-' + slugOf(r[1]) + '.jpg" alt="Portrait of ' + esc(r[1]) + '" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Portrait coming soon</span></div>' +
+    var sub = (iso ? '<img class="f1d-flag" src="flags/' + iso + '.png" alt="" data-fail="remove"> ' : '') + esc(natN(r[2])) + ' · born ' + esc(r[3] || 'date not recorded') + (r[5] ? ' in ' + esc(r[5]) : '') + (r[4] ? ' · died ' + esc(r[4]) : '');
+    return '<div class="f1d-head"><div class="f1d-ph"><img src="f1-' + slugOf(r[1]) + '.jpg" alt="Portrait of ' + esc(r[1]) + '" loading="lazy" data-fail="hide next"><span hidden>Portrait coming soon</span></div>' +
       (r[7] ? '<div class="f1d-num"><b>#' + esc(r[7]) + '</b><small>driver number</small></div>' : '') +
       '<div class="f1d-who"><h2>' + esc(r[1]) + '</h2><p class="f1d-sub">' + sub + '</p></div>' +
       '<div class="f1d-wdc"><b>' + (r[14] || 0) + '</b><small>world title' + (r[14] === 1 ? '' : 's') + '</small>' + (yrs.length && yrs.length === r[14] ? '<em>' + yrs.join(' · ') + '</em>' : '') + '</div></div>';

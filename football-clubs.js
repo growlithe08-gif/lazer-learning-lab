@@ -27,7 +27,7 @@ plById('liverpool').sponsors=['Standard Chartered','adidas','AXA','Expedia'];
 plById('liverpool').titleSponsor='Standard Chartered (shirt front)';
 const PL_SOURCES = ['https://www.premierleague.com/en/news/4673099/the-202627-premier-league-season-officially-starts/','https://www.premierleague.com/en/news/4725682/all-20-premier-league-clubs-squad-numbers-for-202627-season'];
 function plEscape(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function plImage(filename,label){return `<div class="pl-photo"><img src="${filename}" alt="${plEscape(label)}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div hidden class="pl-placeholder">📷 Portrait coming soon</div></div>`;}
+function plImage(filename,label){return `<div class="pl-photo"><img src="${filename}" alt="${plEscape(label)}" loading="lazy" data-fail="hide next"><div hidden class="pl-placeholder">📷 Portrait coming soon</div></div>`;}
 function plPlayerFilename(club,player){return club.id+'-'+player.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.jpg';}
 function plPlayerCard(club,player){
  return window.SPORTS_FIELD_NOTES.footballPlayer(club,player,plImage);

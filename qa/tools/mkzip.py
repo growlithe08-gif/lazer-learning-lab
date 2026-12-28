@@ -2,7 +2,7 @@ import os, zipfile, sys
 # usage: python3 qa/tools/mkzip.py T33-P3g
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); os.makedirs(os.path.join(ROOT, 'dist'), exist_ok=True)
 OUT = os.path.join(ROOT, 'dist', 'lazer-learning-lab-%s.zip' % sys.argv[1])
-SKIP_DIRS = {'.claude', 'qa', 'scripts', 'tools', 'beam-server', 'lll3d-src', 'netlify', '.git', 'dist', '.impeccable', 'node_modules', '__pycache__', 'graphify-out'}
+SKIP_DIRS = {'staging-photos', '.claude', 'qa', 'scripts', 'tools', 'beam-server', 'lll3d-src', 'netlify', '.git', 'dist', '.impeccable', 'node_modules', '__pycache__', 'graphify-out'}
 SKIP_FILES = {'.mcp.json', '.gitignore', 'AWARDS-30-PROVISIONAL-FULL-DATASET.json', 'AWARDS-30-PROVISIONAL-FULL-DATASET.csv', 'MISSING-COUNTRY-PHOTOS-MANIFEST-2026-11-23.csv'}
 AUDIT = lambda f: f.lower().endswith('.csv') or (f.startswith(('AWARDS-', 'MISSING-')) and f.endswith('.json'))   # raw working audit dumps; see KEEP below
 REF = ''   # text of every page and script, to keep an audit file a page still reads

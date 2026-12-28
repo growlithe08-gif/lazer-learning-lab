@@ -10,7 +10,7 @@
 <meta property="og:description" content="See which photos are still missing and which are filled.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lazer-learning-lab.netlify.app/photo-checker.html">
-  <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="photo-checker.css">
+  <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="session10-accessibility.css"><link rel="stylesheet" href="lab-wing-wayfinding.css"><link rel="stylesheet" href="museum-rebrand-27.css"><link rel="stylesheet" href="museum-high28.css"><link rel="stylesheet" href="museum-high29.css"><link rel="stylesheet" href="museum-high35-consistency.css"><link rel="stylesheet" href="museum-high36-interactions.css"><link rel="stylesheet" href="museum-high37-global-fit.css"><link rel="stylesheet" href="release-final-polish.css"><link rel="stylesheet" href="photo-checker.css"><link rel="stylesheet" href="photo-folder-scan.css">
 <link rel="stylesheet" href="museum-release.css"><link rel="stylesheet" href="wing-identity.css">
 <link rel="stylesheet" href="museum-readability-immersion.css">
 <link rel="stylesheet" href="beam-high19.css">
@@ -23,16 +23,21 @@
   <header class="site-head"><a class="brand" href="index.html">← Lazer Learning Lab</a><span>CURATOR WORKSPACE · READ ONLY</span><a href="index.html#hall-of-doors">Grand Atrium</a></header>
   <main id="main">
 <section class="unlinked-box" id="unlinked-jpgs" role="alert" hidden style="max-width:920px;margin:1rem auto;padding:16px 20px;border:2px solid #D4AF37;border-radius:14px;background:#141A2E;color:#f4f2eb"></section>
-<section id="folder-scan" style="max-width:920px;margin:1rem auto;padding:16px 20px;border:2px solid #7fd6c8;border-radius:14px;background:#0f1b2b;color:#f4f2eb"><h2 style="margin:0 0 6px;color:#7fd6c8">Scan my photo folder for unneeded .jpg files</h2><p style="margin:0 0 10px">Choose the folder that holds your photos (nothing is uploaded; the check runs in your browser). Every .jpg / .jpeg that matches no placeholder slot is listed with its closest slot name, so you can delete or rename it. Files whose name differs only by capitals or by a missing wing prefix are treated as linked.</p><input type="file" id="folder-pick" webkitdirectory multiple accept=".jpg,.jpeg,image/jpeg" aria-label="Choose photo folder"><div id="folder-out" aria-live="polite" style="margin-top:12px"></div></section>
-<script src="lll-slot-paths.js"></script><script>(function(){var S=window.LLL_SLOT_PATHS||new Set(),inp=document.getElementById('folder-pick'),out=document.getElementById('folder-out');function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var low=new Set();S.forEach(function(p){low.add(p.toLowerCase())});var stems=[];low.forEach(function(p){if(p.indexOf('/')<0)stems.push(p.replace(/\.jpe?g$/,''))});
-function lev(a,b){var m=a.length,n=b.length,d=[],i,j;for(i=0;i<=m;i++){d[i]=[i]}for(j=1;j<=n;j++)d[0][j]=j;for(i=1;i<=m;i++)for(j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
-function near(st){var tok=st.split('-'),sc=[];for(var i=0;i<stems.length;i++){var s=stems[i];if(Math.abs(s.length-st.length)>12)continue;var ov=0;tok.forEach(function(t){if(t.length>2&&s.indexOf(t)>=0)ov++});if(ov)sc.push([ov*10-Math.abs(s.length-st.length),s])}sc.sort(function(a,b){return b[0]-a[0]});return sc.slice(0,3).map(function(x){return x[1]+'.jpg'})}
-inp&&inp.addEventListener('change',function(){var files=[].slice.call(inp.files).filter(function(f){return /\.jpe?g$/i.test(f.name)}),un=[],linked=0;files.forEach(function(f){var n=f.name.toLowerCase(),st=n.replace(/\.jpe?g$/,'');if(low.has(n)||low.has(st+'.jpg'))linked++;else un.push({n:f.name,k:Math.round(f.size/1024),s:near(st)})});
-var txt=un.map(function(o){return o.n+'\t'+(o.s.join(', ')||'(no close slot)')}).join('\n');
-out.innerHTML='<p><b>'+files.length+'</b> .jpg files read · <b>'+linked+'</b> linked to a placeholder · <b style="color:#ffd27a">'+un.length+'</b> not linked to any placeholder</p>'+(un.length?'<ul style="margin:0;padding-left:1.2rem;max-height:340px;overflow:auto">'+un.map(function(o){return'<li><code>'+e(o.n)+'</code> ('+o.k+' KB) '+(o.s.length?'→ closest slot: <code>'+o.s.map(e).join('</code>, <code>')+'</code>':'→ no close slot, safe to delete')+'</li>'}).join('')+'</ul><p><button type="button" id="folder-dl" style="padding:8px 14px;border-radius:8px;border:1px solid #D4AF37;background:#141A2E;color:#fff;cursor:pointer">Download this list (.txt)</button></p>':'<p>Every .jpg in that folder is linked to a placeholder.</p>');
-var bt=document.getElementById('folder-dl');bt&&bt.addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='unlinked-jpgs.txt';a.click()})})})();</script>
-<script src="photo-unlinked-data.js"></script><script>(function(){var L=window.LLL_UNLINKED_JPGS||[],b=document.getElementById('unlinked-jpgs');if(!b||!L.length)return;function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}b.hidden=false;b.innerHTML='<h2 style="margin:0 0 6px;color:#D4AF37">Unlinked .jpg Files Detected ('+L.length+')</h2><p style="margin:0 0 10px">These files sit in the archive root but match no active Photo Checker slot, so no page will show them. Rename each one to the suggested filename.</p><ul style="margin:0;padding-left:1.2rem">'+L.map(function(o){return'<li><code>'+e(o.file)+'</code> '+(o.suggestions.length?'→ did you mean '+o.suggestions.map(function(x){return'<code>'+e(x)+'</code>'}).join(', ')+'?':'(no close slot name found)')+'</li>'}).join('')+'</ul>'})();</script>
+<section id="folder-scan" class="fs-wrap" aria-labelledby="fs-h">
+      <h2 id="fs-h">Check a folder on your computer</h2>
+      <p>Choose the folder with your photographs. The page shows which files no page uses, which names are almost right and which photographs are still missing. Your pictures stay on your computer: nothing is uploaded, and it works without the internet.</p>
+      <div id="fs-drop"><button type="button" id="fs-choose" class="fs-btn">Choose a folder</button><span>or drop it here</span><button type="button" id="fs-reset" class="fs-btn" hidden>Start over</button><input id="fs-input" type="file" webkitdirectory directory multiple hidden aria-label="Folder with photographs"></div>
+      <p id="fs-msg" role="status" aria-live="polite">Nothing chosen yet.</p>
+      <div id="fs-result" hidden>
+        <div id="fs-tabs" role="group" aria-label="Groups of files"></div>
+        <div class="fs-tools"><label for="fs-find"><span>Search file, subject or page</span><input id="fs-find" type="search" autocomplete="off"></label><button type="button" id="fs-csv" class="fs-btn">Save report (.csv)</button><button type="button" id="fs-txt" class="fs-btn">Save report (.txt)</button></div>
+        <p id="fs-count" role="status" aria-live="polite"></p>
+        <ul id="fs-list"></ul>
+        <div id="fs-pager"><button type="button" id="fs-prev" class="fs-btn">Previous</button><button type="button" id="fs-next" class="fs-btn">Next</button></div>
+      </div>
+    </section>
+<script src="lll-slot-paths.js"></script>
+<script src="photo-unlinked-data.js"></script><script src="page-photo-checker.js"></script>
 
 <section class="lll-niche-intro" style="max-width:920px;margin:1rem auto">
   <p class="eyebrow">CURATOR TOOL · PLACEHOLDER INVENTORY</p>
@@ -82,7 +87,7 @@ var bt=document.getElementById('folder-dl');bt&&bt.addEventListener('click',func
   
     <script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="lll-image-index.js"></script><script src="photo-checker-data.js"></script><script src="photo-checker-manifest.js"></script>
   <script src="photo-checker-status.js"></script>
-  <script src="lll-photo-brief.js"></script><script defer src="photo-checker.js"></script><script defer src="photo-checker-invalid.js"></script>
+  <script src="lll-photo-brief.js"></script><script defer src="photo-checker.js"></script><script defer src="photo-folder-scan.js"></script><script defer src="photo-checker-invalid.js"></script>
 
 <script defer src="museum-release.js"></script><script src="beam-config.js"></script>
 <script src="beam-knowledge-local.js"></script>

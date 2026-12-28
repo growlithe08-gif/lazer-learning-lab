@@ -25,7 +25,7 @@ const facts=[F.l&&['Birth / legal name',F.l],F.a&&['Also known as',F.a.split('|'
 const detail=(bio||p.connection)?'<details class="archive-biography"><summary>'+ (kind==='makers'?'Read remembrance':'Read profile')+'</summary>'+ (bio?'<p>'+esc(bio)+'</p>':'')+(p.connection?'<p>'+esc(p.connection)+'</p>':'')+'</details>':'';
 const photo='images/people/'+kind+'/'+slug(p.name)+'.jpg';
 return '<article class="archive-person '+(kind==='moments'?'birthday':'')+'">'
-+'<figure class="archive-person-photo" data-initials="'+esc(String(p.name).split(/\s+/).filter(Boolean).map(w=>w[0]).filter(c=>/\p{L}/u.test(c)).slice(0,2).join('').toUpperCase())+'"><img loading="lazy" src="'+photo+'" alt="Portrait of '+esc(p.name)+'" onerror="this.closest(\'figure\').classList.add(\'empty\');this.remove()"></figure>'
++'<figure class="archive-person-photo" data-initials="'+esc(String(p.name).split(/\s+/).filter(Boolean).map(w=>w[0]).filter(c=>/\p{L}/u.test(c)).slice(0,2).join('').toUpperCase())+'"><img loading="lazy" src="'+photo+'" alt="Portrait of '+esc(p.name)+'" data-fail="fig-empty remove"></figure>'
 +'<h3>'+esc(p.name)+'</h3><span class="archive-date-label">'+label+'</span>'
 +'<time datetime="'+esc(p.date)+'">'+day+' '+months[m]+' '+p.date.slice(0,4)+'</time>'
 +'<p class="archive-role">'+esc(p.role)+'</p>'+(facts.length?'<dl class="archive-facts">'+facts.map(f=>'<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>').join('')+'</dl>':'')+(p.biography?'<p class="archive-excerpt">'+esc((p.biography.match(/^.*?[.!?](?=\s|$)/)||[p.biography])[0].slice(0,220))+'</p>':'')+detail

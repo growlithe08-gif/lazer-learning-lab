@@ -17,7 +17,7 @@ function allTeams(){
   Object.keys(T).forEach(function(n){if(!m[n])m[n]=T[n].code||''});
   return Object.keys(m).sort().map(function(n){return {name:n,code:m[n]}});
 }
-function flag(code){return code?'<img class="wc-flag" src="flags/'+esc(code)+'.png" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'<span class="wc-flag-ph">⚽</span>'}
+function flag(code){return code?'<img class="wc-flag" src="flags/'+esc(code)+'.png" alt="" loading="lazy" data-fail="none">':'<span class="wc-flag-ph">⚽</span>'}
 function ensure(){
   if(modal)return modal;
   modal=document.createElement('div');modal.className='pt-modal wc-modal';modal.hidden=true;
@@ -80,7 +80,7 @@ function mount(){
   var P=document.getElementById('sports-panel');if(!P||P.querySelector('.wc-grid')||!P.querySelector('.sport-table'))return;
   if(!/World Cup/i.test(P.textContent.slice(0,400)))return;
   var g=document.createElement('div');g.className='wc-grid';
-  g.innerHTML='<h3 class="ally-sub">National teams</h3><p class="sport-note">Tap a team for its World Cup profile card: titles, finals, and verified rosters.</p><div class="ally-chips">'+allTeams().map(function(t){return '<button type="button" class="ally-chip" data-wc-team="'+esc(t.name)+'">'+(t.code?'<img src="flags/'+esc(t.code)+'.png" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'')+'<span>'+esc(t.name)+'</span></button>'}).join('')+'</div>';
+  g.innerHTML='<h3 class="ally-sub">National teams</h3><p class="sport-note">Tap a team for its World Cup profile card: titles, finals, and verified rosters.</p><div class="ally-chips">'+allTeams().map(function(t){return '<button type="button" class="ally-chip" data-wc-team="'+esc(t.name)+'">'+(t.code?'<img src="flags/'+esc(t.code)+'.png" alt="" loading="lazy" data-fail="none">':'')+'<span>'+esc(t.name)+'</span></button>'}).join('')+'</div>';
   var first=P.querySelector('.sport-note');(first&&first.parentNode===P?first:P.firstChild).insertAdjacentElement('afterend',g);
 }
 document.addEventListener('click',function(e){

@@ -52,7 +52,7 @@ function stats(){
 let last=null;
 function portrait(name){
  const file='boxing-'+B.slug(name)+'.jpg';
- return `<div class="ath-portrait" data-photo="${esc(file)}"><img src="${esc(file)}" alt="Portrait of ${esc(name)}" loading="lazy" onerror="this.closest('.ath-portrait').classList.add('missing');this.remove()"><span class="ath-ph" aria-hidden="true">🥊</span></div>`;
+ return `<div class="ath-portrait" data-photo="${esc(file)}"><img src="${esc(file)}" alt="Portrait of ${esc(name)}" loading="lazy" data-fail="missing remove"><span class="ath-ph" aria-hidden="true">🥊</span></div>`;
 }
 function open(name){
  const sec=window.LLL_BOXING_PROFILES.find('boxing',name);if(!sec)return;

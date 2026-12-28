@@ -6,7 +6,7 @@
 (function () {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const photo = (file, label, cls) => `<figure class="${cls || 'venue-photo'}"><img src="${esc(file)}" alt="${esc(label)}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden class="sport-image-placeholder">Exhibit photograph in preparation</span></figure>`;
+  const photo = (file, label, cls) => `<figure class="${cls || 'venue-photo'}"><img src="${esc(file)}" alt="${esc(label)}" loading="lazy" data-fail="hide next"><span hidden class="sport-image-placeholder">Exhibit photograph in preparation</span></figure>`;
 
   // Old names of today's NFL franchises, so titles count for the current team
   const NFL_NOW = { 'Oakland Raiders': 'Las Vegas Raiders', 'Los Angeles Raiders': 'Las Vegas Raiders', 'Baltimore Colts': 'Indianapolis Colts',
@@ -174,7 +174,7 @@
     // It opens the team card instead of a country page.
     const teamChip = (name, extra) => {
       const now = current(name);
-      return `<button type="button" class="ally-chip" data-open-team="${esc(now)}" title="Open ${esc(now)}'s team card"><img src="${esc(logoFile(L.key, now))}" alt="" loading="lazy" onerror="this.style.display='none'"><span>${esc(name)}${extra ? `<em>${esc(extra)}</em>` : ''}</span></button>`;
+      return `<button type="button" class="ally-chip" data-open-team="${esc(now)}" title="Open ${esc(now)}'s team card"><img src="${esc(logoFile(L.key, now))}" alt="" loading="lazy" data-fail="none"><span>${esc(name)}${extra ? `<em>${esc(extra)}</em>` : ''}</span></button>`;
     };
     const tally = {};
     rows.forEach(r => { tally[r.now] = (tally[r.now] || 0) + 1; });

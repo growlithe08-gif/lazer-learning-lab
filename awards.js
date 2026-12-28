@@ -179,7 +179,7 @@
       <button type="button" class="btn award-back">← Back</button>
       <div class="award-detail">
         <figure class="trophy-slot">
-          <img src="trophy-${a.id}.jpg" alt="The ${esc(a.name)} trophy" onerror="this.closest('figure').classList.add('empty'); this.remove()">
+          <img src="trophy-${a.id}.jpg" alt="The ${esc(a.name)} trophy" data-fail="fig-empty remove">
           <div class="trophy-empty" aria-hidden="true"></div>
           ${hasTrophy(a) ? `<figcaption>${esc(a.trophy)}</figcaption>` : ''}
         </figure>

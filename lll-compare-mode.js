@@ -9,8 +9,41 @@ const E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','
 const N=v=>v==null||v===''||!Number.isFinite(Number(v))?null:Number(v);
 const fmt=(v,d=0)=>v==null?null:Number(v).toLocaleString('en-US',{maximumFractionDigits:d});
 const NS='Not in the archive';
-const G=n=>{try{const s=document.createElement('script');window.__lllG=undefined;s.textContent='try{window.__lllG=('+n+')}catch(e){}';document.head.appendChild(s);s.remove();const v=window.__lllG;window.__lllG=undefined;return v}catch(e){return undefined}};           // read a global const/let/var by name
-const have=n=>typeof G('typeof '+n)==='string'&&G('typeof '+n)!=='undefined';
+/* The archive's lists are const/let globals of other scripts, which window does not show. Each one the comparison needs is named here, so nothing has to be run from text. */
+const GLOBALS={TDF_WINNERS:()=>typeof TDF_WINNERS==='undefined'?undefined:TDF_WINNERS,
+ WRC_CHAMPIONS:()=>typeof WRC_CHAMPIONS==='undefined'?undefined:WRC_CHAMPIONS,
+ ATHLETE_BIOS:()=>typeof ATHLETE_BIOS==='undefined'?undefined:ATHLETE_BIOS,
+ CHESS_PLAYERS:()=>typeof CHESS_PLAYERS==='undefined'?undefined:CHESS_PLAYERS,
+ CHESS_ROWS:()=>typeof CHESS_ROWS==='undefined'?undefined:CHESS_ROWS,
+ COUNTRIES:()=>typeof COUNTRIES==='undefined'?undefined:COUNTRIES,
+ F1_DRIVERS:()=>typeof F1_DRIVERS==='undefined'?undefined:F1_DRIVERS,
+ F1_DRIVERS_LOAD:()=>typeof F1_DRIVERS_LOAD==='undefined'?undefined:F1_DRIVERS_LOAD,
+ F1_DRIVER_YEARS:()=>typeof F1_DRIVER_YEARS==='undefined'?undefined:F1_DRIVER_YEARS,
+ F1_POLES:()=>typeof F1_POLES==='undefined'?undefined:F1_POLES,
+ F1_TEAMS:()=>typeof F1_TEAMS==='undefined'?undefined:F1_TEAMS,
+ F1_TEAM_HISTORY:()=>typeof F1_TEAM_HISTORY==='undefined'?undefined:F1_TEAM_HISTORY,
+ IPL_CHAMPIONS:()=>typeof IPL_CHAMPIONS==='undefined'?undefined:IPL_CHAMPIONS,
+ LLL_BOXING:()=>typeof LLL_BOXING==='undefined'?undefined:LLL_BOXING,
+ LLL_COUNTRY_COMPARE:()=>typeof LLL_COUNTRY_COMPARE==='undefined'?undefined:LLL_COUNTRY_COMPARE,
+ LLL_COUNTRY_FACTS:()=>typeof LLL_COUNTRY_FACTS==='undefined'?undefined:LLL_COUNTRY_FACTS,
+ LLL_EURO:()=>typeof LLL_EURO==='undefined'?undefined:LLL_EURO,
+ LLL_MOTOGP_TEAMS_2026:()=>typeof LLL_MOTOGP_TEAMS_2026==='undefined'?undefined:LLL_MOTOGP_TEAMS_2026,
+ LLL_TEAM_FACTS:()=>typeof LLL_TEAM_FACTS==='undefined'?undefined:LLL_TEAM_FACTS,
+ LLL_TENNIS:()=>typeof LLL_TENNIS==='undefined'?undefined:LLL_TENNIS,
+ LLL_WBC_HISTORY:()=>typeof LLL_WBC_HISTORY==='undefined'?undefined:LLL_WBC_HISTORY,
+ LLL_WBC_PROFILES:()=>typeof LLL_WBC_PROFILES==='undefined'?undefined:LLL_WBC_PROFILES,
+ MLB_WORLD_SERIES:()=>typeof MLB_WORLD_SERIES==='undefined'?undefined:MLB_WORLD_SERIES,
+ MOTOGP_CHAMPIONS:()=>typeof MOTOGP_CHAMPIONS==='undefined'?undefined:MOTOGP_CHAMPIONS,
+ NBA_CHAMPIONS:()=>typeof NBA_CHAMPIONS==='undefined'?undefined:NBA_CHAMPIONS,
+ PLAYER_BIOS:()=>typeof PLAYER_BIOS==='undefined'?undefined:PLAYER_BIOS,
+ PL_CLUBS:()=>typeof PL_CLUBS==='undefined'?undefined:PL_CLUBS,
+ PL_SEASONS:()=>typeof PL_SEASONS==='undefined'?undefined:PL_SEASONS,
+ SUPER_BOWLS:()=>typeof SUPER_BOWLS==='undefined'?undefined:SUPER_BOWLS,
+ T20_WORLD_CUPS:()=>typeof T20_WORLD_CUPS==='undefined'?undefined:T20_WORLD_CUPS,
+ WORLD_CUP_MEN:()=>typeof WORLD_CUP_MEN==='undefined'?undefined:WORLD_CUP_MEN,
+ WORLD_CUP_WOMEN:()=>typeof WORLD_CUP_WOMEN==='undefined'?undefined:WORLD_CUP_WOMEN};
+const G=n=>{try{return Object.prototype.hasOwnProperty.call(GLOBALS,n)?GLOBALS[n]():window[n]}catch(e){return undefined}};
+const have=n=>G(n)!==undefined;
 const loading=new Map();
 function load(src){if(!loading.has(src))loading.set(src,new Promise(res=>{const s=document.createElement('script');s.src=src;s.onload=()=>res(true);s.onerror=()=>res(false);document.head.appendChild(s)}));return loading.get(src)}
 async function need(list){for(const [sym,file] of list){if(!have(sym))await load(file)}}
@@ -57,8 +90,8 @@ const naMetrics=(g,labels)=>labels.map(l=>M(g,l,null,{missing:true}));
 const f1Y=(name,teamId)=>{const Y=G('F1_DRIVER_YEARS');if(!Y)return null;let pts=0,w=0,p=0,n=0;Object.keys(Y).forEach(t=>{if(teamId&&t!==teamId)return;const rows=teamId?Object.values(Y[t]):[Y[t][name]];rows.forEach(rs=>(rs||[]).forEach(r=>{if(r[0]===2026){pts+=r[2];w+=r[3];p+=r[4];n++}}))});return n?{pts,w,p}:{pts:0,w:0,p:0,none:true}};
 SP.f1={label:'Formula 1',icon:'🏁',scope:'Formula 1 only — drivers or constructors from the F1 archive.',
  async ready(){await need([['F1_TEAMS','f1-teams.js'],['F1_TEAM_HISTORY','f1-team-history.js'],['F1_POLES','f1-poles.js'],['F1_DRIVER_YEARS','f1-driver-years.js']]);
-  if(!(G('typeof F1_DRIVERS!=="undefined"&&F1_DRIVERS')||window.__LLL_F1D)){if(!G('typeof F1_DRIVERS_LOAD')||G('typeof F1_DRIVERS_LOAD')==='undefined')window.F1_DRIVERS_LOAD=o=>{window.__LLL_F1D=o};await load('f1-drivers.js')}},
- drv(){const d=G('typeof F1_DRIVERS!=="undefined"&&F1_DRIVERS')||window.__LLL_F1D;return d&&d.drivers?d:null},
+  if(!((G('F1_DRIVERS')||false)||window.__LLL_F1D)){if(!(typeof G('F1_DRIVERS_LOAD'))||(typeof G('F1_DRIVERS_LOAD'))==='undefined')window.F1_DRIVERS_LOAD=o=>{window.__LLL_F1D=o};await load('f1-drivers.js')}},
+ drv(){const d=(G('F1_DRIVERS')||false)||window.__LLL_F1D;return d&&d.drivers?d:null},
  kinds:{
   athletes:{label:'Drivers',
    list(){const d=SP.f1.drv();return d?Object.keys(d.drivers).map(n=>{const x=d.drivers[n];return {id:n,name:n,team:((x.teams||[]).slice(-1)[0]||[])[0]||'',sub:(x.natName||'')+' · '+(x.first?x.first.slice(0,4):'')+'–'+(x.last?x.last.slice(0,4):'')}}):[]},
@@ -165,10 +198,10 @@ const champTeam=(rows,nameF,runF,sportKey,country)=>({need:async()=>{},list:()=>
     M('Season','Goals / points / wins this season',null,{missing:true,nt:'Live season totals are not tracked in this archive'})],
    scope:'Team names are compared as recorded in the archive; relocated and renamed franchises are not silently merged.'}}});
 SP.football=league('football','Premier League','⚽','pl',(()=>{
- const rows=()=>G('typeof PL_SEASONS!=="undefined"?PL_SEASONS:[]')||[];
+ const rows=()=>(G('PL_SEASONS')??[])||[];
  const t=champTeam(rows,r=>r.champion,r=>r.runnerUp,'football',()=>'England');
  t.need=async()=>{await need([['PL_SEASONS','sports-leagues-data.js']])};
- const base=t.list;t.list=()=>{const cl=G('typeof PL_CLUBS!=="undefined"?PL_CLUBS:[]')||[];const m=new Map(base().map(x=>[x.id,x]));cl.forEach(c=>{if(!m.has(c.name))m.set(c.name,{id:c.name,name:c.name,sub:'England'})});return [...m.values()].sort((a,b)=>a.name.localeCompare(b.name))};
+ const base=t.list;t.list=()=>{const cl=(G('PL_CLUBS')??[])||[];const m=new Map(base().map(x=>[x.id,x]));cl.forEach(c=>{if(!m.has(c.name))m.set(c.name,{id:c.name,name:c.name,sub:'England'})});return [...m.values()].sort((a,b)=>a.name.localeCompare(b.name))};
  const bp=t.profile;t.profile=id=>{const p=bp(id);const won=rows().filter(r=>r.champion===id);p.metrics.splice(5,0,M('Titles','Points across title-winning seasons',won.reduce((n,r)=>n+(N(r.points)||0),0)||null,{b:'high',nt:'No title-winning season indexed'}));return p};
  return t})(),
  [['Appearances','Appearances','apps'],['Output','Goals','goals'],['Output','Assists','assists'],['Discipline','Yellow cards','yellow','low'],['Discipline','Red cards','red','low'],['Output','Clean sheets (keepers)','cleanSheets']],
@@ -177,7 +210,7 @@ SP.basketball=league('basketball','NBA','🏀','nba',champTeam(()=>G('NBA_CHAMPI
  [['Output','Points per game','ppg'],['Output','Rebounds per game','rpg'],['Output','Assists per game','apg'],['Output','Games played','games'],['Discipline','Technical fouls','techs','low']],{players:['Jalen Brunson','Stephen Curry'],teams:['Boston Celtics','Los Angeles Lakers']});
 SP.baseball=league('baseball','MLB','⚾','mlb',champTeam(()=>G('MLB_WORLD_SERIES')||[],r=>r.franchise||r.champion,r=>r.runnerUp,'baseball',n=>/Toronto/.test(n)?'Canada':'United States'),
  [['Batting','Batting average','avg'],['Batting','Home runs','hr'],['Batting','RBI','rbi'],['Pitching','Earned run average','era','low'],['Pitching','Strikeouts','so']],{players:['Shohei Ohtani','Aaron Judge'],teams:['New York Yankees','Los Angeles Dodgers']});
-SP.nfl=league('nfl','NFL','🏈','nfl',(()=>{const t=champTeam(()=>G('typeof SUPER_BOWLS!=="undefined"?SUPER_BOWLS:[]')||[],r=>r.winner,r=>r.loser,'nfl',()=>'United States');t.need=async()=>{await need([['SUPER_BOWLS','sports-leagues-data.js']])};return t})(),
+SP.nfl=league('nfl','NFL','🏈','nfl',(()=>{const t=champTeam(()=>(G('SUPER_BOWLS')??[])||[],r=>r.winner,r=>r.loser,'nfl',()=>'United States');t.need=async()=>{await need([['SUPER_BOWLS','sports-leagues-data.js']])};return t})(),
  [['Passing','Passing yards','passYds'],['Rushing','Rushing yards','rushYds'],['Receiving','Receiving yards','recYds'],['Output','Touchdowns','td'],['Defence','Sacks','sacks'],['Discipline','Penalties','penalties','low']],{players:['Patrick Mahomes','Josh Allen'],teams:['Kansas City Chiefs','New England Patriots']});
 
 /* ───── Single-championship rooms added 25 Nov 2026: each stays inside its own championship; nothing is invented ───── */
@@ -186,9 +219,9 @@ const yrs=a=>a.map(r=>r.year).join(', ')||'None indexed';
 SP.worldcup={label:'FIFA World Cup',icon:'⚽',scope:'FIFA World Cup only — national teams in the men’s and women’s tournaments held in the site’s archive (names as recorded, so West Germany and Germany are separate). World Cup player dossiers are outside this archive.',
  async ready(){await need([['WORLD_CUP_MEN','sports-data.js']])},
  kinds:{teams:{label:'National teams',
-  list(){const st=new Set();[...(G('WORLD_CUP_MEN')||[]),...(G('typeof WORLD_CUP_WOMEN!=="undefined"?WORLD_CUP_WOMEN:[]')||[])].forEach(r=>{[r.winner,r.runnerUp].forEach(x=>x&&st.add(x))});return [...st].sort((a,b)=>a.localeCompare(b)).map(n=>({id:n,name:n,sub:'National team'}))},
+  list(){const st=new Set();[...(G('WORLD_CUP_MEN')||[]),...((G('WORLD_CUP_WOMEN')??[])||[])].forEach(r=>{[r.winner,r.runnerUp].forEach(x=>x&&st.add(x))});return [...st].sort((a,b)=>a.localeCompare(b)).map(n=>({id:n,name:n,sub:'National team'}))},
   defaults:['Brazil','Germany'],
-  profile(id){const m=G('WORLD_CUP_MEN')||[],w=G('typeof WORLD_CUP_WOMEN!=="undefined"?WORLD_CUP_WOMEN:[]')||[];
+  profile(id){const m=G('WORLD_CUP_MEN')||[],w=(G('WORLD_CUP_WOMEN')??[])||[];
    const mw=m.filter(r=>r.winner===id),ml=m.filter(r=>r.runnerUp===id),ww=w.filter(r=>r.winner===id),wl=w.filter(r=>r.runnerUp===id);
    return {id,name:id,sub:'FIFA World Cup · national team',link:'fifa-world-cup.html',linkLabel:'Open the World Cup room',
     metrics:[M('Men’s tournament','Titles',mw.length,{b:'high'}),M('Men’s tournament','Finals lost',ml.length,{b:null}),M('Men’s tournament','Finals reached',mw.length+ml.length,{b:'high'}),M('Men’s tournament','Title years',yrs(mw)),
@@ -199,9 +232,9 @@ SP.worldcup={label:'FIFA World Cup',icon:'⚽',scope:'FIFA World Cup only — na
 SP.cricket={label:'Cricket',icon:'🏏',scope:'Cricket only — Men’s T20 World Cup nations and Indian Premier League franchises from the site’s archive. Cricket player dossiers are outside this archive.',
  async ready(){await need([['T20_WORLD_CUPS','sports-data-2.js']])},
  kinds:{teams:{label:'Teams',
-  list(){const t=G('T20_WORLD_CUPS')||[],i=G('typeof IPL_CHAMPIONS!=="undefined"?IPL_CHAMPIONS:[]')||[],out=new Map();t.forEach(r=>[r.winner,r.runnerUp].forEach(x=>x&&out.set(x,'T20 World Cup nation')));i.forEach(r=>[r.champion,r.runnerUp].forEach(x=>x&&!out.has(x)&&out.set(x,'IPL franchise')));return [...out].sort((a,b)=>a[0].localeCompare(b[0])).map(([n,s])=>({id:n,name:n,sub:s}))},
+  list(){const t=G('T20_WORLD_CUPS')||[],i=(G('IPL_CHAMPIONS')??[])||[],out=new Map();t.forEach(r=>[r.winner,r.runnerUp].forEach(x=>x&&out.set(x,'T20 World Cup nation')));i.forEach(r=>[r.champion,r.runnerUp].forEach(x=>x&&!out.has(x)&&out.set(x,'IPL franchise')));return [...out].sort((a,b)=>a[0].localeCompare(b[0])).map(([n,s])=>({id:n,name:n,sub:s}))},
   defaults:['India','Chennai Super Kings'],
-  profile(id){const t=G('T20_WORLD_CUPS')||[],i=G('typeof IPL_CHAMPIONS!=="undefined"?IPL_CHAMPIONS:[]')||[];
+  profile(id){const t=G('T20_WORLD_CUPS')||[],i=(G('IPL_CHAMPIONS')??[])||[];
    const tw=t.filter(r=>r.winner===id),tl=t.filter(r=>r.runnerUp===id),iw=i.filter(r=>r.champion===id),il=i.filter(r=>r.runnerUp===id);
    return {id,name:id,sub:(tw.length+tl.length)?'T20 World Cup nation':'IPL franchise',link:'cricket.html',linkLabel:'Open the Cricket room',
     metrics:[M('T20 World Cup','Titles',tw.length,{b:'high'}),M('T20 World Cup','Finals lost',tl.length,{b:null}),M('T20 World Cup','Title years',yrs(tw)),
@@ -210,7 +243,7 @@ SP.cricket={label:'Cricket',icon:'🏏',scope:'Cricket only — Men’s T20 Worl
     scope:'Counts come from the T20 World Cup and IPL champions tables in this archive; a name that is not in a table shows zero for it.'}}}}};
 SP.chess={label:'Chess',icon:'♟️',scope:'World Chess Championship only — the world champions in the site’s archive. Chess has no team event here.',
  async ready(){await need([['CHESS_PLAYERS','sports-data-2.js']])},
- rows(){return String(G('typeof CHESS_ROWS!=="undefined"?CHESS_ROWS:""')||'').split('\n').map(l=>l.split('|')).filter(p=>p.length>7&&p[4])},
+ rows(){return String((G('CHESS_ROWS')??'')||'').split('\n').map(l=>l.split('|')).filter(p=>p.length>7&&p[4])},
  kinds:{athletes:{label:'World champions',
   list(){const P=G('CHESS_PLAYERS')||{};return Object.keys(P).sort((a,b)=>a.localeCompare(b)).map(n=>({id:n,name:n,sub:P[n].fed||''}))},
   defaults:['Garry Kasparov','Magnus Carlsen'],

@@ -44,7 +44,7 @@ function finals(league,name){return (league==='nba'?NBA_CHAMPIONS:MLB_WORLD_SERI
 const titleName=league=>league==='nba'?'NBA Finals':'World Series';
 function photo(league,name,kind){
  const file=league+'-'+slug(name)+'-'+kind+'.jpg';   // in the site folder, next to index.html
- return `<figure class="league-team-photo"><img src="${file}" alt="${esc(name)} ${kind==='logo'?'team logo':'team photograph'}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><figcaption hidden class="sport-image-placeholder">Exhibit photograph in preparation</figcaption></figure>`;
+ return `<figure class="league-team-photo"><img src="${file}" alt="${esc(name)} ${kind==='logo'?'team logo':'team photograph'}" loading="lazy" data-fail="hide next"><figcaption hidden class="sport-image-placeholder">Exhibit photograph in preparation</figcaption></figure>`;
 }
 function teamButton(league,name,text){
  const resolved=resolve(league,name);

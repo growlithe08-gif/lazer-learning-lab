@@ -60,7 +60,7 @@
     return `<div class="mich-rate"><div><h4>Editorial ratings</h4>${CRIT.map(c => `<p>${c[1]}: <strong>${ed[c[0]] ? '●'.repeat(ed[c[0]]) + '○'.repeat(5 - ed[c[0]]) : 'not rated yet'}</strong></p>`).join('')}</div>
       <div><h4>Your ratings (saved on this device)</h4>${CRIT.map(c => `<p>${c[1]}: ${[1, 2, 3, 4, 5].map(n => `<button type="button" class="dot ${mine[c[0]] >= n ? 'on' : ''}" data-rate="${esc(r.id)}|${c[0]}|${n}" aria-label="${c[1]} ${n} of 5">●</button>`).join('')}</p>`).join('')}</div></div>`;
   }
-  const portrait = (file, label) => `<div class="mich-portrait"><img src="${esc(file)}" alt="${esc(label)}" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="mich-ph" hidden></div></div>`;
+  const portrait = (file, label) => `<div class="mich-portrait"><img src="${esc(file)}" alt="${esc(label)}" data-fail="hide next"><div class="mich-ph" hidden></div></div>`;
   function atlasAnchor(r) {
     const matches=window.LLL_MICHELIN_ATLAS?.findCuratedMatches(r) || [];
     if(!matches.length) return '';

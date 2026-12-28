@@ -12,7 +12,7 @@
   /* A photo tile: the JPG when present, otherwise a labelled placeholder. */
   function tile(m, kind, n, label) {
     const f = img(m.id, kind, n), h = hue(m.title);
-    return `<figure class="mu-ph mu-${kind}" style="--h:${h}"><img src="${esc(f)}" alt="${esc(label)}" loading="lazy" onerror="this.remove()"/><figcaption><b>${esc(m.title)}</b><span>${esc(label)}</span></figcaption></figure>`;
+    return `<figure class="mu-ph mu-${kind}" style="--h:${h}"><img src="${esc(f)}" alt="${esc(label)}" loading="lazy" data-fail="remove"/><figcaption><b>${esc(m.title)}</b><span>${esc(label)}</span></figcaption></figure>`;
   }
   let overlay, lastFocus;
   function close() {
@@ -94,7 +94,7 @@
     if (count) count.textContent = list.length + ' of ' + data.length + ' musicals';
     grid.innerHTML = list.map(m => `
       <button type="button" class="mu-poster" data-id="${esc(m.id)}" style="--h:${hue(m.title)}" aria-label="${esc(m.title)}, ${esc(m.year)}. Open synopsis">
-        <img src="${esc(img(m.id, 'poster'))}" alt="" loading="lazy" onerror="this.remove()"/>
+        <img src="${esc(img(m.id, 'poster'))}" alt="" loading="lazy" data-fail="remove"/>
         <span class="mu-year">${esc(m.year)}</span>
         <span class="mu-title">${esc(m.title)}</span>
         <span class="mu-comp">${esc(String(m.composers).split(/\(|,| and /)[0])}</span>

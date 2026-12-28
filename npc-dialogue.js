@@ -128,7 +128,7 @@
         });
       }
       box.setAttribute('aria-label', 'Conversation with ' + p.name);
-      box.innerHTML = '<div class="npc-card"><figure class="npc-face"><img src="' + portrait(p.slug) + '" alt="" width="210" height="240" onerror="this.onerror=null;this.src=\'assets/t16/cast/' + p.slug + '.webp\';this.classList.add(\'npc-sheet\')"></figure>' +
+      box.innerHTML = '<div class="npc-card"><figure class="npc-face"><img src="' + portrait(p.slug) + '" alt="" width="210" height="240" data-fail="then" data-next="assets/t16/cast/' + p.slug + '.webp" data-next-class="npc-sheet"></figure>' +
         '<div class="npc-main"><header><b>' + esc(p.name) + '</b><small>' + esc(p.role) + '</small><button type="button" class="npc-x" aria-label="End the conversation">×</button></header><div class="npc-body"></div></div></div>';
       box.hidden = false; requestAnimationFrame(function () { box.classList.add('on'); });
       render(p, { say: greeting(p), opts: menu(p) });

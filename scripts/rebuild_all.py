@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Rebuild every generated index in one command, from the project root:  python3 scripts/rebuild_all.py [--checks]
 Order matters: photo manifest, image index, Syllabus index, museum cast, SEO pack (sitemap.xml), integrity manifest.
---checks also runs the three fast gates (integrity, no public slots, unlinked jpgs). The full browser suite is: bash qa/run-all.sh"""
+--checks also runs the fast gates (integrity, no public slots, unlinked jpgs, competitions, inline scripts). The full browser suite is: bash qa/run-all.sh"""
 import os, subprocess, sys, time
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 os.chdir(ROOT)
 STEPS = ['build-photo-manifest', 'build-image-index', 'build-syllabus-index', 'build-museum-cast', 'build-npc-dialogue', 'build-seo-pack', 'build-integrity']
-CHECKS = ['check-integrity', 'check-no-public-slots', 'check-unlinked-jpgs', 'check-competitions']
+CHECKS = ['check-integrity', 'check-no-public-slots', 'check-unlinked-jpgs', 'check-competitions', 'check-inline-scripts']
 def run(name):
     t = time.time(); p = subprocess.run([sys.executable, 'qa/%s.py' % name], capture_output=True, text=True)
     tail = (p.stdout.strip().splitlines() or [''])[-1][:110]

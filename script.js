@@ -166,7 +166,7 @@ function countryFlagHTML(c) {
   const local = lllImageExists('images/countries/'+code+'/flag.jpg') ? 'images/countries/'+code+'/flag.jpg' : '';
   const first = local || `flags/${code}.png`;
   return `<img class="flag-img" src="${first}" alt="Flag of ${c.name}" loading="lazy" data-emoji="${emoji}" data-code="${code}"
-           onerror="if(!this.dataset.t){this.dataset.t=1;this.src='flags/'+this.dataset.code+'.png'}else{this.replaceWith(Object.assign(document.createElement('div'),{className:'flag-fallback',textContent:this.dataset.emoji,title:'Flag of ${c.name.replace(/'/g,"\\'")}'}))}">`;
+           data-fail="then flag" data-next="flags/${c.code}.png" data-flag-class="flag-fallback" data-title="Flag of ${c.name.replace(/"/g,'&quot;')}">`;
 }
 
 function countryCardHTML(c) {
@@ -482,7 +482,7 @@ function renderPassport() {
       <article class="passport-slot ${stamped ? 'stamped' : ''} reveal">
         <img class="flag-img" src="flags/${c.code}.png"
              alt="Flag of ${c.name}" loading="lazy"
-             onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'flag',textContent:'${c.flag}'}))">
+             data-fail="flag" data-emoji="${c.flag}">
         <h3>${c.name}</h3>
         ${stamped
           ? `<span class="ink-stamp">Visited</span>`
@@ -559,7 +559,7 @@ function animalFile(a) {
 }
 function animalPhotoHTML(a) {
   const f = animalFile(a);
-  return `<figure class="fn-fig animal-fig"><img src="${f}" alt="${a.name}" loading="lazy" onerror="this.closest('figure').classList.add('empty'); this.remove()">
+  return `<figure class="fn-fig animal-fig"><img src="${f}" alt="${a.name}" loading="lazy" data-fail="fig-empty remove">
     <span class="fn-fig-empty" aria-hidden="true"></span><figcaption>${a.name}</figcaption></figure>`;
 }
 function animalCardHTML(a) {
@@ -709,13 +709,13 @@ function fossilPhotoSrc(f) {
 }
 function miniFlagHTML(c) {
   if (!c) return '';
-  return `<img class="mini-flag" src="flags/${c.code}.png" alt="" onerror="this.style.display='none'">`;
+  return `<img class="mini-flag" src="flags/${c.code}.png" alt="" data-fail="none">`;
 }
 function fossilPhotoHTML(f) {
   return `
     <div class="fossil-photo-wrap">
       <img class="fossil-photo" src="${fossilPhotoSrc(f)}" alt="${f.name} fossil" loading="lazy"
-           onerror="this.parentNode.classList.add('missing'); this.style.display='none'; this.nextElementSibling.style.display='flex';">
+           data-fail="missing none nextflex">
       <div class="fossil-placeholder">
         <span class="ph-icon">🦴</span>
         <span class="ph-text" aria-hidden="true"></span>
@@ -843,7 +843,7 @@ function ptPhotoSlot(src, placeholderText, caption, credit) {
     <figure class="pt-figure">
       <div class="pt-photo-wrap">
         <img class="pt-photo" src="${src}" alt="${caption}" loading="lazy"
-             onerror="this.parentNode.classList.add('missing'); this.style.display='none'; this.nextElementSibling.style.display='flex';">
+             data-fail="missing none nextflex">
         <div class="pt-placeholder">
           <span class="ph-icon">🖼️</span>
           <span class="ph-text">${placeholderText}</span>
@@ -1244,7 +1244,7 @@ function updateMapInfoPanel(c) {
     <img class="flag-img" src="flags/${c.code}.png"
          srcset="flags/${c.code}.png 2x"
          alt="Flag of ${c.name}" loading="lazy"
-         onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'flag',textContent:'${c.flag}'}))">
+         data-fail="flag" data-emoji="${c.flag}">
     <h3>${c.name}</h3>
     <div class="region-tags">${regionTagsHTML(c)}</div>
     <p class="teaser">${c.teaser}</p>
@@ -1309,7 +1309,7 @@ function circuitPhotoFail(img) {
 function circuitPhotoHTML(c, cls) {
   const credit = (typeof CIRCUIT_PHOTO_CREDITS !== 'undefined' && CIRCUIT_PHOTO_CREDITS[c.id]) || '';
   return `<div class="circuit-photo${cls ? ' ' + cls : ''}">
-    <img data-id="${c.id}" data-i="0" src="circuit-${c.id}.jpg" alt="${c.fullName}" loading="lazy" onerror="circuitPhotoFail(this)">
+    <img data-id="${c.id}" data-i="0" src="circuit-${c.id}.jpg" alt="${c.fullName}" loading="lazy" data-fail="circuit">
     ${credit ? `<span class="circuit-photo-credit">Photo: ${credit}</span>` : ''}
   </div>`;
 }
@@ -1965,7 +1965,7 @@ function fmtISODate(iso) {
 function allianceChipHTML(code, extra) {
   const c = countryByCode(code);
   if (!c) return '';
-  return `<a class="ally-chip" href="research-log.html?c=${code}" title="Open ${c.name}'s Research Log"><img src="flags/${code}.png" alt="" loading="lazy" onerror="this.style.display='none'"><span>${c.name}${extra ? `<em>${extra}</em>` : ''}</span></a>`;
+  return `<a class="ally-chip" href="research-log.html?c=${code}" title="Open ${c.name}'s Research Log"><img src="flags/${code}.png" alt="" loading="lazy" data-fail="none"><span>${c.name}${extra ? `<em>${extra}</em>` : ''}</span></a>`;
 }
 
 // Small tags for a country's alliances (shown on country cards and map panels)
@@ -2192,7 +2192,7 @@ function sportChip(code, label, extra) {
   const text = label || (c ? c.name : '');
   const inner = `<span>${text}${extra ? `<em>${extra}</em>` : ''}</span>`;
   if (!c) return `<span class="ally-chip plain">${inner}</span>`;
-  return `<a class="ally-chip" href="countries.html#${code}" title="Open ${c.name}'s card"><img src="flags/${code}.png" alt="" loading="lazy" onerror="this.style.display='none'">${inner}</a>`;
+  return `<a class="ally-chip" href="countries.html#${code}" title="Open ${c.name}'s card"><img src="flags/${code}.png" alt="" loading="lazy" data-fail="none">${inner}</a>`;
 }
 
 function olyRows(scope, by) {
@@ -2420,7 +2420,7 @@ function renderF1(root) {
     <div class="sport-actions"><a class="btn" href="map.html?f1=1">🏁 Show the circuits on the World Map</a></div>
     <h3 class="ally-sub">2026 teams — click to open the full team card</h3>
     <p class="sport-note">Historical results are shown through the recorded 2026 Singapore Grand Prix. Team summaries and individual driver finishes are labelled separately; predecessor identities are not silently merged.</p>
-    <div class="f1-team-grid" id="f1-team-grid">${F1_TEAMS.map(t => `<button class="f1-team-tile" type="button" data-f1-team="${t.id}"><span class="f1-tile-photo"><img src="${t.id}-logo.jpg" alt="${t.name} logo" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden class="sport-image-placeholder">Exhibit photograph in preparation</span></span><strong>${t.name}</strong><span>${t.drivers.join(' · ')}</span></button>`).join('')}</div>
+    <div class="f1-team-grid" id="f1-team-grid">${F1_TEAMS.map(t => `<button class="f1-team-tile" type="button" data-f1-team="${t.id}"><span class="f1-tile-photo"><img src="${t.id}-logo.jpg" alt="${t.name} logo" loading="lazy" data-fail="hide next"><span hidden class="sport-image-placeholder">Exhibit photograph in preparation</span></span><strong>${t.name}</strong><span>${t.drivers.join(' · ')}</span></button>`).join('')}</div>
     <h3 class="ally-sub">2026 drivers · open individual profiles</h3>
     <p class="sport-note">Select a name to open that driver's recorded personal dossier. Team cards above open the constructor history.</p>
     <div class="f1-direct-drivers" aria-label="Clickable Formula 1 driver profiles">${[...new Set(F1_TEAMS.flatMap(t=>[...(t.drivers||[]),...(t.reserve||[])]))].map(name=>athLink('f1',name,'')).join('')}</div>
@@ -2445,7 +2445,7 @@ function renderF1(root) {
     if (!tile) return;
     const t = F1_TEAMS.find(x => x.id === tile.dataset.f1Team);
     if (!t) return;
-    const pic = (file, alt) => `<figure class="team-photo"><img src="${file}" alt="${alt}" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><figcaption hidden class="sport-image-placeholder">Exhibit photograph in preparation</figcaption></figure>`;
+    const pic = (file, alt) => `<figure class="team-photo"><img src="${file}" alt="${alt}" loading="lazy" data-fail="hide next"><figcaption hidden class="sport-image-placeholder">Exhibit photograph in preparation</figcaption></figure>`;
     const detail = root.querySelector('#f1-team-detail');
     detail.innerHTML = '<p class="sport-dim">Loading team history and circuit results…</p>';
     try { await athLoadF1(); } catch(error) { /* render available team summary if archive unavailable */ }
@@ -3052,7 +3052,7 @@ function renderAuthorBio() {
     <article class="bio-card reveal">
       <div class="bio-photo-wrap">
         ${a.photo ? `<img class="bio-photo" src="${a.photo}" alt="${a.name}" loading="lazy"
-             onerror="this.parentNode.classList.add('missing'); this.style.display='none'; this.nextElementSibling.style.display='flex';">` : ''}
+             data-fail="missing none nextflex">` : ''}
         <div class="bio-placeholder"${a.photo ? '' : ' style="display:flex"'}>
           <span class="ph-icon">🖼️</span>
           <span class="ph-text">Insert your photo here</span>
@@ -3111,7 +3111,7 @@ function tributeCardHTML(m) {
     <article class="plaque tribute reveal">
       <div class="tribute-photo-wrap">
         <img class="tribute-photo" src="${m.photo}" alt="${m.name}" loading="lazy"
-             onerror="this.parentNode.classList.add('missing'); this.style.display='none'; this.nextElementSibling.style.display='flex';">
+             data-fail="missing none nextflex">
         <div class="tribute-placeholder">
           <span class="ph-icon">🖼️</span>
           <span class="ph-text">Insert ${m.name.split(' ')[0]}'s photo here</span>

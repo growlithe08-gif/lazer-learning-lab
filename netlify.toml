@@ -4,11 +4,13 @@
   publish = "."
 
 # Production security headers (T8ce, tightened T12). Scripts, styles and fonts come only from this site (three.js, jsvectormap and the fonts are self-hosted in vendor/ and fonts/). Outside connections: the World Bank and Wikipedia APIs, and circuit outlines from jsDelivr (data only).
+# No script stands inside the HTML and there is no eval, so script-src is 'self' alone. style-src keeps 'unsafe-inline' because pages set widths and colours in style attributes.
+# Pictures come from this site; the Gallery and the Dictionary may also show public-domain pictures from Wikimedia. Data: World Bank (atlas comparison), Wikipedia (Dictionary, Gallery), jsDelivr (circuit outlines).
 # If you connect Beam to an LLM endpoint in beam-config.js, add its origin to connect-src below and in _headers.
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' https://api.worldbank.org https://en.wikipedia.org https://commons.wikimedia.org https://cdn.jsdelivr.net; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://commons.wikimedia.org; media-src 'self' data: blob:; connect-src 'self' https://api.worldbank.org https://en.wikipedia.org https://cdn.jsdelivr.net; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"

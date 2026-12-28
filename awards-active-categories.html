@@ -38,16 +38,7 @@
 </div>
 </main>
 <script src="lab-wing-routes.js"></script><script src="lab-wing-wayfinding.js"></script><script src="museum-rebrand-27.js"></script><script src="museum-high28.js"></script><script src="museum-high36-interactions.js"></script><script src="data.js"></script><script src="script.js"></script><script src="release-polish.js"></script><script src="museum-room-index.js"></script><script src="wing-navigation.js"></script><script src="museum-high29-natural.js"></script><script src="museum-high35-photo-frames.js"></script><script src="museum-release.js"></script><script src="awards-active-categories.js"></script>
-<script>
-(()=>{const root=document.getElementById('aac-root');const data=window.LLL_ACTIVE_AWARD_CATEGORIES||[];const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const total=data.reduce((n,p)=>n+p.categories.length,0);document.getElementById('aac-count').textContent=data.length+' running programmes ('+total+' headline categories)';
-function paint(){const q=document.getElementById('aac-find').value.trim().toLowerCase();const rows=data.filter(p=>!q||(p.programme+' '+p.org+' '+p.categories.join(' ')).toLowerCase().includes(q));
-document.getElementById('aac-status').textContent='Showing '+rows.length+' of '+data.length+' programmes.';
-root.innerHTML=rows.map(p=>`<article class="aac-card"><h2><button type="button" class="aac-open" data-aac-q="${esc(p.programme.replace(/\s*\(.*?\)\s*/g,' ').trim())}" title="Search the winner ledgers for ${esc(p.programme)}">${esc(p.programme)}</button></h2><p class="org">${esc(p.org)} · Active programme</p>${p.categories.length?`<div class="aac-cats">${p.categories.map(c=>`<span>${esc(c)}</span>`).join('')}</div>`:'<p class="aac-note">Headline categories not yet itemised for this programme.</p>'}</article>`).join('')||'<p class="aac-note">No programme matches.</p>'}
-document.getElementById('aac-find').addEventListener('input',paint);paint();
-root.addEventListener('click',e=>{const b=e.target.closest('.aac-open');if(!b)return;const q=document.getElementById('aws-q');if(!q)return;q.value=b.dataset.aacQ;q.dispatchEvent(new Event('input',{bubbles:true}));q.scrollIntoView({block:'center'});q.focus({preventScroll:true})});
-})();
-</script>
+<script src="page-awards-active-categories.js"></script>
 <script src="beam-config.js"></script>
 <script src="beam-knowledge-local.js"></script>
 <script defer src="beam-index-lazy.js"></script>

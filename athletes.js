@@ -63,11 +63,10 @@ function athPortrait(sport,name,otherSports){
  // Someone in two sports (John Surtees: F1 and motorcycles) has one portrait, saved under either sport's name.
  const others=(otherSports||[]).filter(x=>x&&x!==sport).map(x=>athPortraitPath(x,name));
  const alts=[teamPath||oldPortrait].concat(others).filter((x,i,arr)=>x&&x!==path&&arr.indexOf(x)===i);
- const fail="var a=(this.dataset.alts||'').split('|').filter(Boolean);if(a.length){this.dataset.alts=a.slice(1).join('|');this.src=a[0];}else{this.hidden=true;this.nextElementSibling.hidden=false}";
- return `<div class="ath-portrait"><img src="${athEsc(path)}" data-alts="${athEsc(alts.join('|'))}" alt="Portrait of ${athEsc(name)}" loading="lazy" onerror="${fail}"><span hidden class="ath-portrait-placeholder">📷 Portrait coming soon</span></div>`;
+ return `<div class="ath-portrait"><img src="${athEsc(path)}" data-alts="${athEsc(alts.join('|'))}" alt="Portrait of ${athEsc(name)}" loading="lazy" data-fail="alts hide next"><span hidden class="ath-portrait-placeholder">📷 Portrait coming soon</span></div>`;
 }
-function athThumb(sport,name){const ini=String(name).split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();return `<img class="ath-thumb" src="${athEsc(athPortraitPath(sport,name))}" alt="${athEsc(name)}" data-initials="${athEsc(ini)}" loading="lazy" onerror="this.remove()">`;}
-function athFlag(code) { return code ? `<img src="flags/${athEsc(code)}.png" alt="" loading="lazy" onerror="this.style.display='none'">` : ''; }
+function athThumb(sport,name){const ini=String(name).split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();return `<img class="ath-thumb" src="${athEsc(athPortraitPath(sport,name))}" alt="${athEsc(name)}" data-initials="${athEsc(ini)}" loading="lazy" data-fail="remove">`;}
+function athFlag(code) { return code ? `<img src="flags/${athEsc(code)}.png" alt="" loading="lazy" data-fail="none">` : ''; }
 
 /* A clickable name chip. Looks like the other chips; opens the card instead of the country page. */
 function athLink(sport, name, code, extra, noc) {
@@ -655,7 +654,7 @@ async function openF1Team(name, from, to, backTo) {
     <div class="ath-head"><div class="ath-tile">🏁</div><div><h3 id="ath-title">${athEsc(I.name)}</h3><p class="sport-dim">${years} · Formula 1 constructor${I.to == null ? '' : ' (name no longer used)'}</p></div></div>
     <p class="ath-src">Family tree: ${lineage}</p>
     <div class="ath-stats">${athStat('Seasons', seasons)}${athStat('Drivers', I.drivers.length)}${athStat('Race wins', wins)}${athStat('Podiums', pods)}${athStat('Pole positions', teamPoles)}${athStat('All-time points', allPts.toLocaleString('en-GB'))}${athStat("Constructors' titles", (I.titles || []).length)}</div>
-    <figure class="fn-fig fn-slot livery"><img src="${athEsc(liveryFile)}" alt="${athEsc(I.name)} livery" loading="lazy" onerror="this.closest('figure').classList.add('empty');this.remove()"><span class="fn-fig-empty">📷 Livery photo coming soon</span><figcaption>${athEsc(I.name)} livery</figcaption></figure>
+    <figure class="fn-fig fn-slot livery"><img src="${athEsc(liveryFile)}" alt="${athEsc(I.name)} livery" loading="lazy" data-fail="fig-empty remove"><span class="fn-fig-empty">📷 Livery photo coming soon</span><figcaption>${athEsc(I.name)} livery</figcaption></figure>
     ${curBlock}<h4 class="ath-h">Former drivers (${past.length})</h4>
     <div class="sport-table-wrap"><table class="sport-table ath-table"><thead><tr><th>Driver</th><th>Seasons</th><th>Starts</th><th>Wins</th><th>Poles</th><th>What came next</th></tr></thead><tbody>
     ${past.map(r => { const why = reasons[`${r[0]}|${I.name}`]; return `<tr><td><span class="ath-has-thumb">${athThumb('f1', r[0])}<span>${athLink('f1', r[0], (D[r[0]] || {}).nat)}</span></span></td><td>${r[1] === r[2] ? r[1] : r[1] + '–' + r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${polesOf(r[0], r[1], r[2])}</td><td>${nextOf(r)}${why ? `<br><em>${athEsc(why)}</em>` : ''}</td></tr>`; }).join('') || '<tr><td colspan="6">No former drivers yet.</td></tr>'}

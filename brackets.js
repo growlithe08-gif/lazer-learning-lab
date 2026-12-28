@@ -327,7 +327,7 @@
       const ws = winnersOf(yr[a.id]);
       const file = `${trophyFile(compId, a.id)}`;
       return `<div class="aw-card${ws.length ? '' : ' pending'}">
-        <figure class="aw-photo"><img src="${file}" alt="The ${esc(a.label)} trophy" loading="lazy" onerror="this.parentNode.classList.add('missing'); this.remove()"><span class="aw-photo-slot" title="Photo coming soon">📷 Photo coming soon</span></figure>
+        <figure class="aw-photo"><img src="${file}" alt="The ${esc(a.label)} trophy" loading="lazy" data-fail="missing remove"><span class="aw-photo-slot" title="Photo coming soon">📷 Photo coming soon</span></figure>
         <span class="aw-icon" aria-hidden="true">${a.icon}</span><span class="aw-label">${esc(a.label)}</span>
         ${ws.length ? ws.map(w => `<div class="aw-win">${whoHTML(compId, w, ed.year)}</div>`).join('') : `<span class="aw-stat">${ed.live ? 'To be decided' : 'Not recorded yet'}</span>`}
         <span class="aw-what">${esc(a.what)}</span></div>`;
@@ -341,7 +341,7 @@
     const notes = A.list.filter(a => a.note).map(a => `<strong>${esc(a.label)}:</strong> ${esc(a.note)}`).join(' ');
     return `<p class="sport-note">${A.list.map(a => `${a.icon} <strong>${esc(a.label)}</strong>: ${esc(a.what.charAt(0).toLowerCase() + a.what.slice(1))} (since ${a.since})`).join(' · ')}</p>
       ${notes ? `<p class="sport-note">${notes}</p>` : ''}
-      <div class="aw-trophies">${A.list.map(a => `<figure class="aw-photo big"><img src="${trophyFile(compId, a.id)}" alt="The ${esc(a.label)} trophy" loading="lazy" onerror="this.parentNode.classList.add('missing'); this.remove()"><span class="aw-photo-slot">📷 Photo coming soon</span><figcaption>${a.icon} ${esc(a.label)}</figcaption></figure>`).join('')}</div>
+      <div class="aw-trophies">${A.list.map(a => `<figure class="aw-photo big"><img src="${trophyFile(compId, a.id)}" alt="The ${esc(a.label)} trophy" loading="lazy" data-fail="missing remove"><span class="aw-photo-slot">📷 Photo coming soon</span><figcaption>${a.icon} ${esc(a.label)}</figcaption></figure>`).join('')}</div>
       <div class="sport-table-wrap"><table class="sport-table aw-table"><thead><tr><th>Year</th>${A.list.map(a => `<th>${a.icon} ${esc(a.label)}</th>`).join('')}</tr></thead>
       <tbody>${years.map(y => `<tr${y === state.year ? ' class="aw-current"' : ''}><td><button type="button" class="aw-year" data-goyear="${y}">${y}</button></td>${A.list.map(a => {
         const ws = winnersOf((A.years[y] || {})[a.id]);
