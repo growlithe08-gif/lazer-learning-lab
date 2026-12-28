@@ -634,7 +634,7 @@ All on 28 Dec 2026.
 - **Older square halls:** two compared before and after the change to the hall kit: one identical, one with 8 differing pixels.
 - **Sums** tried against known values: charges of nine quark packets, radius in 1.5, 3.8 and 8.33 tesla, angle of blue light in water.
 - **Search** finds cards in Japanese, Hebrew and Russian script. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** the check of the whole site was still running when this was saved.
+- **Every page:** 338 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,088 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
