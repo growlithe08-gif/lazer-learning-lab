@@ -660,7 +660,7 @@ All on 28 Dec 2026.
 - **3D:** all 9 stops in the round hall and all 8 in the other reachable, accepted at 375 px, all five build stages. Under reduced motion every exhibit stands still.
 - **Sums** tried against known values: critical angle 48.6 degrees for water and 24.4 for diamond, 53 and 56 degrees without glare for water and glass, index and Abbe number of BK7 (1.5168 and 64.2, its glass code).
 - **Search** finds cards by formula (SiO2), other names (Alhazen) and Russian script. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** the check of the whole site was still running when this was saved.
+- **Every page:** 340 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,103 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
