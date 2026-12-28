@@ -117,7 +117,7 @@ ROOMS['caf-champions-league.html'] = dict(name='CAF Champions League', src=['CAF
 ROOMS['euro.html'] = dict(name='UEFA European Championship', src=['UEFA European Championship', 'List of UEFA European Championship finals'], sec=[
  ('Format and eras', [
   ('Finalists', 'Four teams reached the finals before 1980, eight from 1980, 16 from 1996 and 24 from 2016.'),
-  ('Qualifying', 'In 1960 and 1964 qualifying was by home-and-away play-offs; from 1968 by groups and play-offs. Since 1980 the hosts qualify automatically.'),
+  ('Qualifying', 'In 1960 and 1964 qualifying was by home-and-away play-offs; from 1968 by groups and play-offs. From 1980 to 2024 the hosts qualified automatically; for 2028 they have to play for their places too, and up to two places are kept for hosts.'),
   ('Drawn matches', 'Up to 1968 a drawn match was settled by a coin toss, except the final, which was replayed.'),
   ('Tournament', 'Most editions have a round-robin group stage followed by single-elimination knockouts.'),
  ]),

@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T57.zip` (27 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T58.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T57): all 19 briefs of the evening of 27 December.** Two new rooms in Wing 10, Watch and Play for eleven sports, halls of their own for every airport hub, the profile-card audit, Michelin, Makers, Moments and the Time Machine, and the two clean-up points. The user asked to **stop and report** after this run. **Next in the queue:** CAF Champions League (Wing 06 Room 28) and the UEFA European Championship (Room 29), briefs in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`; then the remaining room briefs.
+**Finished in this batch (T58): CAF Champions League (Wing 06, Room 28) and UEFA European Championship (Room 29),** both rebuilt in place as walkable rooms; their ledgers, tally tables and rulebooks are still on the pages. **Next in the queue:** The Particle Zoo with its companion Cloud Chambers, Bubble Chambers and Particle Detectors (brief wing 02, Room 05), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -38,11 +38,12 @@ A museum website for students and families that feels made by a professional stu
 | T55 | **The Hardness Scale** rebuilt as a basalt hall: ten crystals on a ramp that changes from rank to real measurements, a scratch bench for 16 things, the Vickers stamp, a mystery stone, kyanite, superhard materials and the table of 32 materials. New room, **Fracture, Cleavage and Tenacity:** seven minerals split along their true planes, a pull from any side, six ways to give way, crack lengths, the Cullinan split |
 | T56 | **Lasers of Every Kind** rebuilt: a bench where twelve lasers take turns, a doubling crystal, atoms on three or four steps, flashes, an electron slalom, safety classes and all 66 kinds. New: **Masers, Optical Cavities and Atomic Clocks** (two mirrors to move, ammonia maser, atom fountain, box of light, comb, a race of four clocks). New: **The Referee and Officials Room** (13 sports, 108 signals drawn and acted out by a jointed toy official, 76 of them in the exact words of the rule books, crews, tools, duties, a guessing game) and **Sightlines, Reaction Time and Advantage** (offside from the side line, a real reaction test, whistle or wait, the diagonal, a finish camera). New: **Medicines, Drugs and Treatment Modalities** (49 medicines, 9 ways to treat, drawers by ATC letter, name endings, seven ways in) and **Pharmacokinetics, Receptor Binding and Therapeutic Windows** (keys and blockers, the toll at the liver, half-lives, the window, all in made-up units) |
 | T57 | New: **Natural Disasters, Hazard Physics and Preparedness** and **Return-Period Probability, Intensity Scales and Building Resilience** (Wing 10, Rooms 12 and 13). **Simulation Arena:** football, basketball, field hockey, rugby, badminton, tennis, volleyball, cricket, athletics, swimming and judo, with 45 sequences to watch and 32 drills to play on courts of the right size. **Airport Terminal:** 14 more halls, so all 17 hubs have their own; Zurich and San Francisco are new. **Profile audit** with a script. **Michelin:** How the Guide Works and two desks in the hall. **Makers:** 173 new biographies. **Moments:** before and after, original documents. **Time Machine:** The Same Year, 773 sourced entries in ten tracks, two year clocks in the hall |
+| T58 | **CAF Champions League:** seven shapes of the cup since 1964, a tool that decides a tie over two matches by three rules, all 62 finals sorted by how they were won, the African group tiebreaks, a map with a ring for every title, 26 cards and 8 people. **UEFA European Championship:** every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs, the way to 2028, 23 cards and 13 people |
 
 ## Still open for the user
 **Please check these gaps**
 1. **Rooms without a brief:** many rooms on the site were never named in any brief. They are listed under "Rooms on the site that no brief covers" below, by wing. Wings 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 and 21 are nearly empty of briefs under their own site numbers.
-2. **Wing 06 Rooms 28 and 29:** the briefs arrived on 27 December and are filed. No older draft for these two places was ever filed, so nothing had to be replaced.
+2. **Wing 06 Rooms 28 and 29** are built. The brief asks for no companion rooms, so there are none.
 3. **Linear Algebra** was built from its older brief (wing 17, Room 05), because the message of 27 December left it out. Send a new brief only if you want something changed.
 4. **Media, Information Literacy and Archival Preservation** (brief wing 19, Room 10): its companion is named in the introduction but has no text of its own.
 5. **Doubles:** some briefs ask for a topic that already has a finished room (Periodic Table again in brief wing 13; Solar System, Stars, Telescopes and Spaceflight in brief wing 15). They will be merged into the finished rooms, as decided, unless the user says otherwise.
@@ -57,7 +58,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **54 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **56 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -166,8 +167,8 @@ A museum website for students and families that feels made by a professional stu
 - 25 ⬜ UEFA Conference League · ⬜ Coefficient Redistribution, National-Association Pathways & Cross-Border Fixture Travel
 - 26 ⬜ Copa Libertadores · ⬜ High-Altitude Stadiums, Air Density & South American Knockout Travel
 - 27 ⬜ AFC Champions League Elite · ⬜ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue
-- 28 ⬜ CAF Champions League (brief of 27 December) · no companion in the brief
-- 29 ⬜ UEFA European Championship (brief of 27 December) · no companion in the brief
+- 28 ✅ CAF Champions League (brief of 27 December) (`caf-champions-league.html`) · no companion in the brief
+- 29 ✅ UEFA European Championship (brief of 27 December) (`euro.html`) · no companion in the brief
 - 30 ⬜ Copa América · ⬜ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations
 - 31 ⬜ Africa Cup of Nations · ⬜ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat
 - 32 ⬜ AFC Asian Cup · ⬜ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers
@@ -372,7 +373,18 @@ A museum website for students and families that feels made by a professional stu
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: hazards, simulators, airports, audit, Michelin to Time Machine (T57)
+### Latest batch: CAF Champions League and European Championship (T58)
+- **All facts come from Wikipedia,** read on 27 and 28 December. The regulations of CAF and UEFA were not read. Some parts were seen in a page summary and not word for word: 17 of the 25 shoot-outs, most scores of the two example groups, the minute of Trezeguet's goal (103), the 2020 final's scorers (not shown). Cross-checks fit: the 25 shoot-outs add up to the 197 of 256 kicks the page states, both groups give the page's own table, all 15 pairings are allowed ones, and 58 finals over two matches give the ledger's totals.
+- **Away goals by era in Africa:** no page gives the year the rule came in. The room shows only what the finals prove: not used in 1967, decisive in 2009 and 2014, in force in 2026. The rule "count the wins" is worked out from 1967 and 1971.
+- **Clubs in the season 2026–27:** the page gives 64, 61 and 68 (possible) in different places; the room uses 61, the number confirmed.
+- **Four pages disagree with themselves** about a stadium's places or opening year; the cards say so (Casablanca, Radès, Accra).
+- **The CAF practice groups are invented,** and each pair meets once instead of twice.
+- **The final of 2019** is told by its dates and rulings only.
+- **Maps:** the outlines come from Natural Earth. It draws Crimea as part of Russia; in the two football rooms it belongs to Ukraine. **The site's older world maps (`world-data.js`) were not changed.** Europe is shown with today's borders for all years.
+- **Host cities of 2020** come from Wikidata as countries, not as a list of eleven cities.
+- **Cups, shirts and stadiums** are toy designs. Shirt colours are simple and were not checked against a source.
+
+### Hazards, simulators, airports, audit, Michelin to Time Machine (T57)
 - **Hazards:** the official pages the brief names (USGS, NOAA, Smithsonian, NEA, SCDF) cannot be opened from this machine. The room links to them, but the facts come from Wikipedia. "Drop, cover and hold on", the family plan and some advice lines carry no source number: they are the brief's own wording. The mangrove and slope tools use toy values. The rooms show no live alerts.
 - **Simulators:** speeds, reaction times and opponents are invented so that every drill can be won. Some measures come from the brief alone, because the page read did not give them: the FIBA backboard, the tennis tramlines, the swimming flags, the hockey circle of 14.63 m. The judo rule on yuko rests on one page. The simulators belong to the arena; the sport rooms link to it.
 - **Airports:** facts come from Wikipedia. Where a page disagrees with itself, the card says so (Incheon's opening, Schiphol's height, Frankfurt's Terminal 3, Sydney's long runway). **The brief says The Orchard opened in 2022; the page says 10 November 2023, and the card follows the page.** San Francisco's double-cantilever roof is modelled from the brief; no page read describes it. The brief asked for Zurich and San Francisco, which the site did not have; New York and Istanbul, which no brief named, got halls as well so that none is left on the general hall. Boards and gates are examples, never live.
@@ -536,6 +548,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Football cups:** `caf-champions-league.html`, `caf-room.js`, `caf-room-data.js`; `euro.html`, `euro-room.js`, `euro-room-data.js`; shared `room3d-cups.js` (both halls and the sums, `R3.CUP`), `cups-kit.js` (the group tool), `football-maps-data.js` (made by `scripts/t54/build_fmaps.py`). Finals stay in `comp/*.js`. A page description with `"comp"` keeps the ledger, tables and rulebook. Pictures `assets/cafcup/`, `assets/eurocup/`; slots `cafcup-<id>.jpg`, `eurocup-<id>.jpg`.
 - **Hazards:** `natural-hazards.html`, `hazards.js`, `hazards-data.js`; **return periods:** `return-periods.*`, `resilience-data.js`; both halls `room3d-hazards.js`; pictures `assets/hazards/`, `assets/resilience/`.
 - **Simulators:** `sport-lab.js` (page part), `sport-lab-core.js` (flight and bodies), `sport-lab-a.js`, `-b.js`, `-c.js` (the sports), `room3d-sportlab.js`, `sports-sim.*`.
 - **Airports:** `room3d-airport-halls.js` (three halls), `room3d-airport-halls2.js` (fourteen), `airport-halls-data.js` (facts and sources), `airport-hubs-data.js`, `airport-hub-scenes.js`.
@@ -600,20 +613,16 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **All 19 briefs** are filed word for word in `qa/briefs/2026-12-27-hazards-simulators-airports-audit-briefs.md` and built (see T57 above). The two clean-up points, the B-52 dates and Beam's missing file, are settled.
-- **What's New:** new lines under Week of December 30, 2026.
-- **Hub texts brought up to date:** Frankfurt (Terminal 2 closed in June 2026, Terminal 3 open), New York (Terminal 6), Istanbul (concourses).
+- **Two rooms rebuilt** (see T58 above), 49 picture cards, 21 people, two lines in What's New.
+- **One old line corrected:** the European Championship rulebook said hosts qualify automatically "since 1980"; for 2028 they do not.
 
 ## What was checked
-All on 27 Dec 2026, at 1280 and 375 px unless noted.
-- **Hazard rooms:** all stops reachable, accepted at 375 px, contrast, targets and frames in order, 0 errors; 19 of 20 names match Wikidata.
-- **Simulators:** 23,000 random attempts without an error, every drill can be won; keys, drag and reset; stops reachable; accepted at 375 px (address `sports-sim.html?sim=tennis`).
-- **Airports:** all 14 new halls looked at from two places; in each all 19 stops can be reached; accepted at 375 px; without WebGL 0 errors on the four pages tried.
-- **Names:** `names_check.js` 0 wrong; cards in Geometry, Street Food and Wrestling: 0 empty fields, 0 weak contrast.
-- **Michelin, Moments, Makers, Time Machine:** every chapter and button, 0 errors, 0 sideways overflow, no duplicate ids, contrast at least 4.5:1; all stops reachable; accepted at 375 px.
-- **Beam:** 50 of 50 questions; the function was tried with a mocked provider.
-- **Photo labels:** 0 leaks on the six pages changed last.
-- **Every page:** 337 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,074 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+All on 28 Dec 2026.
+- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 sideways overflow, no duplicate ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
+- **3D:** all 8 stops in each hall reachable, accepted at 375 px, build stages, things move, and nothing moves under reduced motion; every exhibit looked at.
+- **Search** finds cards in Arabic, Russian and Greek script. **Names** agree with Wikidata's shared and English labels, except Yidnekatchew Tessema and Manuel José, who carry the titles of their pages.
+- **Slot check:** 0 leaks.
+- **Every page:** 337 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,081 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -625,8 +634,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** CAF Champions League (Wing 06 Room 28), then the UEFA European Championship (Room 29). The rooms exist (`caf-champions-league.html`, `euro.html`); their new briefs are in `qa/briefs/2026-12-27-lasers-football-referee-medicines-briefs.md`.
-   Then brief wing 02 from Room 05: The Particle Zoo with Cloud Chambers, Bubble Chambers and Particle Detectors (`qa/briefs/2026-12-25-every-room-briefs.md`, right after Lasers).
+0. **Start here:** brief wing 02 from Room 05: The Particle Zoo with Cloud Chambers, Bubble Chambers and Particle Detectors (`qa/briefs/2026-12-25-every-room-briefs.md`, right after Lasers).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

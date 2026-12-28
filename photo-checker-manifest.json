@@ -1,7 +1,7 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T00:51:40.000Z",
+ "generatedAt": "2026-12-28T01:06:29.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
   "required": 17732,
