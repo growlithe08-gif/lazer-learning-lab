@@ -1,0 +1,54 @@
+{
+ "p": "gc",
+ "title": "Goldschmidt's Classification and Ore Deposits",
+ "desc": "Why is gold so rare up here? Follow any element into the core, the rock, the ore or the air, dig for a ring, and let a river sort gold from sand.",
+ "lede": "When the Earth was young and molten, every element chose its company. Iron sank and took the gold along. How do we find any at all?",
+ "sections": [
+  [
+   "sink",
+   "Metal against rock",
+   "Drops of iron sink through a molten planet. What do they take along?",
+   "A simple sum: everything mixes well once, then parts."
+  ],
+  [
+   "dig",
+   "Rock for one ring",
+   "How much must be dug?",
+   "It is assumed that all the metal is won. In a real mine some is lost."
+  ],
+  [
+   "ways",
+   "Four ways to an ore",
+   "Nature gathers metal in steps.",
+   ""
+  ],
+  [
+   "settle",
+   "Gold in the river",
+   "Heavy grains sink, light ones travel on.",
+   "Sinking speed in still, cold water by the formula of Ferguson and Church for natural grains."
+  ],
+  [
+   "kin",
+   "The four families",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try gold, core, river or Agricola",
+ "made": "The layers of the planet are not drawn to scale, and the drops only show the direction. The boundary between families is not sharp. In the reef and the river everything happens millions of times too fast.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "phys-crust-elements",
+   "Elements in Earth's Crust"
+  ],
+  [
+   "periodic-table",
+   "The Periodic Table"
+  ]
+ ],
+ "data": "crust-tables-data.js\"></script><script defer src=\"crust-sums.js\"></script><script defer src=\"ores-room-data.js",
+ "scene": "room3d-crust.js",
+ "script": "ores-room.js"
+}

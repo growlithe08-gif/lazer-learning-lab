@@ -55,6 +55,8 @@ R=[
  (r'^phase-transitions\.html','Keeper of the Borders','white coat, woollen scarf and a block of ice','scarf','#dfe6ee','#5f9ad0','flask'),
  (r'^phys-thermal-conductivity\.html','Keeper of the Rods','grey lab coat, goggles and a copper rod','goggles','#59616c','#c79a4e','wrench'),
  (r'^superfluidity\.html','Keeper of the Cold','blue coat, thick scarf and a silver flask','scarf','#2a4468','#9fc4f0','flask'),
+ (r'^phys-crust-elements\.html','Keeper of the Stones','earth-brown jacket, backpack and a hand lens','backpack','#6a4a38','#d8a878','wrench'),
+ (r'^ore-deposits\.html','Keeper of the Ores',"dark green coat, compass and a miner's hammer",'compass','#2f5a48','#e8b84a','wrench'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

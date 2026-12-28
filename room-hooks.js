@@ -222,6 +222,7 @@ window.LLL_ROOM_HOOKS = {
 "observatory.html": "The sky is divided into exactly 88 official constellations. Which ones can you see from where you live tonight?",
 "olympics.html": "The modern Olympic Games began in Athens in 1896. Which countries have won the most medals since?",
 "orbital-mechanics.html": "To catch a spacecraft ahead of you, you must brake. Why does slowing down let you overtake?",
+"ore-deposits.html": "Most of the Earth’s gold is out of reach. Where did it go?",
 "oscars-ledger.html": "Ben-Hur, Titanic and The Lord of the Rings: The Return of the King share the record of eleven Oscars each. Who else made history?",
 "particle-detectors.html": "No one has ever seen a particle. How can a trail of tiny bubbles tell its charge and its speed?",
 "passport.html": "Every room you visit can stamp your passport. Where have you been so far?",

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T13:48:00.000Z",
+ "generatedAt": "2026-12-28T14:11:37.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17965,
+  "required": 18018,
   "found": 0,
-  "missing": 17965,
+  "missing": 18018,
   "invalid": 0,
   "planned": 0
  },
@@ -130,6 +130,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Elements in Earth's Crust": {
+   "total": 32,
+   "found": 0,
+   "missing": 32,
+   "invalid": 0,
+   "planned": 0
+  },
   "Enzyme Speed, Teamwork and Bending Chains": {
    "total": 9,
    "found": 0,
@@ -197,6 +204,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Goldschmidt's Classification and Ore Deposits": {
+   "total": 21,
+   "found": 0,
+   "missing": 21,
    "invalid": 0,
    "planned": 0
   },
@@ -224731,6 +224745,695 @@
    "status": "missing",
    "acceptedPaths": [
     "cold-use.jpg"
+   ]
+  },
+  {
+   "path": "crust-oxygen.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Oxygen (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-oxygen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-oxygen.jpg"
+   ]
+  },
+  {
+   "path": "crust-silicon.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Silicon (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-silicon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-silicon.jpg"
+   ]
+  },
+  {
+   "path": "crust-aluminium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Aluminium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-aluminium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-aluminium.jpg"
+   ]
+  },
+  {
+   "path": "crust-iron.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Iron (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-iron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-iron.jpg"
+   ]
+  },
+  {
+   "path": "crust-calcium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Calcium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-calcium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-calcium.jpg"
+   ]
+  },
+  {
+   "path": "crust-sodium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Sodium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-sodium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-sodium.jpg"
+   ]
+  },
+  {
+   "path": "crust-magnesium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Magnesium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-magnesium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-magnesium.jpg"
+   ]
+  },
+  {
+   "path": "crust-potassium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Potassium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-potassium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-potassium.jpg"
+   ]
+  },
+  {
+   "path": "crust-titanium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Titanium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-titanium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-titanium.jpg"
+   ]
+  },
+  {
+   "path": "crust-hydrogen.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Hydrogen (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-hydrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-hydrogen.jpg"
+   ]
+  },
+  {
+   "path": "crust-phosphorus.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Phosphorus (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-phosphorus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-phosphorus.jpg"
+   ]
+  },
+  {
+   "path": "crust-manganese.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Manganese (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-manganese.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-manganese.jpg"
+   ]
+  },
+  {
+   "path": "crust-copper.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Copper (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-copper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-copper.jpg"
+   ]
+  },
+  {
+   "path": "crust-cerium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Cerium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-cerium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-cerium.jpg"
+   ]
+  },
+  {
+   "path": "crust-lutetium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Lutetium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-lutetium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-lutetium.jpg"
+   ]
+  },
+  {
+   "path": "crust-gold.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Gold (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-gold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-gold.jpg"
+   ]
+  },
+  {
+   "path": "crust-platinum.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Platinum (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-platinum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-platinum.jpg"
+   ]
+  },
+  {
+   "path": "crust-iridium.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Iridium (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-iridium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-iridium.jpg"
+   ]
+  },
+  {
+   "path": "crust-granite.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Granite (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-granite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-granite.jpg"
+   ]
+  },
+  {
+   "path": "crust-basalt.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Basalt (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-basalt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-basalt.jpg"
+   ]
+  },
+  {
+   "path": "crust-land.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "The crust of the continents (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-land.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-land.jpg"
+   ]
+  },
+  {
+   "path": "crust-upper.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Its upper part (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-upper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-upper.jpg"
+   ]
+  },
+  {
+   "path": "crust-sea.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "The crust under the sea (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-sea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-sea.jpg"
+   ]
+  },
+  {
+   "path": "crust-moho.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "The Moho (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-moho.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-moho.jpg"
+   ]
+  },
+  {
+   "path": "crust-kola.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "The deepest borehole (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-kola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-kola.jpg"
+   ]
+  },
+  {
+   "path": "crust-brick.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "One silicon, four oxygens (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-brick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-brick.jpg"
+   ]
+  },
+  {
+   "path": "crust-links.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Chains, sheets and frames (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-links.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-links.jpg"
+   ]
+  },
+  {
+   "path": "crust-feldspar.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Feldspar (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-feldspar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-feldspar.jpg"
+   ]
+  },
+  {
+   "path": "crust-quartz.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Quartz (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-quartz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-quartz.jpg"
+   ]
+  },
+  {
+   "path": "crust-ironstone.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Hematite and pyrite (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-ironstone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-ironstone.jpg"
+   ]
+  },
+  {
+   "path": "crust-weigh.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "How do you weigh a crust? (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-weigh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-weigh.jpg"
+   ]
+  },
+  {
+   "path": "crust-three.jpg",
+   "section": "Elements in Earth's Crust",
+   "subject": "Weight, number, room (one photograph, this subject only)",
+   "exhibit": "Elements in Earth's Crust",
+   "folder": "(site root)",
+   "filename": "crust-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crust-three.jpg"
+   ]
+  },
+  {
+   "path": "ores-idea.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "What does an element love? (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-idea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-idea.jpg"
+   ]
+  },
+  {
+   "path": "ores-rockies.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Rock-loving (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-rockies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-rockies.jpg"
+   ]
+  },
+  {
+   "path": "ores-ironies.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Iron-loving (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-ironies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-ironies.jpg"
+   ]
+  },
+  {
+   "path": "ores-sulfies.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Sulfur-loving (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-sulfies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-sulfies.jpg"
+   ]
+  },
+  {
+   "path": "ores-airies.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Air-loving (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-airies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-airies.jpg"
+   ]
+  },
+  {
+   "path": "ores-sorting.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "How a planet sorts itself (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-sorting.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-sorting.jpg"
+   ]
+  },
+  {
+   "path": "ores-core.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "The core (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-core.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-core.jpg"
+   ]
+  },
+  {
+   "path": "ores-meteor.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Stones as old as the Sun (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-meteor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-meteor.jpg"
+   ]
+  },
+  {
+   "path": "ores-ironmet.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Pieces of a core (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-ironmet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-ironmet.jpg"
+   ]
+  },
+  {
+   "path": "ores-layer.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "The layer that gave it away (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-layer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-layer.jpg"
+   ]
+  },
+  {
+   "path": "ores-ore.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "What is an ore? (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-ore.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-ore.jpg"
+   ]
+  },
+  {
+   "path": "ores-vein.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Veins (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-vein.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-vein.jpg"
+   ]
+  },
+  {
+   "path": "ores-porph.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Porphyry copper (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-porph.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-porph.jpg"
+   ]
+  },
+  {
+   "path": "ores-reefs.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Layers in a cooling melt (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-reefs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-reefs.jpg"
+   ]
+  },
+  {
+   "path": "ores-placer.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Gold in the river (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-placer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-placer.jpg"
+   ]
+  },
+  {
+   "path": "ores-smoker.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Black smokers (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-smoker.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-smoker.jpg"
+   ]
+  },
+  {
+   "path": "ores-bands.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Banded iron (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-bands.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-bands.jpg"
+   ]
+  },
+  {
+   "path": "ores-bushveld.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Bushveld (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-bushveld.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-bushveld.jpg"
+   ]
+  },
+  {
+   "path": "ores-witwatersrand.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Witwatersrand (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-witwatersrand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-witwatersrand.jpg"
+   ]
+  },
+  {
+   "path": "ores-bingham.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Bingham Canyon (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-bingham.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-bingham.jpg"
+   ]
+  },
+  {
+   "path": "ores-sudbury.jpg",
+   "section": "Goldschmidt's Classification and Ore Deposits",
+   "subject": "Sudbury (one photograph, this subject only)",
+   "exhibit": "Goldschmidt's Classification and Ore Deposits",
+   "folder": "(site root)",
+   "filename": "ores-sudbury.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "ores-sudbury.jpg"
    ]
   },
   {

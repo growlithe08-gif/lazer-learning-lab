@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T63): Thermal Conductivity** (Wing 02, Room 39), rebuilt in place, **and the new Superfluidity, Cryogenics and Absolute Zero** (Room 40). **Next in the queue:** Elements in Earth's Crust and its companion room on Goldschmidt's classification and ore deposits (brief wing 02, Room 10), then the remaining room briefs.
+**Finished in this batch (T64): Elements in Earth's Crust** (Wing 02, Room 41), rebuilt in place, **and the new Goldschmidt's Classification and Ore Deposits** (Room 42). **Next in the queue:** Wildlife Institute and its companion room on how animals move (brief wing 03, Room 01), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -44,6 +44,7 @@ A museum website for students and families that feels made by a professional stu
 | T61 | **Refractive Indices:** a dark round hall; a bench for any two of 21 materials and empty space with bending, trapped light and the angle without glare, how much is reflected, a prism of 11 materials with its true spread of colours, the fire of gems, five crystals that show everything twice, a race of light, measured lists, 33 cards and 10 people. New: **Metamaterials, Cloaking and Negative Refraction:** glass against a made material with a negative index, tuning a split ring, how small the pieces must be, a flat lens, a cloak to switch on and off, 16 cards and 7 people. |
 | T62 | **Heat Capacities:** the same heat for any two of 23 substances, by kilogram or by mole; the Debye and Einstein curves with real measurements for nine solids; six gases from 40 to 1,000 K; hot metal in cold water; Joule’s falling weight; full lists, 31 cards and 9 people. New: **Phase Transitions, Latent Heat and Supercooling:** heating a kilogram of water or carbon dioxide at up to five pressures, the map of states for both, heat of melting and boiling for 11 substances, supercooled water, boiling on a mountain, the vanishing border in a sealed tube, 15 cards and 7 people. |
 | T63 | **Thermal Conductivity:** touch any two of 19 materials at any temperature, heat through a slab, a wall built from ten kinds of layers, wax on seven rods, heat against electricity, full lists, 30 cards and 8 people. New: **Superfluidity, Cryogenics and Absolute Zero:** a ladder from 300 K to 38 pK, helium cooled by a pump, steps that never reach zero, a cloud of rubidium that becomes one, ways of cooling, 18 cards and 10 people. |
+| T64 | **Elements in Earth's Crust:** nine elements by weight, number and room, three kinds of crust, all 77 listed elements on two scales, linked tetrahedra, metal in a block of rock, rare earths, a trip down, 32 cards and 7 people. New: **Goldschmidt's Classification and Ore Deposits:** follow 77 elements into core, rock and air, metal against rock, rock for one ring, four ways to an ore, gold in a river, 21 cards and 8 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -56,6 +57,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Leap second (Room 33):** the brief calls it a debate; its end was settled on 15 October 2026. The room shows the decision.
 - **Dulong and Petit (Room 37):** Wikipedia gives 1839 and 1819; 1819 is used.
 - **Diamond's conductivity (Room 39):** Wikipedia's pages give 895 to 1,350, 1,000 and 2,200 for natural stones. The tool uses 1,000; the card names the higher values.
+- **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
+- **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
+- **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
 - **The cold record (Room 40):** 38 picokelvin at Bremen is dated 2018 in one place and 2021 in another. The room gives no year.
 - **Liquid nitrogen, mercury and helium:** some pages differ by a few hundredths of a kelvin. The room rounds.
 - **NIST, BIPM and the Particle Data Group:** their sites cannot be reached from here. Public copies of their tables are used where they exist, otherwise Wikipedia.
@@ -79,7 +83,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **66 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **68 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -114,7 +118,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 07 ✅ Refractive Indices (`phys-refractive-indices.html`) · ✅ Metamaterials, Cloaking & Negative Refraction (`metamaterials.html`)
 - 08 ✅ Heat Capacities (`phys-heat-capacities.html`) · ✅ Phase Transitions, Latent Heat & Supercooling (`phase-transitions.html`)
 - 09 ✅ Thermal Conductivity (`phys-thermal-conductivity.html`) · ✅ Superfluidity, Cryogenics & Absolute Zero (`superfluidity.html`)
-- 10 ⬜ Elements in Earth's Crust · ⬜ Goldschmidt Geochemical Classification & Ore Deposits
+- 10 ✅ Elements in Earth's Crust (`phys-crust-elements.html`) · ✅ Goldschmidt Geochemical Classification & Ore Deposits (`ore-deposits.html`)
 
 **Brief wing 03**
 - 01 ⬜ Wildlife Institute · ⬜ Animal Locomotion & Biomechanics
@@ -394,7 +398,14 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: conduction and cold (T63)
+### Latest batch: crust and ores (T64)
+- **Where the numbers come from:** averages by Rudnick and Gao (2014), Gale and others (2013) and McDonough and Sun (1995) from the Python package "pyrolite"; radii of ions from "mendeleev". USGS could not be reached.
+- **Slips in that package, worked around:** nitrogen stands in the row for sodium in two tables; phosphorus and nitrogen in the meteorite table are a thousand times too small. Both were left out or put right.
+- **Room taken by each element** is a simple sum with ions as balls. The step from upper to lower crust at 12 km is a round figure.
+- **Not included from the brief:** rhodium has no crust value in the lists; the page "Late veneer" does not exist, so later arrival of gold with meteorites is not claimed; no temperature is given for porphyry ores.
+- **Read only in a page summary, not word for word:** radius of the inner core.
+
+### conduction and cold (T63)
 - **Where the numbers come from:** conductivities of metals and crystals from Wikipedia's list, building materials from the ASHRAE tables in the Python package "ht", density and heat capacity from the CRC Handbook, gases and liquids from "CoolProp". NIST could not be reached.
 - **Simple sums:** touch assumes perfect contact and skin as one thick layer at 33 °C; the rods lose heat evenly to the air; the wall uses the usual values for still air. In the hall slow rods are shown warming faster than they would.
 - **Not included from the brief:** engine oil and liquid mercury have no card of their own (no dependable value at hand); wood along the grain and graphite in two directions are not shown for the same reason.
@@ -616,6 +627,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Files we are working on now
 None are half-finished.
+- **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
 - **Refraction rooms:** `phys-refractive-indices.html`, `refraction-room.js`, `refraction-room-data.js`; `metamaterials.html`, `metamaterials-room.js`, `metamaterials-room-data.js`; both halls `room3d-refraction.js`; sums for both `optics-sums.js` (`LLL_OPTSUM`); measured indices `optics-media-data.js` (generated: `python3 -I scripts/t54/build_optics.py <download folder>`). Pictures `assets/refraction/`, `assets/metamaterials/`; slots `refraction-<id>.jpg`, `metamaterials-<id>.jpg`. `phys-refractive-indices-data.js` holds the older list of 67 materials; the page and the quiz use it: keep it.
@@ -686,17 +698,18 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Thermal Conductivity rebuilt and one new room** (see T63 above): 48 picture cards, 18 people, two lines in What's New.
-- **New tools for every later room:** `qa/tools/room_full.js` (page, hall and stillness checks with pictures) and `qa/tools/sheet.py` (contact sheet).
-- **Ledger:** a kitchen brief that also begins with "Thermal Conductivity" is no longer ticked by mistake.
+- **Elements in Earth's Crust rebuilt and one new room** (see T64 above): 53 picture cards, 15 people, two lines in What's New. Brief wing 02 is finished with this.
+- **Thermal Conductivity and its companion** (T63) were finished and pushed before that.
+- **New tools:** `qa/tools/room_full.js` (page, hall and stillness checks with pictures), `qa/tools/sheet.py` (contact sheet), `scripts/t54/build_crust.py` (writes `crust-tables-data.js`).
 
 ## What was checked
-All on 28 Dec 2026.
+All on 28 Dec 2026, for both rooms of T64 (T63 passed the same list).
 - **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Sums** tried against known values: pull on the skin for copper, aluminium, concrete, water, cork and steel against a published table; helium boiling at 4.22 K; the condensate of rubidium near 190 nK.
+- **Sums** tried against known values: oxygen 46 % by weight, 62 % by atoms, 93 % by room; the core of 31 % from the missing iron and nickel; quartz sand of 0.5 mm sinks at 7 cm/s.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page:** the check of the whole site was still running when this was saved.
+- **Every page after T63:** 342 pages at both widths, 0 problems; all gates passed.
+- **Every page after T64:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -708,7 +721,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief wing 02, Room 10: Elements in Earth's Crust and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 459).
+0. **Start here:** brief wing 03, Room 01: Wildlife Institute and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 481).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

@@ -148,6 +148,7 @@ T(r'^dimensional-analysis', [F.pedestal], [F.chalkboard, F.globe, F.chart], [F.f
 T(r'^metamaterials', [F.pedestal], [F.computer, F.chalkboard, F.frame], [F.frame]),
 T(r'^phase-transitions', [F.mapscroll], [F.pedestal, F.flask, F.case], [F.frame]),
 T(r'^superfluidity', [F.pedestal], [F.flask, F.telescope, F.chalkboard], [F.frame]),
+T(r'^ore-deposits', [F.pedestal], [F.globe, F.ladle, F.lamp], [F.frame]),
 T(r'^failed-experiments', [F.flask], [F.bulb, F.chalkboard, F.case], [F.frame]),
 T(r'^allotropes-lattices', [F.periodic], [F.flask, F.case, F.bulb], [F.frame]),
 T(r'^phys-hardness', [F.mountain], [F.wrench, F.flask, F.case], [F.frame]),

@@ -430,6 +430,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A cryostat cut open, a fountain of helium, a cup that empties itself, a ladder from a warm room to a billionth of a kelvin, and a cloud of atoms held by light.",
     youWill: ["Climb down to a billionth of a kelvin", "Make helium superfluid with a pump", "Turn atoms into one"]
   },
+  "phys-crust-elements.html": {
+    wing: 2, title: "Elements in Earth's Crust",
+    summary: "A slab of land and sea floor cut open, nine columns that grow and shrink, bricks of silicon and oxygen, a cubic metre of rock with its metals to scale, and five stones.",
+    youWill: ["Count by weight, number or room", "Link bricks into stones", "Find the gold in a cubic metre"]
+  },
+  "ore-deposits.html": {
+    wing: 2, title: "Goldschmidt's Classification and Ore Deposits",
+    summary: "A planet cut open with drops of iron on their way down, veins full of gold, a copper mountain, a reef in a cooling melt and a river that sorts its sand.",
+    youWill: ["Follow 77 elements through the Earth", "Dig rock for one ring", "Let a river find the gold"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

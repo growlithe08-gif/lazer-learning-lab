@@ -1328,5 +1328,69 @@
   "news": [
    "Superfluidity, Cryogenics and Absolute Zero is new next to Thermal Conductivity: a ladder from room temperature to 38 millionths of a millionth of a kelvin, helium that climbs out of its cup, a fountain, atoms held by light and the point where they become one. With 18 cards and 10 people."
   ]
+ },
+ {
+  "f": "phys-crust-elements",
+  "cast": [
+   "Keeper of the Stones",
+   "earth-brown jacket, backpack and a hand lens",
+   "backpack",
+   "#6a4a38",
+   "#d8a878",
+   "wrench"
+  ],
+  "title": "Elements in Earth's Crust",
+  "data": "crust-room-data.js",
+  "script": "crust-room.js",
+  "var": "LLL_CRUST",
+  "slot": "crust",
+  "hook": "Almost half the weight of a stone is oxygen. How much of its room?",
+  "sum": "A slab of land and sea floor cut open, nine columns that grow and shrink, bricks of silicon and oxygen, a cubic metre of rock with its metals to scale, and five stones.",
+  "will": [
+   "Count by weight, number or room",
+   "Link bricks into stones",
+   "Find the gold in a cubic metre"
+  ],
+  "art": [
+   "pedestal",
+   "pyramid",
+   "case",
+   "globe"
+  ],
+  "news": [
+   "Elements in Earth's Crust is rebuilt as a gallery of granite and brass: count nine elements by weight, by number and by room, compare land and sea floor, link silicon and oxygen into chains, sheets and frames, and see the metals of a cubic metre of rock to scale. With 32 cards and 7 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "ore-deposits",
+  "cast": [
+   "Keeper of the Ores",
+   "dark green coat, compass and a miner's hammer",
+   "compass",
+   "#2f5a48",
+   "#e8b84a",
+   "wrench"
+  ],
+  "title": "Goldschmidt's Classification and Ore Deposits",
+  "data": "ores-room-data.js",
+  "script": "ores-room.js",
+  "var": "LLL_ORES",
+  "slot": "ores",
+  "hook": "Most of the Earth’s gold is out of reach. Where did it go?",
+  "sum": "A planet cut open with drops of iron on their way down, veins full of gold, a copper mountain, a reef in a cooling melt and a river that sorts its sand.",
+  "will": [
+   "Follow 77 elements through the Earth",
+   "Dig rock for one ring",
+   "Let a river find the gold"
+  ],
+  "art": [
+   "pedestal",
+   "globe",
+   "ladle",
+   "lamp"
+  ],
+  "news": [
+   "Goldschmidt's Classification and Ore Deposits is new next to Elements in Earth's Crust: which elements love rock, iron, sulfur or air, why gold sank into the core, how much rock one ring takes, four ways to an ore and a river that sorts gold from sand. With 21 cards and 8 people."
+  ]
  }
 ]

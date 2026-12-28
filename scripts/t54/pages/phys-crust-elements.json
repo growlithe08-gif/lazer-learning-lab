@@ -1,0 +1,60 @@
+{
+ "p": "cr",
+ "title": "Elements in Earth's Crust",
+ "desc": "What are stones made of? Count the elements of the Earth's crust by weight, by number and by room, compare land and sea floor, link silicon and oxygen, and look for gold in a cubic metre of rock.",
+ "lede": "Pick up any stone. Almost half of its weight is an element you are breathing right now. What is the rest?",
+ "sections": [
+  [
+   "bars",
+   "Land against sea floor",
+   "The same elements, in very different amounts.",
+   "Continents: average by Rudnick and Gao. Sea floor: average basalt of the ocean ridges by Gale and others."
+  ],
+  [
+   "links",
+   "Link the bricks",
+   "One silicon and four oxygens. How they share corners decides what stone it is.",
+   ""
+  ],
+  [
+   "metre",
+   "A block of rock",
+   "How much metal is in it?",
+   "Average crust of the continents, 2.835 tonnes for each cubic metre."
+  ],
+  [
+   "rare",
+   "Are rare earths rare?",
+   "Every tenfold adds the same length.",
+   ""
+  ],
+  [
+   "down",
+   "A trip down",
+   "What is below your feet?",
+   "Average thickness. Under mountains the crust is much thicker, up to about 80 km."
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try oxygen, granite, gold or Clarke",
+ "made": "In the slab the thick and the thin crust keep their true ratio, but mountains and sea are far too high and deep. The metal cubes in the cubic metre are true to scale. The step from upper to lower crust at 12 km is only a round figure.",
+ "read": "28 December 2026; the older list 22 December 2026",
+ "next": [
+  [
+   "ore-deposits",
+   "Goldschmidt's Classification and Ore Deposits"
+  ],
+  [
+   "periodic-table",
+   "The Periodic Table"
+  ]
+ ],
+ "data": "crust-tables-data.js\"></script><script defer src=\"crust-sums.js\"></script><script defer src=\"phys-crust-elements-data.js\"></script><script defer src=\"crust-room-data.js",
+ "scene": "room3d-crust.js",
+ "script": "crust-room.js"
+}
