@@ -645,7 +645,7 @@ All on 28 Dec 2026.
 - **3D:** all 11 stops in the vault and all 8 in the comparator hall reachable, accepted at 375 px, all five build stages. Under reduced motion every exhibit stands still.
 - **Sums:** the exponents of all 22 named units and the years and powers of all 24 prefixes agree with the site's older sourced table; the chains of constants agree with the article on the 2019 revision; the fuel sum gives the article's numbers (4,917 and 20,088 litres, 10,100 kg).
 - **Search** finds cards by former names, original spelling and keywords. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** the check of the whole site was still running when this was saved.
+- **Every page:** 339 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,095 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
