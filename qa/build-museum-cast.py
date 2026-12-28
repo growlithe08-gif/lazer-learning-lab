@@ -21,7 +21,7 @@ R=[
  (r'sports-sim','Arena Referee','striped referee shirt, whistle and stopwatch','cap','#1b1b1f','#f4f2eb','stopwatch'),  # T25: Multi-Sport Simulation Arena
  (r'f1|pit-stop|circuit|motogp|nascar','Race Engineer','team polo, headset and tablet','headset','#c0392b','#111','tablet'),
  (r'rally|tour-de-france','Stage Marshal','hi-vis vest and flag','cap','#e67e22','#fff','flag'),
- (r'animal-atlas|animals|zoo','Zoo Ranger','ranger shirt, wide hat and binoculars','safari','#6b7f3a','#d8c690','binoculars'),
+ (r'^(?!animal-locomotion).*(animal-atlas|animals|zoo)','Zoo Ranger','ranger shirt, wide hat and binoculars','safari','#6b7f3a','#d8c690','binoculars'),
  (r'fossils|lost-worlds','Dig Boss','khaki field shirt, pith helmet and brush','pith','#8a6d3b','#e6d3a3','brush'),
  (r'observatory','Griffith Astronomer','observatory frock coat and brass telescope','cap-astro','#1d2b53','#d4af37','telescope'),
  (r'milky-way','Galactic Cartographer','star-chart cape and brass dividers','cap-astro','#1b2350','#d8b46a','telescope'),
@@ -57,6 +57,8 @@ R=[
  (r'^superfluidity\.html','Keeper of the Cold','blue coat, thick scarf and a silver flask','scarf','#2a4468','#9fc4f0','flask'),
  (r'^phys-crust-elements\.html','Keeper of the Stones','earth-brown jacket, backpack and a hand lens','backpack','#6a4a38','#d8a878','wrench'),
  (r'^ore-deposits\.html','Keeper of the Ores',"dark green coat, compass and a miner's hammer",'compass','#2f5a48','#e8b84a','wrench'),
+ (r'^wildlife-institute\.html','Keeper of the Herds','olive field jacket, compass and a notebook','compass','#5a6a3a','#d8b46a','book'),
+ (r'^animal-locomotion\.html','Keeper of the Stride','warm brown waistcoat, goggles and a stopwatch','goggles','#7a4a30','#e8c878','stopwatch'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

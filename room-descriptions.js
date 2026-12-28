@@ -440,6 +440,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A planet cut open with drops of iron on their way down, veins full of gold, a copper mountain, a reef in a cooling melt and a river that sorts its sand.",
     youWill: ["Follow 77 elements through the Earth", "Dig rock for one ring", "Let a river find the gold"]
   },
+  "wildlife-institute.html": {
+    wing: 3, title: "Wildlife Institute: Conservation Pavilion",
+    summary: "Four herds round a pool, a lynx behind a planted ditch, a green bridge over a road, a patient camera and seven steps from safe to gone.",
+    youWill: ["Follow ten herds through the years", "Test a species for the Red List", "Count frogs you cannot see"]
+  },
+  "animal-locomotion.html": {
+    wing: 3, title: "How Animals Move",
+    summary: "A running belt with a horse whose feet leave coloured prints, a gibbon under a branch, three swimmers in a tank, four pairs of wings and a kangaroo.",
+    youWill: ["Change a horse from walk to gallop", "Read the speed of a dinosaur from its tracks", "Compare eleven pairs of wings"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

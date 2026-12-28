@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T14:11:37.000Z",
+ "generatedAt": "2026-12-28T14:33:47.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18018,
+  "required": 18063,
   "found": 0,
-  "missing": 18018,
+  "missing": 18063,
   "invalid": 0,
   "planned": 0
  },
@@ -246,6 +246,13 @@
    "total": 31,
    "found": 0,
    "missing": 31,
+   "invalid": 0,
+   "planned": 0
+  },
+  "How Animals Move": {
+   "total": 21,
+   "found": 0,
+   "missing": 21,
    "invalid": 0,
    "planned": 0
   },
@@ -617,6 +624,13 @@
    "total": 22,
    "found": 0,
    "missing": 22,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Wildlife Institute: Conservation Pavilion": {
+   "total": 24,
+   "found": 0,
+   "missing": 24,
    "invalid": 0,
    "planned": 0
   },
@@ -225434,6 +225448,591 @@
    "status": "missing",
    "acceptedPaths": [
     "ores-sudbury.jpg"
+   ]
+  },
+  {
+   "path": "wild-horse.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Przewalski’s horse (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-horse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-horse.jpg"
+   ]
+  },
+  {
+   "path": "wild-oryx.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Arabian oryx (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-oryx.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-oryx.jpg"
+   ]
+  },
+  {
+   "path": "wild-lynx.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Iberian lynx (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-lynx.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-lynx.jpg"
+   ]
+  },
+  {
+   "path": "wild-bison.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "European bison (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-bison.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-bison.jpg"
+   ]
+  },
+  {
+   "path": "wild-condor.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "California condor (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-condor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-condor.jpg"
+   ]
+  },
+  {
+   "path": "wild-tamarin.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Golden lion tamarin (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-tamarin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-tamarin.jpg"
+   ]
+  },
+  {
+   "path": "wild-deer.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Père David’s deer (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-deer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-deer.jpg"
+   ]
+  },
+  {
+   "path": "wild-kestrel.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Mauritius kestrel (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-kestrel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-kestrel.jpg"
+   ]
+  },
+  {
+   "path": "wild-kakapo.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Kākāpō (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-kakapo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-kakapo.jpg"
+   ]
+  },
+  {
+   "path": "wild-ferret.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Black-footed ferret (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-ferret.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-ferret.jpg"
+   ]
+  },
+  {
+   "path": "wild-saola.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Saola (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-saola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-saola.jpg"
+   ]
+  },
+  {
+   "path": "wild-pigeon.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Passenger pigeon (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-pigeon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-pigeon.jpg"
+   ]
+  },
+  {
+   "path": "wild-list.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "The Red List (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-list.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-list.jpg"
+   ]
+  },
+  {
+   "path": "wild-lines.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Where the lines are (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-lines.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-lines.jpg"
+   ]
+  },
+  {
+   "path": "wild-unknown.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Not enough known (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-unknown.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-unknown.jpg"
+   ]
+  },
+  {
+   "path": "wild-pieces.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "A forest in pieces (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-pieces.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-pieces.jpg"
+   ]
+  },
+  {
+   "path": "wild-corridor.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Green corridors (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-corridor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-corridor.jpg"
+   ]
+  },
+  {
+   "path": "wild-bridges.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Bridges for animals (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-bridges.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-bridges.jpg"
+   ]
+  },
+  {
+   "path": "wild-ditch.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Ditch instead of bars (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-ditch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-ditch.jpg"
+   ]
+  },
+  {
+   "path": "wild-camera.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Camera traps (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-camera.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-camera.jpg"
+   ]
+  },
+  {
+   "path": "wild-edna.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Traces in the water (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-edna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-edna.jpg"
+   ]
+  },
+  {
+   "path": "wild-marks.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Catch, mark, catch again (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-marks.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-marks.jpg"
+   ]
+  },
+  {
+   "path": "wild-voices.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Listening (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-voices.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-voices.jpg"
+   ]
+  },
+  {
+   "path": "wild-collar.jpg",
+   "section": "Wildlife Institute: Conservation Pavilion",
+   "subject": "Collars that report (one photograph, this subject only)",
+   "exhibit": "Wildlife Institute: Conservation Pavilion",
+   "folder": "(site root)",
+   "filename": "wild-collar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wild-collar.jpg"
+   ]
+  },
+  {
+   "path": "motion-walk.jpg",
+   "section": "How Animals Move",
+   "subject": "Walk (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-walk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-walk.jpg"
+   ]
+  },
+  {
+   "path": "motion-trot.jpg",
+   "section": "How Animals Move",
+   "subject": "Trot and pace (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-trot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-trot.jpg"
+   ]
+  },
+  {
+   "path": "motion-gallop.jpg",
+   "section": "How Animals Move",
+   "subject": "Gallop (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-gallop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-gallop.jpg"
+   ]
+  },
+  {
+   "path": "motion-cheetah.jpg",
+   "section": "How Animals Move",
+   "subject": "Cheetah (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-cheetah.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-cheetah.jpg"
+   ]
+  },
+  {
+   "path": "motion-elephant.jpg",
+   "section": "How Animals Move",
+   "subject": "Elephant (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-elephant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-elephant.jpg"
+   ]
+  },
+  {
+   "path": "motion-giraffe.jpg",
+   "section": "How Animals Move",
+   "subject": "Giraffe (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-giraffe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-giraffe.jpg"
+   ]
+  },
+  {
+   "path": "motion-hopping.jpg",
+   "section": "How Animals Move",
+   "subject": "Kangaroo (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-hopping.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-hopping.jpg"
+   ]
+  },
+  {
+   "path": "motion-ostrich.jpg",
+   "section": "How Animals Move",
+   "subject": "Ostrich (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-ostrich.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-ostrich.jpg"
+   ]
+  },
+  {
+   "path": "motion-stot.jpg",
+   "section": "How Animals Move",
+   "subject": "Leaping on the spot (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-stot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-stot.jpg"
+   ]
+  },
+  {
+   "path": "motion-swinging.jpg",
+   "section": "How Animals Move",
+   "subject": "Swinging (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-swinging.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-swinging.jpg"
+   ]
+  },
+  {
+   "path": "motion-waves.jpg",
+   "section": "How Animals Move",
+   "subject": "Swimming with the whole body (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-waves.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-waves.jpg"
+   ]
+  },
+  {
+   "path": "motion-tail.jpg",
+   "section": "How Animals Move",
+   "subject": "Swimming with the tail (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-tail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-tail.jpg"
+   ]
+  },
+  {
+   "path": "motion-snake.jpg",
+   "section": "How Animals Move",
+   "subject": "Without legs (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-snake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-snake.jpg"
+   ]
+  },
+  {
+   "path": "motion-albatross.jpg",
+   "section": "How Animals Move",
+   "subject": "Albatross (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-albatross.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-albatross.jpg"
+   ]
+  },
+  {
+   "path": "motion-falcon.jpg",
+   "section": "How Animals Move",
+   "subject": "Peregrine falcon (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-falcon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-falcon.jpg"
+   ]
+  },
+  {
+   "path": "motion-swift.jpg",
+   "section": "How Animals Move",
+   "subject": "Swift (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-swift.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-swift.jpg"
+   ]
+  },
+  {
+   "path": "motion-bat.jpg",
+   "section": "How Animals Move",
+   "subject": "Bats (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-bat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-bat.jpg"
+   ]
+  },
+  {
+   "path": "motion-goose.jpg",
+   "section": "How Animals Move",
+   "subject": "Bar-headed goose (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-goose.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-goose.jpg"
+   ]
+  },
+  {
+   "path": "motion-froude.jpg",
+   "section": "How Animals Move",
+   "subject": "One number for mouse and elephant (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-froude.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-froude.jpg"
+   ]
+  },
+  {
+   "path": "motion-people.jpg",
+   "section": "How Animals Move",
+   "subject": "When do you start to run? (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-people.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-people.jpg"
+   ]
+  },
+  {
+   "path": "motion-load.jpg",
+   "section": "How Animals Move",
+   "subject": "How much must a wing carry? (one photograph, this subject only)",
+   "exhibit": "How Animals Move",
+   "folder": "(site root)",
+   "filename": "motion-load.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "motion-load.jpg"
    ]
   },
   {

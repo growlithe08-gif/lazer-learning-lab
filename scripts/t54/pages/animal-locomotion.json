@@ -1,0 +1,58 @@
+{
+ "p": "lo",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "How Animals Move",
+ "desc": "Set the speed and watch a horse change from walk to trot to gallop. Leg length, footfalls, dinosaur tracks, walking on the Moon, swimming waves, swinging gibbons and eleven measured pairs of wings.",
+ "lede": "Walk faster and faster, and at some point your legs begin to run by themselves. A mouse does it early, an elephant hardly ever. Why?",
+ "sections": [
+  [
+   "feet",
+   "Which foot when?",
+   "Five ways to use four legs.",
+   ""
+  ],
+  [
+   "worlds",
+   "Walking on other worlds",
+   "With less weight you must run sooner.",
+   ""
+  ],
+  [
+   "tracks",
+   "How fast was the dinosaur?",
+   "A print and a stride are enough.",
+   "Alexander's rule. The hip is taken as four times the length of the print. A rough estimate."
+  ],
+  [
+   "fly",
+   "Eleven pairs of wings",
+   "How much must they carry, and how slim are they?",
+   "Measurements by C. J. Pennycuick. Slowest flight at sea level, with a lift number of 1.5."
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try gallop, tuna, gibbon or Muybridge",
+ "made": "The leg is taken as the shoulder height, for the giraffe as 1.8 m. The change from walk to trot is set at a Froude number of 0.5, to gallop at 2.5; real animals vary. On the belt all animals are shown at a similar size, and very fast legs are slowed down.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "wildlife-institute",
+   "Conservation Pavilion"
+  ],
+  [
+   "animals",
+   "The walkable zoo"
+  ]
+ ],
+ "data": "wild-sums.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"motion-room-data.js",
+ "scene": "room3d-animals.js",
+ "script": "motion-room.js"
+}

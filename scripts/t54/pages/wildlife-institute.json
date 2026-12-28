@@ -1,0 +1,62 @@
+{
+ "p": "wi",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Wildlife Institute: Conservation Pavilion",
+ "desc": "Ten herds and how they fared, from 94 lynx to 2,401: test a species for the Red List, cut a forest into pieces, count frogs you cannot see and find out why a few founders are not enough.",
+ "lede": "In 1969 one wild stallion stood alone on the steppe. Today his kind runs free again. How do you bring an animal back?",
+ "sections": [
+  [
+   "test",
+   "Test for the Red List",
+   "Set three numbers and see which line is crossed.",
+   "A shortened version. The real rules ask for more, for example whether the range is broken up."
+  ],
+  [
+   "patch",
+   "A forest in pieces",
+   "How many species can stay?",
+   "A rule of thumb: species = area to the power of 0.25, a common value. Real forests differ."
+  ],
+  [
+   "census",
+   "Count what hides",
+   "Catch, mark, let go, catch again.",
+   ""
+  ],
+  [
+   "found",
+   "A few founders",
+   "What is lost when only a handful begins anew?",
+   "A simple sum for a herd that stays the same size and mates at random."
+  ],
+  [
+   "table",
+   "The herds in numbers",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try oryx, corridor, camera or extinct",
+ "made": "The animals at the pool would never meet in nature and are not shown to scale. The lynx could jump farther than our ditch is wide.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "animals",
+   "The walkable zoo"
+  ],
+  [
+   "animals-az",
+   "Animals A–Z"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ]
+ ],
+ "data": "wild-sums.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"wild-room-data.js",
+ "scene": "room3d-animals.js",
+ "script": "wild-room.js"
+}

@@ -8,6 +8,7 @@ for n in sys.argv[1:]:
     d=re.search(r'name="description" content="([^"]*)"',s)[1];s=s.replace(d,html.escape(c['desc']))
     sec=[]
     for i,(sid,h,lead,note) in enumerate(c['sections']):
+        assert sid not in 'build find list count kinds stage panel history debates made card src canvas'.split(),'section id already used by the page: '+sid
         k=['one','two','three','four','five','six','seven'][i]
         sec.append('<section class="qr-card-box" id="%s-%s" aria-labelledby="%s-h%d"><h2 id="%s-h%d">%s</h2><p class="qr-lead" id="%s-s%d">%s</p><div id="%s-%s"></div>%s</section>'%(p,k,p,i+1,p,i+1,E(h),p,i+1,E(lead),p,sid,'<p class="qr-small">%s</p>'%E(note) if note else ''))
     main='''<h1>%s</h1>

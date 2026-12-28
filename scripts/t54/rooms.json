@@ -1392,5 +1392,73 @@
   "news": [
    "Goldschmidt's Classification and Ore Deposits is new next to Elements in Earth's Crust: which elements love rock, iron, sulfur or air, why gold sank into the core, how much rock one ring takes, four ways to an ore and a river that sorts gold from sand. With 21 cards and 8 people."
   ]
+ },
+ {
+  "f": "wildlife-institute",
+  "wing": 3,
+  "after": "animals",
+  "cast": [
+   "Keeper of the Herds",
+   "olive field jacket, compass and a notebook",
+   "compass",
+   "#5a6a3a",
+   "#d8b46a",
+   "book"
+  ],
+  "title": "Wildlife Institute: Conservation Pavilion",
+  "data": "wild-room-data.js",
+  "script": "wild-room.js",
+  "var": "LLL_WILD",
+  "slot": "wild",
+  "hook": "In 2002 only 94 Iberian lynx were left. How many are there now?",
+  "sum": "Four herds round a pool, a lynx behind a planted ditch, a green bridge over a road, a patient camera and seven steps from safe to gone.",
+  "will": [
+   "Follow ten herds through the years",
+   "Test a species for the Red List",
+   "Count frogs you cannot see"
+  ],
+  "art": [
+   "pedestal",
+   "globe",
+   "case",
+   "chart"
+  ],
+  "news": [
+   "The Wildlife Institute has a Conservation Pavilion next to the walkable zoo: ten herds year by year, a test for the Red List, a forest cut into pieces, frogs to count by marking them, and few founders over many generations. With 24 cards. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "animal-locomotion",
+  "wing": 3,
+  "after": "wildlife-institute",
+  "cast": [
+   "Keeper of the Stride",
+   "warm brown waistcoat, goggles and a stopwatch",
+   "goggles",
+   "#7a4a30",
+   "#e8c878",
+   "stopwatch"
+  ],
+  "title": "How Animals Move",
+  "data": "motion-room-data.js",
+  "script": "motion-room.js",
+  "var": "LLL_MOTION",
+  "slot": "motion",
+  "hook": "A giraffe can walk and gallop. What can it not do?",
+  "sum": "A running belt with a horse whose feet leave coloured prints, a gibbon under a branch, three swimmers in a tank, four pairs of wings and a kangaroo.",
+  "will": [
+   "Change a horse from walk to gallop",
+   "Read the speed of a dinosaur from its tracks",
+   "Compare eleven pairs of wings"
+  ],
+  "art": [
+   "pedestal",
+   "chart",
+   "frame",
+   "chalkboard"
+  ],
+  "news": [
+   "How Animals Move is new in the wildlife wing: a running belt on which each foot leaves its colour, five gaits, walking on the Moon, dinosaur tracks, eleven measured pairs of wings, swimmers and a swinging gibbon. With 21 cards and 6 people."
+  ]
  }
 ]

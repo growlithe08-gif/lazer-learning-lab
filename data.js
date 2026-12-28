@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Wildlife Institute has a Conservation Pavilion next to the walkable zoo: ten herds year by year, a test for the Red List, a forest cut into pieces, frogs to count by marking them, and few founders over many generations. With 24 cards. Models are toy-style and not 1:1 with real life.",
+      "How Animals Move is new in the wildlife wing: a running belt on which each foot leaves its colour, five gaits, walking on the Moon, dinosaur tracks, eleven measured pairs of wings, swimmers and a swinging gibbon. With 21 cards and 6 people.",
       "Elements in Earth's Crust is rebuilt as a gallery of granite and brass: count nine elements by weight, by number and by room, compare land and sea floor, link silicon and oxygen into chains, sheets and frames, and see the metals of a cubic metre of rock to scale. With 32 cards and 7 people. Models are toy-style and not 1:1 with real life.",
       "Goldschmidt's Classification and Ore Deposits is new next to Elements in Earth's Crust: which elements love rock, iron, sulfur or air, why gold sank into the core, how much rock one ring takes, four ways to an ore and a river that sorts gold from sand. With 21 cards and 8 people.",
       "Thermal Conductivity is rebuilt as a hall of slate and brass: touch any two of 19 materials, watch wax fall from seven rods, build a wall layer by layer, see electrons and waves carry heat, with 30 cards and 8 people. Models are toy-style and not 1:1 with real life.",
