@@ -1,0 +1,56 @@
+{
+ "p": "fa",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Fastest Animals",
+ "desc": "Let any two race: cheetah against person, swift against tuna, mite against falcon. In km/h or in body lengths, with how each speed was measured, which old records did not hold, and all tables of the article.",
+ "lede": "On your marks! Fastest in the air, on land, in the water, or fastest for its size?",
+ "sections": [
+  [
+   "rank",
+   "The ranking",
+   "",
+   "Lengths are the middle of the usual range; for six animals we took a round value."
+  ],
+  [
+   "last",
+   "Sprint and stamina",
+   "Fast is one thing, for how long is another.",
+   ""
+  ],
+  [
+   "claims",
+   "Records that shrank",
+   "",
+   ""
+  ],
+  [
+   "all",
+   "All tables",
+   "The seven tables of the article Fastest animals, as read on 22 December 2026.",
+   "Speeds as the article gives them. Reports can conflict."
+  ]
+ ],
+ "find": "Try cheetah, mite, sailfish or radar",
+ "made": "In the race only the ratio of the two speeds is real. All animals stand at about the same size, and nobody gets tired.",
+ "read": "28 December 2026; the tables 22 December 2026",
+ "next": [
+  [
+   "drag-streamlines",
+   "Drag and Streamlines"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ],
+  [
+   "wild-heaviest-land-mammals",
+   "The Heaviest Land Mammals"
+  ]
+ ],
+ "data": "wild-fastest-animals-data.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"fast-room-data.js",
+ "scene": "room3d-speed.js",
+ "script": "fast-room.js"
+}

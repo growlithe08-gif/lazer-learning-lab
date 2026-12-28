@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T16:02:37.000Z",
+ "generatedAt": "2026-12-28T16:26:34.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18217,
+  "required": 18274,
   "found": 0,
-  "missing": 18217,
+  "missing": 18274,
   "invalid": 0,
   "planned": 0
  },
@@ -145,6 +145,13 @@
    "planned": 0
   },
   "Dimensional Analysis and Unit Conversion Failures": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Drag and Streamlines": {
    "total": 15,
    "found": 0,
    "missing": 15,
@@ -592,10 +599,24 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Fastest Animals": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Hardness Scale": {
    "total": 19,
    "found": 0,
    "missing": 19,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Heaviest Land Mammals": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -645,6 +666,13 @@
    "total": 33,
    "found": 0,
    "missing": 33,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Square–Cube Law": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -228091,6 +228119,747 @@
    "status": "missing",
    "acceptedPaths": [
     "extinct-sixth.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-cheetah.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The cheetah (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-cheetah.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-cheetah.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-pronghorn.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The pronghorn (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-pronghorn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-pronghorn.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-greyhound.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The greyhound (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-greyhound.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-greyhound.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-ostrich.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The ostrich (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-ostrich.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-ostrich.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-mite.jpg",
+   "section": "The Fastest Animals",
+   "subject": "A mite from California (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-mite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-mite.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-beetle.jpg",
+   "section": "The Fastest Animals",
+   "subject": "Too fast to see (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-beetle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-beetle.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-falcon.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The peregrine falcon (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-falcon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-falcon.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-swift.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The common swift (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-swift.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-swift.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-bat.jpg",
+   "section": "The Fastest Animals",
+   "subject": "A bat overtakes them all? (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-bat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-bat.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-humming.jpg",
+   "section": "The Fastest Animals",
+   "subject": "A dive for love (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-humming.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-humming.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-sail.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The sailfish (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-sail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-sail.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-mako.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The mako (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-mako.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-mako.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-gentoo.jpg",
+   "section": "The Fastest Animals",
+   "subject": "The gentoo penguin (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-gentoo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-gentoo.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-how.jpg",
+   "section": "The Fastest Animals",
+   "subject": "How does one measure a cheetah? (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-how.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-how.jpg"
+   ]
+  },
+  {
+   "path": "fastroom-length.jpg",
+   "section": "The Fastest Animals",
+   "subject": "Why body lengths? (one photograph, this subject only)",
+   "exhibit": "The Fastest Animals",
+   "folder": "(site root)",
+   "filename": "fastroom-length.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fastroom-length.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-reynolds.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "One number for every flow (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-reynolds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-reynolds.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-honey.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "How sticky? (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-honey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-honey.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-wake.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "What happens behind (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-wake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-wake.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-street.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "The singing wire (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-street.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-street.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-layer.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "The thin skin of the flow (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-layer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-layer.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-drop.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Blunt in front, thin behind (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-drop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-drop.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-penguin.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Nature’s drops (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-penguin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-penguin.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-bumps.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Bumps that help (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-bumps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-bumps.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-silent.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "The silent wing (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-silent.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-silent.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-skin.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Skin full of teeth (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-skin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-skin.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-paradox.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "The impossible dolphin (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-paradox.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-paradox.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-draft.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Behind the others (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-draft.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-draft.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-syrup.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Swimming in syrup (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-syrup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-syrup.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-scallop.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Why a tiny scallop would never arrive (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-scallop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-scallop.jpg"
+   ]
+  },
+  {
+   "path": "dragroom-fall.jpg",
+   "section": "Drag and Streamlines",
+   "subject": "Dust floats, stones fall (one photograph, this subject only)",
+   "exhibit": "Drag and Streamlines",
+   "folder": "(site root)",
+   "filename": "dragroom-fall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dragroom-fall.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-elephant.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "African bush elephant (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-elephant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-elephant.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-asian.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Asian elephant (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-asian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-asian.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-rhinos.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Rhinoceroses (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-rhinos.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-rhinos.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-hippo.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Hippopotamus (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-hippo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-hippo.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-giraffe.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Giraffe (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-giraffe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-giraffe.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-cattle.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Wild cattle (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-cattle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-cattle.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-polar.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Polar bear (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-polar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-polar.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-feet.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Walking on cushions (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-feet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-feet.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-pillars.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "Legs like pillars (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-pillars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-pillars.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-ears.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "The heating is always on (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-ears.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-ears.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-para.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "The giant without a horn (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-para.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-para.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-palaeo.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "The elephant of India (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-palaeo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-palaeo.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-dwarf.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "The elephant the size of a pony (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-dwarf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-dwarf.jpg"
+   ]
+  },
+  {
+   "path": "heavyroom-scale.jpg",
+   "section": "The Heaviest Land Mammals",
+   "subject": "How does one weigh an elephant? (one photograph, this subject only)",
+   "exhibit": "The Heaviest Land Mammals",
+   "folder": "(site root)",
+   "filename": "heavyroom-scale.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heavyroom-scale.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-law.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Twice as long, eight times as heavy (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-law.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-law.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-giant.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "The giant who breaks his legs (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-giant.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-galileo.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Galileo’s bones (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-galileo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-galileo.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-fall.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Mouse, rat, man and horse (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-fall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-fall.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-thirst.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "The danger of a drop (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-thirst.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-thirst.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-warm.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Why there are no tiny warm animals (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-warm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-warm.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-fire.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "The fire of life (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-fire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-fire.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-heart.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "A billion heartbeats (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-heart.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-heart.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-water.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Why the largest live in the sea (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-water.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-limit.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "How heavy can one get on land? (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-limit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-limit.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-growth.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Babies are not small adults (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-growth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-growth.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-cope.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Do animals keep getting larger? (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-cope.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-cope.jpg"
+   ]
+  },
+  {
+   "path": "scaleroom-islands.jpg",
+   "section": "The Square–Cube Law",
+   "subject": "Islands make middling (one photograph, this subject only)",
+   "exhibit": "The Square–Cube Law",
+   "folder": "(site root)",
+   "filename": "scaleroom-islands.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scaleroom-islands.jpg"
    ]
   },
   {

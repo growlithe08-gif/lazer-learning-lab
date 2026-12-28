@@ -490,6 +490,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A cliff with five dark layers, a rock from the sky, floods of lava, a tank in which a hundred kinds dwindle and return, and the survivors.",
     youWill: ["Read five dark layers", "Weigh the suspects", "Watch life return"]
   },
+  "wild-fastest-animals.html": {
+    wing: 3, title: "The Fastest Animals",
+    summary: "Three lanes for air, land and water, a falcon in its dive, a mite on a coin and two dials: one for km/h, one for body lengths.",
+    youWill: ["Let any two race", "Count in body lengths", "See which records shrank"]
+  },
+  "drag-streamlines.html": {
+    wing: 3, title: "Drag and Streamlines",
+    summary: "A glass flow tunnel with threads of dye, balls that fall through water, oil and honey, a bacterium with its screw, the flipper of a humpback and the wing of an owl.",
+    youWill: ["Set size, speed and liquid", "Swim like a bacterium", "Find the best shape"]
+  },
+  "wild-heaviest-land-mammals.html": {
+    wing: 3, title: "The Heaviest Land Mammals",
+    summary: "A weighbridge with a large dial, a balance with little people in the pan, a look inside the foot of an elephant and a shelf with the heaviest that ever lived.",
+    youWill: ["Weigh fourteen heavy animals", "Count them in people", "Meet the extinct giants"]
+  },
+  "square-cube-law.html": {
+    wing: 3, title: "The Square–Cube Law",
+    summary: "Cubes that grow, the bone Galileo drew for a giant, a man ten times as tall with cracked legs, a mouse and a horse in free fall and three glowing spheres.",
+    youWill: ["Make yourself ten times as tall", "Draw a bone for a giant", "Find out who burns most"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

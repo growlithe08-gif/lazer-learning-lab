@@ -1732,5 +1732,141 @@
   "news": [
    "Mass Extinctions is new in the wildlife wing: five dark layers in a cliff, how many of a hundred kinds were lost, how long life took to return, the suspects from asteroid to lava side by side, and what is happening today. With 15 cards and 6 people."
   ]
+ },
+ {
+  "f": "wild-fastest-animals",
+  "wing": 3,
+  "after": "mass-extinctions",
+  "cast": [
+   "Keeper of the Stopwatch",
+   "track-red jacket, goggles and a brass stopwatch",
+   "goggles",
+   "#a8382e",
+   "#f0d890",
+   "pointer"
+  ],
+  "title": "The Fastest Animals",
+  "data": "fast-room-data.js",
+  "script": "fast-room.js",
+  "var": "LLL_FASTROOM",
+  "slot": "fastroom",
+  "hook": "Who is faster for its size: a cheetah or a mite?",
+  "sum": "Three lanes for air, land and water, a falcon in its dive, a mite on a coin and two dials: one for km/h, one for body lengths.",
+  "will": [
+   "Let any two race",
+   "Count in body lengths",
+   "See which records shrank"
+  ],
+  "art": [
+   "pedestal",
+   "frame",
+   "lamp",
+   "case"
+  ],
+  "news": [
+   "The Fastest Animals is now a race track: let any two of 23 runners, flyers and swimmers race, in km/h or in body lengths, see how each speed was measured and which old records did not hold. All seven tables are still there. With 15 cards and 2 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "drag-streamlines",
+  "wing": 3,
+  "after": "wild-fastest-animals",
+  "cast": [
+   "Keeper of the Currents",
+   "sea-green coat, a long scarf and a flask of dye",
+   "scarf",
+   "#2e6a72",
+   "#f0c860",
+   "flask"
+  ],
+  "title": "Drag and Streamlines",
+  "data": "drag-room-data.js",
+  "script": "drag-room.js",
+  "var": "LLL_DRAGROOM",
+  "slot": "dragroom",
+  "hook": "Water is as thick as honey, if you are small enough. Why?",
+  "sum": "A glass flow tunnel with threads of dye, balls that fall through water, oil and honey, a bacterium with its screw, the flipper of a humpback and the wing of an owl.",
+  "will": [
+   "Set size, speed and liquid",
+   "Swim like a bacterium",
+   "Find the best shape"
+  ],
+  "art": [
+   "flask",
+   "pedestal",
+   "lamp",
+   "frame"
+  ],
+  "news": [
+   "Drag and Streamlines is new in the wildlife wing: a flow tunnel with five bodies, the Reynolds number from bacterium to blue whale, what drag costs in watts, and why owls are silent and humpbacks have bumps. With 15 cards and 6 people."
+  ]
+ },
+ {
+  "f": "wild-heaviest-land-mammals",
+  "wing": 3,
+  "after": "drag-streamlines",
+  "cast": [
+   "Keeper of the Scales",
+   "slate-grey overall, a compass and a brass weight",
+   "compass",
+   "#5a626a",
+   "#d8a84a",
+   "pointer"
+  ],
+  "title": "The Heaviest Land Mammals",
+  "data": "heavy-room-data.js",
+  "script": "heavy-room.js",
+  "var": "LLL_HEAVYROOM",
+  "slot": "heavyroom",
+  "hook": "How many people does it take to balance an elephant?",
+  "sum": "A weighbridge with a large dial, a balance with little people in the pan, a look inside the foot of an elephant and a shelf with the heaviest that ever lived.",
+  "will": [
+   "Weigh fourteen heavy animals",
+   "Count them in people",
+   "Meet the extinct giants"
+  ],
+  "art": [
+   "pedestal",
+   "frame",
+   "case",
+   "lamp"
+  ],
+  "news": [
+   "The Heaviest Land Mammals is now a weighbridge: fourteen animals roll on to the scales in proportion to one another, counted in people, any two side by side, with the cushion inside an elephant’s foot and the giants of the past. The table of 25 is still there. With 14 cards and 2 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "square-cube-law",
+  "wing": 3,
+  "after": "wild-heaviest-land-mammals",
+  "cast": [
+   "Keeper of the Right Size",
+   "chestnut coat, a gold star and a folding rule",
+   "star",
+   "#7a4a30",
+   "#f0d8a0",
+   "pointer"
+  ],
+  "title": "The Square–Cube Law",
+  "data": "scaling-room-data.js",
+  "script": "scaling-room.js",
+  "var": "LLL_SCALEROOM",
+  "slot": "scaleroom",
+  "hook": "Why are there no giant spiders?",
+  "sum": "Cubes that grow, the bone Galileo drew for a giant, a man ten times as tall with cracked legs, a mouse and a horse in free fall and three glowing spheres.",
+  "will": [
+   "Make yourself ten times as tall",
+   "Draw a bone for a giant",
+   "Find out who burns most"
+  ],
+  "art": [
+   "pedestal",
+   "globe",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "The Square–Cube Law is new in the wildlife wing: grow or shrink yourself and see what breaks, draw a bone for a giant as Galileo did, and find out how much energy and how many heartbeats an animal needs. With 13 cards and 6 people."
+  ]
  }
 ]

@@ -1,0 +1,44 @@
+{
+ "p": "dr",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Drag and Streamlines",
+ "desc": "A flow tunnel with threads of dye, a ball, a plate, a rod, a drop and a penguin. Set size, speed and liquid, watch the wake change, and find out why bacteria need a screw and owls need a comb.",
+ "lede": "Why is a penguin round in front and thin behind? And why would you swim in honey like a bacterium in water?",
+ "sections": [
+  [
+   "cost",
+   "What drag costs",
+   "Thickness, shape and speed: how much power does it take?",
+   "Drag coefficients are rounded textbook values for lively flow; the one for the penguin is our estimate."
+  ],
+  [
+   "ladder",
+   "From bacterium to whale",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try honey, owl, humpback or Reynolds",
+ "made": "The threads show the kind of flow that belongs to the number. They are drawn after its rules, not simulated. The bacterium is enlarged a few hundred thousand times.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "wild-fastest-animals",
+   "The Fastest Animals"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ],
+  [
+   "animal-senses",
+   "Sensory Worlds"
+  ]
+ ],
+ "data": "drag-room-data.js",
+ "scene": "room3d-speed.js",
+ "script": "drag-room.js"
+}

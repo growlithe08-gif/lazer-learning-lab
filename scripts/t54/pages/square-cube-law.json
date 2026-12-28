@@ -1,0 +1,44 @@
+{
+ "p": "sq",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Square–Cube Law",
+ "desc": "Make yourself ten times as tall and see your legs break. Shrink to the size of a mouse and fall unharmed. Why giants need thick bones, small animals eat all day and the largest of all live in the sea.",
+ "lede": "Why are there no giant spiders? Why does a mouse survive a fall that kills a horse? One rule answers both.",
+ "sections": [
+  [
+   "bones",
+   "A bone for a giant",
+   "As Galileo drew it in 1638.",
+   "The sum: cross-section grows with the weight."
+  ],
+  [
+   "fire",
+   "The fire of life",
+   "How much does an animal need?",
+   "3.4 watts times weight to the power of three quarters. Pulse: 241 times weight to the power of minus one quarter, a common rule of thumb."
+  ]
+ ],
+ "find": "Try giant, whale, heart or Galileo",
+ "made": "The laws here are rules of thumb: real animals change their build as they grow. The spheres cool much faster than in reality. The person on the plinth is ten times as tall as the little one beside him.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "wild-heaviest-land-mammals",
+   "The Heaviest Land Mammals"
+  ],
+  [
+   "drag-streamlines",
+   "Drag and Streamlines"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ]
+ ],
+ "data": "lll-creature3d.js\"></script><script defer src=\"scaling-room-data.js",
+ "scene": "room3d-heavy.js",
+ "script": "scaling-room.js"
+}

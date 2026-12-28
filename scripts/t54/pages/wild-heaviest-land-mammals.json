@@ -1,0 +1,50 @@
+{
+ "p": "hv",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Heaviest Land Mammals",
+ "desc": "Drive fourteen heavy animals on to a weighbridge, count them in people, compare any two, look inside an elephant’s foot and meet the giants of the past.",
+ "lede": "Who weighs most? Slowly on to the bridge, please, all four feet.",
+ "sections": [
+  [
+   "pair",
+   "Two side by side",
+   "",
+   "Males in the middle of the usual range. Values without a source are left out."
+  ],
+  [
+   "gone",
+   "Heavier than any today",
+   "Extinct giants beside living animals.",
+   "Middle of the estimates. Weights of extinct animals are worked out from bones and differ a lot."
+  ],
+  [
+   "all",
+   "The whole table",
+   "25 animals from the English Wikipedia, as read on 22 December 2026.",
+   ""
+  ]
+ ],
+ "find": "Try elephant, bison, feet or Paraceratherium",
+ "made": "On the bridge and on the shelf the animals are in proportion to one another, worked out from their weight. They come from a few building plans. The little people in the pan are not to scale.",
+ "read": "28 December 2026; the table 22 December 2026",
+ "next": [
+  [
+   "square-cube-law",
+   "The Square–Cube Law"
+  ],
+  [
+   "wild-fastest-animals",
+   "The Fastest Animals"
+  ],
+  [
+   "fossils",
+   "Fossil Files"
+  ]
+ ],
+ "data": "wild-heaviest-land-mammals-data.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"heavy-room-data.js",
+ "scene": "room3d-heavy.js",
+ "script": "heavy-room.js"
+}
