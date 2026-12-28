@@ -1,0 +1,50 @@
+{
+ "p": "lw",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Lost Worlds",
+ "desc": "One stage, twelve lost worlds from the garden of Ediacara to the mammoth steppe. Let the continents drift through 600 million years, see where London and Mumbai once lay, and read the air of long ago.",
+ "lede": "Under every meadow lies another world, and beneath that one yet another. Pick one and step in.",
+ "sections": [
+  [
+   "drift",
+   "Let the land drift",
+   "Drag the slider, or press the button and watch.",
+   "Olive: blocks of continental crust, partly under water. Thin lines: today’s coasts, for finding your way. Model: C. R. Scotese, PALEOMAP (2016), CC BY 4.0."
+  ],
+  [
+   "air",
+   "The air of long ago",
+   "",
+   "Numbers only where an article gives one. Estimates for the same period differ a lot."
+  ],
+  [
+   "list12",
+   "All twelve",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try coal, Messel, Pangaea or mammoth",
+ "made": "In each scene the animals lived in the same place at roughly the same time, but they stand much closer together and all at about the same size. They come from a few building plans; plants are types, not species. Colours are our own.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "mass-extinctions",
+   "Mass Extinctions"
+  ],
+  [
+   "fossils",
+   "Fossil Files"
+  ],
+  [
+   "how-fossils-form",
+   "How Fossils Form"
+  ]
+ ],
+ "data": "drift-data.js\"></script><script defer src=\"drift.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"lost-room-data.js",
+ "scene": "room3d-lostworlds.js",
+ "script": "lost-room.js"
+}

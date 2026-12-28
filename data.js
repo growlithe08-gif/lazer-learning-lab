@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Lost Worlds is rebuilt: one stage turns into twelve worlds from Ediacara to the mammoth steppe, and the continents really drift, through 600 million years, with a published model by Christopher Scotese. See where London, Mumbai and Sydney once lay. With 16 cards and 4 people. Models are toy-style and not 1:1 with real life.",
+      "Mass Extinctions is new in the wildlife wing: five dark layers in a cliff, how many of a hundred kinds were lost, how long life took to return, the suspects from asteroid to lava side by side, and what is happening today. With 15 cards and 6 people.",
       "Fossil Files is now a preparation lab: search the 269 files by name and by place, slide through thirteen layers of the Earth, see how long each animal was beside a person and where it was found. New: the place in the tree of life for nearly all of them, sourced lengths, ten people and the famous mistakes. The digging game is still there. Models are toy-style and not 1:1 with real life.",
       "How Fossils Form is new in the wildlife wing: choose where a fish dies and see what is left, work out how long mud needs to cover a dinosaur, read four atomic clocks and visit Ediacara, Chengjiang, the Burgess Shale, Solnhofen, Jehol, Messel and La Brea. With 20 cards and 6 people.",
       "Animal Profile is now a hall: every one of 2,720 animals can stand on the stage, with its ladder of names, its weight beside a person and its call. New in the profiles: who named the animal and when, and for hundreds of them adult weight, time in the womb or egg, number of young, oldest known age and wingspan. Models are toy-style and not 1:1 with real life.",

@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T68):** **Fossil Files** (Wing 03, Room 04), rebuilt in place as a preparation lab, **and the new How Fossils Form**. **Next in the queue:** The Lost Worlds with Mass Extinctions, then the animal records and the remaining room briefs.
+**Finished in this batch (T69):** **The Lost Worlds** (Wing 03, Room 05), rebuilt in place, **and the new Mass Extinctions**. **Next in the queue:** The Fastest Animals with drag and streamlining, then the heaviest and largest animals and the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -49,6 +49,7 @@ A museum website for students and families that feels made by a professional stu
 | T66 | **Animals A–Z:** a round gallery with 26 letter alcoves and a living toy animal in each, a turning stage, a finder by everyday and Latin name, class, home and Red List, weights side by side, 26 cards. **Camouflage, Mimicry and Warning Signals:** animals hidden on four kinds of ground, find the moth, a hundred years of soot, painting against the light, how many fakes a warning can bear, Müller's sum, 25 cards and 7 people. |
 | T67 | **Animal Profile:** any of 2,720 animals on a turning stage, its ladder of names, a cube of water as heavy as it is beside a person, day and night dial, its call, a comparison with another of its class, 15 cards and 5 people. **Sensory Worlds:** one meadow for you, a bee, a viper and a bat, timing an echo, thirteen hearing ranges with a tone, a picture made of warmth, sharp eyes, 19 cards and 6 people. |
 | T68 | **Fossil Files:** a skeleton on its steel frame, a quarry, a workbench, 269 files by name, country, rock, layer and kind, length beside a person, map of finds, digging game, famous mistakes, 18 cards and 10 people. **How Fossils Form:** five places to die, how long until mud covers it, four atomic clocks, famous sites, 20 cards and 6 people. |
+| T69 | **The Lost Worlds:** one stage, twelve worlds from Ediacara to the mammoth steppe, a globe and a map with drifting continents, where six cities once lay, air and warmth, 16 cards and 4 people. **Mass Extinctions:** a cliff with five dark layers, how many of a hundred kinds were lost, how life came back, suspects side by side, today, 15 cards and 6 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -76,6 +77,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Patagotitan:** our text says about 37 m, a newer estimate 31 m. The file shows 31.
 - **Adolf Seilacher's birthday:** 24 February or 15 March 1925 on the same page. Only the year is given.
 - **Burgess Shale without oxygen?** Older texts say yes, newer studies no. The card says so.
+- **Mazon Creek:** the article puts it up to 10° north of the equator, the drift model 5° south.
+- **Late Devonian losses:** 40 % in one article, 70 % or more in another. The room names both.
+- **End of Hell Creek:** the article says 65.5 million years, others 66.0. The room uses 66.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -102,7 +106,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **76 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **78 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -144,7 +148,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 02 ✅ Animals A–Z (`animals-az.html`) · ✅ Animal Camouflage, Mimicry & Warning Signals (`animal-camouflage.html`)
 - 03 ✅ Animal profile (`animal.html`) · ✅ Sensory Worlds & Animal Perception (Umwelt) (`animal-senses.html`)
 - 04 ✅ Fossil Files (`fossils.html`) · ✅ Taphonomy, Lagerstätten & How Fossils Form (`how-fossils-form.html`)
-- 05 ⬜ The Lost Worlds · ⬜ Mass Extinctions & Post-Crisis Recoveries
+- 05 ✅ The Lost Worlds (`lost-worlds.html`) · ✅ Mass Extinctions & Post-Crisis Recoveries (`mass-extinctions.html`)
 - 06 ⬜ The Fastest Animals · ⬜ Drag, Reynolds Number & Streamlining in Nature
 - 07 ⬜ The Heaviest Land Mammals · ⬜ Square–Cube Law & Megafaunal Scaling Limits
 - 08 ⬜ The Largest Birds · ⬜ Hollow Bones, Air Sacs & Avian Flight Mechanics
@@ -417,7 +421,15 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: fossil files and how fossils form (T68)
+### Latest batch: lost worlds and mass extinctions (T69)
+- **Air and warmth:** numbers only for the periods whose article gives one (oxygen for five of thirteen periods).
+- **Recovery times:** none found for the Devonian and the Triassic; the curve is dashed there. Those for the Permian seas and the Cretaceous were read only in a page summary.
+- **The curve between fall and recovery** is our own shape.
+- **Continents:** olive areas are blocks of crust, not dry land; ancient shorelines are not in the model.
+- **Animals in the scenes** stand closer together than in life and are all about the same size. Plants are types, not species.
+- **Lengths of 91 fossils** (S to Z and a few more) are still to be compared with their articles; Wikipedia limited our requests.
+
+### fossil files and how fossils form (T68)
 - **Paleobiology Database:** named in the brief, but this environment's network does not allow it. Lineage and sizes come from Wikidata and Wikipedia instead.
 - **No weights** in the fossil files on purpose: the values on Wikidata were badly outdated (Diplodocus 113 tonnes).
 - **Lengths of fossils from K to Z** were not yet compared with their articles, because Wikipedia limited our requests. They come from Wikidata alone, except the best known ones.
@@ -680,6 +692,7 @@ None are half-finished.
 - **A–Z and camouflage rooms:** `animals-az.html`, `az-room.js`, `az-room-data.js`, hall `room3d-azhall.js`, finder `az-pages.js` with `az-find-data.js` (generated by `scripts/t54/build_azfind.cjs`); `animal-camouflage.html`, `camo-room.js`, `camo-room-data.js`, hall `room3d-camo.js`, sums `camo-sums.js`. Pictures `assets/azroom/` (taken from the hall itself), `assets/camo/`; slots `azroom-<id>.jpg`, `camo-<id>.jpg`. Do not run `qa/build-az-pages.py` again: it would overwrite the new page.
 - **Animal profile and senses:** `animal.html`, `specimen-room.js`, `specimen-room-data.js`, profile text `az-profile-t9b.js`, `az-life-data.js` (generated by `scripts/t54/build_azlife.py` from `qa/az/wikidata-life.json`, fetched by `scripts/t54/fetch_azlife.py`); `animal-senses.html`, `senses-room.js`, `senses-room-data.js`; both halls in `room3d-specimen.js`; calls in `zoo-sound.js`. Pictures `assets/specimen/`, `assets/senses/`; slots `specimen-<id>.jpg`, `senses-<id>.jpg`.
 - **Fossil rooms:** `fossils.html`, `fossil-room.js`, `fossil-room-data.js`, `fossil-life-data.js` (generated by `scripts/t54/build_fossils.py` from `qa/fossils/wikidata.json`, fetched by `scripts/t54/fetch_fossils.py`), digging game `fossil-dig.js`; `how-fossils-form.html`, `tapho-room.js`, `tapho-room-data.js`; both halls in `room3d-fossils.js`. Pictures `assets/fossilroom/`, `assets/tapho/`; slots `fossil-<id>.jpg` (as before), `fossilroom-<id>.jpg`, `tapho-<id>.jpg`. `fossil-eras.js` is no longer loaded by any page.
+- **Deep time:** `lost-worlds.html`, `lost-room.js`, `lost-room-data.js`; `drift.js`, `drift-data.js` (generated by `scripts/t54/build_drift.py` from `qa/drift/`); `mass-extinctions.html`, `extinct-room.js`, `extinct-room-data.js`; both halls in `room3d-lostworlds.js`. Pictures `assets/lostroom/`, `assets/extinct/`; slots `lostroom-<id>.jpg`, `extinct-<id>.jpg`. No longer used by any page: the five `lostworlds-*.svg`, `lost-worlds-explorer.js`, `lost-worlds-t25.js`, `lost-worlds-t25.css`. They were left in place.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -751,20 +764,20 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Fossil Files rebuilt and one new room** (see T68 above): 38 picture cards, two lines in What's New. All 269 files and the digging game are kept; the old card grid and the period strip are replaced by search, layer slider and one open file.
-- **New facts in the files** (`fossil-life-data.js`): place in the tree of life for 260, a length for 163, a height for 55, a wingspan for 13. Sizes of about 60 were read in the Wikipedia articles.
-- **“Finder not named”, “Not recorded”, “Unknown (described …)”** are gone from 26 files in `data.js`, so from the world map as well. What was known about the find now stands under “How it was found” (field `foundNote`).
+- **The Lost Worlds rebuilt and one new room** (see T69 above): 31 picture cards, two lines in What's New.
+- **Real continental drift:** `drift-data.js` holds the plates of the PALEOMAP model by C. R. Scotese (2016), from the R package rgplates (CC BY 4.0, named on the page). `drift.js` can also tell where any place of today lay, up to 600 million years back.
+- **Living toy models of extinct animals:** `lll-creature3d.js` takes the building plan of a fossil without ribs (`alive`). Long-necked dinosaurs have a slender neck now, in Fossil Files too.
+- **Fossil Files:** 15 more sizes read in the articles, five of them corrections.
 
 ## What was checked
-All on 28 Dec 2026, for the rooms of T68 (earlier batches passed the same list).
+All on 28 Dec 2026, for the rooms of T69 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **All 269 files** opened at both widths: no empty or broken field, no overflow.
-- **Two search keys:** Mongolia finds 13, Mongolia with raptor 3, Hominidae 22.
-- **Links from the map** (`fossils.html#fossil-<id>`) open the right file.
+- **Drift** against coordinates in the articles: Hell Creek 53° (article 52.6), Ischigualasto 46° south (46.0), Yixian 44° (44.3), Morrison 36° (40.4), Gogo 18° south (16.7).
+- **All twelve worlds** looked at one by one.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 347 pages after T67 at both widths, 0 problems; all gates passed.
-- **Every page after T68:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 348 pages after T68 at both widths, 0 problems in the page sweep.
+- **Every page after T69:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -776,7 +789,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief The Lost Worlds (`qa/briefs/2026-12-25-every-room-briefs.md`, line 568).
+0. **Start here:** brief The Fastest Animals (`qa/briefs/2026-12-25-every-room-briefs.md`, line 590; page `wild-fastest-animals.html`).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

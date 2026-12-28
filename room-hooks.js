@@ -191,6 +191,7 @@ window.LLL_ROOM_HOOKS = {
 "makers-and-moments-week.html": "What were the makers and moments of this week in history?",
 "map.html": "The Mercator map makes Greenland look about as big as Africa, which is in fact about fourteen times larger. What does the world look like on a fairer map?",
 "masers-clocks.html": "A clock on a table runs faster than one on the floor. How could anyone notice?",
+"mass-extinctions.html": "Five dark layers in the rock. What happened there?",
 "med-causes-of-death.html": "In 2017 cardiovascular diseases made up 31.59% of deaths worldwide. What were the other main causes?",
 "med-child-mortality.html": "In San Marino 1.2 babies in every 1,000 died before their first birthday in 2024. How does that compare with the rest of the world?",
 "med-doctors.html": "Cuba has 94.3 doctors for every 10,000 people. How many does your country have?",

@@ -105,7 +105,7 @@
       hip.userData.knee = knee; A.legs.push(hip);
     });
     var neck = grp(); at(neck, L * .42, R * .25, 0); neck.rotation.z = o.neckUp == null ? .7 : o.neckUp; torso.add(neck);
-    var nl = o.neck || R * .9; var nk = limb(nl, R * .42, R * .55, bm); nk.rotation.z = Math.PI / 2; neck.add(nk);
+    var nl = o.neck || R * .9; var nk = limb(nl, o.neckR ? o.neckR[0] : R * .42, o.neckR ? o.neckR[1] : R * .55, bm); nk.rotation.z = Math.PI / 2; neck.add(nk);
     var head = grp(); at(head, nl, 0, 0); head.rotation.z = -(o.neckUp == null ? .7 : o.neckUp) + (o.headTilt || 0); neck.add(head); A.head = head; A.neck = neck;
     var hr = o.headR || R * .62; head.add(blob(hr * 1.05, hr * .9, hr * .85, bm));
     var sn = o.snout == null ? hr * .9 : o.snout;
@@ -277,7 +277,7 @@
     var a = (r && r[4]) || 'small', nm = String((r && r[1]) || ''), seed = hash(r && r[0]);
     var has = function (re) { return re.test(nm); };
     if (a === 'dino') {
-      if (has(/brachio|diplodoc|apatos|brontos|argentino|titanos|sauropod|mamenchi/i)) return quad(C, { L: 1.6, H: .95, R: .5, legR: .14, neck: 1.5, neckUp: 1.05, headR: .16, snout: .1, tail: 1.5, tailN: 6, tailR: .17, tailDir: -.15, seed: seed });
+      if (has(/brachio|diplodoc|apatos|brontos|argentino|titanos|sauropod|mamenchi/i)) return quad(C, { L: 1.6, H: .95, R: .5, legR: .14, neck: 1.5, neckUp: .95, neckR: [.1, .21], headR: .17, snout: .2, tail: 1.5, tailN: 6, tailR: .17, tailDir: -.15, seed: seed });
       if (has(/tricera|styraco|protocera|centro|cera/i)) return quad(C, { L: 1.3, H: .62, R: .45, legR: .13, neck: .2, neckUp: .2, headR: .32, snout: .25, horns: 'long', rhino: true, tail: .5, tailR: .13, seed: seed });
       if (has(/stego|kentro/i)) { var st = quad(C, { L: 1.4, H: .65, R: .45, legR: .13, neck: .2, neckUp: .1, headR: .16, snout: .12, tail: .8, tailR: .14, spikes: '#d86a4a', seed: seed }); return st; }
       if (has(/ankylo|nodosaur/i)) return quad(C, { L: 1.3, H: .45, R: .45, legR: .12, neck: .1, neckUp: .1, headR: .2, snout: .08, tail: .8, tailR: .12, tuft: true, spikes: C.dark, seed: seed });
@@ -443,7 +443,7 @@
     switch (kind) {
       case 'theropod': case 'raptor': case 'runner': return theropod(C, { headScale: has(/rex|tyranno|giga|spino|allo/i) ? 1.2 : kind === 'raptor' ? .8 : 1, plates: has(/spino/i) ? C.base : 0, horns: has(/carno|cerato/i), seed: seed });
       case 'hadrosaur': return theropod(C, { headScale: .9, seed: seed });
-      case 'sauropod': return quad(C, { L: 1.6, H: .95, R: .5, legR: .14, neck: 1.5, neckUp: 1.05, headR: .16, snout: .1, tail: 1.5, tailN: 6, tailR: .17, tailDir: -.15, seed: seed });
+      case 'sauropod': return quad(C, { L: 1.6, H: .95, R: .5, legR: .14, neck: 1.5, neckUp: .95, neckR: [.1, .21], headR: .17, snout: .2, tail: 1.5, tailN: 6, tailR: .17, tailDir: -.15, seed: seed });
       case 'ceratopsian': return quad(C, { L: 1.3, H: .62, R: .45, legR: .13, neck: .2, neckUp: .2, headR: .32, snout: .25, horns: 'long', rhino: true, tail: .5, tailR: .13, seed: seed });
       case 'stegosaur': case 'sail': return quad(C, { L: 1.4, H: kind === 'sail' ? .45 : .65, R: .42, legR: .12, neck: .2, neckUp: .1, headR: .18, snout: .14, tail: .8, tailR: .13, spikes: C.base, teeth: kind === 'sail', seed: seed });
       case 'ankylosaur': case 'armoured': return quad(C, { L: 1.3, H: .45, R: .45, legR: .12, neck: .1, neckUp: .1, headR: .2, snout: .08, tail: .8, tailR: .12, tuft: true, spikes: C.dark, seed: seed });
@@ -484,7 +484,7 @@
     (A.tail || []).forEach(function (seg, j) { if (j % 2) return; var tp = blob(.05, .1 - j * .008, .03, j % 4 ? acc : dk, 0); at(tp, 0, .12, 0); tp.rotation.z = .4; seg.add && seg.add(tp); });
     if (A.head) A.head.scale.multiplyScalar(1.12);
   }
-  function build(r, pal) { var C = colours(pal), A; BONE = !!(r && r.fossil); BONE_LAST = BONE; try { A = BONE ? fossilPlan(r.fossil, String(r[1] || ''), C) : plan(r, C); } finally { BONE = false; } A.arch = (r && r[4]) || 'small'; if (!BONE_LAST) armour(A, C); fit(A); return A; }
+  function build(r, pal) { var C = colours(pal), A; BONE = !!(r && r.fossil && !r.alive); /* r.alive: the plan of a fossil, but with skin and no ribs */ BONE_LAST = BONE; try { A = r && r.fossil ? fossilPlan(r.fossil, String(r[1] || ''), C) : plan(r, C); } finally { BONE = false; } A.arch = (r && r[4]) || 'small'; if (!BONE_LAST) armour(A, C); fit(A); return A; }
   function assemble(T2, matf, r, pal) { var T0 = T; T = T2; MATF = matf; try { return build(r, pal); } finally { T = T0; MATF = null; } }
   /* normalise: the creature's longest extent becomes ~2 units, feet stay on 0 */
   function fit(A) {

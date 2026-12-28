@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T15:45:25.000Z",
+ "generatedAt": "2026-12-28T16:02:37.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18186,
+  "required": 18217,
   "found": 0,
-  "missing": 18186,
+  "missing": 18217,
   "invalid": 0,
   "planned": 0
  },
@@ -361,6 +361,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Mass Extinctions": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "Medicines, Drugs and Treatment Modalities": {
    "total": 60,
    "found": 0,
@@ -596,6 +603,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Lost Worlds": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
    "invalid": 0,
    "planned": 0
   },
@@ -227674,6 +227688,409 @@
    "status": "missing",
    "acceptedPaths": [
     "tapho-beds.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-garden.jpg",
+   "section": "The Lost Worlds",
+   "subject": "A world without mouths (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-garden.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-garden.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-cambrian.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The sea learns to see (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-cambrian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-cambrian.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-reef.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The age of fishes (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-reef.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-reef.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-coal.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Forests that became coal (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-coal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-coal.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-giants.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The land of long necks (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-giants.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-giants.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-polar.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Dinosaurs in the polar night (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-polar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-polar.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-inland.jpg",
+   "section": "The Lost Worlds",
+   "subject": "A sea in the middle of America (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-inland.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-inland.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-steppe.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The largest pasture (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-steppe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-steppe.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-drift.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The land is moving (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-drift.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-drift.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-pangaea.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Pangaea (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-pangaea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-pangaea.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-gondwana.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Gondwana (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-gondwana.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-gondwana.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-rodinia.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Rodinia (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-rodinia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-rodinia.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-oxygen.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The breath of the Earth (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-oxygen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-oxygen.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-warm.jpg",
+   "section": "The Lost Worlds",
+   "subject": "Greenhouse and icehouse (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-warm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-warm.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-flowers.jpg",
+   "section": "The Lost Worlds",
+   "subject": "The first flowers (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-flowers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-flowers.jpg"
+   ]
+  },
+  {
+   "path": "lostroom-grass.jpg",
+   "section": "The Lost Worlds",
+   "subject": "When grass came (one photograph, this subject only)",
+   "exhibit": "The Lost Worlds",
+   "folder": "(site root)",
+   "filename": "lostroom-grass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lostroom-grass.jpg"
+   ]
+  },
+  {
+   "path": "extinct-ordovician.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The ice in the south (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-ordovician.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-ordovician.jpg"
+   ]
+  },
+  {
+   "path": "extinct-devonian.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The slow death of the reefs (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-devonian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-devonian.jpg"
+   ]
+  },
+  {
+   "path": "extinct-permian.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The Great Dying (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-permian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-permian.jpg"
+   ]
+  },
+  {
+   "path": "extinct-triassic.jpg",
+   "section": "Mass Extinctions",
+   "subject": "A tear through the land (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-triassic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-triassic.jpg"
+   ]
+  },
+  {
+   "path": "extinct-cretaceous.jpg",
+   "section": "Mass Extinctions",
+   "subject": "A bad day in Mexico (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-cretaceous.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-cretaceous.jpg"
+   ]
+  },
+  {
+   "path": "extinct-crater.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The crater of Chicxulub (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-crater.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-crater.jpg"
+   ]
+  },
+  {
+   "path": "extinct-iridium.jpg",
+   "section": "Mass Extinctions",
+   "subject": "A finger of clay (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-iridium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-iridium.jpg"
+   ]
+  },
+  {
+   "path": "extinct-traps.jpg",
+   "section": "Mass Extinctions",
+   "subject": "Floods of lava (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-traps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-traps.jpg"
+   ]
+  },
+  {
+   "path": "extinct-deccan.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The other suspect (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-deccan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-deccan.jpg"
+   ]
+  },
+  {
+   "path": "extinct-breath.jpg",
+   "section": "Mass Extinctions",
+   "subject": "When the sea suffocates (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-breath.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-breath.jpg"
+   ]
+  },
+  {
+   "path": "extinct-sour.jpg",
+   "section": "Mass Extinctions",
+   "subject": "When the sea turns sour (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-sour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-sour.jpg"
+   ]
+  },
+  {
+   "path": "extinct-disaster.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The luck of Lystrosaurus (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-disaster.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-disaster.jpg"
+   ]
+  },
+  {
+   "path": "extinct-recovery.jpg",
+   "section": "Mass Extinctions",
+   "subject": "How long does it take? (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-recovery.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-recovery.jpg"
+   ]
+  },
+  {
+   "path": "extinct-winners.jpg",
+   "section": "Mass Extinctions",
+   "subject": "Somebody always gains (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-winners.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-winners.jpg"
+   ]
+  },
+  {
+   "path": "extinct-sixth.jpg",
+   "section": "Mass Extinctions",
+   "subject": "The sixth? (one photograph, this subject only)",
+   "exhibit": "Mass Extinctions",
+   "folder": "(site root)",
+   "filename": "extinct-sixth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "extinct-sixth.jpg"
    ]
   },
   {

@@ -67,6 +67,7 @@ HOOKS = {
  'animal-camouflage': 'A fly without a sting wears the stripes of a wasp. How long does that work?',
  'animal-senses': 'A poppy is red for you. What colour is it for a bee?',
  'how-fossils-form': 'What has to happen so that a feather lasts 125 million years?',
+ 'mass-extinctions': 'Five dark layers in the rock. What happened there?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

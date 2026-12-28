@@ -480,6 +480,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A fish dies in five different places, mud falls layer by layer, a gnat sits in amber, a mammoth calf in the ice, and atomic clocks tell the age of the rock.",
     youWill: ["Let a fish become a fossil", "Read four atomic clocks", "Visit the best places on Earth"]
   },
+  "lost-worlds.html": {
+    wing: 3, title: "The Lost Worlds",
+    summary: "A stage that turns into twelve lost worlds, a globe on which the continents drift through 600 million years, and glass columns with the air of long ago.",
+    youWill: ["Step into twelve lost worlds", "Let the continents drift", "Read the air of long ago"]
+  },
+  "mass-extinctions.html": {
+    wing: 3, title: "Mass Extinctions",
+    summary: "A cliff with five dark layers, a rock from the sky, floods of lava, a tank in which a hundred kinds dwindle and return, and the survivors.",
+    youWill: ["Read five dark layers", "Weigh the suspects", "Watch life return"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -603,11 +613,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 16, title: "Conquerors, Empires & Great Campaigns",
     summary: "Twenty-eight rulers and commanders on one world map, with their peak territory, armies, funding, death tolls, reforms, harms, falls and deaths, all from cited sources.",
     youWill: ["Compare empires at their peak in km² and square miles", "Read the 60-battle ledger with strengths and losses", "Set two leaders side by side"]
-  },
-  "lost-worlds.html": {
-    wing: 3, title: "Lost Worlds",
-    summary: "Dossiers of places that thrived, transformed, or vanished from everyday maps — cities, civilisations and landscapes held as field notes, not empty shells.",
-    youWill: ["Browse vanished-place cards", "Follow related Time Machine stops", "Cross into Fossils or Architecture when the story connects"]
   },
   "history-periods.html": {
     wing: 13, title: "Parallel Histories",
