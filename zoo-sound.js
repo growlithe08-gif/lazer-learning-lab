@@ -54,6 +54,10 @@
   window.LLL_ZOO_SOUND = {
     near: function (g, i) { groups = g; info = i || {}; },
     call: function (row) { if (ctx && on) call(row, 1); },
+    /* a single call without the soundscape, for a profile; false for animals that make no call here */
+    hush: function () { if (out) { out.gain.cancelScheduledValues(0); out.gain.value = 0; } },
+    voiced: function (row) { return !!CALL[row[4]]; },
+    solo: function (row) { if (!CALL[row[4]]) return false; if (!ctx) { ctx = new AC(); out = ctx.createGain(); var comp = ctx.createDynamicsCompressor(); out.connect(comp); comp.connect(ctx.destination); bus.white = white(); } if (ctx.state === 'suspended') ctx.resume(); out.gain.cancelScheduledValues(0); out.gain.value = 0.9; call(row, 1); return true; },
     playing: function () { return !!(ctx && ctx.state === 'running' && on); },
     mount: function (stage, box) {
       btn = document.createElement('button'); btn.type = 'button'; btn.className = 'zw-sound'; box.appendChild(btn); fade();

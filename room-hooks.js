@@ -16,6 +16,7 @@ window.LLL_ROOM_HOOKS = {
 "animal-atlas.html": "Some animals live on a single island and nowhere else on Earth. Which species are found in only one country?",
 "animal-camouflage.html": "A fly without a sting wears the stripes of a wasp. How long does that work?",
 "animal-locomotion.html": "A giraffe can walk and gallop. What can it not do?",
+"animal-senses.html": "A poppy is red for you. What colour is it for a bee?",
 "animals.html": "The blue whale is the largest animal alive today. Which animals hold the other records for size, speed and bite?",
 "animals-az.html": "Scientists have formally described more than a million animal species, most of them insects. How many can you name from A to Z?",
 "arcade-classics.html": "Pong, Atari's arcade sports game, came out in 1972; Virtua Fighter, the first arcade fighting game with fully 3D polygon graphics, came out in 1993. What happened in between?",

@@ -25,9 +25,14 @@
     (CB[L] = CB[L] || []).push(cb);
     if (LOADED[L]) return; LOADED[L] = 1;
     var s = document.createElement('script'); s.src = 'az-data-' + L + '.js';
-    s.onload = function () { var q = CB[L] || []; CB[L] = []; q.forEach(function (f) { f(D[L] || []); }); };
+    s.onload = function () { var q = CB[L] || []; CB[L] = []; (D[L] || []).forEach(tidy); q.forEach(function (f) { f(D[L] || []); }); };
     s.onerror = function () { var q = CB[L] || []; CB[L] = []; q.forEach(function (f) { f(null); }); };
     document.head.appendChild(s);
+  }
+  /* very small weights are stored like 1e-06 kg: show them in grams, so they can be read (and summed) correctly; a missing Red List category stays blank */
+  function tidy(r) {
+    if (/^No Red List/.test(r.st || '')) r.st = '';
+    r.w = String(r.w || '').replace(/^(\d+(?:\.\d+)?e-\d+)\s*[–-]\s*([\d.]+(?:e-\d+)?)\s*kg/, function (m, a, b) { return +(a * 1000).toPrecision(3) + '–' + +(b * 1000).toPrecision(3) + ' g'; });
   }
   function find(slug, cb) {
     var r = BYSLUG[slug]; if (!r) return cb(null);

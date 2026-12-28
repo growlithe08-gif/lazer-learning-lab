@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T14:56:42.000Z",
+ "generatedAt": "2026-12-28T15:14:50.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18114,
+  "required": 18148,
   "found": 0,
-  "missing": 18114,
+  "missing": 18148,
   "invalid": 0,
   "planned": 0
  },
@@ -36,6 +36,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Animal Profile": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -484,6 +491,13 @@
    "total": 10,
    "found": 0,
    "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Sensory Worlds": {
+   "total": 19,
+   "found": 0,
+   "missing": 19,
    "invalid": 0,
    "planned": 0
   },
@@ -226710,6 +226724,448 @@
    "status": "missing",
    "acceptedPaths": [
     "camo-lure.jpg"
+   ]
+  },
+  {
+   "path": "specimen-latin.jpg",
+   "section": "Animal Profile",
+   "subject": "Two words for one animal (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-latin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-latin.jpg"
+   ]
+  },
+  {
+   "path": "specimen-author.jpg",
+   "section": "Animal Profile",
+   "subject": "The name and the year behind it (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-author.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-author.jpg"
+   ]
+  },
+  {
+   "path": "specimen-ladder.jpg",
+   "section": "Animal Profile",
+   "subject": "Seven steps (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-ladder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-ladder.jpg"
+   ]
+  },
+  {
+   "path": "specimen-species.jpg",
+   "section": "Animal Profile",
+   "subject": "What is a species? (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-species.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-species.jpg"
+   ]
+  },
+  {
+   "path": "specimen-sub.jpg",
+   "section": "Animal Profile",
+   "subject": "A third word (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-sub.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-sub.jpg"
+   ]
+  },
+  {
+   "path": "specimen-catalogue.jpg",
+   "section": "Animal Profile",
+   "subject": "The list of all living things (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-catalogue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-catalogue.jpg"
+   ]
+  },
+  {
+   "path": "specimen-mass.jpg",
+   "section": "Animal Profile",
+   "subject": "How heavy is it? (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-mass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-mass.jpg"
+   ]
+  },
+  {
+   "path": "specimen-sexes.jpg",
+   "section": "Animal Profile",
+   "subject": "He and she (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-sexes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-sexes.jpg"
+   ]
+  },
+  {
+   "path": "specimen-cold.jpg",
+   "section": "Animal Profile",
+   "subject": "Large in the cold (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-cold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-cold.jpg"
+   ]
+  },
+  {
+   "path": "specimen-island.jpg",
+   "section": "Animal Profile",
+   "subject": "Giants and dwarfs on islands (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-island.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-island.jpg"
+   ]
+  },
+  {
+   "path": "specimen-awake.jpg",
+   "section": "Animal Profile",
+   "subject": "Day, night or in between (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-awake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-awake.jpg"
+   ]
+  },
+  {
+   "path": "specimen-womb.jpg",
+   "section": "Animal Profile",
+   "subject": "Before birth (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-womb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-womb.jpg"
+   ]
+  },
+  {
+   "path": "specimen-litter.jpg",
+   "section": "Animal Profile",
+   "subject": "How many at once? (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-litter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-litter.jpg"
+   ]
+  },
+  {
+   "path": "specimen-age.jpg",
+   "section": "Animal Profile",
+   "subject": "The oldest ones (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-age.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-age.jpg"
+   ]
+  },
+  {
+   "path": "specimen-only.jpg",
+   "section": "Animal Profile",
+   "subject": "Found nowhere else (one photograph, this subject only)",
+   "exhibit": "Animal Profile",
+   "folder": "(site root)",
+   "filename": "specimen-only.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "specimen-only.jpg"
+   ]
+  },
+  {
+   "path": "senses-umwelt.jpg",
+   "section": "Sensory Worlds",
+   "subject": "A world for each animal (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-umwelt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-umwelt.jpg"
+   ]
+  },
+  {
+   "path": "senses-uv.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Colours beyond violet (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-uv.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-uv.jpg"
+   ]
+  },
+  {
+   "path": "senses-birds.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Four kinds of colour (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-birds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-birds.jpg"
+   ]
+  },
+  {
+   "path": "senses-eagle.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Eagle eye (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-eagle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-eagle.jpg"
+   ]
+  },
+  {
+   "path": "senses-mantis.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Mantis shrimp (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-mantis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-mantis.jpg"
+   ]
+  },
+  {
+   "path": "senses-pits.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Seeing warmth (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-pits.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-pits.jpg"
+   ]
+  },
+  {
+   "path": "senses-bat.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Bats (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-bat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-bat.jpg"
+   ]
+  },
+  {
+   "path": "senses-dolphin.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Dolphins and other toothed whales (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-dolphin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-dolphin.jpg"
+   ]
+  },
+  {
+   "path": "senses-moth.jpg",
+   "section": "Sensory Worlds",
+   "subject": "The best ear (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-moth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-moth.jpg"
+   ]
+  },
+  {
+   "path": "senses-deep.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Too deep for us (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-deep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-deep.jpg"
+   ]
+  },
+  {
+   "path": "senses-owl.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Hunting by ear (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-owl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-owl.jpg"
+   ]
+  },
+  {
+   "path": "senses-spider.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Listening with the legs (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-spider.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-spider.jpg"
+   ]
+  },
+  {
+   "path": "senses-side.jpg",
+   "section": "Sensory Worlds",
+   "subject": "A sense along the side (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-side.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-side.jpg"
+   ]
+  },
+  {
+   "path": "senses-electric.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Electric senses (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-electric.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-electric.jpg"
+   ]
+  },
+  {
+   "path": "senses-magnet.jpg",
+   "section": "Sensory Worlds",
+   "subject": "The compass in the head (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-magnet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-magnet.jpg"
+   ]
+  },
+  {
+   "path": "senses-dog.jpg",
+   "section": "Sensory Worlds",
+   "subject": "A dog’s nose (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-dog.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-dog.jpg"
+   ]
+  },
+  {
+   "path": "senses-tongue.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Smelling with the tongue (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-tongue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-tongue.jpg"
+   ]
+  },
+  {
+   "path": "senses-star.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Star-nosed mole (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-star.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-star.jpg"
+   ]
+  },
+  {
+   "path": "senses-whiskers.jpg",
+   "section": "Sensory Worlds",
+   "subject": "Whiskers (one photograph, this subject only)",
+   "exhibit": "Sensory Worlds",
+   "folder": "(site root)",
+   "filename": "senses-whiskers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "senses-whiskers.jpg"
    ]
   },
   {

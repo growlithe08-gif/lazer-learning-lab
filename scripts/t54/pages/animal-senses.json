@@ -1,0 +1,62 @@
+{
+ "p": "sw",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Sensory Worlds",
+ "desc": "See one meadow as a bee, a viper and a bat. Time an echo, find out who hears which tone, look for a warm hare in a cool night, and meet fish with an electric field and robins with a compass.",
+ "lede": "You and a bat can sit in the same dark hall and be in two different worlds. What is out there that you do not notice?",
+ "sections": [
+  [
+   "echo",
+   "Shout and listen",
+   "How long does the echo take, and is the tone high enough?",
+   "Sound at 340 m/s in air and 1,500 m/s in water."
+  ],
+  [
+   "hear",
+   "Who hears what?",
+   "Move the red line.",
+   "A soft tone, one second long. Turn the volume down first."
+  ],
+  [
+   "heat",
+   "A picture made of warmth",
+   "A hare in the grass, for a pit viper.",
+   "The fur is taken at 33 °C everywhere. A real hare is patchy."
+  ],
+  [
+   "sharp",
+   "How far can you see a mouse?",
+   "",
+   "Simple sum: how many points of the picture the mouse covers."
+  ],
+  [
+   "table",
+   "The full list",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try bee, shark, owl or Uexküll",
+ "made": "The colours for bee, snake and bat are translations into colours we can see. Nobody knows what they look like to the animal itself. The field lines, waves and threads are drawn far larger than they are.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ],
+  [
+   "animal-camouflage",
+   "Camouflage, Mimicry and Warning Signals"
+  ],
+  [
+   "animal",
+   "Animal Profile"
+  ]
+ ],
+ "data": "lll-creature3d.js\"></script><script defer src=\"senses-room-data.js",
+ "scene": "room3d-specimen.js",
+ "script": "senses-room.js"
+}

@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T66):** **Animals A–Z** (Wing 03), rebuilt in place as a round letter gallery, **and the new Camouflage, Mimicry and Warning Signals**. **Next in the queue:** the fossil and natural-history briefs of wing 03, Room 03 onwards, then the remaining room briefs.
+**Finished in this batch (T67):** **Animal Profile** (Wing 03, Room 03), rebuilt in place as a round hall for any of the 2,720 animals, **and the new Sensory Worlds**. **Next in the queue:** the fossil briefs of wing 03 (Fossil Files, Lost Worlds), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -47,6 +47,7 @@ A museum website for students and families that feels made by a professional stu
 | T64 | **Elements in Earth's Crust:** nine elements by weight, number and room, three kinds of crust, all 77 listed elements on two scales, linked tetrahedra, metal in a block of rock, rare earths, a trip down, 32 cards and 7 people. New: **Goldschmidt's Classification and Ore Deposits:** follow 77 elements into core, rock and air, metal against rock, rock for one ring, four ways to an ore, gold in a river, 21 cards and 8 people. |
 | T65 | **Wildlife Institute: Conservation Pavilion:** ten herds year by year, a test for the Red List, a forest in pieces, frogs counted by marking, founders over generations, 24 cards. **How Animals Move:** a running belt with five animals and coloured footprints, five gaits, walking on other worlds, dinosaur tracks, eleven measured pairs of wings, 21 cards and 6 people. |
 | T66 | **Animals A–Z:** a round gallery with 26 letter alcoves and a living toy animal in each, a turning stage, a finder by everyday and Latin name, class, home and Red List, weights side by side, 26 cards. **Camouflage, Mimicry and Warning Signals:** animals hidden on four kinds of ground, find the moth, a hundred years of soot, painting against the light, how many fakes a warning can bear, Müller's sum, 25 cards and 7 people. |
+| T67 | **Animal Profile:** any of 2,720 animals on a turning stage, its ladder of names, a cube of water as heavy as it is beside a person, day and night dial, its call, a comparison with another of its class, 15 cards and 5 people. **Sensory Worlds:** one meadow for you, a bee, a viper and a bat, timing an echo, thirteen hearing ranges with a tone, a picture made of warmth, sharp eyes, 19 cards and 6 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -66,6 +67,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **2,720 or 2,770 animals:** the brief says 2,770. The index holds 2,720.
 - **Emperor penguin:** its page now says endangered; our A–Z data (Red List edition of 2022) still says near threatened. The new card uses the first.
 - **The word “aposematic”:** one page gives 1877 and 1890 for it. The room uses 1890.
+- **Longest life of the Asian elephant:** Wikidata lists 65.4 years, Wikipedia 86. The profile shows the first with its source, the card the second.
+- **How well a dog smells:** one page gives anything from 100,000 to 100 million times. The card says so.
+- **Eagle's eye:** four to eight times as sharp, from popular books.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -92,7 +96,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **72 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **74 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -132,7 +136,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 **Brief wing 03**
 - 01 ✅ Wildlife Institute (`wildlife-institute.html`) · ✅ Animal Locomotion & Biomechanics (`animal-locomotion.html`)
 - 02 ✅ Animals A–Z (`animals-az.html`) · ✅ Animal Camouflage, Mimicry & Warning Signals (`animal-camouflage.html`)
-- 03 ⬜ Animal profile · ⬜ Sensory Worlds & Animal Perception (Umwelt)
+- 03 ✅ Animal profile (`animal.html`) · ✅ Sensory Worlds & Animal Perception (Umwelt) (`animal-senses.html`)
 - 04 ⬜ Fossil Files · ⬜ Taphonomy, Lagerstätten & How Fossils Form
 - 05 ⬜ The Lost Worlds · ⬜ Mass Extinctions & Post-Crisis Recoveries
 - 06 ⬜ The Fastest Animals · ⬜ Drag, Reynolds Number & Streamlining in Nature
@@ -407,7 +411,15 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: A–Z gallery and camouflage (T66)
+### Latest batch: animal profile and sensory worlds (T67)
+- **Not in the data, so not shown:** top speed, body length, social life, assessment year for every animal, and life in the wild as against zoos. The comparison therefore uses weight, wingspan, age, time in the womb or egg, young and birth weight.
+- **Measurements** exist for a small part of the animals only. They come from Wikidata, where single values can be wrong; ten impossible ones were dropped.
+- **Animals on the stage** are all about the same size, from about two dozen building plans, mostly with a likely colour. Only the cubes of water are to scale.
+- **Calls** are made by the computer. Those of dinosaurs are guesses.
+- **Colours for bee, viper and bat** are translations. The hare's fur is taken at 33 °C everywhere, an eagle's eye at four times ours.
+- **Read only in a page summary, not word for word:** parts of the bee, spider, tick and bird vision pages.
+
+### A–Z gallery and camouflage (T66)
 - **Homes in the finder** are the usual ones of an animal's group, not of each species. So a red wolf also turns up under ice and tundra.
 - **Letter animals** come from common building plans: the markhor has no twisted horns, the okapi no striped legs.
 - **Read only in a page summary, not word for word:** how fast a cuttlefish changes, its skin and eyes; hares that stay brown; masses of platypus and snow leopard.
@@ -652,6 +664,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 None are half-finished.
 - **Wildlife rooms:** `wildlife-institute.html`, `wild-room.js`, `wild-room-data.js`; `animal-locomotion.html`, `motion-room.js`, `motion-room-data.js`; both halls `room3d-animals.js` (living animals through `lll-creature3d.js`); sums `wild-sums.js` (`LLL_WILDSUM`). Pictures `assets/wild/`, `assets/motion/`; slots `wild-<id>.jpg`, `motion-<id>.jpg`.
 - **A–Z and camouflage rooms:** `animals-az.html`, `az-room.js`, `az-room-data.js`, hall `room3d-azhall.js`, finder `az-pages.js` with `az-find-data.js` (generated by `scripts/t54/build_azfind.cjs`); `animal-camouflage.html`, `camo-room.js`, `camo-room-data.js`, hall `room3d-camo.js`, sums `camo-sums.js`. Pictures `assets/azroom/` (taken from the hall itself), `assets/camo/`; slots `azroom-<id>.jpg`, `camo-<id>.jpg`. Do not run `qa/build-az-pages.py` again: it would overwrite the new page.
+- **Animal profile and senses:** `animal.html`, `specimen-room.js`, `specimen-room-data.js`, profile text `az-profile-t9b.js`, `az-life-data.js` (generated by `scripts/t54/build_azlife.py` from `qa/az/wikidata-life.json`, fetched by `scripts/t54/fetch_azlife.py`); `animal-senses.html`, `senses-room.js`, `senses-room-data.js`; both halls in `room3d-specimen.js`; calls in `zoo-sound.js`. Pictures `assets/specimen/`, `assets/senses/`; slots `specimen-<id>.jpg`, `senses-<id>.jpg`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -723,21 +736,21 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Animals A–Z rebuilt and one new room** (see T66 above): 51 picture cards, two lines in What's New.
-- **Finder:** Latin names, class, home and Red List as filters. One small file (`az-find-data.js`) loads at the first search; none of the 26 letter files is loaded for it.
-- **Animal profiles:** rows and sections without information are left out, also in the table of contents. Status chips now have enough contrast.
-- **Page builder:** it can keep an older tool inside a new page (`mount`) and add its style sheet (`css`). `room_full.js` can look at a hall in parts (`PART=0,14`).
+- **Animal Profile rebuilt and one new room** (see T67 above): 34 picture cards, two lines in What's New.
+- **New facts in the profiles** from Wikidata (`az-life-data.js`): who named the animal and when (1,748 years), adult weight (77, and for 56 males and females apart), wingspan (140), time in the womb (171) or egg (71), young at a time (253), weight at birth (158), longest life listed (183). A field without a value is left out.
+- **Old mistake fixed:** very small weights such as 1e-06 kg were shown like that and read wrongly by the size comparison, so a tick counted as about 3 kg. They are now in grams.
+- **“No Red List category on record”** no longer appears in any profile.
+- **Animal calls:** single call with a sound switch that is remembered. Hidden for animals without a call; among insects only those that sing or buzz have one.
 
 ## What was checked
-All on 28 Dec 2026, for the rooms of T66 (earlier batches passed the same list).
+All on 28 Dec 2026, for the rooms of T67 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Finder:** Panthera finds 19 animals, kakapo finds the Kakapo, 5 critically endangered amphibians; no letter file is requested at the start.
-- **Profiles:** seven very different animals opened; no empty row, no “not in the dataset”.
-- **Sums** tried against known values: Müller's formula of 1879; about a third more pale moths eaten gives 98 % black in 1895.
+- **All 2,720 animals** loaded: no unreadable weight, no “on record”.
+- **Five profiles** at both widths (tick, cricket, lion, snow leopard, Asian elephant): one main heading, no overflow, call hidden for the tick, sound switch remembered.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 345 pages after T65 at both widths, 0 problems; all gates passed.
-- **Every page after T66:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 346 pages after T66 at both widths, 0 problems; all gates passed.
+- **Every page after T67:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -749,7 +762,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief wing 03, Room 03 and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, the brief after Animals A–Z).
+0. **Start here:** brief Fossil Files (`qa/briefs/2026-12-25-every-room-briefs.md`, line 546).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

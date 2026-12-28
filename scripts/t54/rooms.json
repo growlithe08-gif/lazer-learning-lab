@@ -1528,5 +1528,73 @@
   "news": [
    "Camouflage, Mimicry and Warning Signals is new in the wildlife wing: hide animals on four kinds of ground, find the moth like a hungry bird, follow the black moths of Manchester, paint against the light and count how many fakes a warning can bear. With 25 cards and 7 people."
   ]
+ },
+ {
+  "f": "animal",
+  "wing": 3,
+  "after": "animal-camouflage",
+  "cast": [
+   "Keeper of the Specimens",
+   "white lab coat, goggles and a brass measuring tape",
+   "goggles",
+   "#e4dccb",
+   "#8a6a3a",
+   "pointer"
+  ],
+  "title": "Animal Profile",
+  "data": "specimen-room-data.js",
+  "script": "specimen-room.js",
+  "var": "LLL_SPECROOM",
+  "slot": "specimen",
+  "hook": "Linnaeus named 385 of the animals in our index. Who named yours?",
+  "sum": "A turning stage for any of 2,720 animals, its ladder of names from kingdom to species, a cube of water as heavy as it is, a dial for day and night and a gramophone that plays its call.",
+  "will": [
+   "Put any animal on the stage",
+   "Compare two of a kind",
+   "Hear its call"
+  ],
+  "art": [
+   "pedestal",
+   "frame",
+   "book",
+   "case"
+  ],
+  "news": [
+   "Animal Profile is now a hall: every one of 2,720 animals can stand on the stage, with its ladder of names, its weight beside a person and its call. New in the profiles: who named the animal and when, and for hundreds of them adult weight, time in the womb or egg, number of young, oldest known age and wingspan. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "animal-senses",
+  "wing": 3,
+  "after": "animal",
+  "cast": [
+   "Keeper of the Senses",
+   "midnight blue coat, goggles and a tuning flask",
+   "goggles",
+   "#23305a",
+   "#7fd0e0",
+   "flask"
+  ],
+  "title": "Sensory Worlds",
+  "data": "senses-room-data.js",
+  "script": "senses-room.js",
+  "var": "LLL_SENSES",
+  "slot": "senses",
+  "hook": "A flower is red for you. What colour is it for a bee?",
+  "sum": "One meadow through four animals, a bat and its echo, a fish in its own electric field, a robin with a compass in its head and a spider that listens with its legs.",
+  "will": [
+   "See a meadow as a bee does",
+   "Find a warm hare at night",
+   "Test who hears which tone"
+  ],
+  "art": [
+   "pedestal",
+   "flask",
+   "lamp",
+   "telescope"
+  ],
+  "news": [
+   "Sensory Worlds is new in the wildlife wing: one meadow through the senses of a bee, a viper and a bat, echoes to time, thirteen hearing ranges with a tone to play, a picture made of warmth, electric fish and robins with a compass. With 19 cards and 6 people."
+  ]
  }
 ]

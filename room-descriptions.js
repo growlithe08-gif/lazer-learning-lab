@@ -460,6 +460,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A bench on which four animals vanish into leaves, bark, sand or coral, two gazelles under a lamp, a ring of butterflies, a poison frog and a cuttlefish that changes its skin.",
     youWill: ["Hide four animals", "Find a moth on a tree", "Follow a hundred years of soot"]
   },
+  "animal.html": {
+    wing: 3, title: "Animal Profile",
+    summary: "A turning stage for any of 2,720 animals, its ladder of names from kingdom to species, a cube of water as heavy as it is, a dial for day and night and a gramophone that plays its call.",
+    youWill: ["Put any animal on the stage", "Compare two of a kind", "Hear its call"]
+  },
+  "animal-senses.html": {
+    wing: 3, title: "Sensory Worlds",
+    summary: "One meadow through four animals, a bat and its echo, a fish in its own electric field, a robin with a compass in its head and a spider that listens with its legs.",
+    youWill: ["See a meadow as a bee does", "Find a warm hare at night", "Test who hears which tone"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

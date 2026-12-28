@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Animal Profile is now a hall: every one of 2,720 animals can stand on the stage, with its ladder of names, its weight beside a person and its call. New in the profiles: who named the animal and when, and for hundreds of them adult weight, time in the womb or egg, number of young, oldest known age and wingspan. Models are toy-style and not 1:1 with real life.",
+      "Sensory Worlds is new in the wildlife wing: one meadow through the senses of a bee, a viper and a bat, echoes to time, thirteen hearing ranges with a tone to play, a picture made of warmth, electric fish and robins with a compass. With 19 cards and 6 people.",
       "Animals A–Z is now a round gallery with 26 letter alcoves and an animal in each. The finder for all 2,720 animals also knows Latin names and sorts by class, home and Red List status. Profiles leave out what is not known. Models are toy-style and not 1:1 with real life.",
       "Camouflage, Mimicry and Warning Signals is new in the wildlife wing: hide animals on four kinds of ground, find the moth like a hungry bird, follow the black moths of Manchester, paint against the light and count how many fakes a warning can bear. With 25 cards and 7 people.",
       "The Wildlife Institute has a Conservation Pavilion next to the walkable zoo: ten herds year by year, a test for the Red List, a forest cut into pieces, frogs to count by marking them, and few founders over many generations. With 24 cards. Models are toy-style and not 1:1 with real life.",

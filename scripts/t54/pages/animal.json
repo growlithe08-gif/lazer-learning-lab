@@ -1,0 +1,53 @@
+{
+ "p": "sp",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Animal Profile",
+ "desc": "Put any of 2,720 animals on the stage: its Latin name and who gave it, its place in the tree of life, its weight beside a person, its call, when it is awake, and a comparison with another of its class.",
+ "lede": "One stage, 2,720 animals. Type a name, or let chance decide.",
+ "sections": [
+  [
+   "whole",
+   "The whole profile",
+   "",
+   ""
+  ],
+  [
+   "versus",
+   "Two of a kind",
+   "Only what has been measured for both.",
+   "Values from Wikidata, each with a source there. A weight is that of an adult."
+  ]
+ ],
+ "mount": [
+  [
+   "whole",
+   "az-profile"
+  ]
+ ],
+ "css": [
+  "az.css"
+ ],
+ "find": "Try Linnaeus, egg, night or type",
+ "made": "All animals are shown at about the same size; only the two cubes of water are true to scale. The bodies come from two dozen building plans, and most coats have a likely colour, not a certain one. The call is made by the computer.",
+ "read": "28 December 2026; the index 9 to 11 December 2026",
+ "next": [
+  [
+   "animals-az",
+   "Animals A–Z"
+  ],
+  [
+   "animal-senses",
+   "Sensory Worlds"
+  ],
+  [
+   "animals",
+   "The walkable zoo"
+  ]
+ ],
+ "data": "world-map-data.js\"></script><script defer src=\"az-index.js\"></script><script defer src=\"az-ui.js\"></script><script defer src=\"az-taxa.js\"></script><script defer src=\"az-life-data.js\"></script><script defer src=\"az-profile-t9b.js\"></script><script defer src=\"az-pages.js\"></script><script defer src=\"zoo-sound.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"specimen-room-data.js",
+ "scene": "room3d-specimen.js",
+ "script": "specimen-room.js"
+}

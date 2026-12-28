@@ -53,10 +53,10 @@
   /* ---------- profile page ---------- */
   var prof = document.getElementById('az-profile');
   if (prof) {
-    var m = /[?&]a=([^&]+)/.exec(location.search), slug = m ? decodeURIComponent(m[1]) : '';
+    var m = /[?&]a=([^&]+)/.exec(location.search), slug = m ? decodeURIComponent(m[1]) : 'snow-leopard';
     function show(r) {
       if (!r) { prof.innerHTML = '<p class="az-muted">That animal is not in the index. <a href="animals-az.html">Browse the A–Z</a>.</p>'; return; }
-      prof.innerHTML = U.profile(r);
+      prof.innerHTML = U.profile(r); if (window.LLL_SPECIMEN) window.LLL_SPECIMEN(r); else window.LLL_AZ_NOW = r;
       document.title = r.n + ' — Animal profile — Lazer Learning Lab';
       var d = document.querySelector('meta[name=description]'); if (d) d.setAttribute('content', r.n + ': ' + r.lb + '. Diet, activity, lifespan, weight, conservation status and range, with a world map. Part of the Lazer Learning Lab animal A–Z.');
       // previous / next in the letter
@@ -68,6 +68,6 @@
       nav += '<section class="az-rel"><h3>More ' + esc(r.lb.toLowerCase()) + ' animals</h3><div class="az-grid">' + rel.map(function (x) { return '<a class="az-cardlink" href="animal.html?a=' + encodeURIComponent(x[0]) + '"><b>' + esc(x[1]) + '</b><span>' + esc((cats[x[2]] || {}).l || '') + '</span></a>'; }).join('') + '</div></section>';
       prof.insertAdjacentHTML('beforeend', nav);
     }
-    if (!slug) show(null); else U.find(slug, show);
+    window.LLL_AZ_SHOW = show; U.find(slug, show);
   }
 })();
