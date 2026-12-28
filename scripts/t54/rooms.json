@@ -1264,5 +1264,69 @@
   "news": [
    "Phase Transitions, Latent Heat and Supercooling is new next to Heat Capacities: heat a kilogram of water or carbon dioxide at different pressures, walk over the map of states, boil water on a mountain, wake a supercooled liquid and watch a border vanish. With 15 cards and 7 people."
   ]
+ },
+ {
+  "f": "phys-thermal-conductivity",
+  "cast": [
+   "Keeper of the Rods",
+   "grey lab coat, goggles and a copper rod",
+   "goggles",
+   "#59616c",
+   "#c79a4e",
+   "wrench"
+  ],
+  "title": "Thermal Conductivity",
+  "data": "conduct-room-data.js",
+  "script": "conduct-room.js",
+  "var": "LLL_CONDUCT",
+  "slot": "conduct",
+  "hook": "Copper and wood have lain on the same table all night. Which one is colder?",
+  "sum": "Seven rods in a hot bath that drop their wax, two hands on two blocks, electrons and waves that carry heat, a wall cut open and a flower above a flame.",
+  "will": [
+   "Touch any two of 19 materials",
+   "Build a warm wall",
+   "See who carries the heat"
+  ],
+  "art": [
+   "pedestal",
+   "flask",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "Thermal Conductivity is rebuilt as a hall of slate and brass: touch any two of 19 materials, watch wax fall from seven rods, build a wall layer by layer, see electrons and waves carry heat, with 30 cards and 8 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "superfluidity",
+  "cast": [
+   "Keeper of the Cold",
+   "blue coat, thick scarf and a silver flask",
+   "scarf",
+   "#2a4468",
+   "#9fc4f0",
+   "flask"
+  ],
+  "title": "Superfluidity, Cryogenics and Absolute Zero",
+  "data": "cold-room-data.js",
+  "script": "cold-room.js",
+  "var": "LLL_COLD",
+  "slot": "cold",
+  "hook": "A cup of helium empties itself, all alone. How cold must it be?",
+  "sum": "A cryostat cut open, a fountain of helium, a cup that empties itself, a ladder from a warm room to a billionth of a kelvin, and a cloud of atoms held by light.",
+  "will": [
+   "Climb down to a billionth of a kelvin",
+   "Make helium superfluid with a pump",
+   "Turn atoms into one"
+  ],
+  "art": [
+   "pedestal",
+   "flask",
+   "telescope",
+   "chalkboard"
+  ],
+  "news": [
+   "Superfluidity, Cryogenics and Absolute Zero is new next to Thermal Conductivity: a ladder from room temperature to 38 millionths of a millionth of a kelvin, helium that climbs out of its cup, a fountain, atoms held by light and the point where they become one. With 18 cards and 10 people."
+  ]
  }
 ]

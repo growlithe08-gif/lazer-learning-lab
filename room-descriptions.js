@@ -420,6 +420,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A relief map of ice, water and steam, a tube in which the border between liquid and gas vanishes, melting ice, a liquid that freezes at a touch, and dry ice.",
     youWill: ["Heat a kilogram of ice to steam", "Find the point where all three states meet", "Wake a supercooled liquid"]
   },
+  "phys-thermal-conductivity.html": {
+    wing: 2, title: "Thermal Conductivity",
+    summary: "Seven rods in a hot bath that drop their wax, two hands on two blocks, electrons and waves that carry heat, a wall cut open and a flower above a flame.",
+    youWill: ["Touch any two of 19 materials", "Build a warm wall", "See who carries the heat"]
+  },
+  "superfluidity.html": {
+    wing: 2, title: "Superfluidity, Cryogenics and Absolute Zero",
+    summary: "A cryostat cut open, a fountain of helium, a cup that empties itself, a ladder from a warm room to a billionth of a kelvin, and a cloud of atoms held by light.",
+    youWill: ["Climb down to a billionth of a kelvin", "Make helium superfluid with a pump", "Turn atoms into one"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

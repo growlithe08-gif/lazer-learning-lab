@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Thermal Conductivity is rebuilt as a hall of slate and brass: touch any two of 19 materials, watch wax fall from seven rods, build a wall layer by layer, see electrons and waves carry heat, with 30 cards and 8 people. Models are toy-style and not 1:1 with real life.",
+      "Superfluidity, Cryogenics and Absolute Zero is new next to Thermal Conductivity: a ladder from room temperature to 38 millionths of a millionth of a kelvin, helium that climbs out of its cup, a fountain, atoms held by light and the point where they become one. With 18 cards and 10 people.",
       "Heat Capacities is rebuilt as a hall of slate and copper: the same heat for any two of 23 substances, the curve of Debye with real measurements, dancing gas molecules, hot metal in cold water, 31 cards and 9 people. Models are toy-style and not 1:1 with real life.",
       "Phase Transitions, Latent Heat and Supercooling is new next to Heat Capacities: heat a kilogram of water or carbon dioxide at different pressures, walk over the map of states, boil water on a mountain, wake a supercooled liquid and watch a border vanish. With 15 cards and 7 people.",
       "Refractive Indices is rebuilt as a dark round hall: a bench for any two of 21 measured materials, trapped light, a prism, the fire of gems, crystals that show everything twice, a race of light, 33 cards and 10 people. The indices come from published measurements. Models are toy-style and not 1:1 with real life.",

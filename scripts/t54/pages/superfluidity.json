@@ -1,0 +1,48 @@
+{
+ "p": "sf",
+ "title": "Superfluidity, Cryogenics and Absolute Zero",
+ "desc": "Down the ladder of cold: liquid nitrogen, helium that climbs out of its cup, atoms held by light, and a limit that nobody can ever reach.",
+ "lede": "There is no upper limit to heat that you will ever meet, but there is a lowest temperature. How close have people come, and what happens on the way?",
+ "sections": [
+  [
+   "pump",
+   "Cool helium with a pump",
+   "Take away the vapour, and the liquid cools itself.",
+   "Pressures from the reference equation for helium-4."
+  ],
+  [
+   "steps",
+   "Steps towards zero",
+   "Take away the same share again and again.",
+   ""
+  ],
+  [
+   "atoms",
+   "When atoms become one",
+   "A cloud of rubidium in a trap.",
+   "The simple sum for an even gas without forces between the atoms. Real traps differ a little."
+  ],
+  [
+   "ways",
+   "How far does each method go?",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try helium, laser, record or Bose",
+ "made": "The film on the cup is drawn a hundred thousand times too thick, and the atoms as well. The fountain and the drops only show the idea.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "phys-thermal-conductivity",
+   "Thermal Conductivity"
+  ],
+  [
+   "phase-transitions",
+   "Phase Transitions, Latent Heat and Supercooling"
+  ]
+ ],
+ "data": "cold-sums.js\"></script><script defer src=\"cold-room-data.js",
+ "scene": "room3d-conduct.js",
+ "script": "cold-room.js"
+}

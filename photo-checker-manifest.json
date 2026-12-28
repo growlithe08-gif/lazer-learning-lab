@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T13:20:59.000Z",
+ "generatedAt": "2026-12-28T13:48:00.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17917,
+  "required": 17965,
   "found": 0,
-  "missing": 17917,
+  "missing": 17965,
   "invalid": 0,
   "planned": 0
  },
@@ -494,6 +494,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Superfluidity, Cryogenics and Absolute Zero": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
+   "invalid": 0,
+   "planned": 0
+  },
   "Telescopes in Space": {
    "total": 17,
    "found": 0,
@@ -561,6 +568,13 @@
    "total": 33,
    "found": 0,
    "missing": 33,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Thermal Conductivity": {
+   "total": 30,
+   "found": 0,
+   "missing": 30,
    "invalid": 0,
    "planned": 0
   },
@@ -224093,6 +224107,630 @@
    "status": "missing",
    "acceptedPaths": [
     "phases-fish.jpg"
+   ]
+  },
+  {
+   "path": "conduct-diamond.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Diamond (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-diamond.jpg"
+   ]
+  },
+  {
+   "path": "conduct-silver.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Silver (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-silver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-silver.jpg"
+   ]
+  },
+  {
+   "path": "conduct-copper.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Copper (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-copper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-copper.jpg"
+   ]
+  },
+  {
+   "path": "conduct-gold.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Gold (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-gold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-gold.jpg"
+   ]
+  },
+  {
+   "path": "conduct-aluminium.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Aluminium (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-aluminium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-aluminium.jpg"
+   ]
+  },
+  {
+   "path": "conduct-iron.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Iron (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-iron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-iron.jpg"
+   ]
+  },
+  {
+   "path": "conduct-steel.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Stainless steel (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-steel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-steel.jpg"
+   ]
+  },
+  {
+   "path": "conduct-titanium.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Titanium (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-titanium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-titanium.jpg"
+   ]
+  },
+  {
+   "path": "conduct-silicon.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Silicon (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-silicon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-silicon.jpg"
+   ]
+  },
+  {
+   "path": "conduct-alumina.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Alumina (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-alumina.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-alumina.jpg"
+   ]
+  },
+  {
+   "path": "conduct-graphene.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Graphene (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-graphene.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-graphene.jpg"
+   ]
+  },
+  {
+   "path": "conduct-tube.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Carbon nanotube (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-tube.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-tube.jpg"
+   ]
+  },
+  {
+   "path": "conduct-granite.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Granite (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-granite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-granite.jpg"
+   ]
+  },
+  {
+   "path": "conduct-concrete.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Concrete (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-concrete.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-concrete.jpg"
+   ]
+  },
+  {
+   "path": "conduct-glass.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Window glass (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-glass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-glass.jpg"
+   ]
+  },
+  {
+   "path": "conduct-brick.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Brick (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-brick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-brick.jpg"
+   ]
+  },
+  {
+   "path": "conduct-oak.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Oak (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-oak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-oak.jpg"
+   ]
+  },
+  {
+   "path": "conduct-board.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Plasterboard (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-board.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-board.jpg"
+   ]
+  },
+  {
+   "path": "conduct-cork.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Cork (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-cork.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-cork.jpg"
+   ]
+  },
+  {
+   "path": "conduct-foam.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Polystyrene foam (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-foam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-foam.jpg"
+   ]
+  },
+  {
+   "path": "conduct-mineral.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Mineral wool (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-mineral.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-mineral.jpg"
+   ]
+  },
+  {
+   "path": "conduct-aerogel.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Aerogel (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-aerogel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-aerogel.jpg"
+   ]
+  },
+  {
+   "path": "conduct-water.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Water (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-water.jpg"
+   ]
+  },
+  {
+   "path": "conduct-ethanol.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Ethanol (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-ethanol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-ethanol.jpg"
+   ]
+  },
+  {
+   "path": "conduct-gases.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Gases (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-gases.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-gases.jpg"
+   ]
+  },
+  {
+   "path": "conduct-law.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Fourier’s law (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-law.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-law.jpg"
+   ]
+  },
+  {
+   "path": "conduct-carriers.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Three ways to pass heat on (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-carriers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-carriers.jpg"
+   ]
+  },
+  {
+   "path": "conduct-pair.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Heat and electricity go together (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-pair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-pair.jpg"
+   ]
+  },
+  {
+   "path": "conduct-feel.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "Why metal feels cold (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-feel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-feel.jpg"
+   ]
+  },
+  {
+   "path": "conduct-uvalue.jpg",
+   "section": "Thermal Conductivity",
+   "subject": "R and U (one photograph, this subject only)",
+   "exhibit": "Thermal Conductivity",
+   "folder": "(site root)",
+   "filename": "conduct-uvalue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "conduct-uvalue.jpg"
+   ]
+  },
+  {
+   "path": "cold-zero.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Absolute zero (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-zero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-zero.jpg"
+   ]
+  },
+  {
+   "path": "cold-law.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Why zero cannot be reached (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-law.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-law.jpg"
+   ]
+  },
+  {
+   "path": "cold-nitrogen.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Liquid nitrogen (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-nitrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-nitrogen.jpg"
+   ]
+  },
+  {
+   "path": "cold-flask.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "The vacuum flask (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-flask.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-flask.jpg"
+   ]
+  },
+  {
+   "path": "cold-helium.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Liquid helium (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-helium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-helium.jpg"
+   ]
+  },
+  {
+   "path": "cold-resist.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Electricity without resistance (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-resist.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-resist.jpg"
+   ]
+  },
+  {
+   "path": "cold-super.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Superfluid helium (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-super.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-super.jpg"
+   ]
+  },
+  {
+   "path": "cold-two.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Two liquids in one (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-two.jpg"
+   ]
+  },
+  {
+   "path": "cold-fountain.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "The fountain (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-fountain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-fountain.jpg"
+   ]
+  },
+  {
+   "path": "cold-film.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "The cup that empties itself (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-film.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-film.jpg"
+   ]
+  },
+  {
+   "path": "cold-sound.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Heat that travels like sound (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-sound.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-sound.jpg"
+   ]
+  },
+  {
+   "path": "cold-three.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Helium-3 (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-three.jpg"
+   ]
+  },
+  {
+   "path": "cold-mixer.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "The dilution refrigerator (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-mixer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-mixer.jpg"
+   ]
+  },
+  {
+   "path": "cold-laser.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Cooling with light (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-laser.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-laser.jpg"
+   ]
+  },
+  {
+   "path": "cold-blow.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Like blowing on soup (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-blow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-blow.jpg"
+   ]
+  },
+  {
+   "path": "cold-bec.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "Bose–Einstein condensate (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-bec.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-bec.jpg"
+   ]
+  },
+  {
+   "path": "cold-record.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "The cold record (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-record.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-record.jpg"
+   ]
+  },
+  {
+   "path": "cold-use.jpg",
+   "section": "Superfluidity, Cryogenics and Absolute Zero",
+   "subject": "What great cold is good for (one photograph, this subject only)",
+   "exhibit": "Superfluidity, Cryogenics and Absolute Zero",
+   "folder": "(site root)",
+   "filename": "cold-use.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cold-use.jpg"
    ]
   },
   {

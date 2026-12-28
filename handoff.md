@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T62.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T62.zip` or later (28 Dec 2026). `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T62): Heat Capacities** (Wing 02, Room 37), rebuilt in place, **and the new Phase Transitions, Latent Heat and Supercooling** (Room 38). **Next in the queue:** Thermal Conductivity and its companion room on superfluidity, cryogenics and absolute zero (brief wing 02, Room 09), then the remaining room briefs.
+**Finished in this batch (T63): Thermal Conductivity** (Wing 02, Room 39), rebuilt in place, **and the new Superfluidity, Cryogenics and Absolute Zero** (Room 40). **Next in the queue:** Elements in Earth's Crust and its companion room on Goldschmidt's classification and ore deposits (brief wing 02, Room 10), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -43,6 +43,7 @@ A museum website for students and families that feels made by a professional stu
 | T60 | **Units of Measurement:** a round limestone vault with the Kibble balance in the middle and seven plinths; a web from constants to units, a tool that takes any of the 22 named units apart or builds a new one, the two steps of the Kibble balance, 24 prefixes, a converter for 12 units beside the SI, full tables, 22 cards and 10 people. New: **Dimensional Analysis and Unit Conversion Failures:** two units on one beam, a formula checker, the Mars probe day by day, the fuel sum of Flight 143, dimensionless groups from any set of quantities, smooth or swirling flow, 15 cards and 7 people. |
 | T61 | **Refractive Indices:** a dark round hall; a bench for any two of 21 materials and empty space with bending, trapped light and the angle without glare, how much is reflected, a prism of 11 materials with its true spread of colours, the fire of gems, five crystals that show everything twice, a race of light, measured lists, 33 cards and 10 people. New: **Metamaterials, Cloaking and Negative Refraction:** glass against a made material with a negative index, tuning a split ring, how small the pieces must be, a flat lens, a cloak to switch on and off, 16 cards and 7 people. |
 | T62 | **Heat Capacities:** the same heat for any two of 23 substances, by kilogram or by mole; the Debye and Einstein curves with real measurements for nine solids; six gases from 40 to 1,000 K; hot metal in cold water; Joule’s falling weight; full lists, 31 cards and 9 people. New: **Phase Transitions, Latent Heat and Supercooling:** heating a kilogram of water or carbon dioxide at up to five pressures, the map of states for both, heat of melting and boiling for 11 substances, supercooled water, boiling on a mountain, the vanishing border in a sealed tube, 15 cards and 7 people. |
+| T63 | **Thermal Conductivity:** touch any two of 19 materials at any temperature, heat through a slab, a wall built from ten kinds of layers, wax on seven rods, heat against electricity, full lists, 30 cards and 8 people. New: **Superfluidity, Cryogenics and Absolute Zero:** a ladder from 300 K to 38 pK, helium cooled by a pump, steps that never reach zero, a cloud of rubidium that becomes one, ways of cooling, 18 cards and 10 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -54,6 +55,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **The Vasa (Room 34):** the brief lists it as a unit mix-up; the uneven rulers were real but did not sink it. The room says so.
 - **Leap second (Room 33):** the brief calls it a debate; its end was settled on 15 October 2026. The room shows the decision.
 - **Dulong and Petit (Room 37):** Wikipedia gives 1839 and 1819; 1819 is used.
+- **Diamond's conductivity (Room 39):** Wikipedia's pages give 895 to 1,350, 1,000 and 2,200 for natural stones. The tool uses 1,000; the card names the higher values.
+- **The cold record (Room 40):** 38 picokelvin at Bremen is dated 2018 in one place and 2021 in another. The room gives no year.
+- **Liquid nitrogen, mercury and helium:** some pages differ by a few hundredths of a kelvin. The room rounds.
 - **NIST, BIPM and the Particle Data Group:** their sites cannot be reached from here. Public copies of their tables are used where they exist, otherwise Wikipedia.
 - **Offered, not done without a word from you:** Crimea on the older world maps; the names in Constitutions in Force that link to flag pictures.
 
@@ -75,7 +79,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **64 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **66 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -109,7 +113,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 06 ✅ Units of Measurement (`phys-si-units.html`) · ✅ Dimensional Analysis & Unit Conversion Failures (`dimensional-analysis.html`)
 - 07 ✅ Refractive Indices (`phys-refractive-indices.html`) · ✅ Metamaterials, Cloaking & Negative Refraction (`metamaterials.html`)
 - 08 ✅ Heat Capacities (`phys-heat-capacities.html`) · ✅ Phase Transitions, Latent Heat & Supercooling (`phase-transitions.html`)
-- 09 ⬜ Thermal Conductivity · ⬜ Superfluidity, Cryogenics & Absolute Zero
+- 09 ✅ Thermal Conductivity (`phys-thermal-conductivity.html`) · ✅ Superfluidity, Cryogenics & Absolute Zero (`superfluidity.html`)
 - 10 ⬜ Elements in Earth's Crust · ⬜ Goldschmidt Geochemical Classification & Ore Deposits
 
 **Brief wing 03**
@@ -390,7 +394,14 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: heat and phase transitions (T62)
+### Latest batch: conduction and cold (T63)
+- **Where the numbers come from:** conductivities of metals and crystals from Wikipedia's list, building materials from the ASHRAE tables in the Python package "ht", density and heat capacity from the CRC Handbook, gases and liquids from "CoolProp". NIST could not be reached.
+- **Simple sums:** touch assumes perfect contact and skin as one thick layer at 33 °C; the rods lose heat evenly to the air; the wall uses the usual values for still air. In the hall slow rods are shown warming faster than they would.
+- **Not included from the brief:** engine oil and liquid mercury have no card of their own (no dependable value at hand); wood along the grain and graphite in two directions are not shown for the same reason.
+- **Helium below 2.18 K:** the reference table ends there, so the pumping tool shows only that it is superfluid.
+- **Read only in a page summary, not word for word:** natural and enriched diamond (2,200 and 3,320), titanium, graphene on a support, aerogel on Mars rovers, negative temperatures.
+
+### heat and phase transitions (T62)
 - **Where the numbers come from:** the NIST websites could not be reached. The values are from the CRC Handbook and the NIST-JANAF tables of 1998 as contained in the public Python package "chemicals", and from the reference equations in "CoolProp". The texts rest on Wikipedia, read on 28 December, and one date on Wikidata.
 - **One Debye temperature does not fit everywhere:** for diamond at room temperature the curve gives 4.1 and the measurement 6.1. The room shows both and says so. The Debye temperatures were read only in a page summary.
 - **Two years for one law:** Wikipedia's page on Dulong and Petit says 1839 at the top and 1819 below. The room uses 1819, like the brief and the page on Dulong.
@@ -605,6 +616,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Files we are working on now
 None are half-finished.
+- **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
 - **Refraction rooms:** `phys-refractive-indices.html`, `refraction-room.js`, `refraction-room-data.js`; `metamaterials.html`, `metamaterials-room.js`, `metamaterials-room-data.js`; both halls `room3d-refraction.js`; sums for both `optics-sums.js` (`LLL_OPTSUM`); measured indices `optics-media-data.js` (generated: `python3 -I scripts/t54/build_optics.py <download folder>`). Pictures `assets/refraction/`, `assets/metamaterials/`; slots `refraction-<id>.jpg`, `metamaterials-<id>.jpg`. `phys-refractive-indices-data.js` holds the older list of 67 materials; the page and the quiz use it: keep it.
 - **Units rooms:** `phys-si-units.html`, `units-room.js`, `si-room-data.js`; `dimensional-analysis.html`, `dimensions-room.js`, `dimensions-room-data.js`; both halls `room3d-units.js`; sums for both `si-sums.js` (`LLL_SISUM`: exponents, chains, prefixes, dimensionless groups). Pictures `assets/si/`, `assets/dimensions/`; slots `si-<id>.jpg`, `dimensions-<id>.jpg`. `phys-si-units-data.js` is no longer used by the page but still feeds the quiz: keep it.
@@ -674,17 +686,17 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Heat Capacities rebuilt and one new room** (see T62 above): 46 picture cards, 16 people, two lines in What's New.
-- **Reference tables:** `heat-tables-data.js` holds CRC and JANAF values and the borders of water and carbon dioxide, made by `scripts/t54/build_heat.py`.
-- **An old slip corrected:** the list of building materials ended with a repeated header row ("Substance, Phase"). It is gone.
+- **Thermal Conductivity rebuilt and one new room** (see T63 above): 48 picture cards, 18 people, two lines in What's New.
+- **New tools for every later room:** `qa/tools/room_full.js` (page, hall and stillness checks with pictures) and `qa/tools/sheet.py` (contact sheet).
+- **Ledger:** a kitchen brief that also begins with "Thermal Conductivity" is no longer ticked by mistake.
 
 ## What was checked
 All on 28 Dec 2026.
-- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide. One script error (a hidden pressure button) was found and fixed.
-- **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages. Under reduced motion every exhibit stands still. The freezing liquid and the vanishing line were watched in action.
-- **Sums** tried against known values: water 4,184 J/(kg·K) at 20 °C, boiling at 100 °C at sea level and 70 °C on Mount Everest, dry ice at −78.5 °C, heat of melting 334 and of boiling 2,256 kJ/kg, the cold limit of the Debye curve, state of water and carbon dioxide at 14 points.
-- **Search** finds cards by symbol (Cu), birth name (Debije) and use (coffee). **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** 341 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,111 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
+- **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
+- **Sums** tried against known values: pull on the skin for copper, aluminium, concrete, water, cork and steel against a published table; helium boiling at 4.22 K; the condensate of rubidium near 190 nK.
+- **Search, names audit and slot check:** nothing new, 0 leaks.
+- **Every page:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -696,7 +708,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief wing 02, Room 09: Thermal Conductivity and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 437).
+0. **Start here:** brief wing 02, Room 10: Elements in Earth's Crust and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 459).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

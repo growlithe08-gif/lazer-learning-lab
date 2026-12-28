@@ -1,0 +1,54 @@
+{
+ "p": "tc",
+ "title": "Thermal Conductivity",
+ "desc": "Why copper feels colder than wood although both are equally warm. Touch two materials, build a wall, melt wax on seven rods and find out who carries the heat.",
+ "lede": "A metal spoon in hot tea burns your fingers, a wooden one does not. How fast does warmth travel, and what carries it?",
+ "sections": [
+  [
+   "slab",
+   "Through a slab",
+   "How much heat gets through, hour after hour?",
+   "For the two materials chosen on the desk above."
+  ],
+  [
+   "house",
+   "Build a wall",
+   "Stack layers and watch the temperature inside the wall.",
+   "With thin still air on both sides, as builders reckon it: 0.13 inside, 0.04 outside. The air gap counts as 0.17."
+  ],
+  [
+   "wax",
+   "Wax on seven rods",
+   "How far does the warmth get before the air takes it?",
+   "Worked out for thin rods in air."
+  ],
+  [
+   "twins",
+   "Heat and electricity",
+   "Two abilities, one cause.",
+   ""
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try silver, aerogel, wood or fourier",
+ "made": "The skin is taken as one thick, even layer at 33 °C, touching perfectly. In the hall the slow rods are shown faster than they would really warm up.",
+ "read": "28 December 2026; the older list 22 December 2026",
+ "next": [
+  [
+   "superfluidity",
+   "Superfluidity, Cryogenics and Absolute Zero"
+  ],
+  [
+   "phys-heat-capacities",
+   "Heat Capacities"
+  ]
+ ],
+ "data": "cold-sums.js\"></script><script defer src=\"phys-thermal-conductivity-data.js\"></script><script defer src=\"conduct-room-data.js",
+ "scene": "room3d-conduct.js",
+ "script": "conduct-room.js"
+}

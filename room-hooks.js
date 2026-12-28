@@ -261,6 +261,7 @@ window.LLL_ROOM_HOOKS = {
 "stage-longest-broadway.html": "The Phantom of the Opera played 13,981 times on Broadway. Which running show is closest?",
 "stellar-spectra.html": "Hidden in every star’s light is a pattern of dark lines, like a bar code. What does it give away?",
 "street-food.html": "A noodle dish from a hawker stall is done in a minute. What has to be ready before the fire is lit?",
+"superfluidity.html": "A cup of helium empties itself, all alone. How cold must it be?",
 "tech-best-selling-phones.html": "Two plain Nokia phones each sold more than 250 million. Which smartphone comes closest?",
 "tech-game-consoles.html": "The PlayStation 2 sold 160 million units and the Nintendo Switch 157.2 million. Which consoles come next?",
 "tech-largest-companies.html": "Apple took in US$416.2 billion in the 2026 list. Which tech company made the biggest profit?",
