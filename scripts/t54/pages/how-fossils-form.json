@@ -1,0 +1,50 @@
+{
+ "p": "tf",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "How Fossils Form",
+ "desc": "Let a fish die in five different places and see what is left. Work out how long mud takes to cover a dinosaur, read four atomic clocks, and visit the places where even feathers and jellyfish lasted.",
+ "lede": "Nearly everything that dies disappears. What has to happen so that something is still there after a hundred million years?",
+ "sections": [
+  [
+   "cover",
+   "How long until it is covered?",
+   "Bones need cover before they crumble.",
+   "Simple sum: height divided by mud each year. Real mud comes in bursts and is pressed flat later."
+  ],
+  [
+   "clock",
+   "Clocks in the rock",
+   "Every clock is good for its own span of time.",
+   "Half-lives: 5,730 years, 0.7, 1.3 and 4.5 billion years."
+  ],
+  [
+   "places",
+   "Where even soft things last",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try amber, footprints, uranium or Anning",
+ "made": "The steps on the desk are our own simple picture: nobody can say to the week when a bone breaks. The fish, the feathered animal in the slab and the calf are toy models. Colours of the layers are chosen so that you can tell them apart.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "fossils",
+   "Fossil Files"
+  ],
+  [
+   "ore-deposits",
+   "How Ores Form"
+  ],
+  [
+   "animal-senses",
+   "Sensory Worlds"
+  ]
+ ],
+ "data": "lll-creature3d.js\"></script><script defer src=\"tapho-room-data.js",
+ "scene": "room3d-fossils.js",
+ "script": "tapho-room.js"
+}

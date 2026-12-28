@@ -161,6 +161,7 @@ window.LLL_ROOM_HOOKS = {
 "hanukkah.html": "Counting the shammash, 44 candles are lit over the eight nights of Hanukkah. Why is one light set apart from the others?",
 "history-periods.html": "While the Western Roman Empire fell, the Gupta Empire flourished in India. What else was happening at the same time?",
 "holi.html": "The night before Holi is Holika Dahan, when bonfires are lit. Who was Holika, and what does the bonfire stand for?",
+"how-fossils-form.html": "What has to happen so that a feather lasts 125 million years?",
 "in-memoriam.html": "A memorial is a record of a life's work. Whom do we remember this year, and why?",
 "innovation.html": "Paper reached Europe more than a thousand years after it was invented in China. How do inventions travel?",
 "interdisciplinary-lab.html": "The same mathematics describes waves in the sea, in sound and in light. Where else do the sciences meet?",

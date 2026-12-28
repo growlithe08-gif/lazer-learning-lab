@@ -1,0 +1,71 @@
+{
+ "p": "ff",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Fossil Files",
+ "desc": "269 fossils from the first soft creatures to the Ice Age: search by name, country or rock, travel through thirteen layers, compare lengths with a person, see where they were found, and dig with a brush.",
+ "lede": "Bones, shells, leaves and footprints from 600 million years. Pick a layer, or start with a name.",
+ "sections": [
+  [
+   "file",
+   "The open file",
+   "",
+   ""
+  ],
+  [
+   "files",
+   "All 269 files",
+   "Two keys: what it is called, and where it lay.",
+   ""
+  ],
+  [
+   "size",
+   "How long was it?",
+   "",
+   "Lengths from Wikipedia and Wikidata. Many are estimates from parts of a skeleton."
+  ],
+  [
+   "where",
+   "Where they were found",
+   "Tap a dot to open its file.",
+   "Dots are the places of the finds as given in our files."
+  ],
+  [
+   "dig",
+   "The digging site",
+   "Sweep the soil away with the brush.",
+   ""
+  ]
+ ],
+ "mount": [
+  [
+   "dig",
+   "fossil-dig"
+  ]
+ ],
+ "css": [
+  "fossil-dig.css"
+ ],
+ "find": "Try Iguanodon, Marsh, weight or upside down",
+ "made": "The skeleton in the hall is a general hunter on two legs, not a copy of one find. The chosen animal comes from a few building plans, and its colours are invented. We give no weights, because estimates for one and the same animal differ too much.",
+ "read": "28 December 2026; the files on earlier dates in December 2026",
+ "next": [
+  [
+   "how-fossils-form",
+   "How Fossils Form"
+  ],
+  [
+   "animal",
+   "Animal Profile"
+  ],
+  [
+   "phys-crust-elements",
+   "Elements in Earth’s Crust"
+  ]
+ ],
+ "data": "world-map-data.js\"></script><script defer src=\"zoo-500-profile.js\"></script><script defer src=\"fossil-sprites.js\"></script><script defer src=\"lll-blender-models.js\"></script><script defer src=\"fossil-life-data.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"fossil-room-data.js\"></script><script defer src=\"fossil-dig.js",
+ "scene": "room3d-fossils.js",
+ "script": "fossil-room.js"
+}

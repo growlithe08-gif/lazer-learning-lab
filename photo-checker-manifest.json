@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T15:14:50.000Z",
+ "generatedAt": "2026-12-28T15:45:25.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18148,
+  "required": 18186,
   "found": 0,
-  "missing": 18148,
+  "missing": 18186,
   "invalid": 0,
   "planned": 0
  },
@@ -200,6 +200,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Fossil Files": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
+   "invalid": 0,
+   "planned": 0
+  },
   "Fossils": {
    "total": 269,
    "found": 0,
@@ -274,6 +281,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "How Fossils Form": {
+   "total": 20,
+   "found": 0,
+   "missing": 20,
    "invalid": 0,
    "planned": 0
   },
@@ -227166,6 +227180,500 @@
    "status": "missing",
    "acceptedPaths": [
     "senses-whiskers.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-tail.jpg",
+   "section": "Fossil Files",
+   "subject": "The head on the tail (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-tail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-tail.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-thumb.jpg",
+   "section": "Fossil Files",
+   "subject": "The thumb on the nose (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-thumb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-thumb.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-upside.jpg",
+   "section": "Fossil Files",
+   "subject": "Upside down and back to front (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-upside.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-upside.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-three.jpg",
+   "section": "Fossil Files",
+   "subject": "Three animals that were one (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-three.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-thief.jpg",
+   "section": "Fossil Files",
+   "subject": "The egg thief that was a mother (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-thief.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-thief.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-bronto.jpg",
+   "section": "Fossil Files",
+   "subject": "Gone and back again (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-bronto.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-bronto.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-saw.jpg",
+   "section": "Fossil Files",
+   "subject": "A saw without a place (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-saw.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-saw.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-forged.jpg",
+   "section": "Fossil Files",
+   "subject": "A forged ancestor (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-forged.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-forged.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-frame.jpg",
+   "section": "Fossil Files",
+   "subject": "What is a file made of? (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-frame.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-frame.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-names.jpg",
+   "section": "Fossil Files",
+   "subject": "One animal, two names (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-names.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-names.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-prep.jpg",
+   "section": "Fossil Files",
+   "subject": "Out of the rock (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-prep.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-prep.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-weight.jpg",
+   "section": "Fossil Files",
+   "subject": "Why we give no weights (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-weight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-weight.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-share.jpg",
+   "section": "Fossil Files",
+   "subject": "How many dinosaurs are there? (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-share.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-share.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-rex.jpg",
+   "section": "Fossil Files",
+   "subject": "Tyrannosaurus rex (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-rex.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-rex.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-titan.jpg",
+   "section": "Fossil Files",
+   "subject": "The giants (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-titan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-titan.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-snake.jpg",
+   "section": "Fossil Files",
+   "subject": "The giant snake (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-snake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-snake.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-wings.jpg",
+   "section": "Fossil Files",
+   "subject": "The largest wings (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-wings.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-wings.jpg"
+   ]
+  },
+  {
+   "path": "fossilroom-small.jpg",
+   "section": "Fossil Files",
+   "subject": "The smallest (one photograph, this subject only)",
+   "exhibit": "Fossil Files",
+   "folder": "(site root)",
+   "filename": "fossilroom-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "fossilroom-small.jpg"
+   ]
+  },
+  {
+   "path": "tapho-rare.jpg",
+   "section": "How Fossils Form",
+   "subject": "Hardly anything becomes a fossil (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-rare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-rare.jpg"
+   ]
+  },
+  {
+   "path": "tapho-stone.jpg",
+   "section": "How Fossils Form",
+   "subject": "Bone that has turned to stone (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-stone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-stone.jpg"
+   ]
+  },
+  {
+   "path": "tapho-wood.jpg",
+   "section": "How Fossils Form",
+   "subject": "Forests of stone (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-wood.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-wood.jpg"
+   ]
+  },
+  {
+   "path": "tapho-press.jpg",
+   "section": "How Fossils Form",
+   "subject": "Pressed flat (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-press.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-press.jpg"
+   ]
+  },
+  {
+   "path": "tapho-amber.jpg",
+   "section": "How Fossils Form",
+   "subject": "Gold with a gnat inside (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-amber.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-amber.jpg"
+   ]
+  },
+  {
+   "path": "tapho-tar.jpg",
+   "section": "How Fossils Form",
+   "subject": "The sticky trap (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-tar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-tar.jpg"
+   ]
+  },
+  {
+   "path": "tapho-frost.jpg",
+   "section": "How Fossils Form",
+   "subject": "Deep-frozen (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-frost.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-frost.jpg"
+   ]
+  },
+  {
+   "path": "tapho-trace.jpg",
+   "section": "How Fossils Form",
+   "subject": "Footprints and burrows (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-trace.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-trace.jpg"
+   ]
+  },
+  {
+   "path": "tapho-dung.jpg",
+   "section": "How Fossils Form",
+   "subject": "Dung of stone (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-dung.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-dung.jpg"
+   ]
+  },
+  {
+   "path": "tapho-ball.jpg",
+   "section": "How Fossils Form",
+   "subject": "Stone balls (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-ball.jpg"
+   ]
+  },
+  {
+   "path": "tapho-treasure.jpg",
+   "section": "How Fossils Form",
+   "subject": "Treasure chests (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-treasure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-treasure.jpg"
+   ]
+  },
+  {
+   "path": "tapho-ediacara.jpg",
+   "section": "How Fossils Form",
+   "subject": "Ediacara (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-ediacara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-ediacara.jpg"
+   ]
+  },
+  {
+   "path": "tapho-chengjiang.jpg",
+   "section": "How Fossils Form",
+   "subject": "Chengjiang (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-chengjiang.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-chengjiang.jpg"
+   ]
+  },
+  {
+   "path": "tapho-burgess.jpg",
+   "section": "How Fossils Form",
+   "subject": "Burgess Shale (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-burgess.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-burgess.jpg"
+   ]
+  },
+  {
+   "path": "tapho-solnhofen.jpg",
+   "section": "How Fossils Form",
+   "subject": "Solnhofen (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-solnhofen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-solnhofen.jpg"
+   ]
+  },
+  {
+   "path": "tapho-jehol.jpg",
+   "section": "How Fossils Form",
+   "subject": "Jehol (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-jehol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-jehol.jpg"
+   ]
+  },
+  {
+   "path": "tapho-messel.jpg",
+   "section": "How Fossils Form",
+   "subject": "Messel (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-messel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-messel.jpg"
+   ]
+  },
+  {
+   "path": "tapho-clock.jpg",
+   "section": "How Fossils Form",
+   "subject": "Clocks in the rock (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-clock.jpg"
+   ]
+  },
+  {
+   "path": "tapho-guide.jpg",
+   "section": "How Fossils Form",
+   "subject": "Guide fossils (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-guide.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-guide.jpg"
+   ]
+  },
+  {
+   "path": "tapho-beds.jpg",
+   "section": "How Fossils Form",
+   "subject": "Bone beds (one photograph, this subject only)",
+   "exhibit": "How Fossils Form",
+   "folder": "(site root)",
+   "filename": "tapho-beds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tapho-beds.jpg"
    ]
   },
   {

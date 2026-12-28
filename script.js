@@ -727,7 +727,7 @@ function fossilPhotoHTML(f) {
 function fossilFactsHTML(f) {
   const c = getFossilCountry(f);
   return `
-    <p class="fossil-meta"><strong>Discovered by:</strong> ${f.discoveredBy}${f.year ? ` (${f.year})` : ''}</p>
+    ${f.discoveredBy || f.year ? `<p class="fossil-meta"><strong>${f.discoveredBy ? "Discovered by" : "Found"}:</strong> ${f.discoveredBy ? f.discoveredBy + (f.year ? ` (${f.year})` : "") : f.year}</p>` : ""}
     ${f.namedBy ? `<p class="fossil-meta"><strong>Named by:</strong> ${f.namedBy}</p>` : ''}
     <p class="fossil-meta"><strong>Found in:</strong> ${miniFlagHTML(c)}${c ? c.name + ' — ' : ''}${f.site}</p>
   `;
@@ -1734,7 +1734,7 @@ function initWorldMapWidget() {
       if (meta.type === 'fossil') {
         const f = FOSSILS.find(x => x.id === meta.id);
         if (f) {
-          tooltip.text(`🦴 ${f.name} — discovered by ${f.discoveredBy}`, false);
+          tooltip.text(`🦴 ${f.name}${f.discoveredBy ? ` — discovered by ${f.discoveredBy}` : ""}`, false);
           if (!mapPanelPinned) showFossilInPanel(f);
         }
         return;

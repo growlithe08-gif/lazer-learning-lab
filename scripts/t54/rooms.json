@@ -1596,5 +1596,73 @@
   "news": [
    "Sensory Worlds is new in the wildlife wing: one meadow through the senses of a bee, a viper and a bat, echoes to time, thirteen hearing ranges with a tone to play, a picture made of warmth, electric fish and robins with a compass. With 19 cards and 6 people."
   ]
+ },
+ {
+  "f": "fossils",
+  "wing": 3,
+  "after": "animal-senses",
+  "cast": [
+   "Keeper of the Bones",
+   "sand-coloured work coat, goggles and a soft brush",
+   "goggles",
+   "#d8c49a",
+   "#7a5a34",
+   "pointer"
+  ],
+  "title": "Fossil Files",
+  "data": "fossil-room-data.js",
+  "script": "fossil-room.js",
+  "var": "LLL_FOSSILROOM",
+  "slot": "fossilroom",
+  "hook": "A thumb on the nose, a head on the tail: how could that happen?",
+  "sum": "A preparation lab with a skeleton on its steel frame, a quarry with a grid of strings, thirteen layers of deep time and 269 files that open by name, country or rock.",
+  "will": [
+   "Open one of 269 files",
+   "Travel through thirteen layers",
+   "Dig with a brush"
+  ],
+  "art": [
+   "pedestal",
+   "globe",
+   "case",
+   "frame"
+  ],
+  "news": [
+   "Fossil Files is now a preparation lab: search the 269 files by name and by place, slide through thirteen layers of the Earth, see how long each animal was beside a person and where it was found. New: the place in the tree of life for nearly all of them, sourced lengths, ten people and the famous mistakes. The digging game is still there. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "how-fossils-form",
+  "wing": 3,
+  "after": "fossils",
+  "cast": [
+   "Keeper of the Layers",
+   "moss green jacket, a compass and a small hammer",
+   "compass",
+   "#5a6a4a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "How Fossils Form",
+  "data": "tapho-room-data.js",
+  "script": "tapho-room.js",
+  "var": "LLL_TAPHO",
+  "slot": "tapho",
+  "hook": "What has to happen so that a feather lasts 125 million years?",
+  "sum": "A fish dies in five different places, mud falls layer by layer, a gnat sits in amber, a mammoth calf in the ice, and atomic clocks tell the age of the rock.",
+  "will": [
+   "Let a fish become a fossil",
+   "Read four atomic clocks",
+   "Visit the best places on Earth"
+  ],
+  "art": [
+   "pedestal",
+   "case",
+   "lamp",
+   "globe"
+  ],
+  "news": [
+   "How Fossils Form is new in the wildlife wing: choose where a fish dies and see what is left, work out how long mud needs to cover a dinosaur, read four atomic clocks and visit Ediacara, Chengjiang, the Burgess Shale, Solnhofen, Jehol, Messel and La Brea. With 20 cards and 6 people."
+  ]
  }
 ]

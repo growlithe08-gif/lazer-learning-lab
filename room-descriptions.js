@@ -470,6 +470,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "One meadow through four animals, a bat and its echo, a fish in its own electric field, a robin with a compass in its head and a spider that listens with its legs.",
     youWill: ["See a meadow as a bee does", "Find a warm hare at night", "Test who hears which tone"]
   },
+  "fossils.html": {
+    wing: 3, title: "Fossil Files",
+    summary: "A preparation lab with a skeleton on its steel frame, a quarry with a grid of strings, thirteen layers of deep time and 269 files that open by name, country or rock.",
+    youWill: ["Open one of 269 files", "Travel through thirteen layers", "Dig with a brush"]
+  },
+  "how-fossils-form.html": {
+    wing: 3, title: "How Fossils Form",
+    summary: "A fish dies in five different places, mud falls layer by layer, a gnat sits in amber, a mammoth calf in the ice, and atomic clocks tell the age of the rock.",
+    youWill: ["Let a fish become a fossil", "Read four atomic clocks", "Visit the best places on Earth"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -603,11 +613,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 13, title: "Parallel Histories",
     summary: "Broad, sometimes overlapping eras across regions. Ranges are approximate teaching labels so different parts of the world can be compared without forcing one timeline.",
     youWill: ["Search eras and themes", "See how transitions differed by region", "Enter the Time Machine for dated events"]
-  },
-  "fossils.html": {
-    wing: 3, title: "Fossil Files",
-    summary: "Extinct creatures with discovery and naming credits — who found the remains, where, and when the science named them.",
-    youWill: ["Open creature field notes", "See discoverer vs naming credit", "Link out to map context where available"]
   },
   "architecture.html": {
     wing: 12, title: "Architecture Archive",
