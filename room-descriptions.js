@@ -380,6 +380,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A silver toy cup, a map that lights up the hosts, a group of four that sorts itself, a clock for the golden and the silver goal, and a goal mouth for all 25 shoot-outs.",
     youWill: ["Sort a group in which everyone is level", "Try the golden and the silver goal", "Look up every shoot-out"]
   },
+  "phys-particles.html": {
+    wing: 2, title: "The Particle Zoo",
+    summary: "A round hall with a tower of seventeen glowing particles that lights up force by force, a bench for quarks, a band that cannot be torn, and a stage for very short lives.",
+    youWill: ["Put quarks together", "Compare masses in steps of ten", "See what a particle turns into"]
+  },
+  "particle-detectors.html": {
+    wing: 2, title: "Cloud Chambers, Bubble Chambers and Particle Detectors",
+    summary: "A detector cut open like an onion, a cloud chamber full of fresh trails, a spiral of bubbles, a dark tank with a ring of blue light and a frame of listening wires.",
+    youWill: ["Bend a track in a magnet", "Name a mystery particle", "Make a particle glow blue"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T58.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T59.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T58): CAF Champions League (Wing 06, Room 28) and UEFA European Championship (Room 29),** both rebuilt in place as walkable rooms; their ledgers, tally tables and rulebooks are still on the pages. **Next in the queue:** The Particle Zoo with its companion Cloud Chambers, Bubble Chambers and Particle Detectors (brief wing 02, Room 05), then the remaining room briefs.
+**Finished in this batch (T59): The Particle Zoo** (Wing 02, Room 31), rebuilt in place, **and the new Cloud Chambers, Bubble Chambers and Particle Detectors** (Room 32). **Next in the queue:** Units of Measurement and its companion room on dimensional analysis (brief wing 02, Room 06), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -39,6 +39,7 @@ A museum website for students and families that feels made by a professional stu
 | T56 | **Lasers of Every Kind** rebuilt: a bench where twelve lasers take turns, a doubling crystal, atoms on three or four steps, flashes, an electron slalom, safety classes and all 66 kinds. New: **Masers, Optical Cavities and Atomic Clocks** (two mirrors to move, ammonia maser, atom fountain, box of light, comb, a race of four clocks). New: **The Referee and Officials Room** (13 sports, 108 signals drawn and acted out by a jointed toy official, 76 of them in the exact words of the rule books, crews, tools, duties, a guessing game) and **Sightlines, Reaction Time and Advantage** (offside from the side line, a real reaction test, whistle or wait, the diagonal, a finish camera). New: **Medicines, Drugs and Treatment Modalities** (49 medicines, 9 ways to treat, drawers by ATC letter, name endings, seven ways in) and **Pharmacokinetics, Receptor Binding and Therapeutic Windows** (keys and blockers, the toll at the liver, half-lives, the window, all in made-up units) |
 | T57 | New: **Natural Disasters, Hazard Physics and Preparedness** and **Return-Period Probability, Intensity Scales and Building Resilience** (Wing 10, Rooms 12 and 13). **Simulation Arena:** football, basketball, field hockey, rugby, badminton, tennis, volleyball, cricket, athletics, swimming and judo, with 45 sequences to watch and 32 drills to play on courts of the right size. **Airport Terminal:** 14 more halls, so all 17 hubs have their own; Zurich and San Francisco are new. **Profile audit** with a script. **Michelin:** How the Guide Works and two desks in the hall. **Makers:** 173 new biographies. **Moments:** before and after, original documents. **Time Machine:** The Same Year, 773 sourced entries in ten tracks, two year clocks in the hall |
 | T58 | **CAF Champions League:** seven shapes of the cup since 1964, a tool that decides a tie over two matches by three rules, all 62 finals sorted by how they were won, the African group tiebreaks, a map with a ring for every title, 26 cards and 8 people. **UEFA European Championship:** every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs, the way to 2028, 23 cards and 13 people |
+| T59 | **The Particle Zoo:** a round hall of slate and copper; all 17 elementary particles on a tower that lights up force by force, a bench for quarks and antiquarks (charge, baryon number, colour), a band that cannot be torn, masses in steps of ten, 15 lives from shortest to longest, fermions and bosons on a shelf, the full table, 33 cards and 19 people. New: **Cloud Chambers, Bubble Chambers and Particle Detectors:** a detector cut open with a track you bend by field, momentum and charge, which layer stops what, mystery particles, a spiral of bubbles, blue light in water, ice and air, five big machines, 20 cards and 12 people. |
 
 ## Still open for the user
 **Please check these gaps**
@@ -58,7 +59,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **56 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **58 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -88,7 +89,7 @@ A museum website for students and families that feels made by a professional stu
 - 02 ✅ Nobel Prize Hall & Laureate Archive (`nobel-science-history.html`) · ✅ Failed Experiments & Null Results (`failed-experiments.html`)
 - 03 ✅ The Hardness Scale (`phys-hardness.html`) · ✅ Fracture, Cleavage & Tenacity (`fracture-cleavage.html`)
 - 04 ✅ Lasers of Every Kind (`phys-lasers.html`) · ✅ Masers, Optical Cavities & Atomic Clocks (`masers-clocks.html`)
-- 05 ⬜ The Particle Zoo · ⬜ Cloud Chambers, Bubble Chambers & Particle Detectors
+- 05 ✅ The Particle Zoo (`phys-particles.html`) · ✅ Cloud Chambers, Bubble Chambers & Particle Detectors (`particle-detectors.html`)
 - 06 ⬜ Units of Measurement · ⬜ Dimensional Analysis & Unit Conversion Failures
 - 07 ⬜ Refractive Indices · ⬜ Metamaterials, Cloaking & Negative Refraction
 - 08 ⬜ Heat Capacities · ⬜ Phase Transitions, Latent Heat & Supercooling
@@ -373,7 +374,16 @@ A museum website for students and families that feels made by a professional stu
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: CAF Champions League and European Championship (T58)
+### Latest batch: Particle Zoo and detectors (T59)
+- **All facts come from Wikipedia,** read on 28 December (quark masses on 22 December). The Particle Data Group's own site could not be reached, so its yearly tables were not compared directly, and the pages quote different editions.
+- **Read only in a page summary, not word for word:** the differences of the neutrino masses, how often Higgs, W and Z decay in each way, some sizes and dates of detectors.
+- **Sources disagree:** the uncertainty of the muon's magnetism (two pages, two values), the lifetime of the Lambda, and the day of birth or death of Charpak, Wu and Chowdhuri; for these three only years are shown.
+- **The quiz uses older values** for W and Higgs (`phys-particles-data.js`) than the room. Not changed.
+- **Made up for the model:** all sizes, colours and distances. In the hall the detector's layers are thicker and closer than in reality, and the way a muon bends back outside the coil is only hinted at. The energy an electron loses in the bubble spiral is our own round number; the curve of the band between quarks has no scale.
+- **Not modelled:** the real detectors ATLAS and CMS are cards and table rows, not separate 3D models.
+- **A later brief overlaps:** "Nuclear, Particle Physics & The Standard Model" with cloud chambers (still open in the list) covers much of the same ground.
+
+### CAF Champions League and European Championship (T58)
 - **All facts come from Wikipedia,** read on 27 and 28 December. The regulations of CAF and UEFA were not read. Some parts were seen in a page summary and not word for word: 17 of the 25 shoot-outs, most scores of the two example groups, the minute of Trezeguet's goal (103), the 2020 final's scorers (not shown). Cross-checks fit: the 25 shoot-outs add up to the 197 of 256 kicks the page states, both groups give the page's own table, all 15 pairings are allowed ones, and 58 finals over two matches give the ledger's totals.
 - **Away goals by era in Africa:** no page gives the year the rule came in. The room shows only what the finals prove: not used in 1967, decisive in 2009 and 2014, in force in 2026. The rule "count the wins" is worked out from 1967 and 1971.
 - **Clubs in the season 2026–27:** the page gives 64, 61 and 68 (possible) in different places; the room uses 61, the number confirmed.
@@ -548,6 +558,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Particle rooms:** `phys-particles.html`, `particle-room.js`, `particle-room-data.js`; `particle-detectors.html`, `detector-room.js`, `detector-room-data.js`; both halls `room3d-particles.js`; sums for both `particle-sums.js` (`LLL_PARTSUM`). Pictures `assets/particles/`, `assets/detectors/`; slots `particles-<id>.jpg`, `detectors-<id>.jpg`. `phys-particles-data.js` is no longer used by the page but still feeds the quiz (`lab-facts.js`): keep it.
 - **Football cups:** `caf-champions-league.html`, `caf-room.js`, `caf-room-data.js`; `euro.html`, `euro-room.js`, `euro-room-data.js`; shared `room3d-cups.js` (both halls and the sums, `R3.CUP`), `cups-kit.js` (the group tool), `football-maps-data.js` (made by `scripts/t54/build_fmaps.py`). Finals stay in `comp/*.js`. A page description with `"comp"` keeps the ledger, tables and rulebook. Pictures `assets/cafcup/`, `assets/eurocup/`; slots `cafcup-<id>.jpg`, `eurocup-<id>.jpg`.
 - **Hazards:** `natural-hazards.html`, `hazards.js`, `hazards-data.js`; **return periods:** `return-periods.*`, `resilience-data.js`; both halls `room3d-hazards.js`; pictures `assets/hazards/`, `assets/resilience/`.
 - **Simulators:** `sport-lab.js` (page part), `sport-lab-core.js` (flight and bodies), `sport-lab-a.js`, `-b.js`, `-c.js` (the sports), `room3d-sportlab.js`, `sports-sim.*`.
@@ -613,16 +624,17 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Two rooms rebuilt** (see T58 above), 49 picture cards, 21 people, two lines in What's New.
-- **One old line corrected:** the European Championship rulebook said hosts qualify automatically "since 1980"; for 2028 they do not.
+- **The Particle Zoo rebuilt and one new room** (see T59 above): 53 picture cards, 31 people, two lines in What's New.
+- **The hall kit can now build round halls** (`R` in `R3.mathPlan`). Square halls are drawn as before.
 
 ## What was checked
 All on 28 Dec 2026.
-- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 sideways overflow, no duplicate ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
-- **3D:** all 8 stops in each hall reachable, accepted at 375 px, build stages, things move, and nothing moves under reduced motion; every exhibit looked at.
-- **Search** finds cards in Arabic, Russian and Greek script. **Names** agree with Wikidata's shared and English labels, except Yidnekatchew Tessema and Manuel José, who carry the titles of their pages.
-- **Slot check:** 0 leaks.
-- **Every page:** 337 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,081 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide. One double id was found and fixed.
+- **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages, things move. Under reduced motion the exhibits stand still; the rings of the tower did not at first, which is fixed. A few pixels on the guide's hair still flicker (shared figure, very likely the same in other rooms).
+- **Older square halls:** two compared before and after the change to the hall kit: one identical, one with 8 differing pixels.
+- **Sums** tried against known values: charges of nine quark packets, radius in 1.5, 3.8 and 8.33 tesla, angle of blue light in water.
+- **Search** finds cards in Japanese, Hebrew and Russian script. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
+- **Every page:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -634,7 +646,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief wing 02 from Room 05: The Particle Zoo with Cloud Chambers, Bubble Chambers and Particle Detectors (`qa/briefs/2026-12-25-every-room-briefs.md`, right after Lasers).
+0. **Start here:** brief wing 02, Room 06: Units of Measurement and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 370).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

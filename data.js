@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Particle Zoo is rebuilt as a round hall of slate and copper: all seventeen elementary particles on a tower that lights up force by force, a bench where you put quarks together, a band between quarks that never lets go, masses, 15 short and long lives, 33 cards and 19 people. Models are toy-style and not 1:1 with real life.",
+      "Cloud Chambers, Bubble Chambers and Particle Detectors is new next to the Particle Zoo: bend a track in a magnet, see which layer stops which particle, solve mystery tracks, wind a spiral of bubbles and light a ring of blue. With 20 cards and 12 people.",
       "The CAF Champions League is now a walkable room: how the cup grew from 14 clubs to more than 60, a tool that decides a tie over two matches, all 62 finals sorted by how they were won, the African group tiebreaks and a map of titles. Two finals, in 2009 and 2014, were decided by goals scored away. Models are toy-style and not 1:1 with real life.",
       "The UEFA European Championship is now a walkable room: every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs and the way to 2028.",
       "The Time Machine has a new part, The Same Year. Choose one or two years and compare what the Lab’s own rooms hold for them in ten tracks, from science and architecture to music, food and law, each entry with its source. Two year clocks in the hall turn the years. Models and animations are toy-style interpretations and not 1:1 with real life.",

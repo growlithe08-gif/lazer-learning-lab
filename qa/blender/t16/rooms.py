@@ -143,6 +143,7 @@ T(r'^natural-hazards', [F.pedestal], [F.case, F.chart, F.chalkboard], [F.frame])
 T(r'^return-periods', [F.pedestal], [F.chart, F.frame, F.chalkboard], [F.frame]),
 T(r'^caf-champions-league', [F.trophy], [F.ball, F.goal, F.flag], [F.frame]),
 T(r'^euro', [F.trophy], [F.flag, F.ball, F.goal], [F.frame]),
+T(r'^particle-detectors', [F.pedestal], [F.case, F.computer, F.chart], [F.frame]),
 T(r'^failed-experiments', [F.flask], [F.bulb, F.chalkboard, F.case], [F.frame]),
 T(r'^allotropes-lattices', [F.periodic], [F.flask, F.case, F.bulb], [F.frame]),
 T(r'^phys-hardness', [F.mountain], [F.wrench, F.flask, F.case], [F.frame]),

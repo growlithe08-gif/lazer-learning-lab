@@ -45,6 +45,8 @@ R=[
  (r'^return-periods\.html','Return-Period Clerk','waistcoat, scarf and a brass pointer','scarf','#26385e','#d8b46a','pointer'),
  (r'^caf-champions-league\.html','Fourth Official','black tracksuit and stopwatch','cap','#1b1b1f','#2ecc71','stopwatch'),
  (r'^euro\.html','Tournament Ambassador','national scarf and flag','none','#1e3799','#f6e7c3','flag'),
+ (r'^phys-particles\.html','Keeper of the Particle Zoo','lab coat, goggles and a jar of glowing marbles','goggles','#e8e2d4','#b8693a','flask'),
+ (r'^particle-detectors\.html','Reader of Tracks','dark lab coat, lamp and a roll of film','goggles','#2a323e','#d8b46a','book'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

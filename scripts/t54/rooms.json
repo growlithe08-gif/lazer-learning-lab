@@ -1008,5 +1008,69 @@
   "news": [
    "The UEFA European Championship is now a walkable room: every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs and the way to 2028."
   ]
+ },
+ {
+  "f": "phys-particles",
+  "cast": [
+   "Keeper of the Particle Zoo",
+   "lab coat, goggles and a jar of glowing marbles",
+   "goggles",
+   "#e8e2d4",
+   "#b8693a",
+   "flask"
+  ],
+  "title": "The Particle Zoo",
+  "data": "particle-room-data.js",
+  "script": "particle-room.js",
+  "var": "LLL_PARTICLES",
+  "slot": "particles",
+  "hook": "The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?",
+  "sum": "A round hall with a tower of seventeen glowing particles that lights up force by force, a bench for quarks, a band that cannot be torn, and a stage for very short lives.",
+  "will": [
+   "Put quarks together",
+   "Compare masses in steps of ten",
+   "See what a particle turns into"
+  ],
+  "art": [
+   "pedestal",
+   "chalkboard",
+   "chart",
+   "flask"
+  ],
+  "news": [
+   "The Particle Zoo is rebuilt as a round hall of slate and copper: all seventeen elementary particles on a tower that lights up force by force, a bench where you put quarks together, a band between quarks that never lets go, masses, 15 short and long lives, 33 cards and 19 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "particle-detectors",
+  "cast": [
+   "Reader of Tracks",
+   "dark lab coat, lamp and a roll of film",
+   "goggles",
+   "#2a323e",
+   "#d8b46a",
+   "book"
+  ],
+  "title": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+  "data": "detector-room-data.js",
+  "script": "detector-room.js",
+  "var": "LLL_DETECTORS",
+  "slot": "detectors",
+  "hook": "No one has ever seen a particle. How can a trail of tiny bubbles tell its charge and its speed?",
+  "sum": "A detector cut open like an onion, a cloud chamber full of fresh trails, a spiral of bubbles, a dark tank with a ring of blue light and a frame of listening wires.",
+  "will": [
+   "Bend a track in a magnet",
+   "Name a mystery particle",
+   "Make a particle glow blue"
+  ],
+  "art": [
+   "pedestal",
+   "case",
+   "computer",
+   "chart"
+  ],
+  "news": [
+   "Cloud Chambers, Bubble Chambers and Particle Detectors is new next to the Particle Zoo: bend a track in a magnet, see which layer stops which particle, solve mystery tracks, wind a spiral of bubbles and light a ring of blue. With 20 cards and 12 people."
+  ]
  }
 ]

@@ -221,6 +221,7 @@ window.LLL_ROOM_HOOKS = {
 "olympics.html": "The modern Olympic Games began in Athens in 1896. Which countries have won the most medals since?",
 "orbital-mechanics.html": "To catch a spacecraft ahead of you, you must brake. Why does slowing down let you overtake?",
 "oscars-ledger.html": "Ben-Hur, Titanic and The Lord of the Rings: The Return of the King share the record of eleven Oscars each. Who else made history?",
+"particle-detectors.html": "No one has ever seen a particle. How can a trail of tiny bubbles tell its charge and its speed?",
 "passport.html": "Every room you visit can stamp your passport. Where have you been so far?",
 "people.html": "Every person in the registry is linked to a dated record. Who was born on your birthday?",
 "people-apollo-astronauts.html": "Twelve men walked on the Moon between 1969 and 1972. How long did each one stay?",

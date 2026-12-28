@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T01:06:29.000Z",
+ "generatedAt": "2026-12-28T09:20:34.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17732,
+  "required": 17785,
   "found": 0,
-  "missing": 17732,
+  "missing": 17785,
   "invalid": 0,
   "planned": 0
  },
@@ -85,6 +85,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Cloud Chambers, Bubble Chambers and Particle Detectors": {
+   "total": 20,
+   "found": 0,
+   "missing": 20,
    "invalid": 0,
    "planned": 0
   },
@@ -498,6 +505,13 @@
    "total": 109,
    "found": 0,
    "missing": 109,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Particle Zoo": {
+   "total": 33,
+   "found": 0,
+   "missing": 33,
    "invalid": 0,
    "planned": 0
   },
@@ -221632,6 +221646,695 @@
    "status": "missing",
    "acceptedPaths": [
     "eurocup-greece.jpg"
+   ]
+  },
+  {
+   "path": "particles-up.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Up quark (u) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-up.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-up.jpg"
+   ]
+  },
+  {
+   "path": "particles-down.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Down quark (d) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-down.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-down.jpg"
+   ]
+  },
+  {
+   "path": "particles-strange.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Strange quark (s) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-strange.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-strange.jpg"
+   ]
+  },
+  {
+   "path": "particles-charm.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Charm quark (c) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-charm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-charm.jpg"
+   ]
+  },
+  {
+   "path": "particles-bottom.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Bottom quark (b) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-bottom.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-bottom.jpg"
+   ]
+  },
+  {
+   "path": "particles-top.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Top quark (t) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-top.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-top.jpg"
+   ]
+  },
+  {
+   "path": "particles-electron.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Electron (e⁻) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-electron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-electron.jpg"
+   ]
+  },
+  {
+   "path": "particles-muon.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Muon (μ⁻) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-muon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-muon.jpg"
+   ]
+  },
+  {
+   "path": "particles-tau.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Tau (τ⁻) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-tau.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-tau.jpg"
+   ]
+  },
+  {
+   "path": "particles-nue.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Electron neutrino (νₑ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-nue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-nue.jpg"
+   ]
+  },
+  {
+   "path": "particles-numu.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Muon neutrino (νμ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-numu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-numu.jpg"
+   ]
+  },
+  {
+   "path": "particles-nutau.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Tau neutrino (ντ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-nutau.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-nutau.jpg"
+   ]
+  },
+  {
+   "path": "particles-photon.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Photon (γ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-photon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-photon.jpg"
+   ]
+  },
+  {
+   "path": "particles-gluon.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Gluon (g) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-gluon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-gluon.jpg"
+   ]
+  },
+  {
+   "path": "particles-w.jpg",
+   "section": "The Particle Zoo",
+   "subject": "W boson (W) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-w.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-w.jpg"
+   ]
+  },
+  {
+   "path": "particles-z.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Z boson (Z) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-z.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-z.jpg"
+   ]
+  },
+  {
+   "path": "particles-higgs.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Higgs boson (H) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-higgs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-higgs.jpg"
+   ]
+  },
+  {
+   "path": "particles-proton.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Proton (p) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-proton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-proton.jpg"
+   ]
+  },
+  {
+   "path": "particles-neutron.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Neutron (n) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-neutron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-neutron.jpg"
+   ]
+  },
+  {
+   "path": "particles-lambda.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Lambda (Λ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-lambda.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-lambda.jpg"
+   ]
+  },
+  {
+   "path": "particles-delta.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Delta (Δ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-delta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-delta.jpg"
+   ]
+  },
+  {
+   "path": "particles-omega.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Omega (Ω⁻) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-omega.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-omega.jpg"
+   ]
+  },
+  {
+   "path": "particles-pion.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Pion (π) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-pion.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-pion.jpg"
+   ]
+  },
+  {
+   "path": "particles-kaon.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Kaon (K) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-kaon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-kaon.jpg"
+   ]
+  },
+  {
+   "path": "particles-jpsi.jpg",
+   "section": "The Particle Zoo",
+   "subject": "J/psi (J/ψ) (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-jpsi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-jpsi.jpg"
+   ]
+  },
+  {
+   "path": "particles-confined.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Why no quark is ever alone (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-confined.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-confined.jpg"
+   ]
+  },
+  {
+   "path": "particles-colour.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Colour charge (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-colour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-colour.jpg"
+   ]
+  },
+  {
+   "path": "particles-kinds.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Fermions and bosons (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-kinds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-kinds.jpg"
+   ]
+  },
+  {
+   "path": "particles-three.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Three generations (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-three.jpg"
+   ]
+  },
+  {
+   "path": "particles-exotic.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Four and five quarks (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-exotic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-exotic.jpg"
+   ]
+  },
+  {
+   "path": "particles-g2.jpg",
+   "section": "The Particle Zoo",
+   "subject": "The muon’s wobble (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-g2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-g2.jpg"
+   ]
+  },
+  {
+   "path": "particles-order.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Which neutrino is the lightest? (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-order.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-order.jpg"
+   ]
+  },
+  {
+   "path": "particles-dark.jpg",
+   "section": "The Particle Zoo",
+   "subject": "Dark matter (one photograph, this subject only)",
+   "exhibit": "The Particle Zoo",
+   "folder": "(site root)",
+   "filename": "particles-dark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "particles-dark.jpg"
+   ]
+  },
+  {
+   "path": "detectors-cloud.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Cloud chamber (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-cloud.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-cloud.jpg"
+   ]
+  },
+  {
+   "path": "detectors-diffusion.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Cloud chamber with dry ice (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-diffusion.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-diffusion.jpg"
+   ]
+  },
+  {
+   "path": "detectors-emulsion.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Photographic plates (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-emulsion.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-emulsion.jpg"
+   ]
+  },
+  {
+   "path": "detectors-bubble.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Bubble chamber (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-bubble.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-bubble.jpg"
+   ]
+  },
+  {
+   "path": "detectors-gargamelle.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Gargamelle (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-gargamelle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-gargamelle.jpg"
+   ]
+  },
+  {
+   "path": "detectors-bebc.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Big European Bubble Chamber (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-bebc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-bebc.jpg"
+   ]
+  },
+  {
+   "path": "detectors-geiger.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Geiger counter (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-geiger.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-geiger.jpg"
+   ]
+  },
+  {
+   "path": "detectors-spark.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Spark chamber (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-spark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-spark.jpg"
+   ]
+  },
+  {
+   "path": "detectors-wire.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Wire chamber (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-wire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-wire.jpg"
+   ]
+  },
+  {
+   "path": "detectors-ecal.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Electromagnetic calorimeter (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-ecal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-ecal.jpg"
+   ]
+  },
+  {
+   "path": "detectors-hcal.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Hadron calorimeter (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-hcal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-hcal.jpg"
+   ]
+  },
+  {
+   "path": "detectors-atlas.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "ATLAS (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-atlas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-atlas.jpg"
+   ]
+  },
+  {
+   "path": "detectors-cms.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "CMS (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-cms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-cms.jpg"
+   ]
+  },
+  {
+   "path": "detectors-lhc.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Large Hadron Collider (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-lhc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-lhc.jpg"
+   ]
+  },
+  {
+   "path": "detectors-cherenkov.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Cherenkov light (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-cherenkov.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-cherenkov.jpg"
+   ]
+  },
+  {
+   "path": "detectors-superk.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Super-Kamiokande (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-superk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-superk.jpg"
+   ]
+  },
+  {
+   "path": "detectors-bend.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Bending a track (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-bend.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-bend.jpg"
+   ]
+  },
+  {
+   "path": "detectors-trail.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "Thick and thin tracks (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-trail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-trail.jpg"
+   ]
+  },
+  {
+   "path": "detectors-positron.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "The picture of the positron (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-positron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-positron.jpg"
+   ]
+  },
+  {
+   "path": "detectors-fork.jpg",
+   "section": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "subject": "A fork in the fog (one photograph, this subject only)",
+   "exhibit": "Cloud Chambers, Bubble Chambers and Particle Detectors",
+   "folder": "(site root)",
+   "filename": "detectors-fork.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "detectors-fork.jpg"
    ]
   },
   {
