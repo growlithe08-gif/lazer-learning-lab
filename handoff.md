@@ -44,6 +44,19 @@ A museum website for students and families that feels made by a professional stu
 | T61 | **Refractive Indices:** a dark round hall; a bench for any two of 21 materials and empty space with bending, trapped light and the angle without glare, how much is reflected, a prism of 11 materials with its true spread of colours, the fire of gems, five crystals that show everything twice, a race of light, measured lists, 33 cards and 10 people. New: **Metamaterials, Cloaking and Negative Refraction:** glass against a made material with a negative index, tuning a split ring, how small the pieces must be, a flat lens, a cloak to switch on and off, 16 cards and 7 people. |
 | T62 | **Heat Capacities:** the same heat for any two of 23 substances, by kilogram or by mole; the Debye and Einstein curves with real measurements for nine solids; six gases from 40 to 1,000 K; hot metal in cold water; Joule’s falling weight; full lists, 31 cards and 9 people. New: **Phase Transitions, Latent Heat and Supercooling:** heating a kilogram of water or carbon dioxide at up to five pressures, the map of states for both, heat of melting and boiling for 11 substances, supercooled water, boiling on a mountain, the vanishing border in a sealed tube, 15 cards and 7 people. |
 
+## How the work goes on (the user's order of 28 December 2026)
+**Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
+
+## Clarifications and conflicts, collected for the user
+Nothing here stops the work. Each line says what was unclear and what was done.
+- **Diamond's fire (Room 35):** the brief credits a low Abbe number; measured it is 55, near crown glass (64). The room explains it mainly by the strong bend.
+- **Moissanite (Room 35):** Wikipedia gives a second index of 2.967, the measurement 2.689. The measurement is used.
+- **The Vasa (Room 34):** the brief lists it as a unit mix-up; the uneven rulers were real but did not sink it. The room says so.
+- **Leap second (Room 33):** the brief calls it a debate; its end was settled on 15 October 2026. The room shows the decision.
+- **Dulong and Petit (Room 37):** Wikipedia gives 1839 and 1819; 1819 is used.
+- **NIST, BIPM and the Particle Data Group:** their sites cannot be reached from here. Public copies of their tables are used where they exist, otherwise Wikipedia.
+- **Offered, not done without a word from you:** Crimea on the older world maps; the names in Constitutions in Force that link to flag pictures.
+
 ## Still open for the user
 **Please check these gaps**
 1. **Rooms without a brief:** many rooms on the site were never named in any brief. They are listed under "Rooms on the site that no brief covers" below, by wing. Wings 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 and 21 are nearly empty of briefs under their own site numbers.
@@ -671,7 +684,7 @@ All on 28 Dec 2026.
 - **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages. Under reduced motion every exhibit stands still. The freezing liquid and the vanishing line were watched in action.
 - **Sums** tried against known values: water 4,184 J/(kg·K) at 20 °C, boiling at 100 °C at sea level and 70 °C on Mount Everest, dry ice at −78.5 °C, heat of melting 334 and of boiling 2,256 kJ/kg, the cold limit of the Debye curve, state of water and carbon dioxide at 14 points.
 - **Search** finds cards by symbol (Cu), birth name (Debije) and use (coffee). **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** the check of the whole site was still running when this was saved.
+- **Every page:** 341 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,111 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
