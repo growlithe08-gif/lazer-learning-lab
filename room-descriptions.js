@@ -540,6 +540,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A glass figure whose blood moves outward and inward, three basins of salt water, a skin that sweats, a heart that follows the breath and a cold tub. For reading, not medical advice.",
     youWill: ["Send the blood to the skin and back", "Find out how much of you floats", "Watch the pulse follow the breath"]
   },
+  "world-religions.html": {
+    wing: 5, title: "World Religions",
+    summary: "Six bays with small buildings around a ring of books: temple, stupa, mosque, church, synagogue, gurdwara and more.",
+    youWill: ["Follow thirty profiles down to their branches", "Compare two or three side by side, food rules included", "Read how one story is told in different traditions"]
+  },
+  "sacred-space.html": {
+    wing: 5, title: "Sacred Space: Direction, Echo and Copies",
+    summary: "A globe with an arc, a vault of stone, a hall of wood and the family tree of a lost book.",
+    youWill: ["Find the direction of prayer from any place on earth", "Hear with your eyes how long a clap stays", "Work out who copied from whom"]
+  },
+  "innovation.html": {
+    wing: 4, title: "The Innovation Archive",
+    summary: "A brick workshop with a working beam engine, a printing press, a paper vat, telegraph and telephone, light and current, and the first transistor.",
+    youWill: ["Follow an invention back to its first steps", "Compare the engines of Newcomen and Watt", "Search 24 inventions and the whole archive"]
+  },
+  "patents-priority.html": {
+    wing: 4, title: "Patents, Priority Disputes and Co-Invention",
+    summary: "Two lecterns with two folders under two lamps, two telephones, a curve, two field boxes and two first chips.",
+    youWill: ["Open seven pairs of folders", "See how close the dates were", "Try two rules for who comes first"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -702,11 +722,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 4, title: "Fact or Fiction",
     summary: "Claim cards you can test — each statement carries a clear verdict and a short explanation so curiosity stays honest.",
     youWill: ["Read a claim", "Reveal fact or fiction with explanation", "Collect patterns across science and culture"]
-  },
-  "innovation.html": {
-    wing: 4, title: "Innovation",
-    summary: "Discovery, Computing & Innovation wing floor for ideas, experiments and how knowledge moves from lab to world.",
-    youWill: ["Browse innovation exhibits", "Link into anatomy, elements and field notes"]
   },
   "anatomy.html": {
     wing: 11, title: "Anatomy",

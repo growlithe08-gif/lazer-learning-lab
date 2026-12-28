@@ -32,6 +32,8 @@ for n in sys.argv[1:]:
     if c.get('comp'): z='<script defer src="%s"></script>'%c['script'];assert z in s;s=s.replace('</head>','<link rel="stylesheet" href="lll-arena.css"></head>',1).replace(z,z+'<script defer src="competition-room.js"></script><script defer src="sports-rulebook.js"></script>',1)
     for a in c.get('mount',[]): # [section, id of an older tool]: the older tool keeps its own id
         z='<div id="%s-%s"></div>'%(p,a[0]);assert z in s;s=s.replace(z,'<div id="%s"></div>'%a[1])
+    for a in c.get('raw',[]): # [section, markup an older script fills]
+        z='<div id="%s-%s"></div>'%(p,a[0]);assert z in s;s=s.replace(z,a[1])
     for a in c.get('css',[]): s=s.replace('</head>','<link rel="stylesheet" href="%s"></head>'%a,1)
     if c.get('wing'):
         w,wn=c['wing'];wn=E(wn);s=s.replace('data-lab-wing="02"','data-lab-wing="%02d"'%w);s=re.sub(r'<a class="lll-wing-label".*?</a>','<a class="lll-wing-label" href="wing-experiences.html?wing=%d" aria-label="Wing %02d · %s"><b>%02d</b><span>WING · %s</span></a>'%(w,w,wn,w,wn),s,count=1,flags=re.S)

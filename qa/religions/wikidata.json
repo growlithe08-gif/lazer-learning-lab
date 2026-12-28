@@ -1,0 +1,4642 @@
+{
+"Catholic Church": {
+"q": "Q9592",
+"d": "largest Christian Church, made up of 24 autonomous Churches in communion with the Pope, part of the Latin Church aka Latin Christianity a.k.a. western Christianity",
+"mul": "Catholic Church",
+"inc": [
+"0033-01-01T00:00:00Z",
+"0001-01-01T00:00:00Z"
+],
+"founder": [
+"Jesus Christ"
+],
+"native": [
+"Ecclesia Catholica Romana"
+],
+"place": [
+"Jerusalem"
+],
+"hq": [
+"Vatican City"
+],
+"part": [
+"Catholicism",
+"Christianity"
+]
+},
+"Melkite Greek Catholic Church": {
+"q": "Q64885",
+"d": "Eastern Catholic church",
+"mul": "Melkite Greek Catholic Church",
+"inc": [
+"1724-01-01T00:00:00Z"
+],
+"hq": [
+"Our Lady of the Assumption Cathedral"
+],
+"part": [
+"Catholic Church",
+"Eastern Christianity"
+],
+"sub": [
+"Melkite"
+]
+},
+"Ecumenical Patriarchate of Constantinople": {
+"q": "Q211004",
+"d": "Eastern Orthodox religious denomination based in İstanbul, Türkiye",
+"mul": "Οικουμενικό Πατριαρχείο Κωνσταντινουπόλεως",
+"founder": [
+"Andrew the Apostle",
+"John the Apostle"
+],
+"native": [
+"Οικουμενικό Πατριαρχείο Κωνσταντινουπόλεως",
+"İstanbul Ekümenik Patrikhanesi"
+],
+"hq": [
+"Istanbul"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Lutheranism": {
+"q": "Q75809",
+"d": "form of Protestantism commonly associated with the teachings of Martin Luther",
+"mul": "",
+"inc": [
+"1521-06-04T00:00:00Z",
+"1517-11-10T00:00:00Z"
+],
+"founder": [
+"http://www.wikidata.org/entity/Q9554"
+],
+"sub": [
+"Protestantism"
+]
+},
+"Baptists": {
+"q": "Q93191",
+"d": "evangelical Christian movement",
+"mul": "",
+"sub": [
+"Evangelicalism"
+]
+},
+"Reformed Christianity": {
+"q": "Q101849",
+"d": "branch of Protestantism",
+"mul": "",
+"inc": [
+"1519-01-11T00:00:00Z"
+],
+"sub": [
+"Protestantism"
+]
+},
+"Amish": {
+"q": "Q104444",
+"d": "group of traditionalist Christian church fellowships",
+"mul": "",
+"inc": [
+"1693-01-01T00:00:00Z"
+],
+"founder": [
+"http://www.wikidata.org/entity/Q124060"
+],
+"native": [
+"Amisch"
+],
+"sub": [
+"Swiss",
+"Germans"
+]
+},
+"Mennonites": {
+"q": "Q110223",
+"d": "Anabaptist groups originating in Western Europe",
+"mul": "",
+"part": [
+"Anabaptism",
+"Protestantism"
+],
+"sub": [
+"Anabaptism"
+]
+},
+"Hussites": {
+"q": "Q131372",
+"d": "Czech pre-Protestant Christian movement",
+"mul": ""
+},
+"Independent Catholicism": {
+"q": "Q159108",
+"d": "religious movement Not in Union with the Holy See",
+"mul": "",
+"sub": [
+"Catholicism"
+]
+},
+"Moravian Church": {
+"q": "Q159318",
+"d": "Protestant Christian denomination dating back to the 15th century",
+"mul": "",
+"place": [
+"Bohemia"
+],
+"part": [
+"Protestantism"
+]
+},
+"Anabaptism": {
+"q": "Q165580",
+"d": "Christian denominational family",
+"mul": "",
+"inc": [
+"1523-01-01T00:00:00Z"
+],
+"sub": [
+"Radical Reformation",
+"Protestant Reformation",
+"Protestantism"
+]
+},
+"Presbyterianism": {
+"q": "Q178169",
+"d": "branch of Protestant Christianity using presbyterian church government and originating in the British Isles",
+"mul": "",
+"sub": [
+"Reformed Christianity"
+]
+},
+"Ethiopian Orthodox Tewahedo Church": {
+"q": "Q179829",
+"d": "oriental Orthodox Church denomination of Ethiopia",
+"mul": "",
+"inc": [
+"0341-01-01T00:00:00Z"
+],
+"founder": [
+"Frumentius"
+],
+"native": [
+"የኢትዮጵያ:ኦርቶዶክስ:ተዋሕዶ:ቤተ:ክርስቲያን"
+],
+"hq": [
+"Addis Ababa"
+],
+"part": [
+"Oriental Orthodox churches"
+]
+},
+"Romanian Orthodox Church": {
+"q": "Q181901",
+"d": "Eastern Orthodox Church in Romania",
+"mul": "",
+"inc": [
+"1872-01-01T00:00:00Z"
+],
+"hq": [
+"Bucharest"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Serbian Orthodox Church": {
+"q": "Q188814",
+"d": "autocephalous eastern orthodox church",
+"mul": "",
+"inc": [
+"1219-01-01T00:00:00Z"
+],
+"founder": [
+"Saint Sava"
+],
+"hq": [
+"Belgrade"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Georgian Orthodox Church": {
+"q": "Q192173",
+"d": "national church",
+"mul": "",
+"inc": [
+"0500-01-01T00:00:00Z"
+],
+"native": [
+"საქართველოს სამოციქულო ავტოკეფალური მართლმადიდებელი ეკლესია"
+],
+"hq": [
+"Tbilisi"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Anglican Communion": {
+"q": "Q193312",
+"d": "international association of churches",
+"mul": "",
+"inc": [
+"1867-01-01T00:00:00Z"
+],
+"hq": [
+"London"
+],
+"part": [
+"Anglicanism",
+"Christianity"
+]
+},
+"Coptic Orthodox Church": {
+"q": "Q198998",
+"d": "International Oriental Orthodox Christian church led by the Patriarch of Alexandria on the Holy See of St. Mark",
+"mul": "",
+"inc": [
+"0042-01-01T00:00:00Z"
+],
+"founder": [
+"Mark the Evangelist"
+],
+"native": [
+"Ϯⲉⲕ̀ⲕⲗⲏⲥⲓⲁ ̀ⲛⲣⲉⲙ̀ⲛⲭⲏⲙⲓ ⲛⲟⲣⲑⲟⲇⲟⲝⲟⲥ"
+],
+"hq": [
+"Saint Mark's Coptic Orthodox Cathedral"
+],
+"part": [
+"Oriental Orthodox churches"
+]
+},
+"Union of Utrecht (Old Catholic)": {
+"q": "Q201507",
+"d": "European Christian denomination, 1889–",
+"mul": "",
+"inc": [
+"1889-01-01T00:00:00Z"
+],
+"hq": [
+"Utrecht"
+]
+},
+"Waldensians": {
+"q": "Q201620",
+"d": "mediaval Christian movement",
+"mul": "",
+"inc": [
+"1200-01-01T00:00:00Z"
+],
+"part": [
+"Reformed Christianity",
+"Western Christianity"
+],
+"sub": [
+"Proto-Protestantism"
+]
+},
+"Assyrian Church of the East": {
+"q": "Q203179",
+"d": "ancient Christian religious branch originated in Assyria",
+"mul": "",
+"founder": [
+"Thaddeus of Edessa",
+"Saint Mari",
+"Saint Peter",
+"Thomas the Apostle",
+"Jude the Apostle",
+"Bartholomew the Apostle"
+],
+"native": [
+"ܥܕܬܐ ܕܡܕܢܚܐ ܕܐܬܘܖ̈ܝܐ"
+],
+"hq": [
+"Erbil"
+],
+"part": [
+"Churches of the two councils"
+]
+},
+"Syriac Orthodox Church": {
+"q": "Q210540",
+"d": "Oriental Orthodox church",
+"mul": "",
+"inc": [
+"0100-01-01T00:00:00Z"
+],
+"founder": [
+"Jacob Baradaeus",
+"Paul the Apostle",
+"Saint Peter"
+],
+"hq": [
+"Saint George Cathedral in Damascus"
+],
+"origin": [
+"Antakya"
+],
+"part": [
+"Oriental Orthodox churches"
+]
+},
+"Bulgarian Orthodox Church": {
+"q": "Q242758",
+"d": "Orthodox autocephalous church",
+"mul": "",
+"inc": [
+"1018-01-01T00:00:00Z"
+],
+"native": [
+"Българска православна църква"
+],
+"hq": [
+"Sofia"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Greek Orthodox Patriarchate of Alexandria": {
+"q": "Q251268",
+"d": "Autocephalous Eastern Orthodox Church based in Africa; one of the original Churches of the Pentarchy",
+"mul": "",
+"founder": [
+"Mark the Evangelist"
+],
+"native": [
+"Πατριαρχεῖον Ἀλεξανδρείας καὶ πάσης Ἀφρικῆς"
+],
+"hq": [
+"Alexandria"
+],
+"part": [
+"Greek Orthodoxy",
+"Eastern Orthodox Church"
+]
+},
+"Syro-Malankara Catholic Church": {
+"q": "Q256178",
+"d": "West Syriac Catholic Church based in India",
+"mul": "",
+"inc": [
+"1930-01-01T00:00:00Z"
+],
+"founder": [
+"Thomas the Apostle"
+],
+"hq": [
+"St. Mary's Cathedral, Pattom, Trivandrum"
+],
+"part": [
+"Catholic Church",
+"Eastern Christianity"
+]
+},
+"Hutterites": {
+"q": "Q258344",
+"d": "ethno-religious group since the 16th century; a communal branch of Anabaptists",
+"mul": "",
+"inc": [
+"1520-01-01T00:00:00Z"
+],
+"founder": [
+"Jakob Hutter"
+],
+"sub": [
+"Anabaptism"
+]
+},
+"Greek Orthodox Patriarchate of Antioch": {
+"q": "Q323301",
+"d": "Eastern Orthodox patriarchate currently headquartered in Damascus, Syria",
+"mul": "",
+"native": [
+"بطريركية أنطاكية وسائر المشرق للروم الأرثوذكس"
+],
+"hq": [
+"Damascus"
+],
+"part": [
+"Greek Orthodoxy",
+"Eastern Orthodox Church"
+]
+},
+"Albanian Orthodox Church": {
+"q": "Q323819",
+"d": "autocephalous Eastern Orthodox church",
+"mul": "",
+"inc": [
+"1937-04-12T00:00:00Z"
+],
+"hq": [
+"Tirana"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"United Church of Christ": {
+"q": "Q426316",
+"d": "Congregational and Reformed Mainline Protestant denomination in the United States",
+"mul": "",
+"inc": [
+"1957-01-01T00:00:00Z"
+],
+"hq": [
+"Cleveland"
+],
+"part": [
+"Lutheranism",
+"united and uniting churches",
+"Congregational churches",
+"Mainline Protestantism",
+"Continental Reformed Protestantism"
+]
+},
+"Ancient Church of the East": {
+"q": "Q435787",
+"d": "ancient Christian religious body from Assyria",
+"mul": "",
+"inc": [
+"1968-01-01T00:00:00Z"
+],
+"founder": [
+"Thoma Darmo"
+],
+"hq": [
+"Baghdad"
+],
+"part": [
+"Churches of the two councils"
+]
+},
+"Polish Orthodox Church": {
+"q": "Q463406",
+"d": "Eastern Orthodox jurisdiction in Poland",
+"mul": "",
+"inc": [
+"0868-01-01T00:00:00Z"
+],
+"hq": [
+"Warsaw"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Ukrainian Greek Catholic Church": {
+"q": "Q472189",
+"d": "Byzantine Rite Eastern Catholic Church",
+"mul": "",
+"inc": [
+"1596-01-01T00:00:00Z"
+],
+"native": [
+"Українська греко-католицька церква"
+],
+"hq": [
+"Kyiv"
+],
+"part": [
+"Catholic Church",
+"Eastern Christianity"
+]
+},
+"Malankara Orthodox Syrian Church": {
+"q": "Q532662",
+"d": "Oriental Orthodox Church in Kerala, India",
+"mul": "",
+"hq": [
+"Kottayam district"
+],
+"part": [
+"Oriental Orthodox churches"
+]
+},
+"Latin Church": {
+"q": "Q597526",
+"d": "autonomous particular church making up of most of the Western world Catholics",
+"mul": "",
+"native": [
+"Ecclesia Latina"
+],
+"hq": [
+"Vatican City"
+],
+"part": [
+"Catholic Church"
+],
+"sub": [
+"Western Christianity"
+]
+},
+"Greek Orthodox Patriarchate of Jerusalem": {
+"q": "Q632602",
+"d": "Eastern Orthodox church",
+"mul": "",
+"inc": [
+"0001-01-01T00:00:00Z"
+],
+"native": [
+"Πατριαρχεῖον Ἱεροσολύμων"
+],
+"hq": [
+"Church of the Holy Sepulchre",
+"Jerusalem"
+],
+"part": [
+"Greek Orthodoxy",
+"Eastern Orthodox Church"
+]
+},
+"Episcopal Church (United States)": {
+"q": "Q682443",
+"d": "American Anglican denomination (1789-)",
+"mul": "",
+"inc": [
+"1789-01-01T00:00:00Z"
+],
+"native": [
+"The Episcopal Church"
+],
+"part": [
+"Mainline Protestantism",
+"Anglicanism"
+]
+},
+"Armenian Apostolic Church": {
+"q": "Q683724",
+"d": "national church of the Armenian people",
+"mul": "",
+"inc": [
+"0001-01-01T00:00:00Z"
+],
+"founder": [
+"Gregory the Illuminator"
+],
+"native": [
+"Հայ Առաքելական Եկեղեցի"
+],
+"hq": [
+"Etchmiadzin Cathedral"
+],
+"part": [
+"Oriental Orthodox churches"
+]
+},
+"Philippine Independent Church": {
+"q": "Q771902",
+"d": "Christian denomination, 1902-",
+"mul": "",
+"inc": [
+"1902-08-03T00:00:00Z"
+],
+"founder": [
+"Gregorio Aglipay",
+"Isabelo de los Reyes",
+"Union Obrera Democratica Filipina"
+],
+"native": [
+"Iglesia Filipina Independiente"
+],
+"place": [
+"http://www.wikidata.org/entity/Q1075125"
+],
+"hq": [
+"http://www.wikidata.org/entity/Q1111831"
+],
+"origin": [
+"Philippines"
+],
+"part": [
+"Independent Catholicism"
+]
+},
+"Schwarzenau Brethren": {
+"q": "Q833158",
+"d": "German Anabaptist group founded 1708",
+"mul": "",
+"inc": [
+"1708-01-01T00:00:00Z"
+],
+"sub": [
+"Anabaptism"
+]
+},
+"Eritrean Orthodox Tewahedo Church": {
+"q": "Q844083",
+"d": "Oriental Orthodox church",
+"mul": "",
+"native": [
+"ተዋህዶ ቤተ ክርስትያን ኤርትራ"
+],
+"hq": [
+"Enda Mariam Coptic Cathedral"
+]
+},
+"Romanian Greek Catholic Church": {
+"q": "Q856349",
+"d": "\"Sui iuris\" eastern catholic church, in full communion with the Catholic Church",
+"mul": "",
+"part": [
+"Catholic Church",
+"Eastern Catholic Churches"
+]
+},
+"Macedonian Orthodox Church": {
+"q": "Q906685",
+"d": "Eastern Orthodox Christian church",
+"mul": "",
+"native": [
+"Македонска православна црква - Охридска архиепископија"
+],
+"hq": [
+"Skopje"
+]
+},
+"Lutheran World Federation": {
+"q": "Q942284",
+"d": "global communion of national and regional Lutheran churches",
+"mul": "",
+"inc": [
+"1947-01-01T00:00:00Z"
+],
+"place": [
+"Lund"
+],
+"hq": [
+"Geneva"
+]
+},
+"Church of the East": {
+"q": "Q989799",
+"d": "traditional church of Mesopotamia and India",
+"mul": "",
+"founder": [
+"Saint Peter",
+"Thomas the Apostle"
+],
+"native": [
+"ܥܕܬܐ ܕܡܕܢܚܐ"
+],
+"place": [
+"Sasanian Empire"
+],
+"hq": [
+"Assur"
+],
+"part": [
+"Churches of the two councils"
+]
+},
+"Bruderhof Communities": {
+"q": "Q992197",
+"d": "Anabaptist Christian movement of intentional communities",
+"mul": "",
+"inc": [
+"1920-01-01T00:00:00Z"
+],
+"founder": [
+"Eberhard Arnold"
+],
+"native": [
+"Bruderhof"
+]
+},
+"Congregationalism": {
+"q": "Q1062789",
+"d": "Protestant Reformed churches which are congregationally governed",
+"mul": "",
+"sub": [
+"Reformed Christianity"
+]
+},
+"International Lutheran Council": {
+"q": "Q1350994",
+"d": "worldwide association",
+"mul": "",
+"inc": [
+"1993-01-01T00:00:00Z"
+]
+},
+"Apostolic Christian Church": {
+"q": "Q2087403",
+"d": "Anabaptist denominational family (1830s-)",
+"mul": "",
+"inc": [
+"1830-01-01T00:00:00Z"
+],
+"founder": [
+"Samuel Heinrich Fröhlich"
+],
+"place": [
+"Switzerland"
+],
+"origin": [
+"Switzerland"
+],
+"part": [
+"Anabaptism",
+"Christianity"
+]
+},
+"Reformed Baptists": {
+"q": "Q2122370",
+"d": "Baptists who hold to a Calvinist soteriology",
+"mul": "",
+"sub": [
+"Baptists"
+]
+},
+"Continuing Anglican movement": {
+"q": "Q2944747",
+"d": "movement of groups identifying as Anglican though not part of the Anglican Communion",
+"mul": "",
+"inc": [
+"1977-01-01T00:00:00Z"
+],
+"founder": [
+"Albert A. Chambers"
+],
+"place": [
+"St. Louis"
+],
+"part": [
+"Anglicanism"
+]
+},
+"River Brethren": {
+"q": "Q4394042",
+"d": "certain Anabaptist Christian groups",
+"mul": ""
+},
+"Old Catholic Church": {
+"q": "Q5169816",
+"d": "churches that split from Roman Catholic Church in the 1870s",
+"mul": "",
+"place": [
+"Utrecht"
+],
+"sub": [
+"Episcopal Church"
+]
+},
+"Anglicanism": {
+"q": "Q6423963",
+"d": "Christian tradition developing out of the practices, liturgy and identity of the Church of England",
+"mul": "",
+"sub": [
+"Protestantism"
+]
+},
+"Orthodox Church of Ukraine": {
+"q": "Q59493657",
+"d": "autocephalous Eastern Orthodox church in Ukraine (2018-)",
+"mul": "",
+"inc": [
+"2018-12-15T00:00:00Z"
+],
+"founder": [
+"Unification council of the Eastern Orthodox churches of Ukraine"
+],
+"native": [
+"Православна церква України"
+],
+"place": [
+"Saint Sophia Cathedral"
+],
+"hq": [
+"Saint Michael's Golden-Domed Monastery"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Christianity": {
+"q": "Q5043",
+"d": "Abrahamic monotheistic religion",
+"mul": "",
+"inc": [
+"0033-01-01T00:00:00Z"
+],
+"founder": [
+"Jesus Christ",
+"Mary",
+"Paul the Apostle",
+"Saint Peter"
+],
+"place": [
+"Jerusalem"
+],
+"sub": [
+"Abrahamic religion"
+]
+},
+"Protestantism": {
+"q": "Q23540",
+"d": "branch of Christianity that emerged following the Protestant Reformation of the 16th century in opposition to the Roman Catholic Church and rejects papal supremacy",
+"mul": "",
+"inc": [
+"1517-11-10T00:00:00Z"
+],
+"sub": [
+"Western Christianity"
+]
+},
+"Polish National Catholic Church": {
+"q": "Q32731",
+"d": "Christian church based in the United States",
+"mul": "",
+"inc": [
+"1897-03-01T00:00:00Z"
+],
+"place": [
+"United States"
+]
+},
+"Eastern Orthodox Church": {
+"q": "Q35032",
+"d": "second-largest Christian church",
+"mul": "",
+"inc": [
+"1054-01-01T00:00:00Z"
+],
+"part": [
+"Eastern Orthodoxy"
+]
+},
+"Eastern Catholic Churches": {
+"q": "Q49376",
+"d": "23 Eastern Catholic Churches in full communion with Rome",
+"mul": "",
+"part": [
+"Catholic Church",
+"Eastern Christianity",
+"Catholicism"
+],
+"sub": [
+"Catholic particular church sui iuris"
+]
+},
+"Oriental Orthodox Churches": {
+"q": "Q49377",
+"d": "largest group of churches following Oriental Orthodoxy in full communion",
+"mul": "",
+"part": [
+"Oriental Orthodoxy"
+],
+"sub": [
+"Oriental Orthodoxy"
+]
+},
+"Continental Reformed Protestantism": {
+"q": "Q49830",
+"d": "part of the Calvinist tradition within Protestantism originating in continental Europe",
+"mul": "",
+"founder": [
+"John Calvin",
+"Huldrych Zwingli"
+],
+"sub": [
+"Reformed Christianity"
+]
+},
+"Church of Greece": {
+"q": "Q59778",
+"d": "Christian Eastern Orthodox denomination in Greece",
+"mul": "",
+"inc": [
+"1833-01-01T00:00:00Z"
+],
+"hq": [
+"Athens"
+],
+"part": [
+"Greek Orthodoxy",
+"Eastern Orthodox Church"
+]
+},
+"Church of Cyprus": {
+"q": "Q59776",
+"d": "Christian Eastern Orthodox jurisdiction in Cyprus",
+"mul": "",
+"inc": [
+"0431-01-01T00:00:00Z"
+],
+"founder": [
+"Barnabas"
+],
+"hq": [
+"Nicosia"
+],
+"part": [
+"Greek Orthodoxy",
+"Eastern Orthodox Church"
+]
+},
+"Russian Orthodox Church": {
+"q": "Q60995",
+"d": "autocephalous Eastern Orthodox church",
+"mul": "",
+"inc": [
+"1448-12-24T00:00:00Z"
+],
+"founder": [
+"Vladimir the Great",
+"Photios I of Constantinople",
+"Nicholas II of Constantinople",
+"Andrew the Apostle"
+],
+"hq": [
+"Danilov Monastery"
+],
+"part": [
+"Eastern Orthodox Church"
+]
+},
+"Syro-Malabar Church": {
+"q": "Q64871",
+"d": "East Syriac Catholic Church based in India",
+"mul": "",
+"inc": [
+"0050-01-01T00:00:00Z"
+],
+"hq": [
+"St. Mary's Syro-Malabar Catholic Cathedral Basilica"
+],
+"part": [
+"Catholic Church",
+"Eastern Christianity",
+"Eastern Catholic"
+]
+},
+"Chaldean Catholic Church": {
+"q": "Q64868",
+"d": "Eastern Syriac particular church of the Catholic Church",
+"mul": "",
+"inc": [
+"1553-01-01T00:00:00Z"
+],
+"founder": [
+"Thomas the Apostle"
+],
+"hq": [
+"Cathedral of Mary Mother of Sorrows"
+],
+"part": [
+"Catholic Church"
+]
+},
+"Maronite Church": {
+"q": "Q64900",
+"d": "Eastern Catholic sui iuris particular church of the Catholic Church",
+"mul": "",
+"founder": [
+"John Maron"
+],
+"native": [
+"ܥܕܬܐ ܡܪܘܢܝܬܐ"
+],
+"hq": [
+"Bkerke"
+],
+"part": [
+"Catholic Church",
+"Syriac Christianity",
+"Eastern Christianity"
+]
+},
+"Salafi movement": {
+"q": "Q191057",
+"d": "ultraconservative fundamentalist movement within Islam",
+"mul": "salafiyya",
+"sub": [
+"Sunni Islam"
+]
+},
+"Deobandi movement": {
+"q": "Q2366025",
+"d": "revivalist movement within Sunni Islam",
+"mul": "Deobandi",
+"inc": [
+"1867-01-01T00:00:00Z"
+],
+"place": [
+"Darul Uloom Deoband"
+],
+"part": [
+"Sunni Islam"
+]
+},
+"Maturidism": {
+"q": "Q492501",
+"d": "school of Sunni Islamic theology",
+"mul": "māturīdiyya",
+"inc": [
+"1000-01-01T00:00:00Z"
+],
+"founder": [
+"Abu Mansur al-Maturidi"
+],
+"native": [
+"الماتريدية"
+]
+},
+"Iglesia ni Cristo": {
+"q": "Q1138908",
+"d": "nontrinitarian Christian denomination from the Philippines",
+"mul": "Iglesia Ni Cristo",
+"inc": [
+"1914-07-13T00:00:00Z"
+],
+"founder": [
+"Felix Manalo"
+],
+"hq": [
+"Quezon City"
+],
+"part": [
+"nontrinitarianism",
+"Restorationism"
+]
+},
+"Shafi'i school": {
+"q": "Q82245",
+"d": "one of the four major schools of Sunni Islamic jurisprudence",
+"mul": "",
+"founder": [
+"Al-Shafi'i"
+],
+"native": [
+"المذهب الشافعي"
+],
+"sub": [
+"Sunni Islam"
+]
+},
+"Seventh-day Adventist Church": {
+"q": "Q104319",
+"d": "Christian denomination",
+"mul": "",
+"inc": [
+"1863-05-21T00:00:00Z"
+],
+"founder": [
+"Ellen G. White",
+"Joseph Bates",
+"James S. White",
+"J. N. Andrews"
+],
+"native": [
+"Seventh-day Adventist Church"
+],
+"place": [
+"Battle Creek"
+],
+"hq": [
+"Silver Spring"
+],
+"part": [
+"Seventh-day Adventism"
+]
+},
+"Unitarianism": {
+"q": "Q106687",
+"d": "belief that God is a singular person",
+"mul": "",
+"part": [
+"liberal Christianity"
+],
+"sub": [
+"Protestantism"
+]
+},
+"Foursquare Church": {
+"q": "Q163218",
+"d": "evangelical Pentecostal Christian denomination",
+"mul": "",
+"inc": [
+"1923-01-01T00:00:00Z"
+],
+"founder": [
+"Aimee Semple McPherson"
+],
+"hq": [
+"Los Angeles"
+]
+},
+"Quakers": {
+"q": "Q170208",
+"d": "Christian denominational family (1652–)",
+"mul": "",
+"inc": [
+"1652-01-01T00:00:00Z"
+],
+"founder": [
+"George Fox"
+],
+"part": [
+"Protestantism"
+]
+},
+"United Church of Canada": {
+"q": "Q198745",
+"d": "Protestant Christian denomination in Canada",
+"mul": "",
+"inc": [
+"1925-01-01T00:00:00Z"
+],
+"place": [
+"Mutual Street Arena"
+],
+"part": [
+"Protestantism"
+]
+},
+"Catholic Apostolic Church": {
+"q": "Q204405",
+"d": "Christian denomination founded in the 1830s",
+"mul": "",
+"inc": [
+"1832-11-07T00:00:00Z"
+],
+"founder": [
+"Edward Irving"
+],
+"place": [
+"Albury",
+"London"
+],
+"origin": [
+"United Kingdom of Great Britain and Ireland"
+],
+"part": [
+"Restorationism",
+"Irvingism"
+]
+},
+"Zion Christian Church": {
+"q": "Q205330",
+"d": "Christian denomination; branch of Christianity",
+"mul": "",
+"inc": [
+"1924-01-01T00:00:00Z"
+]
+},
+"Adventism": {
+"q": "Q215168",
+"d": "Christian denominational family",
+"mul": "",
+"sub": [
+"Protestantism"
+]
+},
+"Messianic Judaism": {
+"q": "Q216952",
+"d": "religious movement",
+"mul": "",
+"place": [
+"United States"
+]
+},
+"Hanafi school": {
+"q": "Q228986",
+"d": "one of the four major schools of Sunni Islamic jurisprudence",
+"mul": "",
+"founder": [
+"Abū Ḥanīfa"
+],
+"native": [
+"المذهب الحنفي"
+],
+"sub": [
+"Sunni Islam"
+]
+},
+"Hanbali school": {
+"q": "Q233387",
+"d": "one of the schools or madhabs of Fiqh or religious law within Sunni Islam",
+"mul": "",
+"inc": [
+"0900-01-01T00:00:00Z"
+],
+"founder": [
+"Ahmad ibn Hanbal",
+"al-Khallal"
+],
+"native": [
+"المذهب الحنبلي",
+"الحنابلة"
+],
+"sub": [
+"Sunni Islam"
+]
+},
+"Barelvi movement": {
+"q": "Q284479",
+"d": "South Asian Islamic revivalist movement",
+"mul": "",
+"founder": [
+"Shah Abdul Aziz Dehlavi",
+"Ahmed Raza Khan Barelvi",
+"Fazl-e-Haq Khairabadi",
+"Hassan Raza Khan"
+],
+"part": [
+"Sunni Islam"
+],
+"sub": [
+"Hanafism"
+]
+},
+"Charismatic movement": {
+"q": "Q324640",
+"d": "trend of historically mainstream congregations adopting beliefs and practices similar to Pentecostalism.",
+"mul": "",
+"sub": [
+"Evangelicalism",
+"charismatic christianity"
+]
+},
+"United Methodist Church": {
+"q": "Q329646",
+"d": "Methodist Mainline Protestant denomination based in the United States in 1968",
+"mul": "",
+"inc": [
+"1968-01-01T00:00:00Z"
+],
+"place": [
+"Dallas"
+],
+"part": [
+"Mainline Protestantism",
+"Methodism"
+]
+},
+"Bible Student movement": {
+"q": "Q343029",
+"d": "Christian movement",
+"mul": "",
+"inc": [
+"1881-01-01T00:00:00Z"
+],
+"founder": [
+"Charles Taze Russell"
+],
+"sub": [
+"Restorationism"
+]
+},
+"Neo-charismatic movement": {
+"q": "Q350853",
+"d": "Non-denominational religious movement",
+"mul": "",
+"sub": [
+"Evangelicalism",
+"charismatic christianity"
+]
+},
+"African Methodist Episcopal Church": {
+"q": "Q384121",
+"d": "African American Protestant denomination",
+"mul": "",
+"inc": [
+"1816-01-01T00:00:00Z"
+],
+"founder": [
+"Richard Allen"
+],
+"place": [
+"Philadelphia"
+],
+"hq": [
+"Nashville"
+],
+"part": [
+"Methodism"
+]
+},
+"African-initiated church": {
+"q": "Q386234",
+"d": "a Christian church independently started in Africa by Africans rather than chiefly by missionaries from another continent",
+"mul": "",
+"sub": [
+"Christianity"
+]
+},
+"Church of God in Christ": {
+"q": "Q391499",
+"d": "Pentecostal–Holiness Christian denomination",
+"mul": "",
+"inc": [
+"1907-01-01T00:00:00Z"
+],
+"founder": [
+"Charles Harrison Mason"
+],
+"place": [
+"Memphis"
+],
+"hq": [
+"Mason Temple"
+],
+"part": [
+"Pentecostalism",
+"Holiness movement"
+]
+},
+"Sunni Islam": {
+"q": "Q483654",
+"d": "Largest branch of Islam",
+"mul": "",
+"inc": [
+"0601-01-01T00:00:00Z"
+],
+"native": [
+"أهل السنة والجماعة"
+],
+"sub": [
+"Islam"
+]
+},
+"Pentecostalism": {
+"q": "Q483978",
+"d": "evangelical Christian movement",
+"mul": "",
+"sub": [
+"Evangelicalism",
+"charismatic christianity"
+]
+},
+"Assemblies of God": {
+"q": "Q494890",
+"d": "autonomous but loosely associated national groupings of churches",
+"mul": "",
+"inc": [
+"1914-01-01T00:00:00Z"
+],
+"part": [
+"Evangelicalism",
+"Pentecostalism"
+]
+},
+"Advent Christian Church": {
+"q": "Q506366",
+"d": "body of Adventist Christians",
+"mul": "",
+"inc": [
+"1860-01-01T00:00:00Z"
+],
+"hq": [
+"Charlotte"
+]
+},
+"New Apostolic Church": {
+"q": "Q512232",
+"d": "Christian church",
+"mul": "",
+"inc": [
+"1863-01-01T00:00:00Z"
+],
+"place": [
+"Hamburg"
+],
+"part": [
+"premillennialism",
+"Irvingism",
+"Christianity"
+]
+},
+"Uniting Church in Australia": {
+"q": "Q523620",
+"d": "Christian denomination",
+"mul": "",
+"inc": [
+"1977-01-01T00:00:00Z"
+],
+"part": [
+"Protestantism"
+]
+},
+"Ash'arism": {
+"q": "Q539918",
+"d": "Sunni school of Islamic theology",
+"mul": "",
+"inc": [
+"0900-01-01T00:00:00Z"
+],
+"founder": [
+"Abu al-Hasan al-Ash'ari"
+],
+"native": [
+"الأشاعرة"
+],
+"sub": [
+"Sunni Islam"
+]
+},
+"Restoration Movement": {
+"q": "Q585110",
+"d": "Christian movement seeking church reformation and unification",
+"mul": "",
+"inc": [
+"1832-01-01T00:00:00Z"
+],
+"founder": [
+"Thomas Campbell",
+"Alexander Campbell",
+"Walter Scott",
+"Barton W. Stone"
+],
+"place": [
+"Lexington",
+"Hill Street Christian Church"
+],
+"sub": [
+"Protestantism"
+]
+},
+"Christian Science": {
+"q": "Q624477",
+"d": "American religious movement (1866-)",
+"mul": "",
+"inc": [
+"1866-01-01T00:00:00Z"
+],
+"founder": [
+"Mary Baker Eddy"
+],
+"origin": [
+"United States"
+],
+"part": [
+"New Thought"
+]
+},
+"Community of Christ": {
+"q": "Q625363",
+"d": "second-largest denomination in the Latter Day Saint movement",
+"mul": "",
+"inc": [
+"1860-01-01T00:00:00Z"
+],
+"hq": [
+"Independence"
+],
+"part": [
+"Latter Day Saint movement"
+]
+},
+"Atharism": {
+"q": "Q638043",
+"d": "Islamic Sunni school of theology",
+"mul": "",
+"sub": [
+"Islamic Heritage"
+]
+},
+"Plymouth Brethren": {
+"q": "Q685812",
+"d": "Christian movement",
+"mul": "",
+"sub": [
+"Nonconformists"
+]
+},
+"Aladura": {
+"q": "Q738020",
+"d": "Christian religious movement",
+"mul": "",
+"inc": [
+"1918-01-01T00:00:00Z"
+],
+"sub": [
+"African initiated church"
+]
+},
+"Open Brethren": {
+"q": "Q839054",
+"d": "evangelical Christian churches",
+"mul": "",
+"inc": [
+"1848-01-01T00:00:00Z"
+]
+},
+"House church (China)": {
+"q": "Q873206",
+"d": "Christian assemblies in China outside of state-sanctioned churches",
+"mul": "",
+"sub": [
+"underground church"
+]
+},
+"Mormon fundamentalism": {
+"q": "Q965093",
+"d": "Latter Day Saint schismatic faith upholding polygamy",
+"mul": "",
+"sub": [
+"Mormonism",
+"Latter Day Saint movement",
+"religious fundamentalism"
+]
+},
+"United and uniting churches": {
+"q": "Q966577",
+"d": "union of protestant churches of different creeds",
+"mul": "",
+"sub": [
+"Protestantism"
+]
+},
+"Holiness movement": {
+"q": "Q1050725",
+"d": "set of beliefs and practices which emerged from 19th-century Methodism",
+"mul": "",
+"sub": [
+"Protestantism"
+]
+},
+"Church of South India": {
+"q": "Q1089816",
+"d": "union of Anglican and Protestant churches in South India",
+"mul": "",
+"inc": [
+"1947-09-03T00:00:00Z"
+],
+"place": [
+"Tharangambadi"
+]
+},
+"Latter Day Saint movement": {
+"q": "Q1097673",
+"d": "religious movement centered on the Book of Mormon",
+"mul": "",
+"inc": [
+"1830-04-06T00:00:00Z"
+],
+"founder": [
+"Joseph Smith"
+],
+"native": [
+"Latter Day Saint movement"
+],
+"place": [
+"New York"
+],
+"origin": [
+"United States"
+],
+"sub": [
+"Restorationism",
+"Christian new religious movements"
+]
+},
+"Church of the Nazarene": {
+"q": "Q1189165",
+"d": "evangelical Christian denomination",
+"mul": "",
+"inc": [
+"1909-01-01T00:00:00Z"
+],
+"founder": [
+"Phineas F. Bresee"
+],
+"hq": [
+"Lenexa"
+],
+"part": [
+"Evangelicalism",
+"Holiness movement"
+]
+},
+"Churches of Christ": {
+"q": "Q1272775",
+"d": "The church Christ build",
+"mul": "",
+"inc": [
+"1832-01-01T00:00:00Z"
+],
+"part": [
+"Stone–Campbell Movement"
+]
+},
+"Local churches (affiliation)": {
+"q": "Q1318624",
+"d": "Christian movement, started in China by Watchman Nee and Witness Lee",
+"mul": "",
+"inc": [
+"1927-01-01T00:00:00Z"
+],
+"founder": [
+"Witness Lee",
+"Watchman Nee"
+],
+"part": [
+"Protestantism"
+]
+},
+"Exclusive Brethren": {
+"q": "Q1429373",
+"d": "Christian evangelical sect",
+"mul": "",
+"inc": [
+"1848-01-01T00:00:00Z"
+],
+"founder": [
+"John Nelson Darby"
+],
+"place": [
+"London"
+],
+"sub": [
+"Evangelicalism",
+"Plymouth Brethren"
+]
+},
+"Christian Church (Disciples of Christ)": {
+"q": "Q1541206",
+"d": "Christian denomination in the United States and Canada descended from the Stone-Campbell Movement",
+"mul": "",
+"inc": [
+"1849-01-01T00:00:00Z",
+"1832-01-01T00:00:00Z",
+"1968-01-01T00:00:00Z",
+"1809-01-01T00:00:00Z",
+"1917-01-01T00:00:00Z"
+],
+"place": [
+"Cincinnati",
+"Lexington",
+"Washington",
+"Kansas City"
+],
+"hq": [
+"Indianapolis"
+],
+"part": [
+"Stone–Campbell Movement",
+"Mainline Protestantism"
+]
+},
+"Kimbanguism": {
+"q": "Q1549204",
+"d": "new religious movement founded by Simon Kimbangu in 1921",
+"mul": "",
+"inc": [
+"1921-04-06T00:00:00Z"
+],
+"founder": [
+"Simon Kimbangu"
+],
+"hq": [
+"Nkamba"
+]
+},
+"Church of God (Seventh Day)": {
+"q": "Q1778111",
+"d": "Collection of sabbath-keeping churches",
+"mul": "",
+"inc": [
+"1858-01-01T00:00:00Z"
+],
+"founder": [
+"Gilbert Cranmer"
+],
+"place": [
+"United States"
+],
+"part": [
+"http://www.wikidata.org/entity/Q215168",
+"Protestantism"
+]
+},
+"Unity Church": {
+"q": "Q2062042",
+"d": "spiritual organization",
+"mul": "",
+"inc": [
+"1889-01-01T00:00:00Z"
+],
+"place": [
+"Kansas City"
+],
+"hq": [
+"Unity Village"
+]
+},
+"United Pentecostal Church International": {
+"q": "Q2164722",
+"d": "Christian denomination",
+"mul": "",
+"inc": [
+"1945-01-01T00:00:00Z"
+],
+"hq": [
+"St. Louis"
+],
+"part": [
+"Oneness Pentecostalism"
+]
+},
+"The Church of Jesus Christ (Bickertonite)": {
+"q": "Q2304090",
+"d": "Christian religious denomination",
+"mul": "",
+"inc": [
+"1830-04-06T00:00:00Z"
+],
+"hq": [
+"Monongahela"
+],
+"part": [
+"Latter Day Saint movement"
+]
+},
+"Oneness Pentecostalism": {
+"q": "Q2466181",
+"d": "category of denominations and believers within Pentecostalism which adhere to the nontrinitarian theological doctrine of Oneness",
+"mul": "",
+"sub": [
+"Pentecostalism",
+"nontrinitarianism"
+]
+},
+"Members Church of God International": {
+"q": "Q2882967",
+"d": "Christian religious organization with headquarters in the Philippines",
+"mul": "",
+"inc": [
+"1977-01-01T00:00:00Z"
+],
+"founder": [
+"Eli Soriano"
+],
+"part": [
+"Protestantism"
+],
+"sub": [
+"nontrinitarianism",
+"Restorationism"
+]
+},
+"Free Methodist Church": {
+"q": "Q3066164",
+"d": "religious denomination in the United States",
+"mul": "",
+"inc": [
+"1860-01-01T00:00:00Z"
+],
+"founder": [
+"B. T. Roberts"
+]
+},
+"Three-Self Patriotic Movement": {
+"q": "Q3355100",
+"d": "church in China",
+"mul": "",
+"inc": [
+"1951-01-01T00:00:00Z"
+]
+},
+"La Luz del Mundo": {
+"q": "Q3497836",
+"d": "Nontrinitarian Christian denomination with international headquarters in Mexico",
+"mul": "",
+"inc": [
+"1926-04-06T00:00:00Z"
+],
+"founder": [
+"Jesus Christ"
+],
+"part": [
+"Restorationism"
+]
+},
+"Wesleyan Church": {
+"q": "Q3560871",
+"d": "Methodist Christian denomination headquartered in the United States",
+"mul": "",
+"inc": [
+"1843-01-01T00:00:00Z"
+],
+"sub": [
+"Methodism"
+]
+},
+"Christian churches and churches of Christ": {
+"q": "Q5110310",
+"d": "protestant denominations",
+"mul": "",
+"inc": [
+"1832-01-01T00:00:00Z"
+],
+"part": [
+"Stone–Campbell Movement"
+]
+},
+"Islam": {
+"q": "Q432",
+"d": "monotheistic Abrahamic religion founded by Muhammad",
+"mul": "",
+"inc": [
+"0631-01-01T00:00:00Z"
+],
+"founder": [
+"Muhammad"
+],
+"native": [
+"الإسلام"
+],
+"place": [
+"Hejaz"
+],
+"origin": [
+"Hejaz"
+],
+"sub": [
+"Abrahamic religion"
+]
+},
+"Christadelphians": {
+"q": "Q27827",
+"d": "millenarian Christian group",
+"mul": "",
+"place": [
+"Philadelphia"
+],
+"sub": [
+"Restorationism"
+]
+},
+"Methodism": {
+"q": "Q33203",
+"d": "group of historically related denominations of Protestant Christianity",
+"mul": "",
+"founder": [
+"John Wesley"
+],
+"sub": [
+"Protestantism"
+]
+},
+"Jehovah's Witnesses": {
+"q": "Q35269",
+"d": "non-trinitarian millenarian restorationist Christian denomination",
+"mul": "",
+"inc": [
+"1881-01-01T00:00:00Z"
+],
+"founder": [
+"Charles Taze Russell"
+],
+"native": [
+"Jehovah's Witnesses"
+],
+"place": [
+"Pittsburgh"
+],
+"hq": [
+"Warwick"
+],
+"part": [
+"Restorationism"
+],
+"sub": [
+"person"
+]
+},
+"The Church of Jesus Christ of Latter-day Saints": {
+"q": "Q42504",
+"d": "Christian restorationist denomination centered on the Book of Mormon",
+"mul": "",
+"inc": [
+"1830-04-06T00:00:00Z"
+],
+"founder": [
+"Joseph Smith"
+],
+"place": [
+"Western New York"
+],
+"hq": [
+"Salt Lake City"
+],
+"origin": [
+"United States"
+],
+"part": [
+"Mormonism"
+]
+},
+"Maliki school": {
+"q": "Q48221",
+"d": "one of four major schools of madhhab of Islamic jurisprudence within Sunni Islam",
+"mul": "",
+"sub": [
+"Sunni Islam"
+]
+},
+"Mandaeism": {
+"q": "Q205754",
+"d": "monotheistic Abrahamic religion",
+"mul": "Mandaʻiūtā",
+"native": [
+"ࡌࡀࡍࡃࡀࡉࡅࡕࡀ"
+],
+"place": [
+"Iraq"
+],
+"sub": [
+"religion"
+]
+},
+"Ja'fari school": {
+"q": "Q685567",
+"d": "school of jurisprudence (fiqh) in Twelver",
+"mul": "ǧaʿfariyya",
+"founder": [
+"Jaafar Al-Sadiq"
+],
+"sub": [
+"Twelver Shiism"
+]
+},
+"Quranism": {
+"q": "Q1021580",
+"d": "Islamic view holding the Quran as the sole source of faith",
+"mul": "al‐Qurʻāniyya",
+"native": [
+"القرآنية"
+],
+"sub": [
+"textualism",
+"Islam"
+]
+},
+"Nizari Isma'ilism": {
+"q": "Q1623739",
+"d": "branch of Isma'ili Shia Islam",
+"mul": "nizāriyya",
+"founder": [
+"Nizar"
+],
+"native": [
+"النزارية"
+],
+"sub": [
+"Isma'ilism"
+]
+},
+"Ahl-i Hadith": {
+"q": "Q26111350",
+"d": "Salafi reform movement that emerged in North India in the mid-nineteenth century from the teachings of Sayyid Ahmad Shahid, Syed Nazeer Husain and Nawab Siddiq Hasan Khan",
+"mul": "Ahl-i Hadīth",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"origin": [
+"British Raj"
+],
+"part": [
+"Sunni Islam"
+],
+"sub": [
+"Sunni Islam"
+]
+},
+"Orthodox Judaism": {
+"q": "Q80970",
+"d": "one of the three major Judaism movement, and the formal one in Israel",
+"mul": "",
+"sub": [
+"Rabbinic Judaism"
+]
+},
+"Rastafari": {
+"q": "Q101462",
+"d": "monotheistic Abrahamic religion",
+"mul": "",
+"native": [
+"Rastafari"
+],
+"part": [
+"new religious movement"
+]
+},
+"Sephardic Jews": {
+"q": "Q102251",
+"d": "Jewish diaspora of Spain and Portugal",
+"mul": "",
+"native": [
+"סְפָרַדִּים"
+],
+"part": [
+"Spanish and Portuguese Jews",
+"Jewish people"
+],
+"sub": [
+"Jewish people"
+]
+},
+"Alevism": {
+"q": "Q137097",
+"d": "Ethno-religious group",
+"mul": "",
+"hq": [
+"Haji Bektash Veli complex"
+],
+"sub": [
+"Twelver Shiism"
+]
+},
+"Chishti Order": {
+"q": "Q137111",
+"d": "Sufi order",
+"mul": ""
+},
+"Zaydism": {
+"q": "Q144333",
+"d": "branch of Shia Islam",
+"mul": "",
+"inc": [
+"0701-01-01T00:00:00Z"
+],
+"founder": [
+"Zayd ibn Ali"
+],
+"native": [
+"الزيدية"
+],
+"part": [
+"Shia Islam"
+]
+},
+"Wahhabism": {
+"q": "Q163140",
+"d": "Religious movement founded by Muhammad ibn Abd al-Wahhab in Najd in the mid-18th century",
+"mul": "",
+"founder": [
+"Muhammad ibn Abd al-Wahhab"
+],
+"native": [
+"الوهابية"
+],
+"origin": [
+"First Saudi State",
+"Emirate of Diriyah"
+],
+"sub": [
+"Salafism"
+]
+},
+"Druze": {
+"q": "Q163943",
+"d": "Arab ethnoreligious group of the Levant",
+"mul": "",
+"part": [
+"Levantines"
+]
+},
+"Hasidic Judaism": {
+"q": "Q171201",
+"d": "religious subgroup of modern Judaism",
+"mul": "",
+"inc": [
+"1740-01-01T00:00:00Z"
+],
+"founder": [
+"Baal Shem Tov"
+],
+"place": [
+"Ukraine"
+],
+"sub": [
+"Orthodox Judaism"
+]
+},
+"Ahmadiyya": {
+"q": "Q171764",
+"d": "Islamic revival movement originating in the Indian subcontinent",
+"mul": "",
+"inc": [
+"1889-01-01T00:00:00Z"
+],
+"founder": [
+"Mirza Ghulam Ahmad"
+],
+"sub": [
+"Islam"
+]
+},
+"Beta Israel": {
+"q": "Q202812",
+"d": "Jewish community associated with modern-day Ethiopia",
+"mul": "",
+"part": [
+"Jewish people"
+]
+},
+"Bábism": {
+"q": "Q204128",
+"d": "religious movement",
+"mul": "",
+"inc": [
+"1844-05-23T00:00:00Z"
+],
+"founder": [
+"Báb"
+],
+"origin": [
+"Qajar Iran"
+],
+"sub": [
+"Iranian religions"
+]
+},
+"Conservative Judaism": {
+"q": "Q205644",
+"d": "one of the three major Judaism movements",
+"mul": "",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"sub": [
+"Rabbinic Judaism",
+"Judaism"
+]
+},
+"Karaite Judaism": {
+"q": "Q208398",
+"d": "Jewish religious movement characterized by the recognition of the written Torah alone as its supreme authority in Jewish religious law and theology.",
+"mul": "",
+"sub": [
+"textualism",
+"Judaism"
+]
+},
+"Alawites": {
+"q": "Q209496",
+"d": "ethnoreligious group centered in the Levant",
+"mul": "",
+"founder": [
+"Al-Khaṣībī",
+"Ibn Nusayr"
+],
+"native": [
+"علويون"
+]
+},
+"Haredi Judaism": {
+"q": "Q212912",
+"d": "strictest stream of the Orthodox Judaism faith",
+"mul": "",
+"origin": [
+"Israel",
+"Canada",
+"United States",
+"Belgium",
+"France",
+"United Kingdom",
+"Ukraine"
+],
+"sub": [
+"Orthodox Judaism"
+]
+},
+"Nation of Islam": {
+"q": "Q220222",
+"d": "Black nationalist African-American new religious movement",
+"mul": "",
+"inc": [
+"1930-07-04T00:00:00Z"
+],
+"founder": [
+"Wallace Fard Muhammad"
+],
+"native": [
+"Nation of Islam"
+],
+"place": [
+"Detroit"
+],
+"hq": [
+"Mosque Maryam"
+],
+"part": [
+"Black Muslim movement"
+]
+},
+"Ibadism": {
+"q": "Q243551",
+"d": "It is considered the third Islamic school of thought after the Sunni and Shia schools.",
+"mul": "",
+"inc": [
+"0601-01-01T00:00:00Z"
+],
+"founder": [
+"Jābir ibn Zayd"
+],
+"native": [
+"الاباضية"
+],
+"sub": [
+"Islam"
+]
+},
+"Twelver Shi'ism": {
+"q": "Q269785",
+"d": "branch of Shia Islam admitting 12 imams as the successors of Muhammad",
+"mul": "",
+"native": [
+"اثنا عشرية",
+"شیعه دوازدهامامی"
+],
+"sub": [
+"Shia Islam"
+]
+},
+"Reconstructionist Judaism": {
+"q": "Q339284",
+"d": "denomination of Judaism",
+"mul": "",
+"inc": [
+"2000-01-01T00:00:00Z"
+],
+"founder": [
+"Mordecai Kaplan"
+],
+"sub": [
+"Conservative Judaism"
+]
+},
+"Bektashism": {
+"q": "Q467692",
+"d": "Islamic Sufi syncretic and mystic order",
+"mul": "",
+"inc": [
+"1201-01-01T00:00:00Z"
+],
+"native": [
+"الطَّرِيقَةُ البَكْتَاشِيَّةُ"
+],
+"hq": [
+"World Headquarters of the Bektashi"
+]
+},
+"Mizrahi Jews": {
+"q": "Q501837",
+"d": "Descendants of the local Jewish populations from Asia and North Africa",
+"mul": "",
+"part": [
+"Sephardi Jews",
+"Jewish people"
+],
+"sub": [
+"Jewish people"
+]
+},
+"Dawoodi Bohra": {
+"q": "Q653227",
+"d": "Sect of Ismaili Shia Islam",
+"mul": "",
+"sub": [
+"Isma'ilism"
+]
+},
+"Chabad": {
+"q": "Q737685",
+"d": "Hasidic Jewish dynasty",
+"mul": "",
+"inc": [
+"1772-01-01T00:00:00Z"
+],
+"founder": [
+"Shneur Zalman of Liadi"
+],
+"native": [
+"חב\"ד"
+],
+"place": [
+"Liozna District"
+],
+"hq": [
+"770 Eastern Parkway Chabad Lubavitch HQ"
+],
+"sub": [
+"Haredi Judaism"
+]
+},
+"Misnagdim": {
+"q": "Q742796",
+"d": "a group of Jews, opponents of Hasidism",
+"mul": "",
+"part": [
+"Haredi Judaism"
+]
+},
+"Azali": {
+"q": "Q793512",
+"d": "Wikimedia disambiguation page",
+"mul": ""
+},
+"Belz (Hasidic dynasty)": {
+"q": "Q816313",
+"d": "Ukrainian Hasidic dynasty",
+"mul": "",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"founder": [
+"Sholom Rokeach"
+],
+"place": [
+"Belz"
+]
+},
+"Bene Israel": {
+"q": "Q817287",
+"d": "Jewish community in the Indian subcontinent",
+"mul": "",
+"sub": [
+"Jewish people"
+]
+},
+"Humanistic Judaism": {
+"q": "Q951353",
+"d": "movement in Judaism that offers a nontheistic alternative in contemporary Jewish life",
+"mul": "",
+"inc": [
+"1965-01-01T00:00:00Z",
+"1963-01-01T00:00:00Z"
+],
+"founder": [
+"Sherwin Wine"
+],
+"native": [
+"Humanistic Judaism"
+],
+"sub": [
+"religious humanism",
+"Judaism"
+]
+},
+"Cochin Jews": {
+"q": "Q1105126",
+"d": "ethnic group",
+"mul": ""
+},
+"Reform Judaism": {
+"q": "Q1133485",
+"d": "denomination of Judaism",
+"mul": "",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"native": [
+"יהדות רפורמית"
+],
+"sub": [
+"Rabbinic Judaism"
+]
+},
+"Ger (Hasidic dynasty)": {
+"q": "Q1509726",
+"d": "Polish Hasidic dynasty",
+"mul": "",
+"inc": [
+"1859-01-01T00:00:00Z"
+],
+"founder": [
+"Yitzchak Meir Alter"
+],
+"place": [
+"Góra Kalwaria"
+],
+"hq": [
+"http://www.wikidata.org/entity/Q6585374"
+]
+},
+"Religious Zionism": {
+"q": "Q1577041",
+"d": "ideology deeming Zionism a core component of Orthodox Judaism",
+"mul": "",
+"sub": [
+"Orthodox Judaism",
+"religious nationalism",
+"Jewish people",
+"Zionism"
+]
+},
+"Suhrawardiyya": {
+"q": "Q1693532",
+"d": "sufi order",
+"mul": "",
+"founder": [
+"Abu al-Najib Suhrawardi"
+]
+},
+"Modern Orthodox Judaism": {
+"q": "Q1771622",
+"d": "a movement within Orthodox Judaism to synthesize Jewish values and the observance of Jewish law with the secular, modern world; mainy prevalent in the U.S.",
+"mul": "",
+"sub": [
+"Orthodox Judaism"
+]
+},
+"Sri Vaishnavism": {
+"q": "Q2075582",
+"d": "denomination within the Vaishnavism tradition of Hinduism",
+"mul": "",
+"sub": [
+"Vaishnavism"
+]
+},
+"Romaniote Jews": {
+"q": "Q2265699",
+"d": "Jewish community native to the Eastern Mediterranean",
+"mul": "",
+"sub": [
+"Jewish people"
+]
+},
+"Moorish Science Temple of America": {
+"q": "Q2400211",
+"d": "US religious movement founded in the early 20th century Noble Drew Ali",
+"mul": "",
+"inc": [
+"1913-01-01T00:00:00Z"
+],
+"founder": [
+"Noble Drew Ali"
+],
+"place": [
+"Newark"
+],
+"part": [
+"Black Muslim movement"
+]
+},
+"Italian Jews": {
+"q": "Q2605053",
+"d": "ethnic group",
+"mul": ""
+},
+"Dvaita Vedanta": {
+"q": "Q3041865",
+"d": "Duality, one of many schools of Vedanta",
+"mul": "",
+"sub": [
+"Vedanta"
+]
+},
+"Satmar": {
+"q": "Q3490215",
+"d": "Hungarian Hasidic dynasty",
+"mul": "",
+"inc": [
+"1905-01-01T00:00:00Z"
+],
+"founder": [
+"Joel Teitelbaum"
+],
+"native": [
+"סאטמר"
+],
+"place": [
+"Satu Mare"
+],
+"sub": [
+"Hasidic dynasty"
+]
+},
+"Orthodox Baháʼí Faith": {
+"q": "Q3850093",
+"d": "a Bahá'í denomination",
+"mul": "",
+"inc": [
+"1960-01-01T00:00:00Z"
+],
+"founder": [
+"Mason Remey"
+]
+},
+"Islamic modernism": {
+"q": "Q3935373",
+"d": "movement to reconcile Islam with modern values",
+"mul": "",
+"sub": [
+"http://www.wikidata.org/entity/Q878445",
+"progressivism"
+]
+},
+"Sulaymani": {
+"q": "Q4120303",
+"d": "Islamic community",
+"mul": ""
+},
+"Alavi Bohras": {
+"q": "Q5244973",
+"d": "Muslim community from Gujarat, India",
+"mul": ""
+},
+"Haymanot": {
+"q": "Q5686977",
+"d": "branch of Judaism practiced by the Beta Israel",
+"mul": "",
+"sub": [
+"History of the Jews in Ethiopia",
+"Judaism"
+]
+},
+"Samaritanism": {
+"q": "Q6981696",
+"d": "monotheistic Abrahamic religion",
+"mul": "",
+"sub": [
+"monotheism",
+"religion"
+]
+},
+"Non-denominational Muslim": {
+"q": "Q15731064",
+"d": "a Muslim who does not belong to, does not self-identify with, or cannot be readily classified under one of the identifiable Islamic schools and branches",
+"mul": "",
+"sub": [
+"Islam"
+]
+},
+"Mansions of Rastafari": {
+"q": "Q16253806",
+"d": "umbrella term for the various groups of the Rastafari movement",
+"mul": "",
+"sub": [
+"religious denomination"
+]
+},
+"Hinduism": {
+"q": "Q9089",
+"d": "religion widely practiced in the Indian subcontinent",
+"mul": "",
+"inc": [
+"http://www.wikidata.org/.well-known/genid/12a13eb52fd0671473ebf210b3c062c6"
+],
+"native": [
+"हिन्दूधर्मः"
+],
+"place": [
+"Sindh"
+],
+"sub": [
+"state religion",
+"folk religion",
+"Indian religions"
+]
+},
+"Judaism": {
+"q": "Q9268",
+"d": "Abrahamic monotheistic ethnic religion of the Jews",
+"mul": "",
+"inc": [
+"-0500-01-01T00:00:00Z"
+],
+"native": [
+"יהדות"
+],
+"place": [
+"Mesopotamia"
+],
+"sub": [
+"monotheistic religion",
+"Abrahamic religion"
+]
+},
+"Shia Islam": {
+"q": "Q9585",
+"d": "second-most populous Islamic denomination",
+"mul": "",
+"native": [
+"الشِّيعَة"
+],
+"part": [
+"Islam"
+],
+"sub": [
+"Islam"
+]
+},
+"Sufism": {
+"q": "Q9603",
+"d": "body of mystical practice within Islam",
+"mul": "",
+"founder": [
+"Muhammad"
+],
+"native": [
+"التَّصَوُّفُ"
+],
+"part": [
+"worship in Islam"
+],
+"sub": [
+"Islamic activity",
+"obedience in Islam"
+]
+},
+"Baháʼí Faith": {
+"q": "Q22679",
+"d": "monotheistic religion revealed by Bahá’u’lláh",
+"mul": "",
+"inc": [
+"1863-01-01T00:00:00Z"
+],
+"founder": [
+"Baháʼu'lláh"
+],
+"origin": [
+"Iran"
+],
+"sub": [
+"Abrahamic religion"
+]
+},
+"Jewish Renewal": {
+"q": "Q27712",
+"d": "movement to reinvigorate modern Judaism with Kabbalistic, Hasidic, musical and meditative practices",
+"mul": "",
+"sub": [
+"Judaism"
+]
+},
+"Ashkenazi Jews": {
+"q": "Q34069",
+"d": "Jewish diaspora of Central, Western and Eastern Europe",
+"mul": "",
+"part": [
+"Jewish people"
+],
+"sub": [
+"Jewish people"
+]
+},
+"Vaishnavism": {
+"q": "Q45584",
+"d": "major Hindu tradition that reveres Vishnu as the Supreme Being",
+"mul": "",
+"sub": [
+"Hinduism"
+]
+},
+"Mahayana": {
+"q": "Q48362",
+"d": "branch of Buddhism popular in East Asia and Vietnam that sees the goal of becoming a buddha through the bodhisattva path as being available to all and sees the state of the arhat as incomplete",
+"mul": "Mahāyāna",
+"part": [
+"Buddhism"
+],
+"sub": [
+"Buddhism"
+]
+},
+"Kali": {
+"q": "Q132127",
+"d": "Hindu goddess associated with death and destruction, in the 21st century adopted as symbol of feminine empowerment",
+"mul": "Kali",
+"native": [
+"काली"
+],
+"part": [
+"Mahavidya"
+]
+},
+"Theravada": {
+"q": "Q132265",
+"d": "major branch of Buddhism following the Pāli Canon, dominant in Sri Lanka, Cambodia, Laos, Myanmar and Thailand",
+"mul": "Theravāda",
+"part": [
+"Buddhism"
+],
+"sub": [
+"Buddhism"
+]
+},
+"Vajrayana": {
+"q": "Q172175",
+"d": "Indian Buddhist tantric traditions given to Tibet, Bhutan, and East Asia",
+"mul": "Vajrayāna",
+"sub": [
+"Buddhism"
+]
+},
+"Dhammayuttika Nikaya": {
+"q": "Q440677",
+"d": "Theravāda monastic order in Thailand, Myanmar and Cambodia",
+"mul": "Dhammayutti",
+"inc": [
+"1833-01-01T00:00:00Z"
+],
+"founder": [
+"Mongkut"
+],
+"native": [
+"𑀥𑀫𑁆𑀫𑀬𑀼𑀢𑁆𑀢𑀺𑀓 𑀦𑀺𑀓𑀸𑀬"
+],
+"hq": [
+"Wat Bowonniwet Vihara"
+]
+},
+"S. N. Goenka": {
+"q": "Q539048",
+"d": "Burmese teacher of vipassanā meditation (1924–2013)",
+"mul": "S. N. Goenka"
+},
+"Tiantai": {
+"q": "Q668188",
+"d": "school of Chinese Buddhism that emphasizes the One Vehicle of the Lotus Sūtra and the teachings of Zhiyi",
+"mul": "Tiantai",
+"founder": [
+"Zhiyi"
+],
+"sub": [
+"Buddhism"
+]
+},
+"Jōdo Shinshū": {
+"q": "Q912221",
+"d": "school of Pure Land Buddhism founded by Shinran in japan; most widely practiced branch of Buddhism in Japan",
+"mul": "Jōdo Shinshū",
+"founder": [
+"Shinran"
+],
+"native": [
+"浄土真宗"
+],
+"sub": [
+"Pure Land Buddhism",
+"Kamakura Buddhism"
+]
+},
+"Tendai": {
+"q": "Q855964",
+"d": "school of Mahayana Buddhism from Japan",
+"mul": "天台宗",
+"inc": [
+"0806-01-01T00:00:00Z"
+],
+"founder": [
+"Saichō"
+],
+"hq": [
+"Enryaku-ji Temple",
+"Sakamoto"
+],
+"sub": [
+"Tiantai",
+"Heian Buddhism"
+]
+},
+"Huayan": {
+"q": "Q1198075",
+"d": "Buddhist school in China",
+"mul": "Huayan zong",
+"sub": [
+"Buddhism"
+]
+},
+"Mahasi Sayadaw": {
+"q": "Q1395380",
+"d": "Myanmar Buddhist Monk (1904-1982)",
+"mul": "Sobhana"
+},
+"Thai Forest Tradition": {
+"q": "Q1473142",
+"d": "form of Theravāda Buddhist monasticism",
+"mul": "Kammaṭṭhāna",
+"founder": [
+"Mun Bhuridatta",
+"Ajahn Sao Kantasīlo"
+],
+"native": [
+"𑀓𑀫𑁆𑀫𑀝𑁆𑀞𑀸𑀦"
+],
+"part": [
+"Buddhism in Thailand"
+],
+"sub": [
+"Buddhist monasticism"
+]
+},
+"Maha Nikaya": {
+"q": "Q6583816",
+"d": "one of the two principal sects of modern Thai Buddhism",
+"mul": "Mahānikāya",
+"native": [
+"𑀫𑀳𑀸𑀦𑀺𑀓𑀸𑀬"
+]
+},
+"Kegon": {
+"q": "Q16652598",
+"d": "Buddhist school in Japan",
+"mul": "Kegon-shū",
+"founder": [
+"Simsang"
+],
+"hq": [
+"Tōdai-ji Temple"
+],
+"part": [
+"Nanto Rokushū"
+],
+"sub": [
+"Huayan school",
+"Buddhism in Japan"
+]
+},
+"Amarapura–Rāmañña Nikāya": {
+"q": "Q105709170",
+"d": "Buddhist monastic order",
+"mul": "Amarapura–Rāmañña Nikāya",
+"inc": [
+"2019-08-16T00:00:00Z"
+]
+},
+"Samkhya": {
+"q": "Q164828",
+"d": "one of six schools of Hindu philosophy",
+"mul": "",
+"part": [
+"Indian philosophy"
+]
+},
+"Nichiren-shū": {
+"q": "Q206611",
+"d": "confederation of four of the original Nichiren Buddhist schools",
+"mul": "",
+"founder": [
+"Nichiren"
+],
+"native": [
+"日蓮宗"
+],
+"hq": [
+"Kuon-ji Temple",
+"Ikegami Honmon-ji Temple"
+],
+"sub": [
+"Nichiren Buddhism"
+]
+},
+"Shaivism": {
+"q": "Q234953",
+"d": "major tradition of Hinduism that reveres Shiva as the Supreme Being",
+"mul": "",
+"part": [
+"Hinduism"
+]
+},
+"Pure Land Buddhism": {
+"q": "Q262244",
+"d": "branch of Mahāyāna Buddhism focused on achieving rebirth in a Pure Land",
+"mul": "",
+"sub": [
+"Mahāyāna"
+]
+},
+"Ōbaku": {
+"q": "Q384728",
+"d": "school of Zen in Japanese Buddhism",
+"mul": "",
+"founder": [
+"Ingen"
+],
+"native": [
+"黄檗宗"
+],
+"hq": [
+"Manpuku-ji Temple"
+],
+"sub": [
+"Mahāyāna",
+"Japanese Zen"
+]
+},
+"Fo Guang Shan": {
+"q": "Q548694",
+"d": "Buddhist organization based in Kaohsiung, Taiwan",
+"mul": "",
+"inc": [
+"1967-01-01T00:00:00Z"
+],
+"founder": [
+"Hsing Yun"
+],
+"hq": [
+"Fo Guang Shan Monastery"
+]
+},
+"Smarta tradition": {
+"q": "Q558585",
+"d": "tradition in Hinduism linked to Advaita Vedanta",
+"mul": ""
+},
+"Nyaya": {
+"q": "Q595650",
+"d": "One of six schools of Hindu philosophy",
+"mul": ""
+},
+"Soka Gakkai": {
+"q": "Q617717",
+"d": "Japanese Buddhist religious movement",
+"mul": "",
+"inc": [
+"1930-11-18T00:00:00Z"
+],
+"founder": [
+"Jōsei Toda",
+"Tsunesaburō Makiguchi"
+],
+"native": [
+"創価学会"
+],
+"hq": [
+"Shinanomachi"
+],
+"origin": [
+"Japan"
+],
+"part": [
+"shinshūkyō"
+]
+},
+"Rinzai school": {
+"q": "Q639625",
+"d": "one of three sects of Zen in Japanese Buddhism",
+"mul": "",
+"founder": [
+"Eisai"
+],
+"native": [
+"臨済宗"
+],
+"sub": [
+"Japanese Zen",
+"Kamakura Buddhism"
+]
+},
+"Vaisheshika": {
+"q": "Q651387",
+"d": "One of six schools of Hindu philosophy",
+"mul": "",
+"part": [
+"Indian philosophy"
+]
+},
+"Dharma Drum Mountain": {
+"q": "Q700949",
+"d": "Buddhist organization in Taiwan",
+"mul": "",
+"inc": [
+"1989-01-01T00:00:00Z"
+]
+},
+"Jogye Order": {
+"q": "Q705029",
+"d": "Order of Korean Buddhism",
+"mul": "",
+"inc": [
+"1200-01-01T00:00:00Z"
+],
+"hq": [
+"Gyeonji-dong"
+],
+"part": [
+"Korean Buddhism"
+]
+},
+"Arya Samaj": {
+"q": "Q717798",
+"d": "Hindu religious organization",
+"mul": "",
+"inc": [
+"1875-01-01T00:00:00Z"
+],
+"founder": [
+"Dayananda Saraswati"
+],
+"hq": [
+"Etah"
+],
+"sub": [
+"Hinduism"
+]
+},
+"Tzu Chi": {
+"q": "Q717899",
+"d": "humanitarian and non-governmental organization in Taiwan",
+"mul": "",
+"inc": [
+"1966-01-01T00:00:00Z"
+],
+"founder": [
+"Cheng Yen"
+],
+"hq": [
+"Taiwan Island",
+"Taiwan"
+]
+},
+"Sōtō": {
+"q": "Q749085",
+"d": "sect of Zen in Japanese Buddhism",
+"mul": "",
+"founder": [
+"Dōgen"
+],
+"hq": [
+"Sōji-ji Temple",
+"Eihei-ji Temple"
+],
+"sub": [
+"Japanese Zen",
+"Kamakura Buddhism"
+]
+},
+"Nichiren Shōshū": {
+"q": "Q834462",
+"d": "branch of Nichiren Buddhism based on the teachings of the 13th-century",
+"mul": "",
+"founder": [
+"Nisshō"
+],
+"native": [
+"日蓮正宗"
+],
+"place": [
+"Minobu"
+],
+"hq": [
+"Taiseki-ji Temple"
+],
+"sub": [
+"Fuji lineage"
+]
+},
+"Madhyamaka": {
+"q": "Q844421",
+"d": "Mahayana Buddhist school of thought",
+"mul": "",
+"founder": [
+"Nagarjuna"
+],
+"sub": [
+"Mahāyāna"
+]
+},
+"Mīmāṃsā": {
+"q": "Q847918",
+"d": "one of six orthodox schools of Hindu philosophy",
+"mul": ""
+},
+"Shaktism": {
+"q": "Q849345",
+"d": "Goddess-centric sect of Hinduism",
+"mul": "",
+"sub": [
+"Tantra"
+]
+},
+"Brahmo Samaj": {
+"q": "Q897356",
+"d": "Hindu reform movement",
+"mul": "",
+"inc": [
+"1828-01-01T00:00:00Z"
+],
+"founder": [
+"Ram Mohan Roy"
+]
+},
+"Jōdo-shū": {
+"q": "Q912208",
+"d": "branch of Buddhism in Japan",
+"mul": "",
+"inc": [
+"1175-01-01T00:00:00Z"
+],
+"founder": [
+"Hōnen"
+],
+"native": [
+"浄土宗"
+],
+"place": [
+"An'yō-ji Temple"
+],
+"sub": [
+"Pure Land Buddhism",
+"Kamakura Buddhism"
+]
+},
+"Chan Buddhism": {
+"q": "Q940709",
+"d": "Chinese school of Mahāyāna Buddhism",
+"mul": "",
+"part": [
+"Chinese Buddhism"
+],
+"sub": [
+"Mahāyāna",
+"Zen"
+]
+},
+"Buddhism in Cambodia": {
+"q": "Q1044106",
+"d": "religion in Cambodia",
+"mul": "",
+"sub": [
+"religion of Cambodia",
+"Buddhism on the Earth"
+]
+},
+"Hindu philosophy": {
+"q": "Q1079293",
+"d": "various systems of thought in Hinduism",
+"mul": "",
+"sub": [
+"religious philosophy"
+]
+},
+"Gaudiya Vaishnavism": {
+"q": "Q1144575",
+"d": "Hindu religious movement inspired by Chaitanya Mahaprabhu",
+"mul": "",
+"founder": [
+"Chaitanya Mahaprabhu"
+],
+"place": [
+"Bengal"
+],
+"part": [
+"Krishnaism"
+],
+"sub": [
+"Bhakti movement",
+"Vaishnavism"
+]
+},
+"Ramakrishna Mission": {
+"q": "Q1311277",
+"d": "religious organizational movement related to Indian saint Ramakrishna Paramahamsa",
+"mul": "",
+"inc": [
+"1897-01-01T00:00:00Z"
+],
+"founder": [
+"Swami Vivekananda"
+],
+"hq": [
+"Belur Math"
+]
+},
+"Pashupata Shaivism": {
+"q": "Q1587143",
+"d": "oldest of the major Shaivite Hindu schools",
+"mul": "",
+"sub": [
+"Shaivism"
+]
+},
+"Integral yoga": {
+"q": "Q1665395",
+"d": "The Yoga-based philosophy and practice of Sri Aurobindo and The Mother (Mirra Alfassa).",
+"mul": "",
+"founder": [
+"Aurobindo Ghosh"
+],
+"sub": [
+"yoga"
+]
+},
+"Art of Living Foundation": {
+"q": "Q1666330",
+"d": "organization",
+"mul": "",
+"inc": [
+"1981-01-01T00:00:00Z"
+],
+"founder": [
+"Gurudev Sri Sri Ravi Shankar"
+],
+"hq": [
+"Bengaluru"
+]
+},
+"Kashmir Shaivism": {
+"q": "Q1734884",
+"d": "nondualist Kashmiri Hindu tradition",
+"mul": "",
+"sub": [
+"Shaivism"
+]
+},
+"Shri Vidya": {
+"q": "Q2047134",
+"d": "Hindu tantric religious system",
+"mul": ""
+},
+"Vedanta": {
+"q": "Q2512051",
+"d": "one of six schools of Hindu philosophy",
+"mul": "",
+"part": [
+"psychological terminology"
+]
+},
+"Shaiva Siddhanta": {
+"q": "Q2760628",
+"d": "oldest form of Shaivism",
+"mul": "",
+"origin": [
+"India"
+],
+"sub": [
+"Shaivism"
+]
+},
+"Korean Seon": {
+"q": "Q3489994",
+"d": "Zen school of Korean Buddhism",
+"mul": "",
+"native": [
+"선종"
+],
+"sub": [
+"Korean Buddhism",
+"Zen"
+]
+},
+"Isha Foundation": {
+"q": "Q3532656",
+"d": "spiritual organization founded by Sadhguru Jaggi Vasudev",
+"mul": "",
+"inc": [
+"1992-01-07T00:00:00Z"
+],
+"founder": [
+"Sadhguru"
+],
+"hq": [
+"Coimbatore"
+]
+},
+"Yoga (philosophy)": {
+"q": "Q4026889",
+"d": "one of six schools of Hindu philosophy",
+"mul": ""
+},
+"Buddhism in Laos": {
+"q": "Q4097998",
+"d": "Buddhism by country",
+"mul": "",
+"sub": [
+"religion in Laos",
+"Buddhism on the Earth"
+]
+},
+"Swaminarayan Sampradaya": {
+"q": "Q4155728",
+"d": "Hindu sampradaya founded in 1801 by Sahajanand Swami",
+"mul": "",
+"inc": [
+"1801-01-01T00:00:00Z"
+],
+"founder": [
+"Swaminarayan"
+],
+"place": [
+"Gujarat"
+],
+"sub": [
+"Vaishnavism"
+]
+},
+"Nimbarka Sampradaya": {
+"q": "Q4208535",
+"d": "One of the Four Vaiṣṇava Bairagi Sampradāyas",
+"mul": "",
+"founder": [
+"Nimbarkacharya"
+],
+"part": [
+"Krishnaism"
+],
+"sub": [
+"Bhakti movement",
+"Vaishnavism"
+]
+},
+"Thiền": {
+"q": "Q4466865",
+"d": "Vietnamese version of Chan Buddhism",
+"mul": "",
+"sub": [
+"Chan Buddhism"
+]
+},
+"Humanistic Buddhism": {
+"q": "Q4587818",
+"d": "new religious movement",
+"mul": "",
+"sub": [
+"new religious movement"
+]
+},
+"Bochasanwasi Akshar Purushottam Swaminarayan Sanstha": {
+"q": "Q4936220",
+"d": "Hindu denomination within the Swaminarayan Sampradaya",
+"mul": "",
+"inc": [
+"1907-06-05T00:00:00Z"
+],
+"founder": [
+"Shastriji Maharaj"
+],
+"hq": [
+"Ahmedabad"
+],
+"part": [
+"Swaminarayan Hinduism"
+]
+},
+"Ramanandi Sampradaya": {
+"q": "Q7288919",
+"d": "Branch of the Vaishnava Hinduism",
+"mul": ""
+},
+"Shwegyin Nikaya": {
+"q": "Q7505859",
+"d": "Buddhist monastic order in Myanmar",
+"mul": ""
+},
+"Buddhism": {
+"q": "Q748",
+"d": "Indian religion",
+"mul": "",
+"inc": [
+"http://www.wikidata.org/.well-known/genid/773771617a6bd6932df3429addcc4dac"
+],
+"founder": [
+"Vipassī Buddha",
+"Taṇhaṅkara",
+"The Buddha"
+],
+"place": [
+"Bodh Gaya"
+],
+"sub": [
+"Indian religions",
+"subject of depiction"
+]
+},
+"Zen": {
+"q": "Q7953",
+"d": "school of Mahāyāna Buddhist Tradition",
+"mul": "",
+"native": [
+"禅",
+"선",
+"禅",
+"Thiền",
+"禪"
+],
+"sub": [
+"Mahāyāna"
+]
+},
+"Siam Nikaya": {
+"q": "Q44275",
+"d": "Sri Lankan Buddhist monastic order, originated from Thailand",
+"mul": ""
+},
+"Zhu Xi": {
+"q": "Q9397",
+"d": "Chinese historian, neo-Confucian philosopher, poet, and politician during the Song dynasty (1130–1200)",
+"mul": "朱熹"
+},
+"Kagyu": {
+"q": "Q471187",
+"d": "school of Tibetan Buddhism",
+"mul": "bka’brgyud",
+"native": [
+"བཀའ་བརྒྱུད"
+],
+"sub": [
+"Sarma"
+]
+},
+"Ise Shrine": {
+"q": "Q687168",
+"d": "Shinto shrine in Mie Prefecture, Japan",
+"mul": "Ise Jingū",
+"inc": [
+"-0003-01-01T00:00:00Z"
+],
+"native": [
+"伊勢大神宮",
+"伊勢神宮"
+],
+"part": [
+"Twenty-Two Shrines",
+"125 Shrines of Ise"
+],
+"sub": [
+"jingū"
+]
+},
+"Shinto": {
+"q": "Q812767",
+"d": "a polytheistic and animistic religion originating in Japan",
+"mul": "Shintō",
+"inc": [
+"http://www.wikidata.org/.well-known/genid/efe3c46ace29108876d209eb3d223160"
+],
+"native": [
+"神道",
+"しんとう",
+"Shintō"
+],
+"place": [
+"Japan"
+],
+"sub": [
+"folk religion"
+]
+},
+"Nyingma": {
+"q": "Q848771",
+"d": "school of Tibetan Buddhism",
+"mul": "Rnying Ma",
+"sub": [
+"Tibetan Buddhism"
+]
+},
+"Tua Pek Kong": {
+"q": "Q7850572",
+"d": "pantheon",
+"mul": "Tua Pek Kong",
+"native": [
+"Tōa-pek-kong",
+"Tuā-pik-kong",
+"Tua Pek Kong",
+"Pak-kûng"
+]
+},
+"Mencius": {
+"q": "Q188903",
+"d": "Chinese Confucian philosopher (372–289 BC)",
+"mul": ""
+},
+"Xunzi (philosopher)": {
+"q": "Q216072",
+"d": "Chinese Confucian philosopher (c. 310 – after 238 BCE)",
+"mul": ""
+},
+"Śvetāmbara": {
+"q": "Q280522",
+"d": "branch of Jainism",
+"mul": "",
+"inc": [
+"-0499-01-01T00:00:00Z"
+],
+"place": [
+"Vallabhi"
+],
+"sub": [
+"Jainism"
+]
+},
+"Gelug": {
+"q": "Q319218",
+"d": "one of the schools of Tibetan Buddhism",
+"mul": "",
+"native": [
+"དགེ་ལུགས་པ།"
+],
+"sub": [
+"Tibetan Buddhism"
+]
+},
+"Wang Yangming": {
+"q": "Q378462",
+"d": "Chinese philosopher and general (1472–1529)",
+"mul": ""
+},
+"Oomoto": {
+"q": "Q385517",
+"d": "religion founded in 1892 in Japan",
+"mul": "",
+"inc": [
+"1892-02-03T00:00:00Z"
+],
+"founder": [
+"Nao Deguchi",
+"Onisaburo Deguchi"
+],
+"hq": [
+"Ayabe"
+]
+},
+"Mazu": {
+"q": "Q418226",
+"d": "Chinese sea goddess",
+"mul": "",
+"origin": [
+"People's Republic of China"
+],
+"part": [
+"Five House Gods"
+]
+},
+"Triratna Buddhist Community": {
+"q": "Q463420",
+"d": "British Buddhist organisation",
+"mul": "",
+"inc": [
+"1967-01-01T00:00:00Z"
+]
+},
+"Cheondoism": {
+"q": "Q513638",
+"d": "20th-century Korean pantheistic religion, based on the 19th-century Donghak religious movement founded by Choe Je-u and codified under Son Byong-hi",
+"mul": "",
+"origin": [
+"Korean Empire"
+]
+},
+"Shingon Buddhism": {
+"q": "Q550182",
+"d": "school of Buddhism in Japan",
+"mul": "",
+"inc": [
+"0823-01-01T00:00:00Z"
+],
+"founder": [
+"Kūkai"
+],
+"native": [
+"真言宗"
+],
+"hq": [
+"Shingon sect eighteen Motoyama"
+],
+"sub": [
+"Heian Buddhism"
+]
+},
+"Namdhari": {
+"q": "Q641402",
+"d": "sect of Sikhism",
+"mul": ""
+},
+"Korean shamanism": {
+"q": "Q699747",
+"d": "folk religion of the Korean Peninsula",
+"mul": "",
+"native": [
+"무속"
+],
+"origin": [
+"Korea"
+],
+"sub": [
+"religion in Korea",
+"shamanism"
+]
+},
+"City God (China)": {
+"q": "Q702182",
+"d": "tutelary deities of cities, towns, and villages in Chinese folk religion",
+"mul": ""
+},
+"Guanyin": {
+"q": "Q715162",
+"d": "Chinese name of the bodhisattva Avalokiteśvara",
+"mul": "",
+"native": [
+"觀世音菩薩"
+],
+"part": [
+"Five House Gods",
+"Four Great Bodhisattvas (Womb Realm Mandala)"
+]
+},
+"Drikung Kagyu": {
+"q": "Q737235",
+"d": "one of the eight \"minor\" lineages of the Kagyu school of Tibetan Buddhism",
+"mul": "",
+"sub": [
+"Kagyu"
+]
+},
+"Drukpa Kagyu": {
+"q": "Q784270",
+"d": "Drukpa Kargyud Rinpoches",
+"mul": "",
+"sub": [
+"Kagyu"
+]
+},
+"Karma Kagyu": {
+"q": "Q785447",
+"d": "a school of Tibetan Buddhism",
+"mul": "",
+"sub": [
+"Kagyu"
+]
+},
+"Neo-Confucianism": {
+"q": "Q825754",
+"d": "philosophical school of Confucianism mainly influenced by Zhu Xi",
+"mul": "",
+"inc": [
+"0790-01-01T00:00:00Z"
+],
+"native": [
+"宋明理学",
+"성리학",
+"Lý học",
+"宋明理学",
+"宋明理學"
+],
+"origin": [
+"Song dynasty"
+],
+"part": [
+"Confucianism"
+],
+"sub": [
+"Confucianism"
+]
+},
+"Dragon Gate Taoism": {
+"q": "Q836728",
+"d": "Sect incorporating Buddhism and Confucianism",
+"mul": "",
+"founder": [
+"Qiu Chuji"
+],
+"sub": [
+"Quanzhen School"
+]
+},
+"New Confucianism": {
+"q": "Q840873",
+"d": "20th–21st century Confucianist revival movement",
+"mul": "",
+"sub": [
+"Confucianism"
+]
+},
+"Jade Emperor": {
+"q": "Q860434",
+"d": "the highest god of many Taoist sects, overseeing the universe through administration of a celestial bureaucracy mirroring ancient and medieval China's",
+"mul": "",
+"native": [
+"玉皇大帝",
+"玉皇",
+"玉皇上帝"
+]
+},
+"Quanzhen School": {
+"q": "Q979578",
+"d": "school of Taoism founded by Wang Chongyang in 12th century Shandong during the Jin dynasty",
+"mul": "",
+"inc": [
+"1167-01-01T00:00:00Z"
+],
+"founder": [
+"Wang Chongyang"
+],
+"origin": [
+"Jin dynasty"
+],
+"sub": [
+"Taoism"
+]
+},
+"Chinese folk religion": {
+"q": "Q1074275",
+"d": "traditional Han Chinese religious belief systems",
+"mul": "",
+"sub": [
+"folk religion",
+"ethnic religion"
+]
+},
+"Secular Buddhism": {
+"q": "Q1151242",
+"d": "form of Buddhism without supernatural content",
+"mul": "",
+"sub": [
+"Buddhist modernism"
+]
+},
+"Sect Shinto": {
+"q": "Q1532150",
+"d": "Shinto sects distinguished from Shrine Shinto",
+"mul": "",
+"part": [
+"Shinto"
+],
+"sub": [
+"religious denomination"
+]
+},
+"Rimé movement": {
+"q": "Q1571776",
+"d": "Tibetan Buddhist movement",
+"mul": "",
+"sub": [
+"Tibetan Buddhism"
+]
+},
+"Kharatara Gaccha": {
+"q": "Q1745347",
+"d": "one of Shvetambara Murtipujaka gacchas",
+"mul": "",
+"sub": [
+"murtipujaka"
+]
+},
+"Sthānakavāsī": {
+"q": "Q1776143",
+"d": "sub-tradition of Śvetāmbara Jainism",
+"mul": "",
+"inc": [
+"1700-01-01T00:00:00Z"
+],
+"sub": [
+"Śvetāmbara"
+]
+},
+"Taran Panth": {
+"q": "Q1777450",
+"d": "sect of Digambara Jainism",
+"mul": "",
+"founder": [
+"Taran Svami"
+],
+"sub": [
+"digambara"
+]
+},
+"Kurozumikyō": {
+"q": "Q1793172",
+"d": "Japanese new religion largely derived from Shinto roots",
+"mul": "",
+"inc": [
+"1814-12-22T00:00:00Z"
+],
+"founder": [
+"Kurozumi Munetada"
+],
+"hq": [
+"Kita-ku"
+]
+},
+"New Kadampa Tradition": {
+"q": "Q1979669",
+"d": "organization",
+"mul": "",
+"inc": [
+"1991-01-01T00:00:00Z"
+],
+"founder": [
+"Kelsang Gyatso"
+],
+"hq": [
+"Conishead Priory"
+]
+},
+"Sant Nirankari Mission": {
+"q": "Q1993365",
+"d": "religious organisation based in India",
+"mul": ""
+},
+"Khalsa": {
+"q": "Q2004192",
+"d": "the Sikh community, as well as a special group of initiated Sikhs",
+"mul": "",
+"hq": [
+"Akal Takht"
+]
+},
+"Radha Soami": {
+"q": "Q2125638",
+"d": "religion related to Sikhism and Hinduism (1861-)",
+"mul": "",
+"inc": [
+"1861-01-01T00:00:00Z"
+],
+"founder": [
+"Seth Shiv Dayal Singh Ji Maharaj"
+],
+"place": [
+"Agra"
+],
+"part": [
+"Contemporary Sant Mat movements"
+]
+},
+"True Buddha School": {
+"q": "Q2182986",
+"d": "Buddhist organization",
+"mul": "",
+"founder": [
+"Lu Sheng-yen"
+]
+},
+"Zhengyi Dao": {
+"q": "Q2518775",
+"d": "school of Taoism",
+"mul": "",
+"sub": [
+"Taoism"
+]
+},
+"Nihang": {
+"q": "Q3179185",
+"d": "armed Sikh warrior order originating in the Indian subcontinent",
+"mul": ""
+},
+"Newar Buddhism": {
+"q": "Q3655926",
+"d": "the form of Vajrayana Buddhism practiced by the Newar people of the Kathmandu Valley, Nepal",
+"mul": ""
+},
+"Ancestor veneration in China": {
+"q": "Q4752556",
+"d": "traditional veneration of ancestors in Chinese culture",
+"mul": ""
+},
+"Bispanthi": {
+"q": "Q4918389",
+"d": "sub-tradition of digambara jainism",
+"mul": "",
+"inc": [
+"1300-01-01T00:00:00Z"
+],
+"sub": [
+"digambara"
+]
+},
+"Nirankari": {
+"q": "Q5010889",
+"d": "sect of Sikhism",
+"mul": ""
+},
+"Damdami Taksal": {
+"q": "Q5212110",
+"d": "Sikh cultural and educational organization",
+"mul": ""
+},
+"Digambara Terapanth": {
+"q": "Q5275549",
+"d": "sub-tradition of Digambara Jainism",
+"mul": "",
+"inc": [
+"1600-01-01T00:00:00Z"
+],
+"sub": [
+"digambara"
+]
+},
+"Murtipujaka": {
+"q": "Q6939748",
+"d": "sub-tradition of svetambara Jainism",
+"mul": "",
+"sub": [
+"Śvetāmbara"
+]
+},
+"Navayana": {
+"q": "Q6982199",
+"d": "school of Buddhism founded by B. R. Ambedkar focusing on class struggle and social equality",
+"mul": "",
+"founder": [
+"http://www.wikidata.org/entity/Q231690"
+],
+"part": [
+"Buddhism"
+]
+},
+"Ravidassia": {
+"q": "Q7296690",
+"d": "Indian religion, founded in the 21st century out of Sikhism",
+"mul": ""
+},
+"Sahajdhari": {
+"q": "Q7399428",
+"d": "Follower of Sikhism",
+"mul": "",
+"sub": [
+"Sikh"
+]
+},
+"Śvetāmbara Terapanth": {
+"q": "Q7652365",
+"d": "Jain religious order",
+"mul": "",
+"inc": [
+"1800-01-01T00:00:00Z"
+],
+"sub": [
+"Sthānakavāsī"
+]
+},
+"Tongji (spirit medium)": {
+"q": "Q7821093",
+"d": "Chinese folk religious practitioner",
+"mul": "",
+"sub": [
+"spiritual medium"
+]
+},
+"Udasi": {
+"q": "Q7876941",
+"d": "early sect of Sikhism",
+"mul": "",
+"founder": [
+"Sri Chand"
+]
+},
+"Chinese Esoteric Buddhism": {
+"q": "Q10922707",
+"d": "Traditions of Vajrayana Buddhism",
+"mul": "",
+"part": [
+"Chinese Buddhism"
+],
+"sub": [
+"Vajrayana"
+]
+},
+"Nirmala (sect)": {
+"q": "Q16666619",
+"d": "Sikh religious sect of ascetics from India",
+"mul": ""
+},
+"Tapa Gaccha": {
+"q": "Q17070021",
+"d": "subsect of Jainism",
+"mul": "",
+"sub": [
+"murtipujaka"
+]
+},
+"Jainism": {
+"q": "Q9232",
+"d": "Indian religion",
+"mul": "",
+"inc": [
+"-0500-01-01T00:00:00Z"
+],
+"founder": [
+"Mahavira"
+],
+"sub": [
+"Indian religions"
+]
+},
+"Sikhism": {
+"q": "Q9316",
+"d": "monotheistic Indian religion",
+"mul": "",
+"inc": [
+"1469-01-01T00:00:00Z"
+],
+"founder": [
+"Guru Nanak"
+],
+"native": [
+"ਸਿੱਖੀ"
+],
+"place": [
+"Punjab"
+],
+"part": [
+"Bhakti movement"
+],
+"sub": [
+"Indian religions",
+"monotheistic religion"
+]
+},
+"Digambara": {
+"q": "Q9436",
+"d": "one of the two major schools of Jainism",
+"mul": "",
+"inc": [
+"-0500-01-01T00:00:00Z"
+],
+"place": [
+"Vallabhi"
+],
+"sub": [
+"Jainism"
+]
+},
+"Confucianism": {
+"q": "Q9581",
+"d": "Chinese ethical and philosophical system",
+"mul": "",
+"founder": [
+"Confucius"
+],
+"sub": [
+"Eastern philosophy"
+]
+},
+"Taoism": {
+"q": "Q9598",
+"d": "religious or philosophical tradition of Chinese origin",
+"mul": "",
+"founder": [
+"Laozi"
+],
+"native": [
+"道教",
+"道教",
+"Tō-kàu",
+"道敎"
+],
+"origin": [
+"China"
+],
+"sub": [
+"philosophy",
+"religion"
+]
+},
+"Haudenosaunee": {
+"q": "Q68518",
+"d": "confederacy of northeast Native American people",
+"mul": "Iroquois",
+"founder": [
+"Great Peacemaker",
+"Jigonhsasee",
+"Hiawatha"
+]
+},
+"Wicca": {
+"q": "Q59774",
+"d": "modern syncretic pagan religion",
+"mul": "Wicca",
+"inc": [
+"1954-01-01T00:00:00Z"
+],
+"part": [
+"contemporary witchcraft"
+],
+"sub": [
+"modern paganism"
+]
+},
+"Falun Gong": {
+"q": "Q185802",
+"d": "religious movement originating in China",
+"mul": "Falun Gong",
+"founder": [
+"Li Hongzhi"
+],
+"native": [
+"法轮功",
+"法轮大法"
+],
+"place": [
+"Changchun"
+],
+"hq": [
+"Dragon Springs"
+]
+},
+"Unification Church": {
+"q": "Q217059",
+"d": "South Korean new religious movement",
+"mul": "Segye Pyeonghwa Tongil Gajeong Yeonhap",
+"inc": [
+"1954-05-01T00:00:00Z"
+],
+"founder": [
+"Sun Myung Moon"
+],
+"hq": [
+"South Korea",
+"Gapyeong County"
+]
+},
+"Odinani": {
+"q": "Q2723030",
+"d": "religious practices and beliefs of Igbo people",
+"mul": "Odinani"
+},
+"Yarsanism": {
+"q": "Q7485854",
+"d": "religion founded by Sultan Sahak in the late 14th century",
+"mul": "ehl-i hak"
+},
+"Ainu people": {
+"q": "Q101828",
+"d": "ethnic group in Japan and Russia",
+"mul": "",
+"native": [
+"アィヌ"
+],
+"sub": [
+"ethnic groups of Japan",
+"indigenous peoples of Asia"
+]
+},
+"Navajo": {
+"q": "Q108266",
+"d": "ethnic group in North America",
+"mul": "",
+"sub": [
+"Apache",
+"Indigenous peoples of the United States in North America"
+]
+},
+"Scientology": {
+"q": "Q131036",
+"d": "set of beliefs and practices created by L. Ron Hubbard",
+"mul": "",
+"inc": [
+"1952-05-01T00:00:00Z"
+],
+"founder": [
+"L. Ron Hubbard"
+],
+"origin": [
+"United States"
+]
+},
+"The Dreaming": {
+"q": "Q155881",
+"d": "sacred era in Australian Aboriginal mythology",
+"mul": "",
+"part": [
+"Australian Aboriginal mythology"
+]
+},
+"Shamanism in Siberia": {
+"q": "Q176885",
+"d": "indigenous religions in Siberia",
+"mul": "",
+"sub": [
+"religion in Siberia",
+"shamanism"
+]
+},
+"West African Vodún": {
+"q": "Q177764",
+"d": "religion practiced by the Aja, Ewe, and Fon people",
+"mul": "",
+"sub": [
+"magic school",
+"indigenous religion"
+]
+},
+"Modern paganism": {
+"q": "Q189753",
+"d": "group of contemporary religious movements based on ancient European and Middle Eastern religions",
+"mul": "",
+"sub": [
+"pantheism",
+"idolatry",
+"polytheistic religion",
+"paganism"
+]
+},
+"Parsis": {
+"q": "Q200263",
+"d": "predominately Zoroastrian ethnic group",
+"mul": "",
+"part": [
+"Persians"
+]
+},
+"Kardecist spiritism": {
+"q": "Q214255",
+"d": "spiritist doctrine codified in the 19th century by Allan Kardec",
+"mul": "",
+"inc": [
+"1857-01-01T00:00:00Z"
+],
+"origin": [
+"France"
+],
+"sub": [
+"spiritualism",
+"Christianity"
+]
+},
+"Zoroastrian calendar": {
+"q": "Q226798",
+"d": "religious calendars",
+"mul": "",
+"sub": [
+"calendar system"
+]
+},
+"Pachamama": {
+"q": "Q266462",
+"d": "deity",
+"mul": ""
+},
+"Heathenry (new religious movement)": {
+"q": "Q285441",
+"d": "modern Pagan religion modelled on pre-Christian Germanic traditions",
+"mul": "",
+"sub": [
+"modern paganism"
+]
+},
+"Agnosticism": {
+"q": "Q288928",
+"d": "view that the existence of God or the supernatural are unknown or unknowable",
+"mul": "",
+"sub": [
+"belief"
+]
+},
+"Haitian Vodou": {
+"q": "Q302729",
+"d": "syncretic religion practiced chiefly in Haiti and the Haitian diaspora",
+"mul": "",
+"inc": [
+"1800-01-01T00:00:00Z"
+],
+"sub": [
+"West African Vodun",
+"Afro-American religion"
+]
+},
+"Secular humanism": {
+"q": "Q312226",
+"d": "non-religious variant of humanism",
+"mul": "",
+"sub": [
+"secularism",
+"humanism"
+]
+},
+"Handsome Lake": {
+"q": "Q320426",
+"d": "Seneca religious leader",
+"mul": ""
+},
+"Caodaism": {
+"q": "Q470364",
+"d": "monotheistic syncretic religion founded in Tây Ninh, Vietnam in 1926",
+"mul": "",
+"inc": [
+"1926-11-19T00:00:00Z"
+],
+"founder": [
+"Ngo Van Chieu"
+],
+"place": [
+"Tây Ninh"
+]
+},
+"Apu (god)": {
+"q": "Q622300",
+"d": "mythological mountain spirits in some South American cultures",
+"mul": "",
+"part": [
+"Inca culture"
+],
+"sub": [
+"spirit"
+]
+},
+"Inca mythology": {
+"q": "Q629040",
+"d": "universe of legends and collective memory of the religion and worldview of the Inca Empire",
+"mul": "",
+"sub": [
+"pre-Columbian mythology"
+]
+},
+"Raëlism": {
+"q": "Q631897",
+"d": "UFO religion founded in 1974",
+"mul": "",
+"inc": [
+"1974-01-01T00:00:00Z"
+],
+"founder": [
+"http://www.wikidata.org/entity/Q1190688"
+],
+"hq": [
+"Geneva"
+]
+},
+"Yiguandao": {
+"q": "Q714127",
+"d": "Chinese salvationist religious sect that emerged from the Xiantiandao",
+"mul": "",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"founder": [
+"Wang Jueyi"
+],
+"origin": [
+"Qing dynasty"
+]
+},
+"Tenrikyo": {
+"q": "Q737323",
+"d": "Japanese new religion of Shinto origin",
+"mul": "",
+"inc": [
+"1838-12-12T00:00:00Z"
+],
+"founder": [
+"Nakayama Miki"
+],
+"native": [
+"天理教"
+],
+"hq": [
+"Tenri"
+],
+"origin": [
+"Japan"
+]
+},
+"Candomblé": {
+"q": "Q752660",
+"d": "Afro-Brazilian religion",
+"mul": "",
+"origin": [
+"Brazil"
+],
+"part": [
+"Afro-Brazilian culture"
+],
+"sub": [
+"Ifá"
+]
+},
+"Spiritualism (movement)": {
+"q": "Q829348",
+"d": "19th century religious movement based on the belief that one can communicate with the spirits of the dead",
+"mul": "",
+"sub": [
+"occultism",
+"mysticism"
+]
+},
+"Tengrism": {
+"q": "Q837605",
+"d": "original religion of the Turkic and Mongolic peoples",
+"mul": "",
+"sub": [
+"folk religion",
+"ethnic religion"
+]
+},
+"Native American Church": {
+"q": "Q920084",
+"d": "indigenous religion in the USA",
+"mul": "",
+"inc": [
+"1900-01-01T00:00:00Z"
+],
+"founder": [
+"Quanah Parker"
+]
+},
+"Santería": {
+"q": "Q927277",
+"d": "an African diaspora religion developed in Cuba in the late 19th century through syncretism between Yoruba religion, Catholicism, and Spiritism, with no central authority and significant diversity among practitioners",
+"mul": "",
+"sub": [
+"Afro-American religion"
+]
+},
+"Kemetism": {
+"q": "Q1081042",
+"d": "contemporary revival of Ancient Egyptian religion primarily practised by those of African descent",
+"mul": "",
+"part": [
+"contemporary witchcraft"
+],
+"sub": [
+"modern paganism",
+"new religious movement",
+"polytheistic reconstructionism"
+]
+},
+"Yoruba religion": {
+"q": "Q1086440",
+"d": "west-African religion",
+"mul": "",
+"part": [
+"Yoruba mythology"
+]
+},
+"Slavic Native Faith": {
+"q": "Q1258217",
+"d": "modern religious movement based on Slavic native beliefs",
+"mul": "",
+"part": [
+"modern paganism"
+],
+"sub": [
+"folk religion",
+"ethnic religion",
+"http://www.wikidata.org/entity/Q28196969",
+"polytheistic religion"
+]
+},
+"Pitjantjatjara": {
+"q": "Q1375066",
+"d": "Aboriginal people of Central Australia",
+"mul": ""
+},
+"Ifá": {
+"q": "Q1426922",
+"d": "Yoruba religion and system of divination",
+"mul": "",
+"origin": [
+"Nigeria"
+]
+},
+"Umbanda": {
+"q": "Q1431297",
+"d": "Brazilian syncretic religion",
+"mul": "",
+"founder": [
+"Zélio Fernandino de Moraes"
+]
+},
+"Akan religion": {
+"q": "Q1493154",
+"d": "Traditional and religious beliefs and practices of the Akan people",
+"mul": "",
+"part": [
+"Akan culture"
+]
+},
+"Hellenism (modern religion)": {
+"q": "Q1539307",
+"d": "Hellenic Polytheistic Reconstructionism",
+"mul": ""
+},
+"Druidry (modern)": {
+"q": "Q1541838",
+"d": "modern spiritual or religious movement that promotes connection and reverence for the natural world",
+"mul": "",
+"part": [
+"modern paganism",
+"ancient druidism"
+]
+},
+"Maya religion": {
+"q": "Q1921707",
+"d": "beliefs of the ancient Maya people",
+"mul": "",
+"sub": [
+"Native American religions"
+]
+},
+"Polynesian mythology": {
+"q": "Q2306159",
+"d": "body of myths in Polynesia",
+"mul": "",
+"sub": [
+"Pacific mythology"
+]
+},
+"Palo (religion)": {
+"q": "Q2529896",
+"d": "group of closely related religions or denominations",
+"mul": ""
+},
+"San religion": {
+"q": "Q3306421",
+"d": "religion and mythology",
+"mul": "",
+"part": [
+"San mythology"
+],
+"sub": [
+"religion"
+]
+},
+"List of religious populations": {
+"q": "Q3445429",
+"d": "Wikimedia list article",
+"mul": ""
+},
+"Melanesian mythology": {
+"q": "Q4289277",
+"d": "folklore, myths, and religion of Melanesia",
+"mul": "",
+"sub": [
+"Austronesian mythology",
+"Pacific mythology"
+]
+},
+"Đạo Mẫu": {
+"q": "Q5221505",
+"d": "worship of mother goddesses in Vietnam",
+"mul": ""
+},
+"Diné Bahaneʼ": {
+"q": "Q5278771",
+"d": "Navajo mythology",
+"mul": ""
+},
+"Major religious groups": {
+"q": "Q6957341",
+"d": "religious movement with major international spread",
+"mul": "",
+"sub": [
+"religion"
+]
+},
+"Ilm-e-Khshnoom": {
+"q": "Q17063451",
+"d": "Mystical Zoroastrian school of thought",
+"mul": ""
+},
+"Yazidism": {
+"q": "Q18670106",
+"d": "ancient monoteistic religion",
+"mul": "",
+"founder": [
+"Adi ibn Musafir"
+],
+"native": [
+"Êzdiyatî"
+],
+"sub": [
+"monotheistic religion"
+]
+},
+"Lakota religion": {
+"q": "Q121734618",
+"d": "traditional Native American religion of the Lakota people which is practiced primarily within their communities on reservations in North and South Dakota; central in it is the concept of wakʽą, an energy or power permeating the universe",
+"mul": "",
+"part": [
+"Lakota mythology"
+]
+},
+"Spiritism": {
+"q": "Q124685484",
+"d": "Wikimedia disambiguation page",
+"mul": ""
+},
+"Atheism": {
+"q": "Q7066",
+"d": "Absence of belief in the existence of gods or rejection of their existence",
+"mul": "",
+"sub": [
+"nontheism",
+"irreligion"
+]
+},
+"Zoroastrianism": {
+"q": "Q9601",
+"d": "Iranian religion founded by Zoroaster",
+"mul": "",
+"inc": [
+"-1499-01-01T00:00:00Z"
+],
+"founder": [
+"Zoroaster"
+],
+"part": [
+"Aryan religion"
+],
+"sub": [
+"dualistic cosmology"
+]
+},
+"Irreligion": {
+"q": "Q58721",
+"d": "absence, indifference to, or rejection of religion",
+"mul": "",
+"sub": [
+"social structure",
+"nontheism"
+]
+}
+}

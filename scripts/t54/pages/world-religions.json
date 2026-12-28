@@ -1,0 +1,71 @@
+{
+ "p": "wr",
+ "wing": [
+  5,
+  "World & Cultures"
+ ],
+ "title": "World Religions",
+ "desc": "Six families, thirty profiles and almost four hundred branches: what people believe, how they live it, what they eat, how many there are. Compare two or three side by side and read about shared stories.",
+ "lede": "What do people believe, and how do they live it? Members and historians both have a say here. Nobody is told what to believe.",
+ "sections": [
+  [
+   "side",
+   "Two or three side by side",
+   "Religions, or single branches.",
+   ""
+  ],
+  [
+   "food",
+   "What may one eat?",
+   "A branch takes over the rules of its parent, unless it has its own.",
+   ""
+  ],
+  [
+   "texts",
+   "Texts and shared stories",
+   "Retold in our own words.",
+   "Texts and rites that are meant only for initiated people are named here, but not described."
+  ],
+  [
+   "nums",
+   "How many people?",
+   "",
+   ""
+  ],
+  [
+   "plans",
+   "From the street to the centre",
+   "",
+   ""
+  ],
+  [
+   "words",
+   "Words",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try mosque, stupa, Waterloo Street or Luther",
+ "made": "The buildings in the bays are types, not real houses. The books are closed or show lines without words. We show no pictures of prophets, and no signs that are sacred to a closed community.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "sacred-space",
+   "Sacred Space"
+  ],
+  [
+   "world-festivals",
+   "World Festivals"
+  ],
+  [
+   "mythology",
+   "Mythology & Legends"
+  ]
+ ],
+ "css": [
+  "room-tables.css"
+ ],
+ "data": "faith-data.js\"></script><script defer src=\"faith-room-data.js",
+ "scene": "room3d-faith.js",
+ "script": "faith-room.js"
+}

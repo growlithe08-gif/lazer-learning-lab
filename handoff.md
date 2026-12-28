@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T75):** **Massage, Sauna and Floating** and **Heat, Cold and Floating in the Body**, two new rooms in Wing 11, **and 138 room banners drawn again without a black box**. **Next in the queue:** World Religions (three briefs, one room in Wing 05), then wing 04.
+**Finished in this batch (T77):** **The Innovation Archive** (now a workshop hall) and the new **Patents, Priority Disputes and Co-Invention**, both in Wing 04. **Next in the queue:** Fact or Fiction with its new neighbour on sources and hoaxes, then the Interdisciplinary Lab.
 
 | Batch | What is done |
 |---|---|
@@ -55,6 +55,8 @@ A museum website for students and families that feels made by a professional stu
 | T73 | **The Largest Fish:** two of 21 fish in a tank with a diver, a mouth, a column of depths, rivers, extinct giants, three rankings, the old table, 18 cards and 2 people. **Why Fish Don’t Sink:** gas, oil or jelly at any depth, how fast a shark must swim, a ladder of pressure, 15 cards and 5 people. |
 | T74 | **Photo Checker:** a folder on your own computer compared with 18,336 slots. **Staging script** for open-licence photographs. **Security header** without inline scripts, contact address, 213 links, credits. |
 | T75 | **Massage, Sauna and Floating:** seventeen practices, any two side by side with tradition and studies apart, a filter by kind and result, four visits step by step, 15 cards and 7 people. **Heat, Cold and Floating in the Body:** blood and sweat in any climate, how much of you floats, pulse and breath, cold water minute by minute, 15 cards and 3 people. |
+| T76 | **World Religions:** six families, 30 profiles, 394 branches, food rules with inheritance, comparison, texts and stories, plans from the street to the centre, 15 cards and 17 people. **Sacred Space:** direction of prayer from any place, echo by Sabine's law, copied books, 15 cards and 3 people. |
+| T77 | **The Innovation Archive:** 18 inventions with a tree of what they needed, a line of time, two engines, 18 cards and 9 people; bench and archive kept. **Patents, Priority Disputes and Co-Invention:** seven pairs, dates side by side, two rules, 12 cards and 5 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -99,6 +101,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Zip name:** the housekeeping brief asks for a zip T70. That number was taken; the zip gets the newest number.
 - **What studies found:** the brief wants what studies support for every entry. For abhyanga, lomilomi, hammam, sentō and both kinds of yoga the pages read name no study, so that line is left out there.
 - **The page on abhyanga** carries a warning about its accuracy. Only what it says about the tradition is used.
+- **World Religions did not exist** as a room, although the briefs speak of expanding it. The older brief puts it into Wing 19; it stands in Wing 05, World & Cultures, because Wing 19 is motorsport and cycling. Please say if it should move.
+- **Shia Muslims:** the brief says 10 to 15 %, the article 10 to 13 %. The room says that estimates range from 10 to 15 %.
+- **Move of the direction of prayer to Mecca:** one article says 623, two say 624. The room says 624.
+- **Navayana, True Buddha School, Sant Nirankari:** what others say about them stands there only where a source says it.
+- **Kilby's filing date**, 6 February 1959, is called uncertain by the article itself.
+- **Report on Newton and Leibniz:** dated 1712, printed early in 1713. The room says 1712.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -440,7 +448,16 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: massage, sauna, floating and the body; banners (T75)
+### Latest batch: innovation and priority (T77)
+- **Watt's engine** used half as much coal by one passage of the article and a quarter by another. The tool shows the half.
+- **Patent numbers on the old bench** were still not compared with patent offices; its note says so.
+
+### world religions and sacred space (T76)
+- **The articles were read in part:** long pages come to the readers cut after about 40,000 characters, the rest as a summary. Statements that could not be found were reworded or taken out; well-known dates of the main profiles without a place in the main article (for example 70, 1492, 1941 to 1945) stayed.
+- **Branches show no own number of members** unless a source gave one. They say within which group they are counted.
+- **The echo** uses rounded textbook values for walls and a room shaped like a cube.
+
+### massage, sauna, floating and the body; banners (T75)
 - **Medical words:** both rooms describe, they do not advise. A physician has not read them.
 - **The curve of pulse and breath** shows the idea; only its highest point, about six breaths a minute, comes from papers.
 - **Read only in a page summary, not word for word:** the link between sauna and heart, who should avoid massage, what the US medicines agency says about cold chambers.
@@ -746,6 +763,8 @@ None are half-finished.
 - **Fish:** `wild-largest-fish.html`, `bigfish-room.js`, `bigfish-room-data.js`, table data `wild-largest-fish-data.js`; `fish-buoyancy.html`, `float-room.js`, `float-room-data.js`; halls and fish models `room3d-fish.js` (`R3.fishModel`, twelve plans). Pictures `assets/bigfish/`, `assets/floatroom/`; slots `<name>-<id>.jpg`.
 - **Photo tools:** `photo-folder-scan.js`, `photo-folder-scan.css`, `scripts/t54/stage_open_photos.py`, `scripts/t54/slot_qids.cjs`, `qa/slot-qids.json`, `photo-credits.js`, `photo-credits-data.js`. **Security:** `_headers`, `netlify.toml`, `lll-security.js`, `page-*.js`, `netlify/functions/beam.mjs`, `qa/check-inline-scripts.py`.
 - **Bathhouse:** `bodywork.html`, `bath-room.js`, `bath-room-data.js`; `heat-cold-float.html`, `thermo-room.js`, `thermo-room-data.js`; halls `room3d-bath.js`; wrapping tables `room-tables.css`. Pictures `assets/bathroom/`, `assets/thermoroom/`; slots `<name>-<id>.jpg`.
+- **World Religions:** `world-religions.html`, `faith-room.js`, `faith-data.js` (profiles, food rules, words), `faith-room-data.js` (buildings, people); on demand `faith-tree-1..6.js`, `faith-texts-1..6.js`, `faith-stories.js`, built by `scripts/t54/build_faith.py` from `scripts/t54/religions/`. **Sacred Space:** `sacred-space.html`, `sacred-room.js`, `sacred-room-data.js`. Halls `room3d-faith.js`; pictures `assets/faithroom/`, `assets/sacredroom/`.
+- **Innovation:** `innovation.html`, `invent-room.js`, `invent-room-data.js`, `invent-room.css`, older `innovation-workshop.js` and `archives.js`; `patents-priority.html`, `priority-room.js`, `priority-room-data.js`; halls `room3d-invent.js`; pictures `assets/inventroom/`, `assets/priorityroom/`. `make_pages.py` knows `raw` now: markup that an older script fills.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -817,19 +836,19 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Two new rooms** (see T75 above): 30 picture cards, two lines in What's New, a notice at the top and the bottom of both pages and on the plaques.
-- **138 banners** in `assets/t16/room/` have a transparent ground now; every corner was checked by script. All 345 banners of rooms are transparent.
-- **Double values** from the list of conflicts now stand in the cards themselves: moissanite, diamond's fire and conductivity, Patagotitan, Paraceratherium, California condor.
+- **The Innovation Archive** is a hall now: a beam engine that can be switched between Newcomen and Watt, a press, a paper vat, telegraph and telephone, light and current, the first transistor; a tree that shows what each of 18 inventions needed first; a line of time by era and region.
+- **Kept:** the bench with 24 inventions and their patents, and the searchable archive with its links from other rooms. The drawn gate with the button “Enter the Laboratory” and the lobby behind it are gone.
+- **Patents, Priority Disputes and Co-Invention** is new: seven pairs, the gap between their dates, and a play with first to file against first to invent.
 
 ## What was checked
-All on 28 Dec 2026, for the rooms of T75 (earlier batches passed the same list).
+All on 28 Dec 2026, for the rooms of T77 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Sums** tried against known values: a wet thermometer at 20 °C and 50 % shows 13.8 °C.
-- **Every banner:** 720 by 480, alpha channel, four clear corners.
+- **The old bench and the archive** clicked through at both widths: search from a link, open, close, filter by era.
+- **Dates of all inventors** against Wikidata; all statements against their articles, about 40 corrected.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 353 pages after T74, tested under the new security header, 0 problems.
-- **Every page after T75:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 355 pages after T75, 0 problems.
+- **Every page after T77:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -841,7 +860,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** World Religions: titles in `qa/religions/titles.txt`, introductions read by `scripts/t54/fetch_religions.py` into `qa/religions/intro.json`.
+0. **Start here:** Fact or Fiction: hall `room3d-verdict.js` is written but was not looked at yet; the facts from the reading are in this session's notes.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

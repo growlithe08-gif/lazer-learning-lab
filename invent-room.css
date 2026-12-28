@@ -1,0 +1,8 @@
+/* The Innovation Archive and Patents and Priority */
+.iv-tree{background:#fbf6e9;border-radius:16px;padding:16px;max-height:640px;overflow:auto}.iv-tree ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.iv-tree li>div,.iv-tree li>button{display:block;width:100%;min-height:44px;height:100%;box-sizing:border-box;text-align:left;padding:9px 12px;border-radius:10px;border:1.5px solid #a97a24;background:#fff9e8!important;font:inherit}.iv-tree li>div{border-style:dashed;background:#f1e6cb!important}.iv-tree li>button{cursor:pointer}.iv-tree li>button:hover,.iv-tree li>button:focus-visible{outline:2.5px solid #8a5a10}.iv-tree li.on>div{background:#e6c878!important;border-style:solid}
+#iv-panel .iv-tree *,#main .iv-tree *{color:#1c1508!important;-webkit-text-fill-color:#1c1508!important}.iv-tree strong,.iv-tree span{display:block}.iv-tree span{font-size:.88rem}.iv-need{margin:8px 0;text-align:center;font-size:.88rem;font-weight:700}.iv-need::before{content:"↓ "}
+.iv-archive .archive-controls{margin:0 0 14px}.iv-archive .archive-workspace{max-width:none;padding:0}
+#pj-panel .mk-tab td{white-space:normal;min-width:130px;vertical-align:top}
+.iw-bar button,.iv-archive button{min-height:44px}
+#iv-panel .iv-tree li>button,#main .iv-tree li>button{background:#fff9e8!important;border:1.5px solid #a97a24!important;box-shadow:none!important}
+#main .iw-bar button,.iv-archive .archive-detail button,.iv-archive .archive-page-actions button{min-height:44px!important}.iv-archive a.archive-source{background:#1d3b36!important;color:#d8fff2!important;-webkit-text-fill-color:#d8fff2!important;border:1px solid #7fe0c4}

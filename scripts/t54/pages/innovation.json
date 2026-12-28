@@ -1,0 +1,73 @@
+{
+ "p": "iv",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "The Innovation Archive",
+ "desc": "What did a light bulb need before it could work? Follow eighteen inventions from paper to the chip back to their first steps, compare two steam engines, and search the archive of inventions and patents.",
+ "lede": "No invention stands alone. Choose one, and see what had to be ready first.",
+ "sections": [
+  [
+   "when",
+   "Time and place",
+   "",
+   "Only the inventions of this hall. For some, years are rounded."
+  ],
+  [
+   "coal",
+   "Half the coal",
+   "Two engines, the same work.",
+   "“About half” is the figure usually given; real engines differed."
+  ],
+  [
+   "bench",
+   "The bench: 24 inventions and their patents",
+   "From the wheel to the World Wide Web.",
+   ""
+  ],
+  [
+   "store",
+   "The archive",
+   "Search titles, creators, years or themes.",
+   ""
+  ]
+ ],
+ "mount": [
+  [
+   "bench",
+   "workshop-app"
+  ]
+ ],
+ "raw": [
+  [
+   "store",
+   "<div class=\"iv-archive\" data-archive=\"innovation\"><div class=\"archive-controls\"><label for=\"archive-search\">Search the collection</label><input autocomplete=\"off\" id=\"archive-search\" placeholder=\"Search titles, creators, years or themes…\" type=\"search\"/><span aria-live=\"polite\" id=\"archive-count\"></span></div><div class=\"archive-workspace\"><div class=\"archive-grid\" id=\"archive-grid\"></div><section aria-live=\"polite\" class=\"archive-detail\" hidden=\"\" id=\"archive-detail\"></section></div></div>"
+  ]
+ ],
+ "css": [
+  "archives.css",
+  "innovation-workshop.css",
+  "invent-room.css"
+ ],
+ "find": "Try paper, Watt, radar or Bi Sheng",
+ "made": "The engine turns with the timing of a real one, but far fewer strokes would fit into its small coal box. The transistor is about fifty times larger than the first one was. The letters in the type case are only blocks.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "patents-priority",
+   "Patents, Priority Disputes and Co-Invention"
+  ],
+  [
+   "time-machine",
+   "Time Machine: Newton’s Garden and more"
+  ],
+  [
+   "hangar",
+   "The Hangar"
+  ]
+ ],
+ "data": "lll-sprites.js\"></script><script defer src=\"archives-data.js\"></script><script defer src=\"archives-expansion.js\"></script><script defer src=\"archives.js\"></script><script defer src=\"innovation-workshop.js\"></script><script defer src=\"invent-room-data.js",
+ "scene": "room3d-invent.js",
+ "script": "invent-room.js"
+}

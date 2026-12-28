@@ -1,0 +1,43 @@
+{
+ "p": "pj",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Patents, Priority Disputes and Co-Invention",
+ "desc": "Two folders side by side: telephone, calculus, evolution, light bulb, chip, aluminium and radio were each found twice. See how close the dates were and try two rules for who comes first.",
+ "lede": "Two people, one idea, sometimes on the same day. Who gets the credit?",
+ "sections": [
+  [
+   "gaps",
+   "How close was it?",
+   "",
+   "Days between the two dates in the folders. Calculus is left out: there it was years. For aluminium we only give the year."
+  ],
+  [
+   "rules",
+   "Ada or Ben?",
+   "Move four dates and see when the two rules disagree.",
+   "A simple play. Real law knows many exceptions. This is history, not legal advice."
+  ]
+ ],
+ "css": [
+  "invent-room.css"
+ ],
+ "find": "Try telephone, Wallace, Venice or notebook",
+ "made": "The folders hold no real documents: the lines are only strokes. The two telephones show the idea of each paper. The birds and butterflies are toys, not true species.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "innovation",
+   "The Innovation Archive"
+  ],
+  [
+   "fact-or-fiction",
+   "Fact or Fiction"
+  ]
+ ],
+ "data": "priority-room-data.js",
+ "scene": "room3d-invent.js",
+ "script": "priority-room.js"
+}

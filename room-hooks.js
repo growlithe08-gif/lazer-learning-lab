@@ -236,6 +236,7 @@ window.LLL_ROOM_HOOKS = {
 "oscars-ledger.html": "Ben-Hur, Titanic and The Lord of the Rings: The Return of the King share the record of eleven Oscars each. Who else made history?",
 "particle-detectors.html": "No one has ever seen a particle. How can a trail of tiny bubbles tell its charge and its speed?",
 "passport.html": "Every room you visit can stamp your passport. Where have you been so far?",
+"patents-priority.html": "Two people, one idea, one day: who gets the credit?",
 "people.html": "Every person in the registry is linked to a dated record. Who was born on your birthday?",
 "people-apollo-astronauts.html": "Twelve men walked on the Moon between 1969 and 1972. How long did each one stay?",
 "people-oldest-verified.html": "Jeanne Calment lived to 122 years and 164 days, the greatest age ever verified. Who else reached 110?",
@@ -260,6 +261,7 @@ window.LLL_ROOM_HOOKS = {
 "referee-room.html": "One arm straight up: a try, a bye or ippon? It depends on the sport. How many signals can you read?",
 "research-log.html": "Every country file starts from sources you can check. How is a dossier put together?",
 "return-periods.html": "A 100-year flood came last year. Are we safe now for 99 years?",
+"sacred-space.html": "Which way is Mecca from where you stand?",
 "screen-archive.html": "The first feature-length film with synchronised dialogue arrived in 1927. How has the screen changed since?",
 "serie-a.html": "Italian champions wear a small shield, the scudetto, on their shirts the following season. Who has earned it most often?",
 "sieve-remainders.html": "Think of a number below 35. Tell me only what is left when you count it by fives and by sevens. How do I know your number?",
@@ -320,6 +322,7 @@ window.LLL_ROOM_HOOKS = {
 "world-festivals.html": "Nowruz is timed by the Northern Hemisphere spring equinox, so it falls between 19 and 22 March. Which other festivals follow the sky?",
 "world-land-borders.html": "China and Russia each border 14 countries. How many neighbours does your country have?",
 "world-rally.html": "A rally is raced against the clock on closed stages of gravel, snow and tarmac. Who has won the World Rally Championship?",
+"world-religions.html": "How many ways are there to answer the same big questions?",
 "world-time-zones.html": "France spans 12 time zones, more than any other country. How many does Russia have?",
 "wrestling.html": "Professional wrestling matches have scripted outcomes, performed by real athletes. Which titles and finishing moves define its history?",
 "wto.html": "The World Trade Organization replaced the GATT in 1995. How are the rules of world trade agreed?"

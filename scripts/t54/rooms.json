@@ -2072,5 +2072,141 @@
   "news": [
    "Heat, Cold and Floating in the Body is new next door: blood and sweat in any climate, the density of salt water, pulse and breath and the first minutes in cold water. With 15 cards and 3 people. For learning only, not medical advice."
   ]
+ },
+ {
+  "f": "world-religions",
+  "wing": 5,
+  "after": "world-festivals",
+  "cast": [
+   "Keeper of the Lecterns",
+   "sand-coloured linen coat, a woven scarf and a small brass lamp",
+   "scarf",
+   "#d8b46a",
+   "#7a5a3a",
+   "pointer"
+  ],
+  "title": "World Religions",
+  "data": "faith-room-data.js",
+  "script": "faith-room.js",
+  "var": "LLL_FAITHROOM",
+  "slot": "faithroom",
+  "hook": "How many ways are there to answer the same big questions?",
+  "sum": "Six bays with small buildings around a ring of books: temple, stupa, mosque, church, synagogue, gurdwara and more.",
+  "will": [
+   "Follow thirty profiles down to their branches",
+   "Compare two or three side by side, food rules included",
+   "Read how one story is told in different traditions"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "World Religions is new in the wing of world and cultures: six families, 30 profiles and 394 branches with origin, people and aim, food rules that pass from parent to branch, a comparison of two or three, sacred texts and shared stories, and 51 words explained. With 15 cards and 17 people. What members teach and what historians find stand side by side; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "sacred-space",
+  "wing": 5,
+  "after": "world-religions",
+  "cast": [
+   "Keeper of Directions",
+   "deep blue coat with a brass compass and a roll of parchment",
+   "compass",
+   "#5a88a8",
+   "#c8a24a",
+   "pointer"
+  ],
+  "title": "Sacred Space: Direction, Echo and Copies",
+  "data": "sacred-room-data.js",
+  "script": "sacred-room.js",
+  "var": "LLL_SACREDROOM",
+  "slot": "sacredroom",
+  "hook": "Which way is Mecca from where you stand?",
+  "sum": "A globe with an arc, a vault of stone, a hall of wood and the family tree of a lost book.",
+  "will": [
+   "Find the direction of prayer from any place on earth",
+   "Hear with your eyes how long a clap stays",
+   "Work out who copied from whom"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Sacred Space is new beside it: the shortest way over the globe to Mecca, Jerusalem, Akka and Mount Gerizim, the echo of stone and wood by Sabine’s law, and riddles with copied books. With 15 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "innovation",
+  "wing": 4,
+  "after": "",
+  "cast": [
+   "Master of the Workshop",
+   "rust-red work coat, goggles and a brass spanner",
+   "goggles",
+   "#a8563c",
+   "#5a4030",
+   "pointer"
+  ],
+  "title": "The Innovation Archive",
+  "data": "invent-room-data.js",
+  "script": "invent-room.js",
+  "var": "LLL_INVENTROOM",
+  "slot": "inventroom",
+  "hook": "What did a light bulb need before it could shine?",
+  "sum": "A brick workshop with a working beam engine, a printing press, a paper vat, telegraph and telephone, light and current, and the first transistor.",
+  "will": [
+   "Follow an invention back to its first steps",
+   "Compare the engines of Newcomen and Watt",
+   "Search 24 inventions and the whole archive"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Innovation Archive is now a workshop hall: eighteen inventions from paper to the chip with a tree of what each one needed first, a line of time with filters, and two steam engines side by side. The bench with 24 inventions and the searchable archive are still there. With 18 cards and 9 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "patents-priority",
+  "wing": 4,
+  "after": "innovation",
+  "cast": [
+   "Keeper of the Dates",
+   "dark green coat, a brass compass and two folders",
+   "compass",
+   "#3a6a5a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Patents, Priority Disputes and Co-Invention",
+  "data": "priority-room-data.js",
+  "script": "priority-room.js",
+  "var": "LLL_PRIORITYROOM",
+  "slot": "priorityroom",
+  "hook": "Two people, one idea, one day: who gets the credit?",
+  "sum": "Two lecterns with two folders under two lamps, two telephones, a curve, two field boxes and two first chips.",
+  "will": [
+   "Open seven pairs of folders",
+   "See how close the dates were",
+   "Try two rules for who comes first"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Patents, Priority Disputes and Co-Invention is new beside it: telephone, calculus, evolution, light bulb, chip, aluminium and radio were each found twice. See the gap between the dates and try first to file against first to invent. With 12 cards and 5 people. History, not legal advice; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

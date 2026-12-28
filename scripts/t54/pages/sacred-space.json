@@ -1,0 +1,47 @@
+{
+ "p": "sp",
+ "wing": [
+  5,
+  "World & Cultures"
+ ],
+ "title": "Sacred Space: Direction, Echo and Copies",
+ "desc": "Find the direction of prayer from any place on earth, hear how long a clap stays under stone or wood, and work out which book was copied from which.",
+ "lede": "Which way is Mecca from Singapore? Why is chant so slow? And how do you find a book that no longer exists?",
+ "sections": [
+  [
+   "echo",
+   "How long does a clap stay?",
+   "",
+   "Sabine’s law with rounded values for the walls; a room shaped like a cube."
+  ],
+  [
+   "copies",
+   "Who copied from whom?",
+   "",
+   "The sentences are made up."
+  ]
+ ],
+ "find": "Try qibla, echo, stemma or palm leaf",
+ "made": "The two halls are types, not real buildings. In them the clap runs about a hundred times slower than in life. Bearings are worked out on a ball, not on the slightly flattened earth; that changes them by a fraction of a degree.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "world-religions",
+   "World Religions"
+  ],
+  [
+   "world-festivals",
+   "World Festivals"
+  ],
+  [
+   "mythology",
+   "Mythology & Legends"
+  ]
+ ],
+ "css": [
+  "room-tables.css"
+ ],
+ "data": "sacred-room-data.js\"></script><script defer src=\"world-data.js",
+ "scene": "room3d-faith.js",
+ "script": "sacred-room.js"
+}

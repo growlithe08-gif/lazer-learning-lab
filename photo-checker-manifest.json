@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T19:47:23.000Z",
+ "generatedAt": "2026-12-28T20:38:23.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18366,
+  "required": 18426,
   "found": 0,
-  "missing": 18366,
+  "missing": 18426,
   "invalid": 0,
   "planned": 0
  },
@@ -480,6 +480,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Patents, Priority Disputes and Co-Invention": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Pharmacokinetics, Receptor Binding and Therapeutic Windows": {
    "total": 14,
    "found": 0,
@@ -523,6 +530,13 @@
    "planned": 0
   },
   "Return-Period Probability, Intensity Scales and Building-Resilience Mechanics": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Sacred Space: Direction, Echo and Copies": {
    "total": 15,
    "found": 0,
    "missing": 15,
@@ -638,6 +652,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Innovation Archive": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
    "invalid": 0,
    "planned": 0
   },
@@ -764,6 +785,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "World Religions": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -230098,6 +230126,786 @@
    "status": "missing",
    "acceptedPaths": [
     "thermoroom-hrv.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-mosque.jpg",
+   "section": "World Religions",
+   "subject": "Mosque (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-mosque.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-mosque.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-church.jpg",
+   "section": "World Religions",
+   "subject": "Church (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-church.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-church.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-synagogue.jpg",
+   "section": "World Religions",
+   "subject": "Synagogue (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-synagogue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-synagogue.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-mandir.jpg",
+   "section": "World Religions",
+   "subject": "Hindu temple (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-mandir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-mandir.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-stupa.jpg",
+   "section": "World Religions",
+   "subject": "Stupa (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-stupa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-stupa.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-gurdwara.jpg",
+   "section": "World Religions",
+   "subject": "Gurdwara (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-gurdwara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-gurdwara.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-chinese.jpg",
+   "section": "World Religions",
+   "subject": "Chinese temple (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-chinese.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-chinese.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-shrine.jpg",
+   "section": "World Religions",
+   "subject": "Shinto shrine (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-shrine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-shrine.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-derasar.jpg",
+   "section": "World Religions",
+   "subject": "Derasar (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-derasar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-derasar.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-fire.jpg",
+   "section": "World Religions",
+   "subject": "Fire temple (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-fire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-fire.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-nine.jpg",
+   "section": "World Religions",
+   "subject": "House with nine sides (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-nine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-nine.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-caodai.jpg",
+   "section": "World Religions",
+   "subject": "Temple in Tay Ninh (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-caodai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-caodai.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-meeting.jpg",
+   "section": "World Religions",
+   "subject": "Meeting house (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-meeting.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-meeting.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-waterloo.jpg",
+   "section": "World Religions",
+   "subject": "Waterloo Street (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-waterloo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-waterloo.jpg"
+   ]
+  },
+  {
+   "path": "faithroom-bridge.jpg",
+   "section": "World Religions",
+   "subject": "South Bridge Road (one photograph, this subject only)",
+   "exhibit": "World Religions",
+   "folder": "(site root)",
+   "filename": "faithroom-bridge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "faithroom-bridge.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-qibla.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "The way to Mecca (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-qibla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-qibla.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-two.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Two ways to the same place (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-two.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-mizrah.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Towards Jerusalem (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-mizrah.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-mizrah.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-east.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Towards the sunrise (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-east.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-east.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-grid.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "A square as a plan (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-grid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-grid.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-sabine.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Cushions against the echo (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-sabine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-sabine.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-stone.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Stone sings on (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-stone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-stone.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-wood.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Wood lets go (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-wood.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-wood.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-whisper.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Whispers along the wall (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-whisper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-whisper.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-stemma.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "A family tree of books (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-stemma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-stemma.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-qumran.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Scrolls in the caves (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-qumran.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-qumran.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-leaf.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Books of leaves (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-leaf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-leaf.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-diamond.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Printed in 868 (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-diamond.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-leaves.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "Two very old leaves (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-leaves.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-leaves.jpg"
+   ]
+  },
+  {
+   "path": "sacredroom-shadow.jpg",
+   "section": "Sacred Space: Direction, Echo and Copies",
+   "subject": "North without a compass (one photograph, this subject only)",
+   "exhibit": "Sacred Space: Direction, Echo and Copies",
+   "folder": "(site root)",
+   "filename": "sacredroom-shadow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sacredroom-shadow.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-paper.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Paper (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-paper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-paper.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-type.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Movable type of clay (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-type.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-type.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-jikji.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Jikji (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-jikji.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-jikji.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-press.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Printing press (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-press.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-press.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-compass.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Compass (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-compass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-compass.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-clock.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Escapement (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-clock.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-newcomen.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Newcomen’s engine (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-newcomen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-newcomen.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-watt.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Watt’s engine (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-watt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-watt.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-telegraph.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Telegraph (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-telegraph.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-telegraph.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-phone.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Telephone (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-phone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-phone.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-lamp.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Light bulb (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-lamp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-lamp.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-current.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Alternating current (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-current.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-current.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-vaccine.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Vaccination (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-vaccine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-vaccine.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-antiseptic.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Antisepsis (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-antiseptic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-antiseptic.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-fridge.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Refrigerator (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-fridge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-fridge.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-radar.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Radar (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-radar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-radar.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-transistor.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Transistor (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-transistor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-transistor.jpg"
+   ]
+  },
+  {
+   "path": "inventroom-chip.jpg",
+   "section": "The Innovation Archive",
+   "subject": "Integrated circuit (one photograph, this subject only)",
+   "exhibit": "The Innovation Archive",
+   "folder": "(site root)",
+   "filename": "inventroom-chip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "inventroom-chip.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-phones.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "Two papers on one day (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-phones.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-phones.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-meucci.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "A caveat that ran out (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-meucci.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-meucci.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-calculus.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "A judge in his own case (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-calculus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-calculus.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-ternate.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "A letter from Ternate (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-ternate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-ternate.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-chips.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "Bar or plane (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-chips.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-chips.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-aluminium.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "Twins of aluminium (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-aluminium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-aluminium.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-ripe.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "When the time is ripe (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-ripe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-ripe.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-venice.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "The law of Venice (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-venice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-venice.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-deal.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "The bargain (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-deal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-deal.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-file.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "First to file (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-file.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-file.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-interf.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "Interference (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-interf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-interf.jpg"
+   ]
+  },
+  {
+   "path": "priorityroom-credit.jpg",
+   "section": "Patents, Priority Disputes and Co-Invention",
+   "subject": "Who has, gets more (one photograph, this subject only)",
+   "exhibit": "Patents, Priority Disputes and Co-Invention",
+   "folder": "(site root)",
+   "filename": "priorityroom-credit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "priorityroom-credit.jpg"
    ]
   },
   {
