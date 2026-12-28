@@ -400,6 +400,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A brass comparator for two units, a probe that passes Mars too low, two fuel tanks, two rulers from an old warship and a thread of dye in a glass pipe.",
     youWill: ["Test formulas by their units", "Redo the fuel sum of the Gimli Glider", "Make water swirl"]
   },
+  "phys-refractive-indices.html": {
+    wing: 2, title: "Refractive Indices",
+    summary: "A dark round hall with a bending bench, a prism, three cut stones, a rod that vanishes, a crystal that shows everything twice and light trapped in a bent rod.",
+    youWill: ["Send a ray through any two materials", "Trap light", "Take white light apart"]
+  },
+  "metamaterials.html": {
+    wing: 2, title: "Metamaterials, Cloaking and Negative Refraction",
+    summary: "A field of copper rings that bends rays to the wrong side, one ring cell in giant size, two slabs to compare, a flat lens and paths that run around a hidden thing.",
+    youWill: ["Bend a ray the wrong way", "Tune a copper ring", "Switch a cloak on and off"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

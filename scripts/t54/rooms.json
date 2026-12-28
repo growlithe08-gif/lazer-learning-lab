@@ -1136,5 +1136,69 @@
   "news": [
    "Dimensional Analysis and Unit Conversion Failures is new next to Units of Measurement: put two units on one beam, test formulas, follow the lost Mars probe, redo the fuel sum of the Gimli Glider and shrink a problem to one plain number. With 15 cards and 7 people."
   ]
+ },
+ {
+  "f": "phys-refractive-indices",
+  "cast": [
+   "Keeper of the Prisms",
+   "dark coat, brass telescope and a wedge of glass",
+   "none",
+   "#232b38",
+   "#d8b46a",
+   "book"
+  ],
+  "title": "Refractive Indices",
+  "data": "refraction-room-data.js",
+  "script": "refraction-room.js",
+  "var": "LLL_REFRACTION",
+  "slot": "refraction",
+  "hook": "A glass rod can vanish in a jar of clear liquid. What do rod and liquid have in common?",
+  "sum": "A dark round hall with a bending bench, a prism, three cut stones, a rod that vanishes, a crystal that shows everything twice and light trapped in a bent rod.",
+  "will": [
+   "Send a ray through any two materials",
+   "Trap light",
+   "Take white light apart"
+  ],
+  "art": [
+   "telescope",
+   "pedestal",
+   "case",
+   "lamp"
+  ],
+  "news": [
+   "Refractive Indices is rebuilt as a dark round hall: a bench for any two of 23 measured materials, trapped light, a prism, the fire of gems, crystals that show everything twice, a race of light, 33 cards and 10 people. The indices come from published measurements. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "metamaterials",
+  "cast": [
+   "Ring Setter",
+   "grey work coat, goggles and a sheet of copper rings",
+   "goggles",
+   "#39414e",
+   "#c4703c",
+   "wrench"
+  ],
+  "title": "Metamaterials, Cloaking and Negative Refraction",
+  "data": "metamaterials-room-data.js",
+  "script": "metamaterials-room.js",
+  "var": "LLL_METAMATERIALS",
+  "slot": "metamaterials",
+  "hook": "In 2006 a copper cylinder was hidden from microwaves. Why can nobody hide from your eyes yet?",
+  "sum": "A field of copper rings that bends rays to the wrong side, one ring cell in giant size, two slabs to compare, a flat lens and paths that run around a hidden thing.",
+  "will": [
+   "Bend a ray the wrong way",
+   "Tune a copper ring",
+   "Switch a cloak on and off"
+  ],
+  "art": [
+   "pedestal",
+   "computer",
+   "chalkboard",
+   "frame"
+  ],
+  "news": [
+   "Metamaterials, Cloaking and Negative Refraction is new next to Refractive Indices: compare glass with a material that bends light the wrong way, tune copper rings, try a flat lens and switch a cloak on and off, with an honest look at its limits. With 16 cards and 7 people."
+  ]
  }
 ]

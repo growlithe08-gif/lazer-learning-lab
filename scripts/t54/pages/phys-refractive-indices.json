@@ -1,0 +1,60 @@
+{
+ "p": "rf",
+ "title": "Refractive Indices",
+ "desc": "Send a ray through water, glass or diamond, trap it, take white light apart, and find out why a glass rod can vanish. With measured values for 23 materials.",
+ "lede": "Light runs slower in water than in air, and slower still in diamond. That is why straws look broken, lenses work and diamonds flash. By how much?",
+ "sections": [
+  [
+   "mirror",
+   "How much is thrown back?",
+   "Some light is always reflected. How much depends on the angle.",
+   "For the two materials chosen on the bench above."
+  ],
+  [
+   "prism",
+   "Take white light apart",
+   "Choose a material, the top angle of the prism and the way the light comes in.",
+   "Colours are left out where the index was not measured."
+  ],
+  [
+   "fire",
+   "Who has the most fire?",
+   "Bend and spread of colours, side by side.",
+   ""
+  ],
+  [
+   "double",
+   "Everything twice",
+   "Crystals with two indices split a ray in two.",
+   "For light that falls straight on, with the crystal cut at 45° to its axis."
+  ],
+  [
+   "race",
+   "A race through one metre",
+   "How long does light take?",
+   ""
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try water, fire, calcite or 984",
+ "made": "On the prism in the hall the colours are spread four times too wide so that you can see them. The gems, the glass blocks and the rod are toys.",
+ "read": "28 December 2026; the list of 67 materials 22 December 2026",
+ "next": [
+  [
+   "metamaterials",
+   "Metamaterials, Cloaking and Negative Refraction"
+  ],
+  [
+   "phys-lasers",
+   "Lasers of Every Kind"
+  ]
+ ],
+ "data": "optics-media-data.js\"></script><script defer src=\"optics-sums.js\"></script><script defer src=\"phys-refractive-indices-data.js\"></script><script defer src=\"refraction-room-data.js",
+ "scene": "room3d-refraction.js",
+ "script": "refraction-room.js"
+}

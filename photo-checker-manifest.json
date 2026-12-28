@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T10:34:18.000Z",
+ "generatedAt": "2026-12-28T12:14:44.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17822,
+  "required": 17871,
   "found": 0,
-  "missing": 17822,
+  "missing": 17871,
   "invalid": 0,
   "planned": 0
  },
@@ -305,6 +305,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Metamaterials, Cloaking and Negative Refraction": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
   "Meteor Showers": {
    "total": 23,
    "found": 0,
@@ -400,6 +407,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Refractive Indices": {
+   "total": 33,
+   "found": 0,
+   "missing": 33,
    "invalid": 0,
    "planned": 0
   },
@@ -222830,6 +222844,643 @@
    "status": "missing",
    "acceptedPaths": [
     "dimensions-nusselt.jpg"
+   ]
+  },
+  {
+   "path": "refraction-air.jpg",
+   "section": "Refractive Indices",
+   "subject": "Air (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-air.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-air.jpg"
+   ]
+  },
+  {
+   "path": "refraction-co2.jpg",
+   "section": "Refractive Indices",
+   "subject": "Carbon dioxide (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-co2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-co2.jpg"
+   ]
+  },
+  {
+   "path": "refraction-helium.jpg",
+   "section": "Refractive Indices",
+   "subject": "Helium (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-helium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-helium.jpg"
+   ]
+  },
+  {
+   "path": "refraction-water.jpg",
+   "section": "Refractive Indices",
+   "subject": "Water (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-water.jpg"
+   ]
+  },
+  {
+   "path": "refraction-ethanol.jpg",
+   "section": "Refractive Indices",
+   "subject": "Ethanol (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-ethanol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-ethanol.jpg"
+   ]
+  },
+  {
+   "path": "refraction-glycerol.jpg",
+   "section": "Refractive Indices",
+   "subject": "Glycerol (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-glycerol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-glycerol.jpg"
+   ]
+  },
+  {
+   "path": "refraction-cs2.jpg",
+   "section": "Refractive Indices",
+   "subject": "Carbon disulfide (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-cs2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-cs2.jpg"
+   ]
+  },
+  {
+   "path": "refraction-olive.jpg",
+   "section": "Refractive Indices",
+   "subject": "Olive oil (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-olive.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-olive.jpg"
+   ]
+  },
+  {
+   "path": "refraction-silica.jpg",
+   "section": "Refractive Indices",
+   "subject": "Fused silica (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-silica.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-silica.jpg"
+   ]
+  },
+  {
+   "path": "refraction-bk7.jpg",
+   "section": "Refractive Indices",
+   "subject": "Crown glass BK7 (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-bk7.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-bk7.jpg"
+   ]
+  },
+  {
+   "path": "refraction-f2.jpg",
+   "section": "Refractive Indices",
+   "subject": "Flint glass F2 (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-f2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-f2.jpg"
+   ]
+  },
+  {
+   "path": "refraction-sf10.jpg",
+   "section": "Refractive Indices",
+   "subject": "Dense flint SF10 (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-sf10.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-sf10.jpg"
+   ]
+  },
+  {
+   "path": "refraction-as2s3.jpg",
+   "section": "Refractive Indices",
+   "subject": "Infrared glass (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-as2s3.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-as2s3.jpg"
+   ]
+  },
+  {
+   "path": "refraction-pmma.jpg",
+   "section": "Refractive Indices",
+   "subject": "Acrylic (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-pmma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-pmma.jpg"
+   ]
+  },
+  {
+   "path": "refraction-pc.jpg",
+   "section": "Refractive Indices",
+   "subject": "Polycarbonate (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-pc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-pc.jpg"
+   ]
+  },
+  {
+   "path": "refraction-ice.jpg",
+   "section": "Refractive Indices",
+   "subject": "Ice (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-ice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-ice.jpg"
+   ]
+  },
+  {
+   "path": "refraction-fluorite.jpg",
+   "section": "Refractive Indices",
+   "subject": "Fluorite (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-fluorite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-fluorite.jpg"
+   ]
+  },
+  {
+   "path": "refraction-quartz.jpg",
+   "section": "Refractive Indices",
+   "subject": "Quartz (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-quartz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-quartz.jpg"
+   ]
+  },
+  {
+   "path": "refraction-calcite.jpg",
+   "section": "Refractive Indices",
+   "subject": "Calcite (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-calcite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-calcite.jpg"
+   ]
+  },
+  {
+   "path": "refraction-sapphire.jpg",
+   "section": "Refractive Indices",
+   "subject": "Sapphire (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-sapphire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-sapphire.jpg"
+   ]
+  },
+  {
+   "path": "refraction-rutile.jpg",
+   "section": "Refractive Indices",
+   "subject": "Rutile (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-rutile.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-rutile.jpg"
+   ]
+  },
+  {
+   "path": "refraction-moissanite.jpg",
+   "section": "Refractive Indices",
+   "subject": "Moissanite (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-moissanite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-moissanite.jpg"
+   ]
+  },
+  {
+   "path": "refraction-zirconia.jpg",
+   "section": "Refractive Indices",
+   "subject": "Cubic zirconia (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-zirconia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-zirconia.jpg"
+   ]
+  },
+  {
+   "path": "refraction-diamond.jpg",
+   "section": "Refractive Indices",
+   "subject": "Diamond (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-diamond.jpg"
+   ]
+  },
+  {
+   "path": "refraction-index.jpg",
+   "section": "Refractive Indices",
+   "subject": "What the number means (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-index.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-index.jpg"
+   ]
+  },
+  {
+   "path": "refraction-slower.jpg",
+   "section": "Refractive Indices",
+   "subject": "Why is light slower in glass? (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-slower.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-slower.jpg"
+   ]
+  },
+  {
+   "path": "refraction-faster.jpg",
+   "section": "Refractive Indices",
+   "subject": "Smaller than 1 (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-faster.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-faster.jpg"
+   ]
+  },
+  {
+   "path": "refraction-law.jpg",
+   "section": "Refractive Indices",
+   "subject": "The law of bending (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-law.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-law.jpg"
+   ]
+  },
+  {
+   "path": "refraction-trapped.jpg",
+   "section": "Refractive Indices",
+   "subject": "Trapped light (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-trapped.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-trapped.jpg"
+   ]
+  },
+  {
+   "path": "refraction-glare.jpg",
+   "section": "Refractive Indices",
+   "subject": "Light without glare (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-glare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-glare.jpg"
+   ]
+  },
+  {
+   "path": "refraction-colours.jpg",
+   "section": "Refractive Indices",
+   "subject": "Why a prism makes colours (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-colours.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-colours.jpg"
+   ]
+  },
+  {
+   "path": "refraction-fire.jpg",
+   "section": "Refractive Indices",
+   "subject": "What makes fire? (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-fire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-fire.jpg"
+   ]
+  },
+  {
+   "path": "refraction-time.jpg",
+   "section": "Refractive Indices",
+   "subject": "The quickest way (one photograph, this subject only)",
+   "exhibit": "Refractive Indices",
+   "folder": "(site root)",
+   "filename": "refraction-time.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "refraction-time.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-meta.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "What is a metamaterial? (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-meta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-meta.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-ring.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Split ring (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-ring.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-ring.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-wire.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Thin wires (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-wire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-wire.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-negative.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "An index below zero (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-negative.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-negative.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-backwards.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Everything the other way round (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-backwards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-backwards.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-first.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "The first one (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-first.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-wedge.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "The prism that bent the wrong way (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-wedge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-wedge.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-cloak.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "The first cloak (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-cloak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-cloak.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-carpet.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "The carpet cloak (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-carpet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-carpet.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-silver.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "A film of silver (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-silver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-silver.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-mesh.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Towards visible light (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-mesh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-mesh.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-lens.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "The perfect lens (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-lens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-lens.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-warp.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Bending space on paper (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-warp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-warp.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-trap.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "A trap for microwaves (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-trap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-trap.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-limits.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "Why nobody has an invisibility coat (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-limits.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-limits.jpg"
+   ]
+  },
+  {
+   "path": "metamaterials-use.jpg",
+   "section": "Metamaterials, Cloaking and Negative Refraction",
+   "subject": "What it is good for (one photograph, this subject only)",
+   "exhibit": "Metamaterials, Cloaking and Negative Refraction",
+   "folder": "(site root)",
+   "filename": "metamaterials-use.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "metamaterials-use.jpg"
    ]
   },
   {

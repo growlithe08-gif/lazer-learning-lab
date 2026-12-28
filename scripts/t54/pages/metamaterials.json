@@ -1,0 +1,54 @@
+{
+ "p": "nm",
+ "title": "Metamaterials, Cloaking and Negative Refraction",
+ "desc": "Copper rings that bend waves to the wrong side, a flat lens, and the first cloak: what made materials can do, and why nobody has an invisibility coat.",
+ "lede": "Can a ray bend the wrong way? Not in glass or water. But in a grid of tiny copper rings it can, and that has led to flat lenses and the first real cloaks.",
+ "sections": [
+  [
+   "tune",
+   "Tune the rings",
+   "A ring answers strongest near its own tone. Just above it the answer turns round.",
+   "A simple model. The tone of the ring counts as 1."
+  ],
+  [
+   "size",
+   "How small must the pieces be?",
+   "The wave must not notice the single rings.",
+   "As a rule of thumb the pieces here are a tenth of the wave."
+  ],
+  [
+   "flat",
+   "A lens without a curve",
+   "Move the lamp in front of a plate with index −1.",
+   ""
+  ],
+  [
+   "around",
+   "Around, not through",
+   "Switch the cloak on and off.",
+   ""
+  ],
+  [
+   "steps",
+   "From idea to cloak",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try ring, cloak, lens or Bose",
+ "made": "In the hall the rays are drawn as thin beams. Real microwaves are centimetres long and cannot be seen. The paths round the cloak follow the published formula, for a perfect cloak.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "phys-refractive-indices",
+   "Refractive Indices"
+  ],
+  [
+   "masers-clocks",
+   "Masers, Optical Cavities and Atomic Clocks"
+  ]
+ ],
+ "data": "optics-media-data.js\"></script><script defer src=\"optics-sums.js\"></script><script defer src=\"metamaterials-room-data.js",
+ "scene": "room3d-refraction.js",
+ "script": "metamaterials-room.js"
+}

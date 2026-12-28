@@ -193,6 +193,7 @@ window.LLL_ROOM_HOOKS = {
 "med-largest-hospitals.html": "One hospital campus in Zhengzhou has 7,000 beds. Which hospital has 54,000 staff?",
 "med-life-expectancy.html": "A baby born in 2023 could expect to live 73.17 years on average. Where is the figure highest, and where lowest?",
 "medicines.html": "Why do some medicines come as a tablet and others only as an injection?",
+"metamaterials.html": "In 2006 a copper cylinder was hidden from microwaves. Why can nobody hide from your eyes yet?",
 "mexico-city-2026.html": "The Mexico City circuit sits more than 2,000 metres above sea level, where thin air cuts downforce. What happened in 2026?",
 "michelin.html": "The first Michelin Guide, in 1900, was a free booklet for French motorists. How did it become the world's best-known restaurant guide?",
 "mid-autumn-festival.html": "In the best-known telling, the archer Hou Yi shot down nine of ten suns and was given the elixir of immortality. How did Chang’e end up on the Moon?",

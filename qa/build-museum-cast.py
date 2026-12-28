@@ -49,6 +49,8 @@ R=[
  (r'^particle-detectors\.html','Reader of Tracks','dark lab coat, lamp and a roll of film','goggles','#2a323e','#d8b46a','book'),
  (r'^phys-si-units\.html','Keeper of the Standards','grey suit, white gloves and a small platinum weight','none','#3a4250','#d8b46a','book'),
  (r'^dimensional-analysis\.html','Checker of Sums','waistcoat, sleeves rolled up and two rulers','compass','#2f4a4a','#d8b46a','pointer'),
+ (r'^phys-refractive-indices\.html','Keeper of the Prisms','dark coat, brass telescope and a wedge of glass','none','#232b38','#d8b46a','book'),
+ (r'^metamaterials\.html','Ring Setter','grey work coat, goggles and a sheet of copper rings','goggles','#39414e','#c4703c','wrench'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),
