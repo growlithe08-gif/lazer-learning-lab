@@ -1,0 +1,54 @@
+{
+ "p": "hc",
+ "title": "Heat Capacities",
+ "desc": "Give water and lead the same heat and see what happens. Why metals follow one simple rule, why diamond does not, and how a falling weight can warm water.",
+ "lede": "The same flame, the same time: the metal pan is hot and the water in it still cool. How much heat does a thing need to get warmer?",
+ "sections": [
+  [
+   "curve",
+   "When the shaking starts",
+   "Cool a solid down and it takes less and less heat.",
+   "White points are measurements. The curve uses one Debye temperature for each solid, which is never quite right everywhere."
+  ],
+  [
+   "modes",
+   "Flying, turning, swinging",
+   "The more ways a molecule can move, the more heat it takes.",
+   ""
+  ],
+  [
+   "mix",
+   "Hot metal into cold water",
+   "Where do the two temperatures meet?",
+   ""
+  ],
+  [
+   "work",
+   "Warm water with a falling weight",
+   "James Joule’s experiment as a sum.",
+   "Without any losses. Gravity is set to 9.81 m/s²."
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try water, diamond, joule or 3R",
+ "made": "The bench calculates with the values at 25 °C all the way up. In reality they change a little with temperature. The moving balls only show the idea.",
+ "read": "28 December 2026; the older lists 22 December 2026",
+ "next": [
+  [
+   "phase-transitions",
+   "Phase Transitions, Latent Heat and Supercooling"
+  ],
+  [
+   "phys-thermal-conductivity",
+   "Thermal Conductivity"
+  ]
+ ],
+ "data": "heat-tables-data.js\"></script><script defer src=\"heat-sums.js\"></script><script defer src=\"phys-heat-capacities-data.js\"></script><script defer src=\"heat-room-data.js",
+ "scene": "room3d-heat.js",
+ "script": "heat-room.js"
+}

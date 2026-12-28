@@ -410,6 +410,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A field of copper rings that bends rays to the wrong side, one ring cell in giant size, two slabs to compare, a flat lens and paths that run around a hidden thing.",
     youWill: ["Bend a ray the wrong way", "Tune a copper ring", "Switch a cloak on and off"]
   },
+  "phys-heat-capacities.html": {
+    wing: 2, title: "Heat Capacities",
+    summary: "Twin copper calorimeters, five blocks of one kilogram, three boxes of dancing molecules, a shaking crystal and a weight that warms water.",
+    youWill: ["Heat any two of 23 substances", "Cool a crystal until it stops taking heat", "Drop hot metal into water"]
+  },
+  "phase-transitions.html": {
+    wing: 2, title: "Phase Transitions, Latent Heat and Supercooling",
+    summary: "A relief map of ice, water and steam, a tube in which the border between liquid and gas vanishes, melting ice, a liquid that freezes at a touch, and dry ice.",
+    youWill: ["Heat a kilogram of ice to steam", "Find the point where all three states meet", "Wake a supercooled liquid"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

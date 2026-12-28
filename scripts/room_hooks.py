@@ -59,6 +59,7 @@ HOOKS = {
  'particle-detectors': 'No one has ever seen a particle. How can a trail of tiny bubbles tell its charge and its speed?',
  'dimensional-analysis': 'Two computer programs used different units, and a space probe was lost at Mars. Could a simple check have saved it?',
  'metamaterials': 'In 2006 a copper cylinder was hidden from microwaves. Why can nobody hide from your eyes yet?',
+ 'phase-transitions': 'On Mount Everest water boils at about 70 °C. Can you cook an egg there?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

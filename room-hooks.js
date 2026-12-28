@@ -231,6 +231,7 @@ window.LLL_ROOM_HOOKS = {
 "people-time-person.html": "Time named Charles Lindbergh its first Man of the Year, in 1927. Who has been chosen since?",
 "periodic-table.html": "Almost all the hydrogen in your body was made in the Big Bang, but most heavier elements were forged later, inside stars. Which element came from where?",
 "pharmacokinetics.html": "You swallow something, and hardly any of it arrives. Where did the rest go?",
+"phase-transitions.html": "On Mount Everest water boils at about 70 °C. Can you cook an egg there?",
 "phys-crust-elements.html": "Oxygen makes up 46.1% of Earth’s crust by mass. Which metal is the most common?",
 "phys-hardness.html": "Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?",
 "phys-heat-capacities.html": "It takes 4.181 joules to warm a gram of water by one kelvin, and 0.129 for gold. Which substance takes the most?",

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T12:15:18.000Z",
+ "generatedAt": "2026-12-28T13:20:59.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17871,
+  "required": 17917,
   "found": 0,
-  "missing": 17871,
+  "missing": 17917,
   "invalid": 0,
   "planned": 0
  },
@@ -228,6 +228,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Heat Capacities": {
+   "total": 31,
+   "found": 0,
+   "missing": 31,
+   "invalid": 0,
+   "planned": 0
+  },
   "Impact Craters on Earth": {
    "total": 15,
    "found": 0,
@@ -386,6 +393,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Phase Transitions, Latent Heat and Supercooling": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -223481,6 +223495,604 @@
    "status": "missing",
    "acceptedPaths": [
     "metamaterials-use.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-water.jpg",
+   "section": "Heat Capacities",
+   "subject": "Water (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-water.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-ethanol.jpg",
+   "section": "Heat Capacities",
+   "subject": "Ethanol (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-ethanol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-ethanol.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-glycol.jpg",
+   "section": "Heat Capacities",
+   "subject": "Glycol (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-glycol.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-glycol.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-mercury.jpg",
+   "section": "Heat Capacities",
+   "subject": "Mercury (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-mercury.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-mercury.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-sodium.jpg",
+   "section": "Heat Capacities",
+   "subject": "Sodium (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-sodium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-sodium.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-aluminium.jpg",
+   "section": "Heat Capacities",
+   "subject": "Aluminium (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-aluminium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-aluminium.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-iron.jpg",
+   "section": "Heat Capacities",
+   "subject": "Iron (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-iron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-iron.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-copper.jpg",
+   "section": "Heat Capacities",
+   "subject": "Copper (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-copper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-copper.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-silver.jpg",
+   "section": "Heat Capacities",
+   "subject": "Silver (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-silver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-silver.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-gold.jpg",
+   "section": "Heat Capacities",
+   "subject": "Gold (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-gold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-gold.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-lead.jpg",
+   "section": "Heat Capacities",
+   "subject": "Lead (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-lead.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-lead.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-tungsten.jpg",
+   "section": "Heat Capacities",
+   "subject": "Tungsten (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-tungsten.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-tungsten.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-beryllium.jpg",
+   "section": "Heat Capacities",
+   "subject": "Beryllium (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-beryllium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-beryllium.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-diamond.jpg",
+   "section": "Heat Capacities",
+   "subject": "Diamond (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-diamond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-diamond.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-graphite.jpg",
+   "section": "Heat Capacities",
+   "subject": "Graphite (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-graphite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-graphite.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-quartz.jpg",
+   "section": "Heat Capacities",
+   "subject": "Quartz (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-quartz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-quartz.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-salt.jpg",
+   "section": "Heat Capacities",
+   "subject": "Table salt (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-salt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-salt.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-helium.jpg",
+   "section": "Heat Capacities",
+   "subject": "Helium (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-helium.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-helium.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-argon.jpg",
+   "section": "Heat Capacities",
+   "subject": "Argon (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-argon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-argon.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-hydrogen.jpg",
+   "section": "Heat Capacities",
+   "subject": "Hydrogen (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-hydrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-hydrogen.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-nitrogen.jpg",
+   "section": "Heat Capacities",
+   "subject": "Nitrogen (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-nitrogen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-nitrogen.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-oxygen.jpg",
+   "section": "Heat Capacities",
+   "subject": "Oxygen (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-oxygen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-oxygen.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-co2.jpg",
+   "section": "Heat Capacities",
+   "subject": "Carbon dioxide (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-co2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-co2.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-two.jpg",
+   "section": "Heat Capacities",
+   "subject": "Per kilogram or per mole? (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-two.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-ways.jpg",
+   "section": "Heat Capacities",
+   "subject": "Flying, turning, swinging (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-ways.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-ways.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-frozen.jpg",
+   "section": "Heat Capacities",
+   "subject": "Frozen motions (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-frozen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-frozen.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-rule.jpg",
+   "section": "Heat Capacities",
+   "subject": "The rule of Dulong and Petit (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-rule.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-rule.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-curve.jpg",
+   "section": "Heat Capacities",
+   "subject": "Einstein and Debye (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-curve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-curve.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-meter.jpg",
+   "section": "Heat Capacities",
+   "subject": "Calorimeter (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-meter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-meter.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-caloric.jpg",
+   "section": "Heat Capacities",
+   "subject": "Caloric (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-caloric.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-caloric.jpg"
+   ]
+  },
+  {
+   "path": "heatroom-work.jpg",
+   "section": "Heat Capacities",
+   "subject": "Work becomes heat (one photograph, this subject only)",
+   "exhibit": "Heat Capacities",
+   "folder": "(site root)",
+   "filename": "heatroom-work.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heatroom-work.jpg"
+   ]
+  },
+  {
+   "path": "phases-plateau.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Why melting ice stays at zero (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-plateau.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-plateau.jpg"
+   ]
+  },
+  {
+   "path": "phases-boiling.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Boiling takes far more (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-boiling.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-boiling.jpg"
+   ]
+  },
+  {
+   "path": "phases-sweat.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Hidden heat (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-sweat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-sweat.jpg"
+   ]
+  },
+  {
+   "path": "phases-skip.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Straight to gas (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-skip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-skip.jpg"
+   ]
+  },
+  {
+   "path": "phases-dryice.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Dry ice (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-dryice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-dryice.jpg"
+   ]
+  },
+  {
+   "path": "phases-triple.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "All three at once (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-triple.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-triple.jpg"
+   ]
+  },
+  {
+   "path": "phases-critical.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Where the border ends (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-critical.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-critical.jpg"
+   ]
+  },
+  {
+   "path": "phases-milk.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "The milky moment (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-milk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-milk.jpg"
+   ]
+  },
+  {
+   "path": "phases-super.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Neither liquid nor gas (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-super.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-super.jpg"
+   ]
+  },
+  {
+   "path": "phases-mapidea.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "How to read the map (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-mapidea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-mapidea.jpg"
+   ]
+  },
+  {
+   "path": "phases-ices.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Nineteen kinds of ice (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-ices.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-ices.jpg"
+   ]
+  },
+  {
+   "path": "phases-cool.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Colder than freezing, and still liquid (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-cool.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-cool.jpg"
+   ]
+  },
+  {
+   "path": "phases-wing.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Ice on the wing (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-wing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-wing.jpg"
+   ]
+  },
+  {
+   "path": "phases-pad.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "The heating pad (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-pad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-pad.jpg"
+   ]
+  },
+  {
+   "path": "phases-fish.jpg",
+   "section": "Phase Transitions, Latent Heat and Supercooling",
+   "subject": "Fish that do not freeze (one photograph, this subject only)",
+   "exhibit": "Phase Transitions, Latent Heat and Supercooling",
+   "folder": "(site root)",
+   "filename": "phases-fish.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phases-fish.jpg"
    ]
   },
   {

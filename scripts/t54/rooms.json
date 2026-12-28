@@ -1200,5 +1200,69 @@
   "news": [
    "Metamaterials, Cloaking and Negative Refraction is new next to Refractive Indices: compare glass with a material that bends light the wrong way, tune copper rings, try a flat lens and switch a cloak on and off, with an honest look at its limits. With 16 cards and 7 people."
   ]
+ },
+ {
+  "f": "phys-heat-capacities",
+  "cast": [
+   "Keeper of the Warm Hall",
+   "apron, copper ladle and a thermometer",
+   "scarf",
+   "#4a2e22",
+   "#c4703c",
+   "ladle"
+  ],
+  "title": "Heat Capacities",
+  "data": "heat-room-data.js",
+  "script": "heat-room.js",
+  "var": "LLL_HEATROOM",
+  "slot": "heatroom",
+  "hook": "Give a kilogram of water and a kilogram of lead the same heat. Which gets thirty times warmer?",
+  "sum": "Twin copper calorimeters, five blocks of one kilogram, three boxes of dancing molecules, a shaking crystal and a weight that warms water.",
+  "will": [
+   "Heat any two of 23 substances",
+   "Cool a crystal until it stops taking heat",
+   "Drop hot metal into water"
+  ],
+  "art": [
+   "pedestal",
+   "flask",
+   "chart",
+   "lamp"
+  ],
+  "news": [
+   "Heat Capacities is rebuilt as a hall of slate and copper: the same heat for any two of 23 substances, the curve of Debye with real measurements, dancing gas molecules, hot metal in cold water, 31 cards and 9 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "phase-transitions",
+  "cast": [
+   "Keeper of the Borders",
+   "white coat, woollen scarf and a block of ice",
+   "scarf",
+   "#dfe6ee",
+   "#5f9ad0",
+   "flask"
+  ],
+  "title": "Phase Transitions, Latent Heat and Supercooling",
+  "data": "phase-room-data.js",
+  "script": "phase-room.js",
+  "var": "LLL_PHASES",
+  "slot": "phases",
+  "hook": "On Mount Everest water boils at about 70 °C. Can you cook an egg there?",
+  "sum": "A relief map of ice, water and steam, a tube in which the border between liquid and gas vanishes, melting ice, a liquid that freezes at a touch, and dry ice.",
+  "will": [
+   "Heat a kilogram of ice to steam",
+   "Find the point where all three states meet",
+   "Wake a supercooled liquid"
+  ],
+  "art": [
+   "mapscroll",
+   "pedestal",
+   "flask",
+   "case"
+  ],
+  "news": [
+   "Phase Transitions, Latent Heat and Supercooling is new next to Heat Capacities: heat a kilogram of water or carbon dioxide at different pressures, walk over the map of states, boil water on a mountain, wake a supercooled liquid and watch a border vanish. With 15 cards and 7 people."
+  ]
  }
 ]

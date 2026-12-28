@@ -51,6 +51,8 @@ R=[
  (r'^dimensional-analysis\.html','Checker of Sums','waistcoat, sleeves rolled up and two rulers','compass','#2f4a4a','#d8b46a','pointer'),
  (r'^phys-refractive-indices\.html','Keeper of the Prisms','dark coat, brass telescope and a wedge of glass','none','#232b38','#d8b46a','book'),
  (r'^metamaterials\.html','Ring Setter','grey work coat, goggles and a sheet of copper rings','goggles','#39414e','#c4703c','wrench'),
+ (r'^phys-heat-capacities\.html','Keeper of the Warm Hall','apron, copper ladle and a thermometer','scarf','#4a2e22','#c4703c','ladle'),
+ (r'^phase-transitions\.html','Keeper of the Borders','white coat, woollen scarf and a block of ice','scarf','#dfe6ee','#5f9ad0','flask'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Heat Capacities is rebuilt as a hall of slate and copper: the same heat for any two of 23 substances, the curve of Debye with real measurements, dancing gas molecules, hot metal in cold water, 31 cards and 9 people. Models are toy-style and not 1:1 with real life.",
+      "Phase Transitions, Latent Heat and Supercooling is new next to Heat Capacities: heat a kilogram of water or carbon dioxide at different pressures, walk over the map of states, boil water on a mountain, wake a supercooled liquid and watch a border vanish. With 15 cards and 7 people.",
       "Refractive Indices is rebuilt as a dark round hall: a bench for any two of 21 measured materials, trapped light, a prism, the fire of gems, crystals that show everything twice, a race of light, 33 cards and 10 people. The indices come from published measurements. Models are toy-style and not 1:1 with real life.",
       "Metamaterials, Cloaking and Negative Refraction is new next to Refractive Indices: compare glass with a material that bends light the wrong way, tune copper rings, try a flat lens and switch a cloak on and off, with an honest look at its limits. With 16 cards and 7 people.",
       "Units of Measurement is rebuilt as a round vault of limestone and brass: the Kibble balance and seven plinths, a web that shows which constants each unit needs, a tool that takes any unit apart, all 24 prefixes, 22 cards and 10 people, up to the decision of October 2026 to end the leap second. Models are toy-style and not 1:1 with real life.",

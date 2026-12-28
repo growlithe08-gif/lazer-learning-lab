@@ -1,0 +1,54 @@
+{
+ "p": "pt",
+ "title": "Phase Transitions, Latent Heat and Supercooling",
+ "desc": "Why melting ice stays at zero, why water boils at 70 °C on Mount Everest, where the border between liquid and gas ends, and how a clear liquid can freeze at a touch.",
+ "lede": "Put a pot of ice on the stove. The flame burns, and for minutes the thermometer does not move. Where does all the heat go?",
+ "sections": [
+  [
+   "map",
+   "The map of states",
+   "Choose a temperature and a pressure.",
+   "Pressure rises tenfold from step to step. Only ordinary ice is shown."
+  ],
+  [
+   "hidden",
+   "Hidden heat, side by side",
+   "How much heat to melt a kilogram, and how much to boil it away?",
+   "At normal pressure."
+  ],
+  [
+   "cool",
+   "Colder than ice, and still liquid",
+   "Cool the water quietly, then give it a start.",
+   "Water’s heat capacity is taken as 4.2 all the way down. Far below zero it is in fact higher."
+  ],
+  [
+   "boil",
+   "Boiling on a mountain",
+   "The thinner the air, the easier the bubbles.",
+   "For a standard day. Weather shifts it a little."
+  ],
+  [
+   "border",
+   "The line that vanishes",
+   "Warm a sealed tube of carbon dioxide past 31 °C.",
+   ""
+  ]
+ ],
+ "find": "Try ice, triple, heating pad or coffee",
+ "made": "On the table the heights of the four fields only help to tell them apart. The flame, the ice cubes and the crystals are toys.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "phys-heat-capacities",
+   "Heat Capacities"
+  ],
+  [
+   "phys-si-units",
+   "Units of Measurement"
+  ]
+ ],
+ "data": "heat-tables-data.js\"></script><script defer src=\"heat-sums.js\"></script><script defer src=\"phase-room-data.js",
+ "scene": "room3d-heat.js",
+ "script": "phase-room.js"
+}
