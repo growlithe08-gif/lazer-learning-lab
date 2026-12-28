@@ -1,0 +1,44 @@
+{
+ "p": "bb",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Largest Birds",
+ "desc": "Stand next to an ostrich, a giant moa or an elephant bird, look up at wings of three and of seven metres, and rank birds by weight, height or wingspan, living and extinct.",
+ "lede": "Which bird is the largest? Heaviest, tallest or widest: three questions, three winners.",
+ "sections": [
+  [
+   "rank",
+   "Three lists",
+   "",
+   "Usual range of the heavier sex, from the article of each bird."
+  ],
+  [
+   "all",
+   "The whole tables",
+   "The heaviest living and extinct birds from the English Wikipedia, as read on 22 December 2026.",
+   ""
+  ]
+ ],
+ "find": "Try ostrich, eggs, moa or albatross",
+ "made": "On the stand the birds are in proportion by height; for bustards, swans, pelicans and eagles, whose articles give no standing height, it is our estimate. On the bar the wingspan is in proportion. The birds come from six building plans.",
+ "read": "28 December 2026; the tables 22 December 2026",
+ "next": [
+  [
+   "bird-flight-bones",
+   "Bones, Air Sacs and Flight"
+  ],
+  [
+   "wild-heaviest-land-mammals",
+   "The Heaviest Land Mammals"
+  ],
+  [
+   "animals-az",
+   "Animals A–Z"
+  ]
+ ],
+ "data": "wild-largest-birds-data.js\"></script><script defer src=\"bigbird-room-data.js",
+ "scene": "room3d-birds.js",
+ "script": "bigbird-room.js"
+}

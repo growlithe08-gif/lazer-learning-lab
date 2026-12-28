@@ -1,0 +1,44 @@
+{
+ "p": "bf",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "The Largest Fish",
+ "desc": "Watch two giants and a diver share one tank, look into the mouth of a whale shark, see how deep each fish goes and rank 21 fish by length, weight or depth.",
+ "lede": "The largest fish in the world has thousands of teeth and never bites. Here it swims next to a diver.",
+ "sections": [
+  [
+   "rank",
+   "Longest, heaviest, deepest",
+   "",
+   "Largest reliable figures from the article of each fish."
+  ],
+  [
+   "all",
+   "The whole table",
+   "The heaviest living fish from the English Wikipedia, as read on 22 December 2026.",
+   ""
+  ]
+ ],
+ "find": "Try shark, sunfish, sturgeon or megalodon",
+ "made": "In the tank both fish and the diver are in proportion by length, rays by the width of the disc. The scale changes with the largest one. Colours and shapes follow twelve building plans.",
+ "read": "28 December 2026; the table 22 December 2026",
+ "next": [
+  [
+   "fish-buoyancy",
+   "Why Fish Don’t Sink"
+  ],
+  [
+   "wild-largest-birds",
+   "The Largest Birds"
+  ],
+  [
+   "wild-fastest-animals",
+   "The Fastest Animals"
+  ]
+ ],
+ "data": "wild-largest-fish-data.js\"></script><script defer src=\"bigfish-room-data.js",
+ "scene": "room3d-fish.js",
+ "script": "bigfish-room.js"
+}

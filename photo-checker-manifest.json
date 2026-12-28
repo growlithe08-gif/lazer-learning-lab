@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T16:26:34.000Z",
+ "generatedAt": "2026-12-28T19:05:13.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18274,
+  "required": 18336,
   "found": 0,
-  "missing": 18274,
+  "missing": 18336,
   "invalid": 0,
   "planned": 0
  },
@@ -85,6 +85,13 @@
    "total": 19,
    "found": 0,
    "missing": 19,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Bones, Air Sacs and Flight": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -620,6 +627,20 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Largest Birds": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Largest Fish": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Largest Stars": {
    "total": 12,
    "found": 0,
@@ -708,6 +729,13 @@
    "total": 22,
    "found": 0,
    "missing": 22,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Why Fish Don’t Sink": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -228860,6 +228888,812 @@
    "status": "missing",
    "acceptedPaths": [
     "scaleroom-islands.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-ostrich.jpg",
+   "section": "The Largest Birds",
+   "subject": "Common ostrich (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-ostrich.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-ostrich.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-cassowary.jpg",
+   "section": "The Largest Birds",
+   "subject": "Southern cassowary (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-cassowary.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-cassowary.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-emperor.jpg",
+   "section": "The Largest Birds",
+   "subject": "Emperor penguin (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-emperor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-emperor.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-bustards.jpg",
+   "section": "The Largest Birds",
+   "subject": "The heaviest flyers (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-bustards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-bustards.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-swans.jpg",
+   "section": "The Largest Birds",
+   "subject": "Swans (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-swans.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-swans.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-albatross.jpg",
+   "section": "The Largest Birds",
+   "subject": "Wandering albatross (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-albatross.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-albatross.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-condors.jpg",
+   "section": "The Largest Birds",
+   "subject": "Condors (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-condors.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-condors.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-eagles.jpg",
+   "section": "The Largest Birds",
+   "subject": "The largest eagles (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-eagles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-eagles.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-elephantb.jpg",
+   "section": "The Largest Birds",
+   "subject": "Elephant birds (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-elephantb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-elephantb.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-moa.jpg",
+   "section": "The Largest Birds",
+   "subject": "Giant moa (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-moa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-moa.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-haast.jpg",
+   "section": "The Largest Birds",
+   "subject": "Haast’s eagle (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-haast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-haast.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-pelagornis.jpg",
+   "section": "The Largest Birds",
+   "subject": "Pelagornis (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-pelagornis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-pelagornis.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-argentavis.jpg",
+   "section": "The Largest Birds",
+   "subject": "Argentavis (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-argentavis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-argentavis.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-eggs.jpg",
+   "section": "The Largest Birds",
+   "subject": "From pea to rugby ball (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-eggs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-eggs.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-keel.jpg",
+   "section": "The Largest Birds",
+   "subject": "Keel or raft? (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-keel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-keel.jpg"
+   ]
+  },
+  {
+   "path": "bigbird-three.jpg",
+   "section": "The Largest Birds",
+   "subject": "What does “largest” mean? (one photograph, this subject only)",
+   "exhibit": "The Largest Birds",
+   "folder": "(site root)",
+   "filename": "bigbird-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigbird-three.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-hollow.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Not empty, but braced (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-hollow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-hollow.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-plumage.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Feathers outweigh the bones (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-plumage.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-plumage.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-vane.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "One side narrow, one side wide (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-vane.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-vane.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-wishbone.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "The wishbone is a spring (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-wishbone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-wishbone.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-keel.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "The engine (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-keel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-keel.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-sacs.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Nine sacs and a stiff lung (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-sacs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-sacs.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-oneway.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Always in the same direction (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-oneway.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-oneway.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-everest.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Above the highest mountains (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-everest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-everest.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-vulture.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "A vulture and an airliner (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-vulture.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-vulture.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-dynamic.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Flying on nothing but wind (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-dynamic.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-dynamic.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-thermal.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Riding on warm air (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-thermal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-thermal.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-loading.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "How much does a wing have to carry? (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-loading.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-loading.jpg"
+   ]
+  },
+  {
+   "path": "flightroom-lock.jpg",
+   "section": "Bones, Air Sacs and Flight",
+   "subject": "Wings that lock (one photograph, this subject only)",
+   "exhibit": "Bones, Air Sacs and Flight",
+   "folder": "(site root)",
+   "filename": "flightroom-lock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flightroom-lock.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-whale.jpg",
+   "section": "The Largest Fish",
+   "subject": "Whale shark (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-whale.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-whale.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-basking.jpg",
+   "section": "The Largest Fish",
+   "subject": "Basking shark (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-basking.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-basking.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-white.jpg",
+   "section": "The Largest Fish",
+   "subject": "Great white shark (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-white.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-white.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-greenland.jpg",
+   "section": "The Largest Fish",
+   "subject": "Greenland shark (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-greenland.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-greenland.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-megamouth.jpg",
+   "section": "The Largest Fish",
+   "subject": "Megamouth shark (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-megamouth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-megamouth.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-manta.jpg",
+   "section": "The Largest Fish",
+   "subject": "Manta rays (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-manta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-manta.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-mola.jpg",
+   "section": "The Largest Fish",
+   "subject": "Sunfish (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-mola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-mola.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-oar.jpg",
+   "section": "The Largest Fish",
+   "subject": "Giant oarfish (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-oar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-oar.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-tuna.jpg",
+   "section": "The Largest Fish",
+   "subject": "Bluefin tuna (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-tuna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-tuna.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-grouper.jpg",
+   "section": "The Largest Fish",
+   "subject": "Giant grouper (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-grouper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-grouper.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-beluga.jpg",
+   "section": "The Largest Fish",
+   "subject": "Beluga sturgeon (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-beluga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-beluga.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-mekong.jpg",
+   "section": "The Largest Fish",
+   "subject": "Giants of the Mekong (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-mekong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-mekong.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-arapaima.jpg",
+   "section": "The Largest Fish",
+   "subject": "Arapaima (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-arapaima.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-arapaima.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-gar.jpg",
+   "section": "The Largest Fish",
+   "subject": "Alligator gar (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-gar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-gar.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-paddle.jpg",
+   "section": "The Largest Fish",
+   "subject": "Chinese paddlefish (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-paddle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-paddle.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-leeds.jpg",
+   "section": "The Largest Fish",
+   "subject": "Leedsichthys (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-leeds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-leeds.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-megalodon.jpg",
+   "section": "The Largest Fish",
+   "subject": "Megalodon (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-megalodon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-megalodon.jpg"
+   ]
+  },
+  {
+   "path": "bigfish-tiny.jpg",
+   "section": "The Largest Fish",
+   "subject": "And the smallest? (one photograph, this subject only)",
+   "exhibit": "The Largest Fish",
+   "folder": "(site root)",
+   "filename": "bigfish-tiny.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bigfish-tiny.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-bladder.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "A balloon in the belly (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-bladder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-bladder.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-gulp.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Gulp or gland (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-gulp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-gulp.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-rete.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "The wonderful net (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-rete.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-rete.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-root.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Blood that lets go (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-root.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-root.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-boyle.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Twice the pressure, half the space (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-boyle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-boyle.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-arch.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "What water carries (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-arch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-arch.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-diver.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "The diver in the bottle (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-diver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-diver.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-liver.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Oil does not shrink (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-liver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-liver.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-fins.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Flying under water (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-fins.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-fins.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-jelly.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "A coat of jelly (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-jelly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-jelly.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-nautilus.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "A house with a ballast tank (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-nautilus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-nautilus.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-cuttle.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Cuttlebone (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-cuttle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-cuttle.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-hear.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "Listening with the bladder (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-hear.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-hear.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-bottom.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "The bottom that was not there (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-bottom.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-bottom.jpg"
+   ]
+  },
+  {
+   "path": "floatroom-lung.jpg",
+   "section": "Why Fish Don’t Sink",
+   "subject": "First came the lung (one photograph, this subject only)",
+   "exhibit": "Why Fish Don’t Sink",
+   "folder": "(site root)",
+   "filename": "floatroom-lung.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "floatroom-lung.jpg"
    ]
   },
   {

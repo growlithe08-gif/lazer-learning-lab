@@ -1,0 +1,50 @@
+{
+ "p": "as",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Bones, Air Sacs and Flight",
+ "desc": "Follow one gulp of air through a bird in two breaths, look into a braced bone, find out what a wing can carry and fly a loop over the waves with an albatross.",
+ "lede": "A bird needs two breaths for one gulp of air. And it can cross an ocean without beating its wings.",
+ "sections": [
+  [
+   "load",
+   "What a wing can carry",
+   "Weight against area.",
+   "Areas of the examples are round values of ours, except for Argentavis. Slowest speed: level flight with a lift coefficient of 1.5."
+  ],
+  [
+   "loop",
+   "One loop over the waves",
+   "",
+   "The rise of the wind with height follows the usual law for a flat sea."
+  ],
+  [
+   "tube",
+   "Why a tube?",
+   "The same amount of bone, spread out.",
+   ""
+  ]
+ ],
+ "find": "Try lung, feather, goose or albatross",
+ "made": "The sacs are simplified: there are nine, and they lie closer together. The air is shown as white balls. The albatross flies its loop much faster and tighter than in life.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "wild-largest-birds",
+   "The Largest Birds"
+  ],
+  [
+   "drag-streamlines",
+   "Drag and Streamlines"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ]
+ ],
+ "data": "flight-room-data.js",
+ "scene": "room3d-birds.js",
+ "script": "flight-room.js"
+}

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Largest Fish is now an underwater gallery: two of 21 fish swim beside a diver, in proportion, with rankings by length, weight and depth and a separate shelf for the extinct. The old table is still there. With 18 cards and 2 people. Models are toy-style and not 1:1 with real life.",
+      "Why Fish Don’t Sink is new in the wildlife wing: gas, oil or jelly at any depth, the speed a shark needs, a ladder of pressure and the diver in the bottle. With 15 cards and 5 people.",
+      "The Largest Birds is now a round hall: any two of 23 birds in proportion beside you, wings on a bar, eggs, and three rankings by weight, height and wingspan. The old tables are still there. With 16 cards. Models are toy-style and not 1:1 with real life.",
+      "Bones, Air Sacs and Flight is new in the wildlife wing: a bird that breathes step by step, what a wing can carry, a loop over the waves with an albatross, and why a tube beats a rod. With 13 cards and 3 people.",
       "The Fastest Animals is now a race track: let any two of 23 runners, flyers and swimmers race, in km/h or in body lengths, see how each speed was measured and which old records did not hold. All seven tables are still there. With 15 cards and 2 people. Models are toy-style and not 1:1 with real life.",
       "Drag and Streamlines is new in the wildlife wing: a flow tunnel with five bodies, the Reynolds number from bacterium to blue whale, what drag costs in watts, and why owls are silent and humpbacks have bumps. With 15 cards and 6 people.",
       "The Heaviest Land Mammals is now a weighbridge: fourteen animals roll on to the scales in proportion to one another, counted in people, any two side by side, with the cushion inside an elephant’s foot and the giants of the past. The table of 25 is still there. With 14 cards and 2 people. Models are toy-style and not 1:1 with real life.",

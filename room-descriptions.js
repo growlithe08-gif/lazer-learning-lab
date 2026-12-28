@@ -510,6 +510,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Cubes that grow, the bone Galileo drew for a giant, a man ten times as tall with cracked legs, a mouse and a horse in free fall and three glowing spheres.",
     youWill: ["Make yourself ten times as tall", "Draw a bone for a giant", "Find out who burns most"]
   },
+  "wild-largest-birds.html": {
+    wing: 3, title: "The Largest Birds",
+    summary: "A round hall with a stand where any two birds take their place beside you, a bar for wings, eggs from pea to rugby ball and three giants that are gone.",
+    youWill: ["Stand next to an elephant bird", "Compare wings of three and seven metres", "Rank birds by weight, height or wingspan"]
+  },
+  "bird-flight-bones.html": {
+    wing: 3, title: "Bones, Air Sacs and Flight",
+    summary: "A glass bird that breathes, a wing bone cut open, an albatross that loops over the waves, a flight feather and an arm that became a wing.",
+    youWill: ["Follow a gulp of air through nine sacs", "Load a wing until it no longer lifts", "Fly a loop with an albatross"]
+  },
+  "wild-largest-fish.html": {
+    wing: 3, title: "The Largest Fish",
+    summary: "A tank where any two giants of one group swim beside a diver, the open mouth of a whale shark, a column of depths, giants of the rivers and two that are gone.",
+    youWill: ["Let two giants share a tank", "Look into a mouth with thousands of teeth", "Rank 21 fish by length, weight or depth"]
+  },
+  "fish-buoyancy.html": {
+    wing: 3, title: "Why Fish Don’t Sink",
+    summary: "A glass fish that hovers on gas, oil or jelly, a diver in a bottle, a shark and its liver, the net that pumps gas and a nautilus cut in half.",
+    youWill: ["Take a fish down to 1,000 metres", "Work out how fast a shark must swim", "Squeeze a bottle and sink a diver"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

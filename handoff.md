@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T70):** **The Fastest Animals** and **The Heaviest Land Mammals** (Wing 03, Rooms 06 and 07), rebuilt in place, **and the new Drag and Streamlines and The Square–Cube Law**. **Next in the queue:** The Largest Birds with bones and breathing, The Largest Fish with buoyancy, then wing 04.
+**Finished in this batch (T73):** **The Largest Fish** (Wing 03, Room 09), rebuilt in place, **and the new Why Fish Don’t Sink**. With them every room brief for wing 03 is done. **Next in the queue:** the eleven briefs of 28 December 2026 (housekeeping and small ones first), then wing 04.
 
 | Batch | What is done |
 |---|---|
@@ -51,6 +51,8 @@ A museum website for students and families that feels made by a professional stu
 | T68 | **Fossil Files:** a skeleton on its steel frame, a quarry, a workbench, 269 files by name, country, rock, layer and kind, length beside a person, map of finds, digging game, famous mistakes, 18 cards and 10 people. **How Fossils Form:** five places to die, how long until mud covers it, four atomic clocks, famous sites, 20 cards and 6 people. |
 | T69 | **The Lost Worlds:** one stage, twelve worlds from Ediacara to the mammoth steppe, a globe and a map with drifting continents, where six cities once lay, air and warmth, 16 cards and 4 people. **Mass Extinctions:** a cliff with five dark layers, how many of a hundred kinds were lost, how life came back, suspects side by side, today, 15 cards and 6 people. |
 | T70 | **The Fastest Animals:** a race of any two of 23, km/h against body lengths, sprint and stamina, records that shrank, seven tables, 15 cards and 2 people. **Drag and Streamlines:** a flow tunnel with five bodies, the Reynolds number from bacterium to whale, what drag costs, 15 cards and 6 people. **The Heaviest Land Mammals:** a weighbridge for 14 animals, counted in people, two side by side, extinct giants, a table of 25, 14 cards and 2 people. **The Square–Cube Law:** grow or shrink anything, a bone for a giant, energy and pulse by weight, 13 cards and 6 people. |
+| T72 | **The Largest Birds:** any two of 23 birds beside a person, wings on a bar, eggs, three rankings, the old tables, 16 cards and 1 person. **Bones, Air Sacs and Flight:** two breaths step by step, what a wing can carry, a loop over the waves, rod against tube, 13 cards and 3 people. |
+| T73 | **The Largest Fish:** two of 21 fish in a tank with a diver, a mouth, a column of depths, rivers, extinct giants, three rankings, the old table, 18 cards and 2 people. **Why Fish Don’t Sink:** gas, oil or jelly at any depth, how fast a shark must swim, a ladder of pressure, 15 cards and 5 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -85,6 +87,11 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Black marlin:** 129 km/h in the old table, 36 as a limit from its muscles.
 - **Hippopotamus record:** 4.5 tonnes in the list, 2.66 on its own page.
 - **Paraceratherium:** 15 to 20 tonnes in the article, 12 to 15 in some newer estimates.
+- **California condor in 1987:** 27 birds in the article of the condor, 22 in another count. The room uses 27.
+- **Vorombe titan:** the brief lists it as its own species; genes put it with Aepyornis. The room says so.
+- **Giant sunfish:** the brief says 2022 for the Azores record; it was caught in late 2021 and reported in 2022.
+- **Bluefin tuna:** a length of 3.84 m for the record fish is marked as unverified in the article and left out.
+- **Megalodon:** 14.2 to 24.3 m depending on the method; the model has 14.2 m, the ranking the highest value, both say so.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -111,7 +118,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **82 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **86 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -156,8 +163,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 05 ✅ The Lost Worlds (`lost-worlds.html`) · ✅ Mass Extinctions & Post-Crisis Recoveries (`mass-extinctions.html`)
 - 06 ✅ The Fastest Animals (`wild-fastest-animals.html`) · ✅ Drag, Reynolds Number & Streamlining in Nature (`drag-streamlines.html`)
 - 07 ✅ The Heaviest Land Mammals (`wild-heaviest-land-mammals.html`) · ✅ Square–Cube Law & Megafaunal Scaling Limits (`square-cube-law.html`)
-- 08 ⬜ The Largest Birds · ⬜ Hollow Bones, Air Sacs & Avian Flight Mechanics
-- 09 ⬜ The Largest Fish · ⬜ Buoyancy, Swim Bladders & Cartilaginous Lift
+- 08 ✅ The Largest Birds (`wild-largest-birds.html`) · ✅ Hollow Bones, Air Sacs & Avian Flight Mechanics (`bird-flight-bones.html`)
+- 09 ✅ The Largest Fish (`wild-largest-fish.html`) · ✅ Buoyancy, Swim Bladders & Cartilaginous Lift (`fish-buoyancy.html`)
 
 **Brief wing 04**
 - 01 ⬜ The Innovation Archive · ⬜ Patents, Priority Disputes & Independent Co-Invention
@@ -403,7 +410,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - ✅ Natural Disasters, Hazard Physics & Preparedness (site wing 10) (`natural-hazards.html`) · ✅ Return-Period Probability, Intensity Scales & Building Resilience (`return-periods.html`)
 
 ### Rooms on the site that no brief covers
-**144 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
+**143 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
 - **07 People & Legacies (3):** The Oldest People Ever Verified; The Moonwalkers; Time Person of the Year
 - **08 Library, Language & Connections (7):** Virtual Dictionary; Quotes; The Connections Institute; Discovery Crossroads; The Best-Selling Books; The Most Spoken Languages; Christmas Characters & Santa’s Reindeer
 - **09 At the Table (8):** The Five Flavour Profiles & Culinary Pairing Lab; Cultural Culinary Routes; Coffee Producers; Wine Producers; Cocoa Production by Country; Rice Production by Country; Potato Production by Country; The Scoville Scale
@@ -418,7 +425,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **18 Destinations & Journeys (9):** Wonders of the World; Expedition Route Studio; Global Expeditions; Global Learning Journeys; Destinations Atlas: Parks, Aquariums, Zoos & Cruise Lines; The Most Visited Countries; The Most Visited Museums; The Most Visited Cities; World Heritage in Danger
 - **19 Motorsport, Cycling & Endurance (9):** Circuit of the Americas; Mexico City Grand Prix 2026; Lights Out & Pit Stop Challenge; MotoGP World Championship; MotoGP Heritage Paddock; World Rally Championship; Tour de France; Giro d'Italia; Vuelta a España
 - **20 Music, Theatre & Performing Arts (10):** Broadway Design Gallery; Tony Awards 2025–2026; 2026 Latin Grammy Categories; Soundtrack, Classical & Film Score Listening Room; Best-Selling Albums; Best-Selling Singles; Highest-Grossing Concert Tours; The Best-Selling Music Artists; The Longest-Running Broadway Shows; Christmas Songs
-- **21 Laws, Treaties & World Order (9):** Alliances; The Peace Laureates Hall; Independence Days; Constitutions of the World; International Courts; Members of the United Nations; The Rome Statute; The UN Security Council; Members of the European Union
+- **21 Laws, Treaties & World Order (8):** Alliances; The Peace Laureates Hall; Independence Days; International Courts; Members of the United Nations; The Rome Statute; The UN Security Council; Members of the European Union
 <!-- ledger end -->
 
 ## Limits
@@ -426,7 +433,17 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: speed, drag, weight and scaling (T70)
+### Latest batch: largest fish and buoyancy (T73)
+- **Densities** (flesh 1,076, oil 860, jelly 1,015 kg on each cubic metre) are rounded textbook values, not read in the articles.
+- **The shark's speed** is our sum with fins of a usual size.
+- **Weights of whale shark and basking shark** are estimates of the list; nobody has weighed fish of that size.
+
+### largest birds and how birds are built (T72)
+- **Standing heights** of bustards, swans, pelicans, eagles and the albatross are our estimates for the model; the table leaves them out.
+- **Wing areas** of the examples are round values of ours, except for Argentavis.
+- **The brief also names** northern and dwarf cassowary, southern royal albatross and egg mass for every species: not in the comparison yet.
+
+### speed, drag, weight and scaling (T70)
 - **Body lengths** of six runners are our own round values (springbok, greyhound, wildebeest, ostrich, dragonfly, marlin).
 - **Drag coefficients** are rounded textbook values; the one for the penguin is our estimate. The Reynolds numbers of fruit fly and trout were worked out by us.
 - **The threads in the flow tunnel** are drawn after the rules for each kind of flow, not simulated.
@@ -707,6 +724,8 @@ None are half-finished.
 - **Fossil rooms:** `fossils.html`, `fossil-room.js`, `fossil-room-data.js`, `fossil-life-data.js` (generated by `scripts/t54/build_fossils.py` from `qa/fossils/wikidata.json`, fetched by `scripts/t54/fetch_fossils.py`), digging game `fossil-dig.js`; `how-fossils-form.html`, `tapho-room.js`, `tapho-room-data.js`; both halls in `room3d-fossils.js`. Pictures `assets/fossilroom/`, `assets/tapho/`; slots `fossil-<id>.jpg` (as before), `fossilroom-<id>.jpg`, `tapho-<id>.jpg`. `fossil-eras.js` is no longer loaded by any page.
 - **Deep time:** `lost-worlds.html`, `lost-room.js`, `lost-room-data.js`; `drift.js`, `drift-data.js` (generated by `scripts/t54/build_drift.py` from `qa/drift/`); `mass-extinctions.html`, `extinct-room.js`, `extinct-room-data.js`; both halls in `room3d-lostworlds.js`. Pictures `assets/lostroom/`, `assets/extinct/`; slots `lostroom-<id>.jpg`, `extinct-<id>.jpg`. No longer used by any page: the five `lostworlds-*.svg`, `lost-worlds-explorer.js`, `lost-worlds-t25.js`, `lost-worlds-t25.css`. They were left in place.
 - **Speed and weight:** `wild-fastest-animals.html`, `fast-room.js`, `fast-room-data.js`, table data `wild-fastest-animals-data.js`; `drag-streamlines.html`, `drag-room.js`, `drag-room-data.js`; halls `room3d-speed.js`. `wild-heaviest-land-mammals.html`, `heavy-room.js`, `heavy-room-data.js`, table data `wild-heaviest-land-mammals-data.js`; `square-cube-law.html`, `scaling-room.js`, `scaling-room-data.js`; halls `room3d-heavy.js`. Pictures `assets/fastroom/`, `assets/dragroom/`, `assets/heavyroom/`, `assets/scaleroom/`; slots `<name>-<id>.jpg`.
+- **Birds:** `wild-largest-birds.html`, `bigbird-room.js`, `bigbird-room-data.js`, table data `wild-largest-birds-data.js`; `bird-flight-bones.html`, `flight-room.js`, `flight-room-data.js`; halls `room3d-birds.js`. Pictures `assets/bigbird/`, `assets/flightroom/`; slots `<name>-<id>.jpg`.
+- **Fish:** `wild-largest-fish.html`, `bigfish-room.js`, `bigfish-room-data.js`, table data `wild-largest-fish-data.js`; `fish-buoyancy.html`, `float-room.js`, `float-room-data.js`; halls and fish models `room3d-fish.js` (`R3.fishModel`, twelve plans). Pictures `assets/bigfish/`, `assets/floatroom/`; slots `<name>-<id>.jpg`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -778,19 +797,18 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Two rooms rebuilt and two new ones** (see T70 above): 57 picture cards, four lines in What's New.
-- **The old tables are kept:** all seven tables of the fastest animals and the 25 heaviest mammals stand further down on the new pages.
-- **Speeds with their story:** each of the 23 runners says how it was measured. Old or disputed figures are hatched in the ranking.
+- **One room rebuilt and a new one** (see T73 above): 33 picture cards, two lines in What's New.
+- **The old table of the heaviest fish** stands further down on the new page.
+- **Eleven new briefs** saved word for word in `qa/briefs/2026-12-28-bodywork-religions-housekeeping-briefs.md`.
 
 ## What was checked
-All on 28 Dec 2026, for the rooms of T70 (earlier batches passed the same list).
+All on 28 Dec 2026, for the rooms of T73 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Sums** tried against known values: a person of 60 kg burns 73 watts at rest; cheetah 22, mite 321 body lengths a second (article: 322).
-- **Both halls of a pair at once** were too much for the computer twice; those checks were repeated one by one and passed.
+- **Sums** tried against known values: a fish needs about 5 % gas in the sea and 7 % in fresh water to hover.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 349 pages after T69 at both widths, 0 problems; all gates passed.
-- **Every page after T70:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** see T72.
+- **Every page after T73:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -802,7 +820,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief The Largest Birds (`qa/briefs/2026-12-25-every-room-briefs.md`, line 634; page `wild-largest-birds.html`).
+0. **Start here:** housekeeping brief (`qa/briefs/2026-12-28-bodywork-religions-housekeeping-briefs.md`, line 98).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

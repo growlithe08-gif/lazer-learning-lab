@@ -1,0 +1,44 @@
+{
+ "p": "bu",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Why Fish Don’t Sink",
+ "desc": "Let a glass fish hover on gas, oil or jelly, take it down to 1,000 metres, find out how fast a shark must swim and squeeze a bottle to make a diver sink.",
+ "lede": "Gas, oil or jelly: three ways for a fish to stay up. Only one of them shrinks when it dives.",
+ "sections": [
+  [
+   "speed",
+   "How fast must a shark swim?",
+   "",
+   "Our sum: fins of a usual size for the weight, with a lift coefficient of 0.6."
+  ],
+  [
+   "ladder",
+   "Down the ladder",
+   "What the pressure does on the way down.",
+   "The yellow ball is a balloon that was filled at the surface."
+  ]
+ ],
+ "find": "Try bladder, oil, diver or nautilus",
+ "made": "The densities behind the sums are rounded: flesh 1,076, oil 860, jelly 1,015, sea water 1,025 kilograms per cubic metre. Ten metres of water count as one atmosphere. The bladder in the glass fish is drawn larger than in life.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "wild-largest-fish",
+   "The Largest Fish"
+  ],
+  [
+   "bird-flight-bones",
+   "Bones, Air Sacs and Flight"
+  ],
+  [
+   "drag-streamlines",
+   "Drag and Streamlines"
+  ]
+ ],
+ "data": "float-room-data.js",
+ "scene": "room3d-fish.js",
+ "script": "float-room.js"
+}

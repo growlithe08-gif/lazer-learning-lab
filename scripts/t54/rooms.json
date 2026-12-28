@@ -1868,5 +1868,141 @@
   "news": [
    "The Square–Cube Law is new in the wildlife wing: grow or shrink yourself and see what breaks, draw a bone for a giant as Galileo did, and find out how much energy and how many heartbeats an animal needs. With 13 cards and 6 people."
   ]
+ },
+ {
+  "f": "wild-largest-birds",
+  "wing": 3,
+  "after": "square-cube-law",
+  "cast": [
+   "Keeper of the Rookery",
+   "cedar-brown coat, a cream scarf and a feather duster",
+   "scarf",
+   "#8a5630",
+   "#f0e4c8",
+   "pointer"
+  ],
+  "title": "The Largest Birds",
+  "data": "bigbird-room-data.js",
+  "script": "bigbird-room.js",
+  "var": "LLL_BIGBIRD",
+  "slot": "bigbird",
+  "hook": "Which bird would look down on you?",
+  "sum": "A round hall with a stand where any two birds take their place beside you, a bar for wings, eggs from pea to rugby ball and three giants that are gone.",
+  "will": [
+   "Stand next to an elephant bird",
+   "Compare wings of three and seven metres",
+   "Rank birds by weight, height or wingspan"
+  ],
+  "art": [
+   "pedestal",
+   "tree",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "The Largest Birds is now a round hall: any two of 23 birds in proportion beside you, wings on a bar, eggs, and three rankings by weight, height and wingspan. The old tables are still there. With 16 cards. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "bird-flight-bones",
+  "wing": 3,
+  "after": "wild-largest-birds",
+  "cast": [
+   "Keeper of the Air",
+   "steel-blue coat, a white scarf and a bellows",
+   "scarf",
+   "#4a6a80",
+   "#f4f4ee",
+   "pointer"
+  ],
+  "title": "Bones, Air Sacs and Flight",
+  "data": "flight-room-data.js",
+  "script": "flight-room.js",
+  "var": "LLL_FLIGHTROOM",
+  "slot": "flightroom",
+  "hook": "Why does a bird need two breaths for one gulp of air?",
+  "sum": "A glass bird that breathes, a wing bone cut open, an albatross that loops over the waves, a flight feather and an arm that became a wing.",
+  "will": [
+   "Follow a gulp of air through nine sacs",
+   "Load a wing until it no longer lifts",
+   "Fly a loop with an albatross"
+  ],
+  "art": [
+   "pedestal",
+   "case",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "Bones, Air Sacs and Flight is new in the wildlife wing: a bird that breathes step by step, what a wing can carry, a loop over the waves with an albatross, and why a tube beats a rod. With 13 cards and 3 people."
+  ]
+ },
+ {
+  "f": "wild-largest-fish",
+  "wing": 3,
+  "after": "bird-flight-bones",
+  "cast": [
+   "Keeper of the Tank",
+   "deep-sea blue coat, goggles and a net",
+   "goggles",
+   "#1c3a6a",
+   "#8ab8cc",
+   "pointer"
+  ],
+  "title": "The Largest Fish",
+  "data": "bigfish-room-data.js",
+  "script": "bigfish-room.js",
+  "var": "LLL_BIGFISH",
+  "slot": "bigfish",
+  "hook": "How small does a diver look next to the largest fish?",
+  "sum": "A tank where any two giants of one group swim beside a diver, the open mouth of a whale shark, a column of depths, giants of the rivers and two that are gone.",
+  "will": [
+   "Let two giants share a tank",
+   "Look into a mouth with thousands of teeth",
+   "Rank 21 fish by length, weight or depth"
+  ],
+  "art": [
+   "case",
+   "globe",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "The Largest Fish is now an underwater gallery: two of 21 fish swim beside a diver, in proportion, with rankings by length, weight and depth and a separate shelf for the extinct. The old table is still there. With 18 cards and 2 people. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "fish-buoyancy",
+  "wing": 3,
+  "after": "wild-largest-fish",
+  "cast": [
+   "Keeper of the Balance",
+   "sea-green coat, goggles and a flask",
+   "goggles",
+   "#2a6a64",
+   "#ffd878",
+   "flask"
+  ],
+  "title": "Why Fish Don’t Sink",
+  "data": "float-room-data.js",
+  "script": "float-room.js",
+  "var": "LLL_FLOATROOM",
+  "slot": "floatroom",
+  "hook": "Why does a shark sink when it stops swimming?",
+  "sum": "A glass fish that hovers on gas, oil or jelly, a diver in a bottle, a shark and its liver, the net that pumps gas and a nautilus cut in half.",
+  "will": [
+   "Take a fish down to 1,000 metres",
+   "Work out how fast a shark must swim",
+   "Squeeze a bottle and sink a diver"
+  ],
+  "art": [
+   "case",
+   "pedestal",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "Why Fish Don’t Sink is new in the wildlife wing: gas, oil or jelly at any depth, the speed a shark needs, a ladder of pressure and the diver in the bottle. With 15 cards and 5 people."
+  ]
  }
 ]
