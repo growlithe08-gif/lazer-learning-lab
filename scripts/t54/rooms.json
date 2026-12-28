@@ -2004,5 +2004,73 @@
   "news": [
    "Why Fish Don’t Sink is new in the wildlife wing: gas, oil or jelly at any depth, the speed a shark needs, a ladder of pressure and the diver in the bottle. With 15 cards and 5 people."
   ]
+ },
+ {
+  "f": "bodywork",
+  "wing": 11,
+  "after": "pharmacokinetics",
+  "cast": [
+   "Keeper of the Bathhouse",
+   "cream linen coat, a brass star and a wooden ladle",
+   "star",
+   "#c8a878",
+   "#4a7a80",
+   "pointer"
+  ],
+  "title": "Massage, Sauna and Floating",
+  "data": "bath-room-data.js",
+  "script": "bath-room.js",
+  "var": "LLL_BATHROOM",
+  "slot": "bathroom",
+  "hook": "What do a sauna, a foot map and a tank of salt have in common?",
+  "sum": "A floor mat with two figures, the map of the foot, a Finnish sauna, a marble hammam and a float tank. For reading, not medical advice.",
+  "will": [
+   "Compare any two of seventeen practices",
+   "See what studies found and what they did not",
+   "Learn how to behave in a bathhouse"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Massage, Sauna and Floating is new in the wing of body and medicine: Thai massage, urut, sauna, hammam, onsen, ice bath, float tank and more, with tradition and studies in separate lines and good manners step by step. With 15 cards and 7 people. For learning only, not medical advice; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "heat-cold-float",
+  "wing": 11,
+  "after": "bodywork",
+  "cast": [
+   "Keeper of the Balance",
+   "moss-green coat, a brass star and a thermometer",
+   "star",
+   "#5a7048",
+   "#d86a4a",
+   "flask"
+  ],
+  "title": "Heat, Cold and Floating in the Body",
+  "data": "thermo-room-data.js",
+  "script": "thermo-room.js",
+  "var": "LLL_THERMOROOM",
+  "slot": "thermoroom",
+  "hook": "Why can you stand 85 degrees in a sauna but not in a bath?",
+  "sum": "A glass figure whose blood moves outward and inward, three basins of salt water, a skin that sweats, a heart that follows the breath and a cold tub. For reading, not medical advice.",
+  "will": [
+   "Send the blood to the skin and back",
+   "Find out how much of you floats",
+   "Watch the pulse follow the breath"
+  ],
+  "art": [
+   "case",
+   "pedestal",
+   "frame",
+   "lamp"
+  ],
+  "news": [
+   "Heat, Cold and Floating in the Body is new next door: blood and sweat in any climate, the density of salt water, pulse and breath and the first minutes in cold water. With 15 cards and 3 people. For learning only, not medical advice."
+  ]
  }
 ]

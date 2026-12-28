@@ -1,0 +1,48 @@
+{
+ "p": "bw",
+ "wing": [
+  11,
+  "Human Body, Mind & Medicine"
+ ],
+ "title": "Massage, Sauna and Floating",
+ "desc": "Thai massage, the map of the foot, sauna, hammam, onsen, ice bath and float tank: what tradition says and what studies found, side by side. For learning only, not medical advice.",
+ "lede": "Seventeen ways to rub, steam, cool, float or keep still. What people believe and what has been tested stand in separate lines.",
+ "notice": "To read and learn, not medical advice, no diagnosis and no treatment plan. Ask a doctor before you try heat, cold or massage with an illness or in pregnancy.",
+ "sections": [
+  [
+   "find2",
+   "What has been tested?",
+   "",
+   "Practices without a line here have no study in the pages we read; they show under “All”."
+  ],
+  [
+   "visit",
+   "How a visit goes",
+   "What to do first, and what never.",
+   ""
+  ]
+ ],
+ "find": "Try Thai, sauna, onsen or tank",
+ "made": "The figures are dolls, and everybody wears a towel or clothes, although in a Finnish sauna or an onsen most people wear nothing. The coloured zones on the foot follow the idea of reflexology; they are not anatomy.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "heat-cold-float",
+   "Heat, Cold and Floating in the Body"
+  ],
+  [
+   "anatomy",
+   "Human Anatomy"
+  ],
+  [
+   "medicines",
+   "Medicines and Treatments"
+  ]
+ ],
+ "data": "bath-room-data.js",
+ "scene": "room3d-bath.js",
+ "script": "bath-room.js",
+ "css": [
+  "room-tables.css"
+ ]
+}

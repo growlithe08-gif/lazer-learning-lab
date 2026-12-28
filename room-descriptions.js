@@ -530,6 +530,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A glass fish that hovers on gas, oil or jelly, a diver in a bottle, a shark and its liver, the net that pumps gas and a nautilus cut in half.",
     youWill: ["Take a fish down to 1,000 metres", "Work out how fast a shark must swim", "Squeeze a bottle and sink a diver"]
   },
+  "bodywork.html": {
+    wing: 11, title: "Massage, Sauna and Floating",
+    summary: "A floor mat with two figures, the map of the foot, a Finnish sauna, a marble hammam and a float tank. For reading, not medical advice.",
+    youWill: ["Compare any two of seventeen practices", "See what studies found and what they did not", "Learn how to behave in a bathhouse"]
+  },
+  "heat-cold-float.html": {
+    wing: 11, title: "Heat, Cold and Floating in the Body",
+    summary: "A glass figure whose blood moves outward and inward, three basins of salt water, a skin that sweats, a heart that follows the breath and a cold tub. For reading, not medical advice.",
+    youWill: ["Send the blood to the skin and back", "Find out how much of you floats", "Watch the pulse follow the breath"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

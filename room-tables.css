@@ -1,0 +1,7 @@
+/* Rooms whose comparison tables hold sentences instead of figures: the text wraps inside its cell. Also the list of steps in the bathhouse. */
+#bw-panel table td,#bw-find2 table td,#wr-panel table td,#wr-side table td{white-space:normal!important;overflow-wrap:break-word;vertical-align:top;min-width:9.5em}
+#bw-panel table th,#wr-panel table th,#wr-side table th{white-space:normal!important}
+.bw-steps{display:grid;gap:8px;padding-left:1.6em}.bw-steps li[aria-current]{color:#ffd98a;font-weight:700}
+@media(max-width:520px){#bw-panel table td,#bw-find2 table td{min-width:8.4em}}
+#bw-panel table tbody th,#bw-find2 table tbody th,#wr-panel table tbody th,#wr-side table tbody th{min-width:6.2em;overflow-wrap:normal!important;word-break:normal!important}
+@media(max-width:520px){#bw-panel table tbody th,#wr-panel table tbody th,#wr-side table tbody th{min-width:5.4em;padding-left:10px;padding-right:6px}}

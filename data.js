@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Massage, Sauna and Floating is new in the wing of body and medicine: Thai massage, urut, sauna, hammam, onsen, ice bath, float tank and more, with tradition and studies in separate lines and good manners step by step. With 15 cards and 7 people. For learning only, not medical advice; models are toy-style and not 1:1 with real life.",
+      "Heat, Cold and Floating in the Body is new next door: blood and sweat in any climate, the density of salt water, pulse and breath and the first minutes in cold water. With 15 cards and 3 people. For learning only, not medical advice.",
       "Photo Checker can now check a folder on your own computer: which pictures no page uses, which names are almost right and which photographs are still missing, with previews and a report to save. Nothing is uploaded.",
       "The site is locked down more tightly: it runs scripts from its own files only, and pictures come from this site and Wikimedia only. The policy page names every open data source, typeface and licence.",
       "The project has a contact address now, on the policy page. In Constitutions in Force every name leads to its article instead of a picture of the flag. The older world maps show Crimea with Ukraine, like the football maps. Two football names were completed.",

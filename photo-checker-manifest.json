@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T19:31:32.000Z",
+ "generatedAt": "2026-12-28T19:47:23.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18336,
+  "required": 18366,
   "found": 0,
-  "missing": 18336,
+  "missing": 18366,
   "invalid": 0,
   "planned": 0
  },
@@ -291,6 +291,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Heat, Cold and Floating in the Body": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
   "How Animals Move": {
    "total": 21,
    "found": 0,
@@ -376,6 +383,13 @@
    "planned": 0
   },
   "Mass Extinctions": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Massage, Sauna and Floating": {
    "total": 15,
    "found": 0,
    "missing": 15,
@@ -229694,6 +229708,396 @@
    "status": "missing",
    "acceptedPaths": [
     "floatroom-lung.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-thai.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Nuad Thai (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-thai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-thai.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-shiatsu.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Shiatsu (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-shiatsu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-shiatsu.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-reflex.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "A map on the foot (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-reflex.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-reflex.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-swedish.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Five strokes (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-swedish.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-swedish.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-tuina.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Tui na (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-tuina.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-tuina.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-abhyanga.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Abhyanga (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-abhyanga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-abhyanga.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-urut.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Urut (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-urut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-urut.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-lomi.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Lomilomi (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-lomi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-lomi.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-sauna.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Sauna (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-sauna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-sauna.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-hammam.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Hammam (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-hammam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-hammam.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-onsen.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Onsen (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-onsen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-onsen.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-sento.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Sentō (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-sento.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-sento.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-ice.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Into the cold (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-ice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-ice.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-tank.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Floating in salt (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-tank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-tank.jpg"
+   ]
+  },
+  {
+   "path": "bathroom-yin.jpg",
+   "section": "Massage, Sauna and Floating",
+   "subject": "Long and quiet (one photograph, this subject only)",
+   "exhibit": "Massage, Sauna and Floating",
+   "folder": "(site root)",
+   "filename": "bathroom-yin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bathroom-yin.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-set.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "37 degrees, more or less (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-set.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-set.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-red.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Why you turn red (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-red.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-red.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-pale.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Why you turn pale (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-pale.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-pale.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-sweat.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Only the drop that vanishes cools (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-sweat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-sweat.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-wet.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "The limit called wet bulb (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-wet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-wet.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-stroke.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "When it gets too hot (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-stroke.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-stroke.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-shock.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "The first minute (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-shock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-shock.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-dive.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "The seal in you (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-dive.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-dive.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-cold.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "When it gets too cold (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-cold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-cold.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-float.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Lying on the water (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-float.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-float.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-epsom.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Hundreds of kilos of salt (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-epsom.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-epsom.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-warm.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Neither warm nor cold (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-warm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-warm.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-breath.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Six breaths a minute (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-breath.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-breath.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-auto.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "Two reins (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-auto.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-auto.jpg"
+   ]
+  },
+  {
+   "path": "thermoroom-hrv.jpg",
+   "section": "Heat, Cold and Floating in the Body",
+   "subject": "What a watch can tell (one photograph, this subject only)",
+   "exhibit": "Heat, Cold and Floating in the Body",
+   "folder": "(site root)",
+   "filename": "thermoroom-hrv.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "thermoroom-hrv.jpg"
    ]
   },
   {

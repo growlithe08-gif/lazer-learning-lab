@@ -1,0 +1,51 @@
+{
+ "p": "tg",
+ "wing": [
+  11,
+  "Human Body, Mind & Medicine"
+ ],
+ "title": "Heat, Cold and Floating in the Body",
+ "desc": "Watch the blood move to the skin or away from it, see why damp heat is so hard to bear, find out how much of you floats and how the pulse follows the breath. For learning only, not medical advice.",
+ "lede": "Your inside stays at about 37 degrees, in the sauna and in the ice bath. Here you can watch what your body does for it.",
+ "notice": "To read and learn, not medical advice. The sliders show how things hang together. They do not tell you what is safe for you.",
+ "sections": [
+  [
+   "salt",
+   "How much of you floats?",
+   "",
+   "A person of the same density all over; in fact chest and legs differ."
+  ],
+  [
+   "beat",
+   "The pulse follows the breath",
+   "",
+   "A curve to show the idea. The real swing is different for everyone."
+  ],
+  [
+   "minute",
+   "Cold water, minute by minute",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try sweat, shock, float or breath",
+ "made": "The glass figure shows blood as dots; the real network is a thousand times finer. The wet-thermometer value is worked out for sea level.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "bodywork",
+   "Massage, Sauna and Floating"
+  ],
+  [
+   "fish-buoyancy",
+   "Why Fish Don’t Sink"
+  ],
+  [
+   "phase-transitions",
+   "Heat and Phase Transitions"
+  ]
+ ],
+ "data": "thermo-room-data.js",
+ "scene": "room3d-bath.js",
+ "script": "thermo-room.js"
+}

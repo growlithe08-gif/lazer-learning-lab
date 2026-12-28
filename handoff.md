@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T74):** **Three of the briefs of 28 December:** housekeeping, the folder check in Photo Checker with the photo-staging script, and the security and licence brief. **Next in the queue:** banners with transparency (being drawn), the last fossil lengths, Bodywork with its companion, World Religions (three briefs), then wing 04.
+**Finished in this batch (T75):** **Massage, Sauna and Floating** and **Heat, Cold and Floating in the Body**, two new rooms in Wing 11, **and 138 room banners drawn again without a black box**. **Next in the queue:** World Religions (three briefs, one room in Wing 05), then wing 04.
 
 | Batch | What is done |
 |---|---|
@@ -54,6 +54,7 @@ A museum website for students and families that feels made by a professional stu
 | T72 | **The Largest Birds:** any two of 23 birds beside a person, wings on a bar, eggs, three rankings, the old tables, 16 cards and 1 person. **Bones, Air Sacs and Flight:** two breaths step by step, what a wing can carry, a loop over the waves, rod against tube, 13 cards and 3 people. |
 | T73 | **The Largest Fish:** two of 21 fish in a tank with a diver, a mouth, a column of depths, rivers, extinct giants, three rankings, the old table, 18 cards and 2 people. **Why Fish Don’t Sink:** gas, oil or jelly at any depth, how fast a shark must swim, a ladder of pressure, 15 cards and 5 people. |
 | T74 | **Photo Checker:** a folder on your own computer compared with 18,336 slots. **Staging script** for open-licence photographs. **Security header** without inline scripts, contact address, 213 links, credits. |
+| T75 | **Massage, Sauna and Floating:** seventeen practices, any two side by side with tradition and studies apart, a filter by kind and result, four visits step by step, 15 cards and 7 people. **Heat, Cold and Floating in the Body:** blood and sweat in any climate, how much of you floats, pulse and breath, cold water minute by minute, 15 cards and 3 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -96,6 +97,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **148 banners:** the brief expects about 148 without transparency; 138 were found.
 - **World Religions:** three briefs speak of the existing room. There is none yet; an older brief asked for it. It will be a new room in Wing 05, World and Cultures.
 - **Zip name:** the housekeeping brief asks for a zip T70. That number was taken; the zip gets the newest number.
+- **What studies found:** the brief wants what studies support for every entry. For abhyanga, lomilomi, hammam, sentō and both kinds of yoga the pages read name no study, so that line is left out there.
+- **The page on abhyanga** carries a warning about its accuracy. Only what it says about the tradition is used.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -437,7 +440,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: housekeeping, photo tools and security (T74)
+### Latest batch: massage, sauna, floating and the body; banners (T75)
+- **Medical words:** both rooms describe, they do not advise. A physician has not read them.
+- **The curve of pulse and breath** shows the idea; only its highest point, about six breaths a minute, comes from papers.
+- **Read only in a page summary, not word for word:** the link between sauna and heart, who should avoid massage, what the US medicines agency says about cold chambers.
+- **Indonesian pijat** has no article of its own that could be read. The card speaks of urut in Singapore and Malaysia.
+
+### housekeeping, photo tools and security (T74)
 - **These technical checks do not replace legal advice** under Singapore's PDPA or on copyright.
 - **Outside connections kept** in the header, although the brief wants none: World Bank (atlas comparison), Wikipedia (Dictionary, Gallery) and jsDelivr (circuit outlines). Without them those features stop. Say so if they should go.
 - **Staging script:** downloads were tested only with made-up files; here the picture server cannot be reached.
@@ -736,6 +745,7 @@ None are half-finished.
 - **Birds:** `wild-largest-birds.html`, `bigbird-room.js`, `bigbird-room-data.js`, table data `wild-largest-birds-data.js`; `bird-flight-bones.html`, `flight-room.js`, `flight-room-data.js`; halls `room3d-birds.js`. Pictures `assets/bigbird/`, `assets/flightroom/`; slots `<name>-<id>.jpg`.
 - **Fish:** `wild-largest-fish.html`, `bigfish-room.js`, `bigfish-room-data.js`, table data `wild-largest-fish-data.js`; `fish-buoyancy.html`, `float-room.js`, `float-room-data.js`; halls and fish models `room3d-fish.js` (`R3.fishModel`, twelve plans). Pictures `assets/bigfish/`, `assets/floatroom/`; slots `<name>-<id>.jpg`.
 - **Photo tools:** `photo-folder-scan.js`, `photo-folder-scan.css`, `scripts/t54/stage_open_photos.py`, `scripts/t54/slot_qids.cjs`, `qa/slot-qids.json`, `photo-credits.js`, `photo-credits-data.js`. **Security:** `_headers`, `netlify.toml`, `lll-security.js`, `page-*.js`, `netlify/functions/beam.mjs`, `qa/check-inline-scripts.py`.
+- **Bathhouse:** `bodywork.html`, `bath-room.js`, `bath-room-data.js`; `heat-cold-float.html`, `thermo-room.js`, `thermo-room-data.js`; halls `room3d-bath.js`; wrapping tables `room-tables.css`. Pictures `assets/bathroom/`, `assets/thermoroom/`; slots `<name>-<id>.jpg`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -807,25 +817,19 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Contact:** `lazerlearninglab@gmail.com` on the policy page.
-- **Constitutions in Force:** 213 names lead to articles, each title checked. The acts of the Cocos Islands and of Christmas Island have no article; they lead to the territories.
-- **Photo Checker:** the older small folder scan was replaced by a full one: matched, not used, wrong case or ending, missing; previews, search, CSV and text report.
-- **`scripts/t54/stage_open_photos.py`:** candidates with an open licence go into `staging-photos/` (not in git, not in the zip). Default is a dry run. 1,818 of 18,336 slots are tied to a Wikidata entry with certainty (`qa/slot-qids.json`); the others are never guessed.
-- **Security header:** scripts from this site only. 34 script blocks moved from pages into `page-*.js`, 49 picture handlers replaced by `data-fail` words (`lll-security.js`), one hidden run-from-text in the comparison tool removed.
-- **Beam function:** 16 KB limit, 429 with a window for each address, 405 names the allowed method. Beam stays offline (`BEAM_SERVER_URL` empty).
-- **Licences:** the policy page names HYG, ATNF, McGill, PALEOMAP, Wikidata, openfootball, michelin-my-maps, Natural Earth and all ten typefaces.
+- **Two new rooms** (see T75 above): 30 picture cards, two lines in What's New, a notice at the top and the bottom of both pages and on the plaques.
+- **138 banners** in `assets/t16/room/` have a transparent ground now; every corner was checked by script. All 345 banners of rooms are transparent.
+- **Double values** from the list of conflicts now stand in the cards themselves: moissanite, diamond's fire and conductivity, Patagotitan, Paraceratherium, California condor.
 
 ## What was checked
-All on 28 Dec 2026, for the rooms of T74 (earlier batches passed the same list).
+All on 28 Dec 2026, for the rooms of T75 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **New gate** `qa/check-inline-scripts.py`, part of `rebuild_all.py --checks`.
-- **Beam function:** 17 cases, all as expected.
-- **Staging script:** a mock run with 16 cases (licences, flags, SVG, 429, resume, no overwriting) and one real dry run: 8 fish looked at, 7 would be saved.
-- **Living people:** 2,218 cards read by script, 101 of living people, no sentence about an accusation or scandal among them.
+- **Sums** tried against known values: a wet thermometer at 20 °C and 50 % shows 13.8 °C.
+- **Every banner:** 720 by 480, alpha channel, four clear corners.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 353 pages after T73 at both widths, 0 problems; all gates passed.
-- **Every page after T74:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 353 pages after T74, tested under the new security header, 0 problems.
+- **Every page after T75:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -837,7 +841,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** `qa/briefs/2026-12-28-bodywork-religions-housekeeping-briefs.md`; the Bodywork brief is line 3.
+0. **Start here:** World Religions: titles in `qa/religions/titles.txt`, introductions read by `scripts/t54/fetch_religions.py` into `qa/religions/intro.json`.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

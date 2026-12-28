@@ -75,6 +75,8 @@ R=[
  (r'^bird-flight-bones\.html','Keeper of the Air','steel-blue coat, a white scarf and a bellows','scarf','#4a6a80','#f4f4ee','pointer'),
  (r'^wild-largest-fish\.html','Keeper of the Tank','deep-sea blue coat, goggles and a net','goggles','#1c3a6a','#8ab8cc','pointer'),
  (r'^fish-buoyancy\.html','Keeper of the Balance','sea-green coat, goggles and a flask','goggles','#2a6a64','#ffd878','flask'),
+ (r'^bodywork\.html','Keeper of the Bathhouse','cream linen coat, a brass star and a wooden ladle','star','#c8a878','#4a7a80','pointer'),
+ (r'^heat-cold-float\.html','Keeper of the Balance','moss-green coat, a brass star and a thermometer','star','#5a7048','#d86a4a','flask'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),
