@@ -1,0 +1,58 @@
+{
+ "p": "cm",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Camouflage, Mimicry and Warning Signals",
+ "desc": "Hide four animals on leaves, bark, sand or coral, find a moth on a tree, follow a hundred years of soot, and see why harmless flies wear the stripes of wasps.",
+ "lede": "Some animals do everything not to be seen. Others shout. And some shout a lie. Who does what, and does it work?",
+ "sections": [
+  [
+   "seek",
+   "Find the moth",
+   "You are the bird.",
+   "Your clicks stay in this browser and are not saved."
+  ],
+  [
+   "soot",
+   "A hundred years of soot",
+   "How strongly must birds choose for the trees of Manchester?",
+   "One gene, black is dominant, one generation a year. The start is a guess: 2 black moths in 10,000."
+  ],
+  [
+   "shade",
+   "Painting against the light",
+   "Light from above, coat from below.",
+   ""
+  ],
+  [
+   "fake",
+   "How many fakes are too many?",
+   "Wasps sting, hoverflies do not. Blue frames mark the flies.",
+   "A toy curve: a sting is taken as three times as bad as a meal is good."
+  ],
+  [
+   "sum",
+   "The sum of Fritz Müller",
+   "Two poisonous kinds, one look. Who gains?",
+   "His formula of 1879. Both kinds are taken as equally bad to eat."
+  ]
+ ],
+ "find": "Try zebra, wasp, octopus or Bates",
+ "made": "The four animals on the bench are made of blobs in the colours of the ground. How easily they are seen is our own simple score, not a measurement.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "animals-az",
+   "Animals A–Z"
+  ],
+  [
+   "animal-locomotion",
+   "How Animals Move"
+  ]
+ ],
+ "data": "camo-sums.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"camo-room-data.js",
+ "scene": "room3d-camo.js",
+ "script": "camo-room.js"
+}

@@ -66,3 +66,6 @@
 .rg-table td a{color:#7fe9ff}
 .rg-table small{opacity:.7}
 .st-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* the status chip keeps dark letters inside a card link (contrast) */
+.az-cardlink span.az-st{color:#071018}.az-cardlink span.az-st-ex,.az-cardlink span.az-st-ew{color:#fff}.az-tab small{opacity:1;color:inherit}
+.az-tab[aria-pressed=true] small{color:#fff!important}

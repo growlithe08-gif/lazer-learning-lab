@@ -450,6 +450,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A running belt with a horse whose feet leave coloured prints, a gibbon under a branch, three swimmers in a tank, four pairs of wings and a kangaroo.",
     youWill: ["Change a horse from walk to gallop", "Read the speed of a dinosaur from its tracks", "Compare eleven pairs of wings"]
   },
+  "animals-az.html": {
+    wing: 3, title: "Animals A–Z",
+    summary: "A round gallery with 26 letter alcoves, a living toy animal in each, a turning stage in the middle and a finder for 2,720 animals.",
+    youWill: ["Meet one animal for every letter", "Search by Latin name", "Filter by class, home and Red List"]
+  },
+  "animal-camouflage.html": {
+    wing: 3, title: "Camouflage, Mimicry and Warning Signals",
+    summary: "A bench on which four animals vanish into leaves, bark, sand or coral, two gazelles under a lamp, a ring of butterflies, a poison frog and a cuttlefish that changes its skin.",
+    youWill: ["Hide four animals", "Find a moth on a tree", "Follow a hundred years of soot"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

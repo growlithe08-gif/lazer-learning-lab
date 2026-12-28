@@ -59,6 +59,8 @@ R=[
  (r'^ore-deposits\.html','Keeper of the Ores',"dark green coat, compass and a miner's hammer",'compass','#2f5a48','#e8b84a','wrench'),
  (r'^wildlife-institute\.html','Keeper of the Herds','olive field jacket, compass and a notebook','compass','#5a6a3a','#d8b46a','book'),
  (r'^animal-locomotion\.html','Keeper of the Stride','warm brown waistcoat, goggles and a stopwatch','goggles','#7a4a30','#e8c878','stopwatch'),
+ (r'^animals-az\.html','Zoo Ranger','ranger shirt, wide hat and binoculars','safari','#6b7f3a','#d8c690','binoculars'),
+ (r'^animal-camouflage\.html','Keeper of the Disguises','mottled green cloak, goggles and a hand lens','goggles','#4a5a34','#c8a860','flask'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T14:33:47.000Z",
+ "generatedAt": "2026-12-28T14:56:42.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18063,
+  "required": 18114,
   "found": 0,
-  "missing": 18063,
+  "missing": 18114,
   "invalid": 0,
   "planned": 0
  },
@@ -43,6 +43,13 @@
    "total": 859,
    "found": 0,
    "missing": 859,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Animals A–Z": {
+   "total": 26,
+   "found": 0,
+   "missing": 26,
    "invalid": 0,
    "planned": 0
   },
@@ -85,6 +92,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Camouflage, Mimicry and Warning Signals": {
+   "total": 25,
+   "found": 0,
+   "missing": 25,
    "invalid": 0,
    "planned": 0
   },
@@ -226033,6 +226047,669 @@
    "status": "missing",
    "acceptedPaths": [
     "motion-load.jpg"
+   ]
+  },
+  {
+   "path": "azroom-axolotl.jpg",
+   "section": "Animals A–Z",
+   "subject": "Axolotl (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-axolotl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-axolotl.jpg"
+   ]
+  },
+  {
+   "path": "azroom-camel.jpg",
+   "section": "Animals A–Z",
+   "subject": "Bactrian camel (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-camel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-camel.jpg"
+   ]
+  },
+  {
+   "path": "azroom-capybara.jpg",
+   "section": "Animals A–Z",
+   "subject": "Capybara (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-capybara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-capybara.jpg"
+   ]
+  },
+  {
+   "path": "azroom-dugong.jpg",
+   "section": "Animals A–Z",
+   "subject": "Dugong (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-dugong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-dugong.jpg"
+   ]
+  },
+  {
+   "path": "azroom-penguin.jpg",
+   "section": "Animals A–Z",
+   "subject": "Emperor penguin (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-penguin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-penguin.jpg"
+   ]
+  },
+  {
+   "path": "azroom-fossa.jpg",
+   "section": "Animals A–Z",
+   "subject": "Fossa (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-fossa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-fossa.jpg"
+   ]
+  },
+  {
+   "path": "azroom-gharial.jpg",
+   "section": "Animals A–Z",
+   "subject": "Gharial (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-gharial.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-gharial.jpg"
+   ]
+  },
+  {
+   "path": "azroom-hoopoe.jpg",
+   "section": "Animals A–Z",
+   "subject": "Hoopoe (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-hoopoe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-hoopoe.jpg"
+   ]
+  },
+  {
+   "path": "azroom-indri.jpg",
+   "section": "Animals A–Z",
+   "subject": "Indri (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-indri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-indri.jpg"
+   ]
+  },
+  {
+   "path": "azroom-jaguar.jpg",
+   "section": "Animals A–Z",
+   "subject": "Jaguar (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-jaguar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-jaguar.jpg"
+   ]
+  },
+  {
+   "path": "azroom-komodo.jpg",
+   "section": "Animals A–Z",
+   "subject": "Komodo dragon (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-komodo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-komodo.jpg"
+   ]
+  },
+  {
+   "path": "azroom-leatherback.jpg",
+   "section": "Animals A–Z",
+   "subject": "Leatherback sea turtle (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-leatherback.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-leatherback.jpg"
+   ]
+  },
+  {
+   "path": "azroom-markhor.jpg",
+   "section": "Animals A–Z",
+   "subject": "Markhor (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-markhor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-markhor.jpg"
+   ]
+  },
+  {
+   "path": "azroom-narwhal.jpg",
+   "section": "Animals A–Z",
+   "subject": "Narwhal (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-narwhal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-narwhal.jpg"
+   ]
+  },
+  {
+   "path": "azroom-okapi.jpg",
+   "section": "Animals A–Z",
+   "subject": "Okapi (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-okapi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-okapi.jpg"
+   ]
+  },
+  {
+   "path": "azroom-platypus.jpg",
+   "section": "Animals A–Z",
+   "subject": "Platypus (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-platypus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-platypus.jpg"
+   ]
+  },
+  {
+   "path": "azroom-quokka.jpg",
+   "section": "Animals A–Z",
+   "subject": "Quokka (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-quokka.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-quokka.jpg"
+   ]
+  },
+  {
+   "path": "azroom-redpanda.jpg",
+   "section": "Animals A–Z",
+   "subject": "Red panda (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-redpanda.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-redpanda.jpg"
+   ]
+  },
+  {
+   "path": "azroom-snowleopard.jpg",
+   "section": "Animals A–Z",
+   "subject": "Snow leopard (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-snowleopard.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-snowleopard.jpg"
+   ]
+  },
+  {
+   "path": "azroom-tuatara.jpg",
+   "section": "Animals A–Z",
+   "subject": "Tuatara (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-tuatara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-tuatara.jpg"
+   ]
+  },
+  {
+   "path": "azroom-uakari.jpg",
+   "section": "Animals A–Z",
+   "subject": "Uakari (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-uakari.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-uakari.jpg"
+   ]
+  },
+  {
+   "path": "azroom-vicuna.jpg",
+   "section": "Animals A–Z",
+   "subject": "Vicuña (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-vicuna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-vicuna.jpg"
+   ]
+  },
+  {
+   "path": "azroom-walrus.jpg",
+   "section": "Animals A–Z",
+   "subject": "Walrus (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-walrus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-walrus.jpg"
+   ]
+  },
+  {
+   "path": "azroom-xenopus.jpg",
+   "section": "Animals A–Z",
+   "subject": "Xenopus, the clawed frogs (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-xenopus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-xenopus.jpg"
+   ]
+  },
+  {
+   "path": "azroom-yak.jpg",
+   "section": "Animals A–Z",
+   "subject": "Yak (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-yak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-yak.jpg"
+   ]
+  },
+  {
+   "path": "azroom-zebra.jpg",
+   "section": "Animals A–Z",
+   "subject": "Zebra (one photograph, this subject only)",
+   "exhibit": "Animals A–Z",
+   "folder": "(site root)",
+   "filename": "azroom-zebra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "azroom-zebra.jpg"
+   ]
+  },
+  {
+   "path": "camo-blend.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Blending in (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-blend.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-blend.jpg"
+   ]
+  },
+  {
+   "path": "camo-breakup.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Breaking up the outline (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-breakup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-breakup.jpg"
+   ]
+  },
+  {
+   "path": "camo-shading.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Dark back, pale belly (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-shading.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-shading.jpg"
+   ]
+  },
+  {
+   "path": "camo-glow.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Hiding with light (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-glow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-glow.jpg"
+   ]
+  },
+  {
+   "path": "camo-glass.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Glass frogs (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-glass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-glass.jpg"
+   ]
+  },
+  {
+   "path": "camo-cuttle.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Cuttlefish (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-cuttle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-cuttle.jpg"
+   ]
+  },
+  {
+   "path": "camo-flounder.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Flounder (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-flounder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-flounder.jpg"
+   ]
+  },
+  {
+   "path": "camo-dragon.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Leafy seadragon (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-dragon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-dragon.jpg"
+   ]
+  },
+  {
+   "path": "camo-stick.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Stick insects (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-stick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-stick.jpg"
+   ]
+  },
+  {
+   "path": "camo-crab.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Decorator crabs (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-crab.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-crab.jpg"
+   ]
+  },
+  {
+   "path": "camo-hare.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Snowshoe hare (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-hare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-hare.jpg"
+   ]
+  },
+  {
+   "path": "camo-moth.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Peppered moth (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-moth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-moth.jpg"
+   ]
+  },
+  {
+   "path": "camo-zebra.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Why has the zebra stripes? (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-zebra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-zebra.jpg"
+   ]
+  },
+  {
+   "path": "camo-warning.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Warning colours (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-warning.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-warning.jpg"
+   ]
+  },
+  {
+   "path": "camo-frog.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Golden poison frog (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-frog.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-frog.jpg"
+   ]
+  },
+  {
+   "path": "camo-skunk.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Skunk (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-skunk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-skunk.jpg"
+   ]
+  },
+  {
+   "path": "camo-bates.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "The harmless one in disguise (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-bates.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-bates.jpg"
+   ]
+  },
+  {
+   "path": "camo-muller.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "One look for all (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-muller.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-muller.jpg"
+   ]
+  },
+  {
+   "path": "camo-heliconius.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Passion-vine butterflies (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-heliconius.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-heliconius.jpg"
+   ]
+  },
+  {
+   "path": "camo-viceroy.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Viceroy and monarch (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-viceroy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-viceroy.jpg"
+   ]
+  },
+  {
+   "path": "camo-coral.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Coral snakes (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-coral.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-coral.jpg"
+   ]
+  },
+  {
+   "path": "camo-hoverfly.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Hoverflies (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-hoverfly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-hoverfly.jpg"
+   ]
+  },
+  {
+   "path": "camo-octopus.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "Mimic octopus (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-octopus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-octopus.jpg"
+   ]
+  },
+  {
+   "path": "camo-eyes.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "False eyes (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-eyes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-eyes.jpg"
+   ]
+  },
+  {
+   "path": "camo-lure.jpg",
+   "section": "Camouflage, Mimicry and Warning Signals",
+   "subject": "The hunter in disguise (one photograph, this subject only)",
+   "exhibit": "Camouflage, Mimicry and Warning Signals",
+   "folder": "(site root)",
+   "filename": "camo-lure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "camo-lure.jpg"
    ]
   },
   {

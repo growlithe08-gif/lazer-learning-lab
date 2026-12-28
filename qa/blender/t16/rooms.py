@@ -151,6 +151,8 @@ T(r'^superfluidity', [F.pedestal], [F.flask, F.telescope, F.chalkboard], [F.fram
 T(r'^ore-deposits', [F.pedestal], [F.globe, F.ladle, F.lamp], [F.frame]),
 T(r'^wildlife-institute', [F.pedestal], [F.globe, F.case, F.chart], [F.frame]),
 T(r'^animal-locomotion', [F.pedestal], [F.chart, F.frame, F.chalkboard], [F.frame]),
+T(r'^animals-az', [F.pedestal], [F.globe, F.book, F.case], [F.frame]),
+T(r'^animal-camouflage', [F.pedestal], [F.frame, F.globe, F.case], [F.frame]),
 T(r'^failed-experiments', [F.flask], [F.bulb, F.chalkboard, F.case], [F.frame]),
 T(r'^allotropes-lattices', [F.periodic], [F.flask, F.case, F.bulb], [F.frame]),
 T(r'^phys-hardness', [F.mountain], [F.wrench, F.flask, F.case], [F.frame]),

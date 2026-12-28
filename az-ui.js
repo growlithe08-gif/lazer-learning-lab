@@ -12,7 +12,6 @@
   var ROWS = A.rows, BYSLUG = {}, LETTERS = {}, LOADED = {}, CB = {};
   ROWS.forEach(function (r) { BYSLUG[r[0]] = r; var L = r[1].charAt(0).toLowerCase(); (LETTERS[L] = LETTERS[L] || []).push(r); });
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var NYS = '<span class="az-nys">Not in the A–Z dataset</span>';
   var SRC = { c: ['Lab-curated', 'Written by the Lab from general reference knowledge. Not individually cited yet.'], f: ['Field Guide', 'Taken from the Field Guide Zoo row for this species.'], g: ['Group estimate', 'Typical for the animal’s group, not a measurement of this species.'], n: ['No record', 'The Lab has not found a published figure for this animal.'], sp: ['Species-level IUCN', 'IUCN Red List category of the parent species, as recorded on Wikidata with an IUCN Red List reference; read 18 December 2026. Wikidata gives no separate category for this subspecies.'], z: ['Wikidata, unreferenced', 'Category recorded on Wikidata for this exact name without an IUCN Red List reference; read 18 December 2026.'], w: ['IUCN via Wikidata', 'IUCN Red List category as recorded on Wikidata with an IUCN Red List reference; read 11 December 2026.'], p: ['IUCN via Wikipedia', 'IUCN Red List category as given in the species\u2019 Wikipedia article, whose taxobox cites the named Red List assessment; read 14 December 2026.'], x: ['IUCN via Wikidata', 'IUCN Red List category recorded on Wikidata for this exact scientific name, with an IUCN Red List reference; read 16 December 2026.'], y: ['IUCN via Wikipedia', 'IUCN Red List category in the taxobox of the Wikipedia article for this exact scientific name, which cites the Red List; read 16 December 2026.'], q: ['Checked: none on record', 'Checked on 16 and 18 December 2026: neither Wikidata nor the English Wikipedia taxobox gives a Red List category for this exact name. Many insects, spiders, domestic forms, hybrids and subspecies have never been assessed; the Lab does not borrow a parent species\u2019 category.'], gt: ['Group-level taxon', 'This entry is a genus, family or larger group. Its species carry different Red List categories, so no single category applies.'] };
   var STC = { 'Least Concern': 'lc', 'Near Threatened': 'nt', 'Vulnerable': 'vu', 'Endangered': 'en', 'Critically Endangered': 'cr', 'Extinct': 'ex', 'Extinct in the Wild': 'ew', 'Data Deficient': 'dd', 'Not Evaluated': 'ne', 'Domesticated (not assessed)': 'dom', 'Varies by species': 'ne', 'No Red List category on record': 'ne', 'Hybrid (not assessed)': 'dom', 'Not applicable (not a species)': 'ne', 'Not applicable (single-celled organism)': 'ne' };
   var ZONES = ['Tropical Rainforest', 'African Savanna & Grassland', 'Polar Tundra', 'Coral Reef & Deep Ocean Aquarium', 'Temperate Woodland', 'Arid Desert & Scrubland', 'Alpine & Cloud Forest', 'Mangroves & Freshwater Wetlands', 'Nocturnal Cavern', 'Temperate Grasslands & Steppe', 'Boreal Forest & Taiga', 'Mediterranean Scrub', 'Freshwater Rivers & Lakes', 'Dog Lane', 'Cat & Pet Corner', 'Farmyard', 'Prehistoric Valley', 'Insect & Arachnid House', 'Reptile House', 'Freshwater Aquarium Hall'];
@@ -55,10 +54,9 @@
 
   /* ---------- profile ---------- */
   function badge(k) { var s = SRC[k] || SRC.n; return '<span class="az-src az-src-' + k + '" title="' + esc(s[1]) + '">' + s[0] + '</span>'; }
-  function val(v, src) { return !v ? NYS : esc(v); }
-  function row(label, v, k) { return '<div class="az-r"><dt>' + label + '</dt><dd>' + val(v, k) + ' ' + (v ? badge(k) : '') + '</dd></div>'; }
+  function row(label, v, k) { return v ? '<div class="az-r"><dt>' + label + '</dt><dd>' + esc(v) + ' ' + badge(k) + '</dd></div>' : ''; } /* a field without a value is left out */
   function statusChip(r) {
-    var st = r.st, k = STC[st] || 'ne'; if (!st) return NYS;
+    var st = r.st, k = STC[st] || 'ne'; if (!st) return '';
     return '<span class="az-st az-st-' + k + '">' + esc(st) + '</span>';
   }
   function overview(r) {
@@ -71,7 +69,7 @@
     return s;
   }
   function countriesBlock(r) {
-    if (!r.c || !r.c.length) return '<p class="az-muted">Range: not mapped. The Lab holds no country list for this animal, so there is no highlighted map.</p>';
+    if (!r.c || !r.c.length) return '';
     var n = r.c.length, wide = n > 90;
     var h = '<h3>' + (wide ? 'Found worldwide' : 'Found in ' + n + ' ' + (n === 1 ? 'country' : 'countries')) + ' ' + badge(r.src.c) + '</h3>';
     if (!wide) h += '<ul class="az-chips">' + r.c.map(function (c) { return '<li><span class="az-fl" aria-hidden="true">' + flag(c) + '</span> ' + esc(cname(c)) + '</li>'; }).join('') + '</ul>';
@@ -88,17 +86,17 @@
     h += '<header class="az-ph"><span class="az-kick">' + esc(r.lb) + '</span><h1 class="az-h1">' + esc(r.n) + '</h1><p class="az-sub">' + esc(r.t) + '</p></header>';
     h += '<p class="az-ov">' + overview(r) + '</p>';
     h += '<section class="az-card" aria-label="Quick facts"><dl class="az-facts">';
-    h += '<div class="az-r"><dt>Also known as</dt><dd>' + (r.a && r.a.length ? esc(r.a.join(', ')) + ' ' + badge('c') : NYS) + '</dd></div>';
+    if (r.a && r.a.length) h += '<div class="az-r"><dt>Also known as</dt><dd>' + esc(r.a.join(', ')) + ' ' + badge('c') + '</dd></div>';
     h += row('Diet', r.d, r.src.d);
     h += row('Activity', r.ac, r.src.ac);
     h += row('Lifespan', r.l, r.src.l);
     h += row('Weight', r.w, r.src.w);
-    h += '<div class="az-r"><dt>Status</dt><dd>' + statusChip(r) + ' ' + (r.st ? badge(r.src.st) + (r.ie ? ' <small class="az-muted">' + esc(r.ie) + '</small>' : '') : '') + '</dd></div>';
+    if (r.st) h += '<div class="az-r"><dt>Status</dt><dd>' + statusChip(r) + ' ' + badge(r.src.st) + (r.ie ? ' <small class="az-muted">' + esc(r.ie) + '</small>' : '') + '</dd></div>';
     h += row('Scientific name', r.sc, r.src.sc);
     if (z) h += '<div class="az-r"><dt>Zoo enclosure</dt><dd>' + esc(z) + ' <a class="az-zoo" href="animals.html#station-zoo" data-zoo="' + esc(r.s) + '">Find it in the walkable zoo</a></dd></div>';
     h += '</dl></section>';
-    h += '<section class="az-did"><h3>Did you know?</h3><p>' + esc(r.y) + (r.src.y === 'g' ? ' <span class="az-muted">(about the group)</span>' : '') + ' ' + (r.src.y !== 'n' ? badge(r.src.y) : '') + '</p></section>';
-    h += '<section class="az-where">' + countriesBlock(r) + '</section>';
+    if (r.y) h += '<section class="az-did"><h3>Did you know?</h3><p>' + esc(r.y) + (r.src.y === 'g' ? ' <span class="az-muted">(about the group)</span>' : '') + ' ' + (r.src.y !== 'n' ? badge(r.src.y) : '') + '</p></section>';
+    if (r.c && r.c.length) h += '<section class="az-where">' + countriesBlock(r) + '</section>';
     h += '<p class="az-legend">Labels: ' + badge('f') + ' ' + badge('c') + ' ' + badge('g') + ' ' + badge('n') + ' Group estimates and curated values have not been checked against a citation yet. See the <a href="policy.html#editorial-standard">editorial standard</a>.</p>';
     h += '</article>';
     return h;

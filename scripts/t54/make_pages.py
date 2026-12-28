@@ -7,7 +7,7 @@ for n in sys.argv[1:]:
     s=s.replace('failed-experiments.html',n+'.html').replace('Failed Experiments and Null Results',E(c['title']))
     d=re.search(r'name="description" content="([^"]*)"',s)[1];s=s.replace(d,html.escape(c['desc']))
     sec=[]
-    for i,(sid,h,lead,note) in enumerate(c['sections']):
+    for i,(sid,h,lead,note) in enumerate(x[:4] for x in c['sections']):
         assert sid not in 'build find list count kinds stage panel history debates made card src canvas'.split(),'section id already used by the page: '+sid
         k=['one','two','three','four','five','six','seven'][i]
         sec.append('<section class="qr-card-box" id="%s-%s" aria-labelledby="%s-h%d"><h2 id="%s-h%d">%s</h2><p class="qr-lead" id="%s-s%d">%s</p><div id="%s-%s"></div>%s</section>'%(p,k,p,i+1,p,i+1,E(h),p,i+1,E(lead),p,sid,'<p class="qr-small">%s</p>'%E(note) if note else ''))
@@ -30,6 +30,9 @@ for n in sys.argv[1:]:
     a=s.index('<h1>');b=s.index('</div></main>');s=s[:a]+main+s[b:]
     s=s.replace('<script defer src="nulls-data.js"></script>','<script defer src="%s"></script>'%c['data']).replace('<script defer src="room3d-nulls.js"></script><script defer src="failed-experiments.js"></script>','<script defer src="room3d-mathhall.js"></script><script defer src="%s"></script><script defer src="room-math-kit.js"></script><script defer src="%s"></script>'%(c['scene'],c['script']))
     if c.get('comp'): z='<script defer src="%s"></script>'%c['script'];assert z in s;s=s.replace('</head>','<link rel="stylesheet" href="lll-arena.css"></head>',1).replace(z,z+'<script defer src="competition-room.js"></script><script defer src="sports-rulebook.js"></script>',1)
+    for a in c.get('mount',[]): # [section, id of an older tool]: the older tool keeps its own id
+        z='<div id="%s-%s"></div>'%(p,a[0]);assert z in s;s=s.replace(z,'<div id="%s"></div>'%a[1])
+    for a in c.get('css',[]): s=s.replace('</head>','<link rel="stylesheet" href="%s"></head>'%a,1)
     if c.get('wing'):
         w,wn=c['wing'];wn=E(wn);s=s.replace('data-lab-wing="02"','data-lab-wing="%02d"'%w);s=re.sub(r'<a class="lll-wing-label".*?</a>','<a class="lll-wing-label" href="wing-experiences.html?wing=%d" aria-label="Wing %02d · %s"><b>%02d</b><span>WING · %s</span></a>'%(w,w,wn,w,wn),s,count=1,flags=re.S)
     assert 'nulls' not in s and 'nx-' not in s,n

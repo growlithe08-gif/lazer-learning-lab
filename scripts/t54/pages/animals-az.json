@@ -1,0 +1,53 @@
+{
+ "p": "ag",
+ "wing": [
+  3,
+  "Wildlife, Fossils & Natural History"
+ ],
+ "title": "Animals A–Z",
+ "desc": "A round gallery with a living toy animal for every letter, and a finder for 2,720 animals: by everyday name, Latin name, class, home and Red List status, each with its own profile and map.",
+ "lede": "Twenty-six alcoves, one animal each, and 2,694 more behind them. Which letter is yours?",
+ "sections": [
+  [
+   "finder",
+   "Find an animal",
+   "Search everyday names and Latin ones, or pick a letter. Every animal has a profile with quick facts and a world map, and an enclosure in the walkable zoo.",
+   "The home is the usual one of the animal's group. Red List words come from Wikidata, with the edition named in the profile."
+  ],
+  [
+   "sizes",
+   "Twenty-four in order of weight",
+   "From the hoopoe to the walrus.",
+   "Every tenfold adds the same length. Bars run from light to heavy adults."
+  ]
+ ],
+ "mount": [
+  [
+   "finder",
+   "az-index"
+  ]
+ ],
+ "css": [
+  "az.css"
+ ],
+ "find": "Try yak, turtle or Panthera",
+ "made": "All animals are shown at about the same size. A few come from the same building plan, so the markhor is still missing the twist in its horns.",
+ "read": "28 December 2026; names of the index 9 December 2026",
+ "next": [
+  [
+   "animals",
+   "The walkable zoo"
+  ],
+  [
+   "wildlife-institute",
+   "Conservation Pavilion"
+  ],
+  [
+   "animal-camouflage",
+   "Camouflage, Mimicry and Warning Signals"
+  ]
+ ],
+ "data": "world-map-data.js\"></script><script defer src=\"az-index.js\"></script><script defer src=\"az-ui.js\"></script><script defer src=\"az-pages.js\"></script><script defer src=\"lll-creature3d.js\"></script><script defer src=\"az-room-data.js",
+ "scene": "room3d-azhall.js",
+ "script": "az-room.js"
+}

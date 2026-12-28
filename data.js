@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Animals A–Z is now a round gallery with 26 letter alcoves and an animal in each. The finder for all 2,720 animals also knows Latin names and sorts by class, home and Red List status. Profiles leave out what is not known. Models are toy-style and not 1:1 with real life.",
+      "Camouflage, Mimicry and Warning Signals is new in the wildlife wing: hide animals on four kinds of ground, find the moth like a hungry bird, follow the black moths of Manchester, paint against the light and count how many fakes a warning can bear. With 25 cards and 7 people.",
       "The Wildlife Institute has a Conservation Pavilion next to the walkable zoo: ten herds year by year, a test for the Red List, a forest cut into pieces, frogs to count by marking them, and few founders over many generations. With 24 cards. Models are toy-style and not 1:1 with real life.",
       "How Animals Move is new in the wildlife wing: a running belt on which each foot leaves its colour, five gaits, walking on the Moon, dinosaur tracks, eleven measured pairs of wings, swimmers and a swinging gibbon. With 21 cards and 6 people.",
       "Elements in Earth's Crust is rebuilt as a gallery of granite and brass: count nine elements by weight, by number and by room, compare land and sea floor, link silicon and oxygen into chains, sheets and frames, and see the metals of a cubic metre of rock to scale. With 32 cards and 7 people. Models are toy-style and not 1:1 with real life.",

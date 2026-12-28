@@ -14,6 +14,7 @@ window.LLL_ROOM_HOOKS = {
 "anatomy.html": "An adult human skeleton has 206 bones, and a newborn has more. Where do the extra bones go?",
 "animal.html": "Every species has a scientific name in two parts, a system Carl Linnaeus made standard in the 1750s. What does this animal's name tell you?",
 "animal-atlas.html": "Some animals live on a single island and nowhere else on Earth. Which species are found in only one country?",
+"animal-camouflage.html": "A fly without a sting wears the stripes of a wasp. How long does that work?",
 "animal-locomotion.html": "A giraffe can walk and gallop. What can it not do?",
 "animals.html": "The blue whale is the largest animal alive today. Which animals hold the other records for size, speed and bite?",
 "animals-az.html": "Scientists have formally described more than a million animal species, most of them insects. How many can you name from A to Z?",

@@ -1460,5 +1460,73 @@
   "news": [
    "How Animals Move is new in the wildlife wing: a running belt on which each foot leaves its colour, five gaits, walking on the Moon, dinosaur tracks, eleven measured pairs of wings, swimmers and a swinging gibbon. With 21 cards and 6 people."
   ]
+ },
+ {
+  "f": "animals-az",
+  "wing": 3,
+  "after": "animal-locomotion",
+  "cast": [
+   "Zoo Ranger",
+   "ranger shirt, wide hat and binoculars",
+   "safari",
+   "#6b7f3a",
+   "#d8c690",
+   "binoculars"
+  ],
+  "title": "Animals A–Z",
+  "data": "az-room-data.js",
+  "script": "az-room.js",
+  "var": "LLL_AZROOM",
+  "slot": "azroom",
+  "hook": "Q has only eight animals, S has 283. Which letter is yours?",
+  "sum": "A round gallery with 26 letter alcoves, a living toy animal in each, a turning stage in the middle and a finder for 2,720 animals.",
+  "will": [
+   "Meet one animal for every letter",
+   "Search by Latin name",
+   "Filter by class, home and Red List"
+  ],
+  "art": [
+   "pedestal",
+   "globe",
+   "book",
+   "case"
+  ],
+  "news": [
+   "Animals A–Z is now a round gallery with 26 letter alcoves and an animal in each. The finder for all 2,720 animals also knows Latin names and sorts by class, home and Red List status. Profiles leave out what is not known. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "animal-camouflage",
+  "wing": 3,
+  "after": "animals-az",
+  "cast": [
+   "Keeper of the Disguises",
+   "mottled green cloak, goggles and a hand lens",
+   "goggles",
+   "#4a5a34",
+   "#c8a860",
+   "flask"
+  ],
+  "title": "Camouflage, Mimicry and Warning Signals",
+  "data": "camo-room-data.js",
+  "script": "camo-room.js",
+  "var": "LLL_CAMO",
+  "slot": "camo",
+  "hook": "A fly without a sting wears the stripes of a wasp. How long does that work?",
+  "sum": "A bench on which four animals vanish into leaves, bark, sand or coral, two gazelles under a lamp, a ring of butterflies, a poison frog and a cuttlefish that changes its skin.",
+  "will": [
+   "Hide four animals",
+   "Find a moth on a tree",
+   "Follow a hundred years of soot"
+  ],
+  "art": [
+   "pedestal",
+   "frame",
+   "globe",
+   "case"
+  ],
+  "news": [
+   "Camouflage, Mimicry and Warning Signals is new in the wildlife wing: hide animals on four kinds of ground, find the moth like a hungry bird, follow the black moths of Manchester, paint against the light and count how many fakes a warning can bear. With 25 cards and 7 people."
+  ]
  }
 ]
