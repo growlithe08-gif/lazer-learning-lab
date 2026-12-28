@@ -1072,5 +1072,69 @@
   "news": [
    "Cloud Chambers, Bubble Chambers and Particle Detectors is new next to the Particle Zoo: bend a track in a magnet, see which layer stops which particle, solve mystery tracks, wind a spiral of bubbles and light a ring of blue. With 20 cards and 12 people."
   ]
+ },
+ {
+  "f": "phys-si-units",
+  "cast": [
+   "Keeper of the Standards",
+   "grey suit, white gloves and a small platinum weight",
+   "none",
+   "#3a4250",
+   "#d8b46a",
+   "book"
+  ],
+  "title": "Units of Measurement",
+  "data": "si-room-data.js",
+  "script": "units-room.js",
+  "var": "LLL_SI",
+  "slot": "si",
+  "hook": "For 130 years one lump of metal near Paris was the kilogram. What decides now?",
+  "sum": "A round limestone vault with the Kibble balance in the middle and seven plinths around it: the old kilogram under its bell jars, an atomic clock, running light, counted electrons, a gas ball, a silicon ball and two lights.",
+  "will": [
+   "Follow the threads from constants to units",
+   "Take any unit apart",
+   "Weigh with electricity"
+  ],
+  "art": [
+   "pedestal",
+   "case",
+   "hourglass",
+   "chart"
+  ],
+  "news": [
+   "Units of Measurement is rebuilt as a round vault of limestone and brass: the Kibble balance and seven plinths, a web that shows which constants each unit needs, a tool that takes any unit apart, all 24 prefixes, 22 cards and 10 people, up to the decision of October 2026 to end the leap second. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "dimensional-analysis",
+  "cast": [
+   "Checker of Sums",
+   "waistcoat, sleeves rolled up and two rulers",
+   "compass",
+   "#2f4a4a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Dimensional Analysis and Unit Conversion Failures",
+  "data": "dimensions-room-data.js",
+  "script": "dimensions-room.js",
+  "var": "LLL_DIMENSIONS",
+  "slot": "dimensions",
+  "hook": "Two computer programs used different units, and a space probe was lost at Mars. Could a simple check have saved it?",
+  "sum": "A brass comparator for two units, a probe that passes Mars too low, two fuel tanks, two rulers from an old warship and a thread of dye in a glass pipe.",
+  "will": [
+   "Test formulas by their units",
+   "Redo the fuel sum of the Gimli Glider",
+   "Make water swirl"
+  ],
+  "art": [
+   "pedestal",
+   "chalkboard",
+   "globe",
+   "chart"
+  ],
+  "news": [
+   "Dimensional Analysis and Unit Conversion Failures is new next to Units of Measurement: put two units on one beam, test formulas, follow the lost Mars probe, redo the fuel sum of the Gimli Glider and shrink a problem to one plain number. With 15 cards and 7 people."
+  ]
  }
 ]

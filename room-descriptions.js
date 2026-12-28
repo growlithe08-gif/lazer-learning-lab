@@ -390,6 +390,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A detector cut open like an onion, a cloud chamber full of fresh trails, a spiral of bubbles, a dark tank with a ring of blue light and a frame of listening wires.",
     youWill: ["Bend a track in a magnet", "Name a mystery particle", "Make a particle glow blue"]
   },
+  "phys-si-units.html": {
+    wing: 2, title: "Units of Measurement",
+    summary: "A round limestone vault with the Kibble balance in the middle and seven plinths around it: the old kilogram under its bell jars, an atomic clock, running light, counted electrons, a gas ball, a silicon ball and two lights.",
+    youWill: ["Follow the threads from constants to units", "Take any unit apart", "Weigh with electricity"]
+  },
+  "dimensional-analysis.html": {
+    wing: 2, title: "Dimensional Analysis and Unit Conversion Failures",
+    summary: "A brass comparator for two units, a probe that passes Mars too low, two fuel tanks, two rulers from an old warship and a thread of dye in a glass pipe.",
+    youWill: ["Test formulas by their units", "Redo the fuel sum of the Gimli Glider", "Make water swirl"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

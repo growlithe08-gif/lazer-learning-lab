@@ -1,0 +1,60 @@
+{
+ "p": "su",
+ "title": "Units of Measurement",
+ "desc": "A vault with one plinth for each of the seven constants behind all our units: clocks, light, electrons, a silicon ball and the balance that retired the old kilogram.",
+ "lede": "How long is a second, how heavy is a kilogram, and who says so? Since 2019 no lump of metal decides any more, but seven numbers that are the same everywhere.",
+ "sections": [
+  [
+   "web",
+   "The web of constants",
+   "Which constants does a unit need?",
+   "The threads follow today’s definitions of 20 May 2019."
+  ],
+  [
+   "split",
+   "Take a unit apart",
+   "Every unit is built from seven. Pick one, or build your own.",
+   ""
+  ],
+  [
+   "weigh",
+   "Weigh with electricity",
+   "The two steps of a Kibble balance.",
+   "Gravity is set to 9.80665 m/s². A real laboratory measures it on the spot."
+  ],
+  [
+   "prefix",
+   "From quecto to quetta",
+   "Twenty-four prefixes, sixty zeros.",
+   ""
+  ],
+  [
+   "beside",
+   "Hours, litres and tonnes",
+   "Units that are not SI but will not go away.",
+   ""
+  ],
+  [
+   "table",
+   "The full lists",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try kilogram, clock, leap second or kibble",
+ "made": "The balance, the clock and the atoms are toys to show the idea. Real standards look different, and most of them are hidden in cooled and shielded rooms.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "dimensional-analysis",
+   "Dimensional Analysis and Unit Conversion Failures"
+  ],
+  [
+   "masers-clocks",
+   "Masers, Optical Cavities and Atomic Clocks"
+  ]
+ ],
+ "data": "si-room-data.js",
+ "scene": "si-sums.js\"></script><script defer src=\"room3d-units.js",
+ "script": "units-room.js"
+}

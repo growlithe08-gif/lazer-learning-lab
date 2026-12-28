@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Units of Measurement is rebuilt as a round vault of limestone and brass: the Kibble balance and seven plinths, a web that shows which constants each unit needs, a tool that takes any unit apart, all 24 prefixes, 22 cards and 10 people, up to the decision of October 2026 to end the leap second. Models are toy-style and not 1:1 with real life.",
+      "Dimensional Analysis and Unit Conversion Failures is new next to Units of Measurement: put two units on one beam, test formulas, follow the lost Mars probe, redo the fuel sum of the Gimli Glider and shrink a problem to one plain number. With 15 cards and 7 people.",
       "The Particle Zoo is rebuilt as a round hall of slate and copper: all seventeen elementary particles on a tower that lights up force by force, a bench where you put quarks together, a band between quarks that never lets go, masses, 15 short and long lives, 33 cards and 19 people. Models are toy-style and not 1:1 with real life.",
       "Cloud Chambers, Bubble Chambers and Particle Detectors is new next to the Particle Zoo: bend a track in a magnet, see which layer stops which particle, solve mystery tracks, wind a spiral of bubbles and light a ring of blue. With 20 cards and 12 people.",
       "The CAF Champions League is now a walkable room: how the cup grew from 14 clubs to more than 60, a tool that decides a tie over two matches, all 62 finals sorted by how they were won, the African group tiebreaks and a map of titles. Two finals, in 2009 and 2014, were decided by goals scored away. Models are toy-style and not 1:1 with real life.",

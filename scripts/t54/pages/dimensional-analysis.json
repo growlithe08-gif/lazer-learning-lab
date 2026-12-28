@@ -1,0 +1,60 @@
+{
+ "p": "dc",
+ "title": "Dimensional Analysis and Unit Conversion Failures",
+ "desc": "Pounds taken for kilograms, metres taken for feet: four famous mix-ups, a checker for formulas, and the art of shrinking a problem to one plain number.",
+ "lede": "A plane runs out of fuel and a space probe is lost, because a number had the wrong unit. How do you notice such a mistake before it is too late?",
+ "sections": [
+  [
+   "check",
+   "Can this formula be true?",
+   "Build a formula and compare the units on both sides.",
+   ""
+  ],
+  [
+   "orbit",
+   "Too low over Mars",
+   "What the navigators believed, day by day.",
+   "Heights above the ground of Mars."
+  ],
+  [
+   "fuel",
+   "The fuel of Flight 143",
+   "The same sum with the wrong and the right number.",
+   ""
+  ],
+  [
+   "groups",
+   "Shrink it to plain numbers",
+   "Choose quantities. How many numbers without a unit can they make?",
+   ""
+  ],
+  [
+   "flow",
+   "Smooth or swirling?",
+   "The Reynolds number of water and air in a pipe.",
+   "Rounded values for about 20 °C."
+  ],
+  [
+   "cases",
+   "Four mix-ups side by side",
+   "",
+   ""
+  ]
+ ],
+ "find": "Try Mars, fuel, Reynolds or pendulum",
+ "made": "The tanks, the ship and the planet are toys. In the hall the two paths past Mars are drawn much further apart than they would be at that scale.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "phys-si-units",
+   "Units of Measurement"
+  ],
+  [
+   "phys-refractive-indices",
+   "Refractive Indices"
+  ]
+ ],
+ "data": "dimensions-room-data.js",
+ "scene": "si-sums.js\"></script><script defer src=\"room3d-units.js",
+ "script": "dimensions-room.js"
+}

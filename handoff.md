@@ -9,12 +9,12 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T59.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T60.zip` (28 Dec 2026). It replaces every earlier zip. `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T59): The Particle Zoo** (Wing 02, Room 31), rebuilt in place, **and the new Cloud Chambers, Bubble Chambers and Particle Detectors** (Room 32). **Next in the queue:** Units of Measurement and its companion room on dimensional analysis (brief wing 02, Room 06), then the remaining room briefs.
+**Finished in this batch (T60): Units of Measurement** (Wing 02, Room 33), rebuilt in place, **and the new Dimensional Analysis and Unit Conversion Failures** (Room 34). **Next in the queue:** Refractive Indices and its companion room on metamaterials, cloaking and negative refraction (brief wing 02, Room 07), then the remaining room briefs.
 
 | Batch | What is done |
 |---|---|
@@ -40,6 +40,7 @@ A museum website for students and families that feels made by a professional stu
 | T57 | New: **Natural Disasters, Hazard Physics and Preparedness** and **Return-Period Probability, Intensity Scales and Building Resilience** (Wing 10, Rooms 12 and 13). **Simulation Arena:** football, basketball, field hockey, rugby, badminton, tennis, volleyball, cricket, athletics, swimming and judo, with 45 sequences to watch and 32 drills to play on courts of the right size. **Airport Terminal:** 14 more halls, so all 17 hubs have their own; Zurich and San Francisco are new. **Profile audit** with a script. **Michelin:** How the Guide Works and two desks in the hall. **Makers:** 173 new biographies. **Moments:** before and after, original documents. **Time Machine:** The Same Year, 773 sourced entries in ten tracks, two year clocks in the hall |
 | T58 | **CAF Champions League:** seven shapes of the cup since 1964, a tool that decides a tie over two matches by three rules, all 62 finals sorted by how they were won, the African group tiebreaks, a map with a ring for every title, 26 cards and 8 people. **UEFA European Championship:** every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs, the way to 2028, 23 cards and 13 people |
 | T59 | **The Particle Zoo:** a round hall of slate and copper; all 17 elementary particles on a tower that lights up force by force, a bench for quarks and antiquarks (charge, baryon number, colour), a band that cannot be torn, masses in steps of ten, 15 lives from shortest to longest, fermions and bosons on a shelf, the full table, 33 cards and 19 people. New: **Cloud Chambers, Bubble Chambers and Particle Detectors:** a detector cut open with a track you bend by field, momentum and charge, which layer stops what, mystery particles, a spiral of bubbles, blue light in water, ice and air, five big machines, 20 cards and 12 people. |
+| T60 | **Units of Measurement:** a round limestone vault with the Kibble balance in the middle and seven plinths; a web from constants to units, a tool that takes any of the 22 named units apart or builds a new one, the two steps of the Kibble balance, 24 prefixes, a converter for 12 units beside the SI, full tables, 22 cards and 10 people. New: **Dimensional Analysis and Unit Conversion Failures:** two units on one beam, a formula checker, the Mars probe day by day, the fuel sum of Flight 143, dimensionless groups from any set of quantities, smooth or swirling flow, 15 cards and 7 people. |
 
 ## Still open for the user
 **Please check these gaps**
@@ -59,7 +60,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **58 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **60 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -90,7 +91,7 @@ A museum website for students and families that feels made by a professional stu
 - 03 ✅ The Hardness Scale (`phys-hardness.html`) · ✅ Fracture, Cleavage & Tenacity (`fracture-cleavage.html`)
 - 04 ✅ Lasers of Every Kind (`phys-lasers.html`) · ✅ Masers, Optical Cavities & Atomic Clocks (`masers-clocks.html`)
 - 05 ✅ The Particle Zoo (`phys-particles.html`) · ✅ Cloud Chambers, Bubble Chambers & Particle Detectors (`particle-detectors.html`)
-- 06 ⬜ Units of Measurement · ⬜ Dimensional Analysis & Unit Conversion Failures
+- 06 ✅ Units of Measurement (`phys-si-units.html`) · ✅ Dimensional Analysis & Unit Conversion Failures (`dimensional-analysis.html`)
 - 07 ⬜ Refractive Indices · ⬜ Metamaterials, Cloaking & Negative Refraction
 - 08 ⬜ Heat Capacities · ⬜ Phase Transitions, Latent Heat & Supercooling
 - 09 ⬜ Thermal Conductivity · ⬜ Superfluidity, Cryogenics & Absolute Zero
@@ -374,7 +375,18 @@ A museum website for students and families that feels made by a professional stu
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Particle Zoo and detectors (T59)
+### Latest batch: Units and dimensional analysis (T60)
+- **All facts come from Wikipedia,** read on 28 December. The brief asks for BIPM and NIST; their own sites were not read, because this session's network does not allow them.
+- **Read only in a page summary, not word for word:** the four rulers of the Vasa and the heavier left side, the values of hour, litre, tonne and the others beside the SI, the 2021 talks on the radian.
+- **The Vasa is not a unit disaster.** The brief lists it among the mix-ups; the article names too much weight high up as the cause. The room says so.
+- **Newer than the brief:** the leap second is not only under debate. On 15 October 2026 its end was settled for 20 May 2027. The room shows this.
+- **Added to the brief's cases:** Korean Air Cargo Flight 6316 (metres and feet), told briefly because eight people died.
+- **Sources disagree:** 17 or 20 countries at the Metre Convention (the room says 17, the number that signed), the number of member states today (not shown), the month of Osborne Reynolds's birth (only the year is shown), the energy of the first atomic bomb test (Taylor's own page says about 20, the test's page 25 thousand tonnes; the room shows the latter).
+- **Rounded by us:** the viscosity of water and air in the flow tool, gravity in the Kibble balance (9.80665 m/s²).
+- **Made up for the model:** all sizes and distances; the two paths past Mars are drawn far too wide apart.
+- **Firecrawl's daily credits ran out** during this batch, and Wikipedia's text interface limits this address after a few requests. The page readers worked.
+
+### Particle Zoo and detectors (T59)
 - **All facts come from Wikipedia,** read on 28 December (quark masses on 22 December). The Particle Data Group's own site could not be reached, so its yearly tables were not compared directly, and the pages quote different editions.
 - **Read only in a page summary, not word for word:** the differences of the neutrino masses, how often Higgs, W and Z decay in each way, some sizes and dates of detectors.
 - **Sources disagree:** the uncertainty of the muon's magnetism (two pages, two values), the lifetime of the Lambda, and the day of birth or death of Charpak, Wu and Chowdhuri; for these three only years are shown.
@@ -558,6 +570,7 @@ A museum website for students and families that feels made by a professional stu
 
 ## Files we are working on now
 None are half-finished.
+- **Units rooms:** `phys-si-units.html`, `units-room.js`, `si-room-data.js`; `dimensional-analysis.html`, `dimensions-room.js`, `dimensions-room-data.js`; both halls `room3d-units.js`; sums for both `si-sums.js` (`LLL_SISUM`: exponents, chains, prefixes, dimensionless groups). Pictures `assets/si/`, `assets/dimensions/`; slots `si-<id>.jpg`, `dimensions-<id>.jpg`. `phys-si-units-data.js` is no longer used by the page but still feeds the quiz: keep it.
 - **Particle rooms:** `phys-particles.html`, `particle-room.js`, `particle-room-data.js`; `particle-detectors.html`, `detector-room.js`, `detector-room-data.js`; both halls `room3d-particles.js`; sums for both `particle-sums.js` (`LLL_PARTSUM`). Pictures `assets/particles/`, `assets/detectors/`; slots `particles-<id>.jpg`, `detectors-<id>.jpg`. `phys-particles-data.js` is no longer used by the page but still feeds the quiz (`lab-facts.js`): keep it.
 - **Football cups:** `caf-champions-league.html`, `caf-room.js`, `caf-room-data.js`; `euro.html`, `euro-room.js`, `euro-room-data.js`; shared `room3d-cups.js` (both halls and the sums, `R3.CUP`), `cups-kit.js` (the group tool), `football-maps-data.js` (made by `scripts/t54/build_fmaps.py`). Finals stay in `comp/*.js`. A page description with `"comp"` keeps the ledger, tables and rulebook. Pictures `assets/cafcup/`, `assets/eurocup/`; slots `cafcup-<id>.jpg`, `eurocup-<id>.jpg`.
 - **Hazards:** `natural-hazards.html`, `hazards.js`, `hazards-data.js`; **return periods:** `return-periods.*`, `resilience-data.js`; both halls `room3d-hazards.js`; pictures `assets/hazards/`, `assets/resilience/`.
@@ -624,17 +637,15 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The Particle Zoo rebuilt and one new room** (see T59 above): 53 picture cards, 31 people, two lines in What's New.
-- **The hall kit can now build round halls** (`R` in `R3.mathPlan`). Square halls are drawn as before.
+- **Units of Measurement rebuilt and one new room** (see T60 above): 37 picture cards, 17 people, two lines in What's New.
 
 ## What was checked
 All on 28 Dec 2026.
-- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide. One double id was found and fixed.
-- **3D:** all 8 stops in each hall reachable, accepted at 375 px, all five build stages, things move. Under reduced motion the exhibits stand still; the rings of the tower did not at first, which is fixed. A few pixels on the guide's hair still flicker (shared figure, very likely the same in other rooms).
-- **Older square halls:** two compared before and after the change to the hall kit: one identical, one with 8 differing pixels.
-- **Sums** tried against known values: charges of nine quark packets, radius in 1.5, 3.8 and 8.33 tesla, angle of blue light in water.
-- **Search** finds cards in Japanese, Hebrew and Russian script. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
-- **Every page:** 338 pages at 1280 and 375 px, 0 problems. **Gates:** integrity 2,088 files, 0 problems; unlinked photos 0; competitions OK; photo-label leaks 0 on every page.
+- **Both pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
+- **3D:** all 11 stops in the vault and all 8 in the comparator hall reachable, accepted at 375 px, all five build stages. Under reduced motion every exhibit stands still.
+- **Sums:** the exponents of all 22 named units and the years and powers of all 24 prefixes agree with the site's older sourced table; the chains of constants agree with the article on the 2019 revision; the fuel sum gives the article's numbers (4,917 and 20,088 litres, 10,100 kg).
+- **Search** finds cards by former names, original spelling and keywords. **Names audit:** nothing new for these rooms. **Slot check:** 0 leaks.
+- **Every page:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -646,7 +657,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** brief wing 02, Room 06: Units of Measurement and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 370).
+0. **Start here:** brief wing 02, Room 07: Refractive Indices and its companion room (`qa/briefs/2026-12-25-every-room-briefs.md`, line 392).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

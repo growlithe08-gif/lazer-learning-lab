@@ -92,6 +92,7 @@ window.LLL_ROOM_HOOKS = {
 "dia-de-los-muertos.html": "On the Day of the Dead families build ofrendas set with the favourite foods of the people they remember. What else belongs on the altar?",
 "diagonal-paradox.html": "The barber shaves everyone who does not shave himself. Who shaves the barber?",
 "dictionary.html": "English borrowed \"algebra\" from Arabic and \"shampoo\" from Hindi. Where did the words you use every day come from?",
+"dimensional-analysis.html": "Two computer programs used different units, and a space probe was lost at Mars. Could a simple check have saved it?",
 "discovery-crossroads.html": "Some places sit where trade, languages and ideas cross. Which crossroads changed the world?",
 "discovery-passport.html": "Which wings and districts have you explored, and where should you go next?",
 "earth-deserts.html": "Antarctica is the largest desert on Earth, because a desert is measured by how little rain or snow falls, not by how hot it is. Which hot desert is biggest?",

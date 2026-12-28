@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T09:20:34.000Z",
+ "generatedAt": "2026-12-28T10:34:18.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17785,
+  "required": 17822,
   "found": 0,
-  "missing": 17785,
+  "missing": 17822,
   "invalid": 0,
   "planned": 0
  },
@@ -120,6 +120,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Dimensional Analysis and Unit Conversion Failures": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -547,6 +554,13 @@
    "total": 23,
    "found": 0,
    "missing": 23,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Units of Measurement": {
+   "total": 22,
+   "found": 0,
+   "missing": 22,
    "invalid": 0,
    "planned": 0
   },
@@ -222335,6 +222349,487 @@
    "status": "missing",
    "acceptedPaths": [
     "detectors-fork.jpg"
+   ]
+  },
+  {
+   "path": "si-second.jpg",
+   "section": "Units of Measurement",
+   "subject": "Second (s) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-second.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-second.jpg"
+   ]
+  },
+  {
+   "path": "si-metre.jpg",
+   "section": "Units of Measurement",
+   "subject": "Metre (m) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-metre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-metre.jpg"
+   ]
+  },
+  {
+   "path": "si-kilogram.jpg",
+   "section": "Units of Measurement",
+   "subject": "Kilogram (kg) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-kilogram.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-kilogram.jpg"
+   ]
+  },
+  {
+   "path": "si-ampere.jpg",
+   "section": "Units of Measurement",
+   "subject": "Ampere (A) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-ampere.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-ampere.jpg"
+   ]
+  },
+  {
+   "path": "si-kelvin.jpg",
+   "section": "Units of Measurement",
+   "subject": "Kelvin (K) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-kelvin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-kelvin.jpg"
+   ]
+  },
+  {
+   "path": "si-mole.jpg",
+   "section": "Units of Measurement",
+   "subject": "Mole (mol) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-mole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-mole.jpg"
+   ]
+  },
+  {
+   "path": "si-candela.jpg",
+   "section": "Units of Measurement",
+   "subject": "Candela (cd) (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-candela.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-candela.jpg"
+   ]
+  },
+  {
+   "path": "si-ipk.jpg",
+   "section": "Units of Measurement",
+   "subject": "The old kilogram (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-ipk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-ipk.jpg"
+   ]
+  },
+  {
+   "path": "si-bar.jpg",
+   "section": "Units of Measurement",
+   "subject": "The old metre bar (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-bar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-bar.jpg"
+   ]
+  },
+  {
+   "path": "si-kibble.jpg",
+   "section": "Units of Measurement",
+   "subject": "Kibble balance (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-kibble.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-kibble.jpg"
+   ]
+  },
+  {
+   "path": "si-sphere.jpg",
+   "section": "Units of Measurement",
+   "subject": "The silicon ball (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-sphere.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-sphere.jpg"
+   ]
+  },
+  {
+   "path": "si-volt.jpg",
+   "section": "Units of Measurement",
+   "subject": "Volt and ohm from quantum steps (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-volt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-volt.jpg"
+   ]
+  },
+  {
+   "path": "si-optical.jpg",
+   "section": "Units of Measurement",
+   "subject": "Clocks of light (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-optical.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-optical.jpg"
+   ]
+  },
+  {
+   "path": "si-si.jpg",
+   "section": "Units of Measurement",
+   "subject": "The SI (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-si.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-si.jpg"
+   ]
+  },
+  {
+   "path": "si-derived.jpg",
+   "section": "Units of Measurement",
+   "subject": "Units with a name of their own (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-derived.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-derived.jpg"
+   ]
+  },
+  {
+   "path": "si-prefixes.jpg",
+   "section": "Units of Measurement",
+   "subject": "From quecto to quetta (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-prefixes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-prefixes.jpg"
+   ]
+  },
+  {
+   "path": "si-writing.jpg",
+   "section": "Units of Measurement",
+   "subject": "How to write it (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-writing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-writing.jpg"
+   ]
+  },
+  {
+   "path": "si-others.jpg",
+   "section": "Units of Measurement",
+   "subject": "Hours, litres and tonnes (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-others.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-others.jpg"
+   ]
+  },
+  {
+   "path": "si-convention.jpg",
+   "section": "Units of Measurement",
+   "subject": "Metre Convention (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-convention.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-convention.jpg"
+   ]
+  },
+  {
+   "path": "si-leap.jpg",
+   "section": "Units of Measurement",
+   "subject": "The end of the leap second (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-leap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-leap.jpg"
+   ]
+  },
+  {
+   "path": "si-angle.jpg",
+   "section": "Units of Measurement",
+   "subject": "Is an angle a unit? (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-angle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-angle.jpg"
+   ]
+  },
+  {
+   "path": "si-dalton.jpg",
+   "section": "Units of Measurement",
+   "subject": "Dalton and gram (one photograph, this subject only)",
+   "exhibit": "Units of Measurement",
+   "folder": "(site root)",
+   "filename": "si-dalton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "si-dalton.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-orbiter.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Mars Climate Orbiter (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-orbiter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-orbiter.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-glider.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "The Gimli Glider (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-glider.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-glider.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-flight6316.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Korean Air Cargo Flight 6316 (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-flight6316.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-flight6316.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-vasa.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Two rulers on the Vasa (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-vasa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-vasa.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-dimension.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "What is a dimension? (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-dimension.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-dimension.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-same.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Both sides must match (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-same.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-same.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-pure.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Only plain numbers inside (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-pure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-pure.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-degrees.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "The trap of °C and °F (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-degrees.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-degrees.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-buckingham.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Buckingham’s π theorem (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-buckingham.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-buckingham.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-pendulum.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "The pendulum without a sum (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-pendulum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-pendulum.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-blast.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "A secret read from a photograph (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-blast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-blast.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-reynolds.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Reynolds number (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-reynolds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-reynolds.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-mach.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Mach number (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-mach.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-mach.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-froude.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Froude number (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-froude.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-froude.jpg"
+   ]
+  },
+  {
+   "path": "dimensions-nusselt.jpg",
+   "section": "Dimensional Analysis and Unit Conversion Failures",
+   "subject": "Nusselt number (one photograph, this subject only)",
+   "exhibit": "Dimensional Analysis and Unit Conversion Failures",
+   "folder": "(site root)",
+   "filename": "dimensions-nusselt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dimensions-nusselt.jpg"
    ]
   },
   {
