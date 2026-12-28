@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The CAF Champions League is now a walkable room: how the cup grew from 14 clubs to more than 60, a tool that decides a tie over two matches, all 62 finals sorted by how they were won, the African group tiebreaks and a map of titles. Two finals, in 2009 and 2014, were decided by goals scored away. Models are toy-style and not 1:1 with real life.",
+      "The UEFA European Championship is now a walkable room: every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs and the way to 2028.",
       "The Time Machine has a new part, The Same Year. Choose one or two years and compare what the Lab’s own rooms hold for them in ten tracks, from science and architecture to music, food and law, each entry with its source. Two year clocks in the hall turn the years. Models and animations are toy-style interpretations and not 1:1 with real life.",
       "At the Table explains how the MICHELIN Guide works: its history since 1900, ten questions from the inspector’s desk, the distinctions, the first editions and Singapore’s hawker stars. Two reading desks stand in the Restaurant Walk.",
       "Moments in the Making shows what stood before and what followed each of the thirteen breakthroughs, and links to the original paper or document for twelve of them.",

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-27T20:29:40.000Z",
+ "generatedAt": "2026-12-28T00:51:40.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 17683,
+  "required": 17732,
   "found": 0,
-  "missing": 17683,
+  "missing": 17732,
   "invalid": 0,
   "planned": 0
  },
@@ -71,6 +71,13 @@
    "total": 19,
    "found": 0,
    "missing": 19,
+   "invalid": 0,
+   "planned": 0
+  },
+  "CAF Champions League": {
+   "total": 26,
+   "found": 0,
+   "missing": 26,
    "invalid": 0,
    "planned": 0
   },
@@ -519,6 +526,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "UEFA European Championship": {
+   "total": 23,
+   "found": 0,
+   "missing": 23,
    "invalid": 0,
    "planned": 0
   },
@@ -220981,6 +220995,643 @@
    "status": "missing",
    "acceptedPaths": [
     "resilience-beat.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-first.jpg",
+   "section": "CAF Champions League",
+   "subject": "The first cup, 1964–65 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-first.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-twolegs.jpg",
+   "section": "CAF Champions League",
+   "subject": "Home and away, from 1966 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-twolegs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-twolegs.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-third.jpg",
+   "section": "CAF Champions League",
+   "subject": "A third match (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-third.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-third.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-groups.jpg",
+   "section": "CAF Champions League",
+   "subject": "A league in the middle, 1997 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-groups.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-groups.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-sixteen.jpg",
+   "section": "CAF Champions League",
+   "subject": "Sixteen clubs, 2017 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-sixteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-sixteen.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-single.jpg",
+   "section": "CAF Champions League",
+   "subject": "One final, one evening (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-single.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-single.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-today.jpg",
+   "section": "CAF Champions League",
+   "subject": "The cup today (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-today.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-today.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-awaygoals.jpg",
+   "section": "CAF Champions League",
+   "subject": "Goals scored away (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-awaygoals.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-awaygoals.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-final2019.jpg",
+   "section": "CAF Champions League",
+   "subject": "The final of 2019 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-final2019.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-final2019.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-nkrumah.jpg",
+   "section": "CAF Champions League",
+   "subject": "The Kwame Nkrumah Cup (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-nkrumah.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-nkrumah.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-toure.jpg",
+   "section": "CAF Champions League",
+   "subject": "The Ahmed Sékou Touré Cup (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-toure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-toure.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-league.jpg",
+   "section": "CAF Champions League",
+   "subject": "The Champions League trophy (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-league.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-league.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-newcup.jpg",
+   "section": "CAF Champions League",
+   "subject": "The trophy of 2025 (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-newcup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-newcup.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-ahly.jpg",
+   "section": "CAF Champions League",
+   "subject": "Al Ahly (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-ahly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-ahly.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-zamalek.jpg",
+   "section": "CAF Champions League",
+   "subject": "Zamalek (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-zamalek.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-zamalek.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-mazembe.jpg",
+   "section": "CAF Champions League",
+   "subject": "TP Mazembe (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-mazembe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-mazembe.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-esperance.jpg",
+   "section": "CAF Champions League",
+   "subject": "Espérance de Tunis (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-esperance.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-esperance.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-wydad.jpg",
+   "section": "CAF Champions League",
+   "subject": "Wydad (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-wydad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-wydad.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-sundowns.jpg",
+   "section": "CAF Champions League",
+   "subject": "Mamelodi Sundowns (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-sundowns.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-sundowns.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-hafia.jpg",
+   "section": "CAF Champions League",
+   "subject": "Hafia (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-hafia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-hafia.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-kotoko.jpg",
+   "section": "CAF Champions League",
+   "subject": "Asante Kotoko (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-kotoko.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-kotoko.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-cairo.jpg",
+   "section": "CAF Champions League",
+   "subject": "Cairo International Stadium (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-cairo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-cairo.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-mohammedv.jpg",
+   "section": "CAF Champions League",
+   "subject": "Stade Mohammed V (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-mohammedv.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-mohammedv.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-loftus.jpg",
+   "section": "CAF Champions League",
+   "subject": "Loftus Versfeld (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-loftus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-loftus.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-rades.jpg",
+   "section": "CAF Champions League",
+   "subject": "Hammadi Agrebi Stadium (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-rades.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-rades.jpg"
+   ]
+  },
+  {
+   "path": "cafcup-accra.jpg",
+   "section": "CAF Champions League",
+   "subject": "Accra Sports Stadium (one photograph, this subject only)",
+   "exhibit": "CAF Champions League",
+   "folder": "(site root)",
+   "filename": "cafcup-accra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cafcup-accra.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-four.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Four teams, 1960 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-four.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-eight.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Eight teams, 1980 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-eight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-eight.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-sixteen.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Sixteen teams, 1996 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-sixteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-sixteen.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-twentyfour.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Twenty-four teams, 2016 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-twentyfour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-twentyfour.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-cities.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Eleven cities, 2020 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-cities.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-cities.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-qualify.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The way to 2028 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-qualify.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-qualify.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-hosts28.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Britain and Ireland, 2028 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-hosts28.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-hosts28.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-hosts32.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Italy and Turkey, 2032 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-hosts32.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-hosts32.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-h2h.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Level on points (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-h2h.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-h2h.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-thirds.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The best third-placed teams (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-thirds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-thirds.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-coin.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Heads or tails, 1968 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-coin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-coin.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-replay.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The final played twice, 1968 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-replay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-replay.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-golden.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The golden goal (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-golden.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-golden.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-silver.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The silver goal (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-silver.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-silver.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-shootout.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Penalties (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-shootout.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-shootout.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-panenka.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The chip of 1976 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-panenka.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-panenka.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-trophy.jpg",
+   "section": "UEFA European Championship",
+   "subject": "The Henri Delaunay Trophy (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-trophy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-trophy.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-spain.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Spain (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-spain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-spain.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-germany.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Germany (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-germany.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-germany.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-italy.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Italy (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-italy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-italy.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-france.jpg",
+   "section": "UEFA European Championship",
+   "subject": "France (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-france.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-france.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-denmark.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Denmark, 1992 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-denmark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-denmark.jpg"
+   ]
+  },
+  {
+   "path": "eurocup-greece.jpg",
+   "section": "UEFA European Championship",
+   "subject": "Greece, 2004 (one photograph, this subject only)",
+   "exhibit": "UEFA European Championship",
+   "folder": "(site root)",
+   "filename": "eurocup-greece.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "eurocup-greece.jpg"
    ]
   },
   {

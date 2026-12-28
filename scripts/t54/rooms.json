@@ -940,5 +940,73 @@
   "news": [
    "Next door, Return-Period Probability, Intensity Scales and Building-Resilience Mechanics shows why a 100-year flood can come twice, what one step of magnitude means and how a swinging ball calms a tower. Models and animations are toy-style interpretations and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "caf-champions-league",
+  "wing": 6,
+  "after": "continental-hall",
+  "cast": [
+   "Fourth Official",
+   "black tracksuit and stopwatch",
+   "cap",
+   "#1b1b1f",
+   "#2ecc71",
+   "stopwatch"
+  ],
+  "title": "CAF Champions League",
+  "data": "caf-room-data.js",
+  "script": "caf-room.js",
+  "var": "LLL_CAFCUP",
+  "slot": "cafcup",
+  "hook": "",
+  "sum": "A toy cup with the continent on its ball, the road from more than sixty clubs to one winner, two small pitches where goals away shine gold, and a map with a ring for every title.",
+  "will": [
+   "Decide a tie over two matches",
+   "Look through all 62 finals",
+   "Find the titles of every country"
+  ],
+  "art": [
+   "trophy",
+   "ball",
+   "goal",
+   "flag"
+  ],
+  "news": [
+   "The CAF Champions League is now a walkable room: how the cup grew from 14 clubs to more than 60, a tool that decides a tie over two matches, all 62 finals sorted by how they were won, the African group tiebreaks and a map of titles. Two finals, in 2009 and 2014, were decided by goals scored away. Models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "euro",
+  "wing": 6,
+  "after": "continental-hall",
+  "cast": [
+   "Tournament Ambassador",
+   "national scarf and flag",
+   "none",
+   "#1e3799",
+   "#f6e7c3",
+   "flag"
+  ],
+  "title": "UEFA European Championship",
+  "data": "euro-room-data.js",
+  "script": "euro-room.js",
+  "var": "LLL_EUROCUP",
+  "slot": "eurocup",
+  "hook": "",
+  "sum": "A silver toy cup, a map that lights up the hosts, a group of four that sorts itself, a clock for the golden and the silver goal, and a goal mouth for all 25 shoot-outs.",
+  "will": [
+   "Sort a group in which everyone is level",
+   "Try the golden and the silver goal",
+   "Look up every shoot-out"
+  ],
+  "art": [
+   "trophy",
+   "flag",
+   "ball",
+   "goal"
+  ],
+  "news": [
+   "The UEFA European Championship is now a walkable room: every tournament from 1960 to the plans for 2032 on a map, two real groups in which points were not enough, the 15 pairings for the best third-placed teams, golden and silver goals, all 25 shoot-outs and the way to 2028."
+  ]
  }
 ]

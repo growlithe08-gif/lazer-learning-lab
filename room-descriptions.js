@@ -370,6 +370,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Two towers in the wind, one with a heavy golden ball inside, a board of two hundred years, a landscape of shaking and small houses on a moving table.",
     youWill: ["Work out the chance of a rare flood", "Calm a tower with a ball", "See which house sways most"]
   },
+  "caf-champions-league.html": {
+    wing: 6, title: "CAF Champions League",
+    summary: "A toy cup with the continent on its ball, the road from more than sixty clubs to one winner, two small pitches where goals away shine gold, and a map with a ring for every title.",
+    youWill: ["Decide a tie over two matches", "Look through all 62 finals", "Find the titles of every country"]
+  },
+  "euro.html": {
+    wing: 6, title: "UEFA European Championship",
+    summary: "A silver toy cup, a map that lights up the hosts, a group of four that sorts itself, a clock for the golden and the silver goal, and a goal mouth for all 25 shoot-outs.",
+    youWill: ["Sort a group in which everyone is level", "Try the golden and the silver goal", "Look up every shoot-out"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -452,16 +462,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "AFC Champions League Elite",
     summary: "Every champion of Asia's club competition since the 1967 Asian Champion Club Tournament, titles by club and by nation, each season's Most Valuable Player and top scorer, and the East and West league format.",
     youWill: ["See every Asian club champion since 1967", "Find each season's MVP and top scorer", "Learn how the East and West leagues work"]
-  },
-  "caf-champions-league.html": {
-    wing: 6, title: "CAF Champions League",
-    summary: "Every African Cup of Champions Clubs and CAF Champions League final since 1964–65, with both legs and the aggregate result, titles by club and by nation, and the format.",
-    youWill: ["Follow every final since 1964–65", "See both legs and the aggregate of each final", "Find the clubs and nations with most titles"]
-  },
-  "euro.html": {
-    wing: 6, title: "UEFA European Championship",
-    summary: "Every men's European Championship final since 1960 with the score, runner-up and venue, titles by nation, the all-time top goalscorers and how the finals grew from four teams to twenty-four.",
-    youWill: ["See every Euro final since 1960", "Find the all-time top goalscorers", "Learn how the tournament grew"]
   },
   "copa-america.html": {
     wing: 6, title: "Copa América",

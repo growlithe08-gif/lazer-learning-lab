@@ -1,6 +1,6 @@
 {
 "algorithm": "sha256",
-"count": 1944,
+"count": 1951,
 "files": {
 "404.html": {
 "bytes": 1770,
@@ -1011,8 +1011,8 @@
 "sha256": "c7a52f9528a228eea0699f1a61fd943ec04926ade6418bc23cf026225e7e3ce5"
 },
 "beam-page-data.js": {
-"bytes": 17036,
-"sha256": "4a96e2680528c11dca65f46a97096acc0594d4c6a8ad71a595cf3cc24dfda498"
+"bytes": 17148,
+"sha256": "4b973004f8c78be7bf28ff3341661edfbd3c5c82b547f61bb849641fd774ebeb"
 },
 "beam-rag.js": {
 "bytes": 8148,
@@ -1163,8 +1163,16 @@
 "sha256": "48bd2c5a5cdb8639024bf4041714beaeeabe11370aa335bc7badde42597bff36"
 },
 "caf-champions-league.html": {
-"bytes": 8308,
-"sha256": "84a17989f2fd0226b4601327682f9db647c0f3a41115e0ca185cb9b54d8c8a30"
+"bytes": 10623,
+"sha256": "97680f12563d2a1b619233cefac3d2473be4857ef21c6cd05d7af04068fc88e6"
+},
+"caf-room-data.js": {
+"bytes": 19522,
+"sha256": "8246db15dec4b6aa55ad45ec6d7bfc7ce5711c037c83143cc59d3fdeb493985a"
+},
+"caf-room.js": {
+"bytes": 10093,
+"sha256": "9eaf481f5ee2b14c2f8bc5c3dc373ac398b8943dd00a60405c50c15a636279dd"
 },
 "calculus-data.js": {
 "bytes": 13225,
@@ -1682,6 +1690,10 @@
 "bytes": 7059,
 "sha256": "c91a07ba2cf078051fedbf1aab15755a17262d05e4c2e0a8317c910386cf26e0"
 },
+"cups-kit.js": {
+"bytes": 3921,
+"sha256": "7dfb9e2e29b7cc219bea26d6c5896be5fb2987e0b0a64529da56bad7b8c8157f"
+},
 "curator-cvs-data.js": {
 "bytes": 138173,
 "sha256": "ed28143cd556f6459a04eb8d3ce9af8cd68bc4e8a61804cf921e588da71672b9"
@@ -1731,8 +1743,8 @@
 "sha256": "ad0b500b4e5b9a590f06a29e1b45e47aef15bed234a1bfd754dfacbe25a7279c"
 },
 "data.js": {
-"bytes": 795260,
-"sha256": "64f86f78c34ffffc00f6d64100789a7cc930fcd5a5ac1d842309635e6cb8d83a"
+"bytes": 795901,
+"sha256": "0efbfbb5340f6127a89caf4ed8ca66358da499ae58a5a3eed841c68cfd4ce58b"
 },
 "departures.html": {
 "bytes": 8239,
@@ -2098,13 +2110,21 @@
 "bytes": 5168,
 "sha256": "c6da8c608189c7ede779f88078325922fab39da52f6220e80c62988ce151aa5e"
 },
+"euro-room-data.js": {
+"bytes": 22132,
+"sha256": "91cb693e4599667b51b34327a6be4077fe1f961834823b211fe60c482fb0c18a"
+},
+"euro-room.js": {
+"bytes": 11340,
+"sha256": "ba0b9572b9867faeb9d8ddbca8cd22c3b367eac307745652e9e15ce4383b8a8b"
+},
 "euro-squads.js": {
 "bytes": 89952,
 "sha256": "bed87fcafe65e315e39899d6b0654293938cddb72772b215e57d96d26aecb09e"
 },
 "euro.html": {
-"bytes": 8202,
-"sha256": "c0a99638e853586eb1ec272ca939a2804846ce52e36477b2dafde90bba3c7211"
+"bytes": 10573,
+"sha256": "791ef9945a789eb93c15e196c634c08d1bf44211504d6fb39b1fee7a2f8ee103"
 },
 "euroleague.html": {
 "bytes": 8193,
@@ -2541,6 +2561,10 @@
 "football-clubs.js": {
 "bytes": 16122,
 "sha256": "8b54521edc79d2e837008dfa1d0c27f21586c5adc1cc0db546dd79682a0822e2"
+},
+"football-maps-data.js": {
+"bytes": 40218,
+"sha256": "1f93b28d581ec6e33158e7a048c60a2533eb90ffc979fb8b50d6ef8a8df9fa1d"
 },
 "fossil-dig.css": {
 "bytes": 14262,
@@ -3292,7 +3316,7 @@
 },
 "lll-checker-gate.js": {
 "bytes": 4526,
-"sha256": "a16a9dec3899c79688e384d3042cd316e99de424ab8705e5005b3eaea8ad859f"
+"sha256": "fd5b22fd28080d0f0e2dda4ff5db9dd683964e537ebfd645c691b0d2a46abe75"
 },
 "lll-clay-interior.css": {
 "bytes": 4397,
@@ -3391,8 +3415,8 @@
 "sha256": "9ef1964b4cc4eecba2410ed39010184354e58cb05eda8d5e7b33b034eb2423e8"
 },
 "lll-image-index.js": {
-"bytes": 138757,
-"sha256": "aa6117031111887ef510890239c5c5bf7dcd51ea989fd894c198c33112efb251"
+"bytes": 140212,
+"sha256": "8bdfc02e8649c013d1cf7964eb0b3c2e16c0612cedd2e90a3486635cbb9ca3dd"
 },
 "lll-immersive.css": {
 "bytes": 3754,
@@ -3491,8 +3515,8 @@
 "sha256": "089ae48dfdbf9fd5b388e219a96af04f7a5a11ac3153df2a47dbe08d2f70ae23"
 },
 "lll-slot-paths.js": {
-"bytes": 921382,
-"sha256": "3782222375d62ca4e3b7194d30d908ffadc127837f3e6b35400293eec63b0c7b"
+"bytes": 922445,
+"sha256": "a1c79b6c7133a0e50c417df0b372306793ce9689407f6ed21f9545aaea585f9e"
 },
 "lll-smart-fit.js": {
 "bytes": 11407,
@@ -4111,8 +4135,8 @@
 "sha256": "4581bf25563a295c534e03d1abaa235b79d6b87e67f30e84c84145f869c2b6a4"
 },
 "museum-cast-data.js": {
-"bytes": 134281,
-"sha256": "5d1f3319860b81b598fa5da3cead194186dd5daa4690a3697624290191d5c4d4"
+"bytes": 134294,
+"sha256": "f2efa85d8973a05676cacd3ce5b7b89ef324258fee4dc4b12ed6c876d56719e4"
 },
 "museum-cast.css": {
 "bytes": 8931,
@@ -5283,8 +5307,8 @@
 "sha256": "5d7586820d737343893408d13ed371e5b9e80e8ab45a7e550cc3351bf80730fe"
 },
 "npc-dialogue-data.js": {
-"bytes": 195955,
-"sha256": "2f8456c7d47b55793d31c4f4acd5fccac4646bb09f85e04cbe4e0990b323cade"
+"bytes": 195730,
+"sha256": "8bf828191df2e536cbd1df2b78251c5fa4e92409f433b81ff73c4e27fe1c8469"
 },
 "npc-dialogue.css": {
 "bytes": 5764,
@@ -5735,8 +5759,8 @@
 "sha256": "6f56fef5cadf74e7b1d7bff40ca98c3eeb4e1171e8d9915a9d02f0408ba91a13"
 },
 "photo-checker-manifest.js": {
-"bytes": 5580093,
-"sha256": "3b994ac809d389865c2cfb7b49f7a24f1b3a8bbf9283e0624dcbb60be4eaa04f"
+"bytes": 5594798,
+"sha256": "754f7bbc823aa1a6b5f49991bd14a6cef57d79e423dfe301334606ae8cc40625"
 },
 "photo-checker-status.js": {
 "bytes": 214,
@@ -5991,8 +6015,8 @@
 "sha256": "180c57de3649e32cdba08f2b516ed847679376497988d814a49fa621af5e05af"
 },
 "room-descriptions.js": {
-"bytes": 43763,
-"sha256": "a972d8b68d13ba1c268eaea91dcdd7884d7a5aaefe5a338fa1c72a856fd8b5c4"
+"bytes": 43716,
+"sha256": "1a73bca10564e4138462521dc2f690426905431a704de850d9888beee24f91b6"
 },
 "room-dossiers.js": {
 "bytes": 7135,
@@ -6053,6 +6077,10 @@
 "room3d-craters.js": {
 "bytes": 29631,
 "sha256": "84760b5b32241748df4f8df179b89c8d995226a9c884c27a18975ca7e3c4d323"
+},
+"room3d-cups.js": {
+"bytes": 30695,
+"sha256": "6896108c6da191781dcfefba044f684019f5df754476733b47fbac143ede5c23"
 },
 "room3d-curvature.js": {
 "bytes": 14984,
@@ -6391,8 +6419,8 @@
 "sha256": "db465dad002df701a7911d81ce6985c7369160cc315e0bf4f2927e92f8113dc1"
 },
 "solar-room.css": {
-"bytes": 35173,
-"sha256": "a5fc50f15b6b339fdced27b6fd44e4c9e6a6cbb31e0d8c6e7102138188aa247c"
+"bytes": 36007,
+"sha256": "7642b9903992a6f1b9d633c1f24c5006ea128fb289fb350afee95bd1b552ef27"
 },
 "solar-system.html": {
 "bytes": 9267,
@@ -6815,8 +6843,8 @@
 "sha256": "f5d41862e408933b4bd850eef43bbe0c3f06e2c08eaf45ca57d0ec9ba0991127"
 },
 "syllabus-index.js": {
-"bytes": 129156,
-"sha256": "a2697a32f29ff6bc12f75826246f88361024394b34e6b46fea39d239316a7571"
+"bytes": 129623,
+"sha256": "3b9031c8d97af08ed64eba98da4c6ad7e6cb4754e6f6676c6cc378a849617b9f"
 },
 "syllabus-search.js": {
 "bytes": 3173,
