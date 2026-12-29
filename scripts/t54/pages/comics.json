@@ -1,0 +1,43 @@
+{
+ "p": "cm",
+ "wing": [
+  8,
+  "Library, Language & Connections"
+ ],
+ "title": "Comics, Manga & Graphic Novels",
+ "desc": "Eight shelves of the world’s comics, from manga and webtoons to bandes dessinées and historietas, and a catalogue of several hundred characters by role, trait and skill.",
+ "lede": "Pictures in a row, and suddenly there is time, noise and a story. Every country has found its own way.",
+ "sections": [
+  [
+   "cast",
+   "Who lives in the comics?",
+   "Six shelves of characters and series. Each one loads only when you open it.",
+   "The sentences are ours. First appearances, artists and groups come from the linked articles and from Wikidata. No covers, panels or logos are shown; the figures belong to their owners."
+  ],
+  [
+   "trim",
+   "How big is a comic?",
+   "Lay two sizes side by side.",
+   ""
+  ]
+ ],
+ "css": [
+  "cast-catalog.css"
+ ],
+ "find": "Try Tintin, webtoon, Tezuka or Singapore",
+ "made": "The page on the drawing board, the plates and the books are our own shapes. No publisher’s drawing is shown.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "comic-panels",
+   "Panels, Reading Direction and Dots"
+  ],
+  [
+   "library",
+   "The Library"
+  ]
+ ],
+ "data": "comic-room-data.js\"></script><script defer src=\"cast-catalog.js",
+ "scene": "room3d-comics.js",
+ "script": "comic-room.js"
+}

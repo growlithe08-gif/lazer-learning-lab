@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T78):** **Fact or Fiction** (now a hall with a sorting desk) and the new **Primary Sources and Hoaxes**, both in Wing 04. The 13 briefs of 29 December are saved in `qa/briefs/`. **Next in the queue:** Comics, Manga & Graphic Novels with its neighbour, then the six character shards, children's books, First Aid; after that the Interdisciplinary Lab.
+**Finished in this batch (T79):** Four new rooms in Wing 08: **Comics, Manga & Graphic Novels**, **Panels, Reading Direction and Dots**, **Children’s Literature & Illustrated Books**, **Page Turns, Gutters and Colour Plates**. With them the six comics shards, four book shards and the wider figure schema. **Next in the queue:** First Aid, CPR & AED with its neighbour in Wing 11, then the Interdisciplinary Lab.
 
 | Batch | What is done |
 |---|---|
@@ -58,6 +58,7 @@ A museum website for students and families that feels made by a professional stu
 | T76 | **World Religions:** six families, 30 profiles, 394 branches, food rules with inheritance, comparison, texts and stories, plans from the street to the centre, 15 cards and 17 people. **Sacred Space:** direction of prayer from any place, echo by Sabine's law, copied books, 15 cards and 3 people. |
 | T77 | **The Innovation Archive:** 18 inventions with a tree of what they needed, a line of time, two engines, 18 cards and 9 people; bench and archive kept. **Patents, Priority Disputes and Co-Invention:** seven pairs, dates side by side, two rules, 12 cards and 5 people. |
 | T78 | **Fact or Fiction:** a sorting desk for the cards of all 21 wings, missed cards, 14 cards and 5 people. **Primary Sources and Hoaxes:** seven claims, six tests, a carbon clock, 15 cards and 8 people. |
+| T79 | **Comics, Manga & Graphic Novels** and **Children’s Literature:** two halls and a catalogue of 679 figures and series that loads shelf by shelf. **Panels, Reading Direction and Dots** and **Page Turns, Gutters and Colour Plates** beside them. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -110,6 +111,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Report on Newton and Leibniz:** dated 1712, printed early in 1713. The room says 1712.
 - **Napoleon's height:** 1.67 m by one article, 1.70 m by another. The room gives both.
 - **Hitler Diaries, Dawson:** the 2016 study points to Charles Dawson; it is not a confession.
+- **Danger Dan:** the brief names Lesley-Anne and Monica Choong. The publisher and the authors’ own page say Lesley-Anne and Monica **Lim**. The room says Lim.
+- **Six kinds of panel step:** no open encyclopedia lists them; the source is a study guide to McCloud’s book.
+- **Kate Kane, Loki, Venom, Cable:** more than one first appearance is counted. The cards name both.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -451,7 +455,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: fact or fiction and hoaxes (T78)
+### Latest batch: comics and children's books (T79)
+- **First appearances** come from the fact boxes of the articles. For part of the world and shōnen shelves the articles are still being read, so some cards have no date yet.
+- **Shōnen, world and book shelves** were not yet read by a verifier.
+- **Firecrawl** is out of credits until the evening of 29 December (UTC). Wikipedia allows only about 50 openings at a time, then a long pause.
+
+### fact or fiction and hoaxes (T78)
 - **Ruflo connector:** not reachable. This environment's network does not allow its host (403 from the proxy). Its board and memory cannot be used; its roles work as ordinary helpers.
 - **About 700 filler cards** are left out of the game. They are still in the card files.
 - **The cards of the game** carry no source of their own; only the 14 cards up close do.
@@ -774,6 +783,7 @@ None are half-finished.
 - **World Religions:** `world-religions.html`, `faith-room.js`, `faith-data.js` (profiles, food rules, words), `faith-room-data.js` (buildings, people); on demand `faith-tree-1..6.js`, `faith-texts-1..6.js`, `faith-stories.js`, built by `scripts/t54/build_faith.py` from `scripts/t54/religions/`. **Sacred Space:** `sacred-space.html`, `sacred-room.js`, `sacred-room-data.js`. Halls `room3d-faith.js`; pictures `assets/faithroom/`, `assets/sacredroom/`.
 - **Innovation:** `innovation.html`, `invent-room.js`, `invent-room-data.js`, `invent-room.css`, older `innovation-workshop.js` and `archives.js`; `patents-priority.html`, `priority-room.js`, `priority-room-data.js`; halls `room3d-invent.js`; pictures `assets/inventroom/`, `assets/priorityroom/`. `make_pages.py` knows `raw` now: markup that an older script fills.
 - **Fact or Fiction:** `fact-or-fiction.html`, `verdict-room.js`, `verdict-room-data.js`, `verdict-room.css`; `sources-hoaxes.html`, `hoax-room.js`, `hoax-room-data.js`; halls `room3d-verdict.js`; pictures `assets/verdictroom/`, `assets/hoaxroom/`.
+- **Comics and books:** `comics.html`, `comic-room.js`, `comic-room-data.js`; `comic-panels.html`, `gutter-room.js`, `gutter-room-data.js`; `childrens-books.html`, `book-room.js`, `book-room-data.js`; `picture-book-press.html`, `press-room.js`, `press-room-data.js`; halls `room3d-comics.js`, `room3d-books.js`; catalogue `cast-catalog.js`, `cast-catalog.css`, `comic-cast-*.js`, `book-cast-*.js`, made by `scripts/t54/build_cast.py` from `scripts/t54/comics/*.txt`, `overrides.json` and `qa/comics/facts.json`. To add a figure: one line in the text file, then `fetch_comics.py`, then `build_cast.py`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -845,19 +855,22 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Fact or Fiction** is a hall with a sorting desk. Cards can be filtered by all 21 wings and by how tricky they are; there is a streak, a deck of missed cards and saving to a file. Card files load only when they are needed.
-- **Primary Sources and Hoaxes** is new: seven claims traced back step by step, six tests for six objects, a carbon clock.
-- **Ruflo AI team:** the roles researcher and verifier were tried once, read only. The verifier found about 16 weak or wrong statements in the two rooms; they are corrected.
+- **Comics:** eight shelves of the world, paper sizes to compare, 19 cards, 12 people.
+- **Catalogue of figures and series:** 679 cards in ten files that load one by one. Search and filters by role, trait, power or skill, medium, group and series. Spoilers are closed until opened.
+- **Panels:** a page read in three directions, six kinds of step across the gap, two sheets of dots.
+- **Children’s books:** five bays of the world, from picture to word, 17 cards, 15 people. All series from the list are in, except those named under Limits.
+- **Page Turns:** a sheet that folds into sixteen pages, a fox in the gutter, four colour blocks.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T78 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T79 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **The game** was played at both widths: answer, streak, all 21 wings, missed cards, reload.
-- **All statements** of both rooms against their articles.
+- **Every card** of the catalogue was opened at both widths: no empty words, no overflow, all buttons at least 44 px, spoilers closed.
+- **Helpers with the verifier role** read the DC, Marvel, shōjo and East Asia lists against the articles; about 60 fields were corrected.
+- **Whole site after T78:** 359 pages, 0 problems.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 355 pages after T75, 0 problems. The check after T77 was cut off by a restart; it runs again after this batch.
-- **Every page after T78:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 359 pages after T78, 0 problems.
+- **Every page after T79:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -869,7 +882,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Comics: hall `room3d-comics.js` is written but was not looked at yet. Raw facts from Wikidata lie in `qa/comics/` (`scripts/t54/harvest_comics.py`, `leads_comics.py`).
+0. **Start here:** First Aid: hall `room3d-aid.js` is written but was not looked at yet. The sources are read: Singapore 2026 guidelines (links in the brief notes of T80).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T02:21:29.000Z",
+ "generatedAt": "2026-12-29T02:59:20.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18455,
+  "required": 18521,
   "found": 0,
-  "missing": 18455,
+  "missing": 18521,
   "invalid": 0,
   "planned": 0
  },
@@ -116,6 +116,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Children’s Literature & Illustrated Books": {
+   "total": 17,
+   "found": 0,
+   "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
   "Cloud Chambers, Bubble Chambers and Particle Detectors": {
    "total": 20,
    "found": 0,
@@ -127,6 +134,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Comics, Manga & Graphic Novels": {
+   "total": 19,
+   "found": 0,
+   "missing": 19,
    "invalid": 0,
    "planned": 0
   },
@@ -484,6 +498,20 @@
    "total": 335,
    "found": 0,
    "missing": 335,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Page Turns, Gutters and Colour Plates": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Panels, Reading Direction and Dots": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -231297,6 +231325,864 @@
    "status": "missing",
    "acceptedPaths": [
     "hoaxroom-circle.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-manga.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Manga (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-manga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-manga.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-shonen.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Shōnen (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-shonen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-shonen.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-shojo.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Shōjo (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-shojo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-shojo.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-seinen.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Seinen and josei (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-seinen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-seinen.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-kodomo.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Manga for children (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-kodomo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-kodomo.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-webtoon.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Manhwa and webtoons (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-webtoon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-webtoon.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-manhua.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Manhua (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-manhua.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-manhua.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-lian.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Lianhuanhua (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-lian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-lian.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-sea.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Singapore and Malaysia (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-sea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-sea.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-kibyoshi.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Kibyōshi (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-kibyoshi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-kibyoshi.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-america.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "American comic books (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-america.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-america.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-under.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Comix with an x (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-under.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-under.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-bd.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Bande dessinée (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-bd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-bd.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-ligne.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "The clear line (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-ligne.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-ligne.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-fumetti.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Fumetti (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-fumetti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-fumetti.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-british.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "British weeklies (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-british.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-british.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-india.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Comics of India (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-india.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-india.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-historieta.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "Historietas (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-historieta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-historieta.jpg"
+   ]
+  },
+  {
+   "path": "comicroom-novel.jpg",
+   "section": "Comics, Manga & Graphic Novels",
+   "subject": "What is a graphic novel? (one photograph, this subject only)",
+   "exhibit": "Comics, Manga & Graphic Novels",
+   "folder": "(site root)",
+   "filename": "comicroom-novel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "comicroom-novel.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-closure.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Closure (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-closure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-closure.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-gutter.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "The gutter (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-gutter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-gutter.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-panel.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "The panel (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-panel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-panel.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-six.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Six kinds of step (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-six.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-six.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-splash.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "The splash (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-splash.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-splash.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-rtl.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Why manga begins at the back (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-rtl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-rtl.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-yonkoma.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Four panels (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-yonkoma.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-yonkoma.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-scroll.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "The long strip (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-scroll.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-scroll.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-balloon.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "The balloon (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-balloon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-balloon.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-kami.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Kamishibai (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-kami.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-kami.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-halftone.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Halftone (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-halftone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-halftone.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-cmyk.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Four inks (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-cmyk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-cmyk.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-moire.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Moiré (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-moire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-moire.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-tone.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Screentone (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-tone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-tone.jpg"
+   ]
+  },
+  {
+   "path": "gutterroom-benday.jpg",
+   "section": "Panels, Reading Direction and Dots",
+   "subject": "Ben Day dots (one photograph, this subject only)",
+   "exhibit": "Panels, Reading Direction and Dots",
+   "folder": "(site root)",
+   "filename": "gutterroom-benday.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gutterroom-benday.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-orbis.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "The world in pictures (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-orbis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-orbis.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-pancha.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Five books of animals (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-pancha.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-pancha.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-red.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Red, blue, black, yellow (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-red.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-red.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-newbery.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "A bookseller for children (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-newbery.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-newbery.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-struwwel.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Struwwelpeter (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-struwwel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-struwwel.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-peter.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Small books for small hands (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-peter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-peter.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-caterpillar.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "A hole in the page (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-caterpillar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-caterpillar.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-wild.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Being angry is allowed (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-wild.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-wild.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-wordless.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Books without words (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-wordless.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-wordless.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-popup.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Books that stand up (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-popup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-popup.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-chapter.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "From picture book to novel (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-chapter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-chapter.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-asare.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Tawia Goes to Sea (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-asare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-asare.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-chike.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Chike and the River (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-chike.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-chike.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-bojunga.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "A bag full of wishes (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-bojunga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-bojunga.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-moomin.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "A valley for everybody (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-moomin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-moomin.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-singapore.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Stories from Singapore (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-singapore.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-singapore.jpg"
+   ]
+  },
+  {
+   "path": "bookroom-prizes.jpg",
+   "section": "Children’s Literature & Illustrated Books",
+   "subject": "Medals (one photograph, this subject only)",
+   "exhibit": "Children’s Literature & Illustrated Books",
+   "folder": "(site root)",
+   "filename": "bookroom-prizes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bookroom-prizes.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-thirtytwo.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Why 32 pages? (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-thirtytwo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-thirtytwo.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-signature.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "The gathering (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-signature.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-signature.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-imposition.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Pages on their heads (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-imposition.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-imposition.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-turn.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "The page turn (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-turn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-turn.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-gutter.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "What the fold swallows (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-gutter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-gutter.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-ends.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Endpapers (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-ends.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-ends.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-board.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Books for teeth (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-board.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-board.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-wood.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "One block, one colour (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-wood.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-wood.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-evans.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Toy books (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-evans.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-evans.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-wooden.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Against the grain (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-wooden.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-wooden.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-stone.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Drawing on stone (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-stone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-stone.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-chromo.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "Nineteen stones (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-chromo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-chromo.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-register.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "In register (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-register.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-register.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-offset.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "The detour over rubber (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-offset.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-offset.jpg"
+   ]
+  },
+  {
+   "path": "pressroom-jacket.jpg",
+   "section": "Page Turns, Gutters and Colour Plates",
+   "subject": "The coat of the book (one photograph, this subject only)",
+   "exhibit": "Page Turns, Gutters and Colour Plates",
+   "folder": "(site root)",
+   "filename": "pressroom-jacket.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pressroom-jacket.jpg"
    ]
   },
   {

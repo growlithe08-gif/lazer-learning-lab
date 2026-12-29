@@ -2276,5 +2276,141 @@
   "news": [
    "Primary Sources and Hoaxes is new beside it: seven claims traced back step by step, from the Cottingley fairies to the Hitler Diaries, six tests for six objects, and a carbon clock. With 15 cards and 8 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "comics",
+  "wing": 8,
+  "after": "lib-best-selling-books",
+  "cast": [
+   "Keeper of the Drawing Board",
+   "ink-stained apron, a pencil behind the ear and a long scarf",
+   "scarf",
+   "#3a6a8a",
+   "#d8a040",
+   "pointer"
+  ],
+  "title": "Comics, Manga & Graphic Novels",
+  "data": "comic-room-data.js",
+  "script": "comic-room.js",
+  "var": "LLL_COMICROOM",
+  "slot": "comicroom",
+  "hook": "Which way do you open this one?",
+  "sum": "A slanted drawing board, four colour plates, a page read in three directions, sheets of dots and a shelf from magazine to book.",
+  "will": [
+   "Open eight shelves of the world’s comics",
+   "Find characters by role, trait or skill",
+   "Lay two paper sizes side by side"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Comics, Manga & Graphic Novels is new: eight shelves from manga and webtoons to bandes dessinées and historietas, paper sizes to compare, 19 cards and 12 people. A catalogue of about 500 characters and series loads shelf by shelf: Marvel, DC, shōnen and seinen, shōjo and josei, East and Southeast Asia, and the rest of the world. Filter by role, trait, skill, medium and group; spoilers stay closed until you open them. No covers, panels or logos; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "comic-panels",
+  "wing": 8,
+  "after": "comics",
+  "cast": [
+   "Printer of the Four Inks",
+   "rolled sleeves, goggles and a loupe on a string",
+   "goggles",
+   "#8a3a5a",
+   "#5aa8c8",
+   "pointer"
+  ],
+  "title": "Panels, Reading Direction and Dots",
+  "data": "gutter-room-data.js",
+  "script": "gutter-room.js",
+  "var": "LLL_GUTTERROOM",
+  "slot": "gutterroom",
+  "hook": "What happened between these two pictures?",
+  "sum": "A page with a walking marker, two frames with a gap, two sheets of dots, four screens on four angles and a scroll.",
+  "will": [
+   "Step through a page from left, right or above",
+   "Widen the gap between two pictures",
+   "Turn two dot sheets until waves appear"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Panels, Reading Direction and Dots is new beside it: one little story in three directions, six kinds of step across the gap, and two sheets of dots that make waves. With 15 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "childrens-books",
+  "wing": 8,
+  "after": "comic-panels",
+  "cast": [
+   "Reader Aloud",
+   "a long knitted cardigan with a pocket for every book",
+   "star",
+   "#4a7a6a",
+   "#e8a84a",
+   "pointer"
+  ],
+  "title": "Children’s Literature & Illustrated Books",
+  "data": "book-room-data.js",
+  "script": "book-room.js",
+  "var": "LLL_BOOKROOM",
+  "slot": "bookroom",
+  "hook": "Who read to you first?",
+  "sum": "A picture book on a cradle, a castle of paper that stands up, five bays of the world, drawers full of pictures and books from tiny to huge.",
+  "will": [
+   "Look for a series or a figure on four shelves",
+   "Slide from a book without words to a novel",
+   "Meet writers from Ghana, Brazil, Japan and Finland"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Children’s Literature & Illustrated Books is new: five bays of the world, a scale from picture to word, 17 cards and 15 people. A catalogue of about 160 series and figures loads shelf by shelf: funny diaries such as Geronimo Stilton and Diary of a Wimpy Kid, magic and myths such as Harry Potter and Percy Jackson, classics together with series from Singapore, and picture books. No covers and no quotations; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "picture-book-press",
+  "wing": 8,
+  "after": "childrens-books",
+  "cast": [
+   "Bookbinder",
+   "leather apron, a bone folder and red thread",
+   "compass",
+   "#7a4a3a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Page Turns, Gutters and Colour Plates",
+  "data": "press-room-data.js",
+  "script": "press-room.js",
+  "var": "LLL_PRESSROOM",
+  "slot": "pressroom",
+  "hook": "Why is page 11 standing on its head?",
+  "sum": "A sheet that folds itself into sixteen pages, four blocks and a proof, a fox in the gutter, a stone press and two sewn gatherings.",
+  "will": [
+   "Fold one sheet into sixteen pages",
+   "Keep a fox out of the gutter",
+   "Print a picture from four blocks"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Page Turns, Gutters and Colour Plates is new beside it: a sheet that folds into sixteen pages, a fox that must not fall into the fold, and four blocks that print one picture. With 15 cards and 7 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

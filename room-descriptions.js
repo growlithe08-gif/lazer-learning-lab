@@ -570,6 +570,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Two loupes over two sheets, a skull with a wrong jaw, sixty forged volumes, paper fairies on pins and a clock made of carbon.",
     youWill: ["Climb from a headline to its first source", "Choose the right test for six objects", "Turn a carbon clock back 50,000 years"]
   },
+  "comics.html": {
+    wing: 8, title: "Comics, Manga & Graphic Novels",
+    summary: "A slanted drawing board, four colour plates, a page read in three directions, sheets of dots and a shelf from magazine to book.",
+    youWill: ["Open eight shelves of the world’s comics", "Find characters by role, trait or skill", "Lay two paper sizes side by side"]
+  },
+  "comic-panels.html": {
+    wing: 8, title: "Panels, Reading Direction and Dots",
+    summary: "A page with a walking marker, two frames with a gap, two sheets of dots, four screens on four angles and a scroll.",
+    youWill: ["Step through a page from left, right or above", "Widen the gap between two pictures", "Turn two dot sheets until waves appear"]
+  },
+  "childrens-books.html": {
+    wing: 8, title: "Children’s Literature & Illustrated Books",
+    summary: "A picture book on a cradle, a castle of paper that stands up, five bays of the world, drawers full of pictures and books from tiny to huge.",
+    youWill: ["Look for a series or a figure on four shelves", "Slide from a book without words to a novel", "Meet writers from Ghana, Brazil, Japan and Finland"]
+  },
+  "picture-book-press.html": {
+    wing: 8, title: "Page Turns, Gutters and Colour Plates",
+    summary: "A sheet that folds itself into sixteen pages, four blocks and a proof, a fox in the gutter, a stone press and two sewn gatherings.",
+    youWill: ["Fold one sheet into sixteen pages", "Keep a fox out of the gutter", "Print a picture from four blocks"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

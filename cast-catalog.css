@@ -1,0 +1,19 @@
+/* Catalogue of invented characters (cast-catalog.js) and small tools of the comics and children's book rooms */
+.ct-box[hidden],.ct-f[hidden]{display:none}
+.ct-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;margin:.8rem 0}
+.ct-f{min-width:0}.ct-f label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.25rem;color:#f0dcae}
+.ct-f .mw-search{width:100%;min-height:44px;box-sizing:border-box}
+.ct-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem;margin:.8rem 0}
+#main .ct-list .ct-b{min-height:52px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;gap:.1rem;border-radius:12px;padding:.5rem .75rem;white-space:normal;overflow-wrap:anywhere}
+.ct-list .ct-b span{font-size:.82rem;opacity:.85}
+.ct-card{outline-offset:4px;margin-top:1rem}.ct-card:empty{display:none}
+#main .ct-card{background:#fbf3df!important;border-radius:14px;padding:1rem 1.1rem;border-left:6px solid #b8862c}
+#main .ct-card,#main .ct-card *{color:#1c1508!important;-webkit-text-fill-color:#1c1508!important}
+.ct-card h3{margin:.1rem 0 .2rem;font-size:1.5rem}.ct-card p{margin:.35rem 0}.ct-role{font-size:.88rem;font-weight:700}.ct-say{font-size:1.08rem}.ct-h{font-weight:700}
+.ct-tags{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.45rem 0}.ct-tags b{min-width:4.2rem}
+#main .ct-tags span{background:#ecdcb4!important;border-radius:999px;padding:.2rem .65rem;font-size:.92rem}
+.ct-dl{display:grid;grid-template-columns:minmax(6.5rem,9.5rem) minmax(0,1fr);gap:.3rem .8rem;margin:.7rem 0}.ct-dl dt{font-weight:700}.ct-dl dd{margin:0;overflow-wrap:anywhere}
+.ct-sp{margin:.6rem 0}#main .ct-sp summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;text-decoration:underline}
+#main .ct-card button{background:#fff!important;border:2px solid #7a5a1c!important;min-height:44px}
+#main .ct-card a{text-decoration:underline}.ct-src{font-size:.88rem}
+@media (max-width:480px){.ct-dl{grid-template-columns:1fr}.ct-dl dd{margin-bottom:.35rem}.ct-list{grid-template-columns:1fr 1fr}}

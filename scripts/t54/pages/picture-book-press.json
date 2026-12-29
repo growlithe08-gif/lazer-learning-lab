@@ -1,0 +1,43 @@
+{
+ "p": "pg",
+ "wing": [
+  8,
+  "Library, Language & Connections"
+ ],
+ "title": "Page Turns, Gutters and Colour Plates",
+ "desc": "Fold one sheet into sixteen pages, keep a fox out of the gutter and print a picture from four blocks: how a picture book is made.",
+ "lede": "A picture book is a folded sheet with good timing.",
+ "sections": [
+  [
+   "gutter",
+   "Do not lose the fox",
+   "Move the fox and see what the fold takes.",
+   "A page 250 mm wide, a fox 120 mm. The loss in the fold depends on the binding; the slider is a play, not a standard."
+  ],
+  [
+   "plates",
+   "Four blocks, one fox",
+   "Switch the plates on and off and let them slip.",
+   "The picture is ours. Real plates carry fine dots; ours carry flat colours, as woodblocks do."
+  ]
+ ],
+ "css": [
+  "cast-catalog.css"
+ ],
+ "find": "Try signature, Harunobu, stone or endpaper",
+ "made": "The page numbers on the sheet are worked out by folding it in the program three times.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "childrens-books",
+   "Children’s Literature & Illustrated Books"
+  ],
+  [
+   "comic-panels",
+   "Panels, Reading Direction and Dots"
+  ]
+ ],
+ "data": "press-room-data.js",
+ "scene": "room3d-books.js",
+ "script": "press-room.js"
+}

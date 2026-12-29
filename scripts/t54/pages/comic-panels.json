@@ -1,0 +1,39 @@
+{
+ "p": "gt",
+ "wing": [
+  8,
+  "Library, Language & Connections"
+ ],
+ "title": "Panels, Reading Direction and Dots",
+ "desc": "Step through a comic page from left, from right or downwards, widen the gap between two pictures, and turn two sheets of dots until a pattern appears that nobody drew.",
+ "lede": "A comic page is a machine: gaps make time, direction makes surprise, and dots make grey.",
+ "sections": [
+  [
+   "gap",
+   "What happens in the gap?",
+   "Six kinds of step, and a gap you can widen.",
+   "Six kinds after Scott McCloud. The dots for your share are our own rough scale."
+  ],
+  [
+   "dots",
+   "A pattern nobody drew",
+   "Turn one sheet of dots over another.",
+   "The width of the pattern is worked out from the turn and the spacing of the two sheets."
+  ]
+ ],
+ "css": [
+  "cast-catalog.css"
+ ],
+ "find": "Try gutter, moiré, webtoon or balloon",
+ "made": "The little story with the ball is our own. The dots are far larger than in print.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "comics",
+   "Comics, Manga & Graphic Novels"
+  ]
+ ],
+ "data": "gutter-room-data.js",
+ "scene": "room3d-comics.js",
+ "script": "gutter-room.js"
+}

@@ -1,0 +1,43 @@
+{
+ "p": "cb",
+ "wing": [
+  8,
+  "Library, Language & Connections"
+ ],
+ "title": "Children’s Literature & Illustrated Books",
+ "desc": "From the first picture book of 1658 to books without words: five bays of the world, a scale from picture to word, and a catalogue of nearly a hundred series from Geronimo Stilton to Sherlock Sam.",
+ "lede": "Somebody reads aloud, somebody looks at the picture, and both are in the same story.",
+ "sections": [
+  [
+   "cast",
+   "Which story are you looking for?",
+   "Four shelves of series and their figures. Each one loads only when you open it.",
+   "The sentences are ours. Authors, years and first appearances come from the linked articles and from Wikidata. No covers and no quotations are shown; the figures belong to their owners."
+  ],
+  [
+   "mix",
+   "Pictures or words?",
+   "From a book without words to a novel almost without pictures.",
+   ""
+  ]
+ ],
+ "css": [
+  "cast-catalog.css"
+ ],
+ "find": "Try Peter Rabbit, medal, Ghana or Anno",
+ "made": "The fox, the castle and all books are our own shapes. No illustration from a real book is shown.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "picture-book-press",
+   "Page Turns, Gutters and Colour Plates"
+  ],
+  [
+   "comics",
+   "Comics, Manga & Graphic Novels"
+  ]
+ ],
+ "data": "book-room-data.js\"></script><script defer src=\"cast-catalog.js",
+ "scene": "room3d-books.js",
+ "script": "book-room.js"
+}
