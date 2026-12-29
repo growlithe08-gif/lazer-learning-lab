@@ -1,4 +1,4 @@
-/* Watch and Play for eleven sports in the Simulation Arena: shared sums and the small language in which the sports are written (sport-lab-a.js, -b.js, -c.js).
+/* Watch and Play for eighteen sports in the Simulation Arena: shared sums and the small language in which the sports are written (sport-lab-a.js, -b.js, -c.js, -d.js).
    Places are in metres: x along the field (gold attacks towards +x), z across it (towards the viewer), y up. All speeds, reactions and results are toy values. */
 (function () {
   'use strict';

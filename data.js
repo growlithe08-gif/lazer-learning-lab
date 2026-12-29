@@ -3631,6 +3631,7 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Simulation Arena has seven more sports on its big table: ice hockey, American football, baseball, boxing, mixed martial arts, professional wrestling and road cycling. Go through moves and rules step by step, then kick a field goal, steal a base or sprint for the finish. Five quick games stay at the end of the list. Results are toy values, not real results, forecasts or betting advice; models are toy-style and not 1:1 with real life.",
       "Copa América has a hall now: every winner since 1916 as a growing tower, a team that landed two days late and still beat Brazil, and how rarely the best one wins. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Straight to Penalties is new: what thirty more minutes are worth, how ten countries become twelve, and a coin that sent Italy to a final. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Africa Cup of Nations has a hall now: every winner since 1957 as a growing tower, Zambia’s cup for the friends who were lost, and a final that went to court. The archive has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",

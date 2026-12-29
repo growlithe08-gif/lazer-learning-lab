@@ -438,9 +438,11 @@
   });
   SIMS.push(window.LLL_CHESS_SIM ? window.LLL_CHESS_SIM : null);
   SIMS = SIMS.filter(Boolean);
-  /* Watch and Play: eleven sports have a hall of their own (sport-lab.js). They take the place of the small game with the same name; without that script the small games stay */
+  /* Watch and Play: eighteen sports have a hall of their own (sport-lab.js). Most of them take the place of the small game with the same name; without that script the small games stay */
   var LAB = window.LLL_SPORTLAB && window.LLL_SPORTLAB.mount ? window.LLL_SPORTLAB : null, lab = null;
-  if (LAB) { var ORD = ['kart', 'football', 'basketball', 'badminton', 'tennis', 'volleyball', 'rugby', 'cricket', 'athletics', 'swimming', 'hockey', 'judo', 'boxing', 'cycling', 'nfl', 'nhl', 'mlb', 'chess'], old = {}; SIMS.forEach(function (x) { old[x.id] = x; }); SIMS = ORD.map(function (i) { return LAB.S[i] ? { id: i, name: LAB.S[i].name, icon: LAB.S[i].icon, lab: true } : old[i]; }).filter(Boolean).concat(SIMS.filter(function (x) { return ORD.indexOf(x.id) < 0; })); }
+  if (LAB) { var ORD = ['kart', 'football', 'basketball', 'gridiron', 'baseball', 'icehockey', 'tennis', 'cricket', 'hockey', 'rugby', 'volleyball', 'badminton', 'athletics', 'swimming', 'cycling', 'boxing', 'mma', 'prowrestling', 'judo', 'chess'], KEEP = ['boxing', 'cycling', 'nfl', 'nhl', 'mlb'], old = {}; SIMS.forEach(function (x) { old[x.id] = x; });
+    /* five small games stay at the end of the list, also where a hall has the same name */
+    SIMS = ORD.map(function (i) { return LAB.S[i] ? { id: i, name: LAB.S[i].name, icon: LAB.S[i].icon, lab: true } : old[i]; }).concat(KEEP.map(function (i) { return old[i] && Object.assign({}, old[i], { id: LAB.S[i] ? i + '-game' : i, name: old[i].name + ', small game' }); })).filter(Boolean); }
 
   /* ---------- shell: tabs, canvas, pad, loop ---------- */
   var q = new URLSearchParams(location.search), cur = null, state = {}, keys = {};
