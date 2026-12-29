@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The People Registry has a hall now: who was alive in which year, why so many people come from films, and who lies in two drawers. The registry has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Lost Days is new: how an old date becomes a new one, which countries left out ten days or more, and how a very great age is checked. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
       "The Simulation Arena has seven more sports on its big table: ice hockey, American football, baseball, boxing, mixed martial arts, professional wrestling and road cycling. Go through moves and rules step by step, then kick a field goal, steal a base or sprint for the finish. Five quick games stay at the end of the list. Results are toy values, not real results, forecasts or betting advice; models are toy-style and not 1:1 with real life.",
       "Copa América has a hall now: every winner since 1916 as a growing tower, a team that landed two days late and still beat Brazil, and how rarely the best one wins. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Straight to Penalties is new: what thirty more minutes are worth, how ten countries become twelve, and a coin that sent Italy to a final. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",

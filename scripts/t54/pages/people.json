@@ -1,0 +1,54 @@
+{
+ "p": "pr",
+ "wing": [
+  7,
+  "People & Legacies"
+ ],
+ "title": "People Registry",
+ "desc": "Who was alive in which year, why so many people come from films, and who lies in two drawers. Counted from the registry below.",
+ "lede": "10,732 cards, and an honest gap wherever we do not know something.",
+ "sections": [
+  [
+   "roles",
+   "Which drawer is the fullest?",
+   "Counted from the registry.",
+   "Some people are counted twice, because they are in two drawers."
+  ],
+  [
+   "born",
+   "When were they born?",
+   "Ten years for each column.",
+   ""
+  ],
+  [
+   "gaps",
+   "What we do not know",
+   "An empty place is better than a guess.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try queen of hearts, hat, shy, Vienna or 106",
+ "made": "All numbers were counted from the registry further down. Somebody without a date of death is counted as alive only if born in 1926 or later. Years of life are counted from year to year, so an age may be one year too high.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "lost-days",
+   "Lost Days"
+  ],
+  [
+   "in-memoriam",
+   "In Memoriam"
+  ],
+  [
+   "athlete-registry",
+   "Athlete Registry"
+  ]
+ ],
+ "data": "people-facts.js\"></script><script defer src=\"lab-room-pr.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab5.js\"></script><script defer src=\"lab-room5.js",
+ "script": "lab-room.js",
+ "graft": "The registry itself"
+}

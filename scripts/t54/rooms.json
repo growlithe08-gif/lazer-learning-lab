@@ -6561,5 +6561,73 @@
   "news": [
    "Two Calendars, Six Continents is new: when two leagues play at the same time, and how the places for clubs were shared out. With 8 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "people",
+  "wing": 7,
+  "after": "people",
+  "cast": [
+   "Registrar of Everybody",
+   "brown jacket, a pencil behind each ear",
+   "goggles",
+   "#e0b088",
+   "#5a3a22",
+   "pointer"
+  ],
+  "title": "People Registry",
+  "data": "lab-room-pr.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labpr",
+  "hook": "Who was alive in the year you choose?",
+  "sum": "A drum with a hundred and twelve little drawers, six piles of cards that grow with the year, a person with two hats and a big book.",
+  "will": [
+   "See who was alive in a year",
+   "Find out which drawer is the fullest",
+   "Meet people in two drawers"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The People Registry has a hall now: who was alive in which year, why so many people come from films, and who lies in two drawers. The registry has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "lost-days",
+  "wing": 7,
+  "after": "people",
+  "cast": [
+   "Owner of Two Birthdays",
+   "jacket with a sundial on the sleeve",
+   "compass",
+   "#f0c8a8",
+   "#8a4a24",
+   "pointer"
+  ],
+  "title": "Lost Days",
+  "data": "lab-room-os.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labos",
+  "hook": "How can you go to bed on the 4th and get up on the 15th?",
+  "sum": "Two strips of days that slide apart, a September without a middle, a cake with 122 candles and a clock that has never been wrong.",
+  "will": [
+   "Turn an old date into a new one",
+   "See which country changed when",
+   "Check a very great age"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Lost Days is new: how an old date becomes a new one, which countries left out ten days or more, and how a very great age is checked. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

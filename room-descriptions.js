@@ -1125,6 +1125,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Two rings of twelve months, boots for snow and sand, places as towers and six cups.",
     youWill: ["Find months when both play", "Count places in two ways", "Give a player a holiday"]
   },
+  "people.html": {
+    wing: 7, title: "People Registry",
+    summary: "A drum with a hundred and twelve little drawers, six piles of cards that grow with the year, a person with two hats and a big book.",
+    youWill: ["See who was alive in a year", "Find out which drawer is the fullest", "Meet people in two drawers"]
+  },
+  "lost-days.html": {
+    wing: 7, title: "Lost Days",
+    summary: "Two strips of days that slide apart, a September without a middle, a cake with 122 candles and a clock that has never been wrong.",
+    youWill: ["Turn an old date into a new one", "See which country changed when", "Check a very great age"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

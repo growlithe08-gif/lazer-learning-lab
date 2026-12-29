@@ -209,6 +209,8 @@ R=[
  (r'^number-behind-the-name\.html','Owner of the Number 1,612','white coat, a bun with a pencil in it','goggles','#f0c8a8','#4a8ae0','pointer'),
  (r'^continental-hall\.html','Traveller with Two Flights and a Boat','blue polo, a shell on a string','backpack','#6a4028','#2ab0c0','pointer'),
  (r'^two-calendars\.html','Holder of Two Diaries','polo shirt, one diary for each hand','compass','#c89068','#e8803a','pointer'),
+ (r'^people\.html','Registrar of Everybody','brown jacket, a pencil behind each ear','goggles','#e0b088','#5a3a22','pointer'),
+ (r'^lost-days\.html','Owner of Two Birthdays','jacket with a sundial on the sleeve','compass','#f0c8a8','#8a4a24','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

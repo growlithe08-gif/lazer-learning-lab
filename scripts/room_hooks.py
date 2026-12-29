@@ -147,6 +147,7 @@ HOOKS = {
  'two-courts': 'May I push the ball out of the ring?',
  'number-behind-the-name': 'Who was Elo?',
  'two-calendars': 'Why do some play football only in summer?',
+ 'lost-days': 'How can you go to bed on the 4th and get up on the 15th?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

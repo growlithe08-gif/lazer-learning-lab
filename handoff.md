@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T98):** Ice hockey, American football, baseball, boxing, mixed martial arts, professional wrestling and road cycling have Watch and Play on the big table of the Simulation Arena. With that, all numbered rooms of Wing 06 are built. **Next in the queue:** Wing 07 of `2026-12-25-wings06-19-table-landing-briefs.md`: People Registry with its companion room about calendars and dates, then In Memoriam, Makers and Moments and the others; after that Wings 08 to 19 and At the Table. The landing page comes last.
+**Finished in this batch (T99):** Wing 07, Room 01: a hall for the People Registry, and the new companion room Lost Days about old and new calendars and very great ages. **Next in the queue:** Wing 07, Room 02: In Memoriam with its companion about obituaries, then Makers and Moments, Makers, Moments, the weekly page, the Accessibility Lab, Mythical Creatures, Folklore, Languages.
 
 | Batch | What is done |
 |---|---|
@@ -78,6 +78,7 @@ A museum website for students and families that feels made by a professional stu
 | T96 | **Swing to East and West:** eleven laboratories and one hall. |
 | T97 | **The last cups of Wing 06:** seven halls and seven companions. |
 | T98 | **Simulation Arena:** seven more sports. Wing 06 complete. |
+| T99 | **Wing 07 begins:** People Registry and Lost Days. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -202,6 +203,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Clubs of Oceania:** Auckland City has 13 or 14 titles, depending on the article. The room gives no number.
 - **Two dead flies of Reykjavík:** some say there was only one.
 - **Size of the big American wrestling ring:** about 20 feet, as in The Ring Laboratory; not looked up again.
+- **Cervantes:** died on 22 April 1616 and was buried on the 23rd, according to the article read. The room says “probably already on the 22nd”.
+- **Shigechiyo Izumi:** claimed 120 years, about 105 according to a study of 1987. The room names only the doubt.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -228,7 +231,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **216 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **218 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -348,7 +351,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 36 ✅ Continental Champions (`continental-hall.html`) · ✅ Intercontinental Club Brackets, Calendar-Year vs. Split-Season Alignment & Confederation Slot Math (`two-calendars.html`)
 
 **Brief wing 07**
-- 01 ⬜ People Registry · ⬜ Biographical Dates, Old Style vs. New Style Calendars & Lifespan Verification
+- 01 ✅ People Registry (`people.html`) · ✅ Biographical Dates, Old Style vs. New Style Calendars & Lifespan Verification (`lost-days.html`)
 - 02 ⬜ In Memoriam · ⬜ Obituaries, Archival Necrologies & How Historical Legacies Get Reassessed
 - 03 ⬜ Makers and Moments — All Weeks of 2026 · ⬜ ISO 8601 Week Numbering, Leap Weeks & Annual Editorial Ledgers
 - 04 ⬜ Makers of the Moment · ⬜ Peer Review, Preprint Servers & How Contemporary Research Gets Verified
@@ -543,7 +546,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Seven more sports in the Simulation Arena; Wing 06 is complete (T98)
+### Latest batch: Wing 07 begins: People Registry hall and Lost Days (T99)
+- **Filters by world region and by kind of name**, asked for in the brief, are not built: the registry has no field for either.
+- **Balance:** nearly eight in ten people in the registry come from the Oscar lists. The room says so. New people from other fields were not added.
+- **3,170 people have no birthday** in our file, and 205 born before 1926 have no date of death. They are left out of the timeline.
+
+### Seven more sports in the Simulation Arena; Wing 06 is complete (T98)
 - **Real squads and a whole random match** are asked for in the briefs of the leagues, and a seat picker in the brief of the arena. The table has three seats and invented players instead; that part is not built.
 - **Rules of wrestling and of cycling groups** were not compared with their Wikipedia articles in this batch, because the reader stopped earlier. The rule about crashes was.
 - **Drawing at high graphics and on real devices** has not been tried.
@@ -1001,6 +1009,7 @@ None are half-finished.
 - **Scenes:** `room3d-lab2.js`, `room3d-lab3.js`, `room3d-lab4.js` (not used yet). **Engines:** `lab-room2.js`, `lab-room3.js`. **Counted data:** `registry-facts.js`. **Data:** `lab-room-sw.js`, `-pu`, `-rg`, `-lv`, `-tf`, `-al`, `-re`, `-nm`, `-ss`, `-tl`, `-lt`, `-ew`.
 - **Data:** `league-room-cm.js`, `-an`, `-as`, `-wn`, `-eu`, `-ch`, `-cc`; `lab-room-kn.js`, `-ha`, `-tb`, `-sb`, `-fn`, `-eo`, `-ca`. **Engines:** `league-room.js`, `lab-room4.js`. **Scenes:** `room3d-league.js`, `room3d-lab4.js`. **Not linked yet:** `sport-lab-d.js`.
 - **Sports:** `sport-lab-d.js`. **Changed:** `sport-lab-core.js`, `sport-lab.js`, `room3d-sportlab.js`, `sports-sim.js`, `sports-sim.html`.
+- **Data:** `lab-room-pr.js`, `lab-room-os.js`, `people-facts.js` (counted). **Engine:** `lab-room5.js`. **Scene:** `room3d-lab5.js`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -1072,19 +1081,19 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Seven sports (new):** 22 sequences to go through step by step and 10 exercises. For fighting sports there are no lessons in hitting, holding or falling.
-- **Small games kept:** boxing, cycling, NFL, NHL and MLB stay at the end of the list as small games.
-- **Table of the arena:** a riding pose with two wheels, a flat puck, and models of a puck, a glove and a wheel.
+- **People Registry (hall, registry unchanged):** a slider for every second year from 1750 to 2026 shows how many of our people were alive, with names that lead to their pages. All numbers are counted by `scripts/t54/people_facts.cjs`.
+- **Lost Days (new):** turns old dates into new ones, shows who changed when, and explains how a great age is checked.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T98 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T99 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Fairness worked out:** every exercise was calculated with thousands of settings over ten rounds. Stealing a base had rounds that nobody could win; that is fixed.
-- **A rule was out of date:** since 2025 a cyclist who crashes alone near the finish no longer gets the time of the group.
+- **Counted, not guessed:** the draft said that most of our people were alive around 1950. Counting shows 1976.
+- **Unreadable names:** the links to people were yellow on yellow. Fixed before publishing.
+- **Calendar sums** tested with Newton, Washington, the October Revolution and the change of 1582, including the days of the week.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 428 pages after T97, 0 problems.
-- **Every page after T98:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 428 pages after T97, 0 problems. The sweeps for T98 were cut short, once by a restart of the machine and once by me because pages had changed; the sweep after T99 covers both.
+- **Every page after T99:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -1096,7 +1105,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Room 01 of Wing 07 starts at line 184 of that file. The page is `people.html`.
+0. **Start here:** Room 02 starts at line 209 of `2026-12-25-wings06-19-table-landing-briefs.md`. The page `in-memoriam.html` already has a garden scene (`room3d-garden.js`). Look at that first, and keep it.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

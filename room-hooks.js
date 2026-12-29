@@ -222,6 +222,7 @@ window.LLL_ROOM_HOOKS = {
 "linear-algebra.html": "Four numbers can bend a whole sheet of squared paper. Which arrows on it will still point the same way?",
 "logic.html": "A hotel has endless rooms and every one is taken. Can you still get a bed for the night?",
 "long-trips.html": "Why does the aeroplane fly in a curve?",
+"lost-days.html": "How can you go to bed on the 4th and get up on the 15th?",
 "lost-worlds.html": "The Indus Valley script is still undeciphered. Which other civilisations left traces we cannot yet read?",
 "lunar-new-year.html": "In the Great Race the Rat rode across the river on the Ox’s back, then jumped off to finish first. Why did the Dragon only come fifth?",
 "makers.html": "Behind every invention, book and building is a person. Whose work changed the most lives?",

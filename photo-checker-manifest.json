@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T21:00:40.000Z",
+ "generatedAt": "2026-12-29T21:43:45.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19718,
+  "required": 19734,
   "found": 0,
-  "missing": 19718,
+  "missing": 19734,
   "invalid": 0,
   "planned": 0
  },
@@ -795,6 +795,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Lost Days": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Lunar New Year and the Twelve Animals": {
    "total": 11,
    "found": 0,
@@ -1002,6 +1009,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "People Registry": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -248598,6 +248612,214 @@
    "status": "missing",
    "acceptedPaths": [
     "labca-japan2.jpg"
+   ]
+  },
+  {
+   "path": "labpr-cards.jpg",
+   "section": "People Registry",
+   "subject": "Written on playing cards (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-cards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-cards.jpg"
+   ]
+  },
+  {
+   "path": "labpr-boxes.jpg",
+   "section": "People Registry",
+   "subject": "Two hundred and five boxes (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-boxes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-boxes.jpg"
+   ]
+  },
+  {
+   "path": "labpr-volumes.jpg",
+   "section": "People Registry",
+   "subject": "Sixty-three volumes full of lives (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-volumes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-volumes.jpg"
+   ]
+  },
+  {
+   "path": "labpr-name.jpg",
+   "section": "People Registry",
+   "subject": "Robert Zimmerman? Never heard of him (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-name.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-name.jpg"
+   ]
+  },
+  {
+   "path": "labpr-shaw.jpg",
+   "section": "People Registry",
+   "subject": "A Nobel Prize and an Oscar (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-shaw.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-shaw.jpg"
+   ]
+  },
+  {
+   "path": "labpr-curie.jpg",
+   "section": "People Registry",
+   "subject": "Two prizes, two elements (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-curie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-curie.jpg"
+   ]
+  },
+  {
+   "path": "labpr-seaborg.jpg",
+   "section": "People Registry",
+   "subject": "His own element (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-seaborg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-seaborg.jpg"
+   ]
+  },
+  {
+   "path": "labpr-shy.jpg",
+   "section": "People Registry",
+   "subject": "Very shy, and very light (one photograph, this subject only)",
+   "exhibit": "People Registry",
+   "folder": "(site root)",
+   "filename": "labpr-shy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpr-shy.jpg"
+   ]
+  },
+  {
+   "path": "labos-ten.jpg",
+   "section": "Lost Days",
+   "subject": "To bed on the 4th, up on the 15th (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-ten.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-ten.jpg"
+   ]
+  },
+  {
+   "path": "labos-leap.jpg",
+   "section": "Lost Days",
+   "subject": "Not every four years (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-leap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-leap.jpg"
+   ]
+  },
+  {
+   "path": "labos-feb30.jpg",
+   "section": "Lost Days",
+   "subject": "The thirtieth of February (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-feb30.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-feb30.jpg"
+   ]
+  },
+  {
+   "path": "labos-riot.jpg",
+   "section": "Lost Days",
+   "subject": "Give us back our eleven days! (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-riot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-riot.jpg"
+   ]
+  },
+  {
+   "path": "labos-october.jpg",
+   "section": "Lost Days",
+   "subject": "The October Revolution was in November (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-october.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-october.jpg"
+   ]
+  },
+  {
+   "path": "labos-poets.jpg",
+   "section": "Lost Days",
+   "subject": "The same date, but not the same day (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-poets.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-poets.jpg"
+   ]
+  },
+  {
+   "path": "labos-calment.jpg",
+   "section": "Lost Days",
+   "subject": "One hundred and twenty-two (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-calment.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-calment.jpg"
+   ]
+  },
+  {
+   "path": "labos-izumi.jpg",
+   "section": "Lost Days",
+   "subject": "A brother with the same name? (one photograph, this subject only)",
+   "exhibit": "Lost Days",
+   "folder": "(site root)",
+   "filename": "labos-izumi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labos-izumi.jpg"
    ]
   },
   {

@@ -1,0 +1,43 @@
+{
+ "p": "os",
+ "wing": [
+  7,
+  "People & Legacies"
+ ],
+ "title": "Lost Days",
+ "desc": "Turn an old date into a new one, see how countries left out ten days or more, and check whether somebody can really be so old.",
+ "lede": "To bed on the 4th, up on the 15th.",
+ "sections": [
+  [
+   "switch",
+   "Who changed when?",
+   "The night with the missing days.",
+   "Only a few countries. Many others changed in the years between."
+  ],
+  [
+   "proof",
+   "Can that be true?",
+   "How to check a great age.",
+   "An invented person, and only the most important question. Real checks take years."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try sleep, brother, Sweden, noughts or 122",
+ "made": "The dates are worked out with day numbers, for every year from 1582 to 1950. Before Britain changed in 1752, the year there began on 25 March; in Scotland it had begun on 1 January since 1600.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "people",
+   "People Registry"
+  ],
+  [
+   "people-oldest-verified",
+   "The Oldest People"
+  ]
+ ],
+ "data": "lab-room-os.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab5.js\"></script><script defer src=\"lab-room5.js",
+ "script": "lab-room.js"
+}
