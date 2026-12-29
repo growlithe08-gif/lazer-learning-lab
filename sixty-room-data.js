@@ -1,0 +1,18 @@
+/* The Cycle of Sixty (Wing 05). Read on 29 December 2026. */
+(function () {
+  'use strict'; var W = 'https://en.wikipedia.org/wiki/', src = {}; [['sx', 'Sexagenary_cycle'], ['st', 'Heavenly_Stems'], ['br', 'Earthly_Branches'], ['wx', 'Wuxing_(Chinese_philosophy)'], ['zo', 'Chinese_zodiac']].forEach(function (s) { src[s[0]] = ['Wikipedia: ' + s[1].replace(/_/g, ' '), W + s[1]]; });
+  window.LLL_SIXTYROOM = { read: '29 December 2026', src: src,
+    stems: [['甲', 'jiǎ', 'Wood'], ['乙', 'yǐ', 'Wood'], ['丙', 'bǐng', 'Fire'], ['丁', 'dīng', 'Fire'], ['戊', 'wù', 'Earth'], ['己', 'jǐ', 'Earth'], ['庚', 'gēng', 'Metal'], ['辛', 'xīn', 'Metal'], ['壬', 'rén', 'Water'], ['癸', 'guǐ', 'Water']],
+    branches: [['子', 'zǐ', 'Rat'], ['丑', 'chǒu', 'Ox'], ['寅', 'yín', 'Tiger'], ['卯', 'mǎo', 'Rabbit'], ['辰', 'chén', 'Dragon'], ['巳', 'sì', 'Snake'], ['午', 'wǔ', 'Horse'], ['未', 'wèi', 'Goat'], ['申', 'shēn', 'Monkey'], ['酉', 'yǒu', 'Rooster'], ['戌', 'xū', 'Dog'], ['亥', 'hài', 'Pig']],
+    items: [
+      { id: 'pair', name: 'Two wheels, sixty names', g: 'sum', cls: 'Ten and twelve', k: 'sexagenary cycle ten stems twelve branches sixty', lead: ['Ten signs of the one kind, twelve of the other. With every year both move on by one. Only after sixty years does the first pair come round again.', 'sx'] },
+      { id: 'half', name: 'Why not a hundred and twenty?', g: 'sum', cls: 'The missing half', k: 'least common multiple 60 120 parity', lead: ['Ten times twelve is 120. But both step on together, so an odd one never meets an even one. Half of all pairs never happen: there is no wood ox with the first sign.', 'sx'] },
+      { id: 'phase', name: 'Five phases, twice each', g: 'sum', cls: 'Wood, fire, earth, metal, water', k: 'wuxing five phases elements yin yang', lead: ['The ten stems go through the five phases in pairs. So 2026 is a year of the fire horse, and 1966 was one, too.', 'wx st'] },
+      { id: 'bone', name: 'On shoulder blades and shells', g: 'old', cls: 'About 1250 BC', k: 'oracle bones shang dynasty days', lead: ['The kings of the Shang had questions scratched into bones. Beside them stands the day, in just these signs. That is how long people have been counting so.', 'st sx'] },
+      { id: 'day', name: 'Never a day left out', g: 'old', cls: 'The count of days', k: 'day cycle continuous count', lead: ['First of all days were counted, only later years. Since then one day has followed another by sixties, whatever emperor ruled and whatever the calendar said.', 'sx'] },
+      { id: 'hour', name: 'The hour of the Rat', g: 'use', cls: 'Twelve double hours', k: 'double hours rat midnight horse noon shichen', lead: ['The day, too, had twelve parts, each two hours long. The Rat has midnight, the Horse noon.', 'br'] },
+      { id: 'sixty', name: 'Sixty is a feast', g: 'use', cls: 'A full round', k: 'sixtieth birthday hwangap kanreki full cycle', lead: ['On your sixtieth birthday the wheels stand as they did when you were born. In East Asia that is celebrated with special joy.', 'sx'] },
+      { id: 'japan', name: 'Counted elsewhere, too', g: 'use', cls: 'Japan, Korea, Vietnam, Tibet', k: 'japan korea vietnam tibet rabjung', lead: ['Japan took it over in 604. Tibet begins its count with another pair, the fire rabbit.', 'sx'] }],
+    people: [], history: [['1250 BC', 'The first signs on bones, about that time.', 'st'], ['604', 'Japan counts by sixties.', 'sx'], ['1984', 'The present round begins.', 'sx'], ['2044', 'The next one begins.', 'sx']],
+    debates: [['Does the year of birth say anything about you?', 'Many people like to think so, and it makes for good conversation.', 'zo', 'Nobody has been able to show it. Everybody in a school class would be alike.', 'zo']] };
+})();

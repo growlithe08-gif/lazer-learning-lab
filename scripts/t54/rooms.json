@@ -3705,5 +3705,141 @@
   "news": [
    "Solar Time and the Date Line is new beside it: the figure of eight, true noon over 195 capitals, three dates at once and the Friday that Samoa left out. With 11 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "world-festivals",
+  "wing": 5,
+  "after": "world-festivals",
+  "cast": [
+   "Keeper of the Feasts",
+   "bright patchwork coat with twelve pockets and a string of tiny lamps",
+   "star",
+   "#5e4030",
+   "#ffd070",
+   "pointer"
+  ],
+  "title": "Festivals Around the World",
+  "data": "feast-room-data.js",
+  "script": "feast-room.js",
+  "var": "LLL_FEASTROOM",
+  "slot": "feastroom",
+  "hook": "Which feast comes next, and why does its date move?",
+  "sum": "A wheel of the year with a light for every feast, a stair of oil lamps, a spring table, bowls of water and three masks.",
+  "will": [
+   "Find the next feast and count the days",
+   "Watch a feast wander through the calendar",
+   "Open the archive with eleven feasts"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Festivals Around the World has a hall now: a wheel of the year with real dates from 2024 to 2030, how a feast wanders, and the archive as before. With 14 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "calendars",
+  "wing": 5,
+  "after": "world-festivals",
+  "cast": [
+   "Mender of Calendars",
+   "night-blue coat with three rings on the sleeve and a string of thirteen beads",
+   "scarf",
+   "#38405a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Calendars and Drifting Dates",
+  "data": "calendar-room-data.js",
+  "script": "calendar-room.js",
+  "var": "LLL_CALENDARROOM",
+  "slot": "calendarroom",
+  "hook": "What do you do when twelve Moons are too short for a year?",
+  "sum": "Three rings that turn at their own pace, two unequal rods, nineteen columns, a row of Moons and stones for leap years.",
+  "will": [
+   "Follow three new years for 33 years",
+   "Read one day in ten calendars",
+   "Find years with thirteen months"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Calendars and Drifting Dates is new beside it: three new years over 33 years, one day in ten calendars, the month that comes twice and two Easters. With 9 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "halloween",
+  "wing": 5,
+  "after": "halloween",
+  "cast": [
+   "Carver of Turnips",
+   "moss-green coat with leaves in the hem and a lantern on a string",
+   "goggles",
+   "#3a2a22",
+   "#e07a20",
+   "pointer"
+  ],
+  "title": "Halloween",
+  "data": "hallow-room-data.js",
+  "script": "hallow-room.js",
+  "var": "LLL_HALLOWROOM",
+  "slot": "hallowroom",
+  "hook": "Which came first, the turnip or the pumpkin?",
+  "sum": "A pumpkin beside a turnip, a door with three callers, a tub of apples, a magic lantern and a rider without a head.",
+  "will": [
+   "Guess how old each custom is",
+   "Carve a pumpkin or a turnip",
+   "Open the archive with films, figures and songs"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Halloween has a hall now: a guessing game through twelve centuries, a lantern to carve, and the archive with traditions, characters, films and music as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "turning-points",
+  "wing": 5,
+  "after": "halloween",
+  "cast": [
+   "Counter of Daylight",
+   "olive coat with eight buttons and a small sun on a wire",
+   "backpack",
+   "#4a4428",
+   "#ffd860",
+   "pointer"
+  ],
+  "title": "The Turning Points of the Year",
+  "data": "cross-room-data.js",
+  "script": "cross-room.js",
+  "var": "LLL_CROSSROOM",
+  "slot": "crossroom",
+  "hook": "How long is the day where you live?",
+  "sum": "A wheel with eight spokes, four lanterns, a bonfire, three paths of the Sun and the first sheaves.",
+  "will": [
+   "Move a small Sun round the year",
+   "Compare the day from Reykjavík to Wellington",
+   "Look up the twenty-four steps of the Sun"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Turning Points of the Year is new beside it: eight points on a wheel, the length of the day at any latitude, lanterns from Europe and Asia, and the 24 solar terms for every year. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

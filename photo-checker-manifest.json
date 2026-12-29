@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T13:01:02.000Z",
+ "generatedAt": "2026-12-29T13:09:56.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18967,
+  "required": 19011,
   "found": 0,
-  "missing": 18967,
+  "missing": 19011,
   "invalid": 0,
   "planned": 0
  },
@@ -155,6 +155,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Calendars and Drifting Dates": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -319,6 +326,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Festivals Around the World": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
   "First Aid, CPR & AED Fundamentals": {
    "total": 10,
    "found": 0,
@@ -407,6 +421,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Halloween": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -1002,6 +1023,13 @@
    "total": 7,
    "found": 0,
    "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Turning Points of the Year": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -238247,6 +238275,578 @@
    "status": "missing",
    "acceptedPaths": [
     "solarroom-nobody.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-diwali.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Diwali (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-diwali.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-diwali.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-eid.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Eid al-Fitr and Eid al-Adha (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-eid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-eid.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-matariki.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Matariki (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-matariki.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-matariki.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-vesak.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Vesak (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-vesak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-vesak.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-thai.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Thaipusam (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-thai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-thai.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-nowruz.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Nowruz (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-nowruz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-nowruz.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-dongzhi.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Dongzhi (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-dongzhi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-dongzhi.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-carnival.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Carnival (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-carnival.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-carnival.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-songkran.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Songkran (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-songkran.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-songkran.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-timkat.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Timkat (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-timkat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-timkat.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-inti.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Inti Raymi (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-inti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-inti.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-durbar.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Durbar (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-durbar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-durbar.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-kwanzaa.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Kwanzaa (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-kwanzaa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-kwanzaa.jpg"
+   ]
+  },
+  {
+   "path": "feastroom-why.jpg",
+   "section": "Festivals Around the World",
+   "subject": "Eleven days earlier (one photograph, this subject only)",
+   "exhibit": "Festivals Around the World",
+   "folder": "(site root)",
+   "filename": "feastroom-why.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "feastroom-why.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-eleven.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "Eleven days too short (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-eleven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-eleven.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-meton.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "It works out after nineteen years (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-meton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-meton.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-month.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "What a month is (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-month.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-month.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-islam.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "Let it wander (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-islam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-islam.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-thirteen.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "Now and then thirteen (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-thirteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-thirteen.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-leap.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "One more day, but not always (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-leap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-leap.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-persian.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "The Sun decides (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-persian.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-persian.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-ethio.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "Thirteen months of sunshine (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-ethio.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-ethio.jpg"
+   ]
+  },
+  {
+   "path": "calendarroom-easter.jpg",
+   "section": "Calendars and Drifting Dates",
+   "subject": "Sunday after the full Moon (one photograph, this subject only)",
+   "exhibit": "Calendars and Drifting Dates",
+   "folder": "(site root)",
+   "filename": "calendarroom-easter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "calendarroom-easter.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-samhain.jpg",
+   "section": "Halloween",
+   "subject": "Samhain (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-samhain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-samhain.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-hallows.jpg",
+   "section": "Halloween",
+   "subject": "The evening before the saints (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-hallows.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-hallows.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-soul.jpg",
+   "section": "Halloween",
+   "subject": "A cake for a soul (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-soul.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-soul.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-turnip.jpg",
+   "section": "Halloween",
+   "subject": "First came the turnip (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-turnip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-turnip.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-heavy.jpg",
+   "section": "Halloween",
+   "subject": "Heavier than a small car (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-heavy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-heavy.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-treat.jpg",
+   "section": "Halloween",
+   "subject": "Trick or treat (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-treat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-treat.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-apple.jpg",
+   "section": "Halloween",
+   "subject": "No hands (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-apple.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-apple.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-jack.jpg",
+   "section": "Halloween",
+   "subject": "Jack and the coal (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-jack.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-jack.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-rider.jpg",
+   "section": "Halloween",
+   "subject": "The rider without a head (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-rider.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-rider.jpg"
+   ]
+  },
+  {
+   "path": "hallowroom-show.jpg",
+   "section": "Halloween",
+   "subject": "Ghosts of light (one photograph, this subject only)",
+   "exhibit": "Halloween",
+   "folder": "(site root)",
+   "filename": "hallowroom-show.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hallowroom-show.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-quarter.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "When the rent was due (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-quarter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-quarter.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-cross.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Half way in between (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-cross.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-cross.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-imbolc.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Imbolc (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-imbolc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-imbolc.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-belt.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Beltane (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-belt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-belt.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-lugh.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Lughnasadh (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-lugh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-lugh.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-samhain.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Samhain (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-samhain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-samhain.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-lantern.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Laterne, Laterne (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-lantern.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-lantern.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-punkie.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Give us a candle (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-punkie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-punkie.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-moon.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Rabbits and stars of paper (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-moon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-moon.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-terms.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "Twenty-four steps (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-terms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-terms.jpg"
+   ]
+  },
+  {
+   "path": "crossroom-lidong.jpg",
+   "section": "The Turning Points of the Year",
+   "subject": "The same day, far away (one photograph, this subject only)",
+   "exhibit": "The Turning Points of the Year",
+   "folder": "(site root)",
+   "filename": "crossroom-lidong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "crossroom-lidong.jpg"
    ]
   },
   {

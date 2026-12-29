@@ -1,0 +1,43 @@
+{
+ "p": "cq",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Turning Points of the Year",
+ "desc": "Eight points on the wheel of the year, how long the day lasts where you live, lanterns against the dark, and the twenty-four steps of the Sun in East Asia.",
+ "lede": "Four days belong to the Sun. Four more lie in between.",
+ "sections": [
+  [
+   "where",
+   "The same day, elsewhere",
+   "How long is it light?",
+   "From sunrise to sunset, worked out by the page."
+  ],
+  [
+   "terms",
+   "Twenty-four steps of the Sun",
+   "The solar terms of East Asia.",
+   "Worked out for the time of Beijing. Right to within a few minutes; near midnight that can mean a day."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try bonfire, lantern, harvest, May or solstice",
+ "made": "The length of the day is worked out for 2027. Hills and houses are not taken into account.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "halloween",
+   "Halloween"
+  ],
+  [
+   "solar-time",
+   "Solar Time and the Date Line"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"capital-data.js\"></script><script defer src=\"cross-room-data.js",
+ "scene": "room3d-hallow.js",
+ "script": "cross-room.js"
+}

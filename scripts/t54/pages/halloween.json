@@ -1,0 +1,56 @@
+{
+ "p": "hw",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Halloween",
+ "desc": "How old are the lanterns, the disguises, the sweets? Guess the year, carve a pumpkin or a turnip, then open the archive with traditions, characters, films and music.",
+ "lede": "Much of it is older than you think, and some of it much younger.",
+ "sections": [
+  [
+   "carve",
+   "Carve a lantern",
+   "No knife needed.",
+   ""
+  ],
+  [
+   "archive",
+   "The archive",
+   "Traditions, characters, films and music.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try turnip, soul, horseman, sugar or 1917",
+ "made": "The years are those of the first sources we know of. The custom itself may be older.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "turning-points",
+   "The Turning Points of the Year"
+  ],
+  [
+   "dia-de-los-muertos",
+   "Día de los Muertos"
+  ]
+ ],
+ "data": "hallow-room-data.js",
+ "scene": "room3d-hallow.js",
+ "script": "hallow-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"halloween-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"halloween-archive\" aria-label=\"Halloween: Traditions, Characters, Films &amp; Music profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Halloween\" target=\"_blank\" rel=\"noopener noreferrer\">Halloween</a></li><li><a href=\"https://en.wikipedia.org/wiki/Trick-or-treating\" target=\"_blank\" rel=\"noopener noreferrer\">Trick-or-treating</a></li><li><a href=\"https://en.wikipedia.org/wiki/Jack-o%27-lantern\" target=\"_blank\" rel=\"noopener noreferrer\">Jack-o'-lantern</a></li><li><a href=\"https://en.wikipedia.org/wiki/Headless_Horseman\" target=\"_blank\" rel=\"noopener noreferrer\">Headless Horseman</a></li><li><a href=\"https://en.wikipedia.org/wiki/Hocus_Pocus_(1993_film)\" target=\"_blank\" rel=\"noopener noreferrer\">Hocus Pocus (1993 film)</a></li><li><a href=\"https://en.wikipedia.org/wiki/It%27s_the_Great_Pumpkin,_Charlie_Brown\" target=\"_blank\" rel=\"noopener noreferrer\">It's the Great Pumpkin, Charlie Brown</a></li><li><a href=\"https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas\" target=\"_blank\" rel=\"noopener noreferrer\">The Nightmare Before Christmas</a></li><li><a href=\"https://en.wikipedia.org/wiki/Casper_(film)\" target=\"_blank\" rel=\"noopener noreferrer\">Casper (film)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Monster_Mash\" target=\"_blank\" rel=\"noopener noreferrer\">Monster Mash</a></li><li><a href=\"https://en.wikipedia.org/wiki/Thriller_(song)\" target=\"_blank\" rel=\"noopener noreferrer\">Thriller (song)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ghostbusters_(song)\" target=\"_blank\" rel=\"noopener noreferrer\">Ghostbusters (song)</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "halloween-data.js",
+  "lll-rich-archive.js"
+ ]
+}

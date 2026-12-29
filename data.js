@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Festivals Around the World has a hall now: a wheel of the year with real dates from 2024 to 2030, how a feast wanders, and the archive as before. With 14 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Calendars and Drifting Dates is new beside it: three new years over 33 years, one day in ten calendars, the month that comes twice and two Easters. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Halloween has a hall now: a guessing game through twelve centuries, a lantern to carve, and the archive with traditions, characters, films and music as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "The Turning Points of the Year is new beside it: eight points on a wheel, the length of the day at any latitude, lanterns from Europe and Asia, and the 24 solar terms for every year. With 11 cards; models are toy-style and not 1:1 with real life.",
       "Capitals by Population has a hall now: twelve huge capitals counted two ways, a town whose limit you move, capitals smaller than another city, and all 195 by size and height. The whole table stays. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Planned Capitals is new beside it: fourteen moves from Washington to Nusantara with distance, year and reason, and a country in which you place the capital yourself. With 11 cards and 6 people; models are toy-style and not 1:1 with real life.",
       "Highest and Lowest Points has a hall now: two countries side by side, three rankings, 46 countries with land below the sea, and the whole table as before. With 9 cards; models are toy-style and not 1:1 with real life.",

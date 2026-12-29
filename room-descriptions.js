@@ -780,6 +780,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A figure of eight in brass, a sundial, a bent date line, two clocks that disagree and a calendar with a missing day.",
     youWill: ["Follow the Sun through its figure of eight", "Find true noon in any capital", "See three dates at the same moment"]
   },
+  "world-festivals.html": {
+    wing: 5, title: "Festivals Around the World",
+    summary: "A wheel of the year with a light for every feast, a stair of oil lamps, a spring table, bowls of water and three masks.",
+    youWill: ["Find the next feast and count the days", "Watch a feast wander through the calendar", "Open the archive with eleven feasts"]
+  },
+  "calendars.html": {
+    wing: 5, title: "Calendars and Drifting Dates",
+    summary: "Three rings that turn at their own pace, two unequal rods, nineteen columns, a row of Moons and stones for leap years.",
+    youWill: ["Follow three new years for 33 years", "Read one day in ten calendars", "Find years with thirteen months"]
+  },
+  "halloween.html": {
+    wing: 5, title: "Halloween",
+    summary: "A pumpkin beside a turnip, a door with three callers, a tub of apples, a magic lantern and a rider without a head.",
+    youWill: ["Guess how old each custom is", "Carve a pumpkin or a turnip", "Open the archive with films, figures and songs"]
+  },
+  "turning-points.html": {
+    wing: 5, title: "The Turning Points of the Year",
+    summary: "A wheel with eight spokes, four lanterns, a bonfire, three paths of the Sun and the first sheaves.",
+    youWill: ["Move a small Sun round the year", "Compare the day from Reykjavík to Wellington", "Look up the twenty-four steps of the Sun"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

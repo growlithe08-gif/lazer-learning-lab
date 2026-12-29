@@ -1,0 +1,49 @@
+{
+ "p": "cl",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Calendars and Drifting Dates",
+ "desc": "Three new years over 33 years: one wanders, one swings, one stands still. The same day in ten calendars, years with thirteen months, two Easters and the rule for the leap day.",
+ "lede": "Twelve Moons and one year do not fit. What do you do about it?",
+ "sections": [
+  [
+   "today",
+   "Which day is it elsewhere?",
+   "One day, ten names.",
+   "From the calendar tables in your browser; the Chinese one is worked out by the page."
+  ],
+  [
+   "twice",
+   "The month that comes twice",
+   "Years with thirteen months in East Asia.",
+   "Worked out for the time of Beijing."
+  ],
+  [
+   "easter",
+   "Two Easters and a leap day",
+   "By the rules of the churches.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Easter, leap, Metonic, thirteen or Persian",
+ "made": "Green: first day of the Islamic year, after the calendar of Mecca. Red: New Year in China. Yellow: New Year in Iran. Worked out by the page for 2024 to 2057.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "world-festivals",
+   "Festivals Around the World"
+  ],
+  [
+   "solar-time",
+   "Solar Time and the Date Line"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"calendar-room-data.js",
+ "scene": "room3d-feast.js",
+ "script": "calendar-room.js"
+}
