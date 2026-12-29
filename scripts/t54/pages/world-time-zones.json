@@ -1,0 +1,60 @@
+{
+ "p": "tz",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Time Zones by Country",
+ "desc": "See four places in the world at the same moment, find an hour when everybody is awake, look up half and quarter hours, and follow month by month who puts the clocks forward.",
+ "lede": "What time is it over there, and is anybody awake?",
+ "sections": [
+  [
+   "sorts",
+   "Odd, many, late",
+   "Three kinds of clocks.",
+   "From the time zone database, for the year 2027. “At home” counts different times on 1 January."
+  ],
+  [
+   "summer",
+   "Who puts the clocks forward?",
+   "Gold: forward. Blue: changes them, but not now.",
+   "A country is coloured if any part of it changes, even if it is only a few towns, as in Mexico. From the time zone database, version 2026f. Governments sometimes change this at short notice."
+  ],
+  [
+   "table",
+   "The whole table",
+   "As in the list of time zones by country.",
+   "Every row comes from the table in the English Wikipedia article List of time zones by country (revision of 29 November 2026), read on 22 December 2026. The article counts the time zones of dependent territories with their country, lists Antarctica as its own entry, and leaves out daylight saving time, so the offsets are standard time. The offsets column lists each distinct offset named in the article’s cell; the second table is counted here from those offsets."
+  ]
+ ],
+ "raw": [
+  [
+   "table",
+   "<div class=\"lb-old\"><div class=\"rm-tablewrap\" id=\"tr-tz\" tabindex=\"0\" role=\"region\" aria-label=\"Time zones of each country, table, scrolls sideways on small screens\"></div><h3>How many countries use each offset</h3><p>Counted from the 199 entries; a country with several zones counts once for each.</p><div class=\"rm-tablewrap\" id=\"tr-tz-offsets\" tabindex=\"0\" role=\"region\" aria-label=\"How many countries use each offset, table, scrolls sideways on small screens\"></div></div>"
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "atlas-room.css"
+ ],
+ "find": "Try Nepal, railway, summer, France or 1883",
+ "made": "The time of day comes from your own device. Day and night are worked out by the page for each place.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "solar-time",
+   "Solar Time and the Date Line"
+  ],
+  [
+   "prime-meridians",
+   "Prime Meridians"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"capital-data.js\"></script><script defer src=\"zone-data.js\"></script><script defer src=\"zone-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-clock.js",
+ "script": "zone-room.js",
+ "post": [
+  "world-time-zones-data.js",
+  "lll-table-room.js"
+ ]
+}

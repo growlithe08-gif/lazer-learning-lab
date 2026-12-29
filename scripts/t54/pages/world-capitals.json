@@ -1,0 +1,66 @@
+{
+ "p": "cp",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Capitals by Population",
+ "desc": "Twelve huge capitals within their city limits and with everything around them, a town whose limit you can move, capitals that are smaller than another city, and all 195 by size and height above the sea.",
+ "lede": "Which is the largest capital? First tell me where the city ends.",
+ "sections": [
+  [
+   "limit",
+   "Move the city limits",
+   "The town stays the same. The number does not.",
+   "An invented town: crowded in the middle, thinner outside."
+  ],
+  [
+   "second",
+   "Capital against largest city",
+   "Thirty countries where they are not the same.",
+   "Within the city limits, as far as the list says. For Shanghai it gives the built-up area."
+  ],
+  [
+   "any",
+   "Any of the 195",
+   "How large, how high?",
+   "Heights from Wikidata; ten capitals have none there."
+  ],
+  [
+   "table",
+   "The whole table",
+   "All 238 entries.",
+   "Every row comes from the main table in the English Wikipedia article List of national capitals by population (revision of 24 September 2026), read on 22 December 2026. The Year column is the year of each population figure, as the article gives it, so the figures are from different years. Where a country has more than one capital, or a capital in law and another in practice, the article lists both and so does this room."
+  ]
+ ],
+ "raw": [
+  [
+   "table",
+   "<div class=\"lb-old\"><div class=\"rm-tablewrap\" id=\"tr-capitals\" tabindex=\"0\" role=\"region\" aria-label=\"National capitals by population, table, scrolls sideways on small screens\"></div></div>"
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "atlas-room.css"
+ ],
+ "find": "Try Tokyo, limits, height, second or seat",
+ "made": "The twelve capitals: figures from the list of largest cities in Wikipedia, which gives no year for them. All others: from the list of national capitals, with the year.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "planned-capitals",
+   "Planned Capitals"
+  ],
+  [
+   "world-land-borders",
+   "Land Borders"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"capital-data.js\"></script><script defer src=\"capital-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-civic.js",
+ "script": "capital-room.js",
+ "post": [
+  "world-capitals-data.js",
+  "lll-table-room.js"
+ ]
+}

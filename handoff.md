@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T86):** Global Breadth, Sampling Bias, The Research Desk (Research Log), Citation Trails, The World Discovery Challenge, The Testing Effect, Land Borders, Enclaves and Tripoints. **Next in the queue:** Wing 05: Capitals by Population with planned capitals, Highest and Lowest Points with how heights are measured, Time Zones with solar time, then the festivals.
+**Finished in this batch (T87):** Capitals by Population, Planned Capitals, Highest and Lowest Points, How Heights Get Measured, Time Zones by Country, Solar Time and the Date Line. **Next in the queue:** The festival rooms of Wing 05, each with a companion: Festivals and calendars, Halloween and the turning points of the year, Lunar New Year and the cycle of sixty, Mid-Autumn and the harvest moon, Holi and plant colours, Obon and lanterns, Día de los Muertos and cut paper, Hanukkah and flames. Then the Smithsonian room.
 
 | Batch | What is done |
 |---|---|
@@ -66,6 +66,7 @@ A museum website for students and families that feels made by a professional stu
 | T84 | **Wing 04 is finished:** ten more rooms, from consoles to compilers, each pair with a hall of its own and tools that reckon in the page. |
 | T85 | **Wing 05 begins:** six rooms with true coastlines: country logs, recognition, comparison at true scale, projections, globe and map, meridians. |
 | T86 | **Wing 05 goes on:** eight rooms on fairness, sources, remembering and borders. |
+| T87 | **Capitals, heights and time:** six rooms with a hall each. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -145,6 +146,10 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Mount Everest:** rock 8,844 metres, snow 8,848. Since 2010 China and Nepal accept both.
 - **Kazungula:** about 135 metres of common border in the article on the town.
 - **Baarle:** 22 Belgian pieces inside the Netherlands, 26 pieces in all, depending on what is counted.
+- **Highest point of Tuvalu:** 7 metres in the table, 5 in the text of the same article.
+- **Naypyidaw:** 6 November 2005 in the text, another date in the box. The room gives only the year.
+- **Equation of time:** 16 min 33 s or 16 min 25 s at most, depending on the year and the article. The page works it out for 2027.
+- **Kiribati:** the change of the date line is given as the end of 1994 and as 1995; both mean the same night.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -171,7 +176,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **124 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **130 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -239,9 +244,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 05 ✅ Research Log (`research-desk.html`) · ✅ Archival Citation Trails, Revisions & Primary Evidence Logs (`citation-trails.html`)
 - 06 ✅ The World Discovery Challenge (`field-notes-challenge.html`) · ✅ Spaced Repetition, Retrieval Practice & The Testing Effect (`testing-effect.html`)
 - 07 ✅ Land Borders (`world-land-borders.html`) · ✅ Enclaves, Exclaves, Condominiums & Tripoints (`enclaves.html`)
-- 08 ⬜ Capitals by Population · ⬜ Planned Capitals, Split Seats & Capital Relocations
-- 09 ⬜ Highest and Lowest Points · ⬜ Hypsometry, Vertical Datum & How Elevations Get Measured
-- 10 ⬜ Time Zones by Country · ⬜ Solar Time, Equation of Time & The International Date Line
+- 08 ✅ Capitals by Population (`world-capitals.html`) · ✅ Planned Capitals, Split Seats & Capital Relocations (`planned-capitals.html`)
+- 09 ✅ Highest and Lowest Points (`world-elevation-extremes.html`) · ✅ Hypsometry, Vertical Datum & How Elevations Get Measured (`measuring-heights.html`)
+- 10 ✅ Time Zones by Country (`world-time-zones.html`) · ✅ Solar Time, Equation of Time & The International Date Line (`solar-time.html`)
 - 11 ⬜ Festivals Around the World · ⬜ Lunisolar, Solar & Lunar Calendars and How Festival Dates Drift
 - 12 ⬜ Halloween: Traditions, Characters, Films & Music · ⬜ Cross-Quarter Days, Harvest Thresholds & Autumn Lantern Customs
 - 13 ⬜ Lunar New Year & the Twelve Animals · ⬜ Sexagenary Cycles, Heavenly Stems & Earthly Branches
@@ -486,7 +491,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 05: fairness, sources, quiz and borders (T86)
+### Latest batch: Wing 05: capitals, heights and time (T87)
+- **The twelve huge capitals:** the list gives no year for its figures. The page says so.
+- **Heights of ten capitals** are missing in Wikidata and stay blank.
+- **Summer time:** governments sometimes change it at short notice. The tables are those of version 2026f. For a new version run `python3 scripts/t54/build_zones.py`.
+- **Texts of the six rooms:** not yet read by a second checker.
+
+### Wing 05: fairness, sources, quiz and borders (T86)
 - **71 of the 195 research logs are short** (about 550 words, the longest have 6,000). Many of those say in their own file that they were written from general knowledge. The Research Desk shows the lengths openly; the texts were left alone, as agreed.
 - **No dish for Vietnam and Mozambique, no restaurant in Africa:** that is how it stands in the lists we took over. Global Breadth says so.
 - **Dated clues in the challenge** exist for 113 countries. The others get other clues.
@@ -859,6 +870,7 @@ None are half-finished.
 - **Halls:** `room3d-console.js`, `room3d-game.js`, `room3d-phone.js`, `room3d-firm.js`, `room3d-lang.js` (two halls each). **Pages and texts:** `tech-game-consoles.html` + `console-room*.js`, `console-media.html` + `media-room*.js`, `tech-video-games.html` + `game-room*.js`, `game-engines.html` + `engine-room*.js`, `tech-best-selling-phones.html` + `phone-room*.js`, `phone-networks.html` + `cell-room*.js`, `tech-largest-companies.html` + `firm-room*.js`, `undersea-cables.html` + `cable-room*.js`, `tech-programming-languages.html` + `lang-room*.js`, `compilers.html` + `compiler-room*.js`. The long lists stay in the `tech-…-data.js` files. Shared style: `arcade-room.css`.
 - **Halls:** `room3d-atlas.js`, `room3d-atlas2.js`, `room3d-atlas3.js`. **Pages:** `countries.html` + `country-room*.js`, `sovereignty.html` + `state-room*.js`, `atlas-comparison-lab.html` + `compare-room*.js`, `map-projections.html` + `projection-room*.js`, `map.html` + `map-room*.js`, `prime-meridians.html` + `meridian-room*.js`. **Shared:** `atlas-data.js`, `atlas-room.css`, `scripts/t54/build_atlas.cjs`.
 - **Halls:** `room3d-balance.js`, `room3d-desk.js`, `room3d-quiz.js`, `room3d-border.js`. **Pages:** `global-breadth.html`, `sampling-bias.html`, `research-desk.html`, `citation-trails.html`, `field-notes-challenge.html`, `testing-effect.html`, `world-land-borders.html`, `enclaves.html`. **Made by scripts:** `balance-data.js`, `log-index-data.js`, `quiz-dates-data.js` from `scripts/t54/build_balance.cjs`, `build_logindex.cjs`, `build_quizdates.cjs`.
+- **Halls:** `room3d-civic.js`, `room3d-height.js`, `room3d-clock.js`. **Pages:** `world-capitals.html`, `planned-capitals.html`, `world-elevation-extremes.html`, `measuring-heights.html`, `world-time-zones.html`, `solar-time.html`. **Made by scripts:** `zone-data.js`, `capital-data.js` from `scripts/t54/build_zones.py`. **For the festivals:** `sky-dates.js`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -930,27 +942,23 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Global Breadth:** the museum weighs its own collections by region: animals, fossils, dishes, restaurants, research logs, by country, by head and by land. The counts are made by `scripts/t54/build_balance.cjs`. The five galleries are still there.
-- **Sampling Bias (new):** birds that seem to live by the road, a million wrong answers, armour for an aeroplane, weights that make good.
-- **The Research Desk (new page):** the way into the 195 logs, by country, native name, capital, code or by one of almost 3,000 people. `research-log.html` without a country now leads there. The logs themselves were not touched.
-- **Citation Trails (new):** the height of Mount Everest in four editions, a check digit, a whispered sentence, a tree of copies, two calendars.
-- **World Discovery Challenge:** all 195 countries instead of 24, six kinds of clue, three hints, missed cards come back, saving as a file. The old reading challenge stays below.
-- **The Testing Effect (new):** cramming against spacing, a learning box, the slope of 1885, an experiment with ten made-up words.
-- **Land Borders:** the way with the fewest borders between any two countries, a river that wanders, four kinds of countries. The table with 208 rows stays.
-- **Enclaves and Tripoints (new):** countries inside countries, Pheasant Island month by month, a zoom on Kazungula, Bir Tawil.
-- **Corrections after fact checks:** companies, undersea cables, programming languages, countries, recognition, comparison and projections.
+- **Capitals by Population:** twelve huge capitals counted within their limits and with their surroundings, a town whose limit you move, thirty countries where another city is larger, all 195 by size and height above the sea. The table stays.
+- **Planned Capitals (new):** fourteen governments that moved, with distance, year and reason on a map, an invented country in which you place the capital, a table of shared seats.
+- **Highest and Lowest Points:** two countries side by side, three rankings, 46 countries with land below the sea. The table stays.
+- **How Heights Get Measured (new):** three mountains, three ways, three winners; a walk with telescope and staff; the air as a ruler.
+- **Time Zones by Country:** four places at one moment with day and night, an hour when everybody is awake, half and quarter hours, summer time month by month for 2027. The tables stay.
+- **Solar Time and the Date Line (new):** the figure of eight, true noon over 195 capitals, three dates at once.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T86 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T87 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Discovery Challenge:** 555 questions played by a program. All 195 countries came exactly once in one pack, always four answers, never two that fit. A foreign file is stripped down to country codes and numbers.
-- **Testing Effect:** the experiment was played through to the end. The formula of 1885 gives 57 per cent after 20 minutes and 21 after 31 days.
-- **Balance:** counted from our own files: 2,720 animals (2,226 with a range), 269 fossils, 156 countries without a fossil.
-- **Second readers:** the checks of companies and cables, languages and compilers, and countries to projections are finished and worked in.
+- **Whole site after T86:** 381 pages at both widths without a fault, 253 pages with 416 opened windows without an open placeholder.
+- **Heights:** our own sum gives 6,382.3 km from the centre of the Earth for Everest and 6,384.4 for Chimborazo, exactly as in the literature.
+- **Time zones:** made from the newest zone tables, version 2026f, not from memory.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 373 pages, no fault in any page, no leaks (after T84).
-- **Every page after T86:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 381 pages, no fault in any page, no leaks (after T86).
+- **Every page after T87:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -962,7 +970,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Capitals by Population, line 1064 of `qa/briefs/2026-12-25-every-room-briefs.md`. City and metropolitan figures come from the articles of the capitals and must be kept apart.
+0. **Start here:** The festivals, line 1130 of `qa/briefs/2026-12-25-every-room-briefs.md`. `sky-dates.js` works out new and full Moons and the East Asian calendar exactly. The halls for the first four rooms are in `room3d-feast.js` and `room3d-hallow.js`, not yet used by a page. The older festival pages have archives with full profiles, which stay.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

@@ -750,6 +750,36 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A puzzle of countries inside countries, an island that changes hands, a post for three, a house cut in two and a patch of desert that nobody claims.",
     youWill: ["Stand in an enclave inside an enclave", "See who looks after Pheasant Island this month", "Zoom in on four countries that almost meet"]
   },
+  "world-capitals.html": {
+    wing: 5, title: "Capitals by Population",
+    summary: "Twelve columns on a compass floor, a town with a movable limit, two towers, a mountain with cities and three chairs.",
+    youWill: ["Count twelve capitals with and without their surroundings", "Move the limits of a town", "Look up any capital by size and height"]
+  },
+  "planned-capitals.html": {
+    wing: 5, title: "Planned Capitals",
+    summary: "Two plans on a drafting table, a removal on the road, a building site, a dammed lake and a rack with 137 designs.",
+    youWill: ["Follow fourteen governments to their new seat", "Put a capital into an invented country", "See who shares out the seat"]
+  },
+  "world-elevation-extremes.html": {
+    wing: 5, title: "Highest and Lowest Points",
+    summary: "A glass sea with peaks above and pits below, a deep basin, a flat island, rock beside snow and two towers.",
+    youWill: ["Compare two countries from bottom to top", "Rank all of them three ways", "Find land that lies below the sea"]
+  },
+  "measuring-heights.html": {
+    wing: 5, title: "How Heights Get Measured",
+    summary: "A bumpy Earth in a smooth shell, a tide gauge, a mountain from the sea floor, an Earth with a belly, a telescope and a staff.",
+    youWill: ["Measure three mountains in three ways", "Walk uphill with telescope and staff", "Weigh the air to find your height"]
+  },
+  "world-time-zones.html": {
+    wing: 5, title: "Time Zones by Country",
+    summary: "A ring of 24 hours round a globe, three odd clocks, a wide country with one time, a lever for summer time and a station clock.",
+    youWill: ["See four places at the same moment", "Find an hour when everybody is awake", "Follow who puts the clocks forward"]
+  },
+  "solar-time.html": {
+    wing: 5, title: "Solar Time and the Date Line",
+    summary: "A figure of eight in brass, a sundial, a bent date line, two clocks that disagree and a calendar with a missing day.",
+    youWill: ["Follow the Sun through its figure of eight", "Find true noon in any capital", "See three dates at the same moment"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

@@ -1,0 +1,43 @@
+{
+ "p": "pc",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Planned Capitals",
+ "desc": "Fourteen governments that moved house, from Washington to Nusantara: how far, when and why. Put a capital into an invented country yourself, and see who shares a seat.",
+ "lede": "Sometimes a country packs up its government and moves.",
+ "sections": [
+  [
+   "place",
+   "Where would you put it?",
+   "Tap the map. The star is your capital.",
+   "An invented country. One step on the map is one kilometre."
+  ],
+  [
+   "seats",
+   "Shared seats",
+   "Not everything has to be in one city.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Brasília, storm, lake, rivals or plan",
+ "made": "Distances are measured by the page as the crow flies. The year is the one in which the new city became the capital or the seat of government.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "world-capitals",
+   "Capitals by Population"
+  ],
+  [
+   "sovereignty",
+   "Sovereignty and Recognition"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"planned-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-civic.js",
+ "script": "planned-room.js"
+}

@@ -1,0 +1,49 @@
+{
+ "p": "vd",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "How Heights Get Measured",
+ "desc": "Three mountains measured in three ways, with three winners. The bumps of the Earth, the search for nought, a walk with telescope and staff, and the air as a ruler.",
+ "lede": "Which mountain is the highest? That depends on where you begin.",
+ "sections": [
+  [
+   "any",
+   "How far are you from the centre?",
+   "The Earth is thicker at the equator.",
+   "Worked out with the smooth Earth of WGS 84."
+  ],
+  [
+   "walk",
+   "Step by step uphill",
+   "Small mistakes add up.",
+   "An invented hill. The mistakes are drawn by lot."
+  ],
+  [
+   "air",
+   "The air as a ruler",
+   "The higher, the less presses on you.",
+   "For average weather, after the standard atmosphere."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try geoid, Amsterdam, belly, staff or air",
+ "made": "The distances from the centre of the Earth are worked out by the page, without the bumps. For Chimborazo we found no sound figure from foot to top, so there is none.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "world-elevation-extremes",
+   "Highest and Lowest Points"
+  ],
+  [
+   "prime-meridians",
+   "Prime Meridians"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"datum-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-height.js",
+ "script": "datum-room.js"
+}

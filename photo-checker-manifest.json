@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T09:13:27.000Z",
+ "generatedAt": "2026-12-29T13:01:02.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18904,
+  "required": 18967,
   "found": 0,
-  "missing": 18904,
+  "missing": 18967,
   "invalid": 0,
   "planned": 0
  },
@@ -162,6 +162,13 @@
    "total": 25,
    "found": 0,
    "missing": 25,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Capitals by Population": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -431,6 +438,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Highest and Lowest Points": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
   "How Animals Move": {
    "total": 21,
    "found": 0,
@@ -442,6 +456,13 @@
    "total": 20,
    "found": 0,
    "missing": 20,
+   "invalid": 0,
+   "planned": 0
+  },
+  "How Heights Get Measured": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -676,6 +697,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Planned Capitals": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
   "Primary Sources and Hoaxes": {
    "total": 15,
    "found": 0,
@@ -782,6 +810,13 @@
    "planned": 0
   },
   "Singular Values, Condition Numbers and Least Squares": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Solar Time and the Date Line": {
    "total": 11,
    "found": 0,
    "missing": 11,
@@ -988,6 +1023,13 @@
    "total": 9,
    "found": 0,
    "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Time Zones by Country": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -237386,6 +237428,825 @@
    "status": "missing",
    "acceptedPaths": [
     "enclaveroom-nobody.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-line.jpg",
+   "section": "Capitals by Population",
+   "subject": "Where does a city end? (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-line.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-line.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-tokyo.jpg",
+   "section": "Capitals by Population",
+   "subject": "Tokyo, three times over (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-tokyo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-tokyo.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-beijing.jpg",
+   "section": "Capitals by Population",
+   "subject": "A city with mountains (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-beijing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-beijing.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-small.jpg",
+   "section": "Capitals by Population",
+   "subject": "A capital for hundreds (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-small.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-second.jpg",
+   "section": "Capitals by Population",
+   "subject": "Not the biggest (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-second.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-second.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-prim.jpg",
+   "section": "Capitals by Population",
+   "subject": "One towers above all (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-prim.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-prim.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-three.jpg",
+   "section": "Capitals by Population",
+   "subject": "Three seats for three tasks (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-three.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-hague.jpg",
+   "section": "Capitals by Population",
+   "subject": "Capital, but not the seat (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-hague.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-hague.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-high.jpg",
+   "section": "Capitals by Population",
+   "subject": "Thin air for ministers (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-high.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-high.jpg"
+   ]
+  },
+  {
+   "path": "capitalroom-low.jpg",
+   "section": "Capitals by Population",
+   "subject": "Below the sea (one photograph, this subject only)",
+   "exhibit": "Capitals by Population",
+   "folder": "(site root)",
+   "filename": "capitalroom-low.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "capitalroom-low.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-bras.jpg",
+   "section": "Planned Capitals",
+   "subject": "A city like an aeroplane (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-bras.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-bras.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-canb.jpg",
+   "section": "Planned Capitals",
+   "subject": "Circles and a triangle (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-canb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-canb.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-isla.jpg",
+   "section": "Planned Capitals",
+   "subject": "Eight zones on a grid (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-isla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-isla.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-wash.jpg",
+   "section": "Planned Capitals",
+   "subject": "Broad avenues, much quarrelling (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-wash.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-wash.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-rival.jpg",
+   "section": "Planned Capitals",
+   "subject": "So that neither wins (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-rival.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-rival.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-storm.jpg",
+   "section": "Planned Capitals",
+   "subject": "Fleeing from the storm (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-storm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-storm.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-sink.jpg",
+   "section": "Planned Capitals",
+   "subject": "The old one is sinking (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-sink.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-sink.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-young.jpg",
+   "section": "Planned Capitals",
+   "subject": "The newest of all (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-young.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-young.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-empty.jpg",
+   "section": "Planned Capitals",
+   "subject": "Too wide for so few (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-empty.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-empty.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-name.jpg",
+   "section": "Planned Capitals",
+   "subject": "Three names in 25 years (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-name.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-name.jpg"
+   ]
+  },
+  {
+   "path": "plannedroom-lake.jpg",
+   "section": "Planned Capitals",
+   "subject": "A lake for the middle (one photograph, this subject only)",
+   "exhibit": "Planned Capitals",
+   "folder": "(site root)",
+   "filename": "plannedroom-lake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "plannedroom-lake.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-span.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "Nine kilometres in one country (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-span.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-span.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-everest.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "Shared at the top (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-everest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-everest.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-low.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "The lowest shore (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-low.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-low.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-assal.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "White rim, blue water (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-assal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-assal.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-qatt.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "A hollow in the desert (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-qatt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-qatt.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-carb.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "The lowest in the Americas (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-carb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-carb.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-flat.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "Hardly higher than a house (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-flat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-flat.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-high.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "Its lowest is high up (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-high.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-high.jpg"
+   ]
+  },
+  {
+   "path": "heightroom-prom.jpg",
+   "section": "Highest and Lowest Points",
+   "subject": "High, but only a bump (one photograph, this subject only)",
+   "exhibit": "Highest and Lowest Points",
+   "folder": "(site root)",
+   "filename": "heightroom-prom.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "heightroom-prom.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-zero.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Where is nought? (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-zero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-zero.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-nap.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "A pin under a square (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-nap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-nap.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-each.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Everybody has a nought (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-each.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-each.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-geoid.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "The Earth has bumps (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-geoid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-geoid.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-gps.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "What your telephone thinks (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-gps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-gps.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-chimb.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Nearest to the stars (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-chimb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-chimb.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-mauna.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Tallest from head to foot (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-mauna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-mauna.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-step.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Step by step across the land (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-step.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-step.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-baro.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Weighing the air (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-baro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-baro.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-survey.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "Nearly seventy years (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-survey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-survey.jpg"
+   ]
+  },
+  {
+   "path": "datumroom-sikdar.jpg",
+   "section": "How Heights Get Measured",
+   "subject": "He reckoned out the highest (one photograph, this subject only)",
+   "exhibit": "How Heights Get Measured",
+   "folder": "(site root)",
+   "filename": "datumroom-sikdar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "datumroom-sikdar.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-fr.jpg",
+   "section": "Time Zones by Country",
+   "subject": "Twelve times France (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-fr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-fr.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-ru.jpg",
+   "section": "Time Zones by Country",
+   "subject": "Eleven in one piece (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-ru.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-ru.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-cn.jpg",
+   "section": "Time Zones by Country",
+   "subject": "One is enough (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-cn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-cn.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-half.jpg",
+   "section": "Time Zones by Country",
+   "subject": "And a half (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-half.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-quarter.jpg",
+   "section": "Time Zones by Country",
+   "subject": "Plus three quarters (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-quarter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-quarter.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-eucla.jpg",
+   "section": "Time Zones by Country",
+   "subject": "A time for five villages (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-eucla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-eucla.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-rail.jpg",
+   "section": "Time Zones by Country",
+   "subject": "The train is leaving (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-rail.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-rail.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-noon2.jpg",
+   "section": "Time Zones by Country",
+   "subject": "The day with two noons (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-noon2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-noon2.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-flem.jpg",
+   "section": "Time Zones by Country",
+   "subject": "Twenty-four slices (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-flem.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-flem.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-dst.jpg",
+   "section": "Time Zones by Country",
+   "subject": "Who stole my hour? (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-dst.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-dst.jpg"
+   ]
+  },
+  {
+   "path": "zoneroom-utc.jpg",
+   "section": "Time Zones by Country",
+   "subject": "The clock of all clocks (one photograph, this subject only)",
+   "exhibit": "Time Zones by Country",
+   "folder": "(site root)",
+   "filename": "zoneroom-utc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zoneroom-utc.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-sixteen.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Sixteen minutes ahead (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-sixteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-sixteen.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-why.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Two reasons (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-why.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-why.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-four.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Four days of peace (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-four.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-eight.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "An eight in the sky (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-eight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-eight.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-dial.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Three sums for a sundial (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-dial.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-dial.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-day.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "A day is not a day (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-day.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-day.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-three.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Three dates at once (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-three.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-samoa.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "No Friday (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-samoa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-samoa.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-kiri.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "First into the new day (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-kiri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-kiri.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-nolaw.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "Nobody ever decided it (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-nolaw.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-nolaw.jpg"
+   ]
+  },
+  {
+   "path": "solarroom-nobody.jpg",
+   "section": "Solar Time and the Date Line",
+   "subject": "The last to see today (one photograph, this subject only)",
+   "exhibit": "Solar Time and the Date Line",
+   "folder": "(site root)",
+   "filename": "solarroom-nobody.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "solarroom-nobody.jpg"
    ]
   },
   {

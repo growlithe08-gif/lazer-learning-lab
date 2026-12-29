@@ -1,0 +1,43 @@
+{
+ "p": "so",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Solar Time and the Date Line",
+ "desc": "Why a sundial runs up to a quarter of an hour ahead or behind, how the Sun draws an eight in the sky, when it is truly noon in any capital, and how three dates can exist at once.",
+ "lede": "Noon is when the Sun stands highest. Your clock sees it differently.",
+ "sections": [
+  [
+   "noon",
+   "When is it really noon?",
+   "The Sun over 195 capitals.",
+   "Worked out by the page, right to within a minute or two."
+  ],
+  [
+   "dates",
+   "How many dates are there right now?",
+   "Every bar is one hour of difference.",
+   "Only whole hours are drawn."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try eight, sundial, Samoa, Friday or November",
+ "made": "The place of the Sun is worked out by the page for the year 2027.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "world-time-zones",
+   "Time Zones by Country"
+  ],
+  [
+   "measuring-heights",
+   "How Heights Get Measured"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"capital-data.js\"></script><script defer src=\"zone-data.js\"></script><script defer src=\"solar-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-clock.js",
+ "script": "solar-room.js"
+}

@@ -1,0 +1,60 @@
+{
+ "p": "hl",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Highest and Lowest Points",
+ "desc": "Put two countries side by side from bottom to top, rank all of them by highest point, lowest point or both, and see which ones have land below the sea.",
+ "lede": "How far up does your country go? And how far down?",
+ "sections": [
+  [
+   "rank",
+   "Twelve at the top, twelve at the bottom",
+   "All countries by one number.",
+   ""
+  ],
+  [
+   "below",
+   "Dry land below the sea",
+   "As long as there is a rim, the water stays out.",
+   ""
+  ],
+  [
+   "table",
+   "The whole table",
+   "All 253 entries.",
+   "Every row comes from the sortable table in the English Wikipedia article List of elevation extremes by country (revision of 17 December 2026), read on 22 December 2026; the table’s own row for the whole Earth is used in the introduction and left out of the list. Elevations are given in metres as the article gives them; “sea level” counts as 0 when sorting. Where the article adds a note about a disputed or uncertain figure, the figure is shown without the note."
+  ]
+ ],
+ "raw": [
+  [
+   "table",
+   "<div class=\"lb-old\"><div class=\"rm-tablewrap\" id=\"tr-elev\" tabindex=\"0\" role=\"region\" aria-label=\"Highest and lowest points, table, scrolls sideways on small screens\"></div></div>"
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "atlas-room.css"
+ ],
+ "find": "Try Everest, Dead Sea, flat, Lesotho or salt",
+ "made": "Heights from the list of elevation extremes in Wikipedia, in metres. The feet are worked out by the page. A star marks the larger number, not the better country.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "measuring-heights",
+   "How Heights Get Measured"
+  ],
+  [
+   "map",
+   "World Map"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"height-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-height.js",
+ "script": "height-room.js",
+ "post": [
+  "world-elevation-extremes-data.js",
+  "lll-table-room.js"
+ ]
+}

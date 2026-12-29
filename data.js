@@ -3631,6 +3631,12 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Capitals by Population has a hall now: twelve huge capitals counted two ways, a town whose limit you move, capitals smaller than another city, and all 195 by size and height. The whole table stays. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Planned Capitals is new beside it: fourteen moves from Washington to Nusantara with distance, year and reason, and a country in which you place the capital yourself. With 11 cards and 6 people; models are toy-style and not 1:1 with real life.",
+      "Highest and Lowest Points has a hall now: two countries side by side, three rankings, 46 countries with land below the sea, and the whole table as before. With 9 cards; models are toy-style and not 1:1 with real life.",
+      "How Heights Get Measured is new beside it: three mountains with three winners, the bumps of the Earth, the pin under Amsterdam and the air as a ruler. With 11 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Time Zones by Country has a hall now: four places at one moment, half and quarter hours, summer time month by month after the newest zone tables, and the whole table as before. With 11 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Solar Time and the Date Line is new beside it: the figure of eight, true noon over 195 capitals, three dates at once and the Friday that Samoa left out. With 11 cards; models are toy-style and not 1:1 with real life.",
       "Land Borders has a hall now: the shortest way from any country to any other, a river that takes its border along, countries with many, one or no neighbour, and the whole table as before. With 11 cards and 3 people; models are toy-style and not 1:1 with real life.",
       "Enclaves and Tripoints is new beside it: countries nested in countries, half a year each on Pheasant Island, the short line at Kazungula and the desert that nobody wants. With 12 cards; models are toy-style and not 1:1 with real life.",
       "The Research Desk is the new way into the 195 research logs: search by country, native name, capital, code or by one of almost 3,000 people, see what is inside, and open the file. With 8 cards; models are toy-style and not 1:1 with real life.",

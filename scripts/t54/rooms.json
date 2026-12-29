@@ -3501,5 +3501,209 @@
   "news": [
    "Enclaves and Tripoints is new beside it: countries nested in countries, half a year each on Pheasant Island, the short line at Kazungula and the desert that nobody wants. With 12 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "world-capitals",
+  "wing": 5,
+  "after": "world-capitals",
+  "cast": [
+   "Counter of Crowds",
+   "terracotta coat with a skyline round the hem and a clicker counter in the hand",
+   "goggles",
+   "#5a4a38",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Capitals by Population",
+  "data": "capital-room-data.js",
+  "script": "capital-room.js",
+  "var": "LLL_CAPITALROOM",
+  "slot": "capitalroom",
+  "hook": "Which is the largest capital, and where does it end?",
+  "sum": "Twelve columns on a compass floor, a town with a movable limit, two towers, a mountain with cities and three chairs.",
+  "will": [
+   "Count twelve capitals with and without their surroundings",
+   "Move the limits of a town",
+   "Look up any capital by size and height"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Capitals by Population has a hall now: twelve huge capitals counted two ways, a town whose limit you move, capitals smaller than another city, and all 195 by size and height. The whole table stays. With 10 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "planned-capitals",
+  "wing": 5,
+  "after": "world-capitals",
+  "cast": [
+   "Mover of Governments",
+   "blue overall with rolled-up plans on the back and a bunch of office keys",
+   "backpack",
+   "#3e4a4e",
+   "#4ad0b0",
+   "pointer"
+  ],
+  "title": "Planned Capitals",
+  "data": "planned-room-data.js",
+  "script": "planned-room.js",
+  "var": "LLL_PLANNEDROOM",
+  "slot": "plannedroom",
+  "hook": "Why does a government move house?",
+  "sum": "Two plans on a drafting table, a removal on the road, a building site, a dammed lake and a rack with 137 designs.",
+  "will": [
+   "Follow fourteen governments to their new seat",
+   "Put a capital into an invented country",
+   "See who shares out the seat"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Planned Capitals is new beside it: fourteen moves from Washington to Nusantara with distance, year and reason, and a country in which you place the capital yourself. With 11 cards and 6 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "world-elevation-extremes",
+  "wing": 5,
+  "after": "world-elevation-extremes",
+  "cast": [
+   "Knower of Tops",
+   "warm climbing jacket with a coiled rope and a plumb line at the belt",
+   "goggles",
+   "#3a3a40",
+   "#7ac8e0",
+   "pointer"
+  ],
+  "title": "Highest and Lowest Points",
+  "data": "height-room-data.js",
+  "script": "height-room.js",
+  "var": "LLL_HEIGHTROOM",
+  "slot": "heightroom",
+  "hook": "How far up does your country go, and how far down?",
+  "sum": "A glass sea with peaks above and pits below, a deep basin, a flat island, rock beside snow and two towers.",
+  "will": [
+   "Compare two countries from bottom to top",
+   "Rank all of them three ways",
+   "Find land that lies below the sea"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Highest and Lowest Points has a hall now: two countries side by side, three rankings, 46 countries with land below the sea, and the whole table as before. With 9 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "measuring-heights",
+  "wing": 5,
+  "after": "world-elevation-extremes",
+  "cast": [
+   "Seeker of Nought",
+   "lab coat with a striped staff on the back and a spirit level in the pocket",
+   "compass",
+   "#2e4450",
+   "#e8a050",
+   "pointer"
+  ],
+  "title": "How Heights Get Measured",
+  "data": "datum-room-data.js",
+  "script": "datum-room.js",
+  "var": "LLL_DATUMROOM",
+  "slot": "datumroom",
+  "hook": "Which mountain is the highest, and from where?",
+  "sum": "A bumpy Earth in a smooth shell, a tide gauge, a mountain from the sea floor, an Earth with a belly, a telescope and a staff.",
+  "will": [
+   "Measure three mountains in three ways",
+   "Walk uphill with telescope and staff",
+   "Weigh the air to find your height"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "How Heights Get Measured is new beside it: three mountains with three winners, the bumps of the Earth, the pin under Amsterdam and the air as a ruler. With 11 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "world-time-zones",
+  "wing": 5,
+  "after": "world-time-zones",
+  "cast": [
+   "Keeper of Odd Hours",
+   "coat with four small clocks on the front that all show something else",
+   "scarf",
+   "#4e4030",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Time Zones by Country",
+  "data": "zone-room-data.js",
+  "script": "zone-room.js",
+  "var": "LLL_ZONEROOM",
+  "slot": "zoneroom",
+  "hook": "What time is it over there, and is anybody awake?",
+  "sum": "A ring of 24 hours round a globe, three odd clocks, a wide country with one time, a lever for summer time and a station clock.",
+  "will": [
+   "See four places at the same moment",
+   "Find an hour when everybody is awake",
+   "Follow who puts the clocks forward"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Time Zones by Country has a hall now: four places at one moment, half and quarter hours, summer time month by month after the newest zone tables, and the whole table as before. With 11 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "solar-time",
+  "wing": 5,
+  "after": "world-time-zones",
+  "cast": [
+   "Misser of a Friday",
+   "sun-yellow jacket with a figure of eight on the back and a small sundial on the wrist",
+   "star",
+   "#5a3e24",
+   "#ffc850",
+   "pointer"
+  ],
+  "title": "Solar Time and the Date Line",
+  "data": "solar-room-data.js",
+  "script": "solar-room.js",
+  "var": "LLL_SOLARROOM",
+  "slot": "solarroom",
+  "hook": "Why does a sundial disagree with your watch?",
+  "sum": "A figure of eight in brass, a sundial, a bent date line, two clocks that disagree and a calendar with a missing day.",
+  "will": [
+   "Follow the Sun through its figure of eight",
+   "Find true noon in any capital",
+   "See three dates at the same moment"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Solar Time and the Date Line is new beside it: the figure of eight, true noon over 195 capitals, three dates at once and the Friday that Samoa left out. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]
