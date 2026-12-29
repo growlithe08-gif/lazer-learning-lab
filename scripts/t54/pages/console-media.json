@@ -1,0 +1,49 @@
+{
+ "p": "md",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Cartridges, Discs and Flash",
+ "desc": "Why cartridges were fast and discs were cheap: load a level from five kinds of memory, slow a disc down, fill a cell with electrons and answer a lock chip.",
+ "lede": "A game must live somewhere before it can be played.",
+ "sections": [
+  [
+   "spin",
+   "A disc that slows down",
+   "Move the laser from the inside to the edge.",
+   "For a music CD."
+  ],
+  [
+   "levels",
+   "Up to sixteen levels",
+   "Fill a cell and let time pass.",
+   "How fast the electrons escape here is invented."
+  ],
+  [
+   "lock",
+   "Lock and key",
+   "The console asks, the game answers.",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try pit, battery, lock, flash or Masuoka",
+ "made": "The desk reckons with round values: 0.1 to 0.2 seconds for a journey of the laser, 0.3 megabytes a second for the CD, 5.5 for the DVD, 27 for the Blu-ray, 5,000 for flash.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-game-consoles",
+   "Best-Selling Game Consoles"
+  ],
+  [
+   "tech-transistors",
+   "Transistor Counts"
+  ]
+ ],
+ "data": "media-room-data.js",
+ "scene": "room3d-console.js",
+ "script": "media-room.js"
+}

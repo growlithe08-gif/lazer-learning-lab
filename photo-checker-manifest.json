@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T07:30:41.000Z",
+ "generatedAt": "2026-12-29T08:03:12.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18633,
+  "required": 18743,
   "found": 0,
-  "missing": 18633,
+  "missing": 18743,
   "invalid": 0,
   "planned": 0
  },
@@ -88,6 +88,27 @@
    "invalid": 0,
    "planned": 0
   },
+  "Best-Selling Game Consoles": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Best-Selling Mobile Phones": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Best-Selling Video Games": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
   "Biochemistry, Enzymes and Biomolecules": {
    "total": 19,
    "found": 0,
@@ -127,6 +148,20 @@
    "total": 25,
    "found": 0,
    "missing": 25,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Cartridges, Discs and Flash": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Cells, Masts and Handover": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -288,6 +323,13 @@
    "total": 72,
    "found": 0,
    "missing": 72,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Game Engines and Frame Pacing": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -774,6 +816,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Largest Technology Companies": {
+   "total": 16,
+   "found": 0,
+   "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Lost Worlds": {
    "total": 16,
    "found": 0,
@@ -855,6 +904,13 @@
    "total": 23,
    "found": 0,
    "missing": 23,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Undersea Cables and Data Centres": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -233695,6 +233751,1436 @@
    "status": "missing",
    "acceptedPaths": [
     "lithoroom-long.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-odyssey.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Magnavox Odyssey (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-odyssey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-odyssey.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-a2600.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Atari 2600 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-a2600.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-a2600.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-nes.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Nintendo Entertainment System (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-nes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-nes.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-genesis.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Sega Mega Drive (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-genesis.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-genesis.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-gameboy.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Game Boy (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-gameboy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-gameboy.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-snes.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Super Nintendo (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-snes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-snes.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-ps1.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "PlayStation (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-ps1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-ps1.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-dreamcast.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Dreamcast (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-dreamcast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-dreamcast.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-ps2.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "PlayStation 2 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-ps2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-ps2.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-ds.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Nintendo DS (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-ds.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-ds.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-x360.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Xbox 360 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-x360.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-x360.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-wii.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Wii (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-wii.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-wii.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-ps4.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "PlayStation 4 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-ps4.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-ps4.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-switch.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "Nintendo Switch (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-switch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-switch.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-ps5.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "PlayStation 5 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-ps5.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-ps5.jpg"
+   ]
+  },
+  {
+   "path": "consoleroom-count.jpg",
+   "section": "Best-Selling Game Consoles",
+   "subject": "What does \"sold\" mean? (one photograph, this subject only)",
+   "exhibit": "Best-Selling Game Consoles",
+   "folder": "(site root)",
+   "filename": "consoleroom-count.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "consoleroom-count.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-cart.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "The cartridge (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-cart.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-cart.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-bank.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "More than fits (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-bank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-bank.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-battery.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "A battery that remembers (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-battery.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-battery.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-lock.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Lock and key (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-lock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-lock.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-cd.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Compact disc (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-cd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-cd.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-dvd.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "DVD (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-dvd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-dvd.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-blu.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Blu-ray (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-blu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-blu.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-spin.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Faster inside, slower outside (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-spin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-spin.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-seek.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Why games had loading screens (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-seek.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-seek.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-flash.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "Flash (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-flash.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-flash.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-ssd.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "The end of the loading screen (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-ssd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-ssd.jpg"
+   ]
+  },
+  {
+   "path": "mediaroom-key.jpg",
+   "section": "Cartridges, Discs and Flash",
+   "subject": "A card with nothing on it (one photograph, this subject only)",
+   "exhibit": "Cartridges, Discs and Flash",
+   "folder": "(site root)",
+   "filename": "mediaroom-key.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "mediaroom-key.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-minecraft.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Minecraft (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-minecraft.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-minecraft.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-gta5.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Grand Theft Auto V (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-gta5.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-gta5.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-tetris.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Tetris (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-tetris.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-tetris.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-wiisports.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Wii Sports (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-wiisports.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-wiisports.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-pubg.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "PUBG: Battlegrounds (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-pubg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-pubg.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-mk8.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Mario Kart 8 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-mk8.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-mk8.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-rdr2.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Red Dead Redemption 2 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-rdr2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-rdr2.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-skyrim.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "The Elder Scrolls V: Skyrim (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-skyrim.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-skyrim.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-witcher.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "The Witcher 3 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-witcher.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-witcher.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-terraria.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Terraria (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-terraria.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-terraria.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-smb.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Super Mario Bros. (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-smb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-smb.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-fallflat.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Human: Fall Flat (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-fallflat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-fallflat.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-acnh.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Animal Crossing: New Horizons (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-acnh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-acnh.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-stardew.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Stardew Valley (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-stardew.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-stardew.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-pokemon.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Pokémon Red, Blue and Yellow (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-pokemon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-pokemon.jpg"
+   ]
+  },
+  {
+   "path": "gameroom-two.jpg",
+   "section": "Best-Selling Video Games",
+   "subject": "Zelda and Smash Bros. (one photograph, this subject only)",
+   "exhibit": "Best-Selling Video Games",
+   "folder": "(site root)",
+   "filename": "gameroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "gameroom-two.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-engine.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The engine (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-engine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-engine.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-loop.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The loop (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-loop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-loop.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-budget.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "Sixteen milliseconds (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-budget.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-budget.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-fixed.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "Even steps (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-fixed.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-fixed.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-tunnel.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "Through the wall (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-tunnel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-tunnel.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-verlet.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "Old places instead of speed (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-verlet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-verlet.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-broad.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The rough look (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-broad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-broad.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-tree.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "Boxes in boxes (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-tree.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-tree.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-gjk.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The close look (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-gjk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-gjk.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-sync.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "A torn picture (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-sync.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-sync.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-vrr.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The patient screen (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-vrr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-vrr.jpg"
+   ]
+  },
+  {
+   "path": "engineroom-root.jpg",
+   "section": "Game Engines and Frame Pacing",
+   "subject": "The magic number (one photograph, this subject only)",
+   "exhibit": "Game Engines and Frame Pacing",
+   "folder": "(site root)",
+   "filename": "engineroom-root.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "engineroom-root.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-brick.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "DynaTAC, the brick (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-brick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-brick.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-simon.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "IBM Simon (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-simon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-simon.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-n3210.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Nokia 3210 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-n3210.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-n3210.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-n3310.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Nokia 3310 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-n3310.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-n3310.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-n1100.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Nokia 1100 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-n1100.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-n1100.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-n1110.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Nokia 1110 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-n1110.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-n1110.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-razr.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Motorola Razr V3 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-razr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-razr.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-iphone.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "iPhone (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-iphone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-iphone.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-n105.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Nokia 105 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-n105.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-n105.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-s4.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Samsung Galaxy S4 (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-s4.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-s4.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-i6.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "iPhone 6 and 6 Plus (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-i6.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-i6.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-xr.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "iPhone XR (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-xr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-xr.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-fold.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "Glass that folds (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-fold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-fold.jpg"
+   ]
+  },
+  {
+   "path": "phoneroom-sure.jpg",
+   "section": "Best-Selling Mobile Phones",
+   "subject": "How sure are these numbers? (one photograph, this subject only)",
+   "exhibit": "Best-Selling Mobile Phones",
+   "folder": "(site root)",
+   "filename": "phoneroom-sure.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "phoneroom-sure.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-cell.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "The cell (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-cell.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-cell.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-reuse.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "The same frequency, further on (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-reuse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-reuse.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-hand.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "Passed from hand to hand (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-hand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-hand.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-g1.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "1G: only a voice (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-g1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-g1.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-g2.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "2G: speech in numbers (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-g2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-g2.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-g3.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "3G: the net in your pocket (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-g3.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-g3.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-g4.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "4G: a thousand narrow lanes (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-g4.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-g4.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-g5.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "5G: beams instead of lamps (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-g5.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-g5.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-mimo.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "Many aerials at once (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-mimo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-mimo.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-loss.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "Twice as far, a quarter left (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-loss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-loss.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-sms.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "160 characters (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-sms.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-sms.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-sim.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "The little card (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-sim.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-sim.jpg"
+   ]
+  },
+  {
+   "path": "cellroom-hop.jpg",
+   "section": "Cells, Masts and Handover",
+   "subject": "Jumping frequencies (one photograph, this subject only)",
+   "exhibit": "Cells, Masts and Handover",
+   "folder": "(site root)",
+   "filename": "cellroom-hop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cellroom-hop.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-amazon.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Amazon (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-amazon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-amazon.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-apple.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Apple (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-apple.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-apple.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-alphabet.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Alphabet (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-alphabet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-alphabet.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-microsoft.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Microsoft (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-microsoft.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-microsoft.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-foxconn.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Foxconn (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-foxconn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-foxconn.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-samsung.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Samsung Electronics (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-samsung.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-samsung.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-nvidia.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Nvidia (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-nvidia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-nvidia.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-meta.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Meta Platforms (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-meta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-meta.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-huawei.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Huawei (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-huawei.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-huawei.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-tsmc.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "TSMC (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-tsmc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-tsmc.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-tencent.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Tencent (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-tencent.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-tencent.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-asml.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "ASML (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-asml.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-asml.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-sony.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Sony (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-sony.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-sony.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-sap.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "SAP (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-sap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-sap.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-ibm.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "IBM (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-ibm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-ibm.jpg"
+   ]
+  },
+  {
+   "path": "firmroom-three.jpg",
+   "section": "The Largest Technology Companies",
+   "subject": "Broadcom, Oracle and Dell (one photograph, this subject only)",
+   "exhibit": "The Largest Technology Companies",
+   "folder": "(site root)",
+   "filename": "firmroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "firmroom-three.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-cable.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "As thick as a garden hose (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-cable.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-cable.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-telegraph.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "The first across the Atlantic (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-telegraph.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-telegraph.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-tat1.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "The first call through the sea (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-tat1.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-tat1.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-tat8.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "The first with light (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-tat8.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-tat8.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-fibre.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "Light that cannot get out (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-fibre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-fibre.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-amp.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "Fresh light (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-amp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-amp.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-cut.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "When a cable breaks (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-cut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-cut.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-tonga.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "A country without a net (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-tonga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-tonga.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-ix.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "Where networks meet (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-ix.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-ix.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-dc.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "The house of servers (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-dc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-dc.jpg"
+   ]
+  },
+  {
+   "path": "cableroom-pue.jpg",
+   "section": "Undersea Cables and Data Centres",
+   "subject": "One figure for waste (one photograph, this subject only)",
+   "exhibit": "Undersea Cables and Data Centres",
+   "folder": "(site root)",
+   "filename": "cableroom-pue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cableroom-pue.jpg"
    ]
   },
   {

@@ -1,0 +1,49 @@
+{
+ "p": "ph",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Best-Selling Mobile Phones",
+ "desc": "From the brick of 1983 to glass that folds: compare ten phones, open one in five layers, see how sure the sales figures really are and browse the list of 123 models.",
+ "lede": "The most widely sold phone in the world has twelve keys and a torch.",
+ "sections": [
+  [
+   "inside",
+   "Behind the glass",
+   "Pull the layers apart in the hall.",
+   ""
+  ],
+  [
+   "sure",
+   "How sure is that?",
+   "Two sources, one phone.",
+   "From the articles and the list named below."
+  ],
+  [
+   "table",
+   "The full list",
+   "123 models by units sold.",
+   "Read 22 December 2026. The list itself warns that its figures are disputed."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try 3310, razor, torch, Simon or 2007",
+ "made": "All phones in the hall are plain shells of our own. Makers rarely name sales by model, so most figures are estimates or added up for a family.",
+ "read": "29 December 2026; the long list 22 December 2026",
+ "next": [
+  [
+   "phone-networks",
+   "Cells, Masts and Handover"
+  ],
+  [
+   "tech-transistors",
+   "Transistor Counts"
+  ]
+ ],
+ "data": "tech-best-selling-phones-data.js\"></script><script defer src=\"phone-room-data.js",
+ "scene": "room3d-phone.js",
+ "script": "phone-room.js"
+}

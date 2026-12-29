@@ -2685,5 +2685,277 @@
   "news": [
    "Printing Chips with Light is new beside it: how fine a line can get, one layer in seven steps, what a grain of dust costs and nine classes of clean air. With 10 cards and 4 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "tech-game-consoles",
+  "wing": 4,
+  "after": "chip-lithography",
+  "cast": [
+   "Collector of Old Plugs",
+   "patched jacket with loops of cable at the belt and a tin of small screws",
+   "backpack",
+   "#4a3a2e",
+   "#7ad8ff",
+   "pointer"
+  ],
+  "title": "Best-Selling Game Consoles",
+  "data": "console-room-data.js",
+  "script": "console-room.js",
+  "var": "LLL_CONSOLEROOM",
+  "slot": "consoleroom",
+  "hook": "Which console stood in the most homes?",
+  "sum": "A console that opens in five floating layers, six ages on wooden steps, three pads, a folding handheld and one that lifts out of its dock.",
+  "will": [
+   "Compare two of 15 consoles side by side",
+   "Climb a ladder of memory",
+   "Find out what sold really means"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Best-Selling Game Consoles is a hall now: 15 consoles from the Atari 2600 to the Switch 2 side by side, a ladder of memory, one that opens in five layers, shipped against sold, and the list of 59 consoles. With 16 cards and 5 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "console-media",
+  "wing": 4,
+  "after": "tech-game-consoles",
+  "cast": [
+   "Listener to Old Drives",
+   "soft shirt with a stethoscope over the shoulder and a disc in the pocket",
+   "scarf",
+   "#3a4a5a",
+   "#6ad0c0",
+   "pointer"
+  ],
+  "title": "Cartridges, Discs and Flash",
+  "data": "media-room-data.js",
+  "script": "media-room.js",
+  "var": "LLL_MEDIAROOM",
+  "slot": "mediaroom",
+  "hook": "Why did games have loading screens?",
+  "sum": "A drive without a lid and its travelling laser, an opened cartridge, three discs very close, a cell with trapped electrons and a race for the first byte.",
+  "will": [
+   "Load a level from five kinds of memory",
+   "Slow a disc down from inside to outside",
+   "Fill a cell with up to sixteen levels"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Cartridges, Discs and Flash is new beside it: how long five kinds of memory keep you waiting, a disc that slows down, a cell with up to sixteen levels and a lock chip. With 12 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "tech-video-games",
+  "wing": 4,
+  "after": "console-media",
+  "cast": [
+   "Keeper of the Boxes",
+   "long coat with many pockets and a folded map in every one",
+   "star",
+   "#4a3a2e",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Best-Selling Video Games",
+  "data": "game-room-data.js",
+  "script": "game-room.js",
+  "var": "LLL_GAMEROOM",
+  "slot": "gameroom",
+  "hook": "Which game sold the most copies?",
+  "sum": "A boxed edition in five floating pieces, four games that never existed, a cube world with day and night and stacks of ten million.",
+  "will": [
+   "Compare two of 17 games",
+   "Change the counting and watch the first place move",
+   "Open a box in five layers"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Best-Selling Video Games is a hall now: 17 games side by side, a ranking that changes with the way of counting, a boxed edition that opens, and the list of the 50 best-sellers. With 16 cards and 5 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "game-engines",
+  "wing": 4,
+  "after": "tech-video-games",
+  "cast": [
+   "Winder of the Loop",
+   "short coat with a flip book at the belt and a stopwatch on a chain",
+   "goggles",
+   "#3a4a5a",
+   "#6ad0c0",
+   "pointer"
+  ],
+  "title": "Game Engines and Frame Pacing",
+  "data": "engine-room-data.js",
+  "script": "engine-room.js",
+  "var": "LLL_ENGINEROOM",
+  "slot": "engineroom",
+  "hook": "How can a ball fly through a wall?",
+  "sum": "Two tracks and a thin wall, boxes round boxes, a flip wheel, a torn picture and a train of cogs.",
+  "will": [
+   "Let a ball hit a wall in even and uneven steps",
+   "Share out sixteen thousandths of a second",
+   "See why a picture tears"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Game Engines and Frame Pacing is new beside it: a ball and a thin wall in even and uneven steps, the budget of one picture, a jump that depends on the computer, who touches whom, and torn pictures. With 12 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "tech-best-selling-phones",
+  "wing": 4,
+  "after": "game-engines",
+  "cast": [
+   "Finder of Lost Phones",
+   "jacket with a row of old handsets on the belt and a coiled cord over one shoulder",
+   "compass",
+   "#3a4a5a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Best-Selling Mobile Phones",
+  "data": "phone-room-data.js",
+  "script": "phone-room.js",
+  "var": "LLL_PHONEROOM",
+  "slot": "phoneroom",
+  "hook": "Which phone sold the most?",
+  "sum": "A flat phone in five floating layers, four with twelve keys, one that flips, one that folds and the brick on its charger.",
+  "will": [
+   "Compare two of ten phones",
+   "Open one in five layers",
+   "See how sure the numbers are"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Best-Selling Mobile Phones is a hall now: ten phones side by side, one that opens in five layers, how sure the sales figures are, and the list of 123 models. With 14 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "phone-networks",
+  "wing": 4,
+  "after": "tech-best-selling-phones",
+  "cast": [
+   "Climber of Masts",
+   "work jacket with a climbing harness and a small dish on the back",
+   "goggles",
+   "#4a3a2e",
+   "#ff9a60",
+   "pointer"
+  ],
+  "title": "Cells, Masts and Handover",
+  "data": "cell-room-data.js",
+  "script": "cell-room.js",
+  "var": "LLL_CELLROOM",
+  "slot": "cellroom",
+  "hook": "Why does a call survive the motorway?",
+  "sum": "A country of seven hexagons with a car on the road, a mast with three beams, colours that never touch, waves at a wall and five ages.",
+  "will": [
+   "Drive past three masts and watch the call change over",
+   "Share out frequencies among cells",
+   "Load a film in four ages"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Cells, Masts and Handover is new beside it: a drive past three masts, frequencies that repeat, what distance costs, four ages of data and a message of 160 characters. With 13 cards and 5 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "tech-largest-companies",
+  "wing": 4,
+  "after": "phone-networks",
+  "cast": [
+   "Keeper of the Ledger",
+   "dark suit with brass buttons and a small pair of scales on a chain",
+   "star",
+   "#2a2c32",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "The Largest Technology Companies",
+  "data": "firm-room-data.js",
+  "script": "firm-room.js",
+  "var": "LLL_FIRMROOM",
+  "slot": "firmroom",
+  "hook": "Largest by what?",
+  "sum": "Ten dark columns with brass collars that change with the measure, a wafer, an open server, a globe with ten lights and a ledger with scales.",
+  "will": [
+   "Rank 18 firms by five measures",
+   "See what is left of a hundred dollars",
+   "Put two firms side by side"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Largest Technology Companies is a hall now: 18 firms by income, profit, research, people and age, what is left of a hundred dollars, two side by side, and the list of 2026. With 16 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "undersea-cables",
+  "wing": 4,
+  "after": "tech-largest-companies",
+  "cast": [
+   "Splicer on a Cable Ship",
+   "oilskin jacket with a coil of cable over the shoulder and a head lamp",
+   "compass",
+   "#2a4a5a",
+   "#7ad8ff",
+   "pointer"
+  ],
+  "title": "Undersea Cables and Data Centres",
+  "data": "cable-room-data.js",
+  "script": "cable-room.js",
+  "var": "LLL_CABLEROOM",
+  "slot": "cableroom",
+  "hook": "Where is the cloud?",
+  "sum": "A cable cut open in eight layers with running light, a ship over a deep sea, an amplifier of glowing glass, a switch and an aisle of servers.",
+  "will": [
+   "Work out how long a question travels",
+   "Peel a cable layer by layer",
+   "Cut a cable and find the detour"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Undersea Cables and Data Centres is new beside it: how long a question travels between eleven cities, a cable in eight layers, clear and cloudy glass, a net you can cut, and what a data centre wastes. With 11 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

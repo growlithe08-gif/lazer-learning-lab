@@ -1,0 +1,55 @@
+{
+ "p": "cn",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Cells, Masts and Handover",
+ "desc": "How a call stays alive on the motorway: drive past three masts, share frequencies among hexagons, see what distance costs, compare five ages of mobile networks and write 160 characters.",
+ "lede": "Your phone is held by one mast. Until another one can hold it better.",
+ "sections": [
+  [
+   "reuse",
+   "The same frequency again",
+   "Cells of one colour share their channels.",
+   "84 channels are our example."
+  ],
+  [
+   "loss",
+   "What distance costs",
+   "Move away from the mast.",
+   "Reckoned with the formula for free space."
+  ],
+  [
+   "speed",
+   "Four ages of data",
+   "Load the same thing in each.",
+   "Sizes are examples: a photo of 3, a song of 5 and a film of 4,000 megabytes."
+  ],
+  [
+   "sms",
+   "160 characters",
+   "Why exactly so many?",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try mast, Finland, card, 5G or Lamarr",
+ "made": "The strength along the road is a simple formula of ours with a little wavering added. It is not a measurement.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-best-selling-phones",
+   "Best-Selling Mobile Phones"
+  ],
+  [
+   "game-engines",
+   "Game Engines and Frame Pacing"
+  ]
+ ],
+ "data": "cell-room-data.js",
+ "scene": "room3d-phone.js",
+ "script": "cell-room.js"
+}

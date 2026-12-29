@@ -4,3 +4,4 @@
 .ap-box{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-top:1rem}.ap-cv{width:min(100%,420px);height:auto;border-radius:14px;border:2px solid rgba(216,180,106,.5);touch-action:manipulation;display:block;background:#0a0c12}.ap-cv:focus-visible{outline:3px solid #ffd98a;outline-offset:3px}
 .ap-pad{display:grid;grid-template-columns:56px 56px 56px 1fr;grid-template-areas:". u . a" "l d r a";gap:8px;width:min(100%,420px);touch-action:none;user-select:none;-webkit-user-select:none}
 .ap-b{min-height:56px;min-width:48px;border-radius:14px;border:1px solid rgba(216,180,106,.55);background:#18223a;color:#ffe9c0;font:700 1.1rem system-ui;touch-action:none}.ap-b:active{background:#3a4a70}.ap-left{grid-area:l}.ap-up{grid-area:u}.ap-down{grid-area:d}.ap-right{grid-area:r}.ap-a{grid-area:a;justify-self:end;width:min(100%,150px)}.ap-b[hidden]{display:none}
+.gc-lay{padding-left:1.4rem;margin:.3rem 0}.gc-lay li{margin:.4rem 0}

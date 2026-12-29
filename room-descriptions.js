@@ -630,6 +630,46 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A beam that travels over mirrors, a spinning table, a mask and its small copy, a lens in water and a box of clean air.",
     youWill: ["Choose the light and see how fine a line gets", "Make one layer in seven steps", "Scatter dust and count the good chips"]
   },
+  "tech-game-consoles.html": {
+    wing: 4, title: "Best-Selling Game Consoles",
+    summary: "A console that opens in five floating layers, six ages on wooden steps, three pads, a folding handheld and one that lifts out of its dock.",
+    youWill: ["Compare two of 15 consoles side by side", "Climb a ladder of memory", "Find out what sold really means"]
+  },
+  "console-media.html": {
+    wing: 4, title: "Cartridges, Discs and Flash",
+    summary: "A drive without a lid and its travelling laser, an opened cartridge, three discs very close, a cell with trapped electrons and a race for the first byte.",
+    youWill: ["Load a level from five kinds of memory", "Slow a disc down from inside to outside", "Fill a cell with up to sixteen levels"]
+  },
+  "tech-video-games.html": {
+    wing: 4, title: "Best-Selling Video Games",
+    summary: "A boxed edition in five floating pieces, four games that never existed, a cube world with day and night and stacks of ten million.",
+    youWill: ["Compare two of 17 games", "Change the counting and watch the first place move", "Open a box in five layers"]
+  },
+  "game-engines.html": {
+    wing: 4, title: "Game Engines and Frame Pacing",
+    summary: "Two tracks and a thin wall, boxes round boxes, a flip wheel, a torn picture and a train of cogs.",
+    youWill: ["Let a ball hit a wall in even and uneven steps", "Share out sixteen thousandths of a second", "See why a picture tears"]
+  },
+  "tech-best-selling-phones.html": {
+    wing: 4, title: "Best-Selling Mobile Phones",
+    summary: "A flat phone in five floating layers, four with twelve keys, one that flips, one that folds and the brick on its charger.",
+    youWill: ["Compare two of ten phones", "Open one in five layers", "See how sure the numbers are"]
+  },
+  "phone-networks.html": {
+    wing: 4, title: "Cells, Masts and Handover",
+    summary: "A country of seven hexagons with a car on the road, a mast with three beams, colours that never touch, waves at a wall and five ages.",
+    youWill: ["Drive past three masts and watch the call change over", "Share out frequencies among cells", "Load a film in four ages"]
+  },
+  "tech-largest-companies.html": {
+    wing: 4, title: "The Largest Technology Companies",
+    summary: "Ten dark columns with brass collars that change with the measure, a wafer, an open server, a globe with ten lights and a ledger with scales.",
+    youWill: ["Rank 18 firms by five measures", "See what is left of a hundred dollars", "Put two firms side by side"]
+  },
+  "undersea-cables.html": {
+    wing: 4, title: "Undersea Cables and Data Centres",
+    summary: "A cable cut open in eight layers with running light, a ship over a deep sea, an amplifier of glowing glass, a switch and an aisle of servers.",
+    youWill: ["Work out how long a question travels", "Peel a cable layer by layer", "Cut a cable and find the detour"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
