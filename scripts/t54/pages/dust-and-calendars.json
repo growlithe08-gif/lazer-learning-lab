@@ -1,0 +1,47 @@
+{
+ "p": "ha",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Dust and Calendars",
+ "desc": "How far you can see when the desert wind blows, when cup and leagues get in each other’s way, and what every two or every four years means for a player.",
+ "lede": "Scarf on, eyes shut, kick-off.",
+ "sections": [
+  [
+   "release",
+   "When is there room for a cup?",
+   "Leagues, dust and rain in one year.",
+   "Very roughly drawn. The rain is that of West Africa, and it is not the same in every country."
+  ],
+  [
+   "cycle",
+   "Every two or every four years?",
+   "How many chances does a player get?",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try doctor, lake, odd, rain or fog",
+ "made": "These sums are simple ones of our own. They are not real results, forecasts or betting advice. How far one can see is worked out with a well-known formula by Harald Koschmieder.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "afcon",
+   "Africa Cup of Nations"
+  ],
+  [
+   "east-and-west",
+   "East, West and Heat"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ha.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab4.js\"></script><script defer src=\"lab-room4.js",
+ "script": "lab-room.js"
+}

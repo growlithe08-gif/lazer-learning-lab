@@ -1,0 +1,48 @@
+{
+ "p": "as",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "AFC Asian Cup",
+ "desc": "Every winner since 1956 as a growing tower, how many different champions there are, and how rarely the best team wins.",
+ "lede": "Three penalties, one card trick and a cup out of a war.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "A few evenings, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try trick, heat, war, move or blue",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "level-on-points",
+   "Level on Points"
+  ],
+  [
+   "afc-champions-league",
+   "AFC Champions League Elite"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-as.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: AFC Asian Cup"
+}

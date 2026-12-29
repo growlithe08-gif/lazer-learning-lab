@@ -1,0 +1,47 @@
+{
+ "p": "ca",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Two Calendars, Six Continents",
+ "desc": "When two leagues play at the same time, how the places for clubs were shared out in 2025, and what a holiday does.",
+ "lede": "When do they both play?",
+ "sections": [
+  [
+   "slots",
+   "Who gets how many places?",
+   "Two ways of counting.",
+   "The number of members was read in December 2026. Not all of them belong to the world association."
+  ],
+  [
+   "fresh",
+   "How tired is a player?",
+   "A year with and without a holiday.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try snow, ocean, tired, Tokyo or twelve",
+ "made": "These sums are simple ones of our own. They are not real results, forecasts or betting advice. The seasons are drawn in whole months and differ a little from country to country.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "continental-hall",
+   "Continental Champions"
+  ],
+  [
+   "long-trips",
+   "Long Trips to Short Matches"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ca.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab4.js\"></script><script defer src=\"lab-room4.js",
+ "script": "lab-room.js"
+}

@@ -1,0 +1,44 @@
+{
+ "p": "cm",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Copa América",
+ "desc": "Every winner since 1916 as a growing tower, how many different champions there are, and how rarely the best team wins.",
+ "lede": "The oldest cup of a continent, with paper snow.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "A few evenings, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try ship, guest, Honduras, seven or 1916",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "straight-to-penalties",
+   "Straight to Penalties"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-cm.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Copa América"
+}

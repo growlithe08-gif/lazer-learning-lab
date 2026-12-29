@@ -1,0 +1,44 @@
+{
+ "p": "cc",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Continental Champions",
+ "desc": "Seven cups between countries and continents as growing towers, how many different champions there are, and how rarely the best team wins.",
+ "lede": "Six continents, one lawn.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "A few evenings, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try hop, island, battle, teacher or 41",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design. Cups with a room of their own are not shown here.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "two-calendars",
+   "Two Calendars, Six Continents"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "continental-histories-data.js\"></script><script defer src=\"league-room-cc.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Continental Champions"
+}

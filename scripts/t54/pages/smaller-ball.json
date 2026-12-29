@@ -1,0 +1,47 @@
+{
+ "p": "sb",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "A Smaller Ball",
+ "desc": "How much room two balls have in the same ring, why a high throw helps, and how twelve players share one cake.",
+ "lede": "The ring is round. But not for the ball.",
+ "sections": [
+  [
+   "flat",
+   "How flat is too flat?",
+   "Room in the ring at every angle.",
+   ""
+  ],
+  [
+   "pay",
+   "One cake, twelve players",
+   "What a hard limit means.",
+   "Invented slices, not real wages."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try peach, slit, cake, 2002 or union",
+ "made": "These sums are simple ones of our own. They are not real results, forecasts or betting advice. The balls here are 72.4 and 74.9 centimetres round the middle. A little more or less is allowed.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "wnba",
+   "WNBA Championship"
+  ],
+  [
+   "three-pointers",
+   "Three-Pointers"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-sb.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab4.js\"></script><script defer src=\"lab-room4.js",
+ "script": "lab-room.js"
+}

@@ -1,0 +1,48 @@
+{
+ "p": "wn",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "WNBA Championship",
+ "desc": "Every champion since 1997 as a growing tower, how many different champions there are, and why a long series helps the better team.",
+ "lede": "Summer basketball, with a ball that is a little smaller.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "One game or best of seven?",
+   "The longer, the fairer.",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try jump, winter, smaller, seven or Houston",
+ "made": "The hall and the cup are not copies of real ones.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "smaller-ball",
+   "A Smaller Ball"
+  ],
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-wn.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: WNBA Championship"
+}

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T19:47:22.000Z",
+ "generatedAt": "2026-12-29T20:33:19.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19606,
+  "required": 19718,
   "found": 0,
-  "missing": 19606,
+  "missing": 19718,
   "invalid": 0,
   "planned": 0
  },
@@ -18,6 +18,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "A Smaller Ball": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "A Timeline of Programming Languages": {
    "total": 17,
    "found": 0,
@@ -25,7 +32,21 @@
    "invalid": 0,
    "planned": 0
   },
+  "AFC Asian Cup": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "AFC Champions League Elite": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Africa Cup of Nations": {
    "total": 8,
    "found": 0,
    "missing": 8,
@@ -263,6 +284,20 @@
    "invalid": 0,
    "planned": 0
   },
+  "Continental Champions": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Copa América": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Copa Libertadores": {
    "total": 8,
    "found": 0,
@@ -340,6 +375,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Dust and Calendars": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Día de los Muertos: the Day of the Dead": {
    "total": 10,
    "found": 0,
@@ -383,6 +425,13 @@
    "planned": 0
   },
   "Euler’s Number, Twin Maps and Bottlenecks": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "EuroLeague": {
    "total": 8,
    "found": 0,
    "missing": 8,
@@ -694,6 +743,13 @@
    "total": 17,
    "found": 0,
    "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Level on Points": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1173,6 +1229,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Straight to Penalties": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Street Food, Hawker Craft and High-Heat Wok Cookery": {
    "total": 23,
    "found": 0,
@@ -1334,6 +1397,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Number Behind the Name": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Observatory": {
    "total": 109,
    "found": 0,
@@ -1488,6 +1558,20 @@
    "invalid": 0,
    "planned": 0
   },
+  "Two Calendars, Six Continents": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Two Courts, One Ball": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Two Legs and Tired Legs": {
    "total": 8,
    "found": 0,
@@ -1551,6 +1635,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "WNBA Championship": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Why Fish Don’t Sink": {
    "total": 15,
    "found": 0,
@@ -1573,6 +1664,13 @@
    "planned": 0
   },
   "World Boxing Championship": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "World Chess Championship": {
    "total": 8,
    "found": 0,
    "missing": 8,
@@ -247044,6 +247142,1462 @@
    "status": "missing",
    "acceptedPaths": [
     "labew-biggest.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-first.jpg",
+   "section": "Copa América",
+   "subject": "Older than any other (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-first.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-gradin.jpg",
+   "section": "Copa América",
+   "subject": "The fastest of all (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-gradin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-gradin.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-league.jpg",
+   "section": "Copa América",
+   "subject": "No final at all (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-league.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-league.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-seven.jpg",
+   "section": "Copa América",
+   "subject": "Seven in the last match (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-seven.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-honduras.jpg",
+   "section": "Copa América",
+   "subject": "Invited at the last minute (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-honduras.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-honduras.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-guests.jpg",
+   "section": "Copa América",
+   "subject": "Two are missing (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-guests.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-guests.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-hundred.jpg",
+   "section": "Copa América",
+   "subject": "A birthday in the north (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-hundred.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-hundred.jpg"
+   ]
+  },
+  {
+   "path": "leaguecm-messi.jpg",
+   "section": "Copa América",
+   "subject": "At last (one photograph, this subject only)",
+   "exhibit": "Copa América",
+   "folder": "(site root)",
+   "filename": "leaguecm-messi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecm-messi.jpg"
+   ]
+  },
+  {
+   "path": "labkn-thirty.jpg",
+   "section": "Straight to Penalties",
+   "subject": "Thirty minutes that are missing (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-thirty.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-thirty.jpg"
+   ]
+  },
+  {
+   "path": "labkn-coin.jpg",
+   "section": "Straight to Penalties",
+   "subject": "Before there were penalties (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-coin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-coin.jpg"
+   ]
+  },
+  {
+   "path": "labkn-chip.jpg",
+   "section": "Straight to Penalties",
+   "subject": "As light as a feather (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-chip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-chip.jpg"
+   ]
+  },
+  {
+   "path": "labkn-ten.jpg",
+   "section": "Straight to Penalties",
+   "subject": "Ten is an awkward number (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-ten.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-ten.jpg"
+   ]
+  },
+  {
+   "path": "labkn-nofinal.jpg",
+   "section": "Straight to Penalties",
+   "subject": "The final that was none (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-nofinal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-nofinal.jpg"
+   ]
+  },
+  {
+   "path": "labkn-playoff.jpg",
+   "section": "Straight to Penalties",
+   "subject": "Level? Then once more (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-playoff.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-playoff.jpg"
+   ]
+  },
+  {
+   "path": "labkn-guest.jpg",
+   "section": "Straight to Penalties",
+   "subject": "The guest who should not have been there (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-guest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-guest.jpg"
+   ]
+  },
+  {
+   "path": "labkn-last.jpg",
+   "section": "Straight to Penalties",
+   "subject": "Boring last evenings (one photograph, this subject only)",
+   "exhibit": "Straight to Penalties",
+   "folder": "(site root)",
+   "filename": "labkn-last.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labkn-last.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-three.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "Three teams were enough (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-three.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-zambia.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "For the friends in the sea (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-zambia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-zambia.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-hadary.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "Too old? Not at all (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-hadary.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-hadary.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-pokou.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "Five in one match (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-pokou.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-pokou.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-etoo.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "The one who got past him (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-etoo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-etoo.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-court.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "A final that lasted ten months (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-court.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-court.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-seven.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "Most often on the Nile (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-seven.jpg"
+   ]
+  },
+  {
+   "path": "leaguean-when.jpg",
+   "section": "Africa Cup of Nations",
+   "subject": "In winter or in summer? (one photograph, this subject only)",
+   "exhibit": "Africa Cup of Nations",
+   "folder": "(site root)",
+   "filename": "leaguean-when.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguean-when.jpg"
+   ]
+  },
+  {
+   "path": "labha-wind.jpg",
+   "section": "Dust and Calendars",
+   "subject": "The wind called doctor (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-wind.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-wind.jpg"
+   ]
+  },
+  {
+   "path": "labha-crack.jpg",
+   "section": "Dust and Calendars",
+   "subject": "Cracked lips and nosebleeds (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-crack.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-crack.jpg"
+   ]
+  },
+  {
+   "path": "labha-fly.jpg",
+   "section": "Dust and Calendars",
+   "subject": "No aeroplanes today (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-fly.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-fly.jpg"
+   ]
+  },
+  {
+   "path": "labha-lake.jpg",
+   "section": "Dust and Calendars",
+   "subject": "Dust from a lake that is gone (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-lake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-lake.jpg"
+   ]
+  },
+  {
+   "path": "labha-two.jpg",
+   "section": "Dust and Calendars",
+   "subject": "Every two years, for how long still? (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-two.jpg"
+   ]
+  },
+  {
+   "path": "labha-odd.jpg",
+   "section": "Dust and Calendars",
+   "subject": "From even to odd (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-odd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-odd.jpg"
+   ]
+  },
+  {
+   "path": "labha-miss.jpg",
+   "section": "Dust and Calendars",
+   "subject": "The stars are missing (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-miss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-miss.jpg"
+   ]
+  },
+  {
+   "path": "labha-rain.jpg",
+   "section": "Dust and Calendars",
+   "subject": "Why not in summer, then? (one photograph, this subject only)",
+   "exhibit": "Dust and Calendars",
+   "folder": "(site root)",
+   "filename": "labha-rain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labha-rain.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-iraq.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "The cup from a war (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-iraq.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-iraq.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-four.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "Four hosts at once (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-four.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-afif.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "Three penalties, one card trick (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-afif.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-afif.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-name.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "The cup of 2023 was in 2024 (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-name.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-name.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-first.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "Four teams in Hong Kong (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-first.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-aussie.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "A continent moves (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-aussie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-aussie.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-daei.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "The king of Asia (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-daei.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-daei.jpg"
+   ]
+  },
+  {
+   "path": "leagueas-japan.jpg",
+   "section": "AFC Asian Cup",
+   "subject": "Four times blue (one photograph, this subject only)",
+   "exhibit": "AFC Asian Cup",
+   "folder": "(site root)",
+   "filename": "leagueas-japan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueas-japan.jpg"
+   ]
+  },
+  {
+   "path": "labtb-first.jpg",
+   "section": "Level on Points",
+   "subject": "Against each other, or against all? (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-first.jpg"
+   ]
+  },
+  {
+   "path": "labtb-own.jpg",
+   "section": "Level on Points",
+   "subject": "The own goal that made sense (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-own.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-own.jpg"
+   ]
+  },
+  {
+   "path": "labtb-gijon.jpg",
+   "section": "Level on Points",
+   "subject": "The match that nobody wanted to win (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-gijon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-gijon.jpg"
+   ]
+  },
+  {
+   "path": "labtb-cards.jpg",
+   "section": "Level on Points",
+   "subject": "Out because of two yellow cards (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-cards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-cards.jpg"
+   ]
+  },
+  {
+   "path": "labtb-third.jpg",
+   "section": "Level on Points",
+   "subject": "Third, and through all the same (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-third.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-third.jpg"
+   ]
+  },
+  {
+   "path": "labtb-ladder.jpg",
+   "section": "Level on Points",
+   "subject": "Two years for one ticket (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-ladder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-ladder.jpg"
+   ]
+  },
+  {
+   "path": "labtb-night.jpg",
+   "section": "Level on Points",
+   "subject": "Good night, kick-off (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-night.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-night.jpg"
+   ]
+  },
+  {
+   "path": "labtb-lots.jpg",
+   "section": "Level on Points",
+   "subject": "And if everything is the same? (one photograph, this subject only)",
+   "exhibit": "Level on Points",
+   "folder": "(site root)",
+   "filename": "labtb-lots.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtb-lots.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-tip.jpg",
+   "section": "WNBA Championship",
+   "subject": "A jump ball in Los Angeles (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-tip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-tip.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-comets.jpg",
+   "section": "WNBA Championship",
+   "subject": "Four in a row, and then gone (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-comets.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-comets.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-ball.jpg",
+   "section": "WNBA Championship",
+   "subject": "A little smaller (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-ball.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-winter.jpg",
+   "section": "WNBA Championship",
+   "subject": "Winter in Russia, summer in America (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-winter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-winter.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-valk.jpg",
+   "section": "WNBA Championship",
+   "subject": "New, and champion straight away (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-valk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-valk.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-seven.jpg",
+   "section": "WNBA Championship",
+   "subject": "The longest series (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-seven.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-hammon.jpg",
+   "section": "WNBA Championship",
+   "subject": "First player, then coach (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-hammon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-hammon.jpg"
+   ]
+  },
+  {
+   "path": "leaguewn-towers.jpg",
+   "section": "WNBA Championship",
+   "subject": "Three with four (one photograph, this subject only)",
+   "exhibit": "WNBA Championship",
+   "folder": "(site root)",
+   "filename": "leaguewn-towers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguewn-towers.jpg"
+   ]
+  },
+  {
+   "path": "labsb-size.jpg",
+   "section": "A Smaller Ball",
+   "subject": "Two and a half centimetres (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-size.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-size.jpg"
+   ]
+  },
+  {
+   "path": "labsb-oval.jpg",
+   "section": "A Smaller Ball",
+   "subject": "The ring is not always round (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-oval.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-oval.jpg"
+   ]
+  },
+  {
+   "path": "labsb-peach.jpg",
+   "section": "A Smaller Ball",
+   "subject": "Two baskets for peaches (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-peach.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-peach.jpg"
+   ]
+  },
+  {
+   "path": "labsb-senda.jpg",
+   "section": "A Smaller Ball",
+   "subject": "A year later the women played (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-senda.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-senda.jpg"
+   ]
+  },
+  {
+   "path": "labsb-dunk.jpg",
+   "section": "A Smaller Ball",
+   "subject": "The first in the league (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-dunk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-dunk.jpg"
+   ]
+  },
+  {
+   "path": "labsb-cake.jpg",
+   "section": "A Smaller Ball",
+   "subject": "A cake that does not grow (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-cake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-cake.jpg"
+   ]
+  },
+  {
+   "path": "labsb-contract.jpg",
+   "section": "A Smaller Ball",
+   "subject": "What is in a contract? (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-contract.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-contract.jpg"
+   ]
+  },
+  {
+   "path": "labsb-union.jpg",
+   "section": "A Smaller Ball",
+   "subject": "Together at the table (one photograph, this subject only)",
+   "exhibit": "A Smaller Ball",
+   "folder": "(site root)",
+   "filename": "labsb-union.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsb-union.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-riga.jpg",
+   "section": "EuroLeague",
+   "subject": "Three times Riga (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-riga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-riga.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-giant.jpg",
+   "section": "EuroLeague",
+   "subject": "The giant who had never played (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-giant.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-four.jpg",
+   "section": "EuroLeague",
+   "subject": "One weekend, four teams (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-four.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-nine.jpg",
+   "section": "EuroLeague",
+   "subject": "Nine cups, five clubs (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-nine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-nine.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-luka.jpg",
+   "section": "EuroLeague",
+   "subject": "Champion at nineteen (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-luka.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-luka.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-names.jpg",
+   "section": "EuroLeague",
+   "subject": "Clubs called like fridges (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-names.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-names.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-twice.jpg",
+   "section": "EuroLeague",
+   "subject": "A year with two cups (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-twice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-twice.jpg"
+   ]
+  },
+  {
+   "path": "leagueeu-corona.jpg",
+   "section": "EuroLeague",
+   "subject": "The year without (one photograph, this subject only)",
+   "exhibit": "EuroLeague",
+   "folder": "(site root)",
+   "filename": "leagueeu-corona.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueeu-corona.jpg"
+   ]
+  },
+  {
+   "path": "labfn-line.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "Half a metre (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-line.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-line.jpg"
+   ]
+  },
+  {
+   "path": "labfn-corner.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "Why is it closer in the corner? (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-corner.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-corner.jpg"
+   ]
+  },
+  {
+   "path": "labfn-size2.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "Twenty-eight metres by fifteen (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-size2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-size2.jpg"
+   ]
+  },
+  {
+   "path": "labfn-rim.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "Push it away! (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-rim.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-rim.jpg"
+   ]
+  },
+  {
+   "path": "labfn-mikan.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "A rule because of one man (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-mikan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-mikan.jpg"
+   ]
+  },
+  {
+   "path": "labfn-weekend.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "One bad evening (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-weekend.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-weekend.jpg"
+   ]
+  },
+  {
+   "path": "labfn-clock.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "Twenty-four seconds (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-clock.jpg"
+   ]
+  },
+  {
+   "path": "labfn-same.jpg",
+   "section": "Two Courts, One Ball",
+   "subject": "The basket is the same (one photograph, this subject only)",
+   "exhibit": "Two Courts, One Ball",
+   "folder": "(site root)",
+   "filename": "labfn-same.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labfn-same.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-first.jpg",
+   "section": "World Chess Championship",
+   "subject": "Three towns, one table (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-first.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-chairs.jpg",
+   "section": "World Chess Championship",
+   "subject": "Two dead flies (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-chairs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-chairs.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-yogurt.jpg",
+   "section": "World Chess Championship",
+   "subject": "The yogurt affair (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-yogurt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-yogurt.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-blue.jpg",
+   "section": "World Chess Championship",
+   "subject": "The machine wins (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-blue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-blue.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-menchik.jpg",
+   "section": "World Chess Championship",
+   "subject": "Champion for seventeen years (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-menchik.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-menchik.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-polgar.jpg",
+   "section": "World Chess Championship",
+   "subject": "Three sisters (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-polgar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-polgar.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-carlsen.jpg",
+   "section": "World Chess Championship",
+   "subject": "I do not feel like it any more (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-carlsen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-carlsen.jpg"
+   ]
+  },
+  {
+   "path": "leaguech-now.jpg",
+   "section": "World Chess Championship",
+   "subject": "Just twenty-one (one photograph, this subject only)",
+   "exhibit": "World Chess Championship",
+   "folder": "(site root)",
+   "filename": "leaguech-now.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguech-now.jpg"
+   ]
+  },
+  {
+   "path": "labeo-prof.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "A professor of physics (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-prof.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-prof.jpg"
+   ]
+  },
+  {
+   "path": "labeo-swap.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "You take it from the other one (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-swap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-swap.jpg"
+   ]
+  },
+  {
+   "path": "labeo-many.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "64 of 100 (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-many.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-many.jpg"
+   ]
+  },
+  {
+   "path": "labeo-else.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "It is good for other things, too (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-else.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-else.jpg"
+   ]
+  },
+  {
+   "path": "labeo-fischer.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "A few seconds as a present (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-fischer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-fischer.jpg"
+   ]
+  },
+  {
+   "path": "labeo-sand.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "Hourglasses on the table (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-sand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-sand.jpg"
+   ]
+  },
+  {
+   "path": "labeo-order.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "Many roads, one place (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-order.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-order.jpg"
+   ]
+  },
+  {
+   "path": "labeo-big.jpg",
+   "section": "The Number Behind the Name",
+   "subject": "More games than atoms (one photograph, this subject only)",
+   "exhibit": "The Number Behind the Name",
+   "folder": "(site root)",
+   "filename": "labeo-big.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labeo-big.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-battle.jpg",
+   "section": "Continental Champions",
+   "subject": "The Battle of Montevideo (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-battle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-battle.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-tokyo.jpg",
+   "section": "Continental Champions",
+   "subject": "Peace in Tokyo (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-tokyo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-tokyo.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-mazembe.jpg",
+   "section": "Continental Champions",
+   "subject": "A goalkeeper bounces (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-mazembe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-mazembe.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-thirtytwo.jpg",
+   "section": "Continental Champions",
+   "subject": "Thirty-two clubs, one summer (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-thirtytwo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-thirtytwo.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-slots.jpg",
+   "section": "Continental Champions",
+   "subject": "Who gets how many places? (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-slots.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-slots.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-auckland.jpg",
+   "section": "Continental Champions",
+   "subject": "Teachers and postmen against millionaires (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-auckland.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-auckland.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-mexico.jpg",
+   "section": "Continental Champions",
+   "subject": "Forty-one times Mexico (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-mexico.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-mexico.jpg"
+   ]
+  },
+  {
+   "path": "leaguecc-ocean.jpg",
+   "section": "Continental Champions",
+   "subject": "The smallest and the widest (one photograph, this subject only)",
+   "exhibit": "Continental Champions",
+   "folder": "(site root)",
+   "filename": "leaguecc-ocean.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecc-ocean.jpg"
+   ]
+  },
+  {
+   "path": "labca-snow.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "Because of the snow (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-snow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-snow.jpg"
+   ]
+  },
+  {
+   "path": "labca-japan.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "A country changes its year (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-japan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-japan.jpg"
+   ]
+  },
+  {
+   "path": "labca-fresh.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "One is fresh, the other tired (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-fresh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-fresh.jpg"
+   ]
+  },
+  {
+   "path": "labca-window.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "Swapped in the middle (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-window.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-window.jpg"
+   ]
+  },
+  {
+   "path": "labca-slots.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "Twelve, six, four, four, four, one (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-slots.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-slots.jpg"
+   ]
+  },
+  {
+   "path": "labca-one.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "One for a whole ocean (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-one.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-one.jpg"
+   ]
+  },
+  {
+   "path": "labca-many.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "Few countries, many places (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-many.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-many.jpg"
+   ]
+  },
+  {
+   "path": "labca-japan2.jpg",
+   "section": "Two Calendars, Six Continents",
+   "subject": "A neutral place (one photograph, this subject only)",
+   "exhibit": "Two Calendars, Six Continents",
+   "folder": "(site root)",
+   "filename": "labca-japan2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labca-japan2.jpg"
    ]
   },
   {

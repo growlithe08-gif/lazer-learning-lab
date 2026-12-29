@@ -6085,5 +6085,481 @@
   "news": [
    "East, West and Heat is new: which flag flies at which heat, how many kilometres two halves save, and who has a short way to the final. With 8 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "copa-america",
+  "wing": 6,
+  "after": "copa-america",
+  "cast": [
+   "Sweeper of Paper Snow",
+   "sky-blue jacket, a broom under the arm",
+   "star",
+   "#e0b088",
+   "#7ab8e8",
+   "pointer"
+  ],
+  "title": "Copa América",
+  "data": "league-room-cm.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguecm",
+  "hook": "Why do guests take part in a cup for one continent?",
+  "sum": "A sky-blue ground, a garland for ten countries and their guests, a steamer with players on deck and a cup with a foot full of names.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "Find out how rarely the best one wins"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Copa América has a hall now: every winner since 1916 as a growing tower, a team that landed two days late and still beat Brazil, and how rarely the best one wins. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "straight-to-penalties",
+  "wing": 6,
+  "after": "copa-america",
+  "cast": [
+   "Tosser of Breakfast Coins",
+   "brown jacket with one very worn pocket",
+   "compass",
+   "#c89068",
+   "#2a6a4a",
+   "pointer"
+  ],
+  "title": "Straight to Penalties",
+  "data": "lab-room-kn.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labkn",
+  "hook": "Does the outsider want extra time?",
+  "sum": "A road that forks, a tub full of lots, the table from Rio in 1950 and four teams on steps.",
+  "will": [
+   "See what thirty minutes are worth",
+   "Turn ten countries into twelve",
+   "Find out when a league is over too soon"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Straight to Penalties is new: what thirty more minutes are worth, how ten countries become twelve, and a coin that sent Italy to a final. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "afcon",
+  "wing": 6,
+  "after": "afcon",
+  "cast": [
+   "Drummer with One Free Foot",
+   "yellow and green jacket, bells at the ankle",
+   "scarf",
+   "#5a3420",
+   "#e8b83a",
+   "pointer"
+  ],
+  "title": "Africa Cup of Nations",
+  "data": "league-room-an.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguean",
+  "hook": "How can a final last ten months?",
+  "sum": "A golden ground, three drums, eleven players in green and a cup like a golden globe.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "Find out how rarely the best one wins"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Africa Cup of Nations has a hall now: every winner since 1957 as a growing tower, Zambia’s cup for the friends who were lost, and a final that went to court. The archive has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "dust-and-calendars",
+  "wing": 6,
+  "after": "afcon",
+  "cast": [
+   "Counter of Vanishing Signs",
+   "long scarf, sand in every pocket",
+   "goggles",
+   "#5a3420",
+   "#c89a5a",
+   "pointer"
+  ],
+  "title": "Dust and Calendars",
+  "data": "lab-room-ha.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labha",
+  "hook": "Why do they call the wind a doctor?",
+  "sum": "A street that disappears in the dust, a head wrapped in a scarf, a year as a wheel and boots for two winters.",
+  "will": [
+   "Make the dust thicker",
+   "Find room for a cup",
+   "Count chances in a career"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Dust and Calendars is new: how far you can see when the Harmattan blows, and when cup and leagues get in each other’s way. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "asian-cup",
+  "wing": 6,
+  "after": "asian-cup",
+  "cast": [
+   "Keeper of the Marked Card",
+   "white coat, a pack of cards up the sleeve",
+   "goggles",
+   "#a87048",
+   "#7a1c34",
+   "pointer"
+  ],
+  "title": "AFC Asian Cup",
+  "data": "league-room-as.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leagueas",
+  "hook": "Which footballer does card tricks in a final?",
+  "sum": "A dark red ground like a tent, flags of four hosts, three penalties and a silver flower.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "Find out how rarely the best one wins"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "AFC Asian Cup has a hall now: every winner since 1956 as a growing tower, Iraq’s cup in the middle of a war, and three penalties with a card trick. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "level-on-points",
+  "wing": 6,
+  "after": "asian-cup",
+  "cast": [
+   "Reader of Page Four",
+   "polo shirt, a rule book with forty bookmarks",
+   "scarf",
+   "#c89068",
+   "#2a6a6e",
+   "pointer"
+  ],
+  "title": "Level on Points",
+  "data": "lab-room-tb.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labtb",
+  "hook": "Can an own goal make sense?",
+  "sum": "Two ladders with the same four teams, five clocks from Beirut to Sydney, a tub of lots and four steps.",
+  "will": [
+   "Change the results and compare two rules",
+   "See if the third may go through",
+   "Find out who has to get up at four"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Level on Points is new: two rules for the same points, the best thirds, and an own goal on purpose. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "wnba",
+  "wing": 6,
+  "after": "wnba",
+  "cast": [
+   "Girl from the Top Row, Grown Up",
+   "orange polo, a ticket from 1997 in a frame",
+   "compass",
+   "#6a4028",
+   "#e87a2a",
+   "pointer"
+  ],
+  "title": "WNBA Championship",
+  "data": "league-room-wn.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguewn",
+  "hook": "Who won the first four titles and then disappeared?",
+  "sum": "A hall with orange seats, the first jump of 1997, two balls on a table and a ball on a silver pillar.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "Compare one game with best of seven"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "WNBA Championship has a hall now: every champion since 1997 as a growing tower, and why a long series helps the better team. The archive has stayed. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "smaller-ball",
+  "wing": 6,
+  "after": "wnba",
+  "cast": [
+   "Thrower Who Never Misses the Bin",
+   "jacket full of paper balls",
+   "star",
+   "#6a4028",
+   "#e8b83a",
+   "pointer"
+  ],
+  "title": "A Smaller Ball",
+  "data": "lab-room-sb.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labsb",
+  "hook": "When is a round ring not round?",
+  "sum": "Two rings with two balls, a contract with a pen, and the first jump.",
+  "will": [
+   "Choose how steep the ball falls",
+   "See how flat is too flat",
+   "Share a cake among twelve"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "A Smaller Ball is new: how much room two balls have in the same ring, and what a hard limit for wages means. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "euroleague",
+  "wing": 6,
+  "after": "euroleague",
+  "cast": [
+   "Supporter without a Voice",
+   "blue jacket, three scarves",
+   "scarf",
+   "#e0b088",
+   "#24407a",
+   "pointer"
+  ],
+  "title": "EuroLeague",
+  "data": "league-room-eu.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leagueeu",
+  "hook": "Which fridge became champion of Europe?",
+  "sum": "A dark blue hall with a loud red stand, a giant with a measuring stick, four clubs on one weekend and five silver ribbons.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "Compare one game with best of seven"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "EuroLeague has a hall now: every champion since 1958 as a growing tower, a giant who had never played, and clubs called like fridges. The archive has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "two-courts",
+  "wing": 6,
+  "after": "euroleague",
+  "cast": [
+   "Layer of Two-Coloured Floors",
+   "jacket with blue and red paint",
+   "backpack",
+   "#e0b088",
+   "#c8302a",
+   "pointer"
+  ],
+  "title": "Two Courts, One Ball",
+  "data": "lab-room-fn.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labfn",
+  "hook": "May I push the ball out of the ring?",
+  "sum": "Two courts on top of each other, a hand above the ring, four clubs on one weekend and a very tall man.",
+  "will": [
+   "Lay two courts on top of each other",
+   "Find out when it is hands off",
+   "Compare a weekend with long series"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Two Courts, One Ball is new: the court of the world and that of the NBA, and when you may push the ball away. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "chess",
+  "wing": 6,
+  "after": "chess",
+  "cast": [
+   "Whisperer beside the Board",
+   "white coat, felt slippers",
+   "goggles",
+   "#e0b088",
+   "#3a2a1c",
+   "pointer"
+  ],
+  "title": "World Chess Championship",
+  "data": "league-room-ch.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguech",
+  "hook": "What did the police find in the lamp?",
+  "sum": "A board as big as a pitch, two chairs with one lamp, a computer that thinks and a golden king.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different champions there are",
+   "See how rare a long reign is"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "World Chess Championship has a hall now: every match for the title since 1886 as growing towers, two dead flies, a yogurt and a machine that wins. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "number-behind-the-name",
+  "wing": 6,
+  "after": "chess",
+  "cast": [
+   "Owner of the Number 1,612",
+   "white coat, a bun with a pencil in it",
+   "goggles",
+   "#f0c8a8",
+   "#4a8ae0",
+   "pointer"
+  ],
+  "title": "The Number Behind the Name",
+  "data": "lab-room-eo.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labeo",
+  "hook": "Who was Elo?",
+  "sum": "A see-saw for two chess pieces, a clock that gives seconds away, a tree that never ends and two chairs.",
+  "will": [
+   "See what a hundred points are worth",
+   "Win and lose points",
+   "Give a player two more seconds"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Number Behind the Name is new: what a hundred points are worth, what a win brings, and how many roads lead to one position. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "continental-hall",
+  "wing": 6,
+  "after": "continental-hall",
+  "cast": [
+   "Traveller with Two Flights and a Boat",
+   "blue polo, a shell on a string",
+   "backpack",
+   "#6a4028",
+   "#2ab0c0",
+   "pointer"
+  ],
+  "title": "Continental Champions",
+  "data": "league-room-cc.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguecc",
+  "hook": "Who hopped across the lawn on his bottom?",
+  "sum": "A ground in the colours of the sea, six cups round a globe, islands with a small aeroplane and six bells.",
+  "will": [
+   "Choose one of seven cups",
+   "Watch the champions as growing towers",
+   "See how many different champions there are"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Continental Champions has a hall now: seven cups between countries and continents as growing towers, for men and for women. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "two-calendars",
+  "wing": 6,
+  "after": "continental-hall",
+  "cast": [
+   "Holder of Two Diaries",
+   "polo shirt, one diary for each hand",
+   "compass",
+   "#c89068",
+   "#e8803a",
+   "pointer"
+  ],
+  "title": "Two Calendars, Six Continents",
+  "data": "lab-room-ca.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labca",
+  "hook": "Why do some play football only in summer?",
+  "sum": "Two rings of twelve months, boots for snow and sand, places as towers and six cups.",
+  "will": [
+   "Find months when both play",
+   "Count places in two ways",
+   "Give a player a holiday"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Two Calendars, Six Continents is new: when two leagues play at the same time, and how the places for clubs were shared out. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

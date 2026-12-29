@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T96):** New rooms The Swing Laboratory, The Punch Laboratory, The Ring Laboratory, The Lever Laboratory, The Turf Laboratory, Thin Air, One Name Many People, One Table for Thirty-Six, Two Legs and Tired Legs, Long Trips to Short Matches, and East West and Heat; a hall for the Athlete Registry. Rooms 13 to 27 of Wing 06 are complete. **Next in the queue:** Rooms 30 to 36 of Wing 06 with their companions (Copa América, Africa Cup of Nations, Asian Cup, WNBA, EuroLeague, World Chess Championship, Continental Champions), the missing sports of the Simulation Arena, then Wings 07 to 19 of `2026-12-25-wings06-19-table-landing-briefs.md`.
+**Finished in this batch (T97):** Halls for Copa América, Africa Cup of Nations, AFC Asian Cup, WNBA Championship, EuroLeague, World Chess Championship and Continental Champions; new rooms Straight to Penalties, Dust and Calendars, Level on Points, A Smaller Ball, Two Courts One Ball, The Number Behind the Name, and Two Calendars Six Continents. Of Wing 06 only the Simulation Arena is still open. **Next in the queue:** Seven sports for Watch and Play in the Simulation Arena (ice hockey, American football, baseball, boxing, mixed martial arts, professional wrestling, road cycling), then Wings 07 to 19 of `2026-12-25-wings06-19-table-landing-briefs.md`.
 
 | Batch | What is done |
 |---|---|
@@ -76,6 +76,7 @@ A museum website for students and families that feels made by a professional stu
 | T94 | **Boards, basketball and the three American leagues:** eleven rooms. |
 | T95 | **Tennis to AFC Champions League:** ten halls and four laboratories. |
 | T96 | **Swing to East and West:** eleven laboratories and one hall. |
+| T97 | **The last cups of Wing 06:** seven halls and seven companions. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -194,6 +195,11 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Altitude sickness:** from 1,500, 2,000 or 2,500 metres within the same article. The room says “above about 2,500 for many people”.
 - **Clubs in the Asian cup:** 24 in the brief, 32 (16 and 16) in today’s article. The room gives 16 and 16.
 - **Reverse swing:** two different inventors are named. The room says “bowlers from Pakistan”.
+- **Isabelino Gradín’s year of birth:** 1897 (Wikipedia) or 1894 (Wikidata). The card gives only the year of death.
+- **Intercontinental Cup of 1967:** five or six players sent off, depending on the article. The card gives no number.
+- **Hourglasses in chess:** 1860, 1861 or 1862. The room says “around 1860”.
+- **Clubs of Oceania:** Auckland City has 13 or 14 titles, depending on the article. The room gives no number.
+- **Two dead flies of Reykjavík:** some say there was only one.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -220,7 +226,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **201 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **215 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -331,13 +337,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 27 ✅ AFC Champions League Elite (`afc-champions-league.html`) · ✅ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue (`east-and-west.html`)
 - 28 ✅ CAF Champions League (brief of 27 December) (`caf-champions-league.html`) · no companion in the brief
 - 29 ✅ UEFA European Championship (brief of 27 December) (`euro.html`) · no companion in the brief
-- 30 ⬜ Copa América · ⬜ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations
-- 31 ⬜ Africa Cup of Nations · ⬜ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat
-- 32 ⬜ AFC Asian Cup · ⬜ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers
-- 33 ⬜ WNBA Championship · ⬜ Basketball Size-6 vs. Size-7 Ball Physics, Arc Geometry & WNBA Collective Bargaining Structure
-- 34 ⬜ EuroLeague · ⬜ FIBA vs. NBA Court Geometry, Goaltending Rules & Final Four Single-Weekend Variance
-- 35 ⬜ World Chess Championship · ⬜ Elo Rating Math, Time-Control Increment Curves & Opening-Tree Transpositions
-- 36 ⬜ Continental Champions · ⬜ Intercontinental Club Brackets, Calendar-Year vs. Split-Season Alignment & Confederation Slot Math
+- 30 ✅ Copa América (`copa-america.html`) · ✅ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations (`straight-to-penalties.html`)
+- 31 ✅ Africa Cup of Nations (`afcon.html`) · ✅ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat (`dust-and-calendars.html`)
+- 32 ✅ AFC Asian Cup (`asian-cup.html`) · ✅ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers (`level-on-points.html`)
+- 33 ✅ WNBA Championship (`wnba.html`) · ✅ Basketball Size-6 vs. Size-7 Ball Physics, Arc Geometry & WNBA Collective Bargaining Structure (`smaller-ball.html`)
+- 34 ✅ EuroLeague (`euroleague.html`) · ✅ FIBA vs. NBA Court Geometry, Goaltending Rules & Final Four Single-Weekend Variance (`two-courts.html`)
+- 35 ✅ World Chess Championship (`chess.html`) · ✅ Elo Rating Math, Time-Control Increment Curves & Opening-Tree Transpositions (`number-behind-the-name.html`)
+- 36 ✅ Continental Champions (`continental-hall.html`) · ✅ Intercontinental Club Brackets, Calendar-Year vs. Split-Season Alignment & Confederation Slot Math (`two-calendars.html`)
 
 **Brief wing 07**
 - 01 ⬜ People Registry · ⬜ Biographical Dates, Old Style vs. New Style Calendars & Lifespan Verification
@@ -535,7 +541,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 06: eleven laboratories and the hall of the Athlete Registry (T96)
+### Latest batch: Wing 06: seven more halls and their seven companion rooms (T97)
+- **Wikipedia refused many requests** on 29 December (error 429). A first script did not wait between them; it now waits at least 65 seconds and gives up after six refusals.
+- **Sums** about penalties, dust, tired players and sprints are simple ones of our own, and every page says so.
+- **No check by a second reader** for the cards of T92 to T96 yet. For T97 a first check was done against the sources.
+
+### Wing 06: eleven laboratories and the hall of the Athlete Registry (T96)
 - **Registry:** the register is not a list of everybody who ever played. Men’s football holds only players of national teams, women’s football everybody with an entry.
 - **The same person twice:** some riders who also drove Formula One have two numbers, such as John Surtees.
 - **Sums** about falls, blows, tired legs and heat are simple ones of our own, and every page says so.
@@ -981,6 +992,7 @@ None are half-finished.
 - **Halls:** `room3d-tactic.js`, `room3d-hoops.js`, `room3d-league.js` (styles 6 to 9). **Engines:** `board-room.js`, `hoops-room.js`, `league-room.js`. **Data:** `board-room-*.js`, `hoops-room-data.js`, `league-room-nb.js`, `-mb`, `-nf`, `-nh`.
 - **Halls:** `room3d-league.js` (grounds 10 to 14, cups 10 to 19), `room3d-lab.js`. **Engines:** `league-room.js` (several lists), `lab-room.js`. **Data:** `league-room-tn.js`, `-ck`, `-bx`, `-uf`, `-fh`, `-cl`, `-eo`, `-co`, `-ta`, `-ac`, `lab-room-pi.js`, `-ic`, `-ct`, `board-room-rt.js`.
 - **Scenes:** `room3d-lab2.js`, `room3d-lab3.js`, `room3d-lab4.js` (not used yet). **Engines:** `lab-room2.js`, `lab-room3.js`. **Counted data:** `registry-facts.js`. **Data:** `lab-room-sw.js`, `-pu`, `-rg`, `-lv`, `-tf`, `-al`, `-re`, `-nm`, `-ss`, `-tl`, `-lt`, `-ew`.
+- **Data:** `league-room-cm.js`, `-an`, `-as`, `-wn`, `-eu`, `-ch`, `-cc`; `lab-room-kn.js`, `-ha`, `-tb`, `-sb`, `-fn`, `-eo`, `-ca`. **Engines:** `league-room.js`, `lab-room4.js`. **Scenes:** `room3d-league.js`, `room3d-lab4.js`. **Not linked yet:** `sport-lab-d.js`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -1052,22 +1064,20 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Athlete Registry (new hall):** birthdays by month for thirteen sports, the size of every drawer and people with two sports, all counted from the 292,214 entries of the register. Ice hockey: 894 born in January, 583 in December.
-- **One Name, Many People (new):** twelve names in up to 24 languages from Wikidata, which part is the family name, sixteen people called John Smith.
-- **Six laboratories (new):** a swinging cricket ball and a fair target after rain; gloves and judges; under the cloth of a wrestling ring; levers; wet hockey turf; a free kick at 3,582 metres.
-- **Four rooms about cups (new):** a draw from four bowls and 36 places; tired legs and leads; distances and the body clock; heat flags and the two halves of Asia.
-- **List of briefs corrected:** the WNBA room and two companions were ticked off by mistake, because “NBA” is part of “WNBA”. They are open again.
+- **Seven halls (new, archives unchanged):** every winner as a growing tower, how many different champions there are, and how rarely the best one wins. The towers are counted from the archives of the pages.
+- **Seven companion rooms (new):** penalties or extra time; dust and calendars; two rules for the same points; two balls in one ring; two courts; rating numbers and clocks; two calendars and the places of 2025.
+- **Continental Champions:** the hall uses seven cups that have no room of their own, among them four for women. The sentence about an open court case over the Africa Cup of 2025 was out of date and is corrected: the title went back to Senegal on 24 November 2026.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T96 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T97 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Impossible birthday:** the register had a boxer born in 1321, straight from Wikidata. The field is now empty.
-- **Numbers from memory were wrong:** three Wikidata numbers were looked up instead, and only those are used.
-- **The big ball of the pitch and swing rooms** was made of over 400 single parts and loaded too slowly. It is one part now.
+- **Serie A overwritten and restored:** a generator wrote Copa América over `league-room-sa.js`, which holds Serie A. Nothing of that was committed; the file is exactly as before. The generators now stop if a file belongs to another room.
+- **Stories checked before going online:** X-rayed chairs in Reykjavík, splitting wood in the desert wind and a wrong table for Rio 1950 were in the first draft and are gone or corrected.
+- **Sources outside Wikipedia** are linked where Wikipedia does not tell the story: UEFA, ESPN, ChessBase, VnExpress, NBA.com, Arab News.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 410 pages after T95, 0 problems.
-- **Every page after T96:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 421 pages after T96, 0 problems.
+- **Every page after T97:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -1079,7 +1089,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** The grounds, cups and side models for these seven halls are already in `room3d-league.js` (ground 15, cups 20 to 26), and the benches of their companions in `room3d-lab4.js`. Still to do: `lab-room4.js`, data, cards and pages.
+0. **Start here:** The seven sports are already written in `sport-lab-d.js`, but not linked or checked yet. `room3d-sportlab.js` still needs a riding pose, a flat puck and models for puck, glove and wheel.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

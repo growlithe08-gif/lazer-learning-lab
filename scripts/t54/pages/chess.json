@@ -1,0 +1,44 @@
+{
+ "p": "ch",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "World Chess Championship",
+ "desc": "Every match for the title since 1886 as growing towers, how many different champions there are, and how rare a long reign is.",
+ "lede": "Two chairs, a yogurt and a machine.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long can you stay champion?",
+   "Match after match.",
+   "A simple calculation: the same chance in every match."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try yogurt, flies, machine, sister or Uzbekistan",
+ "made": "The hall is not a copy of a real one, and the cup is a toy design. A tower grows by one for every match after which somebody was champion.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "number-behind-the-name",
+   "The Number Behind the Name"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-ch.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: World Chess Championship"
+}

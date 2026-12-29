@@ -1,0 +1,53 @@
+{
+ "p": "eo",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Number Behind the Name",
+ "desc": "What a hundred points more are worth in chess, what a win brings, how seconds help, and how many roads lead to one position.",
+ "lede": "Elo is not an abbreviation.",
+ "sections": [
+  [
+   "update",
+   "What does a win bring?",
+   "You take it from the other one.",
+   ""
+  ],
+  [
+   "clock",
+   "A few seconds as a present",
+   "With and without.",
+   "In this picture somebody thinks for the same time on every move."
+  ],
+  [
+   "orders",
+   "Many roads, one place",
+   "The same moves in another order.",
+   "This only counts if no move needs another one first and nothing is taken."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try name, hourglass, present, tree or 64",
+ "made": "These sums are simple ones of our own. They are not real results, forecasts or betting advice. The number for expected points comes from the formula of Arpad Elo.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "chess",
+   "World Chess Championship"
+  ],
+  [
+   "one-name",
+   "One Name, Many People"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-eo.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab4.js\"></script><script defer src=\"lab-room4.js",
+ "script": "lab-room.js"
+}

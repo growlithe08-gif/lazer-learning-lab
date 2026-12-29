@@ -30,11 +30,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Every MotoGP and 500cc world champion, the 2026 season and the race teams.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
-  "chess.html": {
-    wing: 6, title: "World Chess Championship",
-    summary: "Every World Chess Championship match and every champion.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
   "world-rally.html": {
     wing: 19, title: "World Rally Championship",
     summary: "Every drivers' champion of the World Rally Championship, with head-to-head comparison.",
@@ -1060,6 +1055,76 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A map of Asia with a line down the middle, a flag for the heat, a thermometer in a wet sock, an umbrella in the rain and two ways to fly.",
     youWill: ["Find the right flag for the heat", "Compare kilometres", "Choose a place for the final"]
   },
+  "copa-america.html": {
+    wing: 6, title: "Copa América",
+    summary: "A sky-blue ground, a garland for ten countries and their guests, a steamer with players on deck and a cup with a foot full of names.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "straight-to-penalties.html": {
+    wing: 6, title: "Straight to Penalties",
+    summary: "A road that forks, a tub full of lots, the table from Rio in 1950 and four teams on steps.",
+    youWill: ["See what thirty minutes are worth", "Turn ten countries into twelve", "Find out when a league is over too soon"]
+  },
+  "afcon.html": {
+    wing: 6, title: "Africa Cup of Nations",
+    summary: "A golden ground, three drums, eleven players in green and a cup like a golden globe.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "dust-and-calendars.html": {
+    wing: 6, title: "Dust and Calendars",
+    summary: "A street that disappears in the dust, a head wrapped in a scarf, a year as a wheel and boots for two winters.",
+    youWill: ["Make the dust thicker", "Find room for a cup", "Count chances in a career"]
+  },
+  "asian-cup.html": {
+    wing: 6, title: "AFC Asian Cup",
+    summary: "A dark red ground like a tent, flags of four hosts, three penalties and a silver flower.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "level-on-points.html": {
+    wing: 6, title: "Level on Points",
+    summary: "Two ladders with the same four teams, five clocks from Beirut to Sydney, a tub of lots and four steps.",
+    youWill: ["Change the results and compare two rules", "See if the third may go through", "Find out who has to get up at four"]
+  },
+  "wnba.html": {
+    wing: 6, title: "WNBA Championship",
+    summary: "A hall with orange seats, the first jump of 1997, two balls on a table and a ball on a silver pillar.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Compare one game with best of seven"]
+  },
+  "smaller-ball.html": {
+    wing: 6, title: "A Smaller Ball",
+    summary: "Two rings with two balls, a contract with a pen, and the first jump.",
+    youWill: ["Choose how steep the ball falls", "See how flat is too flat", "Share a cake among twelve"]
+  },
+  "euroleague.html": {
+    wing: 6, title: "EuroLeague",
+    summary: "A dark blue hall with a loud red stand, a giant with a measuring stick, four clubs on one weekend and five silver ribbons.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Compare one game with best of seven"]
+  },
+  "two-courts.html": {
+    wing: 6, title: "Two Courts, One Ball",
+    summary: "Two courts on top of each other, a hand above the ring, four clubs on one weekend and a very tall man.",
+    youWill: ["Lay two courts on top of each other", "Find out when it is hands off", "Compare a weekend with long series"]
+  },
+  "chess.html": {
+    wing: 6, title: "World Chess Championship",
+    summary: "A board as big as a pitch, two chairs with one lamp, a computer that thinks and a golden king.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "See how rare a long reign is"]
+  },
+  "number-behind-the-name.html": {
+    wing: 6, title: "The Number Behind the Name",
+    summary: "A see-saw for two chess pieces, a clock that gives seconds away, a tree that never ends and two chairs.",
+    youWill: ["See what a hundred points are worth", "Win and lose points", "Give a player two more seconds"]
+  },
+  "continental-hall.html": {
+    wing: 6, title: "Continental Champions",
+    summary: "A ground in the colours of the sea, six cups round a globe, islands with a small aeroplane and six bells.",
+    youWill: ["Choose one of seven cups", "Watch the champions as growing towers", "See how many different champions there are"]
+  },
+  "two-calendars.html": {
+    wing: 6, title: "Two Calendars, Six Continents",
+    summary: "Two rings of twelve months, boots for snow and sand, places as towers and six cups.",
+    youWill: ["Find months when both play", "Count places in two ways", "Give a player a holiday"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -1098,26 +1163,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "Professional Wrestling Hall",
     summary: "A ring of true size with seven ways to wrestle, four roles, the five acts of a match and the physics of a safe fall. Below it, the roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
     youWill: ["Search more than 5,700 wrestlers and see every title they held", "Read the WWE Hall of Fame class by class", "Learn the rules of 30 match types, each with a checked notable match"]
-  },
-  "afcon.html": {
-    wing: 6, title: "Africa Cup of Nations",
-    summary: "Every Africa Cup of Nations final since 1957 with the score, runner-up and venue, finals by nation, and the format of the 24-team finals.",
-    youWill: ["See every final since 1957", "Find which nations have won most", "Learn how the 24-team finals work"]
-  },
-  "asian-cup.html": {
-    wing: 6, title: "AFC Asian Cup",
-    summary: "Every AFC Asian Cup since 1956, the round-robin years and every final since 1972, titles by nation and the format of the 24-team finals.",
-    youWill: ["See every Asian Cup since 1956", "Find the round-robin years with no final", "Compare titles by nation"]
-  },
-  "wnba.html": {
-    wing: 6, title: "WNBA Championship",
-    summary: "Every WNBA champion since 1997 with the series result, both head coaches and the Finals MVP, finals appearances by team and the league format.",
-    youWill: ["See every WNBA champion since 1997", "Find each Finals MVP", "Compare finals appearances by team"]
-  },
-  "euroleague.html": {
-    wing: 6, title: "EuroLeague",
-    summary: "Every final of Europe's top basketball club competition since 1958, titles by club and by domestic league, and each final's top scorer, Final Four MVP and champion coach.",
-    youWill: ["See every final since 1958", "Find each Final Four MVP and champion coach", "Compare titles by domestic league"]
   },
   "giro-d-italia.html": {
     wing: 19, title: "Giro d'Italia",

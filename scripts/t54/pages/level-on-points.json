@@ -1,0 +1,47 @@
+{
+ "p": "tb",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Level on Points",
+ "desc": "Six matches, four teams and two rules: change the results and see who goes through. With thirds, clocks and an own goal on purpose.",
+ "lede": "Who is ahead when both have the same?",
+ "sections": [
+  [
+   "third",
+   "May the third go through?",
+   "Six groups, four free places.",
+   "Played by chance three thousand times."
+  ],
+  [
+   "clock",
+   "What time is it there?",
+   "One kick-off, eight cities.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try own goal, yellow, clock, third or lots",
+ "made": "These sums are simple ones of our own. They are not real results, forecasts or betting advice. Real rules have more steps, for example yellow cards and lots.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "asian-cup",
+   "AFC Asian Cup"
+  ],
+  [
+   "tables-and-brackets",
+   "Tables and Brackets"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-tb.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"room3d-lab4.js\"></script><script defer src=\"lab-room4.js",
+ "script": "lab-room.js"
+}

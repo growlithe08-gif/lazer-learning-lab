@@ -1,0 +1,48 @@
+{
+ "p": "eu",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "EuroLeague",
+ "desc": "Every champion since 1958 as a growing tower, how many different champions there are, and why one weekend is so exciting.",
+ "lede": "Clubs called like fridges, and a giant who had never played.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "One game or best of seven?",
+   "The longer, the fairer.",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try giant, fridge, nineteen, Riga or two",
+ "made": "The hall and the cup are not copies of real ones. In the towers a club stands under one name, even if its sponsor changed.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "two-courts",
+   "Two Courts, One Ball"
+  ],
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-eu.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: EuroLeague"
+}
