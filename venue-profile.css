@@ -27,5 +27,5 @@
 .va-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .va-card{display:flex;flex-direction:column;gap:3px;text-align:left;padding:12px;border-radius:10px;border:1px solid #2e4170;background:#122046;color:#eef3ff;cursor:pointer;font:inherit}
 .va-card:hover,.va-card:focus-visible{border-color:#8fb4ff;background:#18295a}
-.va-card span{color:#b9c7e6;font-size:.9rem}.va-card small{color:#8fb4ff}
+.va-card span{color:#b9c7e6;font-size:.9rem}.va-card small{color:#c3d4f8}
 @media(max-width:600px){.vp-panel{padding:20px 14px}.vp-panel h2{font-size:1.3rem}}

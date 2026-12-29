@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T14:22:19.000Z",
+ "generatedAt": "2026-12-29T14:42:22.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19177,
+  "required": 19221,
   "found": 0,
-  "missing": 19177,
+  "missing": 19221,
   "invalid": 0,
   "planned": 0
  },
@@ -246,6 +246,13 @@
    "total": 3370,
    "found": 0,
    "missing": 3370,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Cross-Sport Glossary": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -872,6 +879,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Roofs, Sound and Sightlines": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Sacred Space: Direction, Echo and Copies": {
    "total": 15,
    "found": 0,
@@ -1205,6 +1219,13 @@
    "total": 22,
    "found": 0,
    "missing": 22,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Venues Atlas": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
    "invalid": 0,
    "planned": 0
   },
@@ -241117,6 +241138,578 @@
    "status": "missing",
    "acceptedPaths": [
     "bracketroom-pens.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-offside.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Three, then two (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-offside.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-offside.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-blue.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "The painted line (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-blue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-blue.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-hat.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Hat-trick (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-hat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-hat.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-love.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Love means nothing (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-love.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-love.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-clock.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "15, 30, 40 (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-clock.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-sheet.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "The clean sheet (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-sheet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-sheet.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-seed.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Sown like seeds (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-seed.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-seed.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-walk.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Walkover (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-walk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-walk.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-cap.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "A real cap (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-cap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-cap.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-cards.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Yellow and red (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-cards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-cards.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-whistle.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Before the whistle (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-whistle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-whistle.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-flag.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "The yellow cloth (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-flag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-flag.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-box.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "The penalty box (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-box.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-box.jpg"
+   ]
+  },
+  {
+   "path": "wordroom-laws.jpg",
+   "section": "Cross-Sport Glossary",
+   "subject": "Six of eight votes (one photograph, this subject only)",
+   "exhibit": "Cross-Sport Glossary",
+   "folder": "(site root)",
+   "filename": "wordroom-laws.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "wordroom-laws.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-wembley.jpg",
+   "section": "Venues Atlas",
+   "subject": "Wembley Stadium (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-wembley.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-wembley.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-camp.jpg",
+   "section": "Venues Atlas",
+   "subject": "Camp Nou (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-camp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-camp.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-mara.jpg",
+   "section": "Venues Atlas",
+   "subject": "Maracanã (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-mara.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-mara.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-azteca.jpg",
+   "section": "Venues Atlas",
+   "subject": "Estadio Azteca (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-azteca.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-azteca.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-fnb.jpg",
+   "section": "Venues Atlas",
+   "subject": "FNB Stadium (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-fnb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-fnb.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-allianz.jpg",
+   "section": "Venues Atlas",
+   "subject": "Allianz Arena (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-allianz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-allianz.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-sing.jpg",
+   "section": "Venues Atlas",
+   "subject": "National Stadium (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-sing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-sing.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-japan.jpg",
+   "section": "Venues Atlas",
+   "subject": "Japan National Stadium (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-japan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-japan.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-siles.jpg",
+   "section": "Venues Atlas",
+   "subject": "Estadio Hernando Siles (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-siles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-siles.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-mcg.jpg",
+   "section": "Venues Atlas",
+   "subject": "Melbourne Cricket Ground (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-mcg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-mcg.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-eden.jpg",
+   "section": "Venues Atlas",
+   "subject": "Eden Gardens (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-eden.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-eden.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-lords.jpg",
+   "section": "Venues Atlas",
+   "subject": "Lord’s (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-lords.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-lords.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-fenway.jpg",
+   "section": "Venues Atlas",
+   "subject": "Fenway Park (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-fenway.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-fenway.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-msg.jpg",
+   "section": "Venues Atlas",
+   "subject": "Madison Square Garden (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-msg.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-msg.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-centre.jpg",
+   "section": "Venues Atlas",
+   "subject": "Centre Court (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-centre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-centre.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-chatrier.jpg",
+   "section": "Venues Atlas",
+   "subject": "Court Philippe-Chatrier (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-chatrier.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-chatrier.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-velo.jpg",
+   "section": "Venues Atlas",
+   "subject": "Lee Valley VeloPark (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-velo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-velo.jpg"
+   ]
+  },
+  {
+   "path": "venueroom-cube.jpg",
+   "section": "Venues Atlas",
+   "subject": "The Water Cube (one photograph, this subject only)",
+   "exhibit": "Venues Atlas",
+   "folder": "(site root)",
+   "filename": "venueroom-cube.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "venueroom-cube.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-cval.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "The C-value (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-cval.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-cval.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-taylor.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Everybody gets a seat (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-taylor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-taylor.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-colos.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Eighty doors (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-colos.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-colos.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-vel.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Sailors on the roof (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-vel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-vel.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-astro.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "The grass died (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-astro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-astro.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-rogers.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Open and shut (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-rogers.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-rogers.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-tent.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "A roof like a spider’s web (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-tent.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-tent.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-pitch.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "The lawn goes for a walk (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-pitch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-pitch.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-cool.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Cold air where people sit (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-cool.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-cool.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-epid.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "A whisper in the last row (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-epid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-epid.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-sabine.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "Cushions at night (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-sabine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-sabine.jpg"
+   ]
+  },
+  {
+   "path": "bowlroom-loud.jpg",
+   "section": "Roofs, Sound and Sightlines",
+   "subject": "142.2 decibels (one photograph, this subject only)",
+   "exhibit": "Roofs, Sound and Sightlines",
+   "folder": "(site root)",
+   "filename": "bowlroom-loud.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bowlroom-loud.jpg"
    ]
   },
   {

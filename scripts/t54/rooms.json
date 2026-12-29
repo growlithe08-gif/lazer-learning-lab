@@ -4385,5 +4385,107 @@
   "news": [
    "Tables and Brackets is new: one group with two rules, four kinds of tournament over 2,000 tries each, the Swiss system round by round, and a timetable for any number of teams. With 10 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "glossary",
+  "wing": 6,
+  "after": "sports-sim",
+  "cast": [
+   "Interpreter of the Whistle",
+   "referee stripes under a librarian cardigan, one yellow card as a bookmark",
+   "star",
+   "#5a4630",
+   "#ffd060",
+   "pointer"
+  ],
+  "title": "Cross-Sport Glossary",
+  "data": "words-room-data.js",
+  "script": "words-room.js",
+  "var": "LLL_WORDROOM",
+  "slot": "wordroom",
+  "hook": "Offside in football, offside in ice hockey: the same thing?",
+  "sum": "Four playing fields on glass plates over an oak table, a whistle, three hats, a rule book and three referees who talk with their arms.",
+  "will": [
+   "See the same word in different sports side by side",
+   "Set up an offside and change the rule",
+   "Call the score in tennis"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Cross-Sport Glossary has a hall now: eight words side by side on their fields, an offside to set up with the rule of before and after 1925, the calls in tennis and badminton, and a guessing game. The search over all terms has stayed. With 14 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "venues-atlas",
+  "wing": 6,
+  "after": "glossary",
+  "cast": [
+   "Model Builder of Stadiums",
+   "concrete-grey apron, cardboard offcuts in every pocket",
+   "goggles",
+   "#3a4048",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Venues Atlas",
+  "data": "venue-room-data.js",
+  "script": "venue-room.js",
+  "var": "LLL_VENUEROOM",
+  "slot": "venueroom",
+  "hook": "Take the game away: can you still tell what is played here?",
+  "sum": "A stadium that changes its shape for five games, an arch, a dome that opens, a wall of cushions and a pot for 94,000 people.",
+  "will": [
+   "Turn one stadium into five",
+   "Lay a tennis court on a football pitch",
+   "Kick a ball in the thin air of La Paz"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Venues Atlas has a hall now: one stadium in five shapes, playing fields laid over each other, two venues compared, crowds then and now, and a ball in thin air. The atlas of all venues has stayed, and lines without a source are gone from its cards. With 18 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "stadium-sightlines",
+  "wing": 6,
+  "after": "venues-atlas",
+  "cast": [
+   "Keeper of the Good View",
+   "labcoat with a folding ruler, always half a head too short",
+   "compass",
+   "#303a44",
+   "#7ae08a",
+   "pointer"
+  ],
+  "title": "Roofs, Sound and Sightlines",
+  "data": "bowl-room-data.js",
+  "script": "bowl-room.js",
+  "var": "LLL_BOWLROOM",
+  "slot": "bowlroom",
+  "hook": "The person in front of you is wearing a hat. What now?",
+  "sum": "A stand cut open with glowing lines of sight, a roof on rails, a ring of cables, a box full of echo and a lamp for the grass.",
+  "will": [
+   "Build a stand where everybody can see",
+   "Hear how long the echo lasts",
+   "Find out how loud a hundred thousand voices are"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Roofs, Sound and Sightlines is new: a stand built step by step, the echo in a hall, one voice and a hundred thousand, and the pull in a roof. With 12 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

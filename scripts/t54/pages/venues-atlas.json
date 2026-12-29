@@ -1,0 +1,72 @@
+{
+ "p": "vn",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Venues Atlas",
+ "desc": "Five shapes of stadium, playing fields laid over each other, two venues compared, crowds then and now, a kick in thin air, and an atlas of all venues.",
+ "lede": "Take the game away. Can you tell from the seats what is played here?",
+ "sections": [
+  [
+   "over",
+   "How big is that?",
+   "Lay one field on top of another.",
+   "Cricket fields and football pitches vary in size. We took common ones."
+  ],
+  [
+   "versus",
+   "Two venues",
+   "Which holds more people, which is older?",
+   ""
+  ],
+  [
+   "crowds",
+   "Two hundred thousand people",
+   "And today?",
+   "Then: the largest number the source gives for one day, official or estimated."
+  ],
+  [
+   "air",
+   "A ball in thin air",
+   "La Paz lies 3,582 metres up.",
+   "Our own calculation with an ordinary football, kicked at 34 degrees and without spin."
+  ],
+  [
+   "atlas",
+   "All venues",
+   "Tap one for its card.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css",
+  "venue-profile.css",
+  "stadium-sim.css"
+ ],
+ "find": "Try Wembley, Kolkata, cricket, bubbles or wood",
+ "made": "The five stadiums are not copies of real ones. Each shows the shape that its game needs.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "stadium-sightlines",
+   "Roofs, Sound and Sightlines"
+  ],
+  [
+   "glossary",
+   "Cross-Sport Glossary"
+  ]
+ ],
+ "data": "map-venues.js\"></script><script defer src=\"world-venue-expansion.js\"></script><script defer src=\"league-venues.js\"></script><script defer src=\"f1-circuits-alltime.js\"></script><script defer src=\"venue-atlas-data.js\"></script><script defer src=\"venue-profile.js\"></script><script defer src=\"venue-room-data.js",
+ "scene": "room3d-stadia.js",
+ "script": "venue-room.js",
+ "raw": [
+  [
+   "atlas",
+   "<div data-venue-atlas=\"all\" id=\"va-mount\"></div>"
+  ]
+ ],
+ "post": [
+  "stadium-sim.js"
+ ]
+}

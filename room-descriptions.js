@@ -880,6 +880,21 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A brass tree for eight, four teams on steps, chess boards in pairs, two lives and a playoff for four.",
     youWill: ["Change six results and swap the rule", "Compare four kinds of tournament", "Make a timetable for twenty teams"]
   },
+  "glossary.html": {
+    wing: 6, title: "Cross-Sport Glossary",
+    summary: "Four playing fields on glass plates over an oak table, a whistle, three hats, a rule book and three referees who talk with their arms.",
+    youWill: ["See the same word in different sports side by side", "Set up an offside and change the rule", "Call the score in tennis"]
+  },
+  "venues-atlas.html": {
+    wing: 6, title: "Venues Atlas",
+    summary: "A stadium that changes its shape for five games, an arch, a dome that opens, a wall of cushions and a pot for 94,000 people.",
+    youWill: ["Turn one stadium into five", "Lay a tennis court on a football pitch", "Kick a ball in the thin air of La Paz"]
+  },
+  "stadium-sightlines.html": {
+    wing: 6, title: "Roofs, Sound and Sightlines",
+    summary: "A stand cut open with glowing lines of sight, a roof on rails, a ring of cables, a box full of echo and a lamp for the grass.",
+    youWill: ["Build a stand where everybody can see", "Hear how long the echo lasts", "Find out how loud a hundred thousand voices are"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

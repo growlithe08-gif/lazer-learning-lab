@@ -18,7 +18,7 @@ window.LLL_ATLAS_ROWS=[
 ['coors-field','Coors Field','mlb','Denver, Colorado','USA',1995,46897,'Colorado Rockies','Grass','Open air',null],
 ['daikin-park','Daikin Park','mlb','Houston, Texas','USA',2000,41168,'Houston Astros','Grass','Retractable roof',null],
 ['dodger-stadium','Dodger Stadium','mlb','Los Angeles, California','USA',1962,56000,'Los Angeles Dodgers','Grass','Open air',null],
-['fenway-park','Fenway Park','mlb','Boston, Massachusetts','USA',1912,37755,'Boston Red Sox','Grass','Open air','The oldest ballpark in Major League Baseball, known for the Green Monster left-field wall.'],
+['fenway-park','Fenway Park','mlb','Boston, Massachusetts','USA',1912,37555,'Boston Red Sox','Grass','Open air','The oldest ballpark in Major League Baseball, known for the Green Monster left-field wall.'],
 ['globe-life-field','Globe Life Field','mlb','Arlington, Texas','USA',2020,40300,'Texas Rangers','Artificial turf','Retractable roof',null],
 ['great-american-ball-park','Great American Ball Park','mlb','Cincinnati, Ohio','USA',2003,43500,'Cincinnati Reds','Grass','Open air',null],
 ['kauffman-stadium','Kauffman Stadium','mlb','Kansas City, Missouri','USA',1973,37903,'Kansas City Royals','Grass','Open air',null],

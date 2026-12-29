@@ -1,0 +1,65 @@
+{
+ "p": "gs",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Cross-Sport Glossary",
+ "desc": "The same word in different sports, side by side on their fields. Set up an offside, call the score in tennis, guess the word, and search all terms.",
+ "lede": "In football you must not run past the defenders, in ice hockey not past the puck. Both are called offside.",
+ "sections": [
+  [
+   "offside",
+   "Offside or not?",
+   "Push the four of them about.",
+   "You are only punished for it if you join in. Throw-ins, corners and goal kicks have rules of their own."
+  ],
+  [
+   "score",
+   "How do you say the score?",
+   "Fifteen–love, deuce, advantage.",
+   "First to six games with a lead of two wins the set."
+  ],
+  [
+   "guess",
+   "Which word is it?",
+   "A meaning. Four words.",
+   ""
+  ],
+  [
+   "terms",
+   "All the terms",
+   "Search, or choose a sport.",
+   "Rules change from season to season. For the exact wording ask the governing body of the sport."
+  ]
+ ],
+ "css": [
+  "atlas-room.css",
+  "glossary.css"
+ ],
+ "find": "Try offside, love, hat-trick, card or whistle",
+ "made": "All fields are drawn in metres from their official sizes. Where the size may vary, we took a common one.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tables-and-brackets",
+   "Tables and Brackets"
+  ],
+  [
+   "venues-atlas",
+   "Venues Atlas"
+  ]
+ ],
+ "data": "glossary-data.js\"></script><script defer src=\"words-room-data.js",
+ "scene": "room3d-stadia.js",
+ "script": "words-room.js",
+ "raw": [
+  [
+   "terms",
+   "<div id=\"gl-app\"></div>"
+  ]
+ ],
+ "post": [
+  "glossary.js"
+ ]
+}

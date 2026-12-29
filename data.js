@@ -3631,6 +3631,9 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Cross-Sport Glossary has a hall now: eight words side by side on their fields, an offside to set up with the rule of before and after 1925, the calls in tennis and badminton, and a guessing game. The search over all terms has stayed. With 14 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "The Venues Atlas has a hall now: one stadium in five shapes, playing fields laid over each other, two venues compared, crowds then and now, and a ball in thin air. The atlas of all venues has stayed, and lines without a source are gone from its cards. With 18 cards; models are toy-style and not 1:1 with real life.",
+      "Roofs, Sound and Sightlines is new: a stand built step by step, the echo in a hall, one voice and a hundred thousand, and the pull in a roof. With 12 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Expected Goals and Win Probability is new: what a shot is worth, the same match a hundred times, chess ratings, two points or three, and baseball half-inning by half-inning. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Tables and Brackets is new: one group with two rules, four kinds of tournament over 2,000 tries each, the Swiss system round by round, and a timetable for any number of teams. With 10 cards; models are toy-style and not 1:1 with real life.",
       "The Smithsonian is new: eighteen things from seven of its museums with their stories, a catalogue to search, their true size, and a sum about 157 million things. With 18 cards and 2 people; models are toy-style and not 1:1 with real life.",

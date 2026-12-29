@@ -17,7 +17,7 @@
       { id: 'punkie', name: 'Give us a candle', g: 'light', cls: 'Punkie Night, Somerset', k: 'punkie night hinton st george mangelwurzel', lead: ['On the last Thursday in October the children of Hinton St George go about with lanterns made of mangolds and ask for candles.', 'pk'] },
       { id: 'moon', name: 'Rabbits and stars of paper', g: 'light', cls: 'Mid-Autumn', k: 'mid-autumn paper lanterns children', lead: ['In East Asia the lanterns come out earlier, at the full Moon in autumn, when it is still warm.', 'mf'] },
       { id: 'terms', name: 'Twenty-four steps', g: 'term', cls: 'Solar terms', k: 'solar terms 24 jieqi chinese farmers unesco', lead: ['In East Asia the year has twenty-four small steps, each one 15 degrees of the Sun’s way: rain water, insects awaken, white dew. Farmers went by them.', 'st'] },
-      { id: 'lidong', name: 'The same day, far away', g: 'term', cls: 'Lidong, 7 or 8 November', k: 'lidong start of winter samhain cross-quarter', lead: ['Lidong means start of winter. It lies exactly half way between equal night and the shortest day, just where Samhain was meant to be.', 'ld st'] }],
+      { id: 'lidong', name: 'The same day, far away', g: 'term', cls: 'Lidong, 7 or 8 November', k: 'lidong start of winter samhain cross-quarter', lead: ['Lidong means start of winter. It lies exactly half way between equal night and the shortest day, about a week after Samhain.', 'ld st'] }],
     people: [], history: [],
     debates: [['Is the wheel with eight feasts ancient?', 'Each of the feasts is old, and all eight points can be seen in the sky.', 'wy', 'The wheel as a whole was put together only in the 20th century. No people of old kept all eight.', 'wy']] };
 })();

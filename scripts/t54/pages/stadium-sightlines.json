@@ -1,0 +1,49 @@
+{
+ "p": "bw",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Roofs, Sound and Sightlines",
+ "desc": "Build a stand so that everybody can see, count how long the echo lasts, find out how loud a hundred thousand voices are, and feel how a roof pulls.",
+ "lede": "The person in front of you is wearing a hat. What now?",
+ "sections": [
+  [
+   "echo",
+   "How long does the echo last?",
+   "A big hall, a roof and many coats.",
+   "Sabine’s formula. A person swallows about as much sound as half a square metre of open window. Real halls are more complicated."
+  ],
+  [
+   "voices",
+   "A hundred thousand voices",
+   "How much louder is that than one?",
+   ""
+  ],
+  [
+   "pull",
+   "What does the roof pull at?",
+   "Hanging or standing.",
+   "A simple formula for a flat curve with the same weight everywhere. No instructions for building!"
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try echo, grass, sailors, seats or loud",
+ "made": "Eyes are 1.2 metres above the step, and the line goes to the edge of the pitch. Builders of stadiums work with the same idea.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "venues-atlas",
+   "Venues Atlas"
+  ],
+  [
+   "tables-and-brackets",
+   "Tables and Brackets"
+  ]
+ ],
+ "data": "bowl-room-data.js",
+ "scene": "room3d-stadia.js",
+ "script": "bowl-room.js"
+}

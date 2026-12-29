@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T91):** The Smithsonian, Digitization (Wing 05, now complete); Expected Goals and Win Probability, Tables and Brackets (Wing 06). **Next in the queue:** Cross-Sport Glossary, Venues Atlas and its companion on roofs, sound and sightlines, then the Olympic Games. The Simulation Arena got its hall in T57; the sports of its first brief that are still missing there are American football, baseball, ice hockey, boxing, MMA, wrestling and cycling.
+**Finished in this batch (T92):** Cross-Sport Glossary, Venues Atlas (both had their page, now with a hall), Roofs, Sound and Sightlines (new). A second reader went through the texts of the last eighteen rooms, and what they found has been corrected. **Next in the queue:** The Olympic Games with Photo-Finish, then the FIFA World Cup with Footballs, then the leagues: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, EFL, NBA, each with its companion.
 
 | Batch | What is done |
 |---|---|
@@ -71,6 +71,7 @@ A museum website for students and families that feels made by a professional stu
 | T89 | **Holi, dyes, Obon, lanterns:** four rooms with a hall each. |
 | T90 | **Altar, cut paper, lamp, flames:** four rooms with a hall each. |
 | T91 | **Museum and tables:** four rooms with a hall each. |
+| T92 | **Words, venues, roofs:** three rooms with a hall each. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -165,6 +166,11 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Benin works returned by the Smithsonian:** 39 announced in March 2022, 29 signed over on 11 October. The room gives the 29.
 - **The Castle:** begun in 1847 or 1849, depending on the part of the article; finished in 1855.
 - **Number of museums:** 21 or 19 with a zoo, within the same article. The room gives no number.
+- **Fenway Park:** the older table had 37,755 seats, today’s article says 37,555 at night and 37,105 by day. The table now has 37,555.
+- **Maracanã 1950:** 199,854 officially, 173,850 paying. Both are in the room.
+- **Wembley’s arch:** 133 or 134 metres within the same article. The room says about 133.
+- **Hillsborough:** the report counted 95 dead; the number today is 97. The room gives 97.
+- **First whistle:** the article on whistles is partly marked as disputed, so the room only says about 1878.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -191,7 +197,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **150 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **153 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -274,8 +280,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **Brief wing 06**
 - 01 ⬜ Simulation Arena · ✅ Sports Analytics, Expected Goals (xG) & Win-Probability Models (`expected-goals.html`)
-- 02 ⬜ Cross-Sport Glossary · ✅ Scoring Systems, Tiebreakers & Tournament Brackets (`tables-and-brackets.html`)
-- 03 ⬜ Venues Atlas · ⬜ Stadium Acoustics, Retractable Roofs & Bowl Sightlines
+- 02 ✅ Cross-Sport Glossary (`glossary.html`) · ✅ Scoring Systems, Tiebreakers & Tournament Brackets (`tables-and-brackets.html`)
+- 03 ✅ Venues Atlas (`venues-atlas.html`) · ✅ Stadium Acoustics, Retractable Roofs & Bowl Sightlines (`stadium-sightlines.html`)
 - 04 ⬜ The Olympic Games · ⬜ Photo-Finish Slit Cameras, Electronic Timing & False-Start Sensors
 - 05 ⬜ FIFA World Cup · ⬜ Footballs, Panel Aerodynamics & Knuckleball Wake Physics
 - 06 ⬜ Premier League · ⬜ Goal-Line Technology, Semi-Automated Offside & Multi-Camera Optical Tracking
@@ -506,7 +512,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 05 finished; Wing 06 begun (T91)
+### Latest batch: Wing 06: words, venues, roofs (T92)
+- **Not checked by a second reader:** the cards of T91’s two sports rooms were; those of T92 were not yet.
+- **The C-value figures** (6, 9 and 12 centimetres) are the usual ones among builders of stadiums, from general knowledge. The guide they come from has no Wikipedia article, and its text costs money.
+- **Echo, roof, kick, voices:** simple formulas of our own choice of values. The page says so.
+- **Span of the dome in Singapore** and the time Toronto’s roof takes were not in the text that could be read, so they are left out.
+
+### Wing 05 finished; Wing 06 begun (T91)
 - **Rights of the Smithsonian’s pictures:** the brief asks for a filter by CC0 or restricted. The museum’s own site (all si.edu addresses) is outside this session’s network settings, so nothing could be checked, and the room makes no claim. If you allow `si.edu`, `airandspace.si.edu`, `naturalhistory.si.edu`, `asia.si.edu`, `americanhistory.si.edu`, `americanart.si.edu`, `postalmuseum.si.edu` in the environment’s settings, it can be added.
 - **Numbers and sizes** of the eighteen things come from Wikidata and Wikipedia, not from the museum’s own records.
 - **The Death of Cleopatra:** its article could not be opened; the card rests on Wikidata and general knowledge of the artist’s life.
@@ -916,6 +928,7 @@ None are half-finished.
 - **Halls:** `room3d-holi.js` (Holi, Plant Colours), `room3d-obon.js` (Obon, Lanterns and Water). **Pages:** `holi.html`, `plant-colours.html`, `obon.html`, `lanterns-and-water.html`. A part that is added to a hall by hand and is to move needs `c.R.live(mesh)`.
 - **Halls:** `room3d-muertos.js` (Día de los Muertos, Cut Paper), `room3d-hanukkah.js` (Hanukkah, Oil Lamps). **Pages:** `dia-de-los-muertos.html`, `cut-paper.html`, `hanukkah.html`, `oil-lamps.html`.
 - **Halls:** `room3d-smith.js` (Smithsonian, Digitization), `room3d-tables.js` (Expected Goals, Tables and Brackets). **Pages:** `smithsonian.html`, `digitization.html`, `expected-goals.html`, `tables-and-brackets.html`.
+- **Halls:** `room3d-stadia.js` (three halls). **Pages:** `glossary.html`, `venues-atlas.html`, `stadium-sightlines.html`. **Rooms:** `words-room.js`, `venue-room.js`, `bowl-room.js` with their `-data.js`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -987,20 +1000,21 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **The Smithsonian (new):** eighteen things from seven of its museums with their stories, a catalogue to search by name, number, museum and region, thirteen of them in their true size, a sum about 157 million things.
-- **Digitization (new):** how many cameras a vase needs, two filters that take away the shine, how many dots a picture has, a life story with a gap.
-- **Expected Goals and Win Probability (new):** what a shot is worth from anywhere, the same match a hundred times, two chess ratings, two points or three, baseball half-inning by half-inning.
-- **Tables and Brackets (new):** one group with two rules, four kinds of tournament over 2,000 tries each, the Swiss system round by round, a timetable for any number of teams.
+- **Cross-Sport Glossary (new hall):** eight words side by side on their fields, an offside with the rule of before and after 1925, how to call the score, a guessing game, and the search over all 78 terms as before.
+- **Venues Atlas (new hall):** one stadium in five shapes, playing fields laid over each other, two venues compared, crowds then and now, a ball in thin air, and the atlas of all venues as before.
+- **Roofs, Sound and Sightlines (new):** a stand built step by step, the echo in a hall, many voices, the pull in a roof.
+- **Venue cards everywhere:** lines without a source are left out now. They used to say “Not in the venue file”.
+- **Corrected after the second reading:** three-point line (1961, not 1979, was first), the Hope Diamond (cut from the king’s stone), the Tuxtla date (probable), Nowruz (when families wait), kites in Guatemala, Robertson’s audience, Bill James, and several sources that did not contain what was said.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T91 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T92 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Shots:** 22 goals in 100 from 11 metres, 5 from 20, by our own simple model; the page says that it is one.
-- **Tournaments:** in 40,000 tries of our own the best of eight wins about 50 times in 100 when everybody plays everybody, and about as often with two lives, but with half the matches.
+- **Venue hall:** the five shapes looked like one black block at first; every shape was then photographed on its own.
+- **Sums:** a free kick flies 6 metres farther in La Paz than by the sea, by our own calculation without spin.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 392 pages after T90, no fault in any page.
-- **Every page after T91:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 396 pages after T91, no fault in any page.
+- **Every page after T92:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -1012,7 +1026,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** The Cross-Sport Glossary, line 1357 of `qa/briefs/2026-12-25-every-room-briefs.md`. `glossary.html` has a search over 78 terms (`glossary.js`, `glossary-data.js`), which stays. A new room of Wing 06 must also be entered in one of the subject groups in `scripts/campus_map.py`, or the rebuild stops.
+0. **Start here:** `room3d-olympia.js` and `olympia-room.js` (hall for `olympics.html`, half finished). The old championship pages are not rebuilt: `python3 scripts/t54/graft.py <page>` puts a hall into them and leaves the archive below as it is.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

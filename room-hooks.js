@@ -306,6 +306,7 @@ window.LLL_ROOM_HOOKS = {
 "sovereignty.html": "How many countries are there?",
 "sports-sim.html": "A tennis serve can travel faster than 250 km/h. How would your timing hold up in a simulation?",
 "square-cube-law.html": "Why are there no giant spiders?",
+"stadium-sightlines.html": "The person in front of you is wearing a hat. What now?",
 "stage-longest-broadway.html": "The Phantom of the Opera played 13,981 times on Broadway. Which running show is closest?",
 "stellar-spectra.html": "Hidden in every star’s light is a pattern of dark lines, like a bar code. What does it give away?",
 "street-food.html": "A noodle dish from a hawker stall is done in a minute. What has to be ready before the fire is lit?",

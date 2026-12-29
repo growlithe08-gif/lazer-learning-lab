@@ -1,5 +1,5 @@
 /* T8cl: Venue Atlas + full-screen Venue Profile Card.
-   Merges the map's stadium/arena directory, the atlas rows (venue-atlas-data.js) and every Formula 1 circuit. Anything without a named source says Not in the venue file. */
+   Merges the map's stadium/arena directory, the atlas rows (venue-atlas-data.js) and every Formula 1 circuit. Lines without a source are left out. */
 (() => {
  'use strict';
  const NYS='<a href="policy.html#editorial-standard">Not in the venue file</a>';
@@ -24,8 +24,8 @@
   const r=[['Maximum capacity',v.capacity?fmt(v.capacity)+' (Wikipedia, read 1 Dec 2026, where stated there)':(v.kind==='circuit'?'Circuits have no fixed seating figure on the sources used: '+NYS:NYS)],
    ['City and country',esc([v.city,v.country].filter(Boolean).join(', '))||NYS],['Home team(s)',v.teams?esc(v.teams):NYS],['Year opened',v.opened?esc(v.opened):NYS],
    ['Surface',v.surface?esc(v.surface):NYS],['Roof',v.roof?esc(v.roof):(v.kind==='circuit'?'Not applicable':NYS)]];
-  if(v.f1){r.push(['Lap length',v.f1.len?v.f1.len+' km':NYS],['Corners',v.f1.turns||NYS],['Grands Prix hosted',v.f1.gps??NYS],['First and last Grand Prix',(v.f1.first||'?')+' to '+(v.f1.last||'?')])}
-  r.push(['Iconic events',v.events?esc(v.events):NYS]);return r}
+  if(v.f1){r.push(['Lap length',v.f1.len?v.f1.len+' km':NYS],['Corners',v.f1.turns||NYS],['Grands Prix hosted',v.f1.gps??NYS],['First and last Grand Prix',v.f1.first&&v.f1.last?v.f1.first+' to '+v.f1.last:NYS])}
+  r.push(['Iconic events',v.events?esc(v.events):NYS]);return r.filter(x=>x[1]&&String(x[1]).indexOf(NYS)<0&&x[1]!=='Not applicable')}
  let modal,lastFocus;
  function ensure(){if(modal)return modal;modal=document.createElement('div');modal.className='vp-modal';modal.hidden=true;modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-labelledby','vp-title');
   modal.innerHTML='<div class="vp-panel"><button type="button" class="vp-x" aria-label="Close venue profile">×</button><div class="vp-body"></div></div>';document.body.appendChild(modal);
@@ -46,7 +46,7 @@
   const chips=el.querySelector('.va-chips'),grid=el.querySelector('.va-grid'),count=el.querySelector('.va-count'),inp=el.querySelector('input');
   if(scope)cat=one?cat:'all';chips.innerHTML=one?'':['all'].concat(usedCats).map(c=>'<button type="button" class="va-chip" data-cat="'+c+'" aria-pressed="'+(c===cat)+'">'+esc(c==='all'?(scope?'All':'All venues'):ALLCATS[c])+' <small>'+(c==='all'?pool.length:pool.filter(v=>v.cat===c).length)+'</small></button>').join('');if(one)chips.hidden=true;
   function draw(){const t=norm(q);const out=pool.filter(v=>(cat==='all'||v.cat===cat)&&(!t||norm([v.name,v.city,v.country,v.teams].join(' ')).includes(t)));count.textContent=out.length+' of '+pool.length+(one?' '+(ALLCATS[cat]||'venues').replace(/ 2026 hosts$/,' venues'):' venues');
-   grid.innerHTML=out.slice(0,opts.limit||400).map(v=>'<button type="button" class="va-card" data-vp="'+esc(v.id)+'"><strong>'+esc(v.name)+'</strong><span>'+esc([v.city,v.country].filter(Boolean).join(', '))+'</span><small>'+esc(ALLCATS[v.cat]||'')+' · '+(v.capacity?fmt(v.capacity)+' capacity':'capacity not in the venue file')+'</small></button>').join('')||'<p>No venues match.</p>'}
+   grid.innerHTML=out.slice(0,opts.limit||400).map(v=>'<button type="button" class="va-card" data-vp="'+esc(v.id)+'"><strong>'+esc(v.name)+'</strong><span>'+esc([v.city,v.country].filter(Boolean).join(', '))+'</span><small>'+esc(ALLCATS[v.cat]||'')+(v.capacity?' · '+fmt(v.capacity)+' places':'')+'</small></button>').join('')||'<p>No venues match.</p>'}
   chips.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.dataset.cat;chips.querySelectorAll('.va-chip').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
   inp.addEventListener('input',()=>{q=inp.value;draw()});draw()}
  window.LLL_VENUE_PROFILE={open,close,mountAtlas,all:()=>list,get:id=>byId.get(id)||byId.get(norm(id)),simOf,mapsUrl};
