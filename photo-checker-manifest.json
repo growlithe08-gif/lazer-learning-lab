@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-28T20:38:23.000Z",
+ "generatedAt": "2026-12-29T02:21:29.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18426,
+  "required": 18455,
   "found": 0,
-  "missing": 18426,
+  "missing": 18455,
   "invalid": 0,
   "planned": 0
  },
@@ -190,6 +190,13 @@
    "total": 25,
    "found": 0,
    "missing": 25,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Fact or Fiction": {
+   "total": 14,
+   "found": 0,
+   "missing": 14,
    "invalid": 0,
    "planned": 0
   },
@@ -505,6 +512,13 @@
    "total": 16,
    "found": 0,
    "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Primary Sources and Hoaxes": {
+   "total": 15,
+   "found": 0,
+   "missing": 15,
    "invalid": 0,
    "planned": 0
   },
@@ -230906,6 +230920,383 @@
    "status": "missing",
    "acceptedPaths": [
     "priorityroom-credit.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-marble.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Greek statues were white (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-marble.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-marble.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-kore.jpg",
+   "section": "Fact or Fiction",
+   "subject": "She wears a peplos (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-kore.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-kore.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-brain.jpg",
+   "section": "Fact or Fiction",
+   "subject": "We use ten per cent of our brain (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-brain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-brain.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-tongue.jpg",
+   "section": "Fact or Fiction",
+   "subject": "The tip of the tongue tastes sweet (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-tongue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-tongue.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-napoleon.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Napoleon was tiny (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-napoleon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-napoleon.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-horns.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Vikings wore horns (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-horns.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-horns.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-flat.jpg",
+   "section": "Fact or Fiction",
+   "subject": "In the Middle Ages people thought the Earth was flat (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-flat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-flat.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-cake.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Marie Antoinette said: let them eat cake (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-cake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-cake.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-wall.jpg",
+   "section": "Fact or Fiction",
+   "subject": "The Great Wall can be seen from the Moon (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-wall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-wall.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-lightning.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Lightning never strikes twice (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-lightning.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-lightning.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-bath.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Bathwater turns the other way in the south (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-bath.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-bath.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-goldfish.jpg",
+   "section": "Fact or Fiction",
+   "subject": "A goldfish forgets after three seconds (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-goldfish.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-goldfish.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-lemming.jpg",
+   "section": "Fact or Fiction",
+   "subject": "Lemmings jump off cliffs (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-lemming.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-lemming.jpg"
+   ]
+  },
+  {
+   "path": "verdictroom-chameleon.jpg",
+   "section": "Fact or Fiction",
+   "subject": "A chameleon takes on any background (one photograph, this subject only)",
+   "exhibit": "Fact or Fiction",
+   "folder": "(site root)",
+   "filename": "verdictroom-chameleon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "verdictroom-chameleon.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-piltdown.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Piltdown Man (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-piltdown.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-piltdown.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-diaries.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Hitler Diaries (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-diaries.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-diaries.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-fairies.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Cottingley Fairies (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-fairies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-fairies.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-giant.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Cardiff Giant (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-giant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-giant.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-moonhoax.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Great Moon Hoax (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-moonhoax.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-moonhoax.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-donation.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Donation of Constantine (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-donation.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-donation.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-vinland.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The Vinland Map (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-vinland.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-vinland.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-shroud.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "A cloth and three laboratories (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-shroud.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-shroud.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-raptor.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Archaeoraptor (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-raptor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-raptor.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-meegeren.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "The painter who had to forge again (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-meegeren.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-meegeren.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-carbon.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Radiocarbon (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-carbon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-carbon.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-fluor.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Fluorine (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-fluor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-fluor.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-primary.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "What is a primary source? (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-primary.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-primary.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-prov.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Provenance (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-prov.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-prov.jpg"
+   ]
+  },
+  {
+   "path": "hoaxroom-circle.jpg",
+   "section": "Primary Sources and Hoaxes",
+   "subject": "Going in circles (one photograph, this subject only)",
+   "exhibit": "Primary Sources and Hoaxes",
+   "folder": "(site root)",
+   "filename": "hoaxroom-circle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoaxroom-circle.jpg"
    ]
   },
   {

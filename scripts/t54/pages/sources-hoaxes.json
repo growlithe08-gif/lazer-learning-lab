@@ -1,0 +1,43 @@
+{
+ "p": "hx",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Primary Sources and Hoaxes",
+ "desc": "Climb down from a headline to its first source, choose the right test for a jaw, a cloth, a map or a decree, and turn a carbon clock back 50,000 years.",
+ "lede": "How do you know that? Ask it often enough, and you arrive at a thing instead of a sentence.",
+ "sections": [
+  [
+   "tests",
+   "Which test?",
+   "Six objects, six tests. Order the one that helps most.",
+   ""
+  ],
+  [
+   "clock",
+   "A clock made of carbon",
+   "",
+   "Worked out with a half-life of 5,730 years. Real laboratories correct the result with tree rings and other calendars."
+  ]
+ ],
+ "css": [
+  "verdict-room.css"
+ ],
+ "find": "Try fairies, Vermeer, carbon or Valla",
+ "made": "The skull, the diaries and the fairies are toys. The fairies are our own drawing, not the ones from 1917. The pages carry only strokes, no words.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "fact-or-fiction",
+   "Fact or Fiction"
+  ],
+  [
+   "innovation",
+   "The Innovation Archive"
+  ]
+ ],
+ "data": "hoax-room-data.js",
+ "scene": "room3d-verdict.js",
+ "script": "hoax-room.js"
+}

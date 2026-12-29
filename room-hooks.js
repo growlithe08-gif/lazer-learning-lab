@@ -270,6 +270,7 @@ window.LLL_ROOM_HOOKS = {
 "solar-orbits.html": "Jupiter goes round the Sun once in almost 12 years, and its steady pull has cleared lanes in the asteroid belt. Where are they?",
 "solar-system.html": "Jupiter is more than twice as massive as all the other planets put together. How much would you weigh standing on it?",
 "soundtracks.html": "A leitmotif is a short musical theme tied to a character, an idea Wagner used in his operas. How do film scores tell a story?",
+"sources-hoaxes.html": "Who said it first, and how did they know?",
 "sports-sim.html": "A tennis serve can travel faster than 250 km/h. How would your timing hold up in a simulation?",
 "square-cube-law.html": "Why are there no giant spiders?",
 "stage-longest-broadway.html": "The Phantom of the Opera played 13,981 times on Broadway. Which running show is closest?",

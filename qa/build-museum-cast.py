@@ -81,6 +81,8 @@ R=[
  (r'^sacred-space\.html','Keeper of Directions','deep blue coat with a brass compass and a roll of parchment','compass','#5a88a8','#c8a24a','pointer'),
  (r'^innovation\.html','Master of the Workshop','rust-red work coat, goggles and a brass spanner','goggles','#a8563c','#5a4030','pointer'),
  (r'^patents-priority\.html','Keeper of the Dates','dark green coat, a brass compass and two folders','compass','#3a6a5a','#d8b46a','pointer'),
+ (r'^fact-or-fiction\.html','Keeper of the Verdicts',"green waistcoat, a banker's visor and two stamps",'star','#2f6a4a','#7a4a2c','pointer'),
+ (r'^sources-hoaxes\.html','Examiner of Documents','grey smock, goggles and a magnifying glass','goggles','#5a6a78','#c8a050','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

@@ -560,6 +560,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Two lecterns with two folders under two lamps, two telephones, a curve, two field boxes and two first chips.",
     youWill: ["Open seven pairs of folders", "See how close the dates were", "Try two rules for who comes first"]
   },
+  "fact-or-fiction.html": {
+    wing: 4, title: "Fact or Fiction",
+    summary: "A sorting desk with two trays, a cabinet of cards, a half-painted marble head and the Earth seen from the Moon.",
+    youWill: ["Sort cards from any of the 21 wings", "Go through the cards you missed", "See where fourteen famous errors come from"]
+  },
+  "sources-hoaxes.html": {
+    wing: 4, title: "Primary Sources and Hoaxes",
+    summary: "Two loupes over two sheets, a skull with a wrong jaw, sixty forged volumes, paper fairies on pins and a clock made of carbon.",
+    youWill: ["Climb from a headline to its first source", "Choose the right test for six objects", "Turn a carbon clock back 50,000 years"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -718,11 +728,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
 
   // (wing numbers follow scripts/campus_map.py)
-  "fact-or-fiction.html": {
-    wing: 4, title: "Fact or Fiction",
-    summary: "Claim cards you can test — each statement carries a clear verdict and a short explanation so curiosity stays honest.",
-    youWill: ["Read a claim", "Reveal fact or fiction with explanation", "Collect patterns across science and culture"]
-  },
   "anatomy.html": {
     wing: 11, title: "Anatomy",
     summary: "Body systems and structures as teachable exhibits — pair with 3D assets where the Lab provides them.",

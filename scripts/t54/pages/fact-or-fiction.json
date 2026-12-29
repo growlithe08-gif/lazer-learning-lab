@@ -1,0 +1,37 @@
+{
+ "p": "vd",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Fact or Fiction",
+ "desc": "Sort more than 90,000 cards into fact and fiction: filter by any of the 21 wings, keep a streak, go through the cards you missed, and see where fourteen famous errors come from.",
+ "lede": "A card, two trays. Is it true, or did somebody only repeat it well?",
+ "sections": [
+  [
+   "deck",
+   "Cards you missed",
+   "They stay in this browser and nowhere else.",
+   "Up to 300 cards. The file can be loaded again in any browser."
+  ]
+ ],
+ "css": [
+  "verdict-room.css"
+ ],
+ "find": "Try Vikings, goldfish, tongue or Napoleon",
+ "made": "A card finds its wing by its label and by words in it, so some belong to more than one wing. “Compare two” are cards made from the museum’s own tables. The painted head is a toy: its colours show the idea, not a real statue.",
+ "read": "28 December 2026",
+ "next": [
+  [
+   "sources-hoaxes",
+   "Primary Sources and Hoaxes"
+  ],
+  [
+   "innovation",
+   "The Innovation Archive"
+  ]
+ ],
+ "data": "fof-bank/index.js\"></script><script defer src=\"verdict-room-data.js",
+ "scene": "room3d-verdict.js",
+ "script": "verdict-room.js"
+}
