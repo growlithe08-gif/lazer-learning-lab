@@ -710,6 +710,46 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A telescope over a line of brass with a red one beside it, an Earth that is not round, six old zeros, a grid and two shapes that do not fit.",
     youWill: ["Count longitude from six old zero lines", "Walk 102 metres to the zero of today", "Flatten the Earth until you see it"]
   },
+  "global-breadth.html": {
+    wing: 5, title: "Global Breadth",
+    summary: "A balance with five arms, five jars of marbles, a map of lights and gaps, a card index with empty drawers and a globe in an uneven net.",
+    youWill: ["Weigh our own collections by region", "Switch between count, country, head and land", "Find the countries we know too little about"]
+  },
+  "sampling-bias.html": {
+    wing: 5, title: "Sampling Bias",
+    summary: "Two sieves over two trays, a street lamp and a lost key, a road through a wood, a cliff with bones and an aeroplane full of holes.",
+    youWill: ["Send watchers into a wood and see what they report", "Beat a million wrong answers with a small fair sample", "Choose where the armour goes"]
+  },
+  "research-desk.html": {
+    wing: 5, title: "The Research Desk",
+    summary: "A drafting table with an open file and a lamp, a cork wall with red thread, a card index, date stamps and a globe.",
+    youWill: ["Find a country by any of its names", "Look for a person in all 195 logs", "See which logs are long and which are short"]
+  },
+  "citation-trails.html": {
+    wing: 5, title: "Citation Trails",
+    summary: "Two lecterns with two editions, a family tree of copies, a row of whisperers, a book number under a glass and an errata slip.",
+    youWill: ["Follow the height of one mountain through four editions", "Catch a mistake with a single digit", "Find out who copied from whom"]
+  },
+  "field-notes-challenge.html": {
+    wing: 5, title: "The World Discovery Challenge",
+    summary: "A round sorting table with a compass and cards, an easel with an outline, a ladder of hints, two mailbags and a globe.",
+    youWill: ["Name a country from its outline, capital or neighbours", "Climb the ladder of hints", "Bring back the cards you missed"]
+  },
+  "testing-effect.html": {
+    wing: 5, title: "The Testing Effect",
+    summary: "Five boxes on five steps, a slope of forgetting, a drum with made-up syllables, a calendar of pegs and two towers.",
+    youWill: ["Compare cramming with spacing over 60 days", "Send thirty cards up the learning box", "Try ten made-up words on yourself"]
+  },
+  "world-land-borders.html": {
+    wing: 5, title: "Land Borders",
+    summary: "A chain of countries on a long table, a river that wanders, a telescope for angles, boundary stones and a ridge where the rain parts.",
+    youWill: ["Go from country to country by crossing as few borders as you can", "Watch a river carry its border along", "Find the longest and the shortest border"]
+  },
+  "enclaves.html": {
+    wing: 5, title: "Enclaves and Tripoints",
+    summary: "A puzzle of countries inside countries, an island that changes hands, a post for three, a house cut in two and a patch of desert that nobody claims.",
+    youWill: ["Stand in an enclave inside an enclave", "See who looks after Pheasant Island this month", "Zoom in on four countries that almost meet"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

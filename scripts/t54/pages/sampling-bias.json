@@ -1,0 +1,49 @@
+{
+ "p": "sb",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Sampling Bias",
+ "desc": "Why big collections can be wrong: birds that seem to live by the road, a poll of a million that misses, aeroplanes with holes in the wrong places, and what weights and chance can do.",
+ "lede": "What you see is never all there is. It is what came through the sieve.",
+ "sections": [
+  [
+   "poll",
+   "A million wrong answers",
+   "Size or fairness, which helps more?",
+   "Invented numbers, after the pattern of 1936."
+  ],
+  [
+   "armour",
+   "Where does the armour go?",
+   "Look at the holes of those that came home.",
+   "The hits are drawn by us, not by a report."
+  ],
+  [
+   "weigh",
+   "Weights that make good",
+   "Too many of one group have answered.",
+   "Invented numbers."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try soup, lamp, aeroplane, poll or road",
+ "made": "The wood at the desk is invented: 600 birds, spread by chance, and as many watchers as you like.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "global-breadth",
+   "Global Breadth"
+  ],
+  [
+   "bayes-intervals",
+   "Bayes and Intervals"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"bias-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-balance.js",
+ "script": "bias-room.js"
+}

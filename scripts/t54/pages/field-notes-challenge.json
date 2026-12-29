@@ -1,0 +1,54 @@
+{
+ "p": "fc",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The World Discovery Challenge",
+ "desc": "Which country is it? Six kinds of clue over all 195 countries, three hints, a pack that is dealt to the last card, and missed cards that come back.",
+ "lede": "One hundred and ninety-five cards, one question: which country is it?",
+ "sections": [
+  [
+   "mine",
+   "My cards",
+   "What you know, and what is still to come.",
+   "Everything stays in this browser."
+  ],
+  [
+   "reading",
+   "The reading challenge",
+   "Capitals, places and food from the first 24 research logs.",
+   ""
+  ]
+ ],
+ "raw": [
+  [
+   "reading",
+   "<div class=\"fc-old\"><section class=\"study\" aria-labelledby=\"game-title\"><div class=\"study-head\"><div><p class=\"eyebrow\">THE DISCOVERY DESK</p><h2 id=\"game-title\">What will you investigate?</h2></div><label for=\"challenge-mode\">Research topic<select id=\"challenge-mode\"><option value=\"capitals\">Capital cities</option><option value=\"places\">Landmarks & destinations</option><option value=\"foods\">Food traditions</option></select></label></div>\n<div class=\"play-grid\"><div class=\"question-card\"><div class=\"question-bar\"><span id=\"challenge-round\">Question 1 of 8</span><span id=\"challenge-streak\">0 in a row</span></div><div class=\"question-progress\" role=\"progressbar\" aria-label=\"Round progress\" aria-valuemin=\"0\" aria-valuemax=\"8\" aria-valuenow=\"0\" id=\"challenge-progress\"><span id=\"challenge-progress-fill\"></span></div><p class=\"eyebrow\" id=\"challenge-type\">GEOGRAPHY</p><h3 id=\"challenge-question\">Loading your first country question…</h3><div id=\"challenge-options\" role=\"group\" aria-label=\"Choose one answer\"></div><div id=\"challenge-feedback\" class=\"feedback\" role=\"status\" aria-live=\"polite\"></div><div class=\"question-actions\"><button type=\"button\" id=\"challenge-next\" disabled>Next question →</button><button type=\"button\" id=\"challenge-new-round\" class=\"ghost\">Start a new round</button></div></div>\n<aside class=\"study-rail\"><div class=\"rail-card\"><p class=\"eyebrow\">YOUR LEARNING RECORD</p><div class=\"rail-stats\"><div><strong id=\"challenge-explored\">0</strong><span>unique questions explored</span></div><div><strong id=\"challenge-correct\">0</strong><span>answered correctly</span></div><div><strong id=\"challenge-remaining\">0</strong><span>available in this topic</span></div></div><p class=\"muted\">Progress is stored only in this browser. Repeated answers to the same question aren't counted as new discoveries.</p><button type=\"button\" class=\"rail-btn\" id=\"challenge-review\">Review previous mistakes</button><button type=\"button\" class=\"rail-btn secondary\" id=\"challenge-reset\">Reset saved challenge progress</button></div><div class=\"rail-card\" id=\"challenge-source\"><p class=\"eyebrow\">SOURCE NOTES</p><p>Each question is generated from a real Country Research Log. The correct answer opens its local dossier for further reading.</p><p class=\"muted\">Continue into each field note to explore the background of the answer.</p></div></aside></div></section><section class=\"wrap review\" aria-labelledby=\"review-title\"><h2 id=\"review-title\">Learning is a journey</h2><p>When you miss an answer, you can revisit that exact question and read the original country entry. Different cultures can share foods or traditions; the question wording asks which <em>Field Note</em> contains an entry, not who invented it.</p><div id=\"challenge-review-list\" aria-live=\"polite\"></div></section><section class=\"wrap next-room\"><h2>Continue exploring</h2><div><a href=\"atlas-comparison-lab.html\">Compare two real Field Notes →</a><a href=\"expedition-route-studio.html\">Plan a research route →</a><a href=\"global-expeditions.html\">Explore all published dossiers →</a></div></section><dialog id=\"challenge-reset-dialog\" aria-labelledby=\"reset-title\"><h2 id=\"reset-title\">Reset your research progress?</h2><p>This clears your saved answers, streak and mistake-review history for this challenge. It does not affect your Country Passport or Fact or Fiction progress.</p><form method=\"dialog\"><button value=\"cancel\">Keep progress</button><button id=\"challenge-confirm-reset\" value=\"confirm\">Clear challenge history</button></form></dialog></div>"
+  ]
+ ],
+ "css": [
+  "field-notes-challenge.css",
+  "atlas-room.css"
+ ],
+ "find": "Try capital, neighbours, currency or points",
+ "made": "All clues come from our own tables and research logs. Dated clues exist for 113 countries so far; the others are asked in one of the other ways, so that every country still comes up equally often.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "testing-effect",
+   "The Testing Effect"
+  ],
+  [
+   "research-desk",
+   "The Research Desk"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"quiz-dates-data.js\"></script><script defer src=\"discovery-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-quiz.js",
+ "script": "discovery-room.js",
+ "post": [
+  "field-notes-challenge-data.js",
+  "field-notes-challenge.js"
+ ]
+}

@@ -1,0 +1,19 @@
+/* The Testing Effect (Wing 05). Read on 29 December 2026. */
+(function () {
+  'use strict'; var W = 'https://en.wikipedia.org/wiki/', src = {}; [['te', 'Testing_effect'], ['sr', 'Spaced_repetition'], ['fc', 'Forgetting_curve'], ['lb', 'Leitner_system'], ['sm', 'SuperMemo'], ['he', 'Hermann_Ebbinghaus'], ['cm', 'Cecil_Alec_Mace']].forEach(function (s) { src[s[0]] = ['Wikipedia: ' + s[1].replace(/_/g, ' '), W + s[1]]; });
+  window.LLL_TESTINGROOM = { read: '29 December 2026', src: src,
+    items: [
+      { id: 'pull', name: 'Fetching beats staring', g: 'idea', cls: 'The testing effect', k: 'retrieval practice active recall rereading', lead: ['Close the book and try to say what was in it. That is harder than reading it again, and that is just why it sticks.', 'te'] },
+      { id: 'two', name: 'Better in a week’s time', g: 'idea', cls: 'Roediger and Karpicke, 2006', k: 'roediger karpicke 2006 experiment', lead: ['Two groups learned the same text, one by reading it again, the other by testing itself. Straight afterwards the readers were ahead. After a week it was the testers.', 'te'] },
+      { id: 'curve', name: 'The slope of forgetting', g: 'idea', cls: 'Hermann Ebbinghaus, 1885', k: 'forgetting curve ebbinghaus nonsense syllables 2300', lead: ['He made 2,300 syllables without meaning, learned them by heart, and measured how much was left. Most of it goes at the start.', 'he fc'], how: [['He had only one person to test: himself. A study in 2015 found much the same curve again.', 'fc']] },
+      { id: 'gap', name: 'Let some time pass', g: 'way', cls: 'Spacing', k: 'spacing effect intervals mace 1932', lead: ['Better four times ten minutes on four days than forty in one go. In 1932 Cecil Alec Mace recommended growing gaps: one day, two, four, eight.', 'sr cm'] },
+      { id: 'box', name: 'The learning box', g: 'way', cls: 'Sebastian Leitner', k: 'leitner box flashcards five', lead: ['Known? The card moves one box on, and you see it less often. Not known? Back to the first box. So you spend your time on what is hard.', 'lb'] },
+      { id: 'comp', name: 'The computer does the sums', g: 'way', cls: 'SM-2, 1987', k: 'supermemo sm-2 wozniak fsrs anki algorithm', lead: ['Piotr Woźniak from Poland let a program work out when a card is due again. Many learning programs still go by his rules, newer ones by FSRS.', 'sm sr'], how: [['FSRS keeps two things apart: how firmly something sits, and how likely you are to think of it right now.', 'sr']] },
+      { id: 'iowa', name: '3,600 pupils', g: 'way', cls: 'Iowa, 1939', k: 'spitzer 1939 iowa students', lead: ['Herbert Spitzer tried it with more than 3,600 schoolchildren in Iowa. It worked, and then hardly anybody took notice for thirty years.', 'sr'] }],
+    people: [
+      { name: 'Hermann Ebbinghaus', role: 'Measured his own forgetting', life: '1850–1909', s: 'he', text: 'Born in Barmen, today part of Wuppertal.' },
+      { name: 'Sebastian Leitner', role: 'Invented the learning box', life: '1919–1989', s: 'lb', text: 'A journalist from Salzburg.' },
+      { name: 'Cecil Alec Mace', role: 'Recommended growing gaps', life: '1894–1971', s: 'cm', text: 'A British psychologist.' }],
+    history: [['1620', 'Francis Bacon advises: rather try to recite than read once more.', 'te'], ['1885', 'The slope of forgetting.', 'fc'], ['1909', 'The first experiments on testing.', 'te'], ['1932', 'One day, two, four, eight.', 'sr'], ['1939', '3,600 pupils in Iowa.', 'sr'], ['1973', 'The learning box.', 'sr'], ['1987', 'A computer works out the gaps.', 'sm'], ['2006', 'Better in a week’s time.', 'te']],
+    debates: [['Does it work with difficult things, too?', 'No: the more complicated the matter, the smaller the gain. So say Tamara van Gog and John Sweller, 2015.', 'te', 'Yes: it has been shown often enough with difficult texts. So say Jeffrey Karpicke and William Aue, 2015.', 'te']] };
+})();

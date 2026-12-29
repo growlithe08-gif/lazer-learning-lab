@@ -1,0 +1,55 @@
+{
+ "p": "ct",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Citation Trails",
+ "desc": "How a fact is kept honest: the height of one mountain in four editions, a digit that catches mistakes, a whispered sentence, a family tree of copies and two calendars.",
+ "lede": "Every fact has come a long way. Here you can walk it back.",
+ "sections": [
+  [
+   "digit",
+   "The digit that keeps watch",
+   "Mistype a book number and see whether anybody notices.",
+   ""
+  ],
+  [
+   "pass",
+   "Pass it on",
+   "A sentence goes round in a whisper.",
+   "The words and the mishearings are ours."
+  ],
+  [
+   "tree",
+   "Who copied from whom?",
+   "Five copies, one lost original.",
+   "An invented sentence."
+  ],
+  [
+   "cal",
+   "The same day, two dates",
+   "From the old calendar to the new one.",
+   "Reckoned by the page, for the years from 1583."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try ISBN, forgery, erratum, coati or calendar",
+ "made": "The four heights of Mount Everest are as given in Wikipedia. The first one was published in 1856.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "research-desk",
+   "The Research Desk"
+  ],
+  [
+   "sampling-bias",
+   "Sampling Bias"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"trail-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-desk.js",
+ "script": "trail-room.js"
+}

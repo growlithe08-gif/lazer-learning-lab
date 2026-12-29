@@ -6,3 +6,11 @@
 .wm-list{color:#ffe3a8;line-height:1.7;margin:.4rem 0 .8rem}.wm-old .map-layout{margin-top:.6rem}
 .wm-old .pt-mode-btn.active{color:#0c1420!important}.wm-old .map-info-panel{background:#141a2e;color:#e8ecf6;border:1px solid #ffffff22}.wm-old .map-info-placeholder{color:#c9d2ea}.wm-old .map-toggle{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
 .wm-old .fossil-chips-label,.wm-old .map-info-panel .region{color:#f0cf9c!important}
+.dk-chip{display:inline-block;padding:7px 12px;border:1px solid #2f3d5c;border-radius:999px;color:#dfe6f5;font-size:.9rem;background:#111a2c}
+.dk-chain,.dk-copies{margin:14px 0 0;padding-left:1.6em;color:#dfe6f5;line-height:1.7}.dk-copies{list-style:none;padding:0}.dk-copies li{padding:8px 0;border-bottom:1px solid #26324c}.dk-chain mark{background:#6a3a1a;color:#ffe2b0;padding:0 4px;border-radius:4px}
+.fc-clue{font-size:1.15rem;color:#fff3d0;margin:6px 0 12px;min-height:1.6em}.fc-shape{display:block;width:100%;max-width:520px;height:auto;border-radius:12px;margin:0 0 14px}.fc-shape[hidden]{display:none}
+.fc-opts button:disabled{opacity:.75}.fc-opts .fc-good{background:#1f5a3a;border-color:#7affb0;color:#fff;opacity:1}.fc-opts .fc-bad{background:#5a2a24;border-color:#ff9a80;color:#fff;opacity:1}
+.fc-hints{margin:10px 0;padding-left:1.2em;color:#ffe2a8}.fc-file{position:absolute;width:1px;height:1px;opacity:0}.fc-file:focus-visible+label{outline:3px solid #ffd060;outline-offset:3px}a.dk-chip{text-decoration:none}
+.fc-old .question-actions button,.fc-old .rail-btn{min-height:44px}
+.lb-way{margin:12px 0 0;padding-left:1.5em;color:#fff3d0;line-height:1.75}.lb-way small{color:#9fb0cf;font-size:.86rem}
+.lb-old .rm-tablewrap{max-height:70vh;overflow:auto}

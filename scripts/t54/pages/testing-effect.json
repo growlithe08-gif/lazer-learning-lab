@@ -1,0 +1,49 @@
+{
+ "p": "te",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Testing Effect",
+ "desc": "Why fetching something from memory beats reading it again: cramming against spacing over 60 days, a learning box with five compartments, the curve of 1885 and a small experiment on yourself.",
+ "lede": "Forgetting is not the enemy. It is the moment to look again.",
+ "sections": [
+  [
+   "own",
+   "Try it on yourself",
+   "Ten words, two ways of learning them.",
+   "Nothing is stored."
+  ],
+  [
+   "box",
+   "The learning box",
+   "Thirty cards climb the steps.",
+   "Which card you know is decided by chance."
+  ],
+  [
+   "curve",
+   "The slope of 1885",
+   "How much was left after a while?",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try box, curve, 1939 or computer",
+ "made": "The curves at the desk come from a simple model of ours: they show the pattern, not measured values. The slope of 1885 follows the formula of Hermann Ebbinghaus.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "field-notes-challenge",
+   "The World Discovery Challenge"
+  ],
+  [
+   "sampling-bias",
+   "Sampling Bias"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"testing-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-quiz.js",
+ "script": "testing-room.js"
+}

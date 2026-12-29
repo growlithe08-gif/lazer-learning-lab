@@ -3229,5 +3229,277 @@
   "news": [
    "Prime Meridians and the Grid of the Earth is new beside it: six old zero lines, the 102 metres between the brass line and your phone, the shape of the Earth and the votes of 1884. With 10 cards and 4 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "global-breadth",
+  "wing": 5,
+  "after": "global-breadth",
+  "cast": [
+   "Checker of the Scales",
+   "long waistcoat with a row of small weights and a pair of pans on a chain",
+   "star",
+   "#6e4c32",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Global Breadth",
+  "data": "breadth-room-data.js",
+  "script": "breadth-room.js",
+  "var": "LLL_BREADTHROOM",
+  "slot": "breadthroom",
+  "hook": "Which part of the world have we forgotten?",
+  "sum": "A balance with five arms, five jars of marbles, a map of lights and gaps, a card index with empty drawers and a globe in an uneven net.",
+  "will": [
+   "Weigh our own collections by region",
+   "Switch between count, country, head and land",
+   "Find the countries we know too little about"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Global Breadth has a balance hall now: animals, fossils, dishes, restaurants and research logs weighed by region, counted from our own shelves, with a map of the gaps and the older galleries as before. With 9 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "sampling-bias",
+  "wing": 5,
+  "after": "global-breadth",
+  "cast": [
+   "Shaker of Sieves",
+   "apron with two sieves on the back and a magnifying glass at the belt",
+   "goggles",
+   "#4a3626",
+   "#6ad0c0",
+   "pointer"
+  ],
+  "title": "Sampling Bias",
+  "data": "bias-room-data.js",
+  "script": "bias-room.js",
+  "var": "LLL_BIASROOM",
+  "slot": "biasroom",
+  "hook": "Why do birds seem to live by the road?",
+  "sum": "Two sieves over two trays, a street lamp and a lost key, a road through a wood, a cliff with bones and an aeroplane full of holes.",
+  "will": [
+   "Send watchers into a wood and see what they report",
+   "Beat a million wrong answers with a small fair sample",
+   "Choose where the armour goes"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Sampling Bias is new beside it: birds that seem to live by the road, a million wrong answers, the holes that are missing, and weights that make good. With 9 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "research-desk",
+  "wing": 5,
+  "after": "research-log",
+  "cast": [
+   "Keeper of the Files",
+   "waistcoat with twelve small drawers and a spool of red thread at the belt",
+   "backpack",
+   "#4e3a28",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "The Research Desk",
+  "data": "desk-room-data.js",
+  "script": "desk-room.js",
+  "var": "LLL_DESKROOM",
+  "slot": "deskroom",
+  "hook": "Which file has the person you are looking for?",
+  "sum": "A drafting table with an open file and a lamp, a cork wall with red thread, a card index, date stamps and a globe.",
+  "will": [
+   "Find a country by any of its names",
+   "Look for a person in all 195 logs",
+   "See which logs are long and which are short"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Research Desk is the new way into the 195 research logs: search by country, native name, capital, code or by one of almost 3,000 people, see what is inside, and open the file. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "citation-trails",
+  "wing": 5,
+  "after": "research-log",
+  "cast": [
+   "Follower of Footnotes",
+   "long coat with paper slips pinned all over and a reading glass on a cord",
+   "scarf",
+   "#4a2f24",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Citation Trails",
+  "data": "trail-room-data.js",
+  "script": "trail-room.js",
+  "var": "LLL_TRAILROOM",
+  "slot": "trailroom",
+  "hook": "Who says so, and how do they know?",
+  "sum": "Two lecterns with two editions, a family tree of copies, a row of whisperers, a book number under a glass and an errata slip.",
+  "will": [
+   "Follow the height of one mountain through four editions",
+   "Catch a mistake with a single digit",
+   "Find out who copied from whom"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Citation Trails is new beside it: one mountain in four editions, a digit that keeps watch, a whispered sentence, a tree of copies and two calendars. With 12 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "field-notes-challenge",
+  "wing": 5,
+  "after": "field-notes-challenge",
+  "cast": [
+   "Dealer of Cards",
+   "green jacket with a card pocket on each sleeve and a brass compass on the chest",
+   "compass",
+   "#3e4a3a",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "The World Discovery Challenge",
+  "data": "discovery-room-data.js",
+  "script": "discovery-room.js",
+  "var": "LLL_DISCOVERYROOM",
+  "slot": "discoveryroom",
+  "hook": "Which country is it?",
+  "sum": "A round sorting table with a compass and cards, an easel with an outline, a ladder of hints, two mailbags and a globe.",
+  "will": [
+   "Name a country from its outline, capital or neighbours",
+   "Climb the ladder of hints",
+   "Bring back the cards you missed"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The World Discovery Challenge has a hall now and covers all 195 countries: six kinds of clue, three hints, a pack dealt to the last card, and missed cards that come back. The older reading challenge is still there. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "testing-effect",
+  "wing": 5,
+  "after": "field-notes-challenge",
+  "cast": [
+   "Keeper of Five Boxes",
+   "lab coat with five coloured pockets and flash cards on a ring",
+   "scarf",
+   "#3e4a50",
+   "#7aa06a",
+   "pointer"
+  ],
+  "title": "The Testing Effect",
+  "data": "testing-room-data.js",
+  "script": "testing-room.js",
+  "var": "LLL_TESTINGROOM",
+  "slot": "testingroom",
+  "hook": "Why does looking it up stick less than guessing?",
+  "sum": "Five boxes on five steps, a slope of forgetting, a drum with made-up syllables, a calendar of pegs and two towers.",
+  "will": [
+   "Compare cramming with spacing over 60 days",
+   "Send thirty cards up the learning box",
+   "Try ten made-up words on yourself"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Testing Effect is new beside it: cramming against spacing, the learning box, the slope of 1885 and a small experiment on yourself. With 7 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "world-land-borders",
+  "wing": 5,
+  "after": "world-land-borders",
+  "cast": [
+   "Walker of Borders",
+   "sand-coloured field coat with red and white poles on the back and a folding rule",
+   "compass",
+   "#54452e",
+   "#c83a2a",
+   "pointer"
+  ],
+  "title": "Land Borders",
+  "data": "land-borders-data.js",
+  "script": "land-borders.js",
+  "var": "LLL_BORDERROOM",
+  "slot": "borderroom",
+  "hook": "How many borders to the other end of the world?",
+  "sum": "A chain of countries on a long table, a river that wanders, a telescope for angles, boundary stones and a ridge where the rain parts.",
+  "will": [
+   "Go from country to country by crossing as few borders as you can",
+   "Watch a river carry its border along",
+   "Find the longest and the shortest border"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Land Borders has a hall now: the shortest way from any country to any other, a river that takes its border along, countries with many, one or no neighbour, and the whole table as before. With 11 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "enclaves",
+  "wing": 5,
+  "after": "world-land-borders",
+  "cast": [
+   "Dweller on Both Sides",
+   "coat in two colours, split down the middle, with a double doorbell on the belt",
+   "backpack",
+   "#c8884a",
+   "#3a8a8a",
+   "pointer"
+  ],
+  "title": "Enclaves and Tripoints",
+  "data": "enclave-room-data.js",
+  "script": "enclave-room.js",
+  "var": "LLL_ENCLAVEROOM",
+  "slot": "enclaveroom",
+  "hook": "Can a country lie inside a country inside a country?",
+  "sum": "A puzzle of countries inside countries, an island that changes hands, a post for three, a house cut in two and a patch of desert that nobody claims.",
+  "will": [
+   "Stand in an enclave inside an enclave",
+   "See who looks after Pheasant Island this month",
+   "Zoom in on four countries that almost meet"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Enclaves and Tripoints is new beside it: countries nested in countries, half a year each on Pheasant Island, the short line at Kazungula and the desert that nobody wants. With 12 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

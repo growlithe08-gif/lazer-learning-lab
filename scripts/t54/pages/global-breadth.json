@@ -1,0 +1,56 @@
+{
+ "p": "gb",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Global Breadth",
+ "desc": "Put the museum’s own collections on a balance with five arms: animals, fossils, dishes, restaurants and research logs by region, by country, by head and by land, with a map of the lights and the gaps.",
+ "lede": "One world, many doorways, and a pair of scales to see which ones we have forgotten.",
+ "sections": [
+  [
+   "lights",
+   "Lights and gaps",
+   "The brighter, the more we have from there.",
+   ""
+  ],
+  [
+   "parts",
+   "Part by part",
+   "As the United Nations divide the world.",
+   ""
+  ],
+  [
+   "galleries",
+   "Five galleries across borders",
+   "Travel on from here.",
+   ""
+  ]
+ ],
+ "raw": [
+  [
+   "galleries",
+   "<div class=\"gb-old\"><div class=\"grid\"><article class=\"feature\"><p class=\"label\">01 · SPORT</p><h3>Championship Atlas</h3><p>Search competitions by continent, sport, and league or tournament format, and open their official histories.</p><a href=\"wing-experiences.html?wing=6\">Open competition atlas →</a></article><article class=\"feature\"><p class=\"label\">02 · PEOPLE &amp; FOOD</p><h3>Cultural Culinary Routes</h3><p>Compare independently documented food practices, local knowledge and regional traditions.</p><a href=\"culture-culinary.html\">Enter the food hall →</a></article><article class=\"feature\"><p class=\"label\">03 · TIME</p><h3>Parallel Histories</h3><p>Explore overlapping historical periods without treating one civilization as the whole world.</p><a href=\"history-periods.html\">Walk through time →</a></article><article class=\"feature\"><p class=\"label\">04 · RESEARCH</p><h3>Discovery Crossroads</h3><p>Walk through fourteen Nobel-era discoveries and connect medicine, science, history and sport through independent room-to-room journeys.</p><a href=\"discovery-crossroads.html\">Enter the research gallery →</a></article><article class=\"feature\"><p class=\"label\">05 · IDEAS</p><h3>Interdisciplinary Lab</h3><p>Take twelve three-stop guided trails across science, art, sport, ecology and history.</p><a href=\"interdisciplinary-lab.html\">Follow an idea →</a></article></div><h3>Continue in other wings</h3><div class=\"topic-links\"><a href=\"countries.html\">195 Country Research Logs</a><a href=\"wing-experiences.html?wing=6\">Sports Wing</a><a href=\"time-machine.html\">Time Machine</a><a href=\"library.html\">Great Library</a><a href=\"michelin.html\">Michelin collection</a><a href=\"map.html\">World Map</a><a href=\"connections.html\">Connections Institute</a></div></div>"
+  ]
+ ],
+ "css": [
+  "atlas-room.css",
+  "global-breadth.css"
+ ],
+ "find": "Try fossils, Vietnam, star, region or head",
+ "made": "All counts are taken from this museum’s own data on 29 December 2026. Animals: only those whose range names countries. Restaurants: those with a star or a Bib Gourmand in the guide list we took over. Dishes: entries in the list of national dishes. People: rounded, about 2023 to 2024.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sampling-bias",
+   "Sampling Bias"
+  ],
+  [
+   "countries",
+   "195 Country Research Logs"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"balance-data.js\"></script><script defer src=\"breadth-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-balance.js",
+ "script": "breadth-room.js"
+}

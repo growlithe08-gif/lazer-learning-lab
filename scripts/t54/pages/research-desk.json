@@ -1,0 +1,37 @@
+{
+ "p": "dk",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Research Desk",
+ "desc": "Find any of the 195 research logs by country, native name, capital, code or by a person named in it, see what is inside and how long it is, and open the file.",
+ "lede": "One hundred and ninety-five files, one desk. Whom are you looking for?",
+ "sections": [
+  [
+   "long",
+   "How long are the logs?",
+   "Not all the same. Better to say so than to hide it.",
+   "Tap a bar to open that file."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try name, code, archive or witness",
+ "made": "Counts and people are taken from the logs themselves on 29 December 2026. Native names come from Wikidata; five countries are listed there without one, so they show none here. The date is shown where a log bears one.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "citation-trails",
+   "Citation Trails"
+  ],
+  [
+   "countries",
+   "195 Country Research Logs"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"log-index-data.js\"></script><script defer src=\"desk-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-desk.js",
+ "script": "desk-room.js"
+}

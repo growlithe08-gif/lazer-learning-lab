@@ -3631,6 +3631,14 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Land Borders has a hall now: the shortest way from any country to any other, a river that takes its border along, countries with many, one or no neighbour, and the whole table as before. With 11 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Enclaves and Tripoints is new beside it: countries nested in countries, half a year each on Pheasant Island, the short line at Kazungula and the desert that nobody wants. With 12 cards; models are toy-style and not 1:1 with real life.",
+      "The Research Desk is the new way into the 195 research logs: search by country, native name, capital, code or by one of almost 3,000 people, see what is inside, and open the file. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "Citation Trails is new beside it: one mountain in four editions, a digit that keeps watch, a whispered sentence, a tree of copies and two calendars. With 12 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "The World Discovery Challenge has a hall now and covers all 195 countries: six kinds of clue, three hints, a pack dealt to the last card, and missed cards that come back. The older reading challenge is still there. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "The Testing Effect is new beside it: cramming against spacing, the learning box, the slope of 1885 and a small experiment on yourself. With 7 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Global Breadth has a balance hall now: animals, fossils, dishes, restaurants and research logs weighed by region, counted from our own shelves, with a map of the gaps and the older galleries as before. With 9 cards; models are toy-style and not 1:1 with real life.",
+      "Sampling Bias is new beside it: birds that seem to live by the road, a million wrong answers, the holes that are missing, and weights that make good. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "World Map has a rotunda now: a great globe and a wall map that turn together, a walk along any latitude, the other side of the Earth, and the interactive map with all its pins as before. With 11 cards; models are toy-style and not 1:1 with real life.",
       "Prime Meridians and the Grid of the Earth is new beside it: six old zero lines, the 102 metres between the brass line and your phone, the shape of the Earth and the votes of 1884. With 10 cards and 4 people; models are toy-style and not 1:1 with real life.",
       "195 Country Research Logs has a reading hall now: one page of facts for every country, its outline in relief, its neighbours, a true globe, lists of extremes, and all case files as before. With 10 cards; models are toy-style and not 1:1 with real life.",

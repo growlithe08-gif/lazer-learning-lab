@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T08:40:55.000Z",
+ "generatedAt": "2026-12-29T09:13:27.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18828,
+  "required": 18904,
   "found": 0,
-  "missing": 18828,
+  "missing": 18904,
   "invalid": 0,
   "planned": 0
  },
@@ -186,6 +186,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Citation Trails": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
   "Cloud Chambers, Bubble Chambers and Particle Detectors": {
    "total": 20,
    "found": 0,
@@ -253,6 +260,13 @@
    "total": 32,
    "found": 0,
    "missing": 32,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Enclaves and Tripoints": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -361,6 +375,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Global Breadth": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
   "Goldschmidt's Classification and Ore Deposits": {
    "total": 21,
    "found": 0,
@@ -449,6 +470,13 @@
    "total": 12,
    "found": 0,
    "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Land Borders": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -711,6 +739,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Sampling Bias": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
   "Scale of the Universe": {
    "total": 42,
    "found": 0,
@@ -907,6 +942,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Research Desk": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Solar System": {
    "total": 33,
    "found": 0,
@@ -918,6 +960,20 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Testing Effect": {
+   "total": 7,
+   "found": 0,
+   "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The World Discovery Challenge": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -236342,6 +236398,994 @@
    "status": "missing",
    "acceptedPaths": [
     "meridroom-wgs.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-same.jpg",
+   "section": "Global Breadth",
+   "subject": "Where we are fair (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-same.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-same.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-bones.jpg",
+   "section": "Global Breadth",
+   "subject": "Where the bones are (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-bones.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-bones.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-beasts.jpg",
+   "section": "Global Breadth",
+   "subject": "Where the animals are (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-beasts.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-beasts.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-stars.jpg",
+   "section": "Global Breadth",
+   "subject": "Where no star shines (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-stars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-stars.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-dish.jpg",
+   "section": "Global Breadth",
+   "subject": "No dish for Vietnam? (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-dish.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-dish.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-region.jpg",
+   "section": "Global Breadth",
+   "subject": "Five regions, 22 parts (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-region.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-region.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-west.jpg",
+   "section": "Global Breadth",
+   "subject": "Middle of what? (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-west.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-west.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-both.jpg",
+   "section": "Global Breadth",
+   "subject": "In two places at once (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-both.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-both.jpg"
+   ]
+  },
+  {
+   "path": "breadthroom-per.jpg",
+   "section": "Global Breadth",
+   "subject": "Three ways to be fair (one photograph, this subject only)",
+   "exhibit": "Global Breadth",
+   "folder": "(site root)",
+   "filename": "breadthroom-per.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "breadthroom-per.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-what.jpg",
+   "section": "Sampling Bias",
+   "subject": "The crooked spoon (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-what.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-what.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-lamp.jpg",
+   "section": "Sampling Bias",
+   "subject": "Under the street lamp (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-lamp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-lamp.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-plane.jpg",
+   "section": "Sampling Bias",
+   "subject": "The holes that are missing (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-plane.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-plane.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-digest.jpg",
+   "section": "Sampling Bias",
+   "subject": "Two million wrong answers (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-digest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-digest.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-road.jpg",
+   "section": "Sampling Bias",
+   "subject": "Birds live by the road (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-road.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-road.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-cliff.jpg",
+   "section": "Sampling Bias",
+   "subject": "No cliff, no fossil (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-cliff.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-cliff.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-words.jpg",
+   "section": "Sampling Bias",
+   "subject": "What the encyclopedia forgets (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-words.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-words.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-weigh.jpg",
+   "section": "Sampling Bias",
+   "subject": "Making it good again (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-weigh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-weigh.jpg"
+   ]
+  },
+  {
+   "path": "biasroom-rand.jpg",
+   "section": "Sampling Bias",
+   "subject": "Let chance choose (one photograph, this subject only)",
+   "exhibit": "Sampling Bias",
+   "folder": "(site root)",
+   "filename": "biasroom-rand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "biasroom-rand.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-one.jpg",
+   "section": "The Research Desk",
+   "subject": "One log for each (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-one.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-one.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-short.jpg",
+   "section": "The Research Desk",
+   "subject": "Some are still thin (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-short.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-short.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-people.jpg",
+   "section": "The Research Desk",
+   "subject": "Almost three thousand names (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-people.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-people.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-self.jpg",
+   "section": "The Research Desk",
+   "subject": "What they call themselves (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-self.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-self.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-iso.jpg",
+   "section": "The Research Desk",
+   "subject": "Two letters are enough (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-iso.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-iso.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-near.jpg",
+   "section": "The Research Desk",
+   "subject": "How close was the witness? (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-near.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-near.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-q.jpg",
+   "section": "The Research Desk",
+   "subject": "A number for everything (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-q.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-q.jpg"
+   ]
+  },
+  {
+   "path": "deskroom-once.jpg",
+   "section": "The Research Desk",
+   "subject": "There is only one of it (one photograph, this subject only)",
+   "exhibit": "The Research Desk",
+   "folder": "(site root)",
+   "filename": "deskroom-once.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "deskroom-once.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-steps.jpg",
+   "section": "Citation Trails",
+   "subject": "First, second, third hand (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-steps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-steps.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-isbn.jpg",
+   "section": "Citation Trails",
+   "subject": "The digit that keeps watch (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-isbn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-isbn.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-doi.jpg",
+   "section": "Citation Trails",
+   "subject": "An address that stays (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-doi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-doi.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-shelf.jpg",
+   "section": "Citation Trails",
+   "subject": "Everything in its place (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-shelf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-shelf.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-slip.jpg",
+   "section": "Citation Trails",
+   "subject": "A slip of paper (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-slip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-slip.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-wicked.jpg",
+   "section": "Citation Trails",
+   "subject": "Three letters missing (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-wicked.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-wicked.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-forged.jpg",
+   "section": "Citation Trails",
+   "subject": "Too modern a word (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-forged.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-forged.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-tree.jpg",
+   "section": "Citation Trails",
+   "subject": "The family tree of mistakes (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-tree.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-tree.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-round.jpg",
+   "section": "Citation Trails",
+   "subject": "The snake that quotes itself (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-round.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-round.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-pass.jpg",
+   "section": "Citation Trails",
+   "subject": "Pass it on (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-pass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-pass.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-cite.jpg",
+   "section": "Citation Trails",
+   "subject": "Citation needed (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-cite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-cite.jpg"
+   ]
+  },
+  {
+   "path": "trailroom-date.jpg",
+   "section": "Citation Trails",
+   "subject": "When did it happen, when was it printed? (one photograph, this subject only)",
+   "exhibit": "Citation Trails",
+   "folder": "(site root)",
+   "filename": "trailroom-date.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "trailroom-date.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-fair.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Every country equally often (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-fair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-fair.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-pts.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Three, two, one (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-pts.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-pts.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-self.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Only in your browser (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-self.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-self.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-twin.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "More than one capital (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-twin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-twin.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-cur.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Three letters for money (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-cur.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-cur.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-tri.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Who lies in between? (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-tri.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-tri.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-one.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Only one neighbour (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-one.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-one.jpg"
+   ]
+  },
+  {
+   "path": "discoveryroom-tiny.jpg",
+   "section": "The World Discovery Challenge",
+   "subject": "Too small to see (one photograph, this subject only)",
+   "exhibit": "The World Discovery Challenge",
+   "folder": "(site root)",
+   "filename": "discoveryroom-tiny.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "discoveryroom-tiny.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-pull.jpg",
+   "section": "The Testing Effect",
+   "subject": "Fetching beats staring (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-pull.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-pull.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-two.jpg",
+   "section": "The Testing Effect",
+   "subject": "Better in a week’s time (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-two.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-curve.jpg",
+   "section": "The Testing Effect",
+   "subject": "The slope of forgetting (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-curve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-curve.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-gap.jpg",
+   "section": "The Testing Effect",
+   "subject": "Let some time pass (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-gap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-gap.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-box.jpg",
+   "section": "The Testing Effect",
+   "subject": "The learning box (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-box.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-box.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-comp.jpg",
+   "section": "The Testing Effect",
+   "subject": "The computer does the sums (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-comp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-comp.jpg"
+   ]
+  },
+  {
+   "path": "testingroom-iowa.jpg",
+   "section": "The Testing Effect",
+   "subject": "3,600 pupils (one photograph, this subject only)",
+   "exhibit": "The Testing Effect",
+   "folder": "(site root)",
+   "filename": "testingroom-iowa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "testingroom-iowa.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-most.jpg",
+   "section": "Land Borders",
+   "subject": "Fourteen each (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-most.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-most.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-longest.jpg",
+   "section": "Land Borders",
+   "subject": "The longest line (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-longest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-longest.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-short.jpg",
+   "section": "Land Borders",
+   "subject": "Barely longer than a football pitch (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-short.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-short.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-none.jpg",
+   "section": "Land Borders",
+   "subject": "No neighbour at all (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-none.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-none.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-river.jpg",
+   "section": "Land Borders",
+   "subject": "Follow the deepest water (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-river.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-river.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-line.jpg",
+   "section": "Land Borders",
+   "subject": "Drawn with a ruler (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-line.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-line.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-ridge.jpg",
+   "section": "Land Borders",
+   "subject": "Along the ridge (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-ridge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-ridge.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-old.jpg",
+   "section": "Land Borders",
+   "subject": "It stays as it was (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-old.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-old.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-five.jpg",
+   "section": "Land Borders",
+   "subject": "Five weeks’ time (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-five.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-stone.jpg",
+   "section": "Land Borders",
+   "subject": "A stone for every mile (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-stone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-stone.jpg"
+   ]
+  },
+  {
+   "path": "borderroom-steps.jpg",
+   "section": "Land Borders",
+   "subject": "Three steps to a border (one photograph, this subject only)",
+   "exhibit": "Land Borders",
+   "folder": "(site root)",
+   "filename": "borderroom-steps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "borderroom-steps.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-word.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "In or out? (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-word.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-word.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-whole.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "A whole country inside another (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-whole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-whole.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-baarle.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Baarle (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-baarle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-baarle.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-cooch.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "India in Bangladesh in India in Bangladesh (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-cooch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-cooch.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-llivia.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "A town is not a village (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-llivia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-llivia.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-kalin.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Cut off (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-kalin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-kalin.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-pheas.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Half a year each (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-pheas.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-pheas.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-cond.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "It belongs to both (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-cond.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-cond.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-three.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Once round three countries (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-three.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-vaals.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "The mountain of the Dutch (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-vaals.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-vaals.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-four.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Almost four (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-four.jpg"
+   ]
+  },
+  {
+   "path": "enclaveroom-nobody.jpg",
+   "section": "Enclaves and Tripoints",
+   "subject": "Nobody wants it (one photograph, this subject only)",
+   "exhibit": "Enclaves and Tripoints",
+   "folder": "(site root)",
+   "filename": "enclaveroom-nobody.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "enclaveroom-nobody.jpg"
    ]
   },
   {

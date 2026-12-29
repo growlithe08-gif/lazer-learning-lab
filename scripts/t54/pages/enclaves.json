@@ -1,0 +1,49 @@
+{
+ "p": "ev",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Enclaves and Tripoints",
+ "desc": "Countries inside countries inside countries, an island that changes hands twice a year, four countries that almost meet at one point, and a piece of desert that nobody claims.",
+ "lede": "Sometimes a piece of here lies in the middle of there.",
+ "sections": [
+  [
+   "isle",
+   "Half a year each",
+   "Who looks after Pheasant Island?",
+   ""
+  ],
+  [
+   "four",
+   "Do four countries meet here?",
+   "On the Zambezi at Kazungula.",
+   "Drawn by us; only the short line in the middle is to scale."
+  ],
+  [
+   "gap",
+   "The land that nobody wants",
+   "Two maps, one gap.",
+   "Drawn by us as a sketch, not to scale."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Baarle, island, four, desert or exclave",
+ "made": "Amber and Teal are invented countries. Tap anywhere on the map to stand there.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "world-land-borders",
+   "Land Borders"
+  ],
+  [
+   "sovereignty",
+   "Sovereignty and Recognition"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"enclave-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-border.js",
+ "script": "enclave-room.js"
+}

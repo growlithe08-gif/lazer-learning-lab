@@ -1,0 +1,66 @@
+{
+ "p": "lb",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Land Borders",
+ "desc": "Go from any country to any other by crossing as few borders as possible, watch a river carry its border along, find the longest and shortest borders and the countries with no neighbour at all.",
+ "lede": "How many borders lie between you and the other end of the world?",
+ "sections": [
+  [
+   "river",
+   "The river wanders",
+   "And the border?",
+   "Two countries and a river of our own invention."
+  ],
+  [
+   "sorts",
+   "Many neighbours, few, none",
+   "Four kinds of countries.",
+   ""
+  ],
+  [
+   "extr",
+   "Longest and shortest",
+   "Borders between two countries.",
+   "Lengths as in our table of borders."
+  ],
+  [
+   "table",
+   "The whole table",
+   "All 208 countries and territories.",
+   "Every row comes from the table “Land borders” in the English Wikipedia article List of countries and territories by number of land borders (revision of 21 December 2026), read on 22 December 2026. The article counts borders along lakes and rivers as land borders, but not links made only by bridges, causeways or tunnels, such as the Channel Tunnel. A country can have more separate borders than neighbours when enclaves or exclaves split one border into several. Some entries, such as France or the Kingdom of Denmark, count their overseas territories with them, as the article does."
+  ]
+ ],
+ "raw": [
+  [
+   "table",
+   "<div class=\"lb-old\"><div class=\"rm-tablewrap\" id=\"tr-borders\" tabindex=\"0\" role=\"region\" aria-label=\"Countries and territories by land borders, table, scrolls sideways on small screens\"></div></div>"
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "atlas-room.css"
+ ],
+ "find": "Try river, ruler, stone, islands or 1947",
+ "made": "The way from country to country counts only borders by land between our 195 countries. It takes no notice of closed crossings, bridges and ferries.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "enclaves",
+   "Enclaves and Tripoints"
+  ],
+  [
+   "map",
+   "World Map"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"land-borders-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-border.js",
+ "script": "land-borders.js",
+ "post": [
+  "world-land-borders-data.js",
+  "lll-table-room.js"
+ ]
+}

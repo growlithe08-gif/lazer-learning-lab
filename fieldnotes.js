@@ -11,6 +11,7 @@
   function fail(msg) {
     body.innerHTML = `<div class="fn-fallback" role="status" style="max-width:520px;margin:24px auto;padding:20px 22px;border:1px solid #2a3558;border-radius:14px;background:#141A2E;color:#e8ecf7"><h2 style="margin:0 0 8px;font:700 1.25rem Georgia,serif;color:#D4AF37">Research Log not found</h2><p style="margin:0 0 14px">${msg}</p><a class="btn" href="countries.html" style="display:inline-block">Browse all countries</a> <a href="map.html" style="margin-left:10px">Open the World Map</a></div>`;
   }
+  if (!code) { location.replace('research-desk.html'); return; }   // without a country the research desk is the way in
   if (!code || !country) return fail(code ? 'We could not find a country with the code “' + esc(code) + '”. Check the link, or pick a country from the Atlas.' : 'No country was chosen. Pick one from the Atlas to open its Research Log.');
   document.getElementById('fn-title').innerHTML = `${esc(country.name)} <span class="scan">Research Log</span>`;
   document.getElementById('fn-eyebrow').textContent = `Research Log · Case No. ${country.case}`;
