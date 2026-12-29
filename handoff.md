@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T81):** **Interdisciplinary Lab** as a hall and its new neighbour **Feedback and Emergence**, Wing 04. **Next in the queue:** Arcade & Fighting Game Classics with its new neighbour on picture tubes, then Transistor Counts.
+**Finished in this batch (T82):** **First Aid** and **Recoil, Airway and Shock** speak to every country (brief `qa/briefs/2026-12-29-first-aid-global-numbers-brief.md`). The work was stopped here to report, as that brief asks. **Next in the queue:** Arcade & Fighting Game Classics with CRT Screens, then Transistor Counts with Printing Chips with Light; all four are started on the branch `claude/arcade-chips-wip`.
 
 | Batch | What is done |
 |---|---|
@@ -61,6 +61,7 @@ A museum website for students and families that feels made by a professional stu
 | T79 | **Comics, Manga & Graphic Novels** and **Children’s Literature:** two halls and a catalogue of 679 figures and series that loads shelf by shelf. **Panels, Reading Direction and Dots** and **Page Turns, Gutters and Colour Plates** beside them. |
 | T80 | **First Aid, CPR & AED Fundamentals:** seventeen emergencies step by step after the Singapore guidelines of 2026, 85 drawings, 10 cards and 6 people. **Recoil, Airway and Shock:** the physics behind it, 12 cards and 4 people. |
 | T81 | **Interdisciplinary Lab:** a ring of 21 wings with 31 bridges, 12 cards, 10 people, twelve missions. **Feedback and Emergence:** loops, flocks, stripes and clocks, 13 cards and 8 people. |
+| T82 | **First Aid for every country:** a searchable choice of 195 countries, numbers for 107, ILCOR and six councils side by side. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -116,11 +117,16 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Danger Dan:** the brief names Lesley-Anne and Monica Choong. The publisher and the authors’ own page say Lesley-Anne and Monica **Lim**. The room says Lim.
 - **Six kinds of panel step:** no open encyclopedia lists them; the source is a study guide to McCloud’s book.
 - **Kate Kane, Loki, Venom, Cable:** more than one first appearance is counted. The cards name both.
-- **1777**, the Singapore line for non-emergency ambulances, ends on 1 January 2027. It is therefore not on the page.
-- **CPR for children:** Singapore 15 to 2, USA 30 to 2 for one helper. The page shows Singapore and names the difference.
+- **1777**, the Singapore line for non-emergency ambulances, ends on 1 January 2027. It is not on the page.
+- **CPR for children:** Europe, USA, Singapore, Australia and New Zealand teach different numbers of breaths. The steps after a course show 15 to 2, the card names the others.
 - **BE-FAST:** the brief asks for both. Singapore suggests FAST; studies disagree on which finds more strokes. The page says so.
 - **Two clocks of Huygens:** one article says 1665, another 1666. The page names both.
 - **Kingfisher train:** the well-known figures about saved energy have no good source and are left out.
+- **Numbers left out because sources disagree:** Laos (1195 or 195), Morocco (150 or 15), Samoa (911 or 996), fire in Pakistan (1122 or 16), ambulance in Sri Lanka (1990 or 110).
+- **Malaysia, fire:** the brief and Malaysia's own page say 999, the UK's page 994. The room shows 999 and names the other.
+- **Norway:** 112 is the police there; the ambulance has 113. The room shows 113 for Norway although the EU/EEA entry says 112.
+- **Choking:** Australia and New Zealand advise against belly thrusts and teach chest thrusts. The slides show belly thrusts, the card names the difference.
+- **How long to cool a burn:** ILCOR names no time. The step keeps 20 minutes, as Australia and New Zealand teach.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -462,7 +468,14 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: interdisciplinary lab (T81)
+### Latest batch: first aid for every country (T82)
+- **Government sites cannot be opened from here** (network settings), and Firecrawl ran out of credits after one page (Thailand). All other numbers were read as search results limited to government sites, mostly the UK's travel advice, not on the full page.
+- **88 countries have no number yet,** because no government page or no second source could be read. The room says so and asks visitors to find out on the spot. With Firecrawl credits the UK pages for the rest can be read (`gov.uk/foreign-travel-advice/<country>/getting-help`).
+- **The texts of ILCOR, ERC and ANZCOR** were read in extracts, not in full. ANZCOR's depths come from its document of 2021.
+- **The changed medical wording was not read by a trainer.**
+- **Comics:** all openings are fetched, but the catalogue was not rebuilt from them; `qa/comics/leads.json` is not in git.
+
+### interdisciplinary lab (T81)
 - **Bridges between wings** are only shown where a story or two rooms explain them. For most pairs the page says that no bridge is built yet.
 
 ### first aid (T80)
@@ -801,6 +814,7 @@ None are half-finished.
 - **Comics and books:** `comics.html`, `comic-room.js`, `comic-room-data.js`; `comic-panels.html`, `gutter-room.js`, `gutter-room-data.js`; `childrens-books.html`, `book-room.js`, `book-room-data.js`; `picture-book-press.html`, `press-room.js`, `press-room-data.js`; halls `room3d-comics.js`, `room3d-books.js`; catalogue `cast-catalog.js`, `cast-catalog.css`, `comic-cast-*.js`, `book-cast-*.js`, made by `scripts/t54/build_cast.py` from `scripts/t54/comics/*.txt`, `overrides.json` and `qa/comics/facts.json`. To add a figure: one line in the text file, then `fetch_comics.py`, then `build_cast.py`.
 - **First Aid:** `first-aid.html`, `first-aid.js`, `aid-room-data.js`, `aid-pics.js` (drawings), `aid-room.css`; `cpr-physics.html`, `cpr-physics.js`, `pulse-room-data.js`; hall `room3d-aid.js`; pictures `assets/aidroom/`, `assets/pulseroom/`.
 - **Interdisciplinary Lab:** `interdisciplinary-lab.html`, `bridge-room.js`, `bridge-room-data.js`, `interdisciplinary-lab.js` (missions); `feedback-emergence.html`, `loop-room.js`, `loop-room-data.js`; hall `room3d-bridge.js`; pictures `assets/bridgeroom/`, `assets/looproom/`.
+- **Country numbers:** `aid-country.js`, `emergency-numbers-data.js` (generated), `scripts/t54/build_emergency.py`, `qa/aid/official-numbers.txt`, `qa/aid/second-witness.txt`, `qa/aid/wikidata-emergency.json`. `make_pages.py` knows `top` now: markup above the notice.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -872,18 +886,24 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Interdisciplinary Lab:** a ring with all 21 wings and 31 bridges, twelve discoveries made between two fields. The twelve missions and their saved progress stay.
-- **Feedback and Emergence:** a loop with a delay, a flock with three rules, stripes that grow, metronomes that fall into step.
+- **Country choice at the top of both rooms:** searchable, 195 countries and the EU/EEA, default International. The ambulance number of the chosen country appears in every step, caption, warning and drawn telephone. Nothing is looked up from the visitor's address or place; the choice lasts until the tab is closed.
+- **No fixed 995 any more** in steps, plaques, notices, guide talk or the hall. Without a choice the text says "your local emergency medical number".
+- **107 countries have numbers** (105 of them for an ambulance): each stands on a government page and in a second source (Wikidata or Wikipedia's list). `emergency-numbers-data.js` is made by `scripts/t54/build_emergency.py` from `qa/aid/`.
+- **ILCOR first,** then the councils of Europe, the USA, Singapore, the United Kingdom, Australia and New Zealand; 15 of the 17 cards have a part "Where guidelines differ".
+- **Steps that were Singapore only** now fit all councils: about 5 and not more than 6 cm for adults, a third of the chest for children and babies.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T81 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T82 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Two helpers** compared the texts with about 50 articles. Eight bridges got better rooms, one was dropped, and five statements were corrected or softened.
-- **All 31 bridges** clicked through at 1280 and 375 px, every link leads to an existing room; the missions still save.
+- **Switching** International, Thailand, Singapore, UK, US with the slide show standing on one slide: caption and drawing change at once, 1280 and 375 px, 0 script errors, 0 sideways overflow, no request to another server.
+- **All 17 emergencies,** every age and helper: 307 slides, no leftover placeholder, no 995.
+- **24 short names** typed into the search. This found and fixed one bad mistake: UK had picked Ukraine.
+- **Contrast** at least 11:1 on the paper cards; every control 44 px or taller.
+- **Slot check** on both pages: 0 leaks. **Integrity:** 0 problems.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 363 pages after T79, 0 problems; T80 and T81 were checked page by page.
-- **Every page after T81:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 366 pages (T81 with the arcade pages in progress), no fault in any page; `makers.html` timed out once and loaded cleanly when repeated.
+- **Every page after T82:** not run again. Only the two changed rooms, `makers.html` and `feedback-emergence.html` were loaded after this change.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -895,7 +915,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Arcade Classics: the four games are written in `arcade-play.js`, both halls in `room3d-arcade.js`; neither was looked at in a browser yet.
+0. **Start here:** `git merge claude/arcade-chips-wip` (it was cut from `main` before T82's final files; keep `main`'s first aid files). Arcade and CRT: pages, halls, games, cards and texts done and verified; still missing: registering in `rooms.json` (entries are on the branch), guide art, gates, handoff. Transistor and lithography: texts, scripts and halls written, pages pass at both widths; still missing: a look at both halls, card drawings, a verifier, registering.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

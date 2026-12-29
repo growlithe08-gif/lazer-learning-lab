@@ -25,6 +25,8 @@ for n in sys.argv[1:]:
 '''.replace('@',p)%(html.escape(c['find']),E(c['made']),c['read'])+'<p class="qr-small">Next door: '+', '.join('<a href="%s.html">%s</a>'%(a,E(b)) for a,b in c['next'])+'.</p>'
     if c.get('comp'): # a competition page keeps its ledger, its tally tables and its rulebook (competition-room.js, sports-rulebook.js)
         q='''<div class="ar-main cu-ledger" data-comp="%s"><section class="qr-card-box" aria-labelledby="cr-ledger-h"><h2 id="cr-ledger-h">Every champion</h2><dl class="ar-facts" id="cr-facts"></dl><p class="ar-sub">%s</p><div id="cr-ledger"><p class="ar-empty">Loading the ledger…</p></div></section><section class="qr-card-box" aria-labelledby="cr-tables-h"><h2 id="cr-tables-h">Records and tallies</h2><div id="cr-tables"></div><p class="ar-sub">Tables from: <span id="cr-src"></span>.</p></section><div id="regulations"></div></div>'''%(c['comp'],c['compsub']);z='<section class="qr-card-box" id="%s-past"'%p;assert z in main;main=main.replace(z,q+z,1)
+    if c.get('top'): # ready-made markup between lede and stage, e.g. the country choice of the first aid rooms
+        main=main.replace('<div class="lllx-stage',c['top']+'<div class="lllx-stage',1)
     if c.get('notice'):
         q='<p class="md-note" role="note">%s</p>'%E(c['notice']);main=main.replace('<div class="lllx-stage',q+'<div class="lllx-stage',1)+q
     a=s.index('<h1>');b=s.index('</div></main>');s=s[:a]+main+s[b:]
