@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T13:09:56.000Z",
+ "generatedAt": "2026-12-29T13:28:00.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19011,
+  "required": 19049,
   "found": 0,
-  "missing": 19011,
+  "missing": 19049,
   "invalid": 0,
   "planned": 0
  },
@@ -445,6 +445,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Harvest Moon and Moonrise": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
   "Heat Capacities": {
    "total": 31,
    "found": 0,
@@ -557,6 +564,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Lunar New Year and the Twelve Animals": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
   "Makers & Moments": {
    "total": 1574,
    "found": 0,
@@ -624,6 +638,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Mid-Autumn Festival": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -897,6 +918,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Cycle of Sixty": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -238847,6 +238875,500 @@
    "status": "missing",
    "acceptedPaths": [
     "crossroom-lidong.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-when.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "The second new Moon (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-when.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-when.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-split.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "Not everywhere on the same day (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-split.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-split.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-cat.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "A cat instead of a rabbit (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-cat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-cat.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-jan.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "Born in January? (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-jan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-jan.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-home.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "Everybody goes home (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-home.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-home.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-red.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "Red envelopes (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-red.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-red.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-lion.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "Two people, one lion (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-lion.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-lion.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-toss.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "The higher, the luckier (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-toss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-toss.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-tteok.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "A year older with every bowl (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-tteok.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-tteok.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-tsag.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "White Moon (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-tsag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-tsag.jpg"
+   ]
+  },
+  {
+   "path": "zodiacroom-lantern.jpg",
+   "section": "Lunar New Year and the Twelve Animals",
+   "subject": "It ends with lanterns (one photograph, this subject only)",
+   "exhibit": "Lunar New Year and the Twelve Animals",
+   "folder": "(site root)",
+   "filename": "zodiacroom-lantern.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "zodiacroom-lantern.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-pair.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Two wheels, sixty names (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-pair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-pair.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-half.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Why not a hundred and twenty? (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-half.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-phase.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Five phases, twice each (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-phase.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-phase.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-bone.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "On shoulder blades and shells (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-bone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-bone.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-day.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Never a day left out (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-day.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-day.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-hour.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "The hour of the Rat (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-hour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-hour.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-sixty.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Sixty is a feast (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-sixty.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-sixty.jpg"
+   ]
+  },
+  {
+   "path": "sixtyroom-japan.jpg",
+   "section": "The Cycle of Sixty",
+   "subject": "Counted elsewhere, too (one photograph, this subject only)",
+   "exhibit": "The Cycle of Sixty",
+   "folder": "(site root)",
+   "filename": "sixtyroom-japan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "sixtyroom-japan.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-when.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "Fifteenth day, eighth month (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-when.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-when.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-change.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "The woman in the Moon (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-change.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-change.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-hare.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "What is the rabbit doing? (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-hare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-hare.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-cuoi.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "The tree that flew away (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-cuoi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-cuoi.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-cake.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "Small, round and heavy (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-cake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-cake.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-message.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "A note in the cake? (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-message.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-message.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-pine.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "Steamed on pine needles (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-pine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-pine.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-thirteen.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "One more look (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-thirteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-thirteen.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-burger.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "An egg like the Moon (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-burger.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-burger.jpg"
+   ]
+  },
+  {
+   "path": "moonfeastroom-rover.jpg",
+   "section": "Mid-Autumn Festival",
+   "subject": "She really is up there now (one photograph, this subject only)",
+   "exhibit": "Mid-Autumn Festival",
+   "folder": "(site root)",
+   "filename": "moonfeastroom-rover.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonfeastroom-rover.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-late.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "Fifty minutes later (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-late.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-late.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-flat.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "A path that lies almost flat (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-flat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-flat.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-work.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "Light for the last sheaves (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-work.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-work.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-south.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "In the south it is in March (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-south.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-south.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-equator.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "Hardly any difference (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-equator.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-equator.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-five.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "Five degrees askew (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-five.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-big.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "So big! (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-big.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-big.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-orange.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "So orange! (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-orange.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-orange.jpg"
+   ]
+  },
+  {
+   "path": "moonriseroom-hunter.jpg",
+   "section": "Harvest Moon and Moonrise",
+   "subject": "The Moon after that (one photograph, this subject only)",
+   "exhibit": "Harvest Moon and Moonrise",
+   "folder": "(site root)",
+   "filename": "moonriseroom-hunter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "moonriseroom-hunter.jpg"
    ]
   },
   {

@@ -1,0 +1,17 @@
+/* Harvest Moon and Moonrise (Wing 05). Read on 29 December 2026. */
+(function () {
+  'use strict'; var W = 'https://en.wikipedia.org/wiki/', src = {}; [['fm', 'Full_moon'], ['il', 'Moon_illusion'], ['or', 'Orbit_of_the_Moon'], ['st', 'Lunar_standstill']].forEach(function (s) { src[s[0]] = ['Wikipedia: ' + s[1].replace(/_/g, ' '), W + s[1]]; });
+  window.LLL_MOONRISEROOM = { read: '29 December 2026', src: src,
+    items: [
+      { id: 'late', name: 'Fifty minutes later', g: 'why', cls: 'On average', k: 'moonrise delay lag fifty minutes daily average', lead: ['While the Earth turns once, the Moon moves on a little. So the Earth has to turn a bit further to catch up. On average that takes about fifty minutes.', 'fm'] },
+      { id: 'flat', name: 'A path that lies almost flat', g: 'why', cls: 'Around the start of autumn', k: 'ecliptic angle horizon shallow equinox autumn', lead: ['In autumn the Moon moves almost along the horizon from one evening to the next. It hardly sinks below it, so it is hardly late.', 'fm'] },
+      { id: 'work', name: 'Light for the last sheaves', g: 'use', cls: 'Before there were lamps', k: 'harvest moon farmers light work evening', lead: ['For about a week a nearly full Moon comes up around sunset. Whoever was bringing in the harvest could simply go on working.', 'fm'] },
+      { id: 'south', name: 'In the south it is in March', g: 'use', cls: 'The other half of the Earth', k: 'southern hemisphere march autumn harvest moon', lead: ['There autumn begins in March. In September the Moon does just the opposite there and is more than an hour late every evening.', 'fm'] },
+      { id: 'equator', name: 'Hardly any difference', g: 'use', cls: 'Near the equator', k: 'singapore equator tropics no harvest moon effect', lead: ['Near the equator the path always stands steep. In Singapore the Moon is three quarters of an hour to an hour late, whatever the season.', 'fm'] },
+      { id: 'five', name: 'Five degrees askew', g: 'why', cls: '5.145°', k: 'lunar orbit inclination node standstill 18.6 years', lead: ['The way of the Moon is tilted a little against that of the Sun. The tilt swings round once in 18.6 years. So some harvest moons are better than others.', 'or st'] },
+      { id: 'big', name: 'So big!', g: 'see', cls: 'The Moon illusion', k: 'moon illusion horizon size ponzo', lead: ['Low over the houses the Moon looks huge. On a photo it is no bigger than high up in the sky. In fact it is even 1.5 per cent further away.', 'il'], vary: [['One explanation', 'Trees and houses say “far away”. What is far away and yet so wide must be big.', 'il'], ['The others', 'There are many, and researchers have not agreed.', 'il']] },
+      { id: 'orange', name: 'So orange!', g: 'see', cls: 'A long way through the air', k: 'orange red moon horizon atmosphere scattering', lead: ['Low down, moonlight passes through much more air. Blue is scattered away; yellow and red get through.', 'fm'] },
+      { id: 'hunter', name: 'The Moon after that', g: 'use', cls: 'Hunter’s Moon', k: 'hunters moon october next full moon', lead: ['The full Moon after the harvest moon is called the hunter’s moon. It, too, is hardly late.', 'fm'] }],
+    people: [], history: [],
+    debates: [['Why does the Moon look so large down there?', 'Because everything in front of it tells us that it is far away.', 'il', 'Because next to small things it seems large, or because of our eyes. Researchers do not agree.', 'il']] };
+})();

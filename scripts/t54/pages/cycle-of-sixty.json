@@ -1,0 +1,49 @@
+{
+ "p": "sx",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Cycle of Sixty",
+ "desc": "Ten heavenly stems and twelve earthly branches: the sign of any year and any day, two toothed wheels to turn, and why half of all pairs never come up.",
+ "lede": "Two wheels, ten teeth and twelve. When do they meet again?",
+ "sections": [
+  [
+   "day",
+   "The sign of a day",
+   "Days have been counted by sixties for more than 3,000 years.",
+   ""
+  ],
+  [
+   "teeth",
+   "Wheels of your own",
+   "Choose the teeth. When do the red marks meet?",
+   ""
+  ],
+  [
+   "hrs",
+   "Twelve double hours",
+   "Midnight in the middle of the first.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try bone, hour, sixty, phases or half",
+ "made": "Each field is one year. Colours: the five phases. The numbers are the years of the present round, 1984 to 2043.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "lunar-new-year",
+   "Lunar New Year and the Twelve Animals"
+  ],
+  [
+   "calendars",
+   "Calendars and Drifting Dates"
+  ]
+ ],
+ "data": "sixty-room-data.js",
+ "scene": "room3d-zodiac.js",
+ "script": "sixty-room.js"
+}

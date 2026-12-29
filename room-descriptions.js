@@ -800,6 +800,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A wheel with eight spokes, four lanterns, a bonfire, three paths of the Sun and the first sheaves.",
     youWill: ["Move a small Sun round the year", "Compare the day from Reykjavík to Wellington", "Look up the twenty-four steps of the Sun"]
   },
+  "lunar-new-year.html": {
+    wing: 5, title: "Lunar New Year and the Twelve Animals",
+    summary: "A turning ring with twelve animals, a dancing lion, a table for the whole family, a little tree with red envelopes and a door with verses.",
+    youWill: ["Find the animal of any birthday, with the true boundary", "See when China, Korea and Vietnam part company", "Open the archive with all twelve animals"]
+  },
+  "cycle-of-sixty.html": {
+    wing: 5, title: "The Cycle of Sixty",
+    summary: "Two brass wheels, five pillars, sixty tiles, a scratched bone and a dial with twelve hours.",
+    youWill: ["Find the sign of any year and any day", "Build wheels with teeth of your own", "Read a clock with twelve animals"]
+  },
+  "mid-autumn-festival.html": {
+    wing: 5, title: "Mid-Autumn Festival",
+    summary: "A pavilion with tea and cakes under a full Moon, four lanterns, a rabbit with a mortar and a tree that flies away.",
+    youWill: ["Check how full the Moon really is", "Hear three tellings of the same flight", "Compare six lands under one Moon"]
+  },
+  "harvest-moon.html": {
+    wing: 5, title: "Harvest Moon and Moonrise",
+    summary: "A little world with a slanting path of seven Moons, a field by moonlight, two equal Moons between rails and a tilted orbit.",
+    youWill: ["Set your latitude and watch seven evenings", "Compare eight cities", "Test your eyes with two Moons"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Lunar New Year has a hall now: the animal of any birthday, New Year in three countries for every year, fifteen days of feasting, and the archive as before. With 11 cards; models are toy-style and not 1:1 with real life.",
+      "The Cycle of Sixty is new beside it: the sign of any year and any day, two wheels to turn, and why half of all pairs never come up. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "The Mid-Autumn Festival has a hall now: the date and the exact full Moon for 61 years, six lands side by side, three tellings of Chang’e, and the archive as before. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Harvest Moon and Moonrise is new beside it: moonrise on seven evenings at any latitude, the whole year, eight cities and the Moon illusion to test. With 9 cards; models are toy-style and not 1:1 with real life.",
       "Festivals Around the World has a hall now: a wheel of the year with real dates from 2024 to 2030, how a feast wanders, and the archive as before. With 14 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Calendars and Drifting Dates is new beside it: three new years over 33 years, one day in ten calendars, the month that comes twice and two Easters. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Halloween has a hall now: a guessing game through twelve centuries, a lantern to carve, and the archive with traditions, characters, films and music as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",

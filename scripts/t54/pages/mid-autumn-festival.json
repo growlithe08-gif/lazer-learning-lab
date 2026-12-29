@@ -1,0 +1,62 @@
+{
+ "p": "ma",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Mid-Autumn Festival",
+ "desc": "When is it, and is the Moon really full? Six lands side by side, three tellings of Chang’e, mooncakes, lanterns and the archive with everything collected about the feast.",
+ "lede": "Tea, cakes and the brightest Moon of the year.",
+ "sections": [
+  [
+   "lands",
+   "Six lands, one Moon",
+   "What people do, eat and tell.",
+   ""
+  ],
+  [
+   "tales",
+   "Three times Chang’e",
+   "The same flight to the Moon, for three different reasons.",
+   "Retold in our own words."
+  ],
+  [
+   "archive",
+   "The archive",
+   "The feast, its figures and customs, with everything we have collected about them.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try rabbit, cake, tree, egg or Korea",
+ "made": "Each dot is the day of the feast in that year, by the time of Beijing. In Korea and Vietnam it can fall a day earlier or later, because the new Moon that begins the month does.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "harvest-moon",
+   "Harvest Moon and Moonrise"
+  ],
+  [
+   "lunar-new-year",
+   "Lunar New Year and the Twelve Animals"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"moonfeast-room-data.js",
+ "scene": "room3d-moonfeast.js",
+ "script": "moonfeast-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"mid-autumn-festival-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"mid-autumn-festival-archive\" aria-label=\"Mid-Autumn Festival: Chang’e, Hou Yi &amp; the Moon profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Mid-Autumn_Festival\" target=\"_blank\" rel=\"noopener noreferrer\">Mid-Autumn Festival</a></li><li><a href=\"https://en.wikipedia.org/wiki/Chang%27e\" target=\"_blank\" rel=\"noopener noreferrer\">Chang'e</a></li><li><a href=\"https://en.wikipedia.org/wiki/Hou_Yi\" target=\"_blank\" rel=\"noopener noreferrer\">Hou Yi</a></li><li><a href=\"https://en.wikipedia.org/wiki/Moon_rabbit\" target=\"_blank\" rel=\"noopener noreferrer\">Moon rabbit</a></li><li><a href=\"https://en.wikipedia.org/wiki/Wu_Gang\" target=\"_blank\" rel=\"noopener noreferrer\">Wu Gang</a></li><li><a href=\"https://en.wikipedia.org/wiki/Mooncake\" target=\"_blank\" rel=\"noopener noreferrer\">Mooncake</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "mid-autumn-festival-data.js",
+  "lll-rich-archive.js"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "p": "hm",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Harvest Moon and Moonrise",
+ "desc": "Why the Moon is hardly late around the start of autumn: seven evenings at any latitude, the whole year, eight cities, and the Moon that only looks so big.",
+ "lede": "Every evening the Moon is late. But how late?",
+ "sections": [
+  [
+   "year",
+   "Through the year",
+   "How much later the Moon rises each evening, at every full Moon.",
+   "Averages over seven evenings."
+  ],
+  [
+   "cities",
+   "Eight cities",
+   "The harvest moon and its opposite.",
+   ""
+  ],
+  [
+   "size",
+   "As big as a house?",
+   "Trust your eyes, then measure.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try orange, south, hunter, equator or lamp",
+ "made": "Yellow: moonrise. Orange line: sunset. Local time by the Sun, without summer time. Worked out by the page, right to within a few minutes; hills and houses are not taken into account.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "mid-autumn-festival",
+   "Mid-Autumn Festival"
+  ],
+  [
+   "turning-points",
+   "The Turning Points of the Year"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"moonrise-room-data.js",
+ "scene": "room3d-moonfeast.js",
+ "script": "moonrise-room.js"
+}

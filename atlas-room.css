@@ -14,3 +14,6 @@
 .fc-old .question-actions button,.fc-old .rail-btn{min-height:44px}
 .lb-way{margin:12px 0 0;padding-left:1.5em;color:#fff3d0;line-height:1.75}.lb-way small{color:#9fb0cf;font-size:.86rem}
 .lb-old .rm-tablewrap{max-height:70vh;overflow:auto}
+
+.ma-steps{margin:.6rem 0 0;padding-left:1.6em;display:grid;gap:.5rem;font-size:1.06rem;line-height:1.5}.ma-steps li::marker{color:#d8b46a;font-weight:700}
+#ma-lands .mk-tab td{white-space:normal;min-width:8.5rem}

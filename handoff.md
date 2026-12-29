@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T87):** Capitals by Population, Planned Capitals, Highest and Lowest Points, How Heights Get Measured, Time Zones by Country, Solar Time and the Date Line. **Next in the queue:** The festival rooms of Wing 05, each with a companion: Festivals and calendars, Halloween and the turning points of the year, Lunar New Year and the cycle of sixty, Mid-Autumn and the harvest moon, Holi and plant colours, Obon and lanterns, Día de los Muertos and cut paper, Hanukkah and flames. Then the Smithsonian room.
+**Finished in this batch (T88):** Festivals Around the World, Calendars and Drifting Dates, Halloween, The Turning Points of the Year, Lunar New Year, The Cycle of Sixty, Mid-Autumn Festival, Harvest Moon and Moonrise. **Next in the queue:** Holi and plant colours, Obon and lanterns, Día de los Muertos and cut paper, Hanukkah and flames, then the Smithsonian room. After that Wing 06.
 
 | Batch | What is done |
 |---|---|
@@ -67,6 +67,7 @@ A museum website for students and families that feels made by a professional stu
 | T85 | **Wing 05 begins:** six rooms with true coastlines: country logs, recognition, comparison at true scale, projections, globe and map, meridians. |
 | T86 | **Wing 05 goes on:** eight rooms on fairness, sources, remembering and borders. |
 | T87 | **Capitals, heights and time:** six rooms with a hall each. |
+| T88 | **Festivals and the sky:** eight rooms with a hall each. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -150,6 +151,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Naypyidaw:** 6 November 2005 in the text, another date in the box. The room gives only the year.
 - **Equation of time:** 16 min 33 s or 16 min 25 s at most, depending on the year and the article. The page works it out for 2027.
 - **Kiribati:** the change of the date line is given as the end of 1994 and as 1995; both mean the same night.
+- **Who invented the salad toss (yusheng):** Singapore and Malaysia both claim it. The room says so.
+- **Name of the pupil who wanted the elixir:** Peng Meng or Feng Meng, depending on the article. The room uses Peng Meng.
+- **Number of dumplings for Moon viewing in Japan:** not stated in the source, so not given.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -176,7 +180,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **130 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **138 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -247,10 +251,10 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 08 ✅ Capitals by Population (`world-capitals.html`) · ✅ Planned Capitals, Split Seats & Capital Relocations (`planned-capitals.html`)
 - 09 ✅ Highest and Lowest Points (`world-elevation-extremes.html`) · ✅ Hypsometry, Vertical Datum & How Elevations Get Measured (`measuring-heights.html`)
 - 10 ✅ Time Zones by Country (`world-time-zones.html`) · ✅ Solar Time, Equation of Time & The International Date Line (`solar-time.html`)
-- 11 ⬜ Festivals Around the World · ⬜ Lunisolar, Solar & Lunar Calendars and How Festival Dates Drift
-- 12 ⬜ Halloween: Traditions, Characters, Films & Music · ⬜ Cross-Quarter Days, Harvest Thresholds & Autumn Lantern Customs
-- 13 ⬜ Lunar New Year & the Twelve Animals · ⬜ Sexagenary Cycles, Heavenly Stems & Earthly Branches
-- 14 ⬜ Mid-Autumn Festival: Chang’e, Hou Yi & the Moon · ⬜ Harvest Moons, Ecliptic Tilt & Autumn Moonrise Timing
+- 11 ✅ Festivals Around the World (`world-festivals.html`) · ✅ Lunisolar, Solar & Lunar Calendars and How Festival Dates Drift (`calendars.html`)
+- 12 ✅ Halloween: Traditions, Characters, Films & Music (`halloween.html`) · ✅ Cross-Quarter Days, Harvest Thresholds & Autumn Lantern Customs (`turning-points.html`)
+- 13 ✅ Lunar New Year & the Twelve Animals (`lunar-new-year.html`) · ✅ Sexagenary Cycles, Heavenly Stems & Earthly Branches (`cycle-of-sixty.html`)
+- 14 ✅ Mid-Autumn Festival: Chang’e, Hou Yi & the Moon (`mid-autumn-festival.html`) · ✅ Harvest Moons, Ecliptic Tilt & Autumn Moonrise Timing (`harvest-moon.html`)
 - 15 ⬜ Holi: the Festival of Colours · ⬜ Natural Botanical Pigments, Mordants & Dye Chemistry
 - 16 ⬜ Obon: the Festival of the Ancestors · ⬜ Traditional Timber Lanterns, Paper Screens & Night-River Optics
 - 17 ⬜ Día de los Muertos: the Day of the Dead · ⬜ Cut-Paper Craft, Natural Marigold Pigments & Tiered Altar Geometry
@@ -491,7 +495,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 05: capitals, heights and time (T87)
+### Latest batch: Wing 05: four festivals and what the sky has to do with them (T88)
+- **Wu Gang:** the Wikipedia article is marked as disputed. The new hall therefore tells the Vietnamese story of Cuội instead. The older archive on the Mid-Autumn page still has a card on Wu Gang, made before; please decide whether it should go.
+- **Holi and Diwali** can differ by a day from place to place. The page says so.
+- **New Year before 1968:** worked out for today’s time zones; clocks and calendars were partly different then.
+- **The texts of T86 to T88** have not been read by a second checker yet.
+
+### Wing 05: capitals, heights and time (T87)
 - **The twelve huge capitals:** the list gives no year for its figures. The page says so.
 - **Heights of ten capitals** are missing in Wikidata and stay blank.
 - **Summer time:** governments sometimes change it at short notice. The tables are those of version 2026f. For a new version run `python3 scripts/t54/build_zones.py`.
@@ -871,6 +881,7 @@ None are half-finished.
 - **Halls:** `room3d-atlas.js`, `room3d-atlas2.js`, `room3d-atlas3.js`. **Pages:** `countries.html` + `country-room*.js`, `sovereignty.html` + `state-room*.js`, `atlas-comparison-lab.html` + `compare-room*.js`, `map-projections.html` + `projection-room*.js`, `map.html` + `map-room*.js`, `prime-meridians.html` + `meridian-room*.js`. **Shared:** `atlas-data.js`, `atlas-room.css`, `scripts/t54/build_atlas.cjs`.
 - **Halls:** `room3d-balance.js`, `room3d-desk.js`, `room3d-quiz.js`, `room3d-border.js`. **Pages:** `global-breadth.html`, `sampling-bias.html`, `research-desk.html`, `citation-trails.html`, `field-notes-challenge.html`, `testing-effect.html`, `world-land-borders.html`, `enclaves.html`. **Made by scripts:** `balance-data.js`, `log-index-data.js`, `quiz-dates-data.js` from `scripts/t54/build_balance.cjs`, `build_logindex.cjs`, `build_quizdates.cjs`.
 - **Halls:** `room3d-civic.js`, `room3d-height.js`, `room3d-clock.js`. **Pages:** `world-capitals.html`, `planned-capitals.html`, `world-elevation-extremes.html`, `measuring-heights.html`, `world-time-zones.html`, `solar-time.html`. **Made by scripts:** `zone-data.js`, `capital-data.js` from `scripts/t54/build_zones.py`. **For the festivals:** `sky-dates.js`.
+- **Halls:** `room3d-feast.js`, `room3d-hallow.js`, `room3d-zodiac.js`, `room3d-moonfeast.js`. **Pages:** `world-festivals.html`, `calendars.html`, `halloween.html`, `turning-points.html`, `lunar-new-year.html`, `cycle-of-sixty.html`, `mid-autumn-festival.html`, `harvest-moon.html`. **Dates:** `sky-dates.js`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -942,23 +953,25 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Capitals by Population:** twelve huge capitals counted within their limits and with their surroundings, a town whose limit you move, thirty countries where another city is larger, all 195 by size and height above the sea. The table stays.
-- **Planned Capitals (new):** fourteen governments that moved, with distance, year and reason on a map, an invented country in which you place the capital, a table of shared seats.
-- **Highest and Lowest Points:** two countries side by side, three rankings, 46 countries with land below the sea. The table stays.
-- **How Heights Get Measured (new):** three mountains, three ways, three winners; a walk with telescope and staff; the air as a ruler.
-- **Time Zones by Country:** four places at one moment with day and night, an hour when everybody is awake, half and quarter hours, summer time month by month for 2027. The tables stay.
-- **Solar Time and the Date Line (new):** the figure of eight, true noon over 195 capitals, three dates at once.
+- **Festivals Around the World:** a wheel of the year with real dates from 2024 to 2030 and how each feast wanders.
+- **Calendars and Drifting Dates (new):** three new years over 33 years, one day in ten calendars, the month that comes twice, two Easters.
+- **Halloween:** a guessing game through twelve centuries, a lantern to carve.
+- **The Turning Points of the Year (new):** eight points on a wheel, the length of the day at any latitude, the 24 solar terms.
+- **Lunar New Year:** the animal of any birthday with the true boundary, New Year in China, Korea and Vietnam side by side, fifteen days of feasting.
+- **The Cycle of Sixty (new):** the sign of any year and any day, two toothed wheels to turn.
+- **Mid-Autumn Festival:** the date and the exact full Moon for 2000 to 2060, six lands side by side, three tellings of Chang’e.
+- **Harvest Moon and Moonrise (new):** moonrise on seven evenings at any latitude, eight cities, the Moon illusion to test.
+- **The older festival pages keep everything they had:** it stands below as an archive.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T87 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T88 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Whole site after T86:** 381 pages at both widths without a fault, 253 pages with 416 opened windows without an open placeholder.
-- **Heights:** our own sum gives 6,382.3 km from the centre of the Earth for Everest and 6,384.4 for Chimborazo, exactly as in the literature.
-- **Time zones:** made from the newest zone tables, version 2026f, not from memory.
+- **Dates:** Lunar New Year matches the known exceptions of 1968, 1985 and 2007, when Vietnam celebrated on another day. Mid-Autumn matches 2006, 2025, 2026, 2027 and 2028.
+- **Moonrise:** London in September 2026 about 13 minutes later each evening, Singapore about 45; the Moon stands opposite the Sun at full Moon to within 0.03°.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 381 pages, no fault in any page, no leaks (after T86).
-- **Every page after T87:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** not run on its own; the check after T88 covers it.
+- **Every page after T88:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -970,7 +983,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** The festivals, line 1130 of `qa/briefs/2026-12-25-every-room-briefs.md`. `sky-dates.js` works out new and full Moons and the East Asian calendar exactly. The halls for the first four rooms are in `room3d-feast.js` and `room3d-hallow.js`, not yet used by a page. The older festival pages have archives with full profiles, which stay.
+0. **Start here:** Holi, line 1218 of `qa/briefs/2026-12-25-every-room-briefs.md`. The older festival pages have archives with full profiles, which stay: the page files in `scripts/t54/pages/` carry them. `sky-dates.js` works out new and full Moons, moonrise and the East Asian calendar.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.
