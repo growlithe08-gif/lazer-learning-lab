@@ -2444,7 +2444,8 @@
    "tree"
   ],
   "news": [
-   "First Aid, CPR & AED Fundamentals is new in Wing 11: seventeen emergencies with steps for adults, children and babies, 83 drawings of our own, reasons, mistakes, the edition year of each guideline and where councils differ. It follows the Singapore guidelines of 2026. Education only, not medical advice: call 995 in Singapore; models are toy-style and not 1:1 with real life."
+   "First Aid, CPR & AED Fundamentals is new in Wing 11: seventeen emergencies with steps for adults, children and babies, 83 drawings of our own, reasons, mistakes, the edition year of each guideline and where councils differ. It follows the international consensus and its councils. Education only, not medical advice; models are toy-style and not 1:1 with real life.",
+   "First Aid and Recoil, Airway and Shock now speak to every country: choose one at the top, and its ambulance number appears in every step, caption and drawing; without a choice they say your local emergency medical number. 107 countries have numbers that a government page and a second source agree on. ILCOR and the councils of Europe, the USA, Singapore, the United Kingdom, Australia and New Zealand are named where they differ."
   ]
  },
  {
@@ -2547,6 +2548,74 @@
   ],
   "news": [
    "Feedback and Emergence is new beside it: a loop with a delay, a flock with three rules, stripes that draw themselves and clocks that fall into step, all calculated while you watch. With 13 cards and 8 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "arcade-classics",
+  "wing": 4,
+  "after": "feedback-emergence",
+  "cast": [
+   "Keeper of the Coin Box",
+   "waistcoat with a patch for every cabinet and a ring of small keys",
+   "star",
+   "#5a3a2a",
+   "#ffb050",
+   "pointer"
+  ],
+  "title": "Arcade & Fighting Game Classics",
+  "data": "arcade-room-data.js",
+  "script": "arcade-room.js",
+  "var": "LLL_ARCADEROOM",
+  "slot": "arcaderoom",
+  "hook": "Why do they get faster at the end?",
+  "sum": "Four glowing cabinets, a table to play at, a board full of chips, sticks and buttons cut open, and two ways to draw with a beam.",
+  "will": [
+   "Play four games made for this museum",
+   "Read about 26 famous cabinets and their makers",
+   "Count one more than 255"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Arcade & Fighting Game Classics is a hall now: four games of our own to play, all 26 famous cabinets with makers, machine and one good story, the hearing in the Senate and the age ratings, a counter that runs over and a secret move. With 29 cards and 15 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "crt-sprites",
+  "wing": 4,
+  "after": "arcade-classics",
+  "cast": [
+   "Repairer of Old Screens",
+   "apron with thick gloves and a small mirror on a stick",
+   "goggles",
+   "#2a4a5a",
+   "#8affe0",
+   "pointer"
+  ],
+  "title": "CRT Screens, Scanlines and Sprites",
+  "data": "tube-room-data.js",
+  "script": "tube-room.js",
+  "var": "LLL_TUBEROOM",
+  "slot": "tuberoom",
+  "hook": "How many dots shine at the same time?",
+  "sum": "A picture tube cut open, two masks with three beams, one picture on two screens, three layers of glass and sixteen colours that wander.",
+  "will": [
+   "Move figures while the screen is dark",
+   "Compare bare squares with a glowing tube",
+   "Make water flow without moving a dot"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "CRT Screens, Scanlines and Sprites is new beside it: follow the beam through a cut tube, see why programs hurry in the dark, how many figures fit on a line and how water is made of numbers. With 13 cards and 5 people; models are toy-style and not 1:1 with real life."
   ]
  }
 ]

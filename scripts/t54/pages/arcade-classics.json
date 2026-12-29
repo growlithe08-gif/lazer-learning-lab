@@ -1,0 +1,49 @@
+{
+ "p": "ac",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Arcade & Fighting Game Classics",
+ "desc": "Twenty-six famous cabinets from Pong to Marvel vs. Capcom, who made them and what was inside, and four small games of our own to play.",
+ "lede": "A dark hall, warm signs, and a queue behind you.",
+ "sections": [
+  [
+   "swarm",
+   "Why do they get faster?",
+   "Take creatures away and look at the clock.",
+   "A model of the idea behind Space Invaders, with our own creatures."
+  ],
+  [
+   "byte",
+   "255 and one more",
+   "Count on until the lamps run out.",
+   ""
+  ],
+  [
+   "move",
+   "A secret move",
+   "Three keys, and a machine with little patience.",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try maze, vector, combo, Iwatani or 1981",
+ "made": "The four games were made for this museum: names, figures, mazes and pieces are our own. They show ideas from the arcade and copy no existing game. Best scores stay in this browser.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "crt-sprites",
+   "CRT Screens, Scanlines and Sprites"
+  ],
+  [
+   "tech-video-games",
+   "Best-Selling Video Games"
+  ]
+ ],
+ "data": "arcade-room-data.js",
+ "scene": "arcade-play.js\"></script><script defer src=\"room3d-arcade.js",
+ "script": "arcade-room.js"
+}

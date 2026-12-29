@@ -5,21 +5,21 @@
   "Human Body, Mind & Medicine"
  ],
  "title": "First Aid, CPR & AED Fundamentals",
- "desc": "Seventeen emergencies step by step, with drawings, for adults, children and babies, after the Singapore guidelines of 2026. Education only, not medical advice.",
+ "desc": "Seventeen emergencies step by step, with drawings, for adults, children and babies, after the international consensus and its councils, with the emergency number of your country. Education only, not medical advice.",
  "lede": "Most helpers are not doctors. They are the people who happen to be there.",
- "notice": "Education only. This is not medical advice and no substitute for a course with a trainer. In an emergency in Singapore call 995 for ambulance and fire, 999 for the police. Models and animations are toy-style interpretations and not 1:1 with real life.",
+ "notice": "Education only. This is not medical advice and no substitute for a course with a trainer. In an emergency call your local emergency medical number. Models and animations are toy-style interpretations and not 1:1 with real life.",
  "sections": [
   [
    "topics",
    "What do I do?",
-   "Pick an emergency. Each card has steps to click through, reasons, mistakes and sources.",
+   "Pick an emergency. Each card has steps to click through, reasons, mistakes, sources, and what is taught differently elsewhere.",
    "The year of each guideline stands on the card. Procedures such as needles, cuts and prescription medicines belong to ambulance crews and hospitals and are left out."
   ],
   [
    "numbers",
    "Which number?",
    "Save the one of the country you travel to.",
-   "General numbers as commonly published; some countries have more. The Singapore line 1777 for non-emergency ambulances ends on 1 January 2027 and is therefore not listed."
+   "A number stands here only if a government page and a second source agree on it. Numbers change: check before you travel."
   ]
  ],
  "css": [
@@ -38,7 +38,8 @@
    "The Medicines Library"
   ]
  ],
- "data": "aid-room-data.js\"></script><script defer src=\"aid-pics.js",
+ "data": "emergency-numbers-data.js\"></script><script defer src=\"aid-country.js\"></script><script defer src=\"aid-room-data.js\"></script><script defer src=\"aid-pics.js",
  "scene": "room3d-aid.js",
- "script": "first-aid.js"
+ "script": "first-aid.js",
+ "top": "<div class=\"aw\" id=\"aid-where\" role=\"region\" aria-label=\"Emergency number of your country\"></div>"
 }

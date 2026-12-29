@@ -1,0 +1,49 @@
+{
+ "p": "sl",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "CRT Screens, Scanlines and Sprites",
+ "desc": "A picture tube cut open: follow the beam, see why programs hurry in the dark, compare hard squares with a glowing tube, and make water flow without moving a dot.",
+ "lede": "For decades every game was drawn by one bright dot that never stood still.",
+ "sections": [
+  [
+   "filter",
+   "One picture, twice",
+   "Hard squares on the left, a tube on the right.",
+   "The tube is imitated by a small drawing program. Real tubes differed from set to set."
+  ],
+  [
+   "line",
+   "Too many on one line",
+   "Put figures side by side until the chip gives up.",
+   ""
+  ],
+  [
+   "water",
+   "Water made of numbers",
+   "Turn the table of colours.",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try mask, sprite, palette or blanking",
+ "made": "The owl, the beetle and the lantern are ours. The desk reckons with an example machine: 262 lines, 224 of them visible, 60 pictures a second, three million ticks a second and 500 ticks for each figure.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "arcade-classics",
+   "Arcade & Fighting Game Classics"
+  ],
+  [
+   "tech-video-games",
+   "Best-Selling Video Games"
+  ]
+ ],
+ "data": "tube-room-data.js",
+ "scene": "room3d-arcade.js",
+ "script": "tube-room.js"
+}

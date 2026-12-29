@@ -7,7 +7,7 @@
  "title": "Recoil, Airway and Shock",
  "desc": "Why letting go matters as much as pressing, why a tilted head opens the throat, and how two pushes of current stop a quivering heart. Physics for the curious, not medical advice.",
  "lede": "Behind every rule of first aid there is a piece of physics.",
- "notice": "Education only. This is not medical advice and no substitute for a course with a trainer. In an emergency in Singapore call 995 for ambulance and fire, 999 for the police. Models and animations are toy-style interpretations and not 1:1 with real life.",
+ "notice": "Education only. This is not medical advice and no substitute for a course with a trainer. In an emergency call your local emergency medical number. Models and animations are toy-style interpretations and not 1:1 with real life.",
  "sections": [
   [
    "airway",
@@ -38,7 +38,8 @@
    "Anatomy"
   ]
  ],
- "data": "pulse-room-data.js",
+ "data": "emergency-numbers-data.js\"></script><script defer src=\"aid-country.js\"></script><script defer src=\"pulse-room-data.js",
  "scene": "room3d-aid.js",
- "script": "cpr-physics.js"
+ "script": "cpr-physics.js",
+ "top": "<div class=\"aw\" id=\"aid-where\" role=\"region\" aria-label=\"Emergency number of your country\"></div>"
 }

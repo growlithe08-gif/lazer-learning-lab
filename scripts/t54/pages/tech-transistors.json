@@ -1,0 +1,53 @@
+{
+ "p": "tc",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Transistor Counts",
+ "desc": "From 2,250 switches in 1971 to four trillion on one disc: compare chips on two scales, see fins and sheets, and find out what three nanometres really measure.",
+ "lede": "The most-made thing in human history is a switch that nobody can see.",
+ "sections": [
+  [
+   "dense",
+   "How tightly packed?",
+   "Two chips, one square millimetre each.",
+   "Each small square stands for the same share of transistors on both sides."
+  ],
+  [
+   "double",
+   "Doubling, and doubling again",
+   "How much hangs on a few months.",
+   "Reckoned from the 4004 of 1971 to 2026."
+  ],
+  [
+   "names",
+   "Three nanometres that are not three",
+   "",
+   ""
+  ],
+  [
+   "table",
+   "The full lists",
+   "426 processors and graphics chips.",
+   ""
+  ]
+ ],
+ "css": [],
+ "find": "Try 4004, Moore, fin, chiplet or Kilby",
+ "made": "The dies on the wafer are drawn far too large; real ones carry hundreds or thousands. The three gates are enlarged many million times.",
+ "read": "29 December 2026; the long lists 22 December 2026",
+ "next": [
+  [
+   "chip-lithography",
+   "Printing Chips with Light"
+  ],
+  [
+   "tech-game-consoles",
+   "Best-Selling Game Consoles"
+  ]
+ ],
+ "data": "tech-transistors-data.js\"></script><script defer src=\"chip-room-data.js",
+ "scene": "room3d-chip.js",
+ "script": "chip-room.js"
+}
