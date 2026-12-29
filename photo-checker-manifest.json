@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T13:49:24.000Z",
+ "generatedAt": "2026-12-29T13:53:59.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19088,
+  "required": 19109,
   "found": 0,
-  "missing": 19088,
+  "missing": 19109,
   "invalid": 0,
   "planned": 0
  },
@@ -256,6 +256,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Cut Paper": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
   "Dimensional Analysis and Unit Conversion Failures": {
    "total": 15,
    "found": 0,
@@ -267,6 +274,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Día de los Muertos: the Day of the Dead": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -239904,6 +239918,279 @@
    "status": "missing",
    "acceptedPaths": [
     "lanternroom-boat.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-two.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "First the children (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-two.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-visit.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Not a sad feast (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-visit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-visit.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-flower.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Twenty petals (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-flower.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-flower.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-bread.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Bread with bones (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-bread.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-bread.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-skull.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "A skull you may eat (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-skull.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-skull.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-photo.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Who is invited? (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-photo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-photo.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-verse.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Rhymes for the living (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-verse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-verse.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-lady.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "The lady with the hat (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-lady.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-lady.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-boats.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Candles across the lake (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-boats.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-boats.jpg"
+   ]
+  },
+  {
+   "path": "muertosroom-kite.jpg",
+   "section": "Día de los Muertos: the Day of the Dead",
+   "subject": "Paper as high as a house (one photograph, this subject only)",
+   "exhibit": "Día de los Muertos: the Day of the Dead",
+   "folder": "(site root)",
+   "filename": "muertosroom-kite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "muertosroom-kite.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-stack.jpg",
+   "section": "Cut Paper",
+   "subject": "Fifty at one blow (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-stack.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-stack.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-bridge.jpg",
+   "section": "Cut Paper",
+   "subject": "What must not fall out (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-bridge.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-bridge.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-fold.jpg",
+   "section": "Cut Paper",
+   "subject": "One cut, eight holes (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-fold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-fold.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-town.jpg",
+   "section": "Cut Paper",
+   "subject": "A town of paper (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-town.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-town.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-air.jpg",
+   "section": "Cut Paper",
+   "subject": "It stands for the wind (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-air.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-air.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-year.jpg",
+   "section": "Cut Paper",
+   "subject": "Not only in November (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-year.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-year.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-bark.jpg",
+   "section": "Cut Paper",
+   "subject": "Paper you beat (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-bark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-bark.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-tax.jpg",
+   "section": "Cut Paper",
+   "subject": "Taxes in paper (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-tax.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-tax.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-lutein.jpg",
+   "section": "Cut Paper",
+   "subject": "Where the orange comes from (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-lutein.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-lutein.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-yolk.jpg",
+   "section": "Cut Paper",
+   "subject": "Flowers for hens (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-yolk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-yolk.jpg"
+   ]
+  },
+  {
+   "path": "papelroom-oil.jpg",
+   "section": "Cut Paper",
+   "subject": "It likes oil, not water (one photograph, this subject only)",
+   "exhibit": "Cut Paper",
+   "folder": "(site root)",
+   "filename": "papelroom-oil.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "papelroom-oil.jpg"
    ]
   },
   {

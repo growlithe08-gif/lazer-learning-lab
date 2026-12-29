@@ -137,6 +137,8 @@ R=[
  (r'^plant-colours\.html','Stirrer of the Vats','brown apron with blue, red and yellow drops and rolled-up sleeves','goggles','#5a4a3a','#d2bc3a','pointer'),
  (r'^obon\.html','Drummer on the Tower','indigo festival coat with a white wave along the hem and a towel round the head','star','#2e4a7a','#ffd8a0','pointer'),
  (r'^lanterns-and-water\.html','Painter of Lanterns','grey work coat with paper strips in the pocket and glue on the fingers','compass','#4a463e','#ffe0a8','pointer'),
+ (r'^dia-de-los-muertos\.html','Lighter of Candles','black jacket with orange flowers on the shoulders and a painted skull on the back','star','#2a2230','#ff9a18','pointer'),
+ (r'^cut-paper\.html','Master of the Chisels','leather apron with six chisels in a row and scraps of paper in the hair','goggles','#5a4030','#e83a7a','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

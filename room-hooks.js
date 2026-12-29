@@ -102,6 +102,7 @@ window.LLL_ROOM_HOOKS = {
 "crt-sprites.html": "How many dots shine at the same time?",
 "culture-culinary.html": "Chilli peppers, tomatoes and potatoes all come from the Americas. How did the world's cuisines meet?",
 "curvature-symmetry.html": "Fold a slice of pizza along its length and the tip stops drooping. What does that have to do with bad world maps?",
+"cut-paper.html": "How do you cut fifty banners at once?",
 "cycle-of-sixty.html": "When do a wheel of ten and a wheel of twelve meet again?",
 "departures.html": "A long-haul flight crosses several time zones. Where would you fly today?",
 "destinations.html": "Schönbrunn Zoo in Vienna opened in 1752 and is the oldest zoo still operating. How do the famous parks, aquariums and zoos compare?",

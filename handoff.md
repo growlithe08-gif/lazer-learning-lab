@@ -184,7 +184,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **142 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **144 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -261,7 +261,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 14 ✅ Mid-Autumn Festival: Chang’e, Hou Yi & the Moon (`mid-autumn-festival.html`) · ✅ Harvest Moons, Ecliptic Tilt & Autumn Moonrise Timing (`harvest-moon.html`)
 - 15 ✅ Holi: the Festival of Colours (`holi.html`) · ✅ Natural Botanical Pigments, Mordants & Dye Chemistry (`plant-colours.html`)
 - 16 ✅ Obon: the Festival of the Ancestors (`obon.html`) · ✅ Traditional Timber Lanterns, Paper Screens & Night-River Optics (`lanterns-and-water.html`)
-- 17 ⬜ Día de los Muertos: the Day of the Dead · ⬜ Cut-Paper Craft, Natural Marigold Pigments & Tiered Altar Geometry
+- 17 ✅ Día de los Muertos: the Day of the Dead (`dia-de-los-muertos.html`) · ✅ Cut-Paper Craft, Natural Marigold Pigments & Tiered Altar Geometry (`cut-paper.html`)
 - 18 ⬜ Hanukkah: the Festival of Lights · ⬜ Olive-Oil Lamps, Wicks & Capillary Flame Physics
 - 19 ⬜ Smithsonian Virtual Museum · ⬜ Open-Access Museum Digitization, 3D Photogrammetry & Provenance Standards
 

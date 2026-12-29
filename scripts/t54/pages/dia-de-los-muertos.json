@@ -1,0 +1,62 @@
+{
+ "p": "mu",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Día de los Muertos: the Day of the Dead",
+ "desc": "An altar with two, three or seven steps, what fire, water, earth and air are for, candles on a lake, kites as high as houses, the lady with the hat and the archive with everything collected about the feast.",
+ "lede": "They are only visiting. What shall we put on the table?",
+ "sections": [
+  [
+   "four",
+   "What does a guest need?",
+   "Fire, water, earth and air.",
+   ""
+  ],
+  [
+   "places",
+   "From lake to sky",
+   "Five places, five ways to spend the night.",
+   ""
+  ],
+  [
+   "archive",
+   "The archive",
+   "The feast, its customs and pictures, with everything we have collected about them.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try bread, kite, flower, skull or lake",
+ "made": "A drawing of an altar as many families build it. No two are alike.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "cut-paper",
+   "Cut Paper"
+  ],
+  [
+   "halloween",
+   "Halloween"
+  ]
+ ],
+ "data": "muertos-room-data.js",
+ "scene": "room3d-muertos.js",
+ "script": "muertos-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"dia-de-los-muertos-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"dia-de-los-muertos-archive\" aria-label=\"Día de los Muertos: the Day of the Dead profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Day_of_the_Dead\" target=\"_blank\" rel=\"noopener noreferrer\">Day of the Dead</a></li><li><a href=\"https://en.wikipedia.org/wiki/Ofrenda\" target=\"_blank\" rel=\"noopener noreferrer\">Ofrenda</a></li><li><a href=\"https://en.wikipedia.org/wiki/La_Calavera_Catrina\" target=\"_blank\" rel=\"noopener noreferrer\">La Calavera Catrina</a></li><li><a href=\"https://en.wikipedia.org/wiki/Coco_(2017_film)\" target=\"_blank\" rel=\"noopener noreferrer\">Coco (2017 film)</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "dia-de-los-muertos-data.js",
+  "lll-rich-archive.js"
+ ]
+}

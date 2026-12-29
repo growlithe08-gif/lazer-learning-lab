@@ -840,6 +840,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A lantern over dark water with an eye that wanders, a lantern that folds, two equal flames, a paper screen and a web of fibres.",
     youWill: ["Look at the river from the bank and from a bridge", "Hang paper in front of a flame", "Make a lantern larger until it is gentle"]
   },
+  "dia-de-los-muertos.html": {
+    wing: 5, title: "Día de los Muertos: the Day of the Dead",
+    summary: "An altar with two, three or seven steps, bread and sugar skulls, a kite as large as a house, boats on a lake and the lady with the hat.",
+    youWill: ["Build an altar and take something away", "Travel from a lake to a sky full of kites", "Open the archive with customs and pictures"]
+  },
+  "cut-paper.html": {
+    wing: 5, title: "Cut Paper",
+    summary: "A bench with a stack of tissue paper, a chisel at work, your own banner with its shadow, bark paper, petals in oil and steps with an eye.",
+    youWill: ["Cut a banner and see it hang in the hall", "Let petals colour oil", "Find out why an altar has steps"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

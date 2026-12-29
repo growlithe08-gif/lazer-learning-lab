@@ -1,0 +1,49 @@
+{
+ "p": "pa",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Cut Paper",
+ "desc": "Cut a banner of your own with five chisels and see it hang in the hall, find out how a stack of fifty sheets saves work, let marigold petals colour oil, and see why an altar has steps.",
+ "lede": "Choose a chisel. The rest is holes.",
+ "sections": [
+  [
+   "stack",
+   "Why fifty at once?",
+   "A hundred banners for one street.",
+   "Banners of one colour were cut together."
+  ],
+  [
+   "oil",
+   "Petals in water and oil",
+   "Where does the colour go?",
+   "A sketch, not a measurement."
+  ],
+  [
+   "sight",
+   "Why an altar has steps",
+   "Four rows, one pair of eyes.",
+   "Worked out for rows 34 cm deep, things 22 cm high and somebody standing 1.5 m in front of them."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try bark, hens, oil, fold or town",
+ "made": "Click on the folded sheet or on the opened one. Your banner stays on this page only; nothing is stored or sent.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "dia-de-los-muertos",
+   "Día de los Muertos: the Day of the Dead"
+  ],
+  [
+   "plant-colours",
+   "Plant Colours"
+  ]
+ ],
+ "data": "papel-room-data.js",
+ "scene": "room3d-muertos.js",
+ "script": "papel-room.js"
+}

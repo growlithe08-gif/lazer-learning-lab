@@ -4113,5 +4113,73 @@
   "news": [
    "Lanterns and Water is new beside it: how strongly water reflects from any angle, waves that draw the light out, and paper that softens a flame. With 9 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "dia-de-los-muertos",
+  "wing": 5,
+  "after": "dia-de-los-muertos",
+  "cast": [
+   "Lighter of Candles",
+   "black jacket with orange flowers on the shoulders and a painted skull on the back",
+   "star",
+   "#2a2230",
+   "#ff9a18",
+   "pointer"
+  ],
+  "title": "Día de los Muertos: the Day of the Dead",
+  "data": "muertos-room-data.js",
+  "script": "muertos-room.js",
+  "var": "LLL_MUERTOSROOM",
+  "slot": "muertosroom",
+  "hook": "What does a guest need who has come such a long way?",
+  "sum": "An altar with two, three or seven steps, bread and sugar skulls, a kite as large as a house, boats on a lake and the lady with the hat.",
+  "will": [
+   "Build an altar and take something away",
+   "Travel from a lake to a sky full of kites",
+   "Open the archive with customs and pictures"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Día de los Muertos has a hall now: an altar with two, three or seven steps, what fire, water, earth and air are for, five places, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "cut-paper",
+  "wing": 5,
+  "after": "dia-de-los-muertos",
+  "cast": [
+   "Master of the Chisels",
+   "leather apron with six chisels in a row and scraps of paper in the hair",
+   "goggles",
+   "#5a4030",
+   "#e83a7a",
+   "pointer"
+  ],
+  "title": "Cut Paper",
+  "data": "papel-room-data.js",
+  "script": "papel-room.js",
+  "var": "LLL_PAPELROOM",
+  "slot": "papelroom",
+  "hook": "How do you cut fifty banners at once?",
+  "sum": "A bench with a stack of tissue paper, a chisel at work, your own banner with its shadow, bark paper, petals in oil and steps with an eye.",
+  "will": [
+   "Cut a banner and see it hang in the hall",
+   "Let petals colour oil",
+   "Find out why an altar has steps"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Cut Paper is new beside it: cut a banner of your own and see it hang in the hall, why fifty sheets are cut at once, petals in water and oil, and why an altar has steps. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Día de los Muertos has a hall now: an altar with two, three or seven steps, what fire, water, earth and air are for, five places, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Cut Paper is new beside it: cut a banner of your own and see it hang in the hall, why fifty sheets are cut at once, petals in water and oil, and why an altar has steps. With 11 cards; models are toy-style and not 1:1 with real life.",
       "Holi has a hall now: eight colours from plants to throw at a wall, nine places on a map, the story of Prahlada, the dates of the next eight years, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Plant Colours is new beside it: four dyes on three fibres with alum and iron, indigo that turns blue in the air, and two baths one after the other. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Obon has a hall now: three dates for one feast, five dances, the five fires over Kyoto minute by minute, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life.",
