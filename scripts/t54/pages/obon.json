@@ -1,0 +1,62 @@
+{
+ "p": "ob",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Obon: the Festival of the Ancestors",
+ "desc": "Three dates for one feast, five dances seen from above, the five fires over Kyoto minute by minute, a horse made from a cucumber and the archive with everything collected about the feast.",
+ "lede": "For a few days they are all at home again.",
+ "sections": [
+  [
+   "dances",
+   "Dancing for the ancestors",
+   "Five dances, seen from above.",
+   "A sketch of how people move, not of the exact steps."
+  ],
+  [
+   "fires",
+   "Five fires over Kyoto",
+   "The evening of 16 August.",
+   "Times as planned; in bad weather they may change. The shapes are simplified; of the two signs 妙 and 法 only the first is drawn."
+  ],
+  [
+   "archive",
+   "The archive",
+   "The feast and its customs, with everything we have collected about them.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try cucumber, river, dance, fire or mother",
+ "made": "Yellow: the date you chose. White discs: full Moons. The date by the Moon is worked out by the page for Japanese time.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "lanterns-and-water",
+   "Lanterns and Water"
+  ],
+  [
+   "holi",
+   "Holi: the Festival of Colours"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"obon-room-data.js",
+ "scene": "room3d-obon.js",
+ "script": "obon-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"obon-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"obon-archive\" aria-label=\"Obon: the Festival of the Ancestors profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Obon\" target=\"_blank\" rel=\"noopener noreferrer\">Obon</a></li><li><a href=\"https://en.wikipedia.org/wiki/Water_lantern\" target=\"_blank\" rel=\"noopener noreferrer\">Water lantern</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "obon-data.js",
+  "lll-rich-archive.js"
+ ]
+}

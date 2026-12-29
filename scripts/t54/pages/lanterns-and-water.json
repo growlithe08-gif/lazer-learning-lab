@@ -1,0 +1,49 @@
+{
+ "p": "la",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Lanterns and Water",
+ "desc": "Why a river shines when you look along it and is dark from a bridge, why a light on small waves grows long, how paper turns a flame into a glow, and why large lanterns do not dazzle.",
+ "lede": "One light above the water. How many below?",
+ "sections": [
+  [
+   "curve",
+   "From dark to mirror",
+   "How much light water throws back.",
+   "For light of no particular direction of vibration and a smooth surface."
+  ],
+  [
+   "paper",
+   "Through the paper",
+   "From a flame to a glow.",
+   "A sketch, not a measurement."
+  ],
+  [
+   "size",
+   "The larger, the gentler",
+   "One candle in lanterns of different sizes.",
+   "Worked out for a flame about one centimetre wide and three high, and paper that lets 70 per cent of the light through."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try water, paper, bamboo, screen or shadow",
+ "made": "The brightness of the reflections is worked out with Fresnel’s equations. The waves are a sketch.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "obon",
+   "Obon: the Festival of the Ancestors"
+  ],
+  [
+   "mid-autumn-festival",
+   "Mid-Autumn Festival"
+  ]
+ ],
+ "data": "lantern-room-data.js",
+ "scene": "room3d-obon.js",
+ "script": "lantern-room.js"
+}

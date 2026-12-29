@@ -1,0 +1,43 @@
+{
+ "p": "dy",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Plant Colours",
+ "desc": "Madder, weld, turmeric and indigo on cotton, silk and wool: why most dyes need a metal salt, why blue comes from the air, how yellow and blue become green, and the accident of 1856.",
+ "lede": "The same pot, three fibres, three different colours.",
+ "sections": [
+  [
+   "air",
+   "Blue comes from the air",
+   "Take the cloth out and wait.",
+   "A sketch: how fast it goes depends on the cloth and the vat."
+  ],
+  [
+   "twice",
+   "Two baths",
+   "One colour on top of another.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try blue, iron, root, wool or 1856",
+ "made": "The shades follow a simple rule: alum makes them brighter, iron darker, cotton takes less than silk and wool. They are not measured. Please leave metal salts to people who know how to handle them.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "holi",
+   "Holi: the Festival of Colours"
+  ],
+  [
+   "turning-points",
+   "The Turning Points of the Year"
+  ]
+ ],
+ "data": "dye-room-data.js",
+ "scene": "room3d-holi.js",
+ "script": "dye-room.js"
+}

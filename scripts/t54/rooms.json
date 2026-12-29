@@ -3977,5 +3977,141 @@
   "news": [
    "Harvest Moon and Moonrise is new beside it: moonrise on seven evenings at any latitude, the whole year, eight cities and the Moon illusion to test. With 9 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "holi",
+  "wing": 5,
+  "after": "holi",
+  "cast": [
+   "Thrower of Colours",
+   "white shirt with splashes in eight colours and a small brass squirt",
+   "scarf",
+   "#f0e8dc",
+   "#e8641e",
+   "pointer"
+  ],
+  "title": "Holi: the Festival of Colours",
+  "data": "holi-room-data.js",
+  "script": "holi-room.js",
+  "var": "LLL_HOLIROOM",
+  "slot": "holiroom",
+  "hook": "What gives the powder its colour?",
+  "sum": "A brass table with eight heaps of colour, a fire, sticks and shields, a swing with flowers and a drum beside a squirt.",
+  "will": [
+   "Throw eight plant colours at a white wall",
+   "Travel to nine places on the map",
+   "Open the archive with stories and customs"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Holi has a hall now: eight colours from plants to throw at a wall, nine places on a map, the story of Prahlada, the dates of the next eight years, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "plant-colours",
+  "wing": 5,
+  "after": "holi",
+  "cast": [
+   "Stirrer of the Vats",
+   "brown apron with blue, red and yellow drops and rolled-up sleeves",
+   "goggles",
+   "#5a4a3a",
+   "#d2bc3a",
+   "pointer"
+  ],
+  "title": "Plant Colours",
+  "data": "dye-room-data.js",
+  "script": "dye-room.js",
+  "var": "LLL_DYEROOM",
+  "slot": "dyeroom",
+  "hook": "Why does the cloth turn blue only in the air?",
+  "sum": "Three copper vats under a rack with skeins, a cloth that changes colour, four dye plants, a molecule that holds on to metal and a bottle from 1856.",
+  "will": [
+   "Dye cotton, silk and wool with four plants",
+   "Take a cloth out of the vat and wait",
+   "Make green out of yellow and blue"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Plant Colours is new beside it: four dyes on three fibres with alum and iron, indigo that turns blue in the air, and two baths one after the other. With 10 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "obon",
+  "wing": 5,
+  "after": "obon",
+  "cast": [
+   "Drummer on the Tower",
+   "indigo festival coat with a white wave along the hem and a towel round the head",
+   "star",
+   "#2e4a7a",
+   "#ffd8a0",
+   "pointer"
+  ],
+  "title": "Obon: the Festival of the Ancestors",
+  "data": "obon-room-data.js",
+  "script": "obon-room.js",
+  "var": "LLL_OBONROOM",
+  "slot": "obonroom",
+  "hook": "Why does a cucumber turn into a horse?",
+  "sum": "A drum tower with lanterns and twenty dancers, an altar with a cucumber horse, five fires on the hills, a river of lights and a fire at the gate.",
+  "will": [
+   "Watch five dances from above",
+   "Light the hills of Kyoto minute by minute",
+   "Compare three dates for one feast"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Obon has a hall now: three dates for one feast, five dances, the five fires over Kyoto minute by minute, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "lanterns-and-water",
+  "wing": 5,
+  "after": "obon",
+  "cast": [
+   "Painter of Lanterns",
+   "grey work coat with paper strips in the pocket and glue on the fingers",
+   "compass",
+   "#4a463e",
+   "#ffe0a8",
+   "pointer"
+  ],
+  "title": "Lanterns and Water",
+  "data": "lantern-room-data.js",
+  "script": "lantern-room.js",
+  "var": "LLL_LANTERNROOM",
+  "slot": "lanternroom",
+  "hook": "Why does the river shine only when you stand low?",
+  "sum": "A lantern over dark water with an eye that wanders, a lantern that folds, two equal flames, a paper screen and a web of fibres.",
+  "will": [
+   "Look at the river from the bank and from a bridge",
+   "Hang paper in front of a flame",
+   "Make a lantern larger until it is gentle"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Lanterns and Water is new beside it: how strongly water reflects from any angle, waves that draw the light out, and paper that softens a flame. With 9 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

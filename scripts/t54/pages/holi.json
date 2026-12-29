@@ -1,0 +1,68 @@
+{
+ "p": "hl",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Holi: the Festival of Colours",
+ "desc": "Eight colours from plants to throw at a white wall, nine places on a map, the story of Prahlada step by step, the dates of the next eight years and the archive with everything collected about the feast.",
+ "lede": "First a fire. Next morning nobody stays clean.",
+ "sections": [
+  [
+   "map",
+   "From place to place",
+   "Sticks, swings, mock fights and dancing by moonlight.",
+   "A map without borders; it shows only roughly where a place lies."
+  ],
+  [
+   "story",
+   "No rule broken",
+   "The king who could not be killed.",
+   "Retold in our own words from the version in the Bhagavata Purana."
+  ],
+  [
+   "dates",
+   "When is it?",
+   "The fire on the evening of the full Moon, the colours next morning.",
+   "Worked out by the page for India. From place to place it can be a day earlier or later."
+  ],
+  [
+   "archive",
+   "The archive",
+   "The feast, its stories and customs, with everything we have collected about them.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try fire, sticks, tree, sweet or Krishna",
+ "made": "Click on the wall to throw where you like. The shades are only an idea of what the plants give.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "plant-colours",
+   "Plant Colours"
+  ],
+  [
+   "mid-autumn-festival",
+   "Mid-Autumn Festival"
+  ]
+ ],
+ "data": "sky-dates.js\"></script><script defer src=\"country-shapes-data.js\"></script><script defer src=\"holi-room-data.js",
+ "scene": "room3d-holi.js",
+ "script": "holi-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"holi-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"holi-archive\" aria-label=\"Holi: the Festival of Colours profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Holi\" target=\"_blank\" rel=\"noopener noreferrer\">Holi</a></li><li><a href=\"https://en.wikipedia.org/wiki/Holika\" target=\"_blank\" rel=\"noopener noreferrer\">Holika</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "holi-data.js",
+  "lll-rich-archive.js"
+ ]
+}

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T13:28:00.000Z",
+ "generatedAt": "2026-12-29T13:49:24.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19049,
+  "required": 19088,
   "found": 0,
-  "missing": 19049,
+  "missing": 19088,
   "invalid": 0,
   "planned": 0
  },
@@ -473,6 +473,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Holi: the Festival of Colours": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "How Animals Move": {
    "total": 21,
    "found": 0,
@@ -526,6 +533,13 @@
    "total": 11,
    "found": 0,
    "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Lanterns and Water": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -683,6 +697,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Obon: the Festival of the Ancestors": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Orbital Mechanics and Hohmann Transfers": {
    "total": 12,
    "found": 0,
@@ -743,6 +764,13 @@
    "total": 11,
    "found": 0,
    "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Plant Colours": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -239369,6 +239397,513 @@
    "status": "missing",
    "acceptedPaths": [
     "moonriseroom-hunter.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-night.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "First comes the fire (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-night.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-night.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-day.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "Nobody stays clean (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-day.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-day.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-krishna.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "Will she like me? (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-krishna.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-krishna.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-kama.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "The god of love burns (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-kama.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-kama.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-sticks.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "Men, take cover! (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-sticks.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-sticks.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-hola.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "A feast for the brave (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-hola.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-hola.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-moonlight.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "Hand in hand under the Moon (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-moonlight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-moonlight.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-tree.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "A tree on fire (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-tree.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-tree.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-care.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "Not every powder is good (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-care.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-care.jpg"
+   ]
+  },
+  {
+   "path": "holiroom-sweet.jpg",
+   "section": "Holi: the Festival of Colours",
+   "subject": "And then something sweet (one photograph, this subject only)",
+   "exhibit": "Holi: the Festival of Colours",
+   "folder": "(site root)",
+   "filename": "holiroom-sweet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "holiroom-sweet.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-bite.jpg",
+   "section": "Plant Colours",
+   "subject": "A salt that bites (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-bite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-bite.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-iron.jpg",
+   "section": "Plant Colours",
+   "subject": "Alum laughs, iron weeps (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-iron.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-iron.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-fibre.jpg",
+   "section": "Plant Colours",
+   "subject": "Cotton is hard to please (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-fibre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-fibre.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-vat.jpg",
+   "section": "Plant Colours",
+   "subject": "Blue comes from the air (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-vat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-vat.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-madder.jpg",
+   "section": "Plant Colours",
+   "subject": "Red from the ground (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-madder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-madder.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-weld.jpg",
+   "section": "Plant Colours",
+   "subject": "The brightest yellow (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-weld.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-weld.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-woad.jpg",
+   "section": "Plant Colours",
+   "subject": "Death to indigo! (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-woad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-woad.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-turmeric.jpg",
+   "section": "Plant Colours",
+   "subject": "Yellow, but shy of light (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-turmeric.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-turmeric.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-mauve.jpg",
+   "section": "Plant Colours",
+   "subject": "A mistake that sold well (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-mauve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-mauve.jpg"
+   ]
+  },
+  {
+   "path": "dyeroom-same.jpg",
+   "section": "Plant Colours",
+   "subject": "Red without a root (one photograph, this subject only)",
+   "exhibit": "Plant Colours",
+   "folder": "(site root)",
+   "filename": "dyeroom-same.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "dyeroom-same.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-mother.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "A son looks for his mother (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-mother.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-mother.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-older.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Older than the temples (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-older.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-older.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-word.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "What does Obon mean? (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-word.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-word.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-horse.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Fast there, slowly back (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-horse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-horse.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-gate.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Here we are! (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-gate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-gate.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-grave.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Everybody travels home (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-grave.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-grave.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-five.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "A letter as large as a hill (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-five.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-river.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Lights on the river (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-river.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-river.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-fools.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Better a dancing fool (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-fools.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-fools.jpg"
+   ]
+  },
+  {
+   "path": "obonroom-abroad.jpg",
+   "section": "Obon: the Festival of the Ancestors",
+   "subject": "Also in São Paulo and Honolulu (one photograph, this subject only)",
+   "exhibit": "Obon: the Festival of the Ancestors",
+   "folder": "(site root)",
+   "filename": "obonroom-abroad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "obonroom-abroad.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-mirror.jpg",
+   "section": "Lanterns and Water",
+   "subject": "A mirror, if you look low (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-mirror.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-mirror.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-streak.jpg",
+   "section": "Lanterns and Water",
+   "subject": "Why the light grows long (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-streak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-streak.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-glass.jpg",
+   "section": "Lanterns and Water",
+   "subject": "Windows do it, too (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-glass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-glass.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-washi.jpg",
+   "section": "Lanterns and Water",
+   "subject": "Paper that lasts a thousand years (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-washi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-washi.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-soft.jpg",
+   "section": "Lanterns and Water",
+   "subject": "A flame becomes a glow (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-soft.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-soft.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-shoji.jpg",
+   "section": "Lanterns and Water",
+   "subject": "A wall of paper (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-shoji.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-shoji.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-fold.jpg",
+   "section": "Lanterns and Water",
+   "subject": "Flat as a plate (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-fold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-fold.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-large.jpg",
+   "section": "Lanterns and Water",
+   "subject": "Large lamps are gentle (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-large.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-large.jpg"
+   ]
+  },
+  {
+   "path": "lanternroom-boat.jpg",
+   "section": "Lanterns and Water",
+   "subject": "A lantern goes on a journey (one photograph, this subject only)",
+   "exhibit": "Lanterns and Water",
+   "folder": "(site root)",
+   "filename": "lanternroom-boat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lanternroom-boat.jpg"
    ]
   },
   {

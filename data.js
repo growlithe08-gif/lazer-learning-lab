@@ -3631,6 +3631,10 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Holi has a hall now: eight colours from plants to throw at a wall, nine places on a map, the story of Prahlada, the dates of the next eight years, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Plant Colours is new beside it: four dyes on three fibres with alum and iron, indigo that turns blue in the air, and two baths one after the other. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Obon has a hall now: three dates for one feast, five dances, the five fires over Kyoto minute by minute, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life.",
+      "Lanterns and Water is new beside it: how strongly water reflects from any angle, waves that draw the light out, and paper that softens a flame. With 9 cards; models are toy-style and not 1:1 with real life.",
       "Lunar New Year has a hall now: the animal of any birthday, New Year in three countries for every year, fifteen days of feasting, and the archive as before. With 11 cards; models are toy-style and not 1:1 with real life.",
       "The Cycle of Sixty is new beside it: the sign of any year and any day, two wheels to turn, and why half of all pairs never come up. With 8 cards; models are toy-style and not 1:1 with real life.",
       "The Mid-Autumn Festival has a hall now: the date and the exact full Moon for 61 years, six lands side by side, three tellings of Chang’e, and the archive as before. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",

@@ -820,6 +820,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A little world with a slanting path of seven Moons, a field by moonlight, two equal Moons between rails and a tilted orbit.",
     youWill: ["Set your latitude and watch seven evenings", "Compare eight cities", "Test your eyes with two Moons"]
   },
+  "holi.html": {
+    wing: 5, title: "Holi: the Festival of Colours",
+    summary: "A brass table with eight heaps of colour, a fire, sticks and shields, a swing with flowers and a drum beside a squirt.",
+    youWill: ["Throw eight plant colours at a white wall", "Travel to nine places on the map", "Open the archive with stories and customs"]
+  },
+  "plant-colours.html": {
+    wing: 5, title: "Plant Colours",
+    summary: "Three copper vats under a rack with skeins, a cloth that changes colour, four dye plants, a molecule that holds on to metal and a bottle from 1856.",
+    youWill: ["Dye cotton, silk and wool with four plants", "Take a cloth out of the vat and wait", "Make green out of yellow and blue"]
+  },
+  "obon.html": {
+    wing: 5, title: "Obon: the Festival of the Ancestors",
+    summary: "A drum tower with lanterns and twenty dancers, an altar with a cucumber horse, five fires on the hills, a river of lights and a fire at the gate.",
+    youWill: ["Watch five dances from above", "Light the hills of Kyoto minute by minute", "Compare three dates for one feast"]
+  },
+  "lanterns-and-water.html": {
+    wing: 5, title: "Lanterns and Water",
+    summary: "A lantern over dark water with an eye that wanders, a lantern that folds, two equal flames, a paper screen and a web of fibres.",
+    youWill: ["Look at the river from the bank and from a bridge", "Hang paper in front of a flame", "Make a lantern larger until it is gentle"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
