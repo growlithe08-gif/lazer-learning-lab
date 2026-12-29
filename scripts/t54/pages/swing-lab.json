@@ -1,0 +1,47 @@
+{
+ "p": "sw",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Swing Laboratory",
+ "desc": "Swing a cricket ball with speed, seam and age, work out a fair target after the rain, and turn it on a cracked pitch.",
+ "lede": "Why does somebody rub a ball on his trousers all day long?",
+ "sections": [
+  [
+   "rain",
+   "A fair target after the rain",
+   "Fewer overs, but the same players.",
+   "The table for “by resources” is a simple one of our own. The real one is larger and is kept up to date by experts."
+  ],
+  [
+   "turn",
+   "Turning on old ground",
+   "Spin needs something to hold on to.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try trousers, rain, sand, cracks or 800",
+ "made": "How far a ball swings is worked out with rounded values of our own. In real life the weather and the ball itself play a part, too.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "cricket",
+   "Cricket"
+  ],
+  [
+   "pitch-lab",
+   "The Pitch Laboratory"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-sw.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab2.js\"></script><script defer src=\"lab-room2.js",
+ "script": "lab-room.js"
+}

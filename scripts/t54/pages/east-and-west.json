@@ -1,0 +1,43 @@
+{
+ "p": "ew",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "East, West and Heat",
+ "desc": "Which flag flies at which heat, how many kilometres two halves save, and who has a short way to the final.",
+ "lede": "Forty degrees can be better than thirty-one.",
+ "sections": [
+  [
+   "fly",
+   "How far do you fly?",
+   "Your own half, or all of Asia.",
+   "Six towns in the west and six in the east."
+  ],
+  [
+   "final",
+   "Where should the final be?",
+   "One match, two crowds of fans.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try sock, flag, jungle, wind or 47",
+ "made": "The heat number is a well-known estimate for a sunny day with little wind. A real measurement on the spot is better. Follow the rules of your own club and country, not this page.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "afc-champions-league",
+   "AFC Champions League Elite"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ew.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"lab-room3.js",
+ "script": "lab-room.js"
+}

@@ -3631,6 +3631,18 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Athlete Registry has a hall now: birthdays by month for thirteen sports, how big each drawer is, and who stands in two of them. The register has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "One Name, Many People is new: twelve names in many languages, which part is the family name, and how many people share one. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "One Table for Thirty-Six is new: a draw from four bowls, a season by chance, how many points you need, and the old rule for goals away from home. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Two Legs and Tired Legs is new: how tired legs get between two matches, what a lead is worth, and how long a penalty shoot-out lasts. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "Long Trips to Short Matches is new: distances between eleven football towns, the body clock, and how five years become one number. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "East, West and Heat is new: which flag flies at which heat, how many kilometres two halves save, and who has a short way to the final. With 8 cards; models are toy-style and not 1:1 with real life.",
+      "The Swing Laboratory is new: swinging a cricket ball, a fair target after the rain, and spin on a worn pitch. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "The Punch Laboratory is new: what a glove does to a blow, three cards for one fight, and how often judges agree. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "The Ring Laboratory is new: what lies under a wrestling ring, why a flat fall hurts less, and how loud the hall gets. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "The Lever Laboratory is new: a beam with a weight, how to stand firmly, and how judges in the cage decide. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "The Turf Laboratory is new: how far a hockey ball rolls on three grounds, how bent a stick may be, and flinging instead of hitting. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Thin Air is new: a free kick by the sea and high in the Andes, what is in one breath, and where tea boils too early. With 8 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Tennis has a hall now: every winner of the four great tournaments as a growing tower, men and women, and how long a match must be. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life.",
       "Cricket has a hall now: World Cups for men and women as growing towers, and how rare it is to win every match. The archive has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
       "World Boxing Championship has a hall now: how long the champions of eight weights stayed at the top, as growing towers. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life.",

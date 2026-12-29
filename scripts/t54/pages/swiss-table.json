@@ -1,0 +1,43 @@
+{
+ "p": "st",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "One Table for Thirty-Six",
+ "desc": "Draw eight opponents from four bowls, play a season by chance, find out how many points you need, and compare two rules for goals away from home.",
+ "lede": "Eight matches, and then the first eight are through.",
+ "sections": [
+  [
+   "cut",
+   "How many points do I need?",
+   "Sixty seasons, played by chance.",
+   "The clubs differ as much as you have chosen above when the page was opened: a little."
+  ],
+  [
+   "away",
+   "A goal away from home",
+   "Two matches, two rules.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try chess, bowl, abroad, 24 or 1934",
+ "made": "The clubs have no names here, and every result is thrown by chance. These are not real results, forecasts or betting advice. The real draw has more rules, for example about clubs from the same country.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "champions-league",
+   "UEFA Champions League"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ss.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"lab-room3.js",
+ "script": "lab-room.js"
+}

@@ -1,0 +1,43 @@
+{
+ "p": "nm",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "One Name, Many People",
+ "desc": "Twelve names in many languages, which part is the family name, and how many sportspeople share one name.",
+ "lede": "Novaks Džokovičs is not a typing mistake.",
+ "sections": [
+  [
+   "order",
+   "Which part is the family name?",
+   "It depends on where you are.",
+   ""
+  ],
+  [
+   "same",
+   "All called the same",
+   "One dot for each person, by year of birth.",
+   "Counted from our Athlete Registry. People without a known year are only in the number, not in the picture."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Latvia, father, sixteen, stamp or Q5812",
+ "made": "The spellings were read from Wikidata on 29 December 2026. People there write them, so now and then one may be wrong.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "athlete-registry",
+   "Athlete Registry"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "registry-facts.js\"></script><script defer src=\"lab-room-nm.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab3.js\"></script><script defer src=\"lab-room3.js",
+ "script": "lab-room.js"
+}

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T19:15:41.000Z",
+ "generatedAt": "2026-12-29T19:47:22.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19510,
+  "required": 19606,
   "found": 0,
-  "missing": 19510,
+  "missing": 19606,
   "invalid": 0,
   "planned": 0
  },
@@ -85,6 +85,13 @@
    "total": 29,
    "found": 0,
    "missing": 29,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Athlete Registry": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -337,6 +344,13 @@
    "total": 10,
    "found": 0,
    "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
+  "East, West and Heat": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -718,6 +732,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Long Trips to Short Matches": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Lunar New Year and the Twelve Animals": {
    "total": 11,
    "found": 0,
@@ -876,6 +897,20 @@
    "total": 10,
    "found": 0,
    "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
+  "One Name, Many People": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "One Table for Thirty-Six": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1278,6 +1313,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Lever Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Lost Worlds": {
    "total": 16,
    "found": 0,
@@ -1320,6 +1362,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Punch Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Referee and Officials Room": {
    "total": 24,
    "found": 0,
@@ -1328,6 +1377,13 @@
    "planned": 0
   },
   "The Research Desk": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Ring Laboratory": {
    "total": 8,
    "found": 0,
    "missing": 8,
@@ -1355,10 +1411,24 @@
    "invalid": 0,
    "planned": 0
   },
+  "The Swing Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Testing Effect": {
    "total": 7,
    "found": 0,
    "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Turf Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1380,6 +1450,13 @@
    "total": 30,
    "found": 0,
    "missing": 30,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Thin Air": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1408,6 +1485,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Two Legs and Tired Legs": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -245712,6 +245796,1254 @@
    "status": "missing",
    "acceptedPaths": [
     "leagueax-final.jpg"
+   ]
+  },
+  {
+   "path": "labsw-swing.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "One side shiny, one side rough (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-swing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-swing.jpg"
+   ]
+  },
+  {
+   "path": "labsw-reverse.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "The other way round (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-reverse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-reverse.jpg"
+   ]
+  },
+  {
+   "path": "labsw-one.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "Twenty-one runs from one ball (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-one.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-one.jpg"
+   ]
+  },
+  {
+   "path": "labsw-two.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "Two mathematicians and the rain (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-two.jpg"
+   ]
+  },
+  {
+   "path": "labsw-seams.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "Six rows of stitches (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-seams.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-seams.jpg"
+   ]
+  },
+  {
+   "path": "labsw-murali.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "Eight hundred (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-murali.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-murali.jpg"
+   ]
+  },
+  {
+   "path": "labsw-sand.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "Sandpaper in the pocket (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-sand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-sand.jpg"
+   ]
+  },
+  {
+   "path": "labsw-day5.jpg",
+   "section": "The Swing Laboratory",
+   "subject": "The ground grows old (one photograph, this subject only)",
+   "exhibit": "The Swing Laboratory",
+   "folder": "(site root)",
+   "filename": "labsw-day5.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labsw-day5.jpg"
+   ]
+  },
+  {
+   "path": "labpb-pad.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "Long instead of hard (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-pad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-pad.jpg"
+   ]
+  },
+  {
+   "path": "labpb-hand.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "It is mainly for the hand (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-hand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-hand.jpg"
+   ]
+  },
+  {
+   "path": "labpb-cestus.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "Straps with metal (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-cestus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-cestus.jpg"
+   ]
+  },
+  {
+   "path": "labpb-broughton.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "The first rules (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-broughton.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-broughton.jpg"
+   ]
+  },
+  {
+   "path": "labpb-ten.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "Ten to nine (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-ten.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-ten.jpg"
+   ]
+  },
+  {
+   "path": "labpb-split.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "Three people, one fight (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-split.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-split.jpg"
+   ]
+  },
+  {
+   "path": "labpb-chain.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "It begins in the big toe (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-chain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-chain.jpg"
+   ]
+  },
+  {
+   "path": "labpb-head.jpg",
+   "section": "The Punch Laboratory",
+   "subject": "What no glove can stop (one photograph, this subject only)",
+   "exhibit": "The Punch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpb-head.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpb-head.jpg"
+   ]
+  },
+  {
+   "path": "labrg-under.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "What is under the cloth? (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-under.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-under.jpg"
+   ]
+  },
+  {
+   "path": "labrg-ropes.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "One rope fewer (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-ropes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-ropes.jpg"
+   ]
+  },
+  {
+   "path": "labrg-fall.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "Falling is learned first (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-fall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-fall.jpg"
+   ]
+  },
+  {
+   "path": "labrg-nails.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "The bed of nails (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-nails.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-nails.jpg"
+   ]
+  },
+  {
+   "path": "labrg-kayfabe.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "A secret word (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-kayfabe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-kayfabe.jpg"
+   ]
+  },
+  {
+   "path": "labrg-santo.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "The silver mask (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-santo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-santo.jpg"
+   ]
+  },
+  {
+   "path": "labrg-heat.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "How a story goes (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-heat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-heat.jpg"
+   ]
+  },
+  {
+   "path": "labrg-andre.jpg",
+   "section": "The Ring Laboratory",
+   "subject": "The giant (one photograph, this subject only)",
+   "exhibit": "The Ring Laboratory",
+   "folder": "(site root)",
+   "filename": "labrg-andre.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labrg-andre.jpg"
+   ]
+  },
+  {
+   "path": "lablv-earth.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Give me a place to stand (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-earth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-earth.jpg"
+   ]
+  },
+  {
+   "path": "lablv-nut.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "The nutcracker (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-nut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-nut.jpg"
+   ]
+  },
+  {
+   "path": "lablv-door.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Why is the handle at the edge? (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-door.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-door.jpg"
+   ]
+  },
+  {
+   "path": "lablv-arm.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Your arm, a bad lever (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-arm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-arm.jpg"
+   ]
+  },
+  {
+   "path": "lablv-judo.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Little force, much effect (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-judo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-judo.jpg"
+   ]
+  },
+  {
+   "path": "lablv-low.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Low and wide (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-low.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-low.jpg"
+   ]
+  },
+  {
+   "path": "lablv-tap.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "Two taps (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-tap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-tap.jpg"
+   ]
+  },
+  {
+   "path": "lablv-order.jpg",
+   "section": "The Lever Laboratory",
+   "subject": "One after the other (one photograph, this subject only)",
+   "exhibit": "The Lever Laboratory",
+   "folder": "(site root)",
+   "filename": "lablv-order.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablv-order.jpg"
+   ]
+  },
+  {
+   "path": "labtf-dome.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Grass that did not want to grow (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-dome.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-dome.jpg"
+   ]
+  },
+  {
+   "path": "labtf-grass.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "What was wrong with the meadow (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-grass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-grass.jpg"
+   ]
+  },
+  {
+   "path": "labtf-wet.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Why it has to be wet (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-wet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-wet.jpg"
+   ]
+  },
+  {
+   "path": "labtf-knee.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "And because of the knees (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-knee.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-knee.jpg"
+   ]
+  },
+  {
+   "path": "labtf-bow.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Bent, but not too much (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-bow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-bow.jpg"
+   ]
+  },
+  {
+   "path": "labtf-drag.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Fling it, do not hit it (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-drag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-drag.jpg"
+   ]
+  },
+  {
+   "path": "labtf-corner.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Five in the goal, all others out (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-corner.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-corner.jpg"
+   ]
+  },
+  {
+   "path": "labtf-shoot.jpg",
+   "section": "The Turf Laboratory",
+   "subject": "Eight seconds, alone (one photograph, this subject only)",
+   "exhibit": "The Turf Laboratory",
+   "folder": "(site root)",
+   "filename": "labtf-shoot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtf-shoot.jpg"
+   ]
+  },
+  {
+   "path": "labta-lapaz.jpg",
+   "section": "Thin Air",
+   "subject": "Two thirds of a breath (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-lapaz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-lapaz.jpg"
+   ]
+  },
+  {
+   "path": "labta-beamon.jpg",
+   "section": "Thin Air",
+   "subject": "8.90 metres (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-beamon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-beamon.jpg"
+   ]
+  },
+  {
+   "path": "labta-kettle.jpg",
+   "section": "Thin Air",
+   "subject": "Tea that never gets hot (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-kettle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-kettle.jpg"
+   ]
+  },
+  {
+   "path": "labta-sick.jpg",
+   "section": "Thin Air",
+   "subject": "A headache from the mountain (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-sick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-sick.jpg"
+   ]
+  },
+  {
+   "path": "labta-born.jpg",
+   "section": "Thin Air",
+   "subject": "Two ways to live up there (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-born.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-born.jpg"
+   ]
+  },
+  {
+   "path": "labta-blood.jpg",
+   "section": "Thin Air",
+   "subject": "More red cells (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-blood.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-blood.jpg"
+   ]
+  },
+  {
+   "path": "labta-ball.jpg",
+   "section": "Thin Air",
+   "subject": "The ball does not want to curve (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-ball.jpg"
+   ]
+  },
+  {
+   "path": "labta-everest.jpg",
+   "section": "Thin Air",
+   "subject": "A third (one photograph, this subject only)",
+   "exhibit": "Thin Air",
+   "folder": "(site root)",
+   "filename": "labta-everest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labta-everest.jpg"
+   ]
+  },
+  {
+   "path": "labre-january.jpg",
+   "section": "Athlete Registry",
+   "subject": "Born in January, luck in sport (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-january.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-january.jpg"
+   ]
+  },
+  {
+   "path": "labre-both.jpg",
+   "section": "Athlete Registry",
+   "subject": "Champion on two wheels and on four (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-both.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-both.jpg"
+   ]
+  },
+  {
+   "path": "labre-smith.jpg",
+   "section": "Athlete Registry",
+   "subject": "Sixteen times John Smith (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-smith.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-smith.jpg"
+   ]
+  },
+  {
+   "path": "labre-johns.jpg",
+   "section": "Athlete Registry",
+   "subject": "The most common first name (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-johns.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-johns.jpg"
+   ]
+  },
+  {
+   "path": "labre-women.jpg",
+   "section": "Athlete Registry",
+   "subject": "Who is missing? (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-women.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-women.jpg"
+   ]
+  },
+  {
+   "path": "labre-gaps.jpg",
+   "section": "Athlete Registry",
+   "subject": "Twenty thousand without a birthday (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-gaps.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-gaps.jpg"
+   ]
+  },
+  {
+   "path": "labre-jano.jpg",
+   "section": "Athlete Registry",
+   "subject": "The best student, and then baseball (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-jano.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-jano.jpg"
+   ]
+  },
+  {
+   "path": "labre-few.jpg",
+   "section": "Athlete Registry",
+   "subject": "The smallest big drawer (one photograph, this subject only)",
+   "exhibit": "Athlete Registry",
+   "folder": "(site root)",
+   "filename": "labre-few.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labre-few.jpg"
+   ]
+  },
+  {
+   "path": "labnm-novak.jpg",
+   "section": "One Name, Many People",
+   "subject": "Novaks Džokovičs (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-novak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-novak.jpg"
+   ]
+  },
+  {
+   "path": "labnm-father.jpg",
+   "section": "One Name, Many People",
+   "subject": "My father is called Jón (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-father.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-father.jpg"
+   ]
+  },
+  {
+   "path": "labnm-two.jpg",
+   "section": "One Name, Many People",
+   "subject": "Two mothers, two fathers (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-two.jpg"
+   ]
+  },
+  {
+   "path": "labnm-first.jpg",
+   "section": "One Name, Many People",
+   "subject": "First comes the family (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-first.jpg"
+   ]
+  },
+  {
+   "path": "labnm-letters.jpg",
+   "section": "One Name, Many People",
+   "subject": "One sign, three spellings (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-letters.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-letters.jpg"
+   ]
+  },
+  {
+   "path": "labnm-q.jpg",
+   "section": "One Name, Many People",
+   "subject": "A number instead of a name (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-q.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-q.jpg"
+   ]
+  },
+  {
+   "path": "labnm-viaf.jpg",
+   "section": "One Name, Many People",
+   "subject": "Libraries hold hands (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-viaf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-viaf.jpg"
+   ]
+  },
+  {
+   "path": "labnm-orcid.jpg",
+   "section": "One Name, Many People",
+   "subject": "Sixteen digits for researchers (one photograph, this subject only)",
+   "exhibit": "One Name, Many People",
+   "folder": "(site root)",
+   "filename": "labnm-orcid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labnm-orcid.jpg"
+   ]
+  },
+  {
+   "path": "labst-swiss.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "It was invented for chess (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-swiss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-swiss.jpg"
+   ]
+  },
+  {
+   "path": "labst-eight.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "Eight matches, eight strangers (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-eight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-eight.jpg"
+   ]
+  },
+  {
+   "path": "labst-pots.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "Four bowls (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-pots.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-pots.jpg"
+   ]
+  },
+  {
+   "path": "labst-cut.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "8, 24, 36 (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-cut.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-cut.jpg"
+   ]
+  },
+  {
+   "path": "labst-away.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "A goal abroad counted double (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-away.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-away.jpg"
+   ]
+  },
+  {
+   "path": "labst-coef.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "Points for the past (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-coef.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-coef.jpg"
+   ]
+  },
+  {
+   "path": "labst-excuse.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "Fifty-six years of quarrel (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-excuse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-excuse.jpg"
+   ]
+  },
+  {
+   "path": "labst-idea.jpg",
+   "section": "One Table for Thirty-Six",
+   "subject": "One man wanted it already in 1934 (one photograph, this subject only)",
+   "exhibit": "One Table for Thirty-Six",
+   "folder": "(site root)",
+   "filename": "labst-idea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labst-idea.jpg"
+   ]
+  },
+  {
+   "path": "labtl-days.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Three days are short (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-days.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-days.jpg"
+   ]
+  },
+  {
+   "path": "labtl-sugar.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "The tank is empty (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-sugar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-sugar.jpg"
+   ]
+  },
+  {
+   "path": "labtl-bench.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "For eighty years nobody was swapped (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-bench.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-bench.jpg"
+   ]
+  },
+  {
+   "path": "labtl-extra.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Fifteen and fifteen (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-extra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-extra.jpg"
+   ]
+  },
+  {
+   "path": "labtl-coin.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Heads or tails (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-coin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-coin.jpg"
+   ]
+  },
+  {
+   "path": "labtl-pens.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Five each, then one each (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-pens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-pens.jpg"
+   ]
+  },
+  {
+   "path": "labtl-home.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Once here, once there (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-home.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-home.jpg"
+   ]
+  },
+  {
+   "path": "labtl-rotate.jpg",
+   "section": "Two Legs and Tired Legs",
+   "subject": "Two teams in one club (one photograph, this subject only)",
+   "exhibit": "Two Legs and Tired Legs",
+   "folder": "(site root)",
+   "filename": "labtl-rotate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labtl-rotate.jpg"
+   ]
+  },
+  {
+   "path": "lablt-bent.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "The shortest way is bent (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-bent.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-bent.jpg"
+   ]
+  },
+  {
+   "path": "lablt-asia.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "Europe goes as far as Kazakhstan (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-asia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-asia.jpg"
+   ]
+  },
+  {
+   "path": "lablt-clock.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "A day for every hour (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-clock.jpg"
+   ]
+  },
+  {
+   "path": "lablt-there.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "Fly there, play, fly back (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-there.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-there.jpg"
+   ]
+  },
+  {
+   "path": "lablt-rock.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "Thirty thousand people and one runway (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-rock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-rock.jpg"
+   ]
+  },
+  {
+   "path": "lablt-five.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "Five years on one scale (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-five.jpg"
+   ]
+  },
+  {
+   "path": "lablt-july.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "Holidays? No (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-july.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-july.jpg"
+   ]
+  },
+  {
+   "path": "lablt-small.jpg",
+   "section": "Long Trips to Short Matches",
+   "subject": "A cup for the others (one photograph, this subject only)",
+   "exhibit": "Long Trips to Short Matches",
+   "folder": "(site root)",
+   "filename": "lablt-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lablt-small.jpg"
+   ]
+  },
+  {
+   "path": "labew-flags.jpg",
+   "section": "East, West and Heat",
+   "subject": "Five flags (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-flags.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-flags.jpg"
+   ]
+  },
+  {
+   "path": "labew-damp.jpg",
+   "section": "East, West and Heat",
+   "subject": "Why damp heat is worse (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-damp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-damp.jpg"
+   ]
+  },
+  {
+   "path": "labew-wet.jpg",
+   "section": "East, West and Heat",
+   "subject": "A thermometer in a sock (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-wet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-wet.jpg"
+   ]
+  },
+  {
+   "path": "labew-army.jpg",
+   "section": "East, West and Heat",
+   "subject": "It came from soldiers (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-army.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-army.jpg"
+   ]
+  },
+  {
+   "path": "labew-rain.jpg",
+   "section": "East, West and Heat",
+   "subject": "A wind that changes sides (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-rain.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-rain.jpg"
+   ]
+  },
+  {
+   "path": "labew-split.jpg",
+   "section": "East, West and Heat",
+   "subject": "Cut down the middle (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-split.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-split.jpg"
+   ]
+  },
+  {
+   "path": "labew-meet.jpg",
+   "section": "East, West and Heat",
+   "subject": "They only meet at the end (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-meet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-meet.jpg"
+   ]
+  },
+  {
+   "path": "labew-biggest.jpg",
+   "section": "East, West and Heat",
+   "subject": "Forty-seven countries (one photograph, this subject only)",
+   "exhibit": "East, West and Heat",
+   "folder": "(site root)",
+   "filename": "labew-biggest.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labew-biggest.jpg"
    ]
   },
   {

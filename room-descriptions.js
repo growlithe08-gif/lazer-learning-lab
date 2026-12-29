@@ -1000,6 +1000,66 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A warm night at the ground, towers of titles, a silver bowl, a gate for the east and one for the west, and flags for the heat.",
     youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
   },
+  "swing-lab.html": {
+    wing: 6, title: "The Swing Laboratory",
+    summary: "A pale strip with a ball that bends in the air, a big ball half shiny and half rough, a wet scoreboard and a cracked piece of ground.",
+    youWill: ["Swing a ball with its seam", "Work out a fair target after the rain", "Turn it on the fifth day"]
+  },
+  "punch-lab.html": {
+    wing: 6, title: "The Punch Laboratory",
+    summary: "A figure at a heavy bag, two gloves of eight and ten ounces, three judges with their cards and a skeleton that shows where a blow begins.",
+    youWill: ["Stretch a blow with a glove", "Score a fight as three judges", "See how often they agree"]
+  },
+  "ring-lab.html": {
+    wing: 6, title: "The Ring Laboratory",
+    summary: "A wrestling ring cut open down to planks, steel and springs, a balloon on a bed of nails, a silver mask and a curve that shows how loud the hall is.",
+    youWill: ["Fall onto four kinds of floor", "Spread your weight", "Tell a story in four parts"]
+  },
+  "lever-lab.html": {
+    wing: 6, title: "The Lever Laboratory",
+    summary: "A beam on a red wedge with a weight and you, a giant nutcracker, a door with a red and a green arrow and three steps for the judges.",
+    youWill: ["Find the right place on the beam", "Stand so that nobody tips you over", "Judge a round in the right order"]
+  },
+  "turf-lab.html": {
+    wing: 6, title: "The Turf Laboratory",
+    summary: "Three lanes of grass, dry carpet and wet carpet, a sprinkler, two bent sticks with a gauge and a player who flings a ball.",
+    youWill: ["Water a carpet", "Measure a bent stick", "Fling a ball without hitting it"]
+  },
+  "thin-air.html": {
+    wing: 6, title: "Thin Air",
+    summary: "A mountain of steps, a glass tube full of air, a free kick by the sea and one high up, a pair of lungs, a kettle and four glasses.",
+    youWill: ["Take a free kick at 3,582 metres", "See what is in one breath", "Boil tea on a mountain"]
+  },
+  "athlete-registry.html": {
+    wing: 6, title: "Athlete Registry",
+    summary: "A cabinet with sixteen drawers as tall as their sport is big, an abacus that counts to 292,214, a man with two hats and a calendar to tear off.",
+    youWill: ["See in which month sportspeople were born", "Compare sixteen drawers", "Find people with two sports"]
+  },
+  "one-name.html": {
+    wing: 6, title: "One Name, Many People",
+    summary: "Twelve cards in many scripts with threads to one number, sixteen people called John Smith, an Icelandic family and a big stamp.",
+    youWill: ["Read one name in 24 languages", "Find the family name", "Meet sixteen John Smiths"]
+  },
+  "swiss-table.html": {
+    wing: 6, title: "One Table for Thirty-Six",
+    summary: "Four glass bowls full of coloured balls, a staircase of 36 columns, a chessboard from Zurich and a scoreboard with an old rule.",
+    youWill: ["Draw eight opponents", "Play a whole season by chance", "Compare two rules for goals away"]
+  },
+  "two-legs.html": {
+    wing: 6, title: "Two Legs and Tired Legs",
+    summary: "Nine days as a track with three matches, a clock, a bench, a coin in the air, four batteries and two grounds with a small bus.",
+    youWill: ["Play every three days", "See what a lead is worth", "Count penalties"]
+  },
+  "long-trips.html": {
+    wing: 6, title: "Long Trips to Short Matches",
+    summary: "A globe with a golden route, three clocks, an open suitcase and five blue columns that make a golden one.",
+    youWill: ["Fly from Lisbon to Astana", "Ask your stomach what time it is", "Add up five years"]
+  },
+  "east-and-west.html": {
+    wing: 6, title: "East, West and Heat",
+    summary: "A map of Asia with a line down the middle, a flag for the heat, a thermometer in a wet sock, an umbrella in the rain and two ways to fly.",
+    youWill: ["Find the right flag for the heat", "Compare kilometres", "Choose a place for the final"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -1038,15 +1098,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "Professional Wrestling Hall",
     summary: "A ring of true size with seven ways to wrestle, four roles, the five acts of a match and the physics of a safe fall. Below it, the roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
     youWill: ["Search more than 5,700 wrestlers and see every title they held", "Read the WWE Hall of Fame class by class", "Learn the rules of 30 match types, each with a checked notable match"]
-  },
-  "athlete-registry.html": {
-    wing: 6, title: "Athlete Registry",
-    summary: "A registry of more than 280,000 athletes from published datasets: Wikidata, the Chadwick Baseball Bureau register and F1DB, one sport and one letter at a time.",
-    youWill: ["Browse sixteen lists, from MLB to Olympic medallists, one letter at a time", "See every MLB player and Formula One driver", "Follow a name to its Wikipedia, Wikidata or People registry entry"]
-  },  "copa-america.html": {
-    wing: 6, title: "Copa América",
-    summary: "Every Copa América since 1916, round-robin years included, with the champion, runner-up and third place, finals by nation and the format.",
-    youWill: ["See every edition since 1916", "Find which editions had no final", "Compare finals by nation"]
   },
   "afcon.html": {
     wing: 6, title: "Africa Cup of Nations",

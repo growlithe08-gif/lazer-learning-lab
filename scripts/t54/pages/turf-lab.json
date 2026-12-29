@@ -1,0 +1,43 @@
+{
+ "p": "tf",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Turf Laboratory",
+ "desc": "How far a hockey ball rolls on grass, dry carpet and wet carpet, how bent a stick may be, and how to fling instead of hit.",
+ "lede": "Pssshhh. First the carpet gets a shower.",
+ "sections": [
+  [
+   "bow",
+   "May I play with it?",
+   "A gauge for bent sticks.",
+   "The bend is drawn in the right size, compared with the length of the stick."
+  ],
+  [
+   "sling",
+   "A sling with a stick",
+   "Not harder, but longer.",
+   "Ball and the lower part of the stick are counted together as 420 grams."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try tap, knee, sling, molehill or eight",
+ "made": "How strongly the three grounds brake is our own rounded estimate. It differs from ground to ground.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "field-hockey",
+   "Field Hockey World Cups"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-tf.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab2.js\"></script><script defer src=\"lab-room2.js",
+ "script": "lab-room.js"
+}

@@ -1,0 +1,43 @@
+{
+ "p": "lv",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Lever Laboratory",
+ "desc": "A beam with a weight and you, how to stand so that nobody tips you over, and how judges in the cage decide.",
+ "lede": "How does somebody of fifty kilos lift their uncle?",
+ "sections": [
+  [
+   "stand",
+   "When do you tip over?",
+   "Low and wide, or tall and narrow?",
+   "You tip as soon as the middle of your body is no longer above your feet."
+  ],
+  [
+   "judge",
+   "Who has won the round?",
+   "Three questions, one after the other.",
+   "In the words of the rules, only made shorter. Real judges also say how clear it was."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try nut, door, uncle, tap or world",
+ "made": "The beam weighs nothing here and does not bend. This room explains levers. It does not teach any grips.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "ufc",
+   "UFC Championship Room"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-lv.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab2.js\"></script><script defer src=\"lab-room2.js",
+ "script": "lab-room.js"
+}

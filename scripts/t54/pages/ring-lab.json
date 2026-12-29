@@ -1,0 +1,43 @@
+{
+ "p": "rg",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Ring Laboratory",
+ "desc": "What lies under the cloth of a wrestling ring, why a flat fall hurts less, and how loud the hall gets.",
+ "lede": "Steel, planks, foam, and a bang that everybody hears.",
+ "sections": [
+  [
+   "spread",
+   "Flat or pointed?",
+   "The same force on more or less skin.",
+   "The sizes are rounded."
+  ],
+  [
+   "acts",
+   "How loud does it get?",
+   "A story in four parts.",
+   "The curve is our own. It shows the idea and no real match."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try spring, nails, mask, giant or secret",
+ "made": "How far each floor gives way is our own rounded estimate. Please do not try any falls yourself: people learn this for years, with a teacher.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "wrestling",
+   "Professional Wrestling Hall"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-rg.js",
+ "scene": "room3d-lab.js\"></script><script defer src=\"room3d-lab2.js\"></script><script defer src=\"lab-room2.js",
+ "script": "lab-room.js"
+}

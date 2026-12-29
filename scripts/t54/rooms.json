@@ -5677,5 +5677,413 @@
   "news": [
    "AFC Champions League Elite has a hall now: every winner since 1967 as a growing tower, and how rarely the best team wins a cup. The archive has stayed. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "swing-lab",
+  "wing": 6,
+  "after": "cricket",
+  "cast": [
+   "Polisher of One Side",
+   "white trousers with one red leg",
+   "goggles",
+   "#8a5a3a",
+   "#c81c28",
+   "pointer"
+  ],
+  "title": "The Swing Laboratory",
+  "data": "lab-room-sw.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labsw",
+  "hook": "Why only one side of the ball?",
+  "sum": "A pale strip with a ball that bends in the air, a big ball half shiny and half rough, a wet scoreboard and a cracked piece of ground.",
+  "will": [
+   "Swing a ball with its seam",
+   "Work out a fair target after the rain",
+   "Turn it on the fifth day"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Swing Laboratory is new: swinging a cricket ball, a fair target after the rain, and spin on a worn pitch. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "punch-lab",
+  "wing": 6,
+  "after": "boxing-championship",
+  "cast": [
+   "Winder of Bandages",
+   "apron with ten rolls of bandage",
+   "compass",
+   "#e0b088",
+   "#8a3a24",
+   "pointer"
+  ],
+  "title": "The Punch Laboratory",
+  "data": "lab-room-pu.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labpb",
+  "hook": "Whom does a glove protect?",
+  "sum": "A figure at a heavy bag, two gloves of eight and ten ounces, three judges with their cards and a skeleton that shows where a blow begins.",
+  "will": [
+   "Stretch a blow with a glove",
+   "Score a fight as three judges",
+   "See how often they agree"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Punch Laboratory is new: what a glove does to a blow, three cards for one fight, and how often judges agree. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "ring-lab",
+  "wing": 6,
+  "after": "wrestling",
+  "cast": [
+   "Tightener of Ring Screws",
+   "dungarees, a spanner as long as an arm",
+   "backpack",
+   "#f0c8a8",
+   "#4a90c8",
+   "pointer"
+  ],
+  "title": "The Ring Laboratory",
+  "data": "lab-room-rg.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labrg",
+  "hook": "What is under the cloth?",
+  "sum": "A wrestling ring cut open down to planks, steel and springs, a balloon on a bed of nails, a silver mask and a curve that shows how loud the hall is.",
+  "will": [
+   "Fall onto four kinds of floor",
+   "Spread your weight",
+   "Tell a story in four parts"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Ring Laboratory is new: what lies under a wrestling ring, why a flat fall hurts less, and how loud the hall gets. With 8 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "lever-lab",
+  "wing": 6,
+  "after": "ufc",
+  "cast": [
+   "Lifter of Heavy Uncles",
+   "rolled-up sleeves, a wooden beam",
+   "star",
+   "#a8703e",
+   "#7ae08a",
+   "pointer"
+  ],
+  "title": "The Lever Laboratory",
+  "data": "lab-room-lv.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "lablv",
+  "hook": "How do fifty kilos lift an uncle?",
+  "sum": "A beam on a red wedge with a weight and you, a giant nutcracker, a door with a red and a green arrow and three steps for the judges.",
+  "will": [
+   "Find the right place on the beam",
+   "Stand so that nobody tips you over",
+   "Judge a round in the right order"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Lever Laboratory is new: a beam with a weight, how to stand firmly, and how judges in the cage decide. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "turf-lab",
+  "wing": 6,
+  "after": "field-hockey",
+  "cast": [
+   "Opener of the Big Tap",
+   "yellow raincoat, a key for the water",
+   "scarf",
+   "#e8c8a0",
+   "#e8c020",
+   "pointer"
+  ],
+  "title": "The Turf Laboratory",
+  "data": "lab-room-tf.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labtf",
+  "hook": "Which ball rolls farthest?",
+  "sum": "Three lanes of grass, dry carpet and wet carpet, a sprinkler, two bent sticks with a gauge and a player who flings a ball.",
+  "will": [
+   "Water a carpet",
+   "Measure a bent stick",
+   "Fling a ball without hitting it"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Turf Laboratory is new: how far a hockey ball rolls on three grounds, how bent a stick may be, and flinging instead of hitting. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "thin-air",
+  "wing": 6,
+  "after": "copa-libertadores",
+  "cast": [
+   "Seller of Mountain Tea",
+   "bright shawl, a copper kettle",
+   "scarf",
+   "#a8703e",
+   "#d8302a",
+   "pointer"
+  ],
+  "title": "Thin Air",
+  "data": "lab-room-al.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labta",
+  "hook": "Why do the visitors gasp?",
+  "sum": "A mountain of steps, a glass tube full of air, a free kick by the sea and one high up, a pair of lungs, a kettle and four glasses.",
+  "will": [
+   "Take a free kick at 3,582 metres",
+   "See what is in one breath",
+   "Boil tea on a mountain"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Thin Air is new: a free kick by the sea and high in the Andes, what is in one breath, and where tea boils too early. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "athlete-registry",
+  "wing": 6,
+  "after": "athlete-registry",
+  "cast": [
+   "Filer of Every Card",
+   "grey cardigan, a pencil in the hair",
+   "goggles",
+   "#e8c8a0",
+   "#c8703a",
+   "pointer"
+  ],
+  "title": "Athlete Registry",
+  "data": "lab-room-re.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labre",
+  "hook": "Why were so many ice hockey players born in January?",
+  "sum": "A cabinet with sixteen drawers as tall as their sport is big, an abacus that counts to 292,214, a man with two hats and a calendar to tear off.",
+  "will": [
+   "See in which month sportspeople were born",
+   "Compare sixteen drawers",
+   "Find people with two sports"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Athlete Registry has a hall now: birthdays by month for thirteen sports, how big each drawer is, and who stands in two of them. The register has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "one-name",
+  "wing": 6,
+  "after": "athlete-registry",
+  "cast": [
+   "Collector of Misspelt Envelopes",
+   "waistcoat full of stamps",
+   "scarf",
+   "#e0b088",
+   "#2a5ac8",
+   "pointer"
+  ],
+  "title": "One Name, Many People",
+  "data": "lab-room-nm.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labnm",
+  "hook": "Is Novaks Džokovičs a typing mistake?",
+  "sum": "Twelve cards in many scripts with threads to one number, sixteen people called John Smith, an Icelandic family and a big stamp.",
+  "will": [
+   "Read one name in 24 languages",
+   "Find the family name",
+   "Meet sixteen John Smiths"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "One Name, Many People is new: twelve names in many languages, which part is the family name, and how many people share one. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "swiss-table",
+  "wing": 6,
+  "after": "champions-league",
+  "cast": [
+   "Stirrer of the Four Bowls",
+   "dark suit, rolled-up sleeves",
+   "star",
+   "#e0b088",
+   "#e8b83a",
+   "pointer"
+  ],
+  "title": "One Table for Thirty-Six",
+  "data": "lab-room-ss.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labst",
+  "hook": "How many points do you need?",
+  "sum": "Four glass bowls full of coloured balls, a staircase of 36 columns, a chessboard from Zurich and a scoreboard with an old rule.",
+  "will": [
+   "Draw eight opponents",
+   "Play a whole season by chance",
+   "Compare two rules for goals away"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "One Table for Thirty-Six is new: a draw from four bowls, a season by chance, how many points you need, and the old rule for goals away from home. With 8 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "two-legs",
+  "wing": 6,
+  "after": "europa-league",
+  "cast": [
+   "Kneader of Tired Calves",
+   "short sleeves, a bottle of oil",
+   "backpack",
+   "#f0c8a8",
+   "#e8803a",
+   "pointer"
+  ],
+  "title": "Two Legs and Tired Legs",
+  "data": "lab-room-tl.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labtl",
+  "hook": "Are three days enough?",
+  "sum": "Nine days as a track with three matches, a clock, a bench, a coin in the air, four batteries and two grounds with a small bus.",
+  "will": [
+   "Play every three days",
+   "See what a lead is worth",
+   "Count penalties"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Two Legs and Tired Legs is new: how tired legs get between two matches, what a lead is worth, and how long a penalty shoot-out lasts. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "long-trips",
+  "wing": 6,
+  "after": "conference-league",
+  "cast": [
+   "Sleeper in Many Airports",
+   "crumpled coat, earplugs on a string",
+   "backpack",
+   "#8a5a3a",
+   "#2a8a7a",
+   "pointer"
+  ],
+  "title": "Long Trips to Short Matches",
+  "data": "lab-room-lt.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "lablt",
+  "hook": "Why does the aeroplane fly in a curve?",
+  "sum": "A globe with a golden route, three clocks, an open suitcase and five blue columns that make a golden one.",
+  "will": [
+   "Fly from Lisbon to Astana",
+   "Ask your stomach what time it is",
+   "Add up five years"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Long Trips to Short Matches is new: distances between eleven football towns, the body clock, and how five years become one number. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "east-and-west",
+  "wing": 6,
+  "after": "afc-champions-league",
+  "cast": [
+   "Hoister of the Heat Flag",
+   "wide straw hat, a water bottle",
+   "compass",
+   "#8a5a3a",
+   "#e8c020",
+   "pointer"
+  ],
+  "title": "East, West and Heat",
+  "data": "lab-room-ew.js",
+  "script": "lab-room.js",
+  "var": "LLL_LABROOM",
+  "slot": "labew",
+  "hook": "When can forty degrees be better than thirty-one?",
+  "sum": "A map of Asia with a line down the middle, a flag for the heat, a thermometer in a wet sock, an umbrella in the rain and two ways to fly.",
+  "will": [
+   "Find the right flag for the heat",
+   "Compare kilometres",
+   "Choose a place for the final"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "East, West and Heat is new: which flag flies at which heat, how many kilometres two halves save, and who has a short way to the final. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T95):** Halls for Tennis, Cricket, World Boxing Championship, UFC, Field Hockey World Cups, UEFA Champions League, Europa League, Conference League, Copa Libertadores and AFC Champions League Elite; new rooms The Pitch Laboratory, Route Trees, The Ice Laboratory and The Court Laboratory. **Next in the queue:** The eleven companions still open for Rooms 17 to 27 (swing bowling, punches, wrestling ring, levers, names, wet turf, one table for 36, two legs, long trips, thin air, east and west), the Athlete Registry, then the missing sports of the Simulation Arena and `2026-12-25-wings06-19-table-landing-briefs.md`.
+**Finished in this batch (T96):** New rooms The Swing Laboratory, The Punch Laboratory, The Ring Laboratory, The Lever Laboratory, The Turf Laboratory, Thin Air, One Name Many People, One Table for Thirty-Six, Two Legs and Tired Legs, Long Trips to Short Matches, and East West and Heat; a hall for the Athlete Registry. Rooms 13 to 27 of Wing 06 are complete. **Next in the queue:** Rooms 30 to 36 of Wing 06 with their companions (Copa América, Africa Cup of Nations, Asian Cup, WNBA, EuroLeague, World Chess Championship, Continental Champions), the missing sports of the Simulation Arena, then Wings 07 to 19 of `2026-12-25-wings06-19-table-landing-briefs.md`.
 
 | Batch | What is done |
 |---|---|
@@ -75,6 +75,7 @@ A museum website for students and families that feels made by a professional stu
 | T93 | **Olympics, World Cup, leagues:** ten rooms with a hall each. |
 | T94 | **Boards, basketball and the three American leagues:** eleven rooms. |
 | T95 | **Tennis to AFC Champions League:** ten halls and four laboratories. |
+| T96 | **Swing to East and West:** eleven laboratories and one hall. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -189,6 +190,10 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **The Ashes urn:** 10.5 or 15 centimetres high within the same article. The room gives no height.
 - **Tennis in France before 1925:** only for members of French clubs. The towers leave these years out.
 - **Lisbon 1967:** born within 10 miles of the ground, one player 30 miles away.
+- **Semi-final of 1992:** the articles disagree about the runs before the rain (22 or 23 from 13 balls). The room names only the 13 balls.
+- **Altitude sickness:** from 1,500, 2,000 or 2,500 metres within the same article. The room says “above about 2,500 for many people”.
+- **Clubs in the Asian cup:** 24 in the brief, 32 (16 and 16) in today’s article. The room gives 16 and 16.
+- **Reverse swing:** two different inventors are named. The room says “bowlers from Pakistan”.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -215,7 +220,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **192 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **201 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -313,24 +318,24 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 14 ✅ NFL (`nfl.html`) · ✅ Route Trees, Coverage Shells & Clock-Management Math (`route-trees.html`)
 - 15 ✅ NHL (`nhl.html`) · ✅ Ice-Sheet Refrigeration, Skate-Blade Glide & Slapshot Flex Physics (`ice-lab.html`)
 - 16 ✅ Tennis (`tennis.html`) · ✅ Court Surfaces, Restitution Coefficients & String-Bed Snapback Physics (`court-lab.html`)
-- 17 ✅ Cricket: T20 World Cup and IPL (`cricket.html`) · ⬜ Swing Bowling, Pitch Deterioration & Duckworth–Lewis–Stern (DLS) Resource Math
-- 18 ✅ World Boxing Championship (`boxing-championship.html`) · ⬜ Punch Biomechanics, Glove Padding & 10-Point Must Scoring Math
-- 19 ✅ Professional Wrestling Hall (`wrestling.html`) · ⬜ Ring-Mat Spring Suspension, Bump Force Distribution & Match-Structure Pacing
-- 20 ✅ UFC Championship Room (`ufc.html`) · ⬜ Takedown Leverage, Joint-Lock Torque & Unified Rules Judging
-- 21 ⬜ Athlete Registry · ⬜ Name Authority Control, Transliteration & Cross-Language Entity Resolution
-- 22 ✅ Field Hockey World Cups (`field-hockey.html`) · ⬜ Water-Based Synthetic Turf, Bow-Curve Sticks & Drag-Flick Mechanics
-- 23 ✅ UEFA Champions League (`champions-league.html`) · ⬜ Swiss-Model League Phases, Coefficient Seeding & Away-Goals Abolition
-- 24 ✅ UEFA Europa League (`europa-league.html`) · ⬜ Two-Legged Knockout Ties, Extra-Time Fatigue & Squad Rotation Math
-- 25 ✅ UEFA Conference League (`conference-league.html`) · ⬜ Coefficient Redistribution, National-Association Pathways & Cross-Border Fixture Travel
-- 26 ✅ Copa Libertadores (`copa-libertadores.html`) · ⬜ High-Altitude Stadiums, Air Density & South American Knockout Travel
-- 27 ✅ AFC Champions League Elite (`afc-champions-league.html`) · ⬜ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue
+- 17 ✅ Cricket: T20 World Cup and IPL (`cricket.html`) · ✅ Swing Bowling, Pitch Deterioration & Duckworth–Lewis–Stern (DLS) Resource Math (`swing-lab.html`)
+- 18 ✅ World Boxing Championship (`boxing-championship.html`) · ✅ Punch Biomechanics, Glove Padding & 10-Point Must Scoring Math (`punch-lab.html`)
+- 19 ✅ Professional Wrestling Hall (`wrestling.html`) · ✅ Ring-Mat Spring Suspension, Bump Force Distribution & Match-Structure Pacing (`ring-lab.html`)
+- 20 ✅ UFC Championship Room (`ufc.html`) · ✅ Takedown Leverage, Joint-Lock Torque & Unified Rules Judging (`lever-lab.html`)
+- 21 ✅ Athlete Registry (`athlete-registry.html`) · ✅ Name Authority Control, Transliteration & Cross-Language Entity Resolution (`one-name.html`)
+- 22 ✅ Field Hockey World Cups (`field-hockey.html`) · ✅ Water-Based Synthetic Turf, Bow-Curve Sticks & Drag-Flick Mechanics (`turf-lab.html`)
+- 23 ✅ UEFA Champions League (`champions-league.html`) · ✅ Swiss-Model League Phases, Coefficient Seeding & Away-Goals Abolition (`swiss-table.html`)
+- 24 ✅ UEFA Europa League (`europa-league.html`) · ✅ Two-Legged Knockout Ties, Extra-Time Fatigue & Squad Rotation Math (`two-legs.html`)
+- 25 ✅ UEFA Conference League (`conference-league.html`) · ✅ Coefficient Redistribution, National-Association Pathways & Cross-Border Fixture Travel (`long-trips.html`)
+- 26 ✅ Copa Libertadores (`copa-libertadores.html`) · ✅ High-Altitude Stadiums, Air Density & South American Knockout Travel (`thin-air.html`)
+- 27 ✅ AFC Champions League Elite (`afc-champions-league.html`) · ✅ East–West Zonal Brackets, Monsoon Humidity & Trans-Asian Flight Fatigue (`east-and-west.html`)
 - 28 ✅ CAF Champions League (brief of 27 December) (`caf-champions-league.html`) · no companion in the brief
 - 29 ✅ UEFA European Championship (brief of 27 December) (`euro.html`) · no companion in the brief
 - 30 ⬜ Copa América · ⬜ Straight-to-Penalties Knockouts, Round-Robin Liguillas & Guest-Nation Invitations
 - 31 ⬜ Africa Cup of Nations · ⬜ Biennial vs. Quadrennial Tournament Cycles, Club-Release Windows & Group-Stage Harmattan Heat
 - 32 ⬜ AFC Asian Cup · ⬜ Trans-Continental Qualifying Rounds, Time-Zone Shifts & 24-Team Group Tiebreakers
-- 33 ✅ WNBA Championship (`nba.html`) · ✅ Basketball Size-6 vs. Size-7 Ball Physics, Arc Geometry & WNBA Collective Bargaining Structure (`nba.html`)
-- 34 ⬜ EuroLeague · ✅ FIBA vs. NBA Court Geometry, Goaltending Rules & Final Four Single-Weekend Variance (`nba.html`)
+- 33 ⬜ WNBA Championship · ⬜ Basketball Size-6 vs. Size-7 Ball Physics, Arc Geometry & WNBA Collective Bargaining Structure
+- 34 ⬜ EuroLeague · ⬜ FIBA vs. NBA Court Geometry, Goaltending Rules & Final Four Single-Weekend Variance
 - 35 ⬜ World Chess Championship · ⬜ Elo Rating Math, Time-Control Increment Curves & Opening-Tree Transpositions
 - 36 ⬜ Continental Champions · ⬜ Intercontinental Club Brackets, Calendar-Year vs. Split-Season Alignment & Confederation Slot Math
 
@@ -530,7 +535,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 06: ten more halls and four laboratories (T95)
+### Latest batch: Wing 06: eleven laboratories and the hall of the Athlete Registry (T96)
+- **Registry:** the register is not a list of everybody who ever played. Men’s football holds only players of national teams, women’s football everybody with an entry.
+- **The same person twice:** some riders who also drove Formula One have two numbers, such as John Surtees.
+- **Sums** about falls, blows, tired legs and heat are simple ones of our own, and every page says so.
+- **No accuracy check by a second reader** for the cards of T92 to T96 yet.
+
+### Wing 06: ten more halls and four laboratories (T95)
 - **Play it yourself** and random matches with squads are still only in the Multi-Sport Simulation Arena. Baseball, American football, ice hockey, boxing and mixed martial arts are missing there.
 - **Awards and standings season by season** were not added; what the archives already had is unchanged.
 - **Boxing towers** use whole years of the World Boxing Council only. Other associations are in the archive below.
@@ -969,6 +980,7 @@ None are half-finished.
 - **Halls:** `room3d-olympia.js`, `room3d-football.js`, `room3d-league.js`. **Engine of the leagues:** `league-room.js` with `league-room-pl.js`, `-ll`, `-sa`, `-bl`, `-l1`, `-el`. **Tool:** `scripts/t54/graft.py`.
 - **Halls:** `room3d-tactic.js`, `room3d-hoops.js`, `room3d-league.js` (styles 6 to 9). **Engines:** `board-room.js`, `hoops-room.js`, `league-room.js`. **Data:** `board-room-*.js`, `hoops-room-data.js`, `league-room-nb.js`, `-mb`, `-nf`, `-nh`.
 - **Halls:** `room3d-league.js` (grounds 10 to 14, cups 10 to 19), `room3d-lab.js`. **Engines:** `league-room.js` (several lists), `lab-room.js`. **Data:** `league-room-tn.js`, `-ck`, `-bx`, `-uf`, `-fh`, `-cl`, `-eo`, `-co`, `-ta`, `-ac`, `lab-room-pi.js`, `-ic`, `-ct`, `board-room-rt.js`.
+- **Scenes:** `room3d-lab2.js`, `room3d-lab3.js`, `room3d-lab4.js` (not used yet). **Engines:** `lab-room2.js`, `lab-room3.js`. **Counted data:** `registry-facts.js`. **Data:** `lab-room-sw.js`, `-pu`, `-rg`, `-lv`, `-tf`, `-al`, `-re`, `-nm`, `-ss`, `-tl`, `-lt`, `-ew`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -1040,23 +1052,22 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Ten halls (new):** each with its own ground, every champion as a growing tower, how many different champions there are, and a small sum about luck. All archives are unchanged below them.
-- **Several lists in one hall:** tennis for men and women, before and since 1968; eight boxing weights in years; eleven UFC weights in days; hockey outdoors and indoors.
-- **The Pitch Laboratory (new):** speed, spin and seam of a thrown ball, two pitches that look the same, and whether a ball can rise.
-- **Route Trees (new):** ten ways to run against four kinds of defence, and winning on your knees.
-- **The Ice Laboratory (new):** a stick as a spring, the groove in a blade, how thick the ice may be.
-- **The Court Laboratory (new):** one ball on three grounds, the test from 254 centimetres, hard shots with spin.
+- **Athlete Registry (new hall):** birthdays by month for thirteen sports, the size of every drawer and people with two sports, all counted from the 292,214 entries of the register. Ice hockey: 894 born in January, 583 in December.
+- **One Name, Many People (new):** twelve names in up to 24 languages from Wikidata, which part is the family name, sixteen people called John Smith.
+- **Six laboratories (new):** a swinging cricket ball and a fair target after rain; gloves and judges; under the cloth of a wrestling ring; levers; wet hockey turf; a free kick at 3,582 metres.
+- **Four rooms about cups (new):** a draw from four bowls and 36 places; tired legs and leads; distances and the body clock; heat flags and the two halves of Asia.
+- **List of briefs corrected:** the WNBA room and two companions were ticked off by mistake, because “NBA” is part of “WNBA”. They are open again.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T95 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T96 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **A file almost lost:** the data of the English Football League was overwritten by a new file with the same short name. It was noticed at once and restored from git.
-- **UFC:** the chart failed for weights with few champions; found by the page check and corrected.
-- **Several statements** that went beyond their sources were changed or taken out before registering.
+- **Impossible birthday:** the register had a boxer born in 1321, straight from Wikidata. The field is now empty.
+- **Numbers from memory were wrong:** three Wikidata numbers were looked up instead, and only those are used.
+- **The big ball of the pitch and swing rooms** was made of over 400 single parts and loaded too slowly. It is one part now.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 406 pages after T94, 0 problems.
-- **Every page after T95:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 410 pages after T95, 0 problems.
+- **Every page after T96:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -1068,7 +1079,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** `room3d-lab2.js` and `lab-room2.js` are written for six of them (sw, pu, rg, lv, tf, al). Still to do: their data files, cards and pages.
+0. **Start here:** The grounds, cups and side models for these seven halls are already in `room3d-league.js` (ground 15, cups 20 to 26), and the benches of their companions in `room3d-lab4.js`. Still to do: `lab-room4.js`, data, cards and pages.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.
