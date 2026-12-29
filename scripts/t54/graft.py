@@ -14,7 +14,9 @@ for n in sys.argv[1:]:
     g=lambda x,e:re.findall(r'(?:src|href)="([^"]+\.%s)"'%e,x);have=set(g(s,'js'));css=set(g(s,'css'))
     js=[x for x in g(T,'js') if x not in have];st=[x for x in g(T,'css') if x not in css]
     hall='<!-- hall:main --><div class="qr eh ss hall-graft" data-keep-ink>'+body+'</div><h2 class="hall-old">%s</h2><!-- /hall:main -->'%c['graft']
-    m=re.search(r'<div class="hazard"></div>',s);assert m,n+': no place for the hall';s=s[:m.end()]+hall+s[m.end():]
+    m=re.search(r'<div class="hazard"></div>',s) or re.search(r'</section>\s*(?:<a class="lll-wing-label".*?</a>)?|</header>(?=\s*<section)',s[s.index('<main'):],flags=re.S);assert m,n+': no place for the hall'
+    if m.group(0)[:4]!='<div': k=s.index('<main')+m.end();s=s[:k]+'<!-- hall:place -->'+s[k:] if '<!-- hall:place -->' not in s else s;m=re.search('<!-- hall:place -->',s)
+    s=s[:m.end()]+hall+s[m.end():]
     s=s.replace('</head>','<!-- hall:css -->'+''.join('<link rel="stylesheet" href="%s">'%x for x in st)+'<!-- /hall:css --></head>',1)
     i=s.rindex('</body>');s=s[:i]+'<!-- hall:js -->'+''.join('<script defer src="%s"></script>'%x for x in js)+'<!-- /hall:js -->'+s[i:]
     open(n+'.html','w').write(s);print(n,len(s),len(js),'scripts',len(st),'styles')

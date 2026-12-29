@@ -1,0 +1,40 @@
+{
+ "p": "ck",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Cricket: T20 World Cup and IPL",
+ "desc": "World Cups for men and women as growing towers, how many different champions there are, and how rare it is to win every match.",
+ "lede": "A ship that will not wait, and a cup as small as an egg cup.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Unbeaten through a whole cup",
+   "How likely is that?",
+   "A simple calculation: the same chance in every match."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try urn, ship, tea, ghost or nought",
+ "made": "The ground is not a copy of a real one. The strip in the middle is drawn a little too wide, or you would not see it.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-ck.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Cricket: T20 World Cup and IPL"
+}

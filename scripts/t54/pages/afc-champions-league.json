@@ -1,0 +1,40 @@
+{
+ "p": "ax",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "AFC Champions League Elite",
+ "desc": "Every winner since 1967 as a growing tower, how many different champions there are, and how rarely the best team wins a cup.",
+ "lede": "From Riyadh to Tokyo it is farther than from London to New York and halfway back.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "One bad evening, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try flag, moon, gate, Manila or red wall",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design. Two seasons may end in the same year, because the calendar was changed several times.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-ac.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: AFC Champions League Elite"
+}

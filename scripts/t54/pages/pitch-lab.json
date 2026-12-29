@@ -1,0 +1,43 @@
+{
+ "p": "pl",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Pitch Laboratory",
+ "desc": "Choose speed, spin and seam, and watch where the ball crosses the plate, how long two pitches look the same, and whether a ball can rise.",
+ "lede": "Six kinds of throw, and the batter has less than half a second.",
+ "sections": [
+  [
+   "twins",
+   "Two pitches, one face",
+   "How long do they look alike?",
+   "Both are thrown from the same hand and are aimed at the plate."
+  ],
+  [
+   "rise",
+   "Can a ball rise?",
+   "Lift against weight.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try seam, butterfly, spit, tunnel or curve",
+ "made": "The way of the ball is worked out step by step with weight, air and spin. How much the tilted seams push is our own estimate. Real pitches differ a little.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "mlb",
+   "MLB"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-pi.js",
+ "scene": "room3d-lab.js",
+ "script": "lab-room.js"
+}

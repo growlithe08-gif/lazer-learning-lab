@@ -1,0 +1,40 @@
+{
+ "p": "cx",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "UEFA Champions League",
+ "desc": "Every winner since 1956 as a growing tower, how many different champions there are, and how rarely the best team wins a cup.",
+ "lede": "A song in three languages, a cup with ears, and one night in Istanbul.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "One bad evening, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try ears, song, snow, Istanbul or thirty miles",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-cl.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: UEFA Champions League"
+}

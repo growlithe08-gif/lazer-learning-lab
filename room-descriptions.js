@@ -30,16 +30,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Every MotoGP and 500cc world champion, the 2026 season and the race teams.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
-  "tennis.html": {
-    wing: 6, title: "Tennis",
-    summary: "Grand Slam tournaments (surfaces, founding years, all-time singles title leaders, 2026 champions) and a head-to-head comparison of players. Rankings and match records sit outside the Grand Slam title table.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "cricket.html": {
-    wing: 6, title: "Cricket: T20 World Cup and IPL",
-    summary: "The men's T20 World Cup and the Indian Premier League: winners and franchises.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
   "chess.html": {
     wing: 6, title: "World Chess Championship",
     summary: "Every World Chess Championship match and every champion.",
@@ -54,11 +44,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 19, title: "Tour de France",
     summary: "Every winner of the Tour de France, with head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "boxing-championship.html": {
-    wing: 6, title: "World Boxing Championship",
-    summary: "All 18 World Boxing Council divisions from Strawweight (105 lb) to unlimited Heavyweight: weight limits in pounds and kilograms, source-dated champions, interim holders, boxer profiles and a boxing-only comparison.",
-    youWill: ["Climb the weight ladder from Strawweight to Heavyweight","Open a boxer profile for each listed champion or interim holder","Compare two boxers or two divisions in boxing-only compare mode"]
   },
   "musicals.html": {
     wing: 20, title: "Notable Musicals",
@@ -945,6 +930,76 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A rink with rounded corners, towers of titles, a cup with rings, the first mask of a goalkeeper and a machine that makes the ice shine.",
     youWill: ["Watch the champions as growing towers", "See how many different teams win", "Find out how long a series must be"]
   },
+  "pitch-lab.html": {
+    wing: 6, title: "The Pitch Laboratory",
+    summary: "A long lane of clay from the mound to the plate, a big ball that turns, smoke lines in the wind, four grips and a small hill.",
+    youWill: ["Choose speed, spin and seam", "Make two pitches look the same", "Find out whether a ball can rise"]
+  },
+  "route-trees.html": {
+    wing: 6, title: "Route Trees",
+    summary: "A green board with white lines and magnets, a player on one knee beside a clock, a tree made of running ways and a very long throw.",
+    youWill: ["Run ten ways against four defences", "Kneel until the clock is empty", "Compare short throws with one long one"]
+  },
+  "ice-lab.html": {
+    wing: 6, title: "The Ice Laboratory",
+    summary: "A slice of ice rink with sand, foam, concrete and pipes, a stick that bends, a hollow blade, skates made of bones and a bucket of cold pucks.",
+    youWill: ["Bend a stick until it shoots", "Grind a groove into a blade", "Freeze a rink that is just thick enough"]
+  },
+  "court-lab.html": {
+    wing: 6, title: "The Court Laboratory",
+    summary: "Three strips of grass, hard court and clay with a ball on each, a court that is half and half, strings that slide and a ball test with a ruler.",
+    youWill: ["Bounce one ball on three grounds", "Test a ball from 254 centimetres", "Keep a hard shot inside with spin"]
+  },
+  "tennis.html": {
+    wing: 6, title: "Tennis",
+    summary: "A lawn with a roof that opens, towers of titles, a cup with a pineapple, a hawk that scares pigeons and a scoreboard that says 70 : 68.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "cricket.html": {
+    wing: 6, title: "Cricket",
+    summary: "An oval with a pale strip, towers of titles, three pillars with a globe, a tiny urn under glass and a ship that will not wait.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "boxing-championship.html": {
+    wing: 6, title: "World Boxing Championship",
+    summary: "A square ring with four ropes and red chairs, towers of years, a green belt, a bell with a stool and gloves from before and after 1867.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "ufc.html": {
+    wing: 6, title: "UFC Championship Room",
+    summary: "A cage with eight corners, towers of days, a golden plate, an old Greek vase with two fighters and a pair of scales for eleven weights.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "field-hockey.html": {
+    wing: 6, title: "Field Hockey World Cups",
+    summary: "A blue, wet ground, towers of titles, a globe in a cup, a slightly bent stick and a square that is half meadow, half carpet.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "champions-league.html": {
+    wing: 6, title: "UEFA Champions League",
+    summary: "A floodlit ground, towers of titles with a white one in front, a cup with big ears, a ball of stars and a music stand with flying notes.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "europa-league.html": {
+    wing: 6, title: "UEFA Europa League",
+    summary: "A Thursday evening ground, towers of titles, a heavy silver cup, a number board held up high and a penalty spot with goal and keeper.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "conference-league.html": {
+    wing: 6, title: "UEFA Conference League",
+    summary: "A small ground, five equal towers, a cup made of pillars, a globe with bent routes and a town on a rock.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "copa-libertadores.html": {
+    wing: 6, title: "Copa Libertadores",
+    summary: "A ground full of drums, towers of titles, a cup covered in little plates, a stadium on a mountain and a llama with a bright blanket.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
+  "afc-champions-league.html": {
+    wing: 6, title: "AFC Champions League Elite",
+    summary: "A warm night at the ground, towers of titles, a silver bowl, a gate for the east and one for the west, and flags for the heat.",
+    youWill: ["Watch the champions as growing towers", "See how many different champions there are", "Find out how rarely the best one wins"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -984,46 +1039,11 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A ring of true size with seven ways to wrestle, four roles, the five acts of a match and the physics of a safe fall. Below it, the roster of professional wrestling: every wrestler on Wikidata, title holders from WWE to Stardom, the WWE Hall of Fame 1993–2026, seven styles and five families of match types with checked results.",
     youWill: ["Search more than 5,700 wrestlers and see every title they held", "Read the WWE Hall of Fame class by class", "Learn the rules of 30 match types, each with a checked notable match"]
   },
-  "ufc.html": {
-    wing: 6, title: "UFC Championship Room",
-    summary: "Every Ultimate Fighting Championship belt: today's champions, each division's full lineage with reign lengths and defences, and the records of Makhachev, Khabib, Cormier and McGregor.",
-    youWill: ["See who holds every UFC belt today", "Follow each division from its first champion", "Compare the records of four great champions"]
-  },
   "athlete-registry.html": {
     wing: 6, title: "Athlete Registry",
     summary: "A registry of more than 280,000 athletes from published datasets: Wikidata, the Chadwick Baseball Bureau register and F1DB, one sport and one letter at a time.",
     youWill: ["Browse sixteen lists, from MLB to Olympic medallists, one letter at a time", "See every MLB player and Formula One driver", "Follow a name to its Wikipedia, Wikidata or People registry entry"]
-  },  "field-hockey.html": {
-    wing: 6, title: "Field Hockey World Cups",
-    summary: "Every FIH Hockey World Cup and Indoor Hockey World Cup final for men and women, medal tables by nation, and the full rulebook: quarters since 2014, indoor six-a-side, Hockey5s, turf eras, penalty corners and strokes, and green, yellow and red cards.",
-    youWill: ["See every World Cup final since 1971", "Learn when a penalty corner or a penalty stroke is given", "Compare the 11-a-side, indoor and Hockey5s games"]
-  },
-  "champions-league.html": {
-    wing: 6, title: "UEFA Champions League",
-    summary: "Every European Cup and UEFA Champions League final since 1955–56 with the score, runner-up and venue, titles by club and by nation, the players with the most winner's medals and the league-phase format.",
-    youWill: ["Follow every final from 1956 to 2026", "See which clubs and nations have won most", "Learn how the 36-club league phase works"]
-  },
-  "europa-league.html": {
-    wing: 6, title: "UEFA Europa League",
-    summary: "Every UEFA Cup and UEFA Europa League final since 1971–72, both legs of the two-legged finals, titles by club and by nation, the Player of the Season and the format.",
-    youWill: ["Follow every final since the first UEFA Cup", "See both legs of the early two-legged finals", "Find the Player of the Season"]
-  },
-  "conference-league.html": {
-    wing: 6, title: "UEFA Conference League",
-    summary: "Every UEFA Conference League final since the first season in 2021–22, titles by club and by nation, the Player of the Season and the format of UEFA's third club competition.",
-    youWill: ["See every final since 2022", "Find each Player of the Season", "Learn how clubs qualify for the league phase"]
-  },
-  "copa-libertadores.html": {
-    wing: 6, title: "Copa Libertadores",
-    summary: "Every Copa Libertadores final since 1960, both legs of the two-legged finals and the play-offs, titles by club and by nation, the all-time top scorers and the format.",
-    youWill: ["Follow every final since 1960", "See which finals needed a play-off", "Find the all-time top scorers"]
-  },
-  "afc-champions-league.html": {
-    wing: 6, title: "AFC Champions League Elite",
-    summary: "Every champion of Asia's club competition since the 1967 Asian Champion Club Tournament, titles by club and by nation, each season's Most Valuable Player and top scorer, and the East and West league format.",
-    youWill: ["See every Asian club champion since 1967", "Find each season's MVP and top scorer", "Learn how the East and West leagues work"]
-  },
-  "copa-america.html": {
+  },  "copa-america.html": {
     wing: 6, title: "Copa América",
     summary: "Every Copa América since 1916, round-robin years included, with the champion, runner-up and third place, finals by nation and the format.",
     youWill: ["See every edition since 1916", "Find which editions had no final", "Compare finals by nation"]

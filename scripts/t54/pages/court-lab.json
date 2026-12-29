@@ -1,0 +1,43 @@
+{
+ "p": "cl",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Court Laboratory",
+ "desc": "One ball on grass, hard court and clay, the test from 254 centimetres, and why forward spin keeps hard shots inside.",
+ "lede": "The same ball, the same shot, and three quite different bounces.",
+ "sections": [
+  [
+   "test",
+   "Does the ball pass?",
+   "From 254 centimetres onto concrete.",
+   ""
+  ],
+  [
+   "over",
+   "Hard, and still inside",
+   "Net in front, line behind.",
+   "A ball is hit from the back line. It is worked out with weight, air and spin."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try worms, yellow, brick, spaghetti or 254",
+ "made": "How rough and how lively the three grounds are has been rounded by us; every real court is a little different. The speed number uses the usual formula.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tennis",
+   "Tennis"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ct.js",
+ "scene": "room3d-lab.js",
+ "script": "lab-room.js"
+}

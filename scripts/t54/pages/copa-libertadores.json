@@ -1,0 +1,40 @@
+{
+ "p": "lx",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Copa Libertadores",
+ "desc": "Every winner since 1960 as a growing tower, how many different champions there are, and how rarely the best team wins a cup.",
+ "lede": "Drums, paper snow and very thin air.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "One bad evening, and it is over.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try badge, llama, bus, mountain or Pelé",
+ "made": "The ground and the mountain are not copies of real ones, and the cup is a toy design.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-ta.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Copa Libertadores"
+}

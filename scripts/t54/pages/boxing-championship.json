@@ -1,0 +1,40 @@
+{
+ "p": "bx",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "World Boxing Championship",
+ "desc": "How long each champion of the World Boxing Council stayed at the top, weight by weight, as growing towers, and how rare a long reign is.",
+ "lede": "Why is the ring square, and since when does a bell ring?",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long can you stay champion?",
+   "Every fight is a risk.",
+   "A simple calculation: the same chance in every fight."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try ring, bell, Sydney, belt or 49",
+ "made": "The ring is not a copy of a real one. The years in the towers are whole years from the list in the archive, so they are rounded. Whoever won and lost in the same year counts as half a year. Other boxing associations have champions of their own; they stand in the archive below.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-bx.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: World Boxing Championship"
+}

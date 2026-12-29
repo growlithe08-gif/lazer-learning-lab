@@ -1,0 +1,40 @@
+{
+ "p": "fh",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Field Hockey World Cups",
+ "desc": "All World Cups for men and women, outdoors and indoors, as growing towers, how many different champions there are, and how rare a cup without a slip is.",
+ "lede": "Why does somebody water a carpet?",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Champion without a slip",
+   "How likely is that?",
+   "A simple calculation: the same chance in every match."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try water, magnet, orange, sling or left",
+ "made": "The ground is not a copy of a real one. West Germany and Germany stand apart in the towers, as in the archive.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-fh.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Field Hockey World Cups"
+}

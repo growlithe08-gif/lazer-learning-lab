@@ -1,0 +1,40 @@
+{
+ "p": "ox",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "UEFA Conference League",
+ "desc": "Every winner so far, how rare the way from the first round to the cup is, and stories from very small places.",
+ "lede": "A cup for those who only ever watched.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "From the first round to the cup",
+   "A very long way.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try rock, globe, stomach, pillars or four",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design with fewer pillars than the real one.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-co.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: UEFA Conference League"
+}

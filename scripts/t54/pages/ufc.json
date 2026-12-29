@@ -1,0 +1,40 @@
+{
+ "p": "uf",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "UFC Championship Room",
+ "desc": "How many days each champion stayed at the top, in eleven weight classes, as growing towers, and how rare a long reign is.",
+ "lede": "Eight corners, eleven weights and one very old vase.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long can you stay champion?",
+   "One careless moment is enough.",
+   "A simple calculation: the same chance in every fight."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try vase, tap, corner, scales or Denver",
+ "made": "The cage is not a copy of a real one. The days were read on 22 December 2026; whoever is champion now has a few more by today. Champions for a time only are not counted.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "ufc/ufc-data.js\"></script><script defer src=\"league-room-uf.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: UFC Championship Room"
+}

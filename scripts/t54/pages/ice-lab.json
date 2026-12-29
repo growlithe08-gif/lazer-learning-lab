@@ -1,0 +1,43 @@
+{
+ "p": "il",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Ice Laboratory",
+ "desc": "Bend a hockey stick and see how fast it shoots, grind a hollow blade, and find out how thick the ice may be.",
+ "lede": "Under the ice there is a machine that hums all night.",
+ "sections": [
+  [
+   "hollow",
+   "The groove in the blade",
+   "Two edges instead of one.",
+   "Hockey blades are about three millimetres thick."
+  ],
+  [
+   "sheet",
+   "How thick should the ice be?",
+   "The cold comes from below, the warmth from above.",
+   "How much warmth comes from above is our own estimate."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try bones, Faraday, pipes, comet or spring",
+ "made": "The stick is a simple spring here, and half of its energy goes into the puck. That is our own estimate. The hollow of the big blade is drawn far too deep, or you would not see it.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nhl",
+   "NHL"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "lab-room-ic.js",
+ "scene": "room3d-lab.js",
+ "script": "lab-room.js"
+}

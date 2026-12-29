@@ -1,0 +1,43 @@
+{
+ "p": "rt",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Route Trees",
+ "desc": "Ten ways to run, four ways to defend, how to win on your knees, and one very long throw.",
+ "lede": "The ball flies to a place where nobody is standing yet.",
+ "sections": [
+  [
+   "kneel",
+   "Winning on your knees",
+   "How often do you have to kneel?",
+   "After every kneel up to 40 seconds may pass. A kneel itself takes about three."
+  ],
+  [
+   "long",
+   "Short or long?",
+   "Caught, caught, caught … or one prayer.",
+   "Every throw is caught just as often as the others. That is simpler than real life."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try tree, knee, gap, prayer or napkin",
+ "made": "The players move by simple rules of our own and show no real team. The pitch is stretched lengthwise so that you can see more. How the branches are numbered differs from team to team, so we give their names.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nfl",
+   "NFL"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-rt.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

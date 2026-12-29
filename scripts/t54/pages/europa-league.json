@@ -1,0 +1,40 @@
+{
+ "p": "ex",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "UEFA Europa League",
+ "desc": "Every winner since 1972 as a growing tower, how many different champions there are, and how rarely the best team wins a cup.",
+ "lede": "Fifteen kilograms of silver, and no handles to hold on to.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win the cup?",
+   "Round after round after round.",
+   "A simple calculation: the same chance in every round."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try silver, fair, coin, eleven or limp",
+ "made": "The ground is not a copy of a real one, and the cup is a toy design.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-eo.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: UEFA Europa League"
+}

@@ -1,0 +1,44 @@
+{
+ "p": "tn",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Tennis",
+ "desc": "Every winner of the four great tournaments as a growing tower, men and women, how many different champions there are, and how long a match must be.",
+ "lede": "Fifteen, thirty, forty, egg.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different champions there have been lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long must a match be?",
+   "One set, or best of five?",
+   "A simple calculation: the same chance in every set."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try egg, hawk, 70, Houston or poem",
+ "made": "The court is not a copy of a real one. In the towers we leave out the French championships before 1925, because only members of French clubs were allowed to play then. In 1977 Australia was played twice, so there are two winners.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "court-lab",
+   "The Court Laboratory"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-tn.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: Tennis"
+}

@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T18:30:07.000Z",
+ "generatedAt": "2026-12-29T19:15:41.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19398,
+  "required": 19510,
   "found": 0,
-  "missing": 19398,
+  "missing": 19510,
   "invalid": 0,
   "planned": 0
  },
@@ -22,6 +22,13 @@
    "total": 17,
    "found": 0,
    "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
+  "AFC Champions League Elite": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -249,6 +256,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Copa Libertadores": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Counter-Press": {
    "total": 6,
    "found": 0,
@@ -267,6 +281,13 @@
    "total": 3370,
    "found": 0,
    "missing": 3370,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Cricket": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -400,6 +421,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Field Hockey World Cups": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1005,6 +1033,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Route Trees": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Sacred Space: Direction, Echo and Copies": {
    "total": 15,
    "found": 0,
@@ -1131,6 +1166,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Tennis": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "The Atlas Comparison Lab": {
    "total": 8,
    "found": 0,
@@ -1142,6 +1184,13 @@
    "total": 21,
    "found": 0,
    "missing": 21,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Court Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1184,6 +1233,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Ice Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1254,6 +1310,13 @@
    "total": 33,
    "found": 0,
    "missing": 33,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Pitch Laboratory": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1348,10 +1411,38 @@
    "invalid": 0,
    "planned": 0
   },
+  "UEFA Champions League": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "UEFA Conference League": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "UEFA Europa League": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "UEFA European Championship": {
    "total": 23,
    "found": 0,
    "missing": 23,
+   "invalid": 0,
+   "planned": 0
+  },
+  "UFC Championship Room": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1394,6 +1485,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "World Boxing Championship": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -244158,6 +244256,1462 @@
    "status": "missing",
    "acceptedPaths": [
     "leaguenh-zam.jpg"
+   ]
+  },
+  {
+   "path": "labpl-lift.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "It falls less than you think (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-lift.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-lift.jpg"
+   ]
+  },
+  {
+   "path": "labpl-seam.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "The secret of the seam (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-seam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-seam.jpg"
+   ]
+  },
+  {
+   "path": "labpl-curve.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "Does it really bend? (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-curve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-curve.jpg"
+   ]
+  },
+  {
+   "path": "labpl-knuckle.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "The ball without spin (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-knuckle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-knuckle.jpg"
+   ]
+  },
+  {
+   "path": "labpl-spit.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "Seventeen were allowed to go on (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-spit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-spit.jpg"
+   ]
+  },
+  {
+   "path": "labpl-change.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "Slow, but it does not look it (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-change.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-change.jpg"
+   ]
+  },
+  {
+   "path": "labpl-eyes.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "Somebody watches every ball (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-eyes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-eyes.jpg"
+   ]
+  },
+  {
+   "path": "labpl-hill.jpg",
+   "section": "The Pitch Laboratory",
+   "subject": "A little hill (one photograph, this subject only)",
+   "exhibit": "The Pitch Laboratory",
+   "folder": "(site root)",
+   "filename": "labpl-hill.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labpl-hill.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-tree.jpg",
+   "section": "Route Trees",
+   "subject": "A tree of ways (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-tree.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-tree.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-cover.jpg",
+   "section": "Route Trees",
+   "subject": "How many stand at the back? (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-cover.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-cover.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-fake.jpg",
+   "section": "Route Trees",
+   "subject": "Pretend to pass it on (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-fake.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-fake.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-motion.jpg",
+   "section": "Route Trees",
+   "subject": "One is allowed to walk (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-motion.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-motion.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-kneel.jpg",
+   "section": "Route Trees",
+   "subject": "Winning on your knees (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-kneel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-kneel.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-miracle.jpg",
+   "section": "Route Trees",
+   "subject": "That is why they kneel (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-miracle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-miracle.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-spike.jpg",
+   "section": "Route Trees",
+   "subject": "Throw it on the ground (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-spike.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-spike.jpg"
+   ]
+  },
+  {
+   "path": "boardrt-mary.jpg",
+   "section": "Route Trees",
+   "subject": "Then only praying helps (one photograph, this subject only)",
+   "exhibit": "Route Trees",
+   "folder": "(site root)",
+   "filename": "boardrt-mary.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardrt-mary.jpg"
+   ]
+  },
+  {
+   "path": "labil-slip.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "Why is ice slippery? (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-slip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-slip.jpg"
+   ]
+  },
+  {
+   "path": "labil-first.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "The first rink of machines (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-first.jpg"
+   ]
+  },
+  {
+   "path": "labil-thin.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "As thin as a finger (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-thin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-thin.jpg"
+   ]
+  },
+  {
+   "path": "labil-bone.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "Skates made of bones (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-bone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-bone.jpg"
+   ]
+  },
+  {
+   "path": "labil-hollow.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "A groove you cannot see (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-hollow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-hollow.jpg"
+   ]
+  },
+  {
+   "path": "labil-bend.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "The stick is a spring (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-bend.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-bend.jpg"
+   ]
+  },
+  {
+   "path": "labil-cold.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "Into the freezer with it (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-cold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-cold.jpg"
+   ]
+  },
+  {
+   "path": "labil-glow.jpg",
+   "section": "The Ice Laboratory",
+   "subject": "A comet on the television (one photograph, this subject only)",
+   "exhibit": "The Ice Laboratory",
+   "folder": "(site root)",
+   "filename": "labil-glow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labil-glow.jpg"
+   ]
+  },
+  {
+   "path": "labcl-clay.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Crushed bricks (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-clay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-clay.jpg"
+   ]
+  },
+  {
+   "path": "labcl-half.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Half lawn, half clay (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-half.jpg"
+   ]
+  },
+  {
+   "path": "labcl-yellow.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Yellow for the television (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-yellow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-yellow.jpg"
+   ]
+  },
+  {
+   "path": "labcl-test.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Down from 254 centimetres (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-test.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-test.jpg"
+   ]
+  },
+  {
+   "path": "labcl-number.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Five kinds of fast (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-number.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-number.jpg"
+   ]
+  },
+  {
+   "path": "labcl-spaghetti.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Spaghetti on the racquet (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-spaghetti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-spaghetti.jpg"
+   ]
+  },
+  {
+   "path": "labcl-snap.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Strings that slide (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-snap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-snap.jpg"
+   ]
+  },
+  {
+   "path": "labcl-top.jpg",
+   "section": "The Court Laboratory",
+   "subject": "Over the net and down (one photograph, this subject only)",
+   "exhibit": "The Court Laboratory",
+   "folder": "(site root)",
+   "filename": "labcl-top.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "labcl-top.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-score.jpg",
+   "section": "Tennis",
+   "subject": "Fifteen, thirty, forty (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-score.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-score.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-long.jpg",
+   "section": "Tennis",
+   "subject": "Three days, one match (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-long.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-long.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-hawk.jpg",
+   "section": "Tennis",
+   "subject": "A bird with a job (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-hawk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-hawk.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-king.jpg",
+   "section": "Tennis",
+   "subject": "30,472 people came to see it (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-king.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-king.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-gibson.jpg",
+   "section": "Tennis",
+   "subject": "The first (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-gibson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-gibson.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-ashe.jpg",
+   "section": "Tennis",
+   "subject": "Calm and clever (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-ashe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-ashe.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-serena.jpg",
+   "section": "Tennis",
+   "subject": "Twenty-three (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-serena.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-serena.jpg"
+   ]
+  },
+  {
+   "path": "leaguetn-palm.jpg",
+   "section": "Tennis",
+   "subject": "At first with the hand (one photograph, this subject only)",
+   "exhibit": "Tennis",
+   "folder": "(site root)",
+   "filename": "leaguetn-palm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguetn-palm.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-ashes.jpg",
+   "section": "Cricket",
+   "subject": "The smallest cup (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-ashes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-ashes.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-ship.jpg",
+   "section": "Cricket",
+   "subject": "The ship will not wait (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-ship.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-ship.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-tie.jpg",
+   "section": "Cricket",
+   "subject": "Level, level, and still a winner (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-tie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-tie.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-nought.jpg",
+   "section": "Cricket",
+   "subject": "Four runs short (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-nought.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-nought.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-hundred.jpg",
+   "section": "Cricket",
+   "subject": "A hundred hundreds (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-hundred.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-hundred.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-ball.jpg",
+   "section": "Cricket",
+   "subject": "The ball of the century (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-ball.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-ball.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-ipl.jpg",
+   "section": "Cricket",
+   "subject": "Ten teams, one spring (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-ipl.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-ipl.jpg"
+   ]
+  },
+  {
+   "path": "leagueck-strip.jpg",
+   "section": "Cricket",
+   "subject": "Twenty-two yards (one photograph, this subject only)",
+   "exhibit": "Cricket",
+   "folder": "(site root)",
+   "filename": "leagueck-strip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueck-strip.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-ring.jpg",
+   "section": "World Boxing Championship",
+   "subject": "Why is the ring square? (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-ring.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-ring.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-rules.jpg",
+   "section": "World Boxing Championship",
+   "subject": "Three minutes, one minute (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-rules.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-rules.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-johnson.jpg",
+   "section": "World Boxing Championship",
+   "subject": "In Sydney on Boxing Day (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-johnson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-johnson.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-marciano.jpg",
+   "section": "World Boxing Championship",
+   "subject": "49 fights, 49 wins (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-marciano.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-marciano.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-ali.jpg",
+   "section": "World Boxing Championship",
+   "subject": "I will not go (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-ali.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-ali.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-women.jpg",
+   "section": "World Boxing Championship",
+   "subject": "At last, at the Olympics (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-women.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-women.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-usyk.jpg",
+   "section": "World Boxing Championship",
+   "subject": "All belts at once (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-usyk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-usyk.jpg"
+   ]
+  },
+  {
+   "path": "leaguebx-head.jpg",
+   "section": "World Boxing Championship",
+   "subject": "What the blows do (one photograph, this subject only)",
+   "exhibit": "World Boxing Championship",
+   "folder": "(site root)",
+   "filename": "leaguebx-head.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebx-head.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-first.jpg",
+   "section": "UFC Championship Room",
+   "subject": "Which kind of fighting is best? (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-first.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-greek.jpg",
+   "section": "UFC Championship Room",
+   "subject": "Two and a half thousand years older (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-greek.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-greek.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-rules.jpg",
+   "section": "UFC Championship Room",
+   "subject": "At first there were hardly any rules (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-rules.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-rules.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-eight.jpg",
+   "section": "UFC Championship Room",
+   "subject": "Why eight corners? (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-eight.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-eight.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-rousey.jpg",
+   "section": "UFC Championship Room",
+   "subject": "The first woman (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-rousey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-rousey.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-dj.jpg",
+   "section": "UFC Championship Room",
+   "subject": "2,142 days (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-dj.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-dj.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-scale.jpg",
+   "section": "UFC Championship Room",
+   "subject": "By the kilo (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-scale.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-scale.jpg"
+   ]
+  },
+  {
+   "path": "leagueuf-tap.jpg",
+   "section": "UFC Championship Room",
+   "subject": "Tapping is no shame (one photograph, this subject only)",
+   "exhibit": "UFC Championship Room",
+   "folder": "(site root)",
+   "filename": "leagueuf-tap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueuf-tap.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-turf.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "No more meadow (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-turf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-turf.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-chand.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "He took a new stick (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-chand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-chand.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-flat.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "Only the flat side (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-flat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-flat.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-drag.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "A sling, not a blow (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-drag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-drag.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-dutch.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "Nine times orange (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-dutch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-dutch.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-last.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "Two finals in one country (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-last.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-last.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-water.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "First the sprinkler (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-water.jpg"
+   ]
+  },
+  {
+   "path": "leaguefh-left.jpg",
+   "section": "Field Hockey World Cups",
+   "subject": "No left-handers (one photograph, this subject only)",
+   "exhibit": "Field Hockey World Cups",
+   "folder": "(site root)",
+   "filename": "leaguefh-left.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguefh-left.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-idea.jpg",
+   "section": "UEFA Champions League",
+   "subject": "Prove it, then! (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-idea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-idea.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-ears.jpg",
+   "section": "UEFA Champions League",
+   "subject": "The cup with the big ears (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-ears.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-ears.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-song.jpg",
+   "section": "UEFA Champions League",
+   "subject": "Three languages in one song (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-song.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-song.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-istanbul.jpg",
+   "section": "UEFA Champions League",
+   "subject": "Three goals in six minutes (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-istanbul.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-istanbul.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-munich.jpg",
+   "section": "UEFA Champions League",
+   "subject": "The day in the snow (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-munich.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-munich.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-lisbon.jpg",
+   "section": "UEFA Champions League",
+   "subject": "All from next door (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-lisbon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-lisbon.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-table.jpg",
+   "section": "UEFA Champions League",
+   "subject": "One long table (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-table.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-table.jpg"
+   ]
+  },
+  {
+   "path": "leaguecx-fifteen.jpg",
+   "section": "UEFA Champions League",
+   "subject": "Fifteen white towers (one photograph, this subject only)",
+   "exhibit": "UEFA Champions League",
+   "folder": "(site root)",
+   "filename": "leaguecx-fifteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguecx-fifteen.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-heavy.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Fifteen kilograms of silver (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-heavy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-heavy.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-fair.jpg",
+   "section": "UEFA Europa League",
+   "subject": "A cup for trade fairs (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-fair.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-fair.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-sevilla.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Seven times Sevilla (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-sevilla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-sevilla.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-villa.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Aston Villa (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-villa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-villa.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-extra.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Thirty more minutes (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-extra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-extra.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-spot.jpg",
+   "section": "UEFA Europa League",
+   "subject": "From eleven metres (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-spot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-spot.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-bench.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Somebody else may play (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-bench.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-bench.jpg"
+   ]
+  },
+  {
+   "path": "leagueex-legs.jpg",
+   "section": "UEFA Europa League",
+   "subject": "Home and away (one photograph, this subject only)",
+   "exhibit": "UEFA Europa League",
+   "folder": "(site root)",
+   "filename": "leagueex-legs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueex-legs.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-young.jpg",
+   "section": "UEFA Conference League",
+   "subject": "The youngest cup (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-young.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-young.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-rock.jpg",
+   "section": "UEFA Conference League",
+   "subject": "A town on a rock (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-rock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-rock.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-four.jpg",
+   "section": "UEFA Conference League",
+   "subject": "All four cups (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-four.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-five.jpg",
+   "section": "UEFA Conference League",
+   "subject": "Five cups, five clubs (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-five.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-clock.jpg",
+   "section": "UEFA Conference League",
+   "subject": "The stomach still sleeps (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-clock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-clock.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-arc.jpg",
+   "section": "UEFA Conference League",
+   "subject": "The short way is bent (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-arc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-arc.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-pillars.jpg",
+   "section": "UEFA Conference League",
+   "subject": "A cup made of pillars (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-pillars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-pillars.jpg"
+   ]
+  },
+  {
+   "path": "leagueox-who.jpg",
+   "section": "UEFA Conference League",
+   "subject": "Who has to begin in July? (one photograph, this subject only)",
+   "exhibit": "UEFA Conference League",
+   "folder": "(site root)",
+   "filename": "leagueox-who.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueox-who.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-name.jpg",
+   "section": "Copa Libertadores",
+   "subject": "The cup of the liberators (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-name.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-name.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-badges.jpg",
+   "section": "Copa Libertadores",
+   "subject": "A cup full of little plates (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-badges.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-badges.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-red.jpg",
+   "section": "Copa Libertadores",
+   "subject": "King of cups (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-red.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-red.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-pele.jpg",
+   "section": "Copa Libertadores",
+   "subject": "Pelé, twice (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-pele.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-pele.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-madrid.jpg",
+   "section": "Copa Libertadores",
+   "subject": "A South American final in Spain (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-madrid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-madrid.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-high.jpg",
+   "section": "Copa Libertadores",
+   "subject": "Where the air is thin (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-high.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-high.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-higher.jpg",
+   "section": "Copa Libertadores",
+   "subject": "Even higher (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-higher.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-higher.jpg"
+   ]
+  },
+  {
+   "path": "leaguelx-now.jpg",
+   "section": "Copa Libertadores",
+   "subject": "Palmeiras in Montevideo (one photograph, this subject only)",
+   "exhibit": "Copa Libertadores",
+   "folder": "(site root)",
+   "filename": "leaguelx-now.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelx-now.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-east.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "East here, west there (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-east.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-east.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-names.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "The cup with many names (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-names.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-names.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-hilal.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "Four times blue (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-hilal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-hilal.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-urawa.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "A red wall (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-urawa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-urawa.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-lee.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "Thirty goals and more (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-lee.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-lee.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-born.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "Founded at the Asian Games (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-born.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-born.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-flag.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "A black flag for the heat (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-flag.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-flag.jpg"
+   ]
+  },
+  {
+   "path": "leagueax-final.jpg",
+   "section": "AFC Champions League Elite",
+   "subject": "2026: Al-Ahli (one photograph, this subject only)",
+   "exhibit": "AFC Champions League Elite",
+   "folder": "(site root)",
+   "filename": "leagueax-final.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueax-final.jpg"
    ]
   },
   {
