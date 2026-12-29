@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T83):** **Arcade & Fighting Game Classics**, **CRT Screens, Scanlines and Sprites**, **Transistor Counts** and **Printing Chips with Light**, Wing 04, and emergency numbers for 55 more countries. **Next in the queue:** Best-Selling Game Consoles with its neighbour on cartridges, discs and flash, then Best-Selling Video Games with game engines.
+**Finished in this batch (T84):** **All of Wing 04.** New since the last note: Best-Selling Game Consoles, Cartridges, Discs and Flash, Best-Selling Video Games, Game Engines and Frame Pacing, Best-Selling Mobile Phones, Cells, Masts and Handover, The Largest Technology Companies, Undersea Cables and Data Centres, A Timeline of Programming Languages, Compilers, Interpreters and Virtual Machines. **Next in the queue:** Wing 05, Countries & Languages: 195 Country Research Logs with its neighbour on sovereignty and recognition, then the Atlas Comparison Lab with map projections.
 
 | Batch | What is done |
 |---|---|
@@ -63,6 +63,7 @@ A museum website for students and families that feels made by a professional stu
 | T81 | **Interdisciplinary Lab:** a ring of 21 wings with 31 bridges, 12 cards, 10 people, twelve missions. **Feedback and Emergence:** loops, flocks, stripes and clocks, 13 cards and 8 people. |
 | T82 | **First Aid for every country:** a searchable choice of 195 countries, numbers for 107, ILCOR and six councils side by side. |
 | T83 | **Arcade** with four games of our own and 26 cabinets, **CRT Screens**, **Transistor Counts** (27 chips, 426 in lists), **Printing Chips with Light**; emergency numbers for 162 countries. |
+| T84 | **Wing 04 is finished:** ten more rooms, from consoles to compilers, each pair with a hall of its own and tools that reckon in the page. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -131,6 +132,11 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Intel 4004:** 2,300 or 2,250 transistors, depending on the article. The curve uses 2,250.
 - **Space Invaders:** 360,000 or 750,000 cabinets. The card names both.
 - **Playable tributes:** the brief asks for them; names, figures and rules are our own, no existing game is copied.
+- **Tetris:** 520 million for all versions, 100 million for the one for phones. The ranking can show both.
+- **Razr V3:** 110 million by Motorola, 130 in later articles. Both are named.
+- **Amazon** is missing in the list of technology firms, because Fortune counts it among shops. The hall includes it and says so.
+- **iPhone XR:** 77.4 million alone, 150.7 with the XS models.
+- **Grace Hopper and COBOL:** often called its mother; Jean Sammet denied it. Both are told.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -157,7 +163,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **86 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **110 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -206,16 +212,16 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 09 ✅ The Largest Fish (`wild-largest-fish.html`) · ✅ Buoyancy, Swim Bladders & Cartilaginous Lift (`fish-buoyancy.html`)
 
 **Brief wing 04**
-- 01 ⬜ The Innovation Archive · ⬜ Patents, Priority Disputes & Independent Co-Invention
-- 02 ⬜ Fact or Fiction · ⬜ Primary Sources, Hoaxes & How Claims Get Checked
-- 03 ⬜ Interdisciplinary Lab · ⬜ Systems Feedback Loops & Emergent Complexity
-- 04 ⬜ Arcade & Fighting Game Classics Hall · ⬜ CRT Raster Displays, Scanlines & Sprite Hardware
-- 05 ⬜ Transistor Counts · ⬜ Photolithography, EUV Optics & Silicon Cleanrooms
-- 06 ⬜ Best-Selling Game Consoles · ⬜ Cartridges, Optical Discs & Flash Storage in Consoles
-- 07 ⬜ Best-Selling Video Games · ⬜ Game Engines, Physics Loops & Frame Pacing
-- 08 ⬜ The Best-Selling Mobile Phones · ⬜ Cellular Generations, Base Stations & Handover Physics
-- 09 ⬜ The Largest Technology Companies · ⬜ Subsea Fibre Cables, Data Centres & Internet Exchange Points
-- 10 ⬜ A Timeline of Programming Languages · ⬜ Compilers, Interpreters & Virtual Machines
+- 01 ✅ The Innovation Archive (`innovation.html`) · ✅ Patents, Priority Disputes & Independent Co-Invention (`patents-priority.html`)
+- 02 ✅ Fact or Fiction (`fact-or-fiction.html`) · ✅ Primary Sources, Hoaxes & How Claims Get Checked (`sources-hoaxes.html`)
+- 03 ✅ Interdisciplinary Lab (`interdisciplinary-lab.html`) · ✅ Systems Feedback Loops & Emergent Complexity (`feedback-emergence.html`)
+- 04 ✅ Arcade & Fighting Game Classics Hall (`arcade-classics.html`) · ✅ CRT Raster Displays, Scanlines & Sprite Hardware (`crt-sprites.html`)
+- 05 ✅ Transistor Counts (`tech-transistors.html`) · ✅ Photolithography, EUV Optics & Silicon Cleanrooms (`chip-lithography.html`)
+- 06 ✅ Best-Selling Game Consoles (`tech-game-consoles.html`) · ✅ Cartridges, Optical Discs & Flash Storage in Consoles (`console-media.html`)
+- 07 ✅ Best-Selling Video Games (`tech-video-games.html`) · ✅ Game Engines, Physics Loops & Frame Pacing (`game-engines.html`)
+- 08 ✅ The Best-Selling Mobile Phones (`tech-best-selling-phones.html`) · ✅ Cellular Generations, Base Stations & Handover Physics (`phone-networks.html`)
+- 09 ✅ The Largest Technology Companies (`tech-largest-companies.html`) · ✅ Subsea Fibre Cables, Data Centres & Internet Exchange Points (`undersea-cables.html`)
+- 10 ✅ A Timeline of Programming Languages (`tech-programming-languages.html`) · ✅ Compilers, Interpreters & Virtual Machines (`compilers.html`)
 
 **Brief wing 05**
 - 01 ⬜ 195 Country Research Logs · ⬜ Sovereignty, Microstates & International Recognition Criteria
@@ -294,8 +300,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 03 ⬜ Poetry, Verse Forms & Poetics · ⬜ Acoustic Prosody, Quantitative vs. Stress Meter & Tone-Pattern Verse
 - 04 ⬜ Drama, Theatre & Stage Traditions · ⬜ Stage Acoustics, Proscenium Sightlines & Revolving-Stage Mechanics
 - 05 ⬜ Philosophy & History of Ideas · ⬜ Formal Logic, Syllogisms & Thought-Experiment Structure
-- 06 ⬜ Children's Literature & Illustrated Books · ⬜ Picture-Book Page Turns, Gutter Geometry & Woodblock/Lithograph Colour Separation
-- 07 ⬜ Comics, Manga & Graphic Novels · ⬜ Panel Closure, Reading Direction & Screentone Halftone Physics
+- 06 ✅ Children's Literature & Illustrated Books (`childrens-books.html`) · ✅ Picture-Book Page Turns, Gutter Geometry & Woodblock/Lithograph Colour Separation (`picture-book-press.html`)
+- 07 ✅ Comics, Manga & Graphic Novels (`comics.html`) · ✅ Panel Closure, Reading Direction & Screentone Halftone Physics (`comic-panels.html`)
 - 08 ⬜ Essays, Letters, Diaries & Non-Fiction Prose · ⬜ Paper-Making, Rag Pulp, Iron-Gall Ink & Archival Letterfolding
 - 09 ⬜ Reference Works, Encyclopedias & Libraries · ⬜ Classification Schemes, Card Catalogues & Knowledge-Tree Architecture
 - 10 ⬜ Speculative, Science Fiction & Mystery Traditions · ⬜ Locked-Room Geometry, Fair-Play Clue Graphs & Scientific Extrapolation
@@ -449,12 +455,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - ✅ Natural Disasters, Hazard Physics & Preparedness (site wing 10) (`natural-hazards.html`) · ✅ Return-Period Probability, Intensity Scales & Building Resilience (`return-periods.html`)
 
 ### Rooms on the site that no brief covers
-**143 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
+**145 rooms.** They exist, but none of the briefs received so far asks for a rebuild. Please check whether a brief is missing.
 - **07 People & Legacies (3):** The Oldest People Ever Verified; The Moonwalkers; Time Person of the Year
 - **08 Library, Language & Connections (7):** Virtual Dictionary; Quotes; The Connections Institute; Discovery Crossroads; The Best-Selling Books; The Most Spoken Languages; Christmas Characters & Santa’s Reindeer
 - **09 At the Table (8):** The Five Flavour Profiles & Culinary Pairing Lab; Cultural Culinary Routes; Coffee Producers; Wine Producers; Cocoa Production by Country; Rice Production by Country; Potato Production by Country; The Scoville Scale
 - **10 Earth, Oceans & Climate (11):** Astral Earth; Summits Above 8,000 Metres; The Seven Summits; Islands of the World; Longest River Systems; Great Lakes of the World; Deserts of the World; The Five Oceans; The Deepest Trenches; Great Earthquakes; The Largest Volcanic Eruptions
-- **11 Human Body, Mind & Medicine (9):** Conditions & Diseases; Psychology & Cognitive Illusions Lab; The Bones of the Skeleton; Hormones of the Body; Causes of Death Worldwide; Life Expectancy by Country; Child Mortality; Doctors per Person; The Largest Hospitals
+- **11 Human Body, Mind & Medicine (11):** Conditions & Diseases; Psychology & Cognitive Illusions Lab; The Bones of the Skeleton; Hormones of the Body; Causes of Death Worldwide; Life Expectancy by Country; Child Mortality; Doctors per Person; The Largest Hospitals; Massage, Sauna and Floating; Heat, Cold and Floating in the Body
 - **12 Engineering, Aviation & Megastructures (9):** Hangar Registry; Aircraft & Airlines; Airline Alliances; The Architecture Archive; Airport Atlas; The Tallest Buildings; The Longest Suspension Bridges; The Longest Tunnels; The Tallest Dams
 - **13 Time Machine & Chronicles (9):** Chronicle Corridor; Parallel Histories; The Oldest Cities; The Oldest Universities; The Largest Cities in History; The Far Future; The Longest-Reigning Monarchs; The Oldest Buildings Still Standing; The Pyramids of Egypt
 - **14 Visual Arts & World Museum of Antiquities (10):** Record Prices for Paintings; The Most-Visited Art Museums; The Largest Art Museums; The Tallest Statues; Record Prices for Sculptures; Record Prices for Photographs; Stolen Paintings; Giant Stones of the Ancient World; The Pyramids of Egypt; The Paintings of Vermeer
@@ -472,7 +478,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: arcade, screens, chips (T83)
+### Latest batch: Wing 04 finished (T84)
+- **Companies, cables, languages, compilers:** the check of their texts by a second reader was still running when this was saved.
+- **Research spending** is missing for Amazon, Foxconn, Microsoft, Meta, TSMC, Sony, Dell, Broadcom and Oracle, because no page of theirs with the figure could be read. The room says so. The figures for Apple, Samsung and Tencent come from press reports, those for Alphabet and Nvidia from extracts of their filings.
+- **Phone sales:** the list on Wikipedia bears a warning since June 2025 that its figures are disputed. The room takes its own figures from the articles on each phone and says which are doubtful.
+- **Loading times, wavering signals, loop times and the 84 channels** are examples of ours, marked as such in the rooms.
+
+### arcade, screens, chips (T83)
 - **Chip rooms:** the check of their texts against the articles by a second reader was still running when this was saved.
 - **The tube filter, the lithography steps and the dust** are simple pictures of ours, not measurements.
 - **33 countries still have no emergency number,** 13 more have none for an ambulance, because sources disagree or no government page was found.
@@ -825,6 +837,7 @@ None are half-finished.
 - **Interdisciplinary Lab:** `interdisciplinary-lab.html`, `bridge-room.js`, `bridge-room-data.js`, `interdisciplinary-lab.js` (missions); `feedback-emergence.html`, `loop-room.js`, `loop-room-data.js`; hall `room3d-bridge.js`; pictures `assets/bridgeroom/`, `assets/looproom/`.
 - **Country numbers:** `aid-country.js`, `emergency-numbers-data.js` (generated), `scripts/t54/build_emergency.py`, `qa/aid/official-numbers.txt`, `qa/aid/second-witness.txt`, `qa/aid/wikidata-emergency.json`. `make_pages.py` knows `top` now: markup above the notice.
 - **Arcade:** `arcade-classics.html`, `arcade-room.js`, `arcade-room-data.js`, `arcade-play.js` (the games), `arcade-room.css`; `crt-sprites.html`, `tube-room.js`, `tube-room-data.js`; hall `room3d-arcade.js`; pictures `assets/arcaderoom/`, `assets/tuberoom/`. **Chips:** `tech-transistors.html`, `chip-room.js`, `chip-room-data.js`, `tech-transistors-data.js` (long lists); `chip-lithography.html`, `litho-room.js`, `litho-room-data.js`; hall `room3d-chip.js`; pictures `assets/chiproom/`, `assets/lithoroom/`.
+- **Halls:** `room3d-console.js`, `room3d-game.js`, `room3d-phone.js`, `room3d-firm.js`, `room3d-lang.js` (two halls each). **Pages and texts:** `tech-game-consoles.html` + `console-room*.js`, `console-media.html` + `media-room*.js`, `tech-video-games.html` + `game-room*.js`, `game-engines.html` + `engine-room*.js`, `tech-best-selling-phones.html` + `phone-room*.js`, `phone-networks.html` + `cell-room*.js`, `tech-largest-companies.html` + `firm-room*.js`, `undersea-cables.html` + `cable-room*.js`, `tech-programming-languages.html` + `lang-room*.js`, `compilers.html` + `compiler-room*.js`. The long lists stay in the `tech-…-data.js` files. Shared style: `arcade-room.css`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -896,21 +909,25 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Arcade:** four playable games of our own (Star Defender, Maze Chomper, Dojo Duel, Block Stacker), 26 famous cabinets, the Senate hearing and age ratings, three small experiments.
-- **CRT Screens:** a picture tube cut open, bare squares against a glowing tube, figures on one line, water made of numbers.
-- **Transistor Counts:** 27 chips on two scales, density of one die against many, what 3 nm really measures, the lists of 426 chips.
-- **Printing Chips with Light:** how fine a line can get, seven steps, dust and yield, nine classes of air.
-- **Emergency numbers:** 162 of 195 countries now have numbers, 149 of them for an ambulance.
+- **Consoles and storage:** two of 15 consoles side by side, a ladder of memory, one that opens in five layers, shipped against sold; five kinds of memory and how long they keep you waiting, a disc that slows down, a lock chip.
+- **Video games and engines:** a ranking that changes with the way of counting; a ball and a thin wall in even and uneven steps, the budget of a picture, who touches whom, torn pictures.
+- **Phones and networks:** ten phones side by side and how sure their figures are; a drive past three masts, frequencies that repeat, four ages of data, 160 characters.
+- **Companies and cables:** 18 firms by five measures; how long a question travels, a cable in eight layers, a net you can cut.
+- **Languages and compilers:** a family tree of 28 languages, one task in eight of them; a little compiler that really runs in the page.
+- **Arcade, CRT, Transistors, Lithography** (last batch): the check of the two chip rooms is finished and its corrections are in.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T83 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T84 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **The four games** played by keys at both widths; Escape hands the keys back; every cell of the maze can be reached; the duel can be won.
-- **A helper with the verifier role** compared Arcade and CRT with 45 articles; its findings were worked in.
+- **The little compiler** gave the same result as the browser for 4,000 random sums.
+- **Code samples:** Python, JavaScript, SQL, C and Rust were run and gave 14. Haskell, Lisp and Prolog could not be run here.
+- **Ball and wall:** the three buttons do what they promise, for even and uneven steps.
+- **Every chart** was looked at in both widths; labels that ran into each other on the phone were moved.
+- **A helper with the verifier role** compared consoles, storage, games, engines, phones and networks with their articles; its findings were worked in.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 366 pages, no fault in any page (`makers.html` timed out once and loaded when repeated).
-- **Every page after T83:** the check of the whole site follows after the next rooms; the four new pages were checked one by one.
+- **Every page after the batch before:** 366 pages, no fault in any page (`makers.html` timed out once and loaded when repeated). The ten new pages were checked one by one; the check of the whole site follows this commit.
+- **Every page after T84:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -922,7 +939,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Consoles and video games: both old pages hold a table (`tech-game-consoles-data.js`, `tech-video-games-data.js`) that stays under the new halls.
+0. **Start here:** Wing 05, line 906 of `qa/briefs/2026-12-25-every-room-briefs.md`. The country pages, their data and the 195 country notes exist already; the 195-country research itself must stay untouched.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

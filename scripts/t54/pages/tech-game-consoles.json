@@ -1,0 +1,55 @@
+{
+ "p": "gc",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Best-Selling Game Consoles",
+ "desc": "From the Odyssey without a processor to the Switch 2: compare two consoles, climb the ladder of memory, open one in five layers and find out what sold really means.",
+ "lede": "Every one of these was once the best present in the world.",
+ "sections": [
+  [
+   "memory",
+   "A ladder of memory",
+   "Each step stands for twice as much.",
+   "Main memory only, without the extra memory for the picture."
+  ],
+  [
+   "inside",
+   "Open it",
+   "Pull the layers apart in the hall.",
+   ""
+  ],
+  [
+   "sold",
+   "Shipped or sold?",
+   "A hundred consoles leave a factory.",
+   "Invented numbers, to show the difference."
+  ],
+  [
+   "table",
+   "The full list",
+   "59 consoles by units sold.",
+   "Read 22 December 2026."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try Game Boy, disc, Yokoi or 1994",
+ "made": "All shells in the hall are our own plain shapes. They follow the ages of consoles, not the design of any maker.",
+ "read": "29 December 2026; the long list 22 December 2026",
+ "next": [
+  [
+   "console-media",
+   "Cartridges, Discs and Flash"
+  ],
+  [
+   "tech-video-games",
+   "Best-Selling Video Games"
+  ]
+ ],
+ "data": "tech-game-consoles-data.js\"></script><script defer src=\"console-room-data.js",
+ "scene": "room3d-console.js",
+ "script": "console-room.js"
+}

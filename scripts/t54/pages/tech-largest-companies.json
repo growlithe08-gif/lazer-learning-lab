@@ -1,0 +1,49 @@
+{
+ "p": "fc",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "The Largest Technology Companies",
+ "desc": "Large by what? Eighteen firms from Amazon to ASML by income, profit, research, people and age, what is left of a hundred dollars, two side by side and the list of 2026.",
+ "lede": "The smallest firm in this hall can bring all the others to a halt.",
+ "sections": [
+  [
+   "hundred",
+   "A hundred dollars",
+   "How many stay in the till?",
+   "Operating profit divided by income, rounded."
+  ],
+  [
+   "pair",
+   "Two side by side",
+   "Pick any two.",
+   ""
+  ],
+  [
+   "table",
+   "The list of 2026",
+   "29 firms by income.",
+   "Read 22 December 2026. Amazon is missing, because the source counts it among shops."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try Taiwan, chips, 1911, Hopp or WeChat",
+ "made": "Figures are those of each firm for the year named on its card. SAP and ASML were turned from euros into dollars with the same rate. No logo is shown.",
+ "read": "29 December 2026; the list 22 December 2026",
+ "next": [
+  [
+   "undersea-cables",
+   "Undersea Cables and Data Centres"
+  ],
+  [
+   "tech-transistors",
+   "Transistor Counts"
+  ]
+ ],
+ "data": "tech-largest-companies-data.js\"></script><script defer src=\"firm-room-data.js",
+ "scene": "room3d-firm.js",
+ "script": "firm-room.js"
+}

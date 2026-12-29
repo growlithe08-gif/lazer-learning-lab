@@ -1,0 +1,22 @@
+/* Compilers, Interpreters and Virtual Machines (Wing 04). Read on 29 December 2026. */
+(function () {
+  'use strict'; var W = 'https://en.wikipedia.org/wiki/', src = {}; [['co', 'Compiler'], ['le', 'Lexical_analysis'], ['as', 'Abstract_syntax_tree'], ['by', 'Bytecode'], ['ji', 'Just-in-time_compilation'], ['ll', 'LLVM'], ['ja', 'Java_(programming_language)'], ['li', 'Lisp_(programming_language)'], ['pHo', 'Grace_Hopper'], ['pBa', 'John_Backus']].forEach(function (s) { src[s[0]] = ['Wikipedia: ' + s[1].replace(/_/g, ' '), W + s[1]]; });
+  window.LLL_COMPILERROOM = {
+    read: '29 December 2026', src: src,
+    items: [
+      { id: 'compiler', name: 'The compiler', g: 'way', cls: 'Translate first, then run', k: 'compiler ahead of time machine code hopper a-0', lead: ['It reads the whole program and writes a new one that the processor understands. After that the original is no longer needed.', 'co'], how: [['Grace Hopper is often named as the author of the first one. Her A-0 was ready by 1952.', 'pHo']] },
+      { id: 'lexer', name: 'Letters become words', g: 'front', cls: 'The lexer', k: 'lexer lexical analysis scanner token whitespace', lead: ['Number, sign, name, bracket: the text is cut into pieces. Spaces and remarks fall to the floor.', 'le'] },
+      { id: 'parser', name: 'Words become a tree', g: 'front', cls: 'The parser', k: 'parser ast abstract syntax tree precedence', lead: ['What belongs together hangs together. Brackets are no longer needed after that, because the tree already says it.', 'as'] },
+      { id: 'types', name: 'Does it make sense?', g: 'front', cls: 'Checking', k: 'semantic analysis type check symbol table', lead: ['Can you add a word to a number? Has anybody ever introduced this name? The third look finds what the grammar allows and sense forbids.', 'co as'] },
+      { id: 'ir', name: 'The language in the middle', g: 'back', cls: 'Intermediate code', k: 'intermediate representation ir llvm lattner adve ssa', lead: ['Many languages in front, many processors behind. With one common language in the middle nobody has to write every pair.', 'll co'], rows: [['LLVM, begun', '2000, University of Illinois', 'll']] },
+      { id: 'opt', name: 'The tidy-up', g: 'back', cls: 'Optimising', k: 'optimizer constant folding dead code', lead: ['Two times three is always six, so why reckon it every time? What is known beforehand is worked out beforehand.', 'co'], how: [['The result must be the same. Only the way to it may change.']] },
+      { id: 'inter', name: 'The interpreter', g: 'way', cls: 'Read and do at once', k: 'interpreter eval russell immediate', lead: ['It reads a line and does it, without translating anything first. That starts at once, but every repetition is read again.', 'ji'], how: [['One of the first was the Lisp of Steve Russell, built from a function that was meant only for reading.', 'li']] },
+      { id: 'vm', name: 'A computer that does not exist', g: 'way', cls: 'Bytecode and virtual machine', k: 'bytecode virtual machine java python lua beam stack', lead: ['The program is translated for an invented computer. A small program on every real one plays that computer.', 'by'], rows: [['Used by', 'Java, Python, Lua, Erlang', 'by']] },
+      { id: 'jit', name: 'Translate while running', g: 'way', cls: 'JIT', k: 'jit just in time hotspot mccarthy thompson gosling v8', lead: ['It starts with reading and watches what comes again and again. Only those places are translated, and kept.', 'ji'], rows: [['Oldest known idea', '1960, John McCarthy', 'ji'], ['PHP and Python', 'since 2020 and 2024, the latter as a trial', 'ji']] }],
+    people: [
+      { name: 'Grace Hopper', role: 'Mathematician, one of the first compilers', life: '1906–1992', s: 'pHo', text: 'Born in New York City.' },
+      { name: 'John Backus', role: 'Computer scientist, a way to write down grammars', life: '1924–2007', s: 'pBa', text: 'Born in Philadelphia. The Backus–Naur form bears his name.' }],
+    history: [['1952', 'A-0 is ready.', 'pHo'], ['1960', 'Translating while running, on paper.', 'ji'], ['1968', 'Ken Thompson does it for searching in texts.', 'ji'], ['1993', 'James Gosling uses the word JIT.', 'ji'], ['2000', 'LLVM begins.', 'll'], ['2020', 'PHP gets a JIT.', 'ji'], ['2024', 'Python gets one as a trial.', 'ji']],
+    debates: [['Was A-0 a compiler?', 'Yes. It put programs together from ready parts, and the word itself comes from that.', 'pHo', 'It was more like what we call a linker today. A compiler in the full sense came with Fortran.', 'pHo pBa']]
+  };
+})();

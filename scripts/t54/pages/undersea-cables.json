@@ -1,0 +1,55 @@
+{
+ "p": "uc",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Undersea Cables and Data Centres",
+ "desc": "Your message runs along the bottom of the sea: work out how long it travels, peel a cable layer by layer, send light through clear and cloudy glass, cut cables and find the detour.",
+ "lede": "The cloud lies on the bottom of the sea, as thick as a garden hose.",
+ "sections": [
+  [
+   "layers",
+   "Layer by layer",
+   "Peel the cable in the hall.",
+   ""
+  ],
+  [
+   "glass",
+   "How clear is clear?",
+   "Send light through a fibre.",
+   "Window glass is a round value of ours."
+  ],
+  [
+   "cut",
+   "Cut a cable",
+   "The net looks for another way.",
+   "A drastically simplified net of 14 cables, each reckoned a quarter longer than the straight way."
+  ],
+  [
+   "pue",
+   "What is wasted",
+   "Everything beyond the computers themselves.",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try shark, Tonga, Kao, 1858 or Frankfurt",
+ "made": "Distances are great circles between the cities. The real course of cables is longer and different.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-largest-companies",
+   "The Largest Technology Companies"
+  ],
+  [
+   "phone-networks",
+   "Cells, Masts and Handover"
+  ]
+ ],
+ "data": "cable-room-data.js",
+ "scene": "room3d-firm.js",
+ "script": "cable-room.js"
+}

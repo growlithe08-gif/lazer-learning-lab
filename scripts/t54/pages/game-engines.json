@@ -1,0 +1,55 @@
+{
+ "p": "ge",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Game Engines and Frame Pacing",
+ "desc": "Why a ball can fly through a wall: even and uneven steps, the sixteen thousandths of a second for one picture, a jump that depends on the computer, boxes round boxes and torn pictures.",
+ "lede": "Sixty times a second, a whole world is reckoned and painted anew.",
+ "sections": [
+  [
+   "budget",
+   "The budget of a picture",
+   "Four jobs have to share the time.",
+   "The times are examples."
+  ],
+  [
+   "jump",
+   "The same jump?",
+   "With uneven steps, a better computer jumps higher.",
+   ""
+  ],
+  [
+   "pairs",
+   "Who touches whom?",
+   "First the rough look, then the close one.",
+   ""
+  ],
+  [
+   "beat",
+   "The beat of the screen",
+   "The screen draws 60 times a second. The game does not always keep up.",
+   ""
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try wall, budget, box, torn or Verlet",
+ "made": "The ball, the wall and the jump are reckoned here in your browser, with a simple method. Real engines use finer ones.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-video-games",
+   "Best-Selling Video Games"
+  ],
+  [
+   "arcade-classics",
+   "Arcade & Fighting Game Classics"
+  ]
+ ],
+ "data": "engine-room-data.js",
+ "scene": "room3d-game.js",
+ "script": "engine-room.js"
+}

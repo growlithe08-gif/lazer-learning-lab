@@ -1,0 +1,49 @@
+{
+ "p": "pl",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "A Timeline of Programming Languages",
+ "desc": "From Ada Lovelace’s Note G to Zig: light up a family tree of 28 languages, read the same small task in eight of them, see who tidies up the memory, and browse 422 languages by decade.",
+ "lede": "Every one of them was invented because somebody was annoyed by the one before.",
+ "sections": [
+  [
+   "idiom",
+   "One task, eight languages",
+   "Add up all even numbers in a list.",
+   "All lines are our own."
+  ],
+  [
+   "sorts",
+   "Two questions for 28 languages",
+   "When are mistakes found, and who tidies up?",
+   ""
+  ],
+  [
+   "table",
+   "The long list",
+   "422 languages by year.",
+   "Read 22 December 2026."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try moon, tombstone, Ruby, 1957 or Zuse",
+ "made": "The threads follow what the articles name as influences. We show only the strongest ones, and only between the 28 languages here.",
+ "read": "29 December 2026; the long list 22 December 2026",
+ "next": [
+  [
+   "compilers",
+   "Compilers, Interpreters and Virtual Machines"
+  ],
+  [
+   "tech-transistors",
+   "Transistor Counts"
+  ]
+ ],
+ "data": "tech-programming-languages-data.js\"></script><script defer src=\"lang-room-data.js",
+ "scene": "room3d-lang.js",
+ "script": "lang-room.js"
+}

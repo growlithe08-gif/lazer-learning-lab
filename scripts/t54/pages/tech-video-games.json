@@ -1,0 +1,49 @@
+{
+ "p": "vg",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Best-Selling Video Games",
+ "desc": "From Super Mario Bros. to Minecraft: compare two games, change the way of counting and see the first place move, open a boxed edition and browse the 50 best-sellers.",
+ "lede": "Four hundred million copies of one game. Who counts them, and how?",
+ "sections": [
+  [
+   "order",
+   "Who is first?",
+   "It depends on what you count.",
+   "Sales as listed on 22 December 2026."
+  ],
+  [
+   "inside",
+   "A game in a box",
+   "Pull the pieces apart in the hall.",
+   ""
+  ],
+  [
+   "table",
+   "The full list",
+   "The 50 best-selling games.",
+   "Read 22 December 2026."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try cubes, farm, Poland, Tajiri or 1996",
+ "made": "The four covers in the hall, the map and the cube world are our own. No publisher's picture is shown.",
+ "read": "29 December 2026; the long list 22 December 2026",
+ "next": [
+  [
+   "game-engines",
+   "Game Engines and Frame Pacing"
+  ],
+  [
+   "tech-game-consoles",
+   "Best-Selling Game Consoles"
+  ]
+ ],
+ "data": "tech-video-games-data.js\"></script><script defer src=\"game-room-data.js",
+ "scene": "room3d-game.js",
+ "script": "game-room.js"
+}

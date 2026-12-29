@@ -1,0 +1,49 @@
+{
+ "p": "cm",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Compilers, Interpreters and Virtual Machines",
+ "desc": "Write a sum and follow it through a real little compiler: letters, words, tree, orders and a machine with a pile. Then tidy up code, race three ways to run a loop and find out who notices a mistake.",
+ "lede": "A computer understands not a word of your program. Somebody has to translate.",
+ "sections": [
+  [
+   "tidy",
+   "The tidy-up",
+   "Fewer orders, same result.",
+   "Worked out by hand for three lines."
+  ],
+  [
+   "race",
+   "Three ways to run",
+   "Read, translate, or watch first.",
+   "The times are examples: 50 µs a round for reading, 1 for translated code, 0.2 seconds to translate."
+  ],
+  [
+   "who",
+   "Who notices the mistake?",
+   "Five wrong lines.",
+   "Checked by the same little compiler."
+  ]
+ ],
+ "css": [
+  "arcade-room.css"
+ ],
+ "find": "Try tree, token, Hopper, Java or JIT",
+ "made": "The compiler at the desk is our own and very small. It only knows numbers, four signs and brackets.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-programming-languages",
+   "A Timeline of Programming Languages"
+  ],
+  [
+   "game-engines",
+   "Game Engines and Frame Pacing"
+  ]
+ ],
+ "data": "compiler-room-data.js",
+ "scene": "room3d-lang.js",
+ "script": "compiler-room.js"
+}
