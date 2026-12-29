@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T03:18:22.000Z",
+ "generatedAt": "2026-12-29T03:31:57.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18543,
+  "required": 18568,
   "found": 0,
-  "missing": 18543,
+  "missing": 18568,
   "invalid": 0,
   "planned": 0
  },
@@ -221,6 +221,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Feedback and Emergence": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
   "First Aid, CPR & AED Fundamentals": {
    "total": 10,
    "found": 0,
@@ -351,6 +358,13 @@
    "total": 47,
    "found": 0,
    "missing": 47,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Interdisciplinary Lab": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -232483,6 +232497,331 @@
    "status": "missing",
    "acceptedPaths": [
     "pulseroom-body.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-cross.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "A cross on a film (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-cross.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-cross.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-hodgkin.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Thirty-five years for insulin (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-hodgkin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-hodgkin.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-scan.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Slices of a living person (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-scan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-scan.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-fold.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "How does it fold? (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-fold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-fold.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-plates.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "The floor that moves (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-plates.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-plates.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-map.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "She drew what nobody believed (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-map.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-map.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-carbon.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Physics for archaeologists (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-carbon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-carbon.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-stars.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Stones and stars (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-stars.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-stars.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-bit.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "The bit (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-bit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-bit.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-loom.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Cards that weave (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-loom.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-loom.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-burr.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "Hooks from a burr (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-burr.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-burr.jpg"
+   ]
+  },
+  {
+   "path": "bridgeroom-beak.jpg",
+   "section": "Interdisciplinary Lab",
+   "subject": "The kingfisher train (one photograph, this subject only)",
+   "exhibit": "Interdisciplinary Lab",
+   "folder": "(site root)",
+   "filename": "bridgeroom-beak.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bridgeroom-beak.jpg"
+   ]
+  },
+  {
+   "path": "looproom-loop.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "What is a loop? (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-loop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-loop.jpg"
+   ]
+  },
+  {
+   "path": "looproom-balance.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Loops that calm (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-balance.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-balance.jpg"
+   ]
+  },
+  {
+   "path": "looproom-grow.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Loops that explode (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-grow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-grow.jpg"
+   ]
+  },
+  {
+   "path": "looproom-governor.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Two balls that rule a machine (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-governor.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-governor.jpg"
+   ]
+  },
+  {
+   "path": "looproom-late.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "The shower problem (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-late.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-late.jpg"
+   ]
+  },
+  {
+   "path": "looproom-tip.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Tipping points (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-tip.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-tip.jpg"
+   ]
+  },
+  {
+   "path": "looproom-hares.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Hares and foxes (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-hares.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-hares.jpg"
+   ]
+  },
+  {
+   "path": "looproom-boids.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Three rules, one flock (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-boids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-boids.jpg"
+   ]
+  },
+  {
+   "path": "looproom-clocks.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Clocks that listen (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-clocks.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-clocks.jpg"
+   ]
+  },
+  {
+   "path": "looproom-stripes.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "Stripes that nobody drew (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-stripes.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-stripes.jpg"
+   ]
+  },
+  {
+   "path": "looproom-bz.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "A liquid with a pulse (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-bz.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-bz.jpg"
+   ]
+  },
+  {
+   "path": "looproom-life.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "A world with three rules (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-life.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-life.jpg"
+   ]
+  },
+  {
+   "path": "looproom-whole.jpg",
+   "section": "Feedback and Emergence",
+   "subject": "More than the parts (one photograph, this subject only)",
+   "exhibit": "Feedback and Emergence",
+   "folder": "(site root)",
+   "filename": "looproom-whole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "looproom-whole.jpg"
    ]
   },
   {

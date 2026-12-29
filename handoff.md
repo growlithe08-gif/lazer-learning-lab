@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T80):** **First Aid, CPR & AED Fundamentals** and **Recoil, Airway and Shock**, both new in Wing 11. **Next in the queue:** Interdisciplinary Lab with its new neighbour on feedback and emergence, then Arcade Classics.
+**Finished in this batch (T81):** **Interdisciplinary Lab** as a hall and its new neighbour **Feedback and Emergence**, Wing 04. **Next in the queue:** Arcade & Fighting Game Classics with its new neighbour on picture tubes, then Transistor Counts.
 
 | Batch | What is done |
 |---|---|
@@ -60,6 +60,7 @@ A museum website for students and families that feels made by a professional stu
 | T78 | **Fact or Fiction:** a sorting desk for the cards of all 21 wings, missed cards, 14 cards and 5 people. **Primary Sources and Hoaxes:** seven claims, six tests, a carbon clock, 15 cards and 8 people. |
 | T79 | **Comics, Manga & Graphic Novels** and **Children’s Literature:** two halls and a catalogue of 679 figures and series that loads shelf by shelf. **Panels, Reading Direction and Dots** and **Page Turns, Gutters and Colour Plates** beside them. |
 | T80 | **First Aid, CPR & AED Fundamentals:** seventeen emergencies step by step after the Singapore guidelines of 2026, 85 drawings, 10 cards and 6 people. **Recoil, Airway and Shock:** the physics behind it, 12 cards and 4 people. |
+| T81 | **Interdisciplinary Lab:** a ring of 21 wings with 31 bridges, 12 cards, 10 people, twelve missions. **Feedback and Emergence:** loops, flocks, stripes and clocks, 13 cards and 8 people. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -118,6 +119,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **1777**, the Singapore line for non-emergency ambulances, ends on 1 January 2027. It is therefore not on the page.
 - **CPR for children:** Singapore 15 to 2, USA 30 to 2 for one helper. The page shows Singapore and names the difference.
 - **BE-FAST:** the brief asks for both. Singapore suggests FAST; studies disagree on which finds more strokes. The page says so.
+- **Two clocks of Huygens:** one article says 1665, another 1666. The page names both.
+- **Kingfisher train:** the well-known figures about saved energy have no good source and are left out.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -459,7 +462,10 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: first aid (T80)
+### Latest batch: interdisciplinary lab (T81)
+- **Bridges between wings** are only shown where a story or two rooms explain them. For most pairs the page says that no bridge is built yet.
+
+### first aid (T80)
 - **First Aid was not read by a doctor or trainer.** Please let somebody with a valid certificate look at it before you point people to it.
 - **Topics from older texts:** bleeding, burns, bones, heat and poison rest on the Singapore texts of 2020 and 2021, because the 2026 edition refers back to them. Several hospital and council sites could be read only through search results.
 - **Heart, burns, stroke:** wording follows the official texts, not the newest single studies.
@@ -794,6 +800,7 @@ None are half-finished.
 - **Fact or Fiction:** `fact-or-fiction.html`, `verdict-room.js`, `verdict-room-data.js`, `verdict-room.css`; `sources-hoaxes.html`, `hoax-room.js`, `hoax-room-data.js`; halls `room3d-verdict.js`; pictures `assets/verdictroom/`, `assets/hoaxroom/`.
 - **Comics and books:** `comics.html`, `comic-room.js`, `comic-room-data.js`; `comic-panels.html`, `gutter-room.js`, `gutter-room-data.js`; `childrens-books.html`, `book-room.js`, `book-room-data.js`; `picture-book-press.html`, `press-room.js`, `press-room-data.js`; halls `room3d-comics.js`, `room3d-books.js`; catalogue `cast-catalog.js`, `cast-catalog.css`, `comic-cast-*.js`, `book-cast-*.js`, made by `scripts/t54/build_cast.py` from `scripts/t54/comics/*.txt`, `overrides.json` and `qa/comics/facts.json`. To add a figure: one line in the text file, then `fetch_comics.py`, then `build_cast.py`.
 - **First Aid:** `first-aid.html`, `first-aid.js`, `aid-room-data.js`, `aid-pics.js` (drawings), `aid-room.css`; `cpr-physics.html`, `cpr-physics.js`, `pulse-room-data.js`; hall `room3d-aid.js`; pictures `assets/aidroom/`, `assets/pulseroom/`.
+- **Interdisciplinary Lab:** `interdisciplinary-lab.html`, `bridge-room.js`, `bridge-room-data.js`, `interdisciplinary-lab.js` (missions); `feedback-emergence.html`, `loop-room.js`, `loop-room-data.js`; hall `room3d-bridge.js`; pictures `assets/bridgeroom/`, `assets/looproom/`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -865,20 +872,18 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **First Aid:** seventeen emergencies with steps for adults, children and babies, for anybody and after a course. Every step has its own drawing; a slideshow with keys, dots and play. Reasons, mistakes, when to call 995, where guidelines differ, sources with year.
-- **Main source:** the Singapore guidelines of 2026 (Resuscitation and First Aid Council), read in full.
-- **Recoil, Airway and Shock:** a chest as a pump, a tilted head, two kinds of shock. Physics only.
+- **Interdisciplinary Lab:** a ring with all 21 wings and 31 bridges, twelve discoveries made between two fields. The twelve missions and their saved progress stay.
+- **Feedback and Emergence:** a loop with a delay, a flock with three rules, stripes that grow, metronomes that fall into step.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T80 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T81 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **A helper with the verifier role** compared every sentence with the 2026 texts and named about 40 weak points; all of them were worked in, the nine risky ones first.
-- **All 195 step pictures** clicked through at both widths: caption fits the step, buttons at least 44 px, keys and play work, play is hidden under reduced motion.
-- **Whole site after T79:** 363 pages, 0 problems.
+- **Two helpers** compared the texts with about 50 articles. Eight bridges got better rooms, one was dropped, and five statements were corrected or softened.
+- **All 31 bridges** clicked through at 1280 and 375 px, every link leads to an existing room; the missions still save.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 363 pages after T79, 0 problems.
-- **Every page after T80:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 363 pages after T79, 0 problems; T80 and T81 were checked page by page.
+- **Every page after T81:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -890,7 +895,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Interdisciplinary Lab: halls `room3d-bridge.js` are written but were not looked at yet; the old page has twelve missions that stay.
+0. **Start here:** Arcade Classics: the four games are written in `arcade-play.js`, both halls in `room3d-arcade.js`; neither was looked at in a browser yet.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

@@ -1,0 +1,49 @@
+{
+ "p": "em",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Feedback and Emergence",
+ "desc": "Why a shower scalds you, how a flock flies without a leader and how stripes grow out of nothing: loops, delays and patterns to play with.",
+ "lede": "Simple rules, a loop, a little time, and something appears that nobody planned.",
+ "sections": [
+  [
+   "flock",
+   "Three rules, one flock",
+   "Change the rules and wait a moment.",
+   ""
+  ],
+  [
+   "stripes",
+   "Stripes that draw themselves",
+   "Pick a mixture and watch it grow.",
+   "The pictures come from the model of Gray and Scott, a later relative of Alan Turing’s idea."
+  ],
+  [
+   "clocks",
+   "Five clocks on a board",
+   "Let the board roll, or hold it fast.",
+   "The metronomes follow the model of Yoshiki Kuramoto."
+  ]
+ ],
+ "css": [
+  "interdisciplinary-lab.css"
+ ],
+ "find": "Try governor, starling, Turing or delay",
+ "made": "Fish, stripes, metronomes, hares and foxes are calculated while you watch, with small models. They are not measurements.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "interdisciplinary-lab",
+   "Interdisciplinary Lab"
+  ],
+  [
+   "tech-programming-languages",
+   "Programming Languages"
+  ]
+ ],
+ "data": "loop-room-data.js",
+ "scene": "room3d-bridge.js",
+ "script": "loop-room.js"
+}

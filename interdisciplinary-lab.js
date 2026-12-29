@@ -78,4 +78,5 @@
   brief.addEventListener('change', function (e) { var c = e.target.closest('[data-k]'); if (!c) return; var a = prog[cur] = prog[cur] || []; a[+c.dataset.k] = c.checked ? 1 : 0; save(); renderList(); renderBrief(); var again = brief.querySelector('[data-k="' + c.dataset.k + '"]'); if (again) again.focus(); });
   brief.addEventListener('click', function (e) { var b = e.target.closest('[data-d]'); if (b) openMission(cur + +b.dataset.d, false); });
   renderPanel(); openMission(0, false);
+  if (window.LLL_BRIDGEROOM) root.querySelector('.ix-sec').remove(); /* the hall above shows all 21 wings now */
 })();

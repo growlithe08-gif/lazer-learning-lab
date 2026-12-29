@@ -1,0 +1,43 @@
+{
+ "p": "ix",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Interdisciplinary Lab",
+ "desc": "Pick two of the 21 wings and see what joins them: X-rays and DNA, magnets and continents, a loom and a computer. With twelve missions through the museum.",
+ "lede": "The most surprising discoveries were made on the border between two subjects.",
+ "sections": [
+  [
+   "missions",
+   "Twelve missions",
+   "Three stops each. Your progress stays in this browser.",
+   "The connections in the missions are invitations to think across subjects, not claims about history."
+  ]
+ ],
+ "raw": [
+  [
+   "missions",
+   "<div id=\"ix-lab\"></div>"
+  ]
+ ],
+ "css": [
+  "interdisciplinary-lab.css"
+ ],
+ "find": "Try DNA, Tharp, bit or kingfisher",
+ "made": "The picture with the cross is drawn by our own program after the idea, it is not the photograph of 1952. A thread on the ring stands only where we can explain the link with a story or with our rooms.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "feedback-emergence",
+   "Feedback and Emergence"
+  ],
+  [
+   "connections",
+   "Connections Institute"
+  ]
+ ],
+ "data": "phase3-global-data.js\"></script><script defer src=\"museum-room-index.js\"></script><script defer src=\"bridge-room-data.js",
+ "scene": "room3d-bridge.js",
+ "script": "bridge-room.js\"></script><script defer src=\"interdisciplinary-lab.js"
+}

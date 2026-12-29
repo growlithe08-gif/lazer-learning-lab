@@ -600,6 +600,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A chest as a pump, two heads with a tongue, a board of lamps out of step, two curves of current and a capacitor.",
     youWill: ["Press too fast, too slow or lean on the chest", "Tilt a head and open the throat", "Compare one push of current with two"]
   },
+  "interdisciplinary-lab.html": {
+    wing: 4, title: "Interdisciplinary Lab",
+    summary: "A hanging ring with 21 lamps, an X-ray camera, a sea floor that spreads in stripes, a kingfisher over a train and a chain that folds.",
+    youWill: ["Pick two wings and see what joins them", "Read how two fields met in twelve discoveries", "Go on twelve missions through the museum"]
+  },
+  "feedback-emergence.html": {
+    wing: 4, title: "Feedback and Emergence",
+    summary: "A governor with two spinning balls, five metronomes on a rolling board, a shoal in a bowl, a tile that grows stripes, and hares and foxes.",
+    youWill: ["Turn a tap that answers too late", "Change the three rules of a flock", "Watch stripes grow out of nothing"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
