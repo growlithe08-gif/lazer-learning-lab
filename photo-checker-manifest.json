@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T17:57:27.000Z",
+ "generatedAt": "2026-12-29T18:30:07.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19316,
+  "required": 19398,
   "found": 0,
-  "missing": 19316,
+  "missing": 19398,
   "invalid": 0,
   "planned": 0
  },
@@ -193,6 +193,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Catenaccio": {
+   "total": 7,
+   "found": 0,
+   "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
   "Cells, Masts and Handover": {
    "total": 13,
    "found": 0,
@@ -239,6 +246,13 @@
    "total": 9,
    "found": 0,
    "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Counter-Press": {
+   "total": 6,
+   "found": 0,
+   "missing": 6,
    "invalid": 0,
    "planned": 0
   },
@@ -410,6 +424,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Football Schools": {
+   "total": 7,
+   "found": 0,
+   "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
   "Footballs in the Wind": {
    "total": 12,
    "found": 0,
@@ -463,6 +484,13 @@
    "total": 9,
    "found": 0,
    "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Goal-Line Cameras": {
+   "total": 7,
+   "found": 0,
+   "missing": 7,
    "invalid": 0,
    "planned": 0
   },
@@ -669,6 +697,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "MLB": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Makers & Moments": {
    "total": 1574,
    "found": 0,
@@ -757,6 +792,27 @@
    "total": 64,
    "found": 0,
    "missing": 64,
+   "invalid": 0,
+   "planned": 0
+  },
+  "NBA": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "NFL": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "NHL": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -872,6 +928,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Positional Play": {
+   "total": 7,
+   "found": 0,
+   "missing": 7,
+   "invalid": 0,
+   "planned": 0
+  },
   "Premier League": {
    "total": 8,
    "found": 0,
@@ -984,6 +1047,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Shot Clock and Three-Pointers": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Sieves, Remainders and Clock Puzzles": {
    "total": 12,
    "found": 0,
@@ -1093,6 +1163,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Football Pyramid": {
+   "total": 6,
+   "found": 0,
+   "missing": 6,
    "invalid": 0,
    "planned": 0
   },
@@ -243015,6 +243092,1072 @@
    "status": "missing",
    "acceptedPaths": [
     "leagueef-pie.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-line.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "The whole ball, the whole line (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-line.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-line.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-lampard.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "A goal that did not count (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-lampard.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-lampard.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-hawk.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "First it was for cricket (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-hawk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-hawk.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-watch.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "A tap on the wrist (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-watch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-watch.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-var.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "A room full of screens (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-var.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-var.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-body.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "Twenty-nine points (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-body.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-body.jpg"
+   ]
+  },
+  {
+   "path": "boardgl-kick.jpg",
+   "section": "Goal-Line Cameras",
+   "subject": "When was the kick? (one photograph, this subject only)",
+   "exhibit": "Goal-Line Cameras",
+   "folder": "(site root)",
+   "filename": "boardgl-kick.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardgl-kick.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-five.jpg",
+   "section": "Positional Play",
+   "subject": "Five lanes (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-five.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-half.jpg",
+   "section": "Positional Play",
+   "subject": "The half-space (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-half.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-rondo.jpg",
+   "section": "Positional Play",
+   "subject": "Piggy in the middle (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-rondo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-rondo.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-total.jpg",
+   "section": "Positional Play",
+   "subject": "Everybody can do everything (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-total.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-total.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-turn.jpg",
+   "section": "Positional Play",
+   "subject": "A turn that everybody practises (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-turn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-turn.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-tiki.jpg",
+   "section": "Positional Play",
+   "subject": "Pass, pass, pass (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-tiki.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-tiki.jpg"
+   ]
+  },
+  {
+   "path": "boardpp-old.jpg",
+   "section": "Positional Play",
+   "subject": "Eight at the front (one photograph, this subject only)",
+   "exhibit": "Positional Play",
+   "folder": "(site root)",
+   "filename": "boardpp-old.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpp-old.jpg"
+   ]
+  },
+  {
+   "path": "boardca-word.jpg",
+   "section": "Catenaccio",
+   "subject": "A bolt on the door (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-word.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-word.jpg"
+   ]
+  },
+  {
+   "path": "boardca-rappan.jpg",
+   "section": "Catenaccio",
+   "subject": "The Swiss bolt (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-rappan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-rappan.jpg"
+   ]
+  },
+  {
+   "path": "boardca-rocco.jpg",
+   "section": "Catenaccio",
+   "subject": "For small clubs (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-rocco.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-rocco.jpg"
+   ]
+  },
+  {
+   "path": "boardca-herrera.jpg",
+   "section": "Catenaccio",
+   "subject": "Two cups for Inter (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-herrera.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-herrera.jpg"
+   ]
+  },
+  {
+   "path": "boardca-libero.jpg",
+   "section": "Catenaccio",
+   "subject": "The free one (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-libero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-libero.jpg"
+   ]
+  },
+  {
+   "path": "boardca-sacchi.jpg",
+   "section": "Catenaccio",
+   "subject": "You need not have been a horse (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-sacchi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-sacchi.jpg"
+   ]
+  },
+  {
+   "path": "boardca-keeper.jpg",
+   "section": "Catenaccio",
+   "subject": "The libero wears gloves (one photograph, this subject only)",
+   "exhibit": "Catenaccio",
+   "folder": "(site root)",
+   "filename": "boardca-keeper.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardca-keeper.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-idea.jpg",
+   "section": "Counter-Press",
+   "subject": "At once, and all together (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-idea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-idea.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-klopp.jpg",
+   "section": "Counter-Press",
+   "subject": "Better than any playmaker (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-klopp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-klopp.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-maslov.jpg",
+   "section": "Counter-Press",
+   "subject": "It began in Kiev (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-maslov.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-maslov.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-rang.jpg",
+   "section": "Counter-Press",
+   "subject": "The professor on television (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-rang.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-rang.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-half.jpg",
+   "section": "Counter-Press",
+   "subject": "Half and one more (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-half.jpg"
+   ]
+  },
+  {
+   "path": "boardcp-twenty.jpg",
+   "section": "Counter-Press",
+   "subject": "Two exceptions (one photograph, this subject only)",
+   "exhibit": "Counter-Press",
+   "folder": "(site root)",
+   "filename": "boardcp-twenty.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardcp-twenty.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-claire.jpg",
+   "section": "Football Schools",
+   "subject": "A castle in the forest (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-claire.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-claire.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-masia.jpg",
+   "section": "Football Schools",
+   "subject": "The old farmhouse (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-masia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-masia.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-asec.jpg",
+   "section": "Football Schools",
+   "subject": "Barefoot in Abidjan (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-asec.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-asec.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-ajax.jpg",
+   "section": "Football Schools",
+   "subject": "The future (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-ajax.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-ajax.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-small.jpg",
+   "section": "Football Schools",
+   "subject": "Small pitch, many touches (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-small.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-small.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-futsal.jpg",
+   "section": "Football Schools",
+   "subject": "The ball that hardly bounces (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-futsal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-futsal.jpg"
+   ]
+  },
+  {
+   "path": "boardfs-luck.jpg",
+   "section": "Football Schools",
+   "subject": "Born in January (one photograph, this subject only)",
+   "exhibit": "Football Schools",
+   "folder": "(site root)",
+   "filename": "boardfs-luck.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardfs-luck.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-idea.jpg",
+   "section": "The Football Pyramid",
+   "subject": "The last must go (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-idea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-idea.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-seven.jpg",
+   "section": "The Football Pyramid",
+   "subject": "Seven thousand teams (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-seven.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-dons.jpg",
+   "section": "The Football Pyramid",
+   "subject": "Founded in a pub (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-dons.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-dons.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-chute.jpg",
+   "section": "The Football Pyramid",
+   "subject": "A parachute of money (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-chute.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-chute.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-final.jpg",
+   "section": "The Football Pyramid",
+   "subject": "One match, a mountain of money (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-final.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-final.jpg"
+   ]
+  },
+  {
+   "path": "boardpy-closed.jpg",
+   "section": "The Football Pyramid",
+   "subject": "No going down (one photograph, this subject only)",
+   "exhibit": "The Football Pyramid",
+   "folder": "(site root)",
+   "filename": "boardpy-closed.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "boardpy-closed.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-peach.jpg",
+   "section": "NBA",
+   "subject": "A basket for peaches (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-peach.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-peach.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-start.jpg",
+   "section": "NBA",
+   "subject": "The first game (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-start.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-start.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-boston.jpg",
+   "section": "NBA",
+   "subject": "Eleven in thirteen years (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-boston.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-boston.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-wilt.jpg",
+   "section": "NBA",
+   "subject": "A sheet of paper with 100 (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-wilt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-wilt.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-lloyd.jpg",
+   "section": "NBA",
+   "subject": "The first one (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-lloyd.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-lloyd.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-james.jpg",
+   "section": "NBA",
+   "subject": "More than anybody (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-james.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-james.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-jordan.jpg",
+   "section": "NBA",
+   "subject": "Three, and three again (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-jordan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-jordan.jpg"
+   ]
+  },
+  {
+   "path": "leaguenb-prize.jpg",
+   "section": "NBA",
+   "subject": "A ball that falls into the net (one photograph, this subject only)",
+   "exhibit": "NBA",
+   "folder": "(site root)",
+   "filename": "leaguenb-prize.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenb-prize.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-nineteen.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "19 : 18 (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-nineteen.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-nineteen.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-biasone.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "Why just 24? (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-biasone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-biasone.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-arc.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "A line for three (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-arc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-arc.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-more.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "From three to thirty-seven (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-more.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-more.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-curry.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "402 in one season (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-curry.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-curry.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-granny.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "From below, with both hands (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-granny.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-granny.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-hoop.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "Smaller than you think (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-hoop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-hoop.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-dunk.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "Dunking forbidden (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-dunk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-dunk.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-lid.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "A lid on the money (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-lid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-lid.jpg"
+   ]
+  },
+  {
+   "path": "hoopsroom-women.jpg",
+   "section": "Shot Clock and Three-Pointers",
+   "subject": "The league of women (one photograph, this subject only)",
+   "exhibit": "Shot Clock and Three-Pointers",
+   "folder": "(site root)",
+   "filename": "hoopsroom-women.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hoopsroom-women.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-first.jpg",
+   "section": "MLB",
+   "subject": "Not in 1904 (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-first.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-robinson.jpg",
+   "section": "MLB",
+   "subject": "Number 42 (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-robinson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-robinson.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-gibson.jpg",
+   "section": "MLB",
+   "subject": "Right at the top, eighty years later (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-gibson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-gibson.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-curse.jpg",
+   "section": "MLB",
+   "subject": "A sale and 86 years of bad luck (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-curse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-curse.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-ohtani.jpg",
+   "section": "MLB",
+   "subject": "He can do both (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-ohtani.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-ohtani.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-mud.jpg",
+   "section": "MLB",
+   "subject": "Mud on every ball (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-mud.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-mud.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-cubs.jpg",
+   "section": "MLB",
+   "subject": "A hundred and eight years (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-cubs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-cubs.jpg"
+   ]
+  },
+  {
+   "path": "leaguemb-flags.jpg",
+   "section": "MLB",
+   "subject": "Thirty little flags (one photograph, this subject only)",
+   "exhibit": "MLB",
+   "folder": "(site root)",
+   "filename": "leaguemb-flags.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguemb-flags.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-name.jpg",
+   "section": "NFL",
+   "subject": "A bouncing ball gave the name (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-name.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-name.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-huddle.jpg",
+   "section": "NFL",
+   "subject": "Heads together (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-huddle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-huddle.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-pass.jpg",
+   "section": "NFL",
+   "subject": "Throwing forwards allowed (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-pass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-pass.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-ice.jpg",
+   "section": "NFL",
+   "subject": "The whistle froze to his lips (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-ice.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-ice.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-catch.jpg",
+   "section": "NFL",
+   "subject": "The Catch (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-catch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-catch.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-brady.jpg",
+   "section": "NFL",
+   "subject": "Number 199 (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-brady.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-brady.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-kneel.jpg",
+   "section": "NFL",
+   "subject": "Better to kneel down (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-kneel.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-kneel.jpg"
+   ]
+  },
+  {
+   "path": "leaguenf-toy.jpg",
+   "section": "NFL",
+   "subject": "A ball that stands on its tip (one photograph, this subject only)",
+   "exhibit": "NFL",
+   "folder": "(site root)",
+   "filename": "leaguenf-toy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenf-toy.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-cup.jpg",
+   "section": "NHL",
+   "subject": "One cup for everybody (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-cup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-cup.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-gap.jpg",
+   "section": "NHL",
+   "subject": "Twice nobody (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-gap.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-gap.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-gretzky.jpg",
+   "section": "NHL",
+   "subject": "The one with 99 (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-gretzky.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-gretzky.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-ovi.jpg",
+   "section": "NHL",
+   "subject": "894 plus one (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-ovi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-ovi.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-mask.jpg",
+   "section": "NHL",
+   "subject": "With a mask, or not at all (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-mask.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-mask.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-oree.jpg",
+   "section": "NHL",
+   "subject": "One eye, one first (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-oree.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-oree.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-manon.jpg",
+   "section": "NHL",
+   "subject": "A woman in goal (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-manon.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-manon.jpg"
+   ]
+  },
+  {
+   "path": "leaguenh-zam.jpg",
+   "section": "NHL",
+   "subject": "The machine that everybody watches (one photograph, this subject only)",
+   "exhibit": "NHL",
+   "folder": "(site root)",
+   "filename": "leaguenh-zam.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguenh-zam.jpg"
    ]
   },
   {

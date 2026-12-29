@@ -1,0 +1,43 @@
+{
+ "p": "cp",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Counter-Press",
+ "desc": "Second by second after losing the ball: who runs where, when it is still worth it, and who owns a club.",
+ "lede": "The ball is gone. You have five seconds.",
+ "sections": [
+  [
+   "curve",
+   "When is it no longer worth it?",
+   "Every line stands for a number of runners.",
+   "The curves are our own. They show the idea and no measured match."
+  ],
+  [
+   "votes",
+   "Whose club is it?",
+   "Money and votes are two different things.",
+   "Simplified. In reality there are different kinds of shares and contracts."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try five, Klopp, Kiev, votes or professor",
+ "made": "How often the ball is won back is our own estimate. Real numbers depend very much on the teams.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "bundesliga",
+   "Bundesliga"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-cp.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

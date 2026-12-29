@@ -1,0 +1,43 @@
+{
+ "p": "py",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Football Pyramid",
+ "desc": "Follow one club for forty years, see what going down costs, and compare an open league with a closed one.",
+ "lede": "Nine steps. At the top Arsenal, at the bottom you and your friends.",
+ "sections": [
+  [
+   "money",
+   "The cliff",
+   "What is left after going down?",
+   "With shares of 55, 45 and 20 percent for the parachute, as in England. The number of coins is invented."
+  ],
+  [
+   "closed",
+   "Open or closed?",
+   "Sixty clubs, fifty years.",
+   "White rings: was champion at least once. Everything is thrown by chance."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Wimbledon, parachute, fence or steps",
+ "made": "Your club has the same strength all the time, only its luck changes. In real life money comes and goes too. This is no advice for bets or investments.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "efl",
+   "English Football League"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-py.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

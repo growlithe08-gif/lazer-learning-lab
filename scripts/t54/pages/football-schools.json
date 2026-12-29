@@ -1,0 +1,43 @@
+{
+ "p": "fs",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Football Schools",
+ "desc": "Which pitch suits which age, why January children are chosen more often, and four schools in Europe and Africa.",
+ "lede": "A castle, a farmhouse and a place in the sand.",
+ "sections": [
+  [
+   "birth",
+   "Unfair birthdays",
+   "When were the chosen ones born?",
+   "Everybody gets the same talent by chance. Being older helps a little. How much is our own estimate."
+  ],
+  [
+   "sizes",
+   "What suits whom",
+   "Pitch, players and ball.",
+   "Common sizes. They differ from country to country."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try farmhouse, sand, futsal, birthday or castle",
+ "made": "How often somebody touches the ball is a rough estimate from the number of players. In real training it is counted.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "ligue-1",
+   "Ligue 1"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-fs.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

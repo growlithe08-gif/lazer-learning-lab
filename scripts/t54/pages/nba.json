@@ -1,0 +1,44 @@
+{
+ "p": "nb",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "NBA",
+ "desc": "All champions since 1947 added up as towers, how many different teams win, how long a series has to be, and the archive with squads and results.",
+ "lede": "It began with two peach baskets and a ladder.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different teams have been champion lately.",
+   "Counted from the list in the archive. A team that moved or changed its name stays the same team."
+  ],
+  [
+   "season",
+   "How long must a series be?",
+   "One game, or best of seven?",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try peach, 100, Boston, James or 1950",
+ "made": "The arena is not a copy of a real one, and the prize is a toy design. In the towers one colour stands for each team. The Baltimore Bullets of 1948 were another team than the later one.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "three-pointers",
+   "Shot Clock and Three-Pointers"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-nb.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: NBA"
+}

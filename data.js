@@ -3631,6 +3631,17 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "MLB has a hall now: every World Series champion since 1903 as a growing tower, how many different clubs win, and how long a series must be. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life.",
+      "NFL has a hall now: every Super Bowl champion as a growing tower, how many different clubs win, and one game against a long series. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "NHL has a hall now: every Stanley Cup winner since 1915 as a growing tower, how many different clubs win, and how long a series must be. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life.",
+      "The NBA has a hall now: 80 years of champions as growing towers, how many different teams have won lately, and why a series lasts up to seven games. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life.",
+      "Shot Clock and Three-Pointers is new: what a shot is worth from anywhere, flat or steep, when to shoot, and what a team may spend in 2026–27. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Goal-Line Cameras is new: the whole ball over the whole line, centimetre by centimetre, offside between two pictures, and how many cameras it takes. With 7 cards and 1 person; models are toy-style and not 1:1 with real life.",
+      "Positional Play is new: five lanes with open and blocked passes, the touchline as an opponent, and piggy in the middle for three to nine. With 7 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Catenaccio is new: a man each with a libero or a zone each, two locks behind each other, and how high the last line may stand. With 7 cards and 3 people; models are toy-style and not 1:1 with real life.",
+      "Counter-Press is new: second by second after losing the ball, when it is no longer worth it, and the rule of half the votes and one more. With 6 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Football Schools is new: the right pitch for every age, unfair birthdays, and four schools in Europe and Africa. With 7 cards; models are toy-style and not 1:1 with real life.",
+      "The Football Pyramid is new: one club for forty years on nine levels, what going down costs, and an open league beside a closed one. With 6 cards; models are toy-style and not 1:1 with real life.",
       "The Premier League has a hall now: 34 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life.",
       "The La Liga has a hall now: 95 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life.",
       "The Serie A has a hall now: 95 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life.",

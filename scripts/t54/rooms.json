@@ -4827,5 +4827,379 @@
   "news": [
    "The English Football League has a hall now: 34 seasons of the second league as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "goal-line",
+  "wing": 6,
+  "after": "premier-league",
+  "cast": [
+   "Seventh Eye under the Roof",
+   "black polo, a tiny camera on a headband",
+   "goggles",
+   "#26303a",
+   "#7ae0ff",
+   "pointer"
+  ],
+  "title": "Goal-Line Cameras",
+  "data": "board-room-gl.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardgl",
+  "hook": "Was the ball in?",
+  "sum": "A magnet board with seven cameras, a goal under a ring of cameras, a watch that buzzes and a ball on the line.",
+  "will": [
+   "Push the ball over the line centimetre by centimetre",
+   "See what happens between two pictures",
+   "Find out how many cameras it takes"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Goal-Line Cameras is new: the whole ball over the whole line, centimetre by centimetre, offside between two pictures, and how many cameras it takes. With 7 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "positional-play",
+  "wing": 6,
+  "after": "la-liga",
+  "cast": [
+   "Painter of Five Lanes",
+   "paint-splashed tracksuit in five colours",
+   "compass",
+   "#3a2a30",
+   "#e8b030",
+   "pointer"
+  ],
+  "title": "Positional Play",
+  "data": "board-room-pp.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardpp",
+  "hook": "Where should you stand so that the ball comes to you?",
+  "sum": "A magnet board with five lanes of colour, piggy in the middle, five panes of glass and a blackboard full of arrows.",
+  "will": [
+   "Count open passes from five lanes",
+   "See how the touchline plays along",
+   "Play piggy in the middle"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Positional Play is new: five lanes with open and blocked passes, the touchline as an opponent, and piggy in the middle for three to nine. With 7 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "catenaccio",
+  "wing": 6,
+  "after": "serie-a",
+  "cast": [
+   "Keeper of the Bolt",
+   "grey smock, a broom over the shoulder",
+   "compass",
+   "#40302a",
+   "#ffd060",
+   "pointer"
+  ],
+  "title": "Catenaccio",
+  "data": "board-room-ca.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardca",
+  "hook": "What has a door bolt to do with football?",
+  "sum": "A magnet board with defenders and a yellow libero, a door with a sliding bolt, a player with a broom and a shelf full of shoes.",
+  "will": [
+   "Defend by man or by zone",
+   "Fit a second lock",
+   "Choose how high the last line stands"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Catenaccio is new: a man each with a libero or a zone each, two locks behind each other, and how high the last line may stand. With 7 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "counter-press",
+  "wing": 6,
+  "after": "bundesliga",
+  "cast": [
+   "Runner of the First Five Seconds",
+   "yellow running shirt, a stopwatch in each hand",
+   "goggles",
+   "#2e2e30",
+   "#ff8a5a",
+   "pointer"
+  ],
+  "title": "Counter-Press",
+  "data": "board-room-cp.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardcp",
+  "hook": "What do you do in the first five seconds?",
+  "sum": "A magnet board where runners close in on the ball, four players round one, a clock with five red seconds and scales for votes.",
+  "will": [
+   "Follow the ten seconds after losing the ball",
+   "See when running is no longer worth it",
+   "Weigh money against votes"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Counter-Press is new: second by second after losing the ball, when it is no longer worth it, and the rule of half the votes and one more. With 6 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "football-schools",
+  "wing": 6,
+  "after": "ligue-1",
+  "cast": [
+   "Coach of the Smallest",
+   "whistle on a daisy chain, pockets full of plasters",
+   "star",
+   "#30405a",
+   "#7ae08a",
+   "pointer"
+  ],
+  "title": "Football Schools",
+  "data": "board-room-fs.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardfs",
+  "hook": "Why are so many football stars born in January?",
+  "sum": "A magnet board with a pitch in the pitch, four little pitches as steps, an old farmhouse and four children in the sand.",
+  "will": [
+   "Find the right pitch for your age",
+   "See why January children are chosen",
+   "Visit four schools"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Football Schools is new: the right pitch for every age, unfair birthdays, and four schools in Europe and Africa. With 7 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "football-pyramid",
+  "wing": 6,
+  "after": "efl",
+  "cast": [
+   "Carrier of the Village Flag",
+   "club scarf from the ninth league, muddy wellington boots",
+   "star",
+   "#3a2e24",
+   "#e8c04a",
+   "pointer"
+  ],
+  "title": "The Football Pyramid",
+  "data": "board-room-py.js",
+  "script": "board-room.js",
+  "var": "LLL_BOARDROOM",
+  "slot": "boardpy",
+  "hook": "Could a village club get right to the top?",
+  "sum": "A board with nine steps and the path of one club, a stepped pyramid, a parachute with a coin and a golden fence.",
+  "will": [
+   "Follow one club for forty years",
+   "See what going down costs",
+   "Compare an open and a closed league"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Football Pyramid is new: one club for forty years on nine levels, what going down costs, and an open league beside a closed one. With 6 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "nba",
+  "wing": 6,
+  "after": "nba",
+  "cast": [
+   "Climber to the Peach Basket",
+   "woollen gym jersey, a short ladder under one arm",
+   "star",
+   "#4a2e1c",
+   "#e87a2a",
+   "pointer"
+  ],
+  "title": "NBA",
+  "data": "league-room-nb.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguenb",
+  "hook": "Who fetched the ball out of the peach basket?",
+  "sum": "An arena with a floor of maple, towers of titles, a golden toy prize, a peach basket on a balcony and a man with a sheet of paper that says 100.",
+  "will": [
+   "Watch 80 years of champions as growing towers",
+   "See how many different teams win",
+   "Find out how long a series must be"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The NBA has a hall now: 80 years of champions as growing towers, how many different teams have won lately, and why a series lasts up to seven games. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "three-pointers",
+  "wing": 6,
+  "after": "nba",
+  "cast": [
+   "Counter of the Last Second",
+   "referee trousers, a buzzer in the breast pocket",
+   "compass",
+   "#3e2c20",
+   "#ff8a3a",
+   "pointer"
+  ],
+  "title": "Shot Clock and Three-Pointers",
+  "data": "hoops-room-data.js",
+  "script": "hoops-room.js",
+  "var": "LLL_HOOPSROOM",
+  "slot": "hoopsroom",
+  "hook": "Why just twenty-four seconds?",
+  "sum": "Half a court with a shot that flies, a clock of 24 seconds, a hoop with a flat and a steep arc, two pairs of shoes at a line and coins under three glass lids.",
+  "will": [
+   "Shoot from anywhere on the court",
+   "Throw flat and steep",
+   "Put a lid on the money"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Shot Clock and Three-Pointers is new: what a shot is worth from anywhere, flat or steep, when to shoot, and what a team may spend in 2026–27. With 10 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "mlb",
+  "wing": 6,
+  "after": "mlb",
+  "cast": [
+   "Rubber of Muddy Balls",
+   "old striped cap, a jar of mud in the crook of one arm",
+   "star",
+   "#5a3a22",
+   "#2f7d46",
+   "pointer"
+  ],
+  "title": "MLB",
+  "data": "league-room-mb.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguemb",
+  "hook": "Why does somebody rub mud on every new ball?",
+  "sum": "A ballpark with a crooked green wall, towers of titles, a ring of little flags, shirt number 42 and a ball cut in half beside a jar of mud.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different teams win",
+   "Find out how long a series must be"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "MLB has a hall now: every World Series champion since 1903 as a growing tower, how many different clubs win, and how long a series must be. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "nfl",
+  "wing": 6,
+  "after": "nfl",
+  "cast": [
+   "Whisperer in the Circle",
+   "quilted jacket, a finger always on the lips",
+   "compass",
+   "#2a1c14",
+   "#4a6ab8",
+   "pointer"
+  ],
+  "title": "NFL",
+  "data": "league-room-nf.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguenf",
+  "hook": "Why do they always stand in a circle first?",
+  "sum": "A bowl with a hundred green yards, towers of Super Bowl titles, a silver ball on a tall foot, eight players with their heads together and a thermometer in the snow.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different teams win",
+   "Find out how long a series must be"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "NFL has a hall now: every Super Bowl champion as a growing tower, how many different clubs win, and one game against a long series. The archive has stayed. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "nhl",
+  "wing": 6,
+  "after": "nhl",
+  "cast": [
+   "Driver of the Smooth Ice",
+   "thick mittens, a woollen hat with a pompom",
+   "goggles",
+   "#e8c8a0",
+   "#3a8ac8",
+   "pointer"
+  ],
+  "title": "NHL",
+  "data": "league-room-nh.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguenh",
+  "hook": "Which cup has had to grow for its names?",
+  "sum": "A rink with rounded corners, towers of titles, a cup with rings, the first mask of a goalkeeper and a machine that makes the ice shine.",
+  "will": [
+   "Watch the champions as growing towers",
+   "See how many different teams win",
+   "Find out how long a series must be"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "NHL has a hall now: every Stanley Cup winner since 1915 as a growing tower, how many different clubs win, and how long a series must be. The archive has stayed. With 8 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

@@ -1,0 +1,43 @@
+{
+ "p": "gl",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Goal-Line Cameras",
+ "desc": "Push the ball over the line centimetre by centimetre, see how far a player runs between two pictures, and find out how many cameras it takes.",
+ "lede": "The ball hits the bar, comes down and jumps out again. Was it in?",
+ "sections": [
+  [
+   "frame",
+   "Between two pictures",
+   "Offside depends on the moment of the kick.",
+   ""
+  ],
+  [
+   "many",
+   "How many eyes does it take?",
+   "Players keep standing in the way.",
+   "A simple sum: every camera is blocked just as often as the others, and independently of them."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try watch, cricket, toe, Lampard or video",
+ "made": "The ball is 22 centimetres across, and the line 12 wide. Both are drawn to the same scale. How many cameras really hang there differs from stadium to stadium.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "premier-league",
+   "Premier League"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-gl.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

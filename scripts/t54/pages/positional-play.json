@@ -1,0 +1,43 @@
+{
+ "p": "pp",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Positional Play",
+ "desc": "Five lanes, open passes, the touchline as an opponent, and piggy in the middle for as many players as you like.",
+ "lede": "Not run more, but stand better. How do you do that?",
+ "sections": [
+  [
+   "trap",
+   "The line plays along",
+   "The closer to the edge, the fewer ways out.",
+   "Each opponent covers a strip as wide as they can reach. That is our own estimate."
+  ],
+  [
+   "rondo",
+   "Piggy in the middle",
+   "How many passes in a row?",
+   "The results are thrown by chance."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try rondo, Cruyff, lanes, 1872 or turn",
+ "made": "A pass counts as open when no opponent stands close to its path. The players stand where we put them; no real match is shown.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "la-liga",
+   "La Liga"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "board-room-pp.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-tactic.js",
+ "script": "board-room.js"
+}

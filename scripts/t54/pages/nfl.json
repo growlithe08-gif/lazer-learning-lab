@@ -1,0 +1,44 @@
+{
+ "p": "nf",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "NFL",
+ "desc": "Every Super Bowl champion as a growing tower, how many different clubs win, one game or a long series, and the archive with squads and results.",
+ "lede": "Heads together! Otherwise the others will read along.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different clubs have been champion lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long must a series be?",
+   "One game, or best of seven?",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try whistle, huddle, 199, kneel or 1906",
+ "made": "The stadium is not a copy of a real one. The towers begin with the first Super Bowl. The champions before that stand in the archive below. A club that moved or changed its name stays the same club.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-nf.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: NFL"
+}

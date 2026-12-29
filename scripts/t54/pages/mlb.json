@@ -1,0 +1,44 @@
+{
+ "p": "mb",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "MLB",
+ "desc": "Every World Series champion since 1903 as a growing tower, how many different clubs win, how long a series must be, and the archive with squads and results.",
+ "lede": "One hundred and eight stitches, a jar of mud, and 86 years of bad luck.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different clubs have been champion lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long must a series be?",
+   "One game, or best of seven?",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try 42, mud, goat, Ohtani or curse",
+ "made": "The ground is not a copy of a real one. The distances between the bases are right, the wall is invented. A club that moved or changed its name stays the same club in the towers.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-mb.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: MLB"
+}

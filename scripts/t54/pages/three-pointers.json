@@ -1,0 +1,49 @@
+{
+ "p": "tp",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Shot Clock and Three-Pointers",
+ "desc": "What a shot is worth from anywhere on the court, flat or steep, when to shoot, and three lids on the money.",
+ "lede": "One step back, and the same shot is worth half as much again. Why did it take so long for anybody to notice?",
+ "sections": [
+  [
+   "steep",
+   "Flat or steep?",
+   "The hoop looks different to every ball.",
+   "A thrown body without air and without the board. The hoop is 45.7 centimetres wide."
+  ],
+  [
+   "when",
+   "When do you shoot?",
+   "The clock runs from 24 to 0.",
+   "The bars are our own estimate and show the idea, not a measured season."
+  ],
+  [
+   "lids",
+   "Three lids on the money",
+   "What may a team spend?",
+   "In millions of dollars, for the season 2026–27. The rules are much longer than this."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try 24, arc, underhand, lid or 19",
+ "made": "How many shots go in is our own rounded curve. It is close to what good players manage, but shows nobody in particular. Click on the court to shoot from there.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "expected-goals",
+   "Expected Goals and Win Probability"
+  ]
+ ],
+ "data": "hoops-room-data.js",
+ "scene": "room3d-hoops.js",
+ "script": "hoops-room.js"
+}

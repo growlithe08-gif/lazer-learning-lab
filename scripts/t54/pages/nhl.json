@@ -1,0 +1,44 @@
+{
+ "p": "nh",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "NHL",
+ "desc": "Every Stanley Cup winner since 1915 as a growing tower, how many different clubs win, how long a series must be, and the archive with squads and results.",
+ "lede": "A cup that grows, a mask, and a machine that everybody claps for.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different clubs have been champion lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "How long must a series be?",
+   "One game, or best of seven?",
+   "A simple calculation: the same chance in every game."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try mask, 99, flu, machine or cup",
+ "made": "The arena is not a copy of a real one. In the towers the winners before 1927 are counted, too, when several leagues still played for the cup.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "nba",
+   "NBA"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-nh.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: NHL"
+}

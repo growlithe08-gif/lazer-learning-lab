@@ -25,26 +25,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Everything Formula 1: all circuits since 1950 with their winners, maps of the 23 circuits of 2026, teams, drivers, standings, the 2026 results by round and head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
-  "nba.html": {
-    wing: 6, title: "NBA",
-    summary: "Every NBA champion, the franchises, their honours and rosters.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "mlb.html": {
-    wing: 6, title: "MLB",
-    summary: "Every World Series, the franchises, their honours and rosters.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "nfl.html": {
-    wing: 6, title: "NFL",
-    summary: "Every Super Bowl, the franchises, their honours and rosters.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "nhl.html": {
-    wing: 6, title: "NHL",
-    summary: "Every Stanley Cup champion, all 32 franchises, the 2026–27 standings and the career record holders.",
-    youWill: ["Read the 2026–27 standings", "Open any of the 32 franchises", "Compare two teams head to head"]
-  },
   "motogp.html": {
     wing: 19, title: "MotoGP World Championship",
     summary: "Every MotoGP and 500cc world champion, the 2026 season and the race teams.",
@@ -909,6 +889,61 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "English Football League",
     summary: "A ground of red brick with green gables, towers of titles, a toy cup on three steps, an iron turnstile and a goalkeeper who runs to the front.",
     youWill: ["Watch 34 seasons of the second league as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "goal-line.html": {
+    wing: 6, title: "Goal-Line Cameras",
+    summary: "A magnet board with seven cameras, a goal under a ring of cameras, a watch that buzzes and a ball on the line.",
+    youWill: ["Push the ball over the line centimetre by centimetre", "See what happens between two pictures", "Find out how many cameras it takes"]
+  },
+  "positional-play.html": {
+    wing: 6, title: "Positional Play",
+    summary: "A magnet board with five lanes of colour, piggy in the middle, five panes of glass and a blackboard full of arrows.",
+    youWill: ["Count open passes from five lanes", "See how the touchline plays along", "Play piggy in the middle"]
+  },
+  "catenaccio.html": {
+    wing: 6, title: "Catenaccio",
+    summary: "A magnet board with defenders and a yellow libero, a door with a sliding bolt, a player with a broom and a shelf full of shoes.",
+    youWill: ["Defend by man or by zone", "Fit a second lock", "Choose how high the last line stands"]
+  },
+  "counter-press.html": {
+    wing: 6, title: "Counter-Press",
+    summary: "A magnet board where runners close in on the ball, four players round one, a clock with five red seconds and scales for votes.",
+    youWill: ["Follow the ten seconds after losing the ball", "See when running is no longer worth it", "Weigh money against votes"]
+  },
+  "football-schools.html": {
+    wing: 6, title: "Football Schools",
+    summary: "A magnet board with a pitch in the pitch, four little pitches as steps, an old farmhouse and four children in the sand.",
+    youWill: ["Find the right pitch for your age", "See why January children are chosen", "Visit four schools"]
+  },
+  "football-pyramid.html": {
+    wing: 6, title: "The Football Pyramid",
+    summary: "A board with nine steps and the path of one club, a stepped pyramid, a parachute with a coin and a golden fence.",
+    youWill: ["Follow one club for forty years", "See what going down costs", "Compare an open and a closed league"]
+  },
+  "nba.html": {
+    wing: 6, title: "NBA",
+    summary: "An arena with a floor of maple, towers of titles, a golden toy prize, a peach basket on a balcony and a man with a sheet of paper that says 100.",
+    youWill: ["Watch 80 years of champions as growing towers", "See how many different teams win", "Find out how long a series must be"]
+  },
+  "three-pointers.html": {
+    wing: 6, title: "Shot Clock and Three-Pointers",
+    summary: "Half a court with a shot that flies, a clock of 24 seconds, a hoop with a flat and a steep arc, two pairs of shoes at a line and coins under three glass lids.",
+    youWill: ["Shoot from anywhere on the court", "Throw flat and steep", "Put a lid on the money"]
+  },
+  "mlb.html": {
+    wing: 6, title: "MLB",
+    summary: "A ballpark with a crooked green wall, towers of titles, a ring of little flags, shirt number 42 and a ball cut in half beside a jar of mud.",
+    youWill: ["Watch the champions as growing towers", "See how many different teams win", "Find out how long a series must be"]
+  },
+  "nfl.html": {
+    wing: 6, title: "NFL",
+    summary: "A bowl with a hundred green yards, towers of Super Bowl titles, a silver ball on a tall foot, eight players with their heads together and a thermometer in the snow.",
+    youWill: ["Watch the champions as growing towers", "See how many different teams win", "Find out how long a series must be"]
+  },
+  "nhl.html": {
+    wing: 6, title: "NHL",
+    summary: "A rink with rounded corners, towers of titles, a cup with rings, the first mask of a goalkeeper and a machine that makes the ice shine.",
+    youWill: ["Watch the champions as growing towers", "See how many different teams win", "Find out how long a series must be"]
   },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
