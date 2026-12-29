@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T92):** Cross-Sport Glossary, Venues Atlas (both had their page, now with a hall), Roofs, Sound and Sightlines (new). A second reader went through the texts of the last eighteen rooms, and what they found has been corrected. **Next in the queue:** The Olympic Games with Photo-Finish, then the FIFA World Cup with Footballs, then the leagues: Premier League, La Liga, Serie A, Bundesliga, Ligue 1, EFL, NBA, each with its companion.
+**Finished in this batch (T93):** Halls for The Olympic Games, FIFA World Cup, Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and the English Football League; new rooms Photo-Finish and Footballs in the Wind. **Next in the queue:** The six companions of the leagues (goal-line cameras, positional play, Catenaccio, counter-press, football schools, the football pyramid), then the NBA with shot clock and three-pointers, then `2026-12-25-wing06-rooms-13-27-briefs.md`.
 
 | Batch | What is done |
 |---|---|
@@ -72,6 +72,7 @@ A museum website for students and families that feels made by a professional stu
 | T90 | **Altar, cut paper, lamp, flames:** four rooms with a hall each. |
 | T91 | **Museum and tables:** four rooms with a hall each. |
 | T92 | **Words, venues, roofs:** three rooms with a hall each. |
+| T93 | **Olympics, World Cup, leagues:** ten rooms with a hall each. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -171,6 +172,12 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Wembley’s arch:** 133 or 134 metres within the same article. The room says about 133.
 - **Hillsborough:** the report counted 95 dead; the number today is 97. The room gives 97.
 - **First whistle:** the article on whistles is partly marked as disputed, so the room only says about 1878.
+- **Teams at the Games of 2026:** the archive has 93, today’s article says 92. The hall uses the archive.
+- **Teams in 1896:** 13 in the archive, 14 by the IOC.
+- **World Cup final of 1930:** the article gives two numbers of spectators, 68,346 and 93,000. The room gives none.
+- **Dortmund’s terrace:** 24,454 or 25,000 within the same article. The room gives 24,454.
+- **Ball with 32 pieces:** one article names Eigil Nielsen in 1962, another the firm Select. The room asks the question.
+- **Italy 2004–05 and France 1992–93:** no champion, as in the archive.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -197,7 +204,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **153 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **163 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -282,14 +289,14 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 01 ⬜ Simulation Arena · ✅ Sports Analytics, Expected Goals (xG) & Win-Probability Models (`expected-goals.html`)
 - 02 ✅ Cross-Sport Glossary (`glossary.html`) · ✅ Scoring Systems, Tiebreakers & Tournament Brackets (`tables-and-brackets.html`)
 - 03 ✅ Venues Atlas (`venues-atlas.html`) · ✅ Stadium Acoustics, Retractable Roofs & Bowl Sightlines (`stadium-sightlines.html`)
-- 04 ⬜ The Olympic Games · ⬜ Photo-Finish Slit Cameras, Electronic Timing & False-Start Sensors
-- 05 ⬜ FIFA World Cup · ⬜ Footballs, Panel Aerodynamics & Knuckleball Wake Physics
-- 06 ⬜ Premier League · ⬜ Goal-Line Technology, Semi-Automated Offside & Multi-Camera Optical Tracking
-- 07 ⬜ La Liga · ⬜ Positional Play (Juego de Posición), Pressing Traps & Half-Space Geometry
-- 08 ⬜ Serie A · ⬜ Catenaccio, Libero Sweepers & Rest-Defence Marking
-- 09 ⬜ Bundesliga · ⬜ Gegenpressing, Vertical Transition Speed & 50+1 Club Governance
-- 10 ⬜ Ligue 1 · ⬜ Youth Academies, Clairefontaine Development & Player Export Pipelines
-- 11 ⬜ English Football League · ⬜ Promotion, Relegation & The Football Pyramid Economics
+- 04 ✅ The Olympic Games (`olympics.html`) · ✅ Photo-Finish Slit Cameras, Electronic Timing & False-Start Sensors (`photo-finish.html`)
+- 05 ✅ FIFA World Cup (`fifa-world-cup.html`) · ✅ Footballs, Panel Aerodynamics & Knuckleball Wake Physics (`footballs.html`)
+- 06 ✅ Premier League (`premier-league.html`) · ⬜ Goal-Line Technology, Semi-Automated Offside & Multi-Camera Optical Tracking
+- 07 ✅ La Liga (`la-liga.html`) · ⬜ Positional Play (Juego de Posición), Pressing Traps & Half-Space Geometry
+- 08 ✅ Serie A (`serie-a.html`) · ⬜ Catenaccio, Libero Sweepers & Rest-Defence Marking
+- 09 ✅ Bundesliga (`bundesliga.html`) · ⬜ Gegenpressing, Vertical Transition Speed & 50+1 Club Governance
+- 10 ✅ Ligue 1 (`ligue-1.html`) · ⬜ Youth Academies, Clairefontaine Development & Player Export Pipelines
+- 11 ✅ English Football League (`efl.html`) · ⬜ Promotion, Relegation & The Football Pyramid Economics
 - 12 ⬜ NBA · ⬜ Shot-Clock Geometry, Three-Point Spacing & Salary-Cap Aprons
 - 13 ⬜ MLB · ⬜ Pitch Design, Seam-Shifted Wake & Statcast Ball-Flight Physics
 - 14 ⬜ NFL · ⬜ Route Trees, Coverage Shells & Clock-Management Math
@@ -512,7 +519,13 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 06: words, venues, roofs (T92)
+### Latest batch: Wing 06: Olympic Games, World Cup and six leagues (T93)
+- **Play it yourself:** the briefs ask for a match to steer in every league room. That exists once, in the Multi-Sport Simulation Arena, and the rooms link to it. It was not copied eight times.
+- **Current squads and tables** in the archives were not renewed in this step; they carry their own dates.
+- **Winning times over 100 metres:** automatic where known. For 1932 to 1948 and 1952 the sources differ by up to three tenths for women.
+- **No accuracy check by a second reader** for the cards of T92 and T93 yet.
+
+### Wing 06: words, venues, roofs (T92)
 - **Not checked by a second reader:** the cards of T91’s two sports rooms were; those of T92 were not yet.
 - **The C-value figures** (6, 9 and 12 centimetres) are the usual ones among builders of stadiums, from general knowledge. The guide they come from has no Wikipedia article, and its text costs money.
 - **Echo, roof, kick, voices:** simple formulas of our own choice of values. The page says so.
@@ -929,6 +942,7 @@ None are half-finished.
 - **Halls:** `room3d-muertos.js` (Día de los Muertos, Cut Paper), `room3d-hanukkah.js` (Hanukkah, Oil Lamps). **Pages:** `dia-de-los-muertos.html`, `cut-paper.html`, `hanukkah.html`, `oil-lamps.html`.
 - **Halls:** `room3d-smith.js` (Smithsonian, Digitization), `room3d-tables.js` (Expected Goals, Tables and Brackets). **Pages:** `smithsonian.html`, `digitization.html`, `expected-goals.html`, `tables-and-brackets.html`.
 - **Halls:** `room3d-stadia.js` (three halls). **Pages:** `glossary.html`, `venues-atlas.html`, `stadium-sightlines.html`. **Rooms:** `words-room.js`, `venue-room.js`, `bowl-room.js` with their `-data.js`.
+- **Halls:** `room3d-olympia.js`, `room3d-football.js`, `room3d-league.js`. **Engine of the leagues:** `league-room.js` with `league-room-pl.js`, `-ll`, `-sa`, `-bl`, `-l1`, `-el`. **Tool:** `scripts/t54/graft.py`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -1000,21 +1014,23 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Cross-Sport Glossary (new hall):** eight words side by side on their fields, an offside with the rule of before and after 1925, how to call the score, a guessing game, and the search over all 78 terms as before.
-- **Venues Atlas (new hall):** one stadium in five shapes, playing fields laid over each other, two venues compared, crowds then and now, a ball in thin air, and the atlas of all venues as before.
-- **Roofs, Sound and Sightlines (new):** a stand built step by step, the echo in a hall, many voices, the pull in a roof.
-- **Venue cards everywhere:** lines without a source are left out now. They used to say “Not in the venue file”.
-- **Corrected after the second reading:** three-point line (1961, not 1979, was first), the Hope Diamond (cut from the king’s stone), the Tuxtla date (probable), Nowruz (when families wait), kites in Guatemala, Robertson’s audience, Bill James, and several sources that did not contain what was said.
+- **The Olympic Games (new hall):** 30 men and 22 women who won over 100 metres in one race, the medal table of every Games by three rules, how the Games grew, a long jump.
+- **Photo-Finish (new):** an ordinary photograph beside a slit picture that is built strip by strip, the bang of the pistol in nine lanes, a start of your own, how far a thousandth of a second is.
+- **FIFA World Cup (new hall):** every men’s final since 1930 with its goals and its host on a globe, goals per match, all champions, the odds of a title, penalties.
+- **Footballs in the Wind (new):** a wind tunnel with five balls, a free kick round the wall, ten shots with and without spin.
+- **Six leagues (new halls):** six different grounds, all titles as growing towers, how many different clubs win, a season played 200 times.
+- **The old pages have stayed:** in all eight championship pages the archive stands below the hall exactly as before.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T92 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T93 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Venue hall:** the five shapes looked like one black block at first; every shape was then photographed on its own.
-- **Sums:** a free kick flies 6 metres farther in La Paz than by the sea, by our own calculation without spin.
+- **A crash in two test runs** of the football page: the same check passed in the other run each time.
+- **The league hall did not start** at first; the pictures showed it, not the page check. Now it does.
+- **Life dates against Wikidata:** they showed that the coach Osvaldo Bagnoli died in July 2026.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 396 pages after T91, no fault in any page.
-- **Every page after T92:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 397 pages after T92. Three load timeouts on two pages; both were clean when repeated alone.
+- **Every page after T93:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -1026,7 +1042,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** `room3d-olympia.js` and `olympia-room.js` (hall for `olympics.html`, half finished). The old championship pages are not rebuilt: `python3 scripts/t54/graft.py <page>` puts a hall into them and leaves the archive below as it is.
+0. **Start here:** The companion rooms: one shared board hall is planned for all six. Their links go into the league pages as soon as the pages exist (`nxt` in the page files).
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

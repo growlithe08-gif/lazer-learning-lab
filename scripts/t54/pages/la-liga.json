@@ -1,0 +1,44 @@
+{
+ "p": "ll",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "La Liga",
+ "desc": "Spanish champions since 1929 added up as towers, how many different clubs win, a season played 200 times, and the archive with squads, fixtures and stadiums.",
+ "lede": "Ten clubs began in 1929. Three of them have never gone down.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different clubs have been champion lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win?",
+   "A whole season, 200 times over.",
+   "Invented teams, results thrown by chance. Number 1 is the best team, the last number the weakest."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Messi, lion, 1929, Basque or vote",
+ "made": "The ground is not a copy of a real one. It shows how grounds in this country are often built. The prize is a toy design, too. In the towers one colour stands for each club.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "fifa-world-cup",
+   "FIFA World Cup"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-ll.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: La Liga"
+}

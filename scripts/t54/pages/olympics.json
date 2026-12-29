@@ -1,0 +1,50 @@
+{
+ "p": "og",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "The Olympic Games",
+ "desc": "Champions of 128 years in one race, the medal table by three rules, how the Games grew, a long jump, and an archive of all Games and medallists.",
+ "lede": "Thomas Burke won in 1896 in twelve seconds. How far behind would he be today?",
+ "sections": [
+  [
+   "table",
+   "Which country is first?",
+   "That depends on what you count.",
+   "Mixed teams of several countries are counted as a team of their own, as in the archive below."
+  ],
+  [
+   "grow",
+   "From fourteen teams to two hundred",
+   "Move the year.",
+   "The numbers of teams come from the archive below. For the first Games different books give different numbers."
+  ],
+  [
+   "leap",
+   "How far do you jump?",
+   "Run up, take off, fly.",
+   "A simple calculation without air. Whoever jumps more steeply loses speed: that is our own estimate."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try flame, tie, women, Athens or high jump",
+ "made": "The official winning times over 100 metres, measured automatically where such a time is known, otherwise by hand. The women’s race of 2000 has no winner: the medal was taken away. How quickly they get going is our own assumption, the same for everybody.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "photo-finish",
+   "Photo-Finish"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "olympia-room-data.js",
+ "scene": "room3d-olympia.js",
+ "script": "olympia-room.js",
+ "graft": "The archive: every Games, every medal"
+}

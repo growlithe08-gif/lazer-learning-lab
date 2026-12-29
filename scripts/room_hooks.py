@@ -116,6 +116,8 @@ HOOKS = {
  'expected-goals': 'How good was that chance, really?',
  'tables-and-brackets': 'Same results, another winner?',
  'stadium-sightlines': 'The person in front of you is wearing a hat. What now?',
+ 'photo-finish': 'Who was first, when nobody saw it?',
+ 'footballs': 'Why does the smoothest ball fly worst?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

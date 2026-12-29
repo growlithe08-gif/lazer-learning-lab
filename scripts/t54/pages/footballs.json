@@ -1,0 +1,43 @@
+{
+ "p": "fw",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Footballs in the Wind",
+ "desc": "A wind tunnel with five balls, a free kick round the wall, ten shots with and without spin, and what leather, seams and dimples do.",
+ "lede": "The smoothest ball flies worst. Strange, isn’t it?",
+ "sections": [
+  [
+   "bend",
+   "Round the wall",
+   "A free kick from 25 metres, seen from above.",
+   "The pale line is the same kick without spin. The wall stands 9.15 metres away, as the rules want it."
+  ],
+  [
+   "wobble",
+   "Ten times the same kick",
+   "And where does the ball arrive?",
+   "The wobbling is thrown by chance, about as strong as in reports on real balls."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try leather, wobble, banana, Jabulani or golf",
+ "made": "At what speed the air changes over depends on the seams. For that we took rounded values of our own, in the order that tests found. The balls are toy designs and carry no names or logos.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "fifa-world-cup",
+   "FIFA World Cup"
+  ],
+  [
+   "expected-goals",
+   "Expected Goals and Win Probability"
+  ]
+ ],
+ "data": "air-room-data.js",
+ "scene": "room3d-football.js",
+ "script": "air-room.js"
+}

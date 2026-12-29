@@ -25,41 +25,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "Everything Formula 1: all circuits since 1950 with their winners, maps of the 23 circuits of 2026, teams, drivers, standings, the 2026 results by round and head-to-head comparison.",
     youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
   },
-  "olympics.html": {
-    wing: 6, title: "The Olympic Games",
-    summary: "Every Summer and Winter Games with the Olympic medal table by country, and every medallist the archive holds.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "fifa-world-cup.html": {
-    wing: 6, title: "FIFA World Cup",
-    summary: "Every FIFA World Cup: winners, runners-up, finals, penalty shoot-outs and the national teams.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "premier-league.html": {
-    wing: 6, title: "Premier League",
-    summary: "Every Premier League champion since 1992–93, the 2026/27 clubs, squads and honours.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "la-liga.html": {
-    wing: 6, title: "La Liga",
-    summary: "Spain's Primera División: champions by season, the 2026–27 table and every club squad.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "serie-a.html": {
-    wing: 6, title: "Serie A",
-    summary: "Italy's Serie A: champions by season and every club squad.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "bundesliga.html": {
-    wing: 6, title: "Bundesliga",
-    summary: "Germany's Bundesliga: champions by season and every club squad.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
-  "ligue-1.html": {
-    wing: 6, title: "Ligue 1",
-    summary: "France's Ligue 1: champions by season and every club squad.",
-    youWill: ["Read this championship only", "Open a team or athlete dossier", "Compare two head to head"]
-  },
   "nba.html": {
     wing: 6, title: "NBA",
     summary: "Every NBA champion, the franchises, their honours and rosters.",
@@ -894,6 +859,56 @@ window.LLL_ROOM_DESCRIPTIONS = {
     wing: 6, title: "Roofs, Sound and Sightlines",
     summary: "A stand cut open with glowing lines of sight, a roof on rails, a ring of cables, a box full of echo and a lamp for the grass.",
     youWill: ["Build a stand where everybody can see", "Hear how long the echo lasts", "Find out how loud a hundred thousand voices are"]
+  },
+  "olympics.html": {
+    wing: 6, title: "The Olympic Games",
+    summary: "An oval track where champions of different years race each other, a pool, a flame, a podium and a sand pit.",
+    youWill: ["Let champions of 128 years run against each other", "Change the rule of the medal table", "Jump into the sand"]
+  },
+  "photo-finish.html": {
+    wing: 6, title: "Photo-Finish",
+    summary: "A finish line with a slit camera and its picture, eight loudspeakers, a starting block that feels the push, a touch pad and two clocks.",
+    youWill: ["Compare an ordinary photograph with a slit picture", "Try a start of your own", "Find out how far a thousandth of a second is"]
+  },
+  "fifa-world-cup.html": {
+    wing: 6, title: "FIFA World Cup",
+    summary: "A pitch where the goals of every final fall again as dots of light, a globe with all hosts, a toy cup under glass, a dog at a hedge and a penalty.",
+    youWill: ["Go through all the finals since 1930", "See how much luck a title needs", "Take a penalty"]
+  },
+  "footballs.html": {
+    wing: 6, title: "Footballs in the Wind",
+    summary: "A wind tunnel with threads of smoke, five balls of a hundred years, a free kick round a wall, an unfolded ball and a wet one on the scales.",
+    youWill: ["Blow at five balls with threads of smoke", "Shoot a free kick round the wall", "See how a ball without spin wobbles"]
+  },
+  "premier-league.html": {
+    wing: 6, title: "Premier League",
+    summary: "A small ground with four steep stands, towers of titles, a toy cup with a crown, a scoreboard at 93:20 and a fox with a crown.",
+    youWill: ["Watch 34 seasons as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "la-liga.html": {
+    wing: 6, title: "La Liga",
+    summary: "A sunny bowl with two tiers, towers of titles, a toy cup with ribbons, a lion on a red step and a ballot box.",
+    youWill: ["Watch 95 seasons as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "serie-a.html": {
+    wing: 6, title: "Serie A",
+    summary: "A ground with round towers and red beams, towers of titles, a shield in three colours, three stars and a ramp like a snail shell.",
+    youWill: ["Watch 95 seasons as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "bundesliga.html": {
+    wing: 6, title: "Bundesliga",
+    summary: "A ground with one very steep terrace and yellow masts, towers of titles, a toy plate, a jumping crowd and an old radio.",
+    youWill: ["Watch 63 seasons as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "ligue-1.html": {
+    wing: 6, title: "Ligue 1",
+    summary: "A ground under a white wave, towers of titles, a golden hexagon, a cockerel on a ball and a golden boot.",
+    youWill: ["Watch 88 seasons as growing towers", "See how many different clubs win", "Play a season 200 times"]
+  },
+  "efl.html": {
+    wing: 6, title: "English Football League",
+    summary: "A ground of red brick with green gables, towers of titles, a toy cup on three steps, an iron turnstile and a goalkeeper who runs to the front.",
+    youWill: ["Watch 34 seasons of the second league as growing towers", "See how many different clubs win", "Play a season 200 times"]
   },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",

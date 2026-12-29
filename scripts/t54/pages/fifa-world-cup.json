@@ -1,0 +1,60 @@
+{
+ "p": "wm",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "FIFA World Cup",
+ "desc": "Every men’s final since 1930 with its goals and its host on a globe, goals per match, all champions, how likely a title is, penalties, and an archive of tournaments, squads and stadiums.",
+ "lede": "Twenty-three tournaments, eight champions, and a dog that found the cup.",
+ "sections": [
+  [
+   "goals",
+   "When did the most goals fall?",
+   "Goals per match, from 1930 to 2026.",
+   "Goals in penalty shoot-outs are not counted."
+  ],
+  [
+   "titles",
+   "Who has won?",
+   "Only men’s World Cups. The women’s are in the cards below.",
+   ""
+  ],
+  [
+   "luck",
+   "How likely is a title?",
+   "Even a very good team needs luck.",
+   "A simple calculation: the same chance in every match."
+  ],
+  [
+   "pen",
+   "Eleven metres",
+   "You shoot. The goalkeeper guesses.",
+   "The results are thrown by chance."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try dog, rain, hand, 1950 or women",
+ "made": "The colours of the shirts are roughly those of the final. The goals fall in an invented order and place: only their number is right. The cup and the dog are toy designs and not copies.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "footballs",
+   "Footballs in the Wind"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ],
+  [
+   "euro",
+   "UEFA European Championship"
+  ]
+ ],
+ "data": "world-map-data.js\"></script><script defer src=\"cup-room-data.js",
+ "scene": "room3d-football.js",
+ "script": "cup-room.js",
+ "graft": "The archive: tournaments, squads, stadiums"
+}

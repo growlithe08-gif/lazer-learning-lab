@@ -1,0 +1,49 @@
+{
+ "p": "pf",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Photo-Finish",
+ "desc": "An ordinary photograph beside a slit picture, the bang of the pistol in nine lanes, a start of your own, and how far a thousandth of a second is.",
+ "lede": "Three runners, one line, and nobody saw who was first. Except for a camera that sees nothing else.",
+ "sections": [
+  [
+   "gun",
+   "Bang! But when?",
+   "The pistol stands beside lane 1.",
+   "Worked out with 343 metres a second."
+  ],
+  [
+   "start",
+   "Your own start",
+   "Not too early, not too late.",
+   "Only a game: it measures your screen and your finger too."
+  ],
+  [
+   "near",
+   "How far is a thousandth?",
+   "Choose a sport.",
+   "Usual speeds, rounded."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try tie, horse, gun, swimming or thumb",
+ "made": "The runners are drawn, and so is the slit picture: strip by strip, just as the real camera does it. What counts is the chest. The thin coloured lines show it.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "olympics",
+   "The Olympic Games"
+  ],
+  [
+   "stadium-sightlines",
+   "Roofs, Sound and Sightlines"
+  ]
+ ],
+ "data": "slit-room-data.js",
+ "scene": "room3d-olympia.js",
+ "script": "slit-room.js"
+}

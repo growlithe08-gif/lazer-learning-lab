@@ -4487,5 +4487,345 @@
   "news": [
    "Roofs, Sound and Sightlines is new: a stand built step by step, the echo in a hall, one voice and a hundred thousand, and the pull in a roof. With 12 cards and 2 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "olympics",
+  "wing": 6,
+  "after": "olympics",
+  "cast": [
+   "Bell Ringer of the Last Lap",
+   "sand-coloured track jacket with a small bronze bell on the belt",
+   "star",
+   "#a89878",
+   "#e8503a",
+   "pointer"
+  ],
+  "title": "The Olympic Games",
+  "data": "olympia-room-data.js",
+  "script": "olympia-room.js",
+  "var": "LLL_OLYMPIAROOM",
+  "slot": "olympiaroom",
+  "hook": "How far ahead would the champion of today be?",
+  "sum": "An oval track where champions of different years race each other, a pool, a flame, a podium and a sand pit.",
+  "will": [
+   "Let champions of 128 years run against each other",
+   "Change the rule of the medal table",
+   "Jump into the sand"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Olympic Games have a hall now: 30 men and 22 women who won over 100 metres in one race, the medal table of every Games by three rules, how the Games grew, and a long jump. The archive has stayed. With 12 cards and 3 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "photo-finish",
+  "wing": 6,
+  "after": "olympics",
+  "cast": [
+   "Keeper of the Thin Line",
+   "labcoat with one single white stripe down the middle",
+   "goggles",
+   "#2e3640",
+   "#7ae0ff",
+   "pointer"
+  ],
+  "title": "Photo-Finish",
+  "data": "slit-room-data.js",
+  "script": "slit-room.js",
+  "var": "LLL_SLITROOM",
+  "slot": "slitroom",
+  "hook": "Who was first, when nobody saw it?",
+  "sum": "A finish line with a slit camera and its picture, eight loudspeakers, a starting block that feels the push, a touch pad and two clocks.",
+  "will": [
+   "Compare an ordinary photograph with a slit picture",
+   "Try a start of your own",
+   "Find out how far a thousandth of a second is"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Photo-Finish is new: a slit picture that is built strip by strip, the bang of the pistol in nine lanes, a start of your own, and how far a thousandth of a second is in six sports. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "fifa-world-cup",
+  "wing": 6,
+  "after": "fifa-world-cup",
+  "cast": [
+   "Walker of Pickles",
+   "green raincoat, a dog lead in one pocket and dog biscuits in the other",
+   "scarf",
+   "#22382c",
+   "#f0c84a",
+   "pointer"
+  ],
+  "title": "FIFA World Cup",
+  "data": "cup-room-data.js",
+  "script": "cup-room.js",
+  "var": "LLL_CUPROOM",
+  "slot": "cuproom",
+  "hook": "Who found the stolen cup?",
+  "sum": "A pitch where the goals of every final fall again as dots of light, a globe with all hosts, a toy cup under glass, a dog at a hedge and a penalty.",
+  "will": [
+   "Go through all the finals since 1930",
+   "See how much luck a title needs",
+   "Take a penalty"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The FIFA World Cup has a hall now: every men’s final since 1930 with its goals and its host on a globe, goals per match, all champions, the odds of a title, and penalties. The archive has stayed. With 12 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "footballs",
+  "wing": 6,
+  "after": "fifa-world-cup",
+  "cast": [
+   "Tamer of Wobbling Balls",
+   "wind jacket, hair always blown to one side, a leather lace as a belt",
+   "goggles",
+   "#2e3a44",
+   "#bfe4ff",
+   "pointer"
+  ],
+  "title": "Footballs in the Wind",
+  "data": "air-room-data.js",
+  "script": "air-room.js",
+  "var": "LLL_AIRROOM",
+  "slot": "airroom",
+  "hook": "Why does the smoothest ball fly worst?",
+  "sum": "A wind tunnel with threads of smoke, five balls of a hundred years, a free kick round a wall, an unfolded ball and a wet one on the scales.",
+  "will": [
+   "Blow at five balls with threads of smoke",
+   "Shoot a free kick round the wall",
+   "See how a ball without spin wobbles"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Footballs in the Wind is new: a wind tunnel with five balls, a free kick round the wall with spin, ten shots with and without, and the story from the leather ball to four pieces. With 12 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "premier-league",
+  "wing": 6,
+  "after": "premier-league",
+  "cast": [
+   "Listener at the Final Whistle",
+   "bobble scarf, a stopped watch at 93:20",
+   "scarf",
+   "#3a2a30",
+   "#c8202a",
+   "pointer"
+  ],
+  "title": "Premier League",
+  "data": "league-room-pl.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguepm",
+  "hook": "Who scored in the 94th minute?",
+  "sum": "A small ground with four steep stands, towers of titles, a toy cup with a crown, a scoreboard at 93:20 and a fox with a crown.",
+  "will": [
+   "Watch 34 seasons as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Premier League has a hall now: 34 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "la-liga",
+  "wing": 6,
+  "after": "la-liga",
+  "cast": [
+   "Friend of the Lions",
+   "sun hat, a member card on a string",
+   "scarf",
+   "#5a3a24",
+   "#e8b030",
+   "pointer"
+  ],
+  "title": "La Liga",
+  "data": "league-room-ll.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguell",
+  "hook": "Which club takes only players from the region?",
+  "sum": "A sunny bowl with two tiers, towers of titles, a toy cup with ribbons, a lion on a red step and a ballot box.",
+  "will": [
+   "Watch 95 seasons as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The La Liga has a hall now: 95 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "serie-a",
+  "wing": 6,
+  "after": "serie-a",
+  "cast": [
+   "Climber of Spiral Ramps",
+   "light raincoat, three little enamel stars on the collar",
+   "star",
+   "#4a3028",
+   "#2a8a4a",
+   "pointer"
+  ],
+  "title": "Serie A",
+  "data": "league-room-sa.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguesr",
+  "hook": "What may a champion wear for a year?",
+  "sum": "A ground with round towers and red beams, towers of titles, a shield in three colours, three stars and a ramp like a snail shell.",
+  "will": [
+   "Watch 95 seasons as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Serie A has a hall now: 95 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "bundesliga",
+  "wing": 6,
+  "after": "bundesliga",
+  "cast": [
+   "Singer on the Yellow Wall",
+   "yellow jersey, a pocket radio in the trouser pocket",
+   "scarf",
+   "#2c2c30",
+   "#f0d020",
+   "pointer"
+  ],
+  "title": "Bundesliga",
+  "data": "league-room-bl.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguebu",
+  "hook": "Why does the champion get a plate?",
+  "sum": "A ground with one very steep terrace and yellow masts, towers of titles, a toy plate, a jumping crowd and an old radio.",
+  "will": [
+   "Watch 63 seasons as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Bundesliga has a hall now: 63 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "ligue-1",
+  "wing": 6,
+  "after": "ligue-1",
+  "cast": [
+   "Lender of Lucky Boots",
+   "blue smock, one golden boot on a chain",
+   "star",
+   "#26324a",
+   "#6ab8e8",
+   "pointer"
+  ],
+  "title": "Ligue 1",
+  "data": "league-room-l1.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leaguelu",
+  "hook": "Who scored thirteen goals in borrowed boots?",
+  "sum": "A ground under a white wave, towers of titles, a golden hexagon, a cockerel on a ball and a golden boot.",
+  "will": [
+   "Watch 88 seasons as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Ligue 1 has a hall now: 88 seasons as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "efl",
+  "wing": 6,
+  "after": "efl",
+  "cast": [
+   "Warden of Gate 12",
+   "flat cap, green waistcoat, a bunch of iron keys",
+   "star",
+   "#3a2c20",
+   "#2a6a4a",
+   "pointer"
+  ],
+  "title": "English Football League",
+  "data": "league-room-el.js",
+  "script": "league-room.js",
+  "var": "LLL_LEAGUEROOM",
+  "slot": "leagueef",
+  "hook": "Which goalkeeper saved his club with a goal?",
+  "sum": "A ground of red brick with green gables, towers of titles, a toy cup on three steps, an iron turnstile and a goalkeeper who runs to the front.",
+  "will": [
+   "Watch 34 seasons of the second league as growing towers",
+   "See how many different clubs win",
+   "Play a season 200 times"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The English Football League has a hall now: 34 seasons of the second league as growing towers, how many different clubs have won lately beside the other big leagues, and a whole season played 200 times. The archive has stayed. With 8 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

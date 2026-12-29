@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T14:42:22.000Z",
+ "generatedAt": "2026-12-29T17:57:27.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19221,
+  "required": 19316,
   "found": 0,
-  "missing": 19221,
+  "missing": 19316,
   "invalid": 0,
   "planned": 0
  },
@@ -134,6 +134,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Bundesliga": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -312,6 +319,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "English Football League": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Enzyme Speed, Teamwork and Bending Chains": {
    "total": 9,
    "found": 0,
@@ -337,6 +351,13 @@
    "total": 25,
    "found": 0,
    "missing": 25,
+   "invalid": 0,
+   "planned": 0
+  },
+  "FIFA World Cup": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -386,6 +407,13 @@
    "total": 2148,
    "found": 0,
    "missing": 2148,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Footballs in the Wind": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -564,6 +592,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "La Liga": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
   "Lagrange Points and Halo Orbits": {
    "total": 12,
    "found": 0,
@@ -596,6 +631,13 @@
    "total": 16,
    "found": 0,
    "missing": 16,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Ligue 1": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -802,6 +844,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Photo-Finish": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
   "Planetary Rings and Shepherd Moons": {
    "total": 16,
    "found": 0,
@@ -820,6 +869,13 @@
    "total": 10,
    "found": 0,
    "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Premier League": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -918,6 +974,13 @@
    "total": 19,
    "found": 0,
    "missing": 19,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Serie A": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -1100,6 +1163,13 @@
    "total": 109,
    "found": 0,
    "missing": 109,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Olympic Games": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
    "invalid": 0,
    "planned": 0
   },
@@ -241710,6 +241780,1241 @@
    "status": "missing",
    "acceptedPaths": [
     "bowlroom-loud.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-olympia.jpg",
+   "section": "The Olympic Games",
+   "subject": "One race, and that was all (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-olympia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-olympia.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-kyniska.jpg",
+   "section": "The Olympic Games",
+   "subject": "She won without being there (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-kyniska.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-kyniska.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-athens.jpg",
+   "section": "The Olympic Games",
+   "subject": "Silver for the winner (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-athens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-athens.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-sea.jpg",
+   "section": "The Olympic Games",
+   "subject": "Twelve minutes in cold water (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-sea.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-sea.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-women.jpg",
+   "section": "The Olympic Games",
+   "subject": "The first women (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-women.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-women.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-flame.jpg",
+   "section": "The Olympic Games",
+   "subject": "Fire from the sun (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-flame.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-flame.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-rings.jpg",
+   "section": "The Olympic Games",
+   "subject": "Every flag in it (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-rings.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-rings.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-rule.jpg",
+   "section": "The Olympic Games",
+   "subject": "Who is first? (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-rule.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-rule.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-owens.jpg",
+   "section": "The Olympic Games",
+   "subject": "Jesse Owens (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-owens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-owens.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-flop.jpg",
+   "section": "The Olympic Games",
+   "subject": "Backwards over the bar (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-flop.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-flop.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-two.jpg",
+   "section": "The Olympic Games",
+   "subject": "Can we have two golds? (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-two.jpg"
+   ]
+  },
+  {
+   "path": "olympiaroom-milan.jpg",
+   "section": "The Olympic Games",
+   "subject": "Up on skis (one photograph, this subject only)",
+   "exhibit": "The Olympic Games",
+   "folder": "(site root)",
+   "filename": "olympiaroom-milan.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "olympiaroom-milan.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-slit.jpg",
+   "section": "Photo-Finish",
+   "subject": "Only the line (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-slit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-slit.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-first.jpg",
+   "section": "Photo-Finish",
+   "subject": "Stockholm, 1912 (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-first.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-horse.jpg",
+   "section": "Photo-Finish",
+   "subject": "By a nose (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-horse.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-horse.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-lyles.jpg",
+   "section": "Photo-Finish",
+   "subject": "Five thousandths (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-lyles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-lyles.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-tie.jpg",
+   "section": "Photo-Finish",
+   "subject": "Gold twice (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-tie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-tie.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-larsson.jpg",
+   "section": "Photo-Finish",
+   "subject": "Two thousandths too many (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-larsson.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-larsson.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-tenth.jpg",
+   "section": "Photo-Finish",
+   "subject": "A tenth of a second (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-tenth.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-tenth.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-block.jpg",
+   "section": "Photo-Finish",
+   "subject": "Holes in the ground (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-block.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-block.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-bang.jpg",
+   "section": "Photo-Finish",
+   "subject": "Sound is slow (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-bang.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-bang.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-thumb.jpg",
+   "section": "Photo-Finish",
+   "subject": "The quick thumb (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-thumb.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-thumb.jpg"
+   ]
+  },
+  {
+   "path": "slitroom-pad.jpg",
+   "section": "Photo-Finish",
+   "subject": "The wall is the clock (one photograph, this subject only)",
+   "exhibit": "Photo-Finish",
+   "folder": "(site root)",
+   "filename": "slitroom-pad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "slitroom-pad.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-first.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Thirteen teams (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-first.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-pickles.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Pickles finds the cup (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-pickles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-pickles.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-rimet.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Gone for good (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-rimet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-rimet.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-cup.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Six kilograms (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-cup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-cup.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-maracana.jpg",
+   "section": "FIFA World Cup",
+   "subject": "A whole country was silent (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-maracana.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-maracana.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-bern.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Rain in Bern (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-bern.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-bern.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-pele.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Seventeen (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-pele.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-pele.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-wembley.jpg",
+   "section": "FIFA World Cup",
+   "subject": "In or not in? (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-wembley.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-wembley.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-hand.jpg",
+   "section": "FIFA World Cup",
+   "subject": "The hand of God (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-hand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-hand.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-y2026.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Forty-eight teams (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-y2026.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-y2026.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-most.jpg",
+   "section": "FIFA World Cup",
+   "subject": "Twenty-two goals (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-most.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-most.jpg"
+   ]
+  },
+  {
+   "path": "cuproom-women.jpg",
+   "section": "FIFA World Cup",
+   "subject": "The women’s World Cup (one photograph, this subject only)",
+   "exhibit": "FIFA World Cup",
+   "folder": "(site root)",
+   "filename": "cuproom-women.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "cuproom-women.jpg"
+   ]
+  },
+  {
+   "path": "airroom-leather.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Heavy as a stone (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-leather.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-leather.jpg"
+   ]
+  },
+  {
+   "path": "airroom-two.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "One half each (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-two.jpg"
+   ]
+  },
+  {
+   "path": "airroom-telstar.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Made for television (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-telstar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-telstar.jpg"
+   ]
+  },
+  {
+   "path": "airroom-c60.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Leonardo drew it (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-c60.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-c60.jpg"
+   ]
+  },
+  {
+   "path": "airroom-jabulani.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "The ball that fluttered (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-jabulani.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-jabulani.jpg"
+   ]
+  },
+  {
+   "path": "airroom-brazuca.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Six pieces (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-brazuca.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-brazuca.jpg"
+   ]
+  },
+  {
+   "path": "airroom-trionda.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Four pieces and a sensor (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-trionda.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-trionda.jpg"
+   ]
+  },
+  {
+   "path": "airroom-size.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "As the rules want it (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-size.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-size.jpg"
+   ]
+  },
+  {
+   "path": "airroom-magnus.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Who makes the ball bend? (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-magnus.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-magnus.jpg"
+   ]
+  },
+  {
+   "path": "airroom-carlos.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "The banana (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-carlos.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-carlos.jpg"
+   ]
+  },
+  {
+   "path": "airroom-knuckle.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Without any spin (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-knuckle.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-knuckle.jpg"
+   ]
+  },
+  {
+   "path": "airroom-golf.jpg",
+   "section": "Footballs in the Wind",
+   "subject": "Dimples are quick (one photograph, this subject only)",
+   "exhibit": "Footballs in the Wind",
+   "folder": "(site root)",
+   "filename": "airroom-golf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "airroom-golf.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-first.jpg",
+   "section": "Premier League",
+   "subject": "The first goal (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-first.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-first.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-agu.jpg",
+   "section": "Premier League",
+   "subject": "The very last minute (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-agu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-agu.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-fox.jpg",
+   "section": "Premier League",
+   "subject": "Five thousand to one (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-fox.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-fox.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-inv.jpg",
+   "section": "Premier League",
+   "subject": "Not one defeat (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-inv.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-inv.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-shearer.jpg",
+   "section": "Premier League",
+   "subject": "260 goals (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-shearer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-shearer.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-down.jpg",
+   "section": "Premier League",
+   "subject": "Three have to go (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-down.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-down.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-cup.jpg",
+   "section": "Premier League",
+   "subject": "A cup with a crown (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-cup.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-cup.jpg"
+   ]
+  },
+  {
+   "path": "leaguepm-before.jpg",
+   "section": "Premier League",
+   "subject": "Did football begin in 1992? (one photograph, this subject only)",
+   "exhibit": "Premier League",
+   "folder": "(site root)",
+   "filename": "leaguepm-before.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguepm-before.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-start.jpg",
+   "section": "La Liga",
+   "subject": "It began in 1929 (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-start.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-start.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-war.jpg",
+   "section": "La Liga",
+   "subject": "Three empty years (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-war.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-war.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-never.jpg",
+   "section": "La Liga",
+   "subject": "Never relegated (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-never.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-never.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-basque.jpg",
+   "section": "La Liga",
+   "subject": "Only from here (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-basque.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-basque.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-pichichi.jpg",
+   "section": "La Liga",
+   "subject": "The golden name (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-pichichi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-pichichi.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-messi.jpg",
+   "section": "La Liga",
+   "subject": "Fifty in one season (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-messi.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-messi.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-clasico.jpg",
+   "section": "La Liga",
+   "subject": "El Clásico (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-clasico.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-clasico.jpg"
+   ]
+  },
+  {
+   "path": "leaguell-socio.jpg",
+   "section": "La Liga",
+   "subject": "Who owns the club? (one photograph, this subject only)",
+   "exhibit": "La Liga",
+   "folder": "(site root)",
+   "filename": "leaguell-socio.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguell-socio.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-genoa.jpg",
+   "section": "Serie A",
+   "subject": "Before the league (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-genoa.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-genoa.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-shield.jpg",
+   "section": "Serie A",
+   "subject": "A little shield (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-shield.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-shield.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-star.jpg",
+   "section": "Serie A",
+   "subject": "One star for ten (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-star.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-star.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-torino.jpg",
+   "section": "Serie A",
+   "subject": "The great Torino (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-torino.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-torino.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-siro.jpg",
+   "section": "Serie A",
+   "subject": "The spiral ramps (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-siro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-siro.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-verona.jpg",
+   "section": "Serie A",
+   "subject": "The town of Romeo (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-verona.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-verona.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-none.jpg",
+   "section": "Serie A",
+   "subject": "A year without a champion (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-none.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-none.jpg"
+   ]
+  },
+  {
+   "path": "leaguesr-toy.jpg",
+   "section": "Serie A",
+   "subject": "Our prize (one photograph, this subject only)",
+   "exhibit": "Serie A",
+   "folder": "(site root)",
+   "filename": "leaguesr-toy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguesr-toy.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-start.jpg",
+   "section": "Bundesliga",
+   "subject": "Sixteen clubs (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-start.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-start.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-plate.jpg",
+   "section": "Bundesliga",
+   "subject": "The salad bowl (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-plate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-plate.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-wall.jpg",
+   "section": "Bundesliga",
+   "subject": "The yellow wall (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-wall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-wall.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-bayer.jpg",
+   "section": "Bundesliga",
+   "subject": "Not beaten once (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-bayer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-bayer.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-muller.jpg",
+   "section": "Bundesliga",
+   "subject": "The bomber (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-muller.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-muller.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-radio.jpg",
+   "section": "Bundesliga",
+   "subject": "Saturday, half past three (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-radio.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-radio.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-half.jpg",
+   "section": "Bundesliga",
+   "subject": "Fifty and one more (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-half.jpg"
+   ]
+  },
+  {
+   "path": "leaguebu-row.jpg",
+   "section": "Bundesliga",
+   "subject": "Eleven times in a row (one photograph, this subject only)",
+   "exhibit": "Bundesliga",
+   "folder": "(site root)",
+   "filename": "leaguebu-row.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguebu-row.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-start.jpg",
+   "section": "Ligue 1",
+   "subject": "A Sunday in September (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-start.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-start.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-vert.jpg",
+   "section": "Ligue 1",
+   "subject": "The green ones (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-vert.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-vert.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-seven.jpg",
+   "section": "Ligue 1",
+   "subject": "Seven in a row (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-seven.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-seven.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-paris.jpg",
+   "section": "Ligue 1",
+   "subject": "Paris in front (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-paris.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-paris.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-scandal.jpg",
+   "section": "Ligue 1",
+   "subject": "A title for nobody (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-scandal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-scandal.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-fontaine.jpg",
+   "section": "Ligue 1",
+   "subject": "Thirteen goals in borrowed boots (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-fontaine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-fontaine.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-montp.jpg",
+   "section": "Ligue 1",
+   "subject": "The small one wins (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-montp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-montp.jpg"
+   ]
+  },
+  {
+   "path": "leaguelu-cock.jpg",
+   "section": "Ligue 1",
+   "subject": "A cockerel on the shirt (one photograph, this subject only)",
+   "exhibit": "Ligue 1",
+   "folder": "(site root)",
+   "filename": "leaguelu-cock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leaguelu-cock.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-letter.jpg",
+   "section": "English Football League",
+   "subject": "A letter from a draper (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-letter.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-letter.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-twelve.jpg",
+   "section": "English Football League",
+   "subject": "Twelve clubs (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-twelve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-twelve.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-preston.jpg",
+   "section": "English Football League",
+   "subject": "The first Invincibles (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-preston.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-preston.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-glass.jpg",
+   "section": "English Football League",
+   "subject": "The goalkeeper in the wrong place (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-glass.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-glass.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-three.jpg",
+   "section": "English Football League",
+   "subject": "Three floors (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-three.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-playoff.jpg",
+   "section": "English Football League",
+   "subject": "The most expensive match (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-playoff.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-playoff.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-notts.jpg",
+   "section": "English Football League",
+   "subject": "Black and white for Turin (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-notts.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-notts.jpg"
+   ]
+  },
+  {
+   "path": "leagueef-pie.jpg",
+   "section": "English Football League",
+   "subject": "A hot pie and a click (one photograph, this subject only)",
+   "exhibit": "English Football League",
+   "folder": "(site root)",
+   "filename": "leagueef-pie.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "leagueef-pie.jpg"
    ]
   },
   {

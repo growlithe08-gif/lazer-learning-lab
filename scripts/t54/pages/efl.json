@@ -1,0 +1,44 @@
+{
+ "p": "ef",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "English Football League",
+ "desc": "Champions of the second English league added up as towers, how many different clubs win, a season played 200 times, and the archive of all three leagues.",
+ "lede": "The oldest football league in the world, and a goalkeeper who ran to the front.",
+ "sections": [
+  [
+   "many",
+   "Always the same one?",
+   "How many different clubs have been champion lately.",
+   "Counted from the lists in the archive."
+  ],
+  [
+   "season",
+   "Does the best team win?",
+   "A whole season, 200 times over.",
+   "Invented teams, results thrown by chance. Number 1 is the best team, the last number the weakest."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try goalkeeper, 1888, Preston, pie or Wembley",
+ "made": "The ground is not a copy of a real one. It shows how grounds in this country are often built. The prize is a toy design, too. In the towers one colour stands for each club. For the English Football League the towers count the second league, since 1992–93.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "fifa-world-cup",
+   "FIFA World Cup"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "league-room-el.js",
+ "scene": "room3d-football.js\"></script><script defer src=\"room3d-league.js",
+ "script": "league-room.js",
+ "graft": "The archive: English Football League"
+}
