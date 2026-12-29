@@ -1,0 +1,47 @@
+{
+ "p": "lt",
+ "wing": [
+  4,
+  "Discovery, Computing & Innovation"
+ ],
+ "title": "Printing Chips with Light",
+ "desc": "Choose the light, open the lens and see how fine a line can get. Coat, expose and etch in seven steps, and find out what a grain of dust costs.",
+ "lede": "The finest things people make are printed, with light from drops of tin.",
+ "sections": [
+  [
+   "steps",
+   "Seven steps",
+   "One layer from the side.",
+   "Strongly simplified, and not to scale."
+  ],
+  [
+   "dust",
+   "A grain of dust",
+   "Scatter dust on a disc and count the good chips.",
+   "The dust falls at random, always on the same places, so that you can compare."
+  ],
+  [
+   "air",
+   "Nine classes of air",
+   "How many grains are allowed?",
+   "Worked out with the formula of the standard ISO 14644-1 and rounded."
+  ]
+ ],
+ "css": [],
+ "find": "Try tin, mask, water, mirror or dust",
+ "made": "In the hall the beam is coloured so that you can see it; real light of this kind is invisible. Drops and stage move far more slowly than in life.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tech-transistors",
+   "Transistor Counts"
+  ],
+  [
+   "ore-deposits",
+   "Ore Deposits"
+  ]
+ ],
+ "data": "litho-room-data.js",
+ "scene": "room3d-chip.js",
+ "script": "litho-room.js"
+}

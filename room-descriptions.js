@@ -610,6 +610,26 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A governor with two spinning balls, five metronomes on a rolling board, a shoal in a bowl, a tile that grows stripes, and hares and foxes.",
     youWill: ["Turn a tap that answers too late", "Change the three rules of a flock", "Watch stripes grow out of nothing"]
   },
+  "arcade-classics.html": {
+    wing: 4, title: "Arcade & Fighting Game Classics",
+    summary: "Four glowing cabinets, a table to play at, a board full of chips, sticks and buttons cut open, and two ways to draw with a beam.",
+    youWill: ["Play four games made for this museum", "Read about 26 famous cabinets and their makers", "Count one more than 255"]
+  },
+  "crt-sprites.html": {
+    wing: 4, title: "CRT Screens, Scanlines and Sprites",
+    summary: "A picture tube cut open, two masks with three beams, one picture on two screens, three layers of glass and sixteen colours that wander.",
+    youWill: ["Move figures while the screen is dark", "Compare bare squares with a glowing tube", "Make water flow without moving a dot"]
+  },
+  "tech-transistors.html": {
+    wing: 4, title: "Transistor Counts",
+    summary: "A shimmering wafer under one lamp, ten golden steps from a thousand to a trillion, three kinds of gate, two lids lifted off and a ring of needles.",
+    youWill: ["Compare 27 chips on two scales", "See how much hangs on a few months", "Find out what three nanometres measure"]
+  },
+  "chip-lithography.html": {
+    wing: 4, title: "Printing Chips with Light",
+    summary: "A beam that travels over mirrors, a spinning table, a mask and its small copy, a lens in water and a box of clean air.",
+    youWill: ["Choose the light and see how fine a line gets", "Make one layer in seven steps", "Scatter dust and count the good chips"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

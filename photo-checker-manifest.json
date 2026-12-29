@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T04:00:04.000Z",
+ "generatedAt": "2026-12-29T07:30:41.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18568,
+  "required": 18633,
   "found": 0,
-  "missing": 18568,
+  "missing": 18633,
   "invalid": 0,
   "planned": 0
  },
@@ -60,6 +60,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Arcade & Fighting Game Classics": {
+   "total": 29,
+   "found": 0,
+   "missing": 29,
+   "invalid": 0,
+   "planned": 0
+  },
   "Athlete portraits — PL": {
    "total": 87,
    "found": 0,
@@ -99,6 +106,13 @@
    "total": 26,
    "found": 0,
    "missing": 26,
+   "invalid": 0,
+   "planned": 0
+  },
+  "CRT Screens, Scanlines and Sprites": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -571,6 +585,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Printing Chips with Light": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Probability, Statistics and Inference": {
    "total": 12,
    "found": 0,
@@ -820,6 +841,13 @@
    "total": 15,
    "found": 0,
    "missing": 15,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Transistor Counts": {
+   "total": 13,
+   "found": 0,
+   "missing": 13,
    "invalid": 0,
    "planned": 0
   },
@@ -232822,6 +232850,851 @@
    "status": "missing",
    "acceptedPaths": [
     "looproom-whole.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-pong.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Pong (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-pong.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-pong.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-space.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Space Invaders (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-space.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-space.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-asteroids.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Asteroids (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-asteroids.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-asteroids.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-pac.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Pac-Man (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-pac.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-pac.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-defender.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Defender (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-defender.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-defender.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-donkey.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Donkey Kong (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-donkey.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-donkey.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-galaga.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Galaga (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-galaga.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-galaga.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-frogger.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Frogger (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-frogger.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-frogger.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-centipede.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Centipede (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-centipede.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-centipede.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-mspac.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Ms. Pac-Man (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-mspac.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-mspac.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-qbert.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Q*bert (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-qbert.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-qbert.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-digdug.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Dig Dug (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-digdug.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-digdug.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-karate.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Karate Champ (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-karate.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-karate.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-yiear.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Yie Ar Kung-Fu (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-yiear.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-yiear.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-sf.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Street Fighter (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-sf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-sf.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-sf2.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Street Fighter II (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-sf2.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-sf2.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-fatal.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Fatal Fury (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-fatal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-fatal.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-mk.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Mortal Kombat (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-mk.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-mk.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-vf.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Virtua Fighter (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-vf.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-vf.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-samurai.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Samurai Shodown (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-samurai.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-samurai.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-tekken.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Tekken (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-tekken.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-tekken.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-kof.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "The King of Fighters ’94 (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-kof.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-kof.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-killer.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Killer Instinct (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-killer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-killer.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-dark.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Darkstalkers (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-dark.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-dark.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-soul.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Soulcalibur (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-soul.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-soul.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-mvc.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Marvel vs. Capcom (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-mvc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-mvc.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-boards.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "What is in the box? (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-boards.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-boards.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-hearing.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "Before the Senate (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-hearing.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-hearing.jpg"
+   ]
+  },
+  {
+   "path": "arcaderoom-evo.jpg",
+   "section": "Arcade & Fighting Game Classics",
+   "subject": "From the arcade to the stage (one photograph, this subject only)",
+   "exhibit": "Arcade & Fighting Game Classics",
+   "folder": "(site root)",
+   "filename": "arcaderoom-evo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "arcaderoom-evo.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-tube.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "A bottle with a beam (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-tube.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-tube.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-yoke.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Coils that steer (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-yoke.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-yoke.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-raster.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Line by line (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-raster.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-raster.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-mask.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "A sheet full of holes (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-mask.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-mask.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-grille.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Wires for holes (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-grille.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-grille.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-glow.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Dust that glows (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-glow.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-glow.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-vector.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "A beam that draws (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-vector.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-vector.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-gun.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "A pistol that looks (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-gun.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-gun.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-blank.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "The moment in the dark (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-blank.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-blank.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-sprite.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Figures laid on top (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-sprite.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-sprite.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-tiles.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "A floor of tiles (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-tiles.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-tiles.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-palette.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Paint by numbers (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-palette.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-palette.jpg"
+   ]
+  },
+  {
+   "path": "tuberoom-soft.jpg",
+   "section": "CRT Screens, Scanlines and Sprites",
+   "subject": "Why old games look blocky today (one photograph, this subject only)",
+   "exhibit": "CRT Screens, Scanlines and Sprites",
+   "folder": "(site root)",
+   "filename": "tuberoom-soft.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "tuberoom-soft.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-switch.jpg",
+   "section": "Transistor Counts",
+   "subject": "A switch without a finger (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-switch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-switch.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-fin.jpg",
+   "section": "Transistor Counts",
+   "subject": "Fins (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-fin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-fin.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-sheet.jpg",
+   "section": "Transistor Counts",
+   "subject": "Sheets (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-sheet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-sheet.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-wafer.jpg",
+   "section": "Transistor Counts",
+   "subject": "The disc (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-wafer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-wafer.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-moore.jpg",
+   "section": "Transistor Counts",
+   "subject": "Moore’s law (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-moore.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-moore.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-i4004.jpg",
+   "section": "Transistor Counts",
+   "subject": "Intel 4004 (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-i4004.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-i4004.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-home.jpg",
+   "section": "Transistor Counts",
+   "subject": "The chips of the first home computers (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-home.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-home.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-million.jpg",
+   "section": "Transistor Counts",
+   "subject": "Over a million (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-million.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-million.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-phone.jpg",
+   "section": "Transistor Counts",
+   "subject": "Everything on one chip (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-phone.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-phone.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-gpu.jpg",
+   "section": "Transistor Counts",
+   "subject": "Pictures and learning (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-gpu.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-gpu.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-whole.jpg",
+   "section": "Transistor Counts",
+   "subject": "A chip as large as a plate (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-whole.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-whole.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-chiplet.jpg",
+   "section": "Transistor Counts",
+   "subject": "Many small ones (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-chiplet.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-chiplet.jpg"
+   ]
+  },
+  {
+   "path": "chiproom-nm.jpg",
+   "section": "Transistor Counts",
+   "subject": "What are three nanometres? (one photograph, this subject only)",
+   "exhibit": "Transistor Counts",
+   "folder": "(site root)",
+   "filename": "chiproom-nm.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "chiproom-nm.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-print.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "Printing with light (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-print.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-print.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-resist.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "The film (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-resist.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-resist.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-mask.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "The mask (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-mask.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-mask.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-limit.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "How fine can it get? (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-limit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-limit.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-water.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "A lens in water (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-water.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-water.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-tin.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "Light from drops of tin (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-tin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-tin.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-mirror.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "Mirrors, because glass is black (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-mirror.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-mirror.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-maker.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "One firm for all (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-maker.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-maker.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-clean.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "Cleaner than any hospital (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-clean.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-clean.jpg"
+   ]
+  },
+  {
+   "path": "lithoroom-long.jpg",
+   "section": "Printing Chips with Light",
+   "subject": "Three months for a chip (one photograph, this subject only)",
+   "exhibit": "Printing Chips with Light",
+   "folder": "(site root)",
+   "filename": "lithoroom-long.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "lithoroom-long.jpg"
    ]
   },
   {
