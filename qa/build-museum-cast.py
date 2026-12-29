@@ -139,6 +139,8 @@ R=[
  (r'^lanterns-and-water\.html','Painter of Lanterns','grey work coat with paper strips in the pocket and glue on the fingers','compass','#4a463e','#ffe0a8','pointer'),
  (r'^dia-de-los-muertos\.html','Lighter of Candles','black jacket with orange flowers on the shoulders and a painted skull on the back','star','#2a2230','#ff9a18','pointer'),
  (r'^cut-paper\.html','Master of the Chisels','leather apron with six chisels in a row and scraps of paper in the hair','goggles','#5a4030','#e83a7a','pointer'),
+ (r'^hanukkah\.html','Keeper of the Ninth Light','blue coat with eight silver buttons and one gold one at the collar','star','#34507a','#ffd070','pointer'),
+ (r'^oil-lamps\.html','Tender of the Lamps','sooty apron with a wick behind the ear and a small clay lamp on the belt','goggles','#5a4636','#ffb040','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

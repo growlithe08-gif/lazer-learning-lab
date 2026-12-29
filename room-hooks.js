@@ -250,6 +250,7 @@ window.LLL_ROOM_HOOKS = {
 "number-theory.html": "Cross out every second number, then every third, then every fifth. Which numbers are still standing, and do they ever run out?",
 "obon.html": "At Obon some families make a cucumber horse and an eggplant cow to carry their ancestors home and back again. What are the two figures called?",
 "observatory.html": "The sky is divided into exactly 88 official constellations. Which ones can you see from where you live tonight?",
+"oil-lamps.html": "How does the oil get up to the flame?",
 "olympics.html": "The modern Olympic Games began in Athens in 1896. Which countries have won the most medals since?",
 "orbital-mechanics.html": "To catch a spacecraft ahead of you, you must brake. Why does slowing down let you overtake?",
 "ore-deposits.html": "Most of the Earth’s gold is out of reach. Where did it go?",

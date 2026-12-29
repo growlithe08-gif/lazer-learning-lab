@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T89):** Holi, Plant Colours, Obon, Lanterns and Water. **Next in the queue:** Día de los Muertos and cut paper, Hanukkah and flames, then the Smithsonian room. After that Wing 06.
+**Finished in this batch (T90):** Día de los Muertos, Cut Paper, Hanukkah, Oil Lamps and Flames. All seven festival briefs are built. **Next in the queue:** The Smithsonian room and its companion on digitization, both new. After that Wing 06.
 
 | Batch | What is done |
 |---|---|
@@ -69,6 +69,7 @@ A museum website for students and families that feels made by a professional stu
 | T87 | **Capitals, heights and time:** six rooms with a hall each. |
 | T88 | **Festivals and the sky:** eight rooms with a hall each. |
 | T89 | **Holi, dyes, Obon, lanterns:** four rooms with a hall each. |
+| T90 | **Altar, cut paper, lamp, flames:** four rooms with a hall each. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -158,6 +159,8 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **First man-made dye:** one article calls mauveine “one of the first”, another “the first commercial” one. The room says: the first to be sold on a large scale.
 - **First procession of Hola Mohalla:** 1701; one author names a rally of 1680. Both are given.
 - **Awa Odori since 1586:** popular belief without proof. Both are given.
+- **Age of the Day of the Dead:** old Mexican custom or brought from Spain. Both views are given with names.
+- **Miracle of the oil:** in the Talmud, not in the Books of the Maccabees. Both are given.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -184,7 +187,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **144 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **146 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -262,7 +265,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 15 ✅ Holi: the Festival of Colours (`holi.html`) · ✅ Natural Botanical Pigments, Mordants & Dye Chemistry (`plant-colours.html`)
 - 16 ✅ Obon: the Festival of the Ancestors (`obon.html`) · ✅ Traditional Timber Lanterns, Paper Screens & Night-River Optics (`lanterns-and-water.html`)
 - 17 ✅ Día de los Muertos: the Day of the Dead (`dia-de-los-muertos.html`) · ✅ Cut-Paper Craft, Natural Marigold Pigments & Tiered Altar Geometry (`cut-paper.html`)
-- 18 ⬜ Hanukkah: the Festival of Lights · ⬜ Olive-Oil Lamps, Wicks & Capillary Flame Physics
+- 18 ✅ Hanukkah: the Festival of Lights (`hanukkah.html`) · ✅ Olive-Oil Lamps, Wicks & Capillary Flame Physics (`oil-lamps.html`)
 - 19 ⬜ Smithsonian Virtual Museum · ⬜ Open-Access Museum Digitization, 3D Photogrammetry & Provenance Standards
 
 **Brief wing 06**
@@ -499,7 +502,14 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 05: Holi, plant colours, Obon and lanterns (T89)
+### Latest batch: Wing 05: Día de los Muertos, cut paper, Hanukkah and flames (T90)
+- **Oaxaca, the Huasteca and Pomuch:** the brief names them, but no readable source described their customs, so the new hall leaves them out. The archive mentions Oaxaca.
+- **Two and seven steps of an altar:** no source says what each stands for. The page says that this is told differently from place to place.
+- **Oil lamp:** the surface tension of olive oil and the way it thickens in the cold are our own assumptions. The page says so.
+- **Temperatures of a flame** are left out: that part of the article is marked as unreliable.
+- **The cards of T86 to T90,** except those on Holi and plant colours, have not been read by a second checker yet.
+
+### Wing 05: Holi, plant colours, Obon and lanterns (T89)
 - **Shades of the dyes** follow a simple rule (alum brighter, iron darker, cotton paler). They are not measured; the page says so.
 - **UNESCO and the dances of Obon:** the brief mentions an entry of 2022. No readable source was found, so the room does not mention it.
 - **The fire signs 妙 and 法:** only the first is drawn. The page says so.
@@ -893,6 +903,7 @@ None are half-finished.
 - **Halls:** `room3d-civic.js`, `room3d-height.js`, `room3d-clock.js`. **Pages:** `world-capitals.html`, `planned-capitals.html`, `world-elevation-extremes.html`, `measuring-heights.html`, `world-time-zones.html`, `solar-time.html`. **Made by scripts:** `zone-data.js`, `capital-data.js` from `scripts/t54/build_zones.py`. **For the festivals:** `sky-dates.js`.
 - **Halls:** `room3d-feast.js`, `room3d-hallow.js`, `room3d-zodiac.js`, `room3d-moonfeast.js`. **Pages:** `world-festivals.html`, `calendars.html`, `halloween.html`, `turning-points.html`, `lunar-new-year.html`, `cycle-of-sixty.html`, `mid-autumn-festival.html`, `harvest-moon.html`. **Dates:** `sky-dates.js`.
 - **Halls:** `room3d-holi.js` (Holi, Plant Colours), `room3d-obon.js` (Obon, Lanterns and Water). **Pages:** `holi.html`, `plant-colours.html`, `obon.html`, `lanterns-and-water.html`. A part that is added to a hall by hand and is to move needs `c.R.live(mesh)`.
+- **Halls:** `room3d-muertos.js` (Día de los Muertos, Cut Paper), `room3d-hanukkah.js` (Hanukkah, Oil Lamps). **Pages:** `dia-de-los-muertos.html`, `cut-paper.html`, `hanukkah.html`, `oil-lamps.html`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -964,22 +975,21 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Holi:** eight colours from plants to throw at a white wall, nine places on a map, the story of Prahlada step by step, the dates of the next eight years.
-- **Plant Colours (new):** madder, weld, turmeric and indigo on cotton, silk and wool, with alum or iron; indigo that turns blue in the air; two baths one after the other.
-- **Obon:** three dates for one feast, five dances seen from above, the five fires over Kyoto minute by minute.
-- **Lanterns and Water (new):** how strongly water reflects from any angle, waves that draw the light out, paper that softens a flame, a larger lantern that dazzles less.
-- **The older pages on Holi and Obon keep everything they had:** it stands below as an archive.
+- **Día de los Muertos:** an altar with two, three or seven steps, what fire, water, earth and air are for, five places.
+- **Cut Paper (new):** visitors cut a banner of their own, which hangs in the hall with its shadow; why fifty sheets are cut at once; petals in water and oil; why an altar has steps.
+- **Hanukkah:** the lamp evening by evening in the right order, Hillel’s way or Shammai’s; a game of dreidel for chocolate coins; the dates of the next eight years.
+- **Oil Lamps and Flames (new):** how oil climbs a wick, the four parts of a flame, a candle in space, how high liquids climb in fine tubes.
+- **The older festival pages keep everything they had:** it stands below as an archive.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T89 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T90 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **Water:** 2.0 per cent looking straight down, 34.8 at 10° above the surface, 58.4 at 5°, from Fresnel’s equations.
-- **A second reader checked the cards on Holi and plant colours** against the articles. Ten sentences were corrected, among them the story of Krishna and Radha, which had been told the wrong way round.
-- **Moving parts:** powder, steam, rays and glints did not move at first; that is mended and was checked in pictures.
+- **Hanukkah:** ten years of dates worked out from the Hebrew calendar; 2026 (4 to 12 December) and 2027 (24 December to 1 January) agree with the brief’s sources.
+- **Jurin’s law:** water in a tube 0.2 mm in radius rises 7.4 cm; the article gives about 7.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 388 pages after T88, no fault in any page.
-- **Every page after T89:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** not run on its own; the check after T90 covers it.
+- **Every page after T90:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -991,7 +1001,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Día de los Muertos, line 1264 of `qa/briefs/2026-12-25-every-room-briefs.md`.
+0. **Start here:** The Smithsonian room, line 1310 of `qa/briefs/2026-12-25-every-room-briefs.md`. The brief speaks of existing files, but there is no such room on the site yet, so it is built from scratch.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

@@ -850,6 +850,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A bench with a stack of tissue paper, a chisel at work, your own banner with its shadow, bark paper, petals in oil and steps with an eye.",
     youWill: ["Cut a banner and see it hang in the hall", "Let petals colour oil", "Find out why an altar has steps"]
   },
+  "hanukkah.html": {
+    wing: 5, title: "Hanukkah: the Festival of Lights",
+    summary: "A lamp with nine places in a stone window, a spinning dreidel, latkes and doughnuts, a small jar of oil and a scroll.",
+    youWill: ["Light the lamp evening by evening", "Spin the dreidel for chocolate coins", "Open the archive with history and customs"]
+  },
+  "oil-lamps.html": {
+    wing: 5, title: "Oil Lamps and Flames",
+    summary: "A clay lamp cut open, five tubes in one dish, a large flame in layers, four lamps from shell to chimney and a candle that lights itself again.",
+    youWill: ["Change the wick, the height and the cold", "Look inside a flame", "Take a candle into space"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

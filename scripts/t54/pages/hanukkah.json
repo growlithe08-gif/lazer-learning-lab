@@ -1,0 +1,62 @@
+{
+ "p": "hk",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Hanukkah: the Festival of Lights",
+ "desc": "Light the lamp evening by evening in the right order, Hillel’s way or Shammai’s, spin the dreidel for chocolate coins, find the dates of the next eight years, and open the archive with everything collected about the feast.",
+ "lede": "One light more every evening. Which comes first?",
+ "sections": [
+  [
+   "spin",
+   "Spin the dreidel",
+   "Four letters decide. You play against Ori and Tamar.",
+   "Chocolate coins only. If there are no coins left in the middle, everybody puts in one."
+  ],
+  [
+   "dates",
+   "When is it?",
+   "From the evening before 25 Kislev.",
+   "From the Hebrew calendar in your browser. The day begins in the evening. Kislev has 29 or 30 days, so the feast ends on 2 or 3 Tevet."
+  ],
+  [
+   "archive",
+   "The archive",
+   "The feast, its history and customs, with everything we have collected about them.",
+   "Every sentence here is adapted from English Wikipedia articles (CC BY-SA 4.0), read 24 December 2026. Where tellings of a story differ, each version is named as a version."
+  ]
+ ],
+ "css": [
+  "t33-rooms.css",
+  "mythology-archive.css",
+  "lll-festive.css",
+  "atlas-room.css"
+ ],
+ "find": "Try oil, dreidel, window, doughnut or Hillel",
+ "made": "Seen from inside the room. Blue and white are only to tell the candles apart.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "oil-lamps",
+   "Oil Lamps and Flames"
+  ],
+  [
+   "obon",
+   "Obon: the Festival of the Ancestors"
+  ]
+ ],
+ "data": "hanukkah-room-data.js",
+ "scene": "room3d-hanukkah.js",
+ "script": "hanukkah-room.js",
+ "raw": [
+  [
+   "archive",
+   "<div class=\"lb-old fe-old\"><section class=\"rm-sec wrap\" aria-labelledby=\"fx-dos-h\"><h2 id=\"fx-dos-h\">The Festival</h2><div id=\"hanukkah-archive-feature\"></div></section><section class=\"rm-sec wrap mya\" id=\"hanukkah-archive\" aria-label=\"Hanukkah: the Festival of Lights profiles\"></section><section class=\"rm-sec wrap\" aria-labelledby=\"fx-src-h\"><h2 id=\"fx-src-h\">Sources</h2><ul class=\"rm-sources\"><li><a href=\"https://en.wikipedia.org/wiki/Hanukkah\" target=\"_blank\" rel=\"noopener noreferrer\">Hanukkah</a></li></ul></section></div>"
+  ]
+ ],
+ "post": [
+  "hanukkah-data.js",
+  "lll-rich-archive.js"
+ ]
+}

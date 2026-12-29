@@ -110,6 +110,7 @@ HOOKS = {
  'plant-colours': 'Why does the cloth turn blue only in the air?',
  'lanterns-and-water': 'Why does the river shine only when you stand low?',
  'cut-paper': 'How do you cut fifty banners at once?',
+ 'oil-lamps': 'How does the oil get up to the flame?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

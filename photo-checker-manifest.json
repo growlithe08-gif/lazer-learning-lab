@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T13:53:59.000Z",
+ "generatedAt": "2026-12-29T14:02:42.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19109,
+  "required": 19129,
   "found": 0,
-  "missing": 19109,
+  "missing": 19129,
   "invalid": 0,
   "planned": 0
  },
@@ -459,6 +459,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Hanukkah: the Festival of Lights": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Harvest Moon and Moonrise": {
    "total": 9,
    "found": 0,
@@ -712,6 +719,13 @@
    "planned": 0
   },
   "Obon: the Festival of the Ancestors": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Oil Lamps and Flames": {
    "total": 10,
    "found": 0,
    "missing": 10,
@@ -240191,6 +240205,266 @@
    "status": "missing",
    "acceptedPaths": [
     "papelroom-oil.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-more.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "One more every evening (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-more.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-more.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-nine.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "Eight and one helper (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-nine.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-nine.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-window.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "In the window (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-window.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-window.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-half.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "At least half an hour (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-half.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-half.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-temple.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "The Temple is ours again (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-temple.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-temple.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-oil.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "One small jar (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-oil.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-oil.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-top.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "Four letters, four fates (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-top.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-top.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-latke.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "Fried in oil (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-latke.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-latke.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-sfenj.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "A ring of dough (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-sfenj.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-sfenj.jpg"
+   ]
+  },
+  {
+   "path": "hanukkahroom-gelt.jpg",
+   "section": "Hanukkah: the Festival of Lights",
+   "subject": "Coins of chocolate (one photograph, this subject only)",
+   "exhibit": "Hanukkah: the Festival of Lights",
+   "folder": "(site root)",
+   "filename": "hanukkahroom-gelt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "hanukkahroom-gelt.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-drink.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "The wick drinks (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-drink.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-drink.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-thin.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "The thinner, the higher (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-thin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-thin.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-braid.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "A wick that trims itself (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-braid.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-braid.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-vapour.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "Oil does not burn (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-vapour.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-vapour.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-soot.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "Why a flame is yellow (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-soot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-soot.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-space.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "A round flame (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-space.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-space.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-cave.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "Light for the cave painters (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-cave.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-cave.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-clay.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "A bowl with a beak (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-clay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-clay.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-argand.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "Air from the inside (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-argand.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-argand.jpg"
+   ]
+  },
+  {
+   "path": "flameroom-cold.jpg",
+   "section": "Oil Lamps and Flames",
+   "subject": "Oil does not like the cold (one photograph, this subject only)",
+   "exhibit": "Oil Lamps and Flames",
+   "folder": "(site root)",
+   "filename": "flameroom-cold.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "flameroom-cold.jpg"
    ]
   },
   {

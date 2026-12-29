@@ -4181,5 +4181,73 @@
   "news": [
    "Cut Paper is new beside it: cut a banner of your own and see it hang in the hall, why fifty sheets are cut at once, petals in water and oil, and why an altar has steps. With 11 cards; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "hanukkah",
+  "wing": 5,
+  "after": "hanukkah",
+  "cast": [
+   "Keeper of the Ninth Light",
+   "blue coat with eight silver buttons and one gold one at the collar",
+   "star",
+   "#34507a",
+   "#ffd070",
+   "pointer"
+  ],
+  "title": "Hanukkah: the Festival of Lights",
+  "data": "hanukkah-room-data.js",
+  "script": "hanukkah-room.js",
+  "var": "LLL_HANUKKAHROOM",
+  "slot": "hanukkahroom",
+  "hook": "Which candle is lit first?",
+  "sum": "A lamp with nine places in a stone window, a spinning dreidel, latkes and doughnuts, a small jar of oil and a scroll.",
+  "will": [
+   "Light the lamp evening by evening",
+   "Spin the dreidel for chocolate coins",
+   "Open the archive with history and customs"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Hanukkah has a hall now: the lamp evening by evening in the right order, Hillel’s way or Shammai’s, a game of dreidel, the dates of the next eight years, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "oil-lamps",
+  "wing": 5,
+  "after": "hanukkah",
+  "cast": [
+   "Tender of the Lamps",
+   "sooty apron with a wick behind the ear and a small clay lamp on the belt",
+   "goggles",
+   "#5a4636",
+   "#ffb040",
+   "pointer"
+  ],
+  "title": "Oil Lamps and Flames",
+  "data": "flame-room-data.js",
+  "script": "flame-room.js",
+  "var": "LLL_FLAMEROOM",
+  "slot": "flameroom",
+  "hook": "How does the oil get up to the flame?",
+  "sum": "A clay lamp cut open, five tubes in one dish, a large flame in layers, four lamps from shell to chimney and a candle that lights itself again.",
+  "will": [
+   "Change the wick, the height and the cold",
+   "Look inside a flame",
+   "Take a candle into space"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Oil Lamps and Flames is new beside it: how oil climbs a wick, the four parts of a flame, a candle in space, and how high liquids climb in fine tubes. With 10 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

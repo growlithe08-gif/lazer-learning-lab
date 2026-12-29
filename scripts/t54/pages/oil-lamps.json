@@ -1,0 +1,49 @@
+{
+ "p": "fl",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Oil Lamps and Flames",
+ "desc": "How oil climbs up a wick by itself, why finer gaps lift it higher but let less through, what happens in the four parts of a flame, why a flame in space is a blue ball, and lamps from the cave to the glass chimney.",
+ "lede": "No pump, no switch. How does the oil get to the flame?",
+ "sections": [
+  [
+   "zones",
+   "Inside a flame",
+   "Dark, blue, yellow, orange.",
+   "A sketch. The borders are not so sharp in reality."
+  ],
+  [
+   "space",
+   "Without up and down",
+   "The same candle, in two places.",
+   ""
+  ],
+  [
+   "climb",
+   "How high can it climb?",
+   "Five tubes, two liquids.",
+   "Worked out with Jurin’s law for liquids that wet the wall completely."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try wick, blue, space, cave or cold",
+ "made": "Worked out with Jurin’s law. The oil: 0.911 times as heavy as water and 84 times as thick at 20 °C. Our own assumptions: a surface tension of 0.032 newtons per metre, and half the thickness for every 18 degrees more.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "hanukkah",
+   "Hanukkah: the Festival of Lights"
+  ],
+  [
+   "lanterns-and-water",
+   "Lanterns and Water"
+  ]
+ ],
+ "data": "flame-room-data.js",
+ "scene": "room3d-hanukkah.js",
+ "script": "flame-room.js"
+}

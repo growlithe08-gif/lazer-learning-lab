@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Hanukkah has a hall now: the lamp evening by evening in the right order, Hillel’s way or Shammai’s, a game of dreidel, the dates of the next eight years, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life.",
+      "Oil Lamps and Flames is new beside it: how oil climbs a wick, the four parts of a flame, a candle in space, and how high liquids climb in fine tubes. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Día de los Muertos has a hall now: an altar with two, three or seven steps, what fire, water, earth and air are for, five places, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Cut Paper is new beside it: cut a banner of your own and see it hang in the hall, why fifty sheets are cut at once, petals in water and oil, and why an altar has steps. With 11 cards; models are toy-style and not 1:1 with real life.",
       "Holi has a hall now: eight colours from plants to throw at a wall, nine places on a map, the story of Prahlada, the dates of the next eight years, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",
