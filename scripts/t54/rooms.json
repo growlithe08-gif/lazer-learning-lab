@@ -3025,5 +3025,209 @@
   "news": [
    "Compilers, Interpreters and Virtual Machines is new beside it: a little compiler that really runs in the page, a tidy-up, three ways to run a loop and five mistakes to catch. With 9 cards and 2 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "countries",
+  "wing": 5,
+  "after": "countries",
+  "cast": [
+   "Archivist of the Folios",
+   "linen coat with a folio strapped to the back and a small brass globe at the belt",
+   "compass",
+   "#6e4c32",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "195 Country Research Logs",
+  "data": "country-room-data.js",
+  "script": "country-room.js",
+  "var": "LLL_COUNTRYROOM",
+  "slot": "countryroom",
+  "hook": "Which folio lies open today?",
+  "sum": "An open folio with a country cut out true to shape, a wall of 195 folios, a globe that turns to it, its neighbours and five towers.",
+  "will": [
+   "Find any country by name, capital, language or code",
+   "See its outline in relief and its place on the globe",
+   "Open its full research log"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "195 Country Research Logs has a reading hall now: one page of facts for every country, its outline in relief, its neighbours, a true globe, lists of extremes, and all case files as before. With 10 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "sovereignty",
+  "wing": 5,
+  "after": "countries",
+  "cast": [
+   "Keeper of the Round Table",
+   "dark coat with a wax seal on a ribbon and two keys at the belt",
+   "star",
+   "#5a3e28",
+   "#6ad0c0",
+   "pointer"
+  ],
+  "title": "Sovereignty, Microstates and Recognition",
+  "data": "state-room-data.js",
+  "script": "state-room.js",
+  "var": "LLL_STATEROOM",
+  "slot": "stateroom",
+  "hook": "How many countries are there?",
+  "sum": "A round table with 249 pins, four pillars, the smallest countries with their true area, a treaty with seals and a door with two keys.",
+  "will": [
+   "Count countries on five different lists",
+   "Build a state and ask two theories",
+   "Lay the smallest countries on Singapore"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Sovereignty, Microstates and Recognition is new beside it: five lists that count differently, four conditions and two theories to try out, thirteen examples and the smallest countries. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "atlas-comparison-lab",
+  "wing": 5,
+  "after": "sovereignty",
+  "cast": [
+   "Keeper of the Light Table",
+   "vest with rolled maps in the back and a pair of brass dividers",
+   "compass",
+   "#5a3e28",
+   "#5ab8d0",
+   "pointer"
+  ],
+  "title": "The Atlas Comparison Lab",
+  "data": "compare-room-data.js",
+  "script": "compare-room.js",
+  "var": "LLL_COMPAREROOM",
+  "slot": "compareroom",
+  "hook": "Which country covers the other?",
+  "sum": "A table of light with two countries at one scale, bars, a pair of dividers on a coast, two peaks and two globes.",
+  "will": [
+   "Lay any two countries over each other",
+   "Put their numbers side by side",
+   "Watch a coast grow under a shorter ruler"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Atlas Comparison Lab has a hall now: any two of 195 countries over each other at true scale, their numbers side by side, a coast that grows, and the old study desk with all its chapters. With 8 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "map-projections",
+  "wing": 5,
+  "after": "atlas-comparison-lab",
+  "cast": [
+   "Peeler of Globes",
+   "apron with an orange in the pocket and a lamp on the forehead",
+   "goggles",
+   "#4a4c50",
+   "#ff9a60",
+   "pointer"
+  ],
+  "title": "Map Projections",
+  "data": "projection-room-data.js",
+  "script": "projection-room.js",
+  "var": "LLL_PROJROOM",
+  "slot": "projroom",
+  "hook": "Why is every flat map wrong?",
+  "sum": "A globe, a lamp and a screen, a globe cut into strips, circles that change, one country at three latitudes and three rolls of paper.",
+  "will": [
+   "Switch between seven maps of the world",
+   "Push a country towards the pole",
+   "Find the right map for your purpose"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Map Projections is new beside it: seven maps worked out from true coastlines, the circles of Tissot, a country that swells on its way north, and which map is good for what. With 9 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "map",
+  "wing": 5,
+  "after": "map",
+  "cast": [
+   "Turner of the Globe",
+   "light shirt with a compass rose on the back and a sextant at the belt",
+   "compass",
+   "#8a6e4a",
+   "#5ab8d0",
+   "pointer"
+  ],
+  "title": "World Map",
+  "data": "map-room-data.js",
+  "script": "map-room.js",
+  "var": "LLL_MAPROOM",
+  "slot": "maproom",
+  "hook": "Where would you come out if you dug straight down?",
+  "sum": "A great tilted globe in a brass cradle, a wall map with true areas, five glowing circles, five oceans as boxes of water and plates of land.",
+  "will": [
+   "Turn globe and wall map to any country",
+   "Walk along a circle of latitude",
+   "Dig through the middle of the Earth"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "World Map has a rotunda now: a great globe and a wall map that turn together, a walk along any latitude, the other side of the Earth, and the interactive map with all its pins as before. With 11 cards; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "prime-meridians",
+  "wing": 5,
+  "after": "map",
+  "cast": [
+   "Watcher at the Line",
+   "night-blue coat with a brass line down the front and a pocket watch",
+   "goggles",
+   "#3e4248",
+   "#ff7a60",
+   "pointer"
+  ],
+  "title": "Prime Meridians and the Grid of the Earth",
+  "data": "meridian-room-data.js",
+  "script": "meridian-room.js",
+  "var": "LLL_MERIDROOM",
+  "slot": "meridroom",
+  "hook": "Why does your phone not show zero in Greenwich?",
+  "sum": "A telescope over a line of brass with a red one beside it, an Earth that is not round, six old zeros, a grid and two shapes that do not fit.",
+  "will": [
+   "Count longitude from six old zero lines",
+   "Walk 102 metres to the zero of today",
+   "Flatten the Earth until you see it"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Prime Meridians and the Grid of the Earth is new beside it: six old zero lines, the 102 metres between the brass line and your phone, the shape of the Earth and the votes of 1884. With 10 cards and 4 people; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

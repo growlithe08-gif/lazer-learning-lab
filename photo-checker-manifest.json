@@ -1,16 +1,23 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T08:12:56.000Z",
+ "generatedAt": "2026-12-29T08:40:55.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18769,
+  "required": 18828,
   "found": 0,
-  "missing": 18769,
+  "missing": 18828,
   "invalid": 0,
   "planned": 0
  },
  "bySection": {
+  "195 Country Research Logs": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "A Timeline of Programming Languages": {
    "total": 17,
    "found": 0,
@@ -487,6 +494,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Map Projections": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
+   "invalid": 0,
+   "planned": 0
+  },
   "Masers, Optical Cavities and Atomic Clocks": {
    "total": 12,
    "found": 0,
@@ -641,6 +655,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Prime Meridians and the Grid of the Earth": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
+   "invalid": 0,
+   "planned": 0
+  },
   "Printing Chips with Light": {
    "total": 10,
    "found": 0,
@@ -732,6 +753,13 @@
    "invalid": 0,
    "planned": 0
   },
+  "Sovereignty, Microstates and Recognition": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
   "Sports": {
    "total": 2198,
    "found": 0,
@@ -764,6 +792,13 @@
    "total": 17,
    "found": 0,
    "missing": 17,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Atlas Comparison Lab": {
+   "total": 8,
+   "found": 0,
+   "missing": 8,
    "invalid": 0,
    "planned": 0
   },
@@ -953,6 +988,13 @@
    "total": 14,
    "found": 0,
    "missing": 14,
+   "invalid": 0,
+   "planned": 0
+  },
+  "World Map": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
    "invalid": 0,
    "planned": 0
   },
@@ -235083,7 +235125,7 @@
   {
    "path": "cableroom-tat1.jpg",
    "section": "Undersea Cables and Data Centres",
-   "subject": "The first call through the sea (one photograph, this subject only)",
+   "subject": "The first calls under the Atlantic (one photograph, this subject only)",
    "exhibit": "Undersea Cables and Data Centres",
    "folder": "(site root)",
    "filename": "cableroom-tat1.jpg",
@@ -235096,7 +235138,7 @@
   {
    "path": "cableroom-tat8.jpg",
    "section": "Undersea Cables and Data Centres",
-   "subject": "The first with light (one photograph, this subject only)",
+   "subject": "The first with light across the Atlantic (one photograph, this subject only)",
    "exhibit": "Undersea Cables and Data Centres",
    "folder": "(site root)",
    "filename": "cableroom-tat8.jpg",
@@ -235533,6 +235575,773 @@
    "status": "missing",
    "acceptedPaths": [
     "compilerroom-jit.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-why195.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Why 195? (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-why195.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-why195.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-big.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "The largest and the smallest (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-big.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-big.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-people.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "The most and the fewest people (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-people.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-people.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-dense.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Close together, far apart (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-dense.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-dense.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-neigh.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Fourteen neighbours (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-neigh.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-neigh.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-inside.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Surrounded (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-inside.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-inside.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-land.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Two borders from the sea (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-land.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-land.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-capitals.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "More than one capital (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-capitals.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-capitals.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-young.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "The youngest member (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-young.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-young.jpg"
+   ]
+  },
+  {
+   "path": "countryroom-outline.jpg",
+   "section": "195 Country Research Logs",
+   "subject": "Where the outlines come from (one photograph, this subject only)",
+   "exhibit": "195 Country Research Logs",
+   "folder": "(site root)",
+   "filename": "countryroom-outline.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "countryroom-outline.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-four.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "Four conditions (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-four.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-declare.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "It is, whether you like it or not (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-declare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-declare.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-consti.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "It is, once others say so (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-consti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-consti.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-recog.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "What recognition is (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-recog.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-recog.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-un.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "193 members (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-un.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-un.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-obs.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "Two that watch (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-obs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-obs.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-limited.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "Recognised by some (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-limited.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-limited.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-sport.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "206 and 211 (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-sport.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-sport.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-iso.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "249 codes (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-iso.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-iso.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-micro.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "How small is very small? (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-micro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-micro.jpg"
+   ]
+  },
+  {
+   "path": "stateroom-malta.jpg",
+   "section": "Sovereignty, Microstates and Recognition",
+   "subject": "A state without land (one photograph, this subject only)",
+   "exhibit": "Sovereignty, Microstates and Recognition",
+   "folder": "(site root)",
+   "filename": "stateroom-malta.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "stateroom-malta.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-coast.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "How long is a coast? (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-coast.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-coast.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-area.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "Land or land and water? (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-area.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-area.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-people.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "People are rounded (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-people.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-people.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-money.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "What a number of money hides (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-money.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-money.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-high.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "From the bottom to the top (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-high.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-high.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-size.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "Same scale, or it is a lie (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-size.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-size.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-better.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "Larger is not better (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-better.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-better.jpg"
+   ]
+  },
+  {
+   "path": "compareroom-pairs.jpg",
+   "section": "The Atlas Comparison Lab",
+   "subject": "Pairs worth a look (one photograph, this subject only)",
+   "exhibit": "The Atlas Comparison Lab",
+   "folder": "(site root)",
+   "filename": "compareroom-pairs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "compareroom-pairs.jpg"
+   ]
+  },
+  {
+   "path": "projroom-gauss.jpg",
+   "section": "Map Projections",
+   "subject": "The remarkable theorem (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-gauss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-gauss.jpg"
+   ]
+  },
+  {
+   "path": "projroom-tissot.jpg",
+   "section": "Map Projections",
+   "subject": "The circles of Tissot (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-tissot.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-tissot.jpg"
+   ]
+  },
+  {
+   "path": "projroom-merc.jpg",
+   "section": "Map Projections",
+   "subject": "Mercator (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-merc.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-merc.jpg"
+   ]
+  },
+  {
+   "path": "projroom-web.jpg",
+   "section": "Map Projections",
+   "subject": "The map in your phone (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-web.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-web.jpg"
+   ]
+  },
+  {
+   "path": "projroom-gall.jpg",
+   "section": "Map Projections",
+   "subject": "Gall–Peters (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-gall.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-gall.jpg"
+   ]
+  },
+  {
+   "path": "projroom-moll.jpg",
+   "section": "Map Projections",
+   "subject": "Mollweide (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-moll.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-moll.jpg"
+   ]
+  },
+  {
+   "path": "projroom-equal.jpg",
+   "section": "Map Projections",
+   "subject": "Equal Earth (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-equal.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-equal.jpg"
+   ]
+  },
+  {
+   "path": "projroom-robin.jpg",
+   "section": "Map Projections",
+   "subject": "Robinson (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-robin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-robin.jpg"
+   ]
+  },
+  {
+   "path": "projroom-wink.jpg",
+   "section": "Map Projections",
+   "subject": "Winkel tripel (one photograph, this subject only)",
+   "exhibit": "Map Projections",
+   "folder": "(site root)",
+   "filename": "projroom-wink.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "projroom-wink.jpg"
+   ]
+  },
+  {
+   "path": "maproom-tilt.jpg",
+   "section": "World Map",
+   "subject": "Why the globe leans (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-tilt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-tilt.jpg"
+   ]
+  },
+  {
+   "path": "maproom-turn.jpg",
+   "section": "World Map",
+   "subject": "Where the Sun turns back (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-turn.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-turn.jpg"
+   ]
+  },
+  {
+   "path": "maproom-polar.jpg",
+   "section": "World Map",
+   "subject": "A day without a night (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-polar.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-polar.jpg"
+   ]
+  },
+  {
+   "path": "maproom-equator.jpg",
+   "section": "World Map",
+   "subject": "The longest circle (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-equator.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-equator.jpg"
+   ]
+  },
+  {
+   "path": "maproom-null.jpg",
+   "section": "World Map",
+   "subject": "Zero, zero (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-null.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-null.jpg"
+   ]
+  },
+  {
+   "path": "maproom-ocean.jpg",
+   "section": "World Map",
+   "subject": "Five oceans or one? (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-ocean.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-ocean.jpg"
+   ]
+  },
+  {
+   "path": "maproom-conti.jpg",
+   "section": "World Map",
+   "subject": "How many continents? (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-conti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-conti.jpg"
+   ]
+  },
+  {
+   "path": "maproom-ural.jpg",
+   "section": "World Map",
+   "subject": "Where does Europe end? (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-ural.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-ural.jpg"
+   ]
+  },
+  {
+   "path": "maproom-anti.jpg",
+   "section": "World Map",
+   "subject": "Dig straight down (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-anti.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-anti.jpg"
+   ]
+  },
+  {
+   "path": "maproom-date.jpg",
+   "section": "World Map",
+   "subject": "The line that zigzags (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-date.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-date.jpg"
+   ]
+  },
+  {
+   "path": "maproom-which.jpg",
+   "section": "World Map",
+   "subject": "Which map hangs here? (one photograph, this subject only)",
+   "exhibit": "World Map",
+   "folder": "(site root)",
+   "filename": "maproom-which.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "maproom-which.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-zero.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "Zero lies where you say (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-zero.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-zero.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-ferro.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "The end of the world (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-ferro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-ferro.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-paris.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "Paris (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-paris.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-paris.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-vote.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "22 to 1 (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-vote.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-vote.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-airy.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "A telescope on the line (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-airy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-airy.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-hundred.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "102 metres beside it (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-hundred.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-hundred.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-round.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "Not quite round (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-round.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-round.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-mission.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "Ten years for one number (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-mission.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-mission.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-datum.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "The same place, other numbers (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-datum.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-datum.jpg"
+   ]
+  },
+  {
+   "path": "meridroom-wgs.jpg",
+   "section": "Prime Meridians and the Grid of the Earth",
+   "subject": "One shape for all (one photograph, this subject only)",
+   "exhibit": "Prime Meridians and the Grid of the Earth",
+   "folder": "(site root)",
+   "filename": "meridroom-wgs.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "meridroom-wgs.jpg"
    ]
   },
   {

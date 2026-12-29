@@ -1,0 +1,49 @@
+{
+ "p": "sv",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Sovereignty, Microstates and Recognition",
+ "desc": "What makes a country a country? Five lists that count differently, four conditions and two theories to try out, thirteen examples on four lists and the smallest countries to scale.",
+ "lede": "193, 195, 206, 211 or 249: all of these numbers are right.",
+ "sections": [
+  [
+   "test",
+   "Is it a state?",
+   "Build one and see what the two theories say.",
+   ""
+  ],
+  [
+   "who",
+   "Who is on which list?",
+   "The same place can count in one and be missing in another.",
+   "Names as the lists use them."
+  ],
+  [
+   "small",
+   "Very small countries",
+   "Lay them on Singapore.",
+   "People: rounded. Outlines: Natural Earth, brought to the true area. For the very smallest the shape is only rough."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try four, observer, football, code or Malta",
+ "made": "This room reports who recognises or counts whom. It takes no side in any dispute.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "countries",
+   "195 Country Research Logs"
+  ],
+  [
+   "alliances",
+   "Alliances"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"state-room-data.js",
+ "scene": "room3d-atlas.js",
+ "script": "state-room.js"
+}

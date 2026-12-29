@@ -1,0 +1,8 @@
+/* rooms of Wing 05 with country facts */
+.cy-hits{margin:.3rem 0}.cy-facts{margin:.4rem 0}.cy-facts>div{display:grid;grid-template-columns:8.5rem 1fr;gap:.3rem .8rem;padding:.32rem 0;border-bottom:1px solid #ffffff14}.cy-facts dt{color:#c9b48a;font-size:.85rem;margin:0}.cy-facts dd{margin:0;overflow-wrap:anywhere}.cy-go{display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0}.cy-go a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:999px;border:1px solid #d8b46a;color:#ffe3a8;text-decoration:none}.cy-go a:hover{background:#d8b46a;color:#1a1408}.cy-sil{width:min(100%,300px);display:block;margin:.6rem auto}@media(max-width:480px){.cy-facts>div{grid-template-columns:6.6rem 1fr}}
+#countries-grid.cy-few .card:nth-child(n+13){display:none}.qr-card-box .card .region{color:#f0cf9c;background:#f0cf9c1a}.qr-card-box .card .region-tags .region{border-color:#f0cf9c55}.qr-card-box .search-row{margin:.5rem 0 1rem}
+.cl-table{width:100%;height:auto;display:block;border-radius:12px;background:#10161f}.cl-old .wrap{width:auto;max-width:none;padding-inline:0}.cl-old .comparison-study,.cl-old .comparison-saved{margin-top:1.4rem}
+.cl-old button{min-height:46px!important}
+.wm-list{color:#ffe3a8;line-height:1.7;margin:.4rem 0 .8rem}.wm-old .map-layout{margin-top:.6rem}
+.wm-old .pt-mode-btn.active{color:#0c1420!important}.wm-old .map-info-panel{background:#141a2e;color:#e8ecf6;border:1px solid #ffffff22}.wm-old .map-info-placeholder{color:#c9d2ea}.wm-old .map-toggle{min-height:44px;display:inline-flex;align-items:center;gap:.4rem}
+.wm-old .fossil-chips-label,.wm-old .map-info-panel .region{color:#f0cf9c!important}

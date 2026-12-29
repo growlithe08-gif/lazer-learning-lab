@@ -1,0 +1,22 @@
+/* World Map (Wing 05): the cards of the hall. The interactive map below them is script.js with its own data. Read on 29 December 2026. */
+(function () {
+  'use strict'; var W = 'https://en.wikipedia.org/wiki/', src = {}; [['ti', 'Axial_tilt'], ['tr', 'Circle_of_latitude'], ['eq', 'Equator'], ['po', 'Polar_circle'], ['oc', 'Ocean'], ['so', 'Southern_Ocean'], ['co', 'Continent'], ['eu', 'Boundaries_between_the_continents'], ['an', 'Antipodes'], ['dl', 'International_Date_Line'], ['ge', 'United_Nations_geoscheme'], ['ne', 'Natural_Earth'], ['ee', 'Equal_Earth_projection'], ['nu', 'Null_Island']].forEach(function (s) { src[s[0]] = ['Wikipedia: ' + s[1].replace(/_/g, ' '), W + s[1]]; });
+  window.LLL_MAPROOM = {
+    read: '29 December 2026', src: src,
+    items: [
+      { id: 'tilt', name: 'Why the globe leans', g: 'line', cls: '23.4 degrees', k: 'axial tilt obliquity seasons', lead: ['The axis of the Earth is not upright. Without this lean there would be no summer and no winter.', 'ti'], how: [['The lean changes very slowly. That is why the turning circles creep a few metres every year.', 'tr']] },
+      { id: 'turn', name: 'Where the Sun turns back', g: 'line', cls: 'The tropics', k: 'tropic cancer capricorn solstice zenith', lead: ['Only between these two circles can the Sun stand straight above your head. On a day in June it reaches the northern one, in December the southern one.', 'tr'], rows: [['Latitude', '23.4 degrees north and south', 'tr']] },
+      { id: 'polar', name: 'A day without a night', g: 'line', cls: 'The polar circles', k: 'arctic antarctic circle midnight sun', lead: ['Beyond them the Sun does not set at all on at least one day of the year. And on another it does not rise.', 'po'], rows: [['Latitude', '66.6 degrees north and south', 'po']] },
+      { id: 'equator', name: 'The longest circle', g: 'line', cls: 'The equator', k: 'equator length 40075', lead: ['About 40,075 kilometres round. Most of them run over water.', 'eq'], how: [['Whoever stands on it is carried east at more than 1,600 kilometres an hour, and feels nothing.', 'eq']] },
+      { id: 'null', name: 'Zero, zero', g: 'line', cls: 'Null Island', k: 'null island gulf of guinea zero latitude longitude', lead: ['Where the equator meets the zero meridian there is no island at all, only a buoy in the sea. But computers send every place there whose position they have lost.', 'nu'] },
+      { id: 'ocean', name: 'Five oceans or one?', g: 'sea', cls: 'All water is connected', k: 'oceans pacific atlantic indian southern arctic depth', lead: ['You could sail from any to any other. We have drawn the borders ourselves, and not everybody draws them alike.', 'oc'], how: [['About 71 per cent of the surface is sea.', 'oc']], vary: [['Is the sea round Antarctica an ocean of its own? Many say so, some map makers do not.', 'so']] },
+      { id: 'conti', name: 'How many continents?', g: 'land', cls: 'Seven, six, five', k: 'continents seven six five eurasia america', lead: ['It depends on where you went to school. Some count America once, some twice. Some see Europe and Asia as one.', 'co'] },
+      { id: 'ural', name: 'Where does Europe end?', g: 'land', cls: 'A line through one land', k: 'europe asia border ural caucasus bosporus', lead: ['At the Ural Mountains, at the Bosporus, somewhere in the Caucasus. It is an agreement, not a coast, and in the Caucasus there are several versions.', 'eu'] },
+      { id: 'anti', name: 'Dig straight down', g: 'land', cls: 'Antipodes', k: 'antipodes opposite side of the earth', lead: ['On the other side you would nearly always come out in the sea. Only a small part of all land has land opposite.', 'an'] },
+      { id: 'date', name: 'The line that zigzags', g: 'line', cls: 'Where the date changes', k: 'international date line kiribati samoa', lead: ['It should run along 180 degrees. But it makes way for island states, so that their people all have the same day.', 'dl'] },
+      { id: 'which', name: 'Which map hangs here?', g: 'land', cls: 'Equal Earth', k: 'equal earth true areas projection', lead: ['The wall map keeps areas true. You may switch, and see what the others do to them.', 'ee'] }],
+    people: [],
+    history: [['2018', 'The map on our wall is invented.', 'ee'], ['2026', 'The United Nations ask for maps with true areas.', 'ee']],
+    debates: [['Must north be at the top?', 'It helps that everybody does it alike. Whoever reads one map can then read them all.', 'eq', 'In space there is no up and no down. A map with the south on top is just as true.', 'eq']]
+  };
+})();

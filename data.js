@@ -3631,6 +3631,12 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "World Map has a rotunda now: a great globe and a wall map that turn together, a walk along any latitude, the other side of the Earth, and the interactive map with all its pins as before. With 11 cards; models are toy-style and not 1:1 with real life.",
+      "Prime Meridians and the Grid of the Earth is new beside it: six old zero lines, the 102 metres between the brass line and your phone, the shape of the Earth and the votes of 1884. With 10 cards and 4 people; models are toy-style and not 1:1 with real life.",
+      "195 Country Research Logs has a reading hall now: one page of facts for every country, its outline in relief, its neighbours, a true globe, lists of extremes, and all case files as before. With 10 cards; models are toy-style and not 1:1 with real life.",
+      "Sovereignty, Microstates and Recognition is new beside it: five lists that count differently, four conditions and two theories to try out, thirteen examples and the smallest countries. With 11 cards; models are toy-style and not 1:1 with real life.",
+      "The Atlas Comparison Lab has a hall now: any two of 195 countries over each other at true scale, their numbers side by side, a coast that grows, and the old study desk with all its chapters. With 8 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Map Projections is new beside it: seven maps worked out from true coastlines, the circles of Tissot, a country that swells on its way north, and which map is good for what. With 9 cards and 4 people; models are toy-style and not 1:1 with real life.",
       "A Timeline of Programming Languages is a hall now: a family tree of 28 languages, one task written in eight, who tidies up the memory, and the list of 422 languages by decade. With 17 cards and 7 people; models are toy-style and not 1:1 with real life.",
       "Compilers, Interpreters and Virtual Machines is new beside it: a little compiler that really runs in the page, a tidy-up, three ways to run a loop and five mistakes to catch. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "The Largest Technology Companies is a hall now: 18 firms by income, profit, research, people and age, what is left of a hundred dollars, two side by side, and the list of 2026. With 16 cards and 3 people; models are toy-style and not 1:1 with real life.",

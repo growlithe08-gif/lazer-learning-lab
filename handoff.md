@@ -14,7 +14,7 @@ A museum website for students and families that feels made by a professional stu
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
-**Finished in this batch (T84):** **All of Wing 04.** New since the last note: Best-Selling Game Consoles, Cartridges, Discs and Flash, Best-Selling Video Games, Game Engines and Frame Pacing, Best-Selling Mobile Phones, Cells, Masts and Handover, The Largest Technology Companies, Undersea Cables and Data Centres, A Timeline of Programming Languages, Compilers, Interpreters and Virtual Machines. **Next in the queue:** Wing 05, Countries & Languages: 195 Country Research Logs with its neighbour on sovereignty and recognition, then the Atlas Comparison Lab with map projections.
+**Finished in this batch (T85):** 195 Country Research Logs, Sovereignty, Microstates and Recognition, The Atlas Comparison Lab, Map Projections, World Map, Prime Meridians and the Grid of the Earth. **Next in the queue:** Wing 05: Global Breadth with sampling bias, Research Log with citation trails, World Discovery Challenge with the testing effect, Land Borders with enclaves.
 
 | Batch | What is done |
 |---|---|
@@ -64,6 +64,7 @@ A museum website for students and families that feels made by a professional stu
 | T82 | **First Aid for every country:** a searchable choice of 195 countries, numbers for 107, ILCOR and six councils side by side. |
 | T83 | **Arcade** with four games of our own and 26 cabinets, **CRT Screens**, **Transistor Counts** (27 chips, 426 in lists), **Printing Chips with Light**; emergency numbers for 162 countries. |
 | T84 | **Wing 04 is finished:** ten more rooms, from consoles to compilers, each pair with a hall of its own and tools that reckon in the page. |
+| T85 | **Wing 05 begins:** six rooms with true coastlines: country logs, recognition, comparison at true scale, projections, globe and map, meridians. |
 
 ## How the work goes on (the user's order of 28 December 2026)
 **Work through all briefs automatically, without asking and without stopping after each room.** This replaces the line "stop after this run to report" in the briefs. Before the context runs full: update this file, then compact and go on. Questions, contradictions and gaps are not asked in between; they are collected in the next section. Still needed first: the user's word for anything that deletes work, costs money, publishes elsewhere or uses secrets.
@@ -137,6 +138,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - **Amazon** is missing in the list of technology firms, because Fortune counts it among shops. The hall includes it and says so.
 - **iPhone XR:** 77.4 million alone, 150.7 with the XS models.
 - **Grace Hopper and COBOL:** often called its mother; Jean Sammet denied it. Both are told.
+- **Tissot's circles:** 1859 and 1871 in one article, 1859 and 1881 in another. The room says 1859.
+- **Conference of 1884:** 25 or 26 states, depending on the article. The votes add up to 25.
+- **Vatican City:** 0.44 or 0.49 square kilometres. The rooms say about half a square kilometre.
 - **Year of Goldschmidt's classification (Room 42):** the brief says 1923. No page that could be read names a year, so the room gives none.
 - **Gold in the crust (Room 41):** 1.3 milligrams in a tonne in the newer average, 4 in the older list. Both are shown.
 - **Merensky Reef (Room 42):** 46 cm thick on one page, 30 to 90 cm on another. Both are shown.
@@ -163,7 +167,7 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 ## Every brief so far, and what is built
 <!-- ledger start -->
-✅ built and checked, ⬜ still to build. **110 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
+✅ built and checked, ⬜ still to build. **116 of 466 rooms in the numbered briefs are built.** This list is made by `scripts/t54/brief_ledger.py`.
 
 **Built from earlier briefs that carry no room number**
 - ✅ Airport Terminal: all 17 hubs in halls of their own (`airport-terminal`)
@@ -224,9 +228,9 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 - 10 ✅ A Timeline of Programming Languages (`tech-programming-languages.html`) · ✅ Compilers, Interpreters & Virtual Machines (`compilers.html`)
 
 **Brief wing 05**
-- 01 ⬜ 195 Country Research Logs · ⬜ Sovereignty, Microstates & International Recognition Criteria
-- 02 ⬜ The Atlas Comparison Lab · Compare Countries · ⬜ Map Projections, Area Distortion & The Tissot Indicatrix
-- 03 ⬜ World Map · ⬜ Prime Meridians, Geodetic Datums & How Earth Gets Gridded
+- 01 ✅ 195 Country Research Logs (`countries.html`) · ✅ Sovereignty, Microstates & International Recognition Criteria (`sovereignty.html`)
+- 02 ✅ The Atlas Comparison Lab · Compare Countries (`atlas-comparison-lab.html`) · ✅ Map Projections, Area Distortion & The Tissot Indicatrix (`map-projections.html`)
+- 03 ✅ World Map (`map.html`) · ✅ Prime Meridians, Geodetic Datums & How Earth Gets Gridded (`prime-meridians.html`)
 - 04 ⬜ Global Breadth · ⬜ Sampling Bias, Geographic Balance & How Global Datasets Skew
 - 05 ⬜ Research Log · ⬜ Archival Citation Trails, Revisions & Primary Evidence Logs
 - 06 ⬜ The World Discovery Challenge · ⬜ Spaced Repetition, Retrieval Practice & The Testing Effect
@@ -478,14 +482,19 @@ Nothing here stops the work. Each line says what was unclear and what was done.
 
 **For the whole site:** nothing has been tried on a real phone or in High graphics; all tests ran on a software graphics card. `qa/run-all.sh` was not run, and `qa/check-figures.py` cannot run here.
 
-### Latest batch: Wing 04 finished (T84)
-- **Companies, cables, languages, compilers:** the check of their texts by a second reader was still running when this was saved.
+### Latest batch: Wing 05 begins: countries and maps (T85)
+- **Facts in the six new rooms:** the check by a second reader was still running when this was saved; so was the one for languages and compilers. The one for companies and cables is finished and worked in.
+- **Outlines:** the free map draws the very smallest countries roughly, some far too large or too small. For comparisons each outline is brought to its true area. Scattered island states show only their larger islands.
+- **Life expectancy and income by purchasing power** are not in the new comparison, because the World Bank cannot be reached from here. The old study desk still asks for them when a visitor is online.
+- **South Africa:** our research says 11 official languages. Since 2023 sign language is the twelfth. The country research is on the list of things to leave alone, so this is only noted here.
+
+### Wing 04 finished (T84)
+- **Languages, compilers:** the check of their texts by a second reader was still running when this was saved. The one for companies and cables is finished, see T85.
 - **Research spending** is missing for Amazon, Foxconn, Microsoft, Meta, TSMC, Sony, Dell, Broadcom and Oracle, because no page of theirs with the figure could be read. The room says so. The figures for Apple, Samsung and Tencent come from press reports, those for Alphabet and Nvidia from extracts of their filings.
 - **Phone sales:** the list on Wikipedia bears a warning since June 2025 that its figures are disputed. The room takes its own figures from the articles on each phone and says which are doubtful.
 - **Loading times, wavering signals, loop times and the 84 channels** are examples of ours, marked as such in the rooms.
 
 ### arcade, screens, chips (T83)
-- **Chip rooms:** the check of their texts against the articles by a second reader was still running when this was saved.
 - **The tube filter, the lithography steps and the dust** are simple pictures of ours, not measurements.
 - **33 countries still have no emergency number,** 13 more have none for an ambulance, because sources disagree or no government page was found.
 
@@ -838,6 +847,7 @@ None are half-finished.
 - **Country numbers:** `aid-country.js`, `emergency-numbers-data.js` (generated), `scripts/t54/build_emergency.py`, `qa/aid/official-numbers.txt`, `qa/aid/second-witness.txt`, `qa/aid/wikidata-emergency.json`. `make_pages.py` knows `top` now: markup above the notice.
 - **Arcade:** `arcade-classics.html`, `arcade-room.js`, `arcade-room-data.js`, `arcade-play.js` (the games), `arcade-room.css`; `crt-sprites.html`, `tube-room.js`, `tube-room-data.js`; hall `room3d-arcade.js`; pictures `assets/arcaderoom/`, `assets/tuberoom/`. **Chips:** `tech-transistors.html`, `chip-room.js`, `chip-room-data.js`, `tech-transistors-data.js` (long lists); `chip-lithography.html`, `litho-room.js`, `litho-room-data.js`; hall `room3d-chip.js`; pictures `assets/chiproom/`, `assets/lithoroom/`.
 - **Halls:** `room3d-console.js`, `room3d-game.js`, `room3d-phone.js`, `room3d-firm.js`, `room3d-lang.js` (two halls each). **Pages and texts:** `tech-game-consoles.html` + `console-room*.js`, `console-media.html` + `media-room*.js`, `tech-video-games.html` + `game-room*.js`, `game-engines.html` + `engine-room*.js`, `tech-best-selling-phones.html` + `phone-room*.js`, `phone-networks.html` + `cell-room*.js`, `tech-largest-companies.html` + `firm-room*.js`, `undersea-cables.html` + `cable-room*.js`, `tech-programming-languages.html` + `lang-room*.js`, `compilers.html` + `compiler-room*.js`. The long lists stay in the `tech-…-data.js` files. Shared style: `arcade-room.css`.
+- **Halls:** `room3d-atlas.js`, `room3d-atlas2.js`, `room3d-atlas3.js`. **Pages:** `countries.html` + `country-room*.js`, `sovereignty.html` + `state-room*.js`, `atlas-comparison-lab.html` + `compare-room*.js`, `map-projections.html` + `projection-room*.js`, `map.html` + `map-room*.js`, `prime-meridians.html` + `meridian-room*.js`. **Shared:** `atlas-data.js`, `atlas-room.css`, `scripts/t54/build_atlas.cjs`.
 - **Crust and ore rooms:** `phys-crust-elements.html`, `crust-room.js`, `crust-room-data.js`; `ore-deposits.html`, `ores-room.js`, `ores-room-data.js`; both halls `room3d-crust.js`; sums `crust-sums.js` (`LLL_CRUSTSUM`); table `crust-tables-data.js` (`LLL_CRUSTTAB`, generated). Pictures `assets/crust/`, `assets/ores/`; slots `crust-<id>.jpg`, `ores-<id>.jpg`. `phys-crust-elements-data.js` holds the older list; page and quiz use it: keep it.
 - **Conduction and cold rooms:** `phys-thermal-conductivity.html`, `conduct-room.js`, `conduct-room-data.js`; `superfluidity.html`, `cold-room.js`, `cold-room-data.js`; both halls `room3d-conduct.js`; sums for both `cold-sums.js` (`LLL_COLDSUM`). Pictures `assets/conduct/`, `assets/cold/`; slots `conduct-<id>.jpg`, `cold-<id>.jpg`. `phys-thermal-conductivity-data.js` holds the older list; page and quiz use it: keep it.
 - **Heat rooms:** `phys-heat-capacities.html`, `heat-room.js`, `heat-room-data.js`; `phase-transitions.html`, `phase-room.js`, `phase-room-data.js`; both halls `room3d-heat.js`; sums for both `heat-sums.js` (`LLL_HEATSUM`); tables `heat-tables-data.js` (generated: `scripts/t54/build_heat.py`, needs the Python packages CoolProp and chemicals). Pictures `assets/heatroom/`, `assets/phases/`; slots `heatroom-<id>.jpg`, `phases-<id>.jpg`. `phys-heat-capacities-data.js` holds the older lists shown on the page: keep it.
@@ -909,25 +919,25 @@ None are half-finished.
 - The regional wrestling gallery goes inside the existing wrestling room. No new wing for it.
 
 ## What changed in the latest response
-- **Consoles and storage:** two of 15 consoles side by side, a ladder of memory, one that opens in five layers, shipped against sold; five kinds of memory and how long they keep you waiting, a disc that slows down, a lock chip.
-- **Video games and engines:** a ranking that changes with the way of counting; a ball and a thin wall in even and uneven steps, the budget of a picture, who touches whom, torn pictures.
-- **Phones and networks:** ten phones side by side and how sure their figures are; a drive past three masts, frequencies that repeat, four ages of data, 160 characters.
-- **Companies and cables:** 18 firms by five measures; how long a question travels, a cable in eight layers, a net you can cut.
-- **Languages and compilers:** a family tree of 28 languages, one task in eight of them; a little compiler that really runs in the page.
-- **Arcade, CRT, Transistors, Lithography** (last batch): the check of the two chip rooms is finished and its corrections are in.
+- **One table for the wing:** `atlas-data.js` joins our own tables of borders, time zones, capitals and heights with the country facts, for all 195 countries. It is made by `scripts/t54/build_atlas.cjs`. The country research itself was not touched.
+- **195 Country Research Logs:** find a country by name, capital, language or code; one page of facts, its outline in relief, neighbours, globe. The case files stay below, twelve first, the rest on a button or by searching.
+- **Sovereignty:** five lists that count differently, two theories to try out, thirteen examples in neutral words.
+- **Atlas Comparison Lab:** any two countries over each other at true scale, a coast that grows. The old study desk is still there.
+- **Map Projections:** seven maps worked out in the page, circles that change, a country pushed north.
+- **World Map:** globe and wall map together, a walk along a latitude, the other side of the Earth. The interactive map with all pins is still there.
+- **Prime Meridians:** six old zeros, the 102 metres in Greenwich, the shape of the Earth, the votes of 1884.
 
 ## What was checked
-All on 29 Dec 2026, for the rooms of T84 (earlier batches passed the same list).
+All on 29 Dec 2026, for the rooms of T85 (earlier batches passed the same list).
 - **Pages at 1280 and 375 px:** every slider at both ends and every button; no blank or broken value, 0 script errors, 0 missing files, 0 sideways overflow, no double ids, contrast at least 4.5:1, buttons 44 px or taller, card frames 480 and 313 px wide.
 - **3D:** all stops reachable, accepted at 375 px, all five build stages, every exhibit still under reduced motion.
-- **The little compiler** gave the same result as the browser for 4,000 random sums.
-- **Code samples:** Python, JavaScript, SQL, C and Rust were run and gave 14. Haskell, Lisp and Prolog could not be run here.
-- **Ball and wall:** the three buttons do what they promise, for even and uneven steps.
-- **Every chart** was looked at in both widths; labels that ran into each other on the phone were moved.
-- **A helper with the verifier role** compared consoles, storage, games, engines, phones and networks with their articles; its findings were worked in.
+- **Whole site:** 373 pages after T84, no fault in any page, no open placeholder.
+- **Projections:** the page's formulas double areas at 45 degrees for Mercator, make them four times as large at 60, and keep them exactly true for the three maps with true areas.
+- **Dividers:** a circle of 3,142 km is measured as 3,142; Britain gives 2,749 km in steps of 100 and 3,408 in steps of 50, close to the figures in books.
+- **The old tools inside the new pages:** country list, search, study desk, map with pins, astral view and questions all work in both widths.
 - **Search, names audit and slot check:** nothing new, 0 leaks.
-- **Every page after the batch before:** 366 pages, no fault in any page (`makers.html` timed out once and loaded when repeated). The ten new pages were checked one by one; the check of the whole site follows this commit.
-- **Every page after T84:** the check of the whole site was still running when this was saved.
+- **Every page after the batch before:** 373 pages, no fault in any page, no leaks (after T84).
+- **Every page after T85:** the check of the whole site was still running when this was saved.
 - **Not run:** `qa/run-all.sh`, High graphics, real devices.
 
 ## Prompt audit of 27 December 2026: what is left
@@ -939,7 +949,7 @@ Applied: 2, 3, 4, 5, 8, 9, 10, 11, 13 and the four decisions 14 to 17. Their eff
 ## What comes next, in this order
 Follow the full wording in `qa/briefs/`, not this summary. The user has allowed work to go on without asking before each batch.
 
-0. **Start here:** Wing 05, line 906 of `qa/briefs/2026-12-25-every-room-briefs.md`. The country pages, their data and the 195 country notes exist already; the 195-country research itself must stay untouched.
+0. **Start here:** Global Breadth, line 974 of `qa/briefs/2026-12-25-every-room-briefs.md`. `atlas-data.js` holds one row for each of the 195 countries; the halls share the map tools in `room3d-atlas.js` and `room3d-atlas2.js`.
 1. **The room-by-room briefs,** in the order above, each with a companion room if its brief asks for one. The landing page brief comes last, because its room counts depend on the rest.
 2. **More hangar machines,** if wanted. The simulators, the audit, Michelin to Time Machine and the airports are done.
 3. **Zeus-standard research** for every room's records, with captioned photo slots.

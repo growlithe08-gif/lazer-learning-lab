@@ -1,0 +1,49 @@
+{
+ "p": "me",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Prime Meridians and the Grid of the Earth",
+ "desc": "Where does zero lie? Count longitude from six old zero lines, walk the 102 metres from the brass line in Greenwich to the zero of your phone, flatten the Earth and count the votes of 1884.",
+ "lede": "The most famous line in the world lies 102 metres beside the truth.",
+ "sections": [
+  [
+   "step",
+   "102 metres",
+   "Walk east from the brass line in Greenwich.",
+   "One second of arc is about 19.3 metres at this latitude."
+  ],
+  [
+   "shape",
+   "The shape of the Earth",
+   "Flatten it until you can see it.",
+   ""
+  ],
+  [
+   "ballot",
+   "The votes of 1884",
+   "Twenty-five states in Washington.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try Ferro, vote, phone, Airy or round",
+ "made": "The telescope is a model of ours. In the hall the Earth is flattened far too much, so that you can see it at all.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "map",
+   "World Map"
+  ],
+  [
+   "world-time-zones",
+   "Time Zones by Country"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"meridian-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-atlas2.js\"></script><script defer src=\"room3d-atlas3.js",
+ "script": "meridian-room.js"
+}

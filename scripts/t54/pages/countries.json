@@ -1,0 +1,71 @@
+{
+ "p": "cy",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "195 Country Research Logs",
+ "desc": "Open a folio for any of the 195 countries: facts on one page, the outline carved true to shape, its neighbours and its place on a globe, then the full research log.",
+ "lede": "195 countries, one folio each, and all of them equally thick. Another one lies open every day.",
+ "sections": [
+  [
+   "most",
+   "Largest, emptiest, highest",
+   "Eight at a time, for the whole world or one continent.",
+   "From our own tables. People: rounded, about 2023 to 2024."
+  ],
+  [
+   "files",
+   "All 195 case files",
+   "Search, or let chance decide. Each one opens a research log.",
+   ""
+  ],
+  [
+   "ways",
+   "Where to go from here",
+   "",
+   ""
+  ]
+ ],
+ "raw": [
+  [
+   "files",
+   "<div class=\"search-row\">\n<input aria-label=\"Search countries by name, region or keyword\" class=\"search-input\" id=\"country-search\" placeholder=\"Search by name, region, or keyword…\" type=\"text\"/>\n<button class=\"btn\" id=\"random-country-btn\">🎲 Surprise Me</button>\n</div>\n<div class=\"grid\" id=\"countries-grid\">\n<!-- filled by script.js from data.js -->\n</div><p><a class=\"suggest-link\" data-label=\"Suggest a country ↗\" href=\"#\" id=\"suggest-country\">Suggest a country ↗</a></p>"
+  ],
+  [
+   "ways",
+   "<section aria-labelledby=\"country-explore-title\" class=\"country-expedition-hub\">\n<div class=\"country-hub-intro\"><span class=\"eyebrow\">WORLD &amp; CULTURES · YOUR RESEARCH ROUTES</span><h2 id=\"country-explore-title\">Choose your next journey.</h2><p>The Country Case Files and their research routes are part of the same world. Explore a curated itinerary, build your own, compare places or take a discovery challenge.</p></div>\n<div class=\"country-hub-grid\"><a href=\"global-expeditions.html\"><span aria-hidden=\"true\">01</span><strong>Open Global Expeditions</strong><small>Curated routes across published Research Logs ↗</small></a><a href=\"expedition-route-studio.html\"><span aria-hidden=\"true\">02</span><strong>Create your expedition</strong><small>Arrange your own places and learning stops ↗</small></a><a href=\"atlas-comparison-lab.html\"><span aria-hidden=\"true\">03</span><strong>Compare two countries</strong><small>Compare statistics and research chapters ↗</small></a><a href=\"field-notes-challenge.html\"><span aria-hidden=\"true\">04</span><strong>World Discovery Challenge</strong><small>Test what you know using existing notes ↗</small></a></div>\n<p class=\"country-hub-note\">See also <a href=\"military-vehicles.html\">Military Vehicles &amp; Forces ↗</a> for a national forces comparison, and <a href=\"aircraft-airlines.html\">Aircraft &amp; Airlines ↗</a>. </p><p class=\"country-hub-note\">Compare capital, regions, documented land area and currency from the existing Research Logs. Population and GDP can load with their reference year from the World Bank when internet access is available; missing figures remain labelled.</p>\n</section><aside aria-label=\"Featured in Wing 05: the airport\" style=\"margin:12px auto;max-width:1100px;position:relative;z-index:3;padding:16px 22px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;border:1px solid #D4AF37;border-radius:16px;background:linear-gradient(135deg,#141A2E,#0B1021);color:#c9d2ea\"><div><span style=\"color:#D4AF37;letter-spacing:.12em;font-size:.75rem\">WING 05 · FEATURED</span><h2 style=\"margin:4px 0;color:#D4AF37\">✈ Fly there, then walk the airport</h2><p style=\"margin:0;max-width:52ch\">Print a boarding pass to any country and see its isometric terminal sprite, or walk Singapore Changi and Jewel.</p></div><div><a href=\"departures.html\" style=\"display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;margin:4px 8px 4px 0;background:#D4AF37;color:#0B1021\">✈ Global Flight Departures</a><a href=\"airport-terminal.html?code=sg\" style=\"display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;margin:4px 8px 4px 0;border:1px solid #D4AF37;color:#D4AF37\">Changi Airport Terminal</a></div></aside><section class=\"lll-cmp-mount\" id=\"compare-mode\" data-lll-compare=\"countries\" aria-label=\"Compare mode\"></section>"
+  ]
+ ],
+ "pre": [
+  "published-field-notes.js",
+  "airports-data.js"
+ ],
+ "post": [
+  "lll-compare-mode.js"
+ ],
+ "css": [
+  "atlas-room.css",
+  "country-journeys-rebrand.css"
+ ],
+ "find": "Try neighbours, Lesotho, capital or outline",
+ "made": "Facts come from the 195 research logs and from our own tables of borders, capitals, heights and time zones. Population is rounded. Outlines: Natural Earth, public domain. They show how that map draws a border, not who is right.",
+ "read": "29 December 2026; the tables 22 December 2026",
+ "next": [
+  [
+   "sovereignty",
+   "Sovereignty, Microstates and Recognition"
+  ],
+  [
+   "atlas-comparison-lab",
+   "The Atlas Comparison Lab"
+  ],
+  [
+   "map",
+   "World Map"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"country-room-data.js",
+ "scene": "room3d-atlas.js",
+ "script": "country-room.js"
+}

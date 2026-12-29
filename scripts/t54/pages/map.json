@@ -1,0 +1,91 @@
+{
+ "p": "wm",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "World Map",
+ "desc": "A great globe and a wall map that turn together, a walk along any circle of latitude, the other side of the Earth, and the interactive map with pins for countries, fossils, elements, race tracks and wonders.",
+ "lede": "Spin the globe, put your finger down, and that is where we go.",
+ "sections": [
+  [
+   "walk",
+   "Along a circle",
+   "Which countries does it cross?",
+   "Reckoned from simplified outlines. Small islands can slip through."
+  ],
+  [
+   "under",
+   "The other side",
+   "Dig straight through the middle of the Earth.",
+   ""
+  ],
+  [
+   "chart",
+   "The interactive map",
+   "Hover or tap a country for its card. Switch on pins for more.",
+   ""
+  ],
+  [
+   "browse",
+   "Continent by continent",
+   "",
+   ""
+  ],
+  [
+   "faq",
+   "Questions about the map",
+   "Tap one to open it.",
+   ""
+  ]
+ ],
+ "raw": [
+  [
+   "chart",
+   "<div class=\"wm-old\"><div class=\"search-row\" style=\"margin-bottom: 18px;\">\n<input aria-label=\"Find a country on the world map\" autocomplete=\"off\" class=\"search-input\" id=\"map-locate-input\" list=\"map-country-datalist\" placeholder=\"Type a country to locate it on the map…\" type=\"text\"/>\n<datalist id=\"map-country-datalist\"></datalist>\n<button class=\"btn\" id=\"map-locate-btn\">📍 Locate</button>\n</div>\n<p id=\"map-locate-feedback\" style=\"margin: -8px 0 18px; font-size: 0.82rem; color: var(--text-dim);\"></p>\n<div aria-label=\"Map view\" class=\"pt-mode\" id=\"view-switch\" role=\"group\" style=\"margin: 0 0 14px;\">\n<button aria-pressed=\"true\" class=\"pt-mode-btn active\" data-view=\"flat\" type=\"button\">🗺️ Flat map</button>\n<button aria-pressed=\"false\" class=\"pt-mode-btn\" data-view=\"astral\" type=\"button\">🛰️ Astral view</button>\n</div>\n<label class=\"map-toggle\"><input id=\"toggle-fossils\" type=\"checkbox\"/> 🦴 Show fossil discovery sites <span class=\"map-toggle-note\">(pink pins)</span></label>\n<label class=\"map-toggle\"><input id=\"toggle-elements\" type=\"checkbox\"/> ⚛️ Show element discovery sites <span class=\"map-toggle-note note-violet\">(violet pins)</span></label>\n<label class=\"map-toggle\"><input id=\"toggle-f1\" type=\"checkbox\"/> 🏁 Show Formula 1 circuits <span class=\"map-toggle-note note-orange\">(orange pins)</span></label>\n<label class=\"map-toggle\"><input id=\"toggle-wonders\" type=\"checkbox\"/> 🏛️ Show the Seven Wonders <span class=\"map-toggle-note note-ruby\">(ruby pins = standing, faded ruby pins = lost ancient wonders)</span></label>\n<div class=\"map-layout\">\n<div id=\"world-map\"></div>\n<div class=\"astral-wrap\" hidden=\"\" id=\"astral-wrap\"></div>\n<div class=\"map-info-panel\" id=\"map-info-panel\">\n<p class=\"map-info-placeholder\">Hover a country on the map to preview it here.</p>\n</div>\n</div>\n<div class=\"map-legend\">\n<p class=\"map-legend-summary\">Color shows how complete a country's field notes are. Pins mark places too small to color as their own shape, or places outside our 195-country roster. Click anything to pin its card and highlight it; click the “Pinned” bar at the top of the card to release the highlight.</p>\n<ul class=\"map-legend-list\">\n<li><span class=\"legend-swatch\" style=\"background:linear-gradient(90deg,#3a4666,#45e8d6)\"></span><span><strong>Blue → Cyan shapes</strong> — one of our 195 countries, shaded by how complete its field notes are (blue = no doc yet, cyan = ready)</span></li>\n<li><span class=\"legend-swatch\" style=\"background:#5b5560\"></span><span><strong>Flat gray shapes</strong> — outside our 195-country system entirely; the map draws many territories that simply aren't part of our roster</span></li>\n<li><span class=\"legend-dot\" style=\"background:#ffc94a\"></span><span><strong>Amber pin</strong> — one of 32 small nations too tiny to show as its own colored shape at this zoom</span></li>\n<li><span class=\"legend-dot\" style=\"background:#8a93a8\"></span><span><strong>Gray pin</strong> — one of 38 well-known territories or disputed regions outside our roster (a good-faith list, not guaranteed complete). Its card shows which of three other bodies (the IOC, FIFA, and ISO 3166-1) list it — see our <a href=\"policy.html#suggestions\">Editorial Policy</a> for how that is used</span></li>\n<li><span class=\"legend-dot\" style=\"background:#ff4fa0\"></span><span><strong>Pink pin</strong> — a dinosaur or extinct creature's discovery site (only visible when the fossil layer below is switched on)</span></li>\n<li><span class=\"legend-dot\" style=\"background:#b388ff\"></span><span><strong>Violet pin</strong> — a city where chemical elements were first found (only visible when the element layer below is switched on). One pin per city, since many elements share one, so click it, or any country, to see which</span></li>\n<li><span class=\"legend-dot\" style=\"background:#ff3b5c\"></span><span><strong>Ruby pin</strong> — one of the Seven Wonders that still stands: the New Seven Wonders of 2007, plus the Great Pyramid. <strong>Faded pins</strong> are the six lost Ancient Wonders, shown where they once stood (only visible when the Wonders layer is switched on)</span></li>\n<li><span class=\"legend-dot\" style=\"background:#ff9f43\"></span><span><strong>Orange pin</strong> — a Formula 1 circuit (only visible when the circuit layer is switched on). Click one to see how many Grands Prix it has hosted and who has won there</span></li>\n<li><span class=\"legend-dot\" style=\"background:#ffffff; box-shadow: 0 0 0 1px rgba(0,0,0,0.4);\"></span><span><strong>White highlight</strong> — whatever you just searched for or clicked, whether it's a country, an amber pin, or a gray pin</span></li>\n</ul>\n<p class=\"map-legend-note\">A note on zoom: amber and gray pins mark a location but aren't a fillable shape on this map, so there's no reliable way to zoom the view to them — only to highlight them. Real countries (blue-to-cyan shapes) can be zoomed to directly.</p>\n</div>\n</div>"
+  ],
+  [
+   "browse",
+   "<div class=\"wm-old\"><div class=\"section-head\">\n<div>\n<span class=\"tag\">Browse</span>\n<h2>By continent</h2>\n</div>\n<p>Click a continent to filter the list below.</p>\n</div>\n<div class=\"continent-boxes\" id=\"continent-boxes\">\n<!-- filled by script.js from data.js -->\n</div>\n<div class=\"search-row\">\n<input aria-label=\"Search the map by name or region\" class=\"search-input\" id=\"map-search\" placeholder=\"Search by name or region…\" type=\"text\"/>\n</div>\n<div class=\"grid\" id=\"map-country-list\">\n<!-- filled by script.js from data.js -->\n</div>\n</div>"
+  ],
+  [
+   "faq",
+   "<div id=\"map-faq\"><div class=\"faq-list\" id=\"map-faq-list\"></div></div>"
+  ]
+ ],
+ "pre": [
+  "sports-data.js",
+  "vendor/jsvectormap-1.7.0/jsvectormap.min.js",
+  "vendor/jsvectormap-1.7.0/maps/world.js",
+  "airports-data.js",
+  "flight.js"
+ ],
+ "post": [
+  "astral.js"
+ ],
+ "css": [
+  "vendor/jsvectormap-1.7.0/jsvectormap.min.css",
+  "map-grid-t25.css",
+  "atlas-room.css"
+ ],
+ "find": "Try tropic, ocean, Europe, north or zero",
+ "made": "Globe, wall map and outlines: Natural Earth, public domain, a little simplified. They show how that map draws borders, not who is right where a border is disputed. The boxes of the oceans show mean depth, about five thousand times too small.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "prime-meridians",
+   "Prime Meridians and the Grid of the Earth"
+  ],
+  [
+   "map-projections",
+   "Map Projections"
+  ],
+  [
+   "countries",
+   "195 Country Research Logs"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"map-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-atlas2.js\"></script><script defer src=\"room3d-atlas3.js",
+ "script": "map-room.js"
+}

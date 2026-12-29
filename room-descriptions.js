@@ -680,6 +680,36 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A bench with five stations and a marble, a sorter with three bins, a hanging tree, a pile of plates and a race.",
     youWill: ["Send your own sum through a real little compiler", "Race three ways to run a loop", "Find out who notices a mistake"]
   },
+  "countries.html": {
+    wing: 5, title: "195 Country Research Logs",
+    summary: "An open folio with a country cut out true to shape, a wall of 195 folios, a globe that turns to it, its neighbours and five towers.",
+    youWill: ["Find any country by name, capital, language or code", "See its outline in relief and its place on the globe", "Open its full research log"]
+  },
+  "sovereignty.html": {
+    wing: 5, title: "Sovereignty, Microstates and Recognition",
+    summary: "A round table with 249 pins, four pillars, the smallest countries with their true area, a treaty with seals and a door with two keys.",
+    youWill: ["Count countries on five different lists", "Build a state and ask two theories", "Lay the smallest countries on Singapore"]
+  },
+  "atlas-comparison-lab.html": {
+    wing: 5, title: "The Atlas Comparison Lab",
+    summary: "A table of light with two countries at one scale, bars, a pair of dividers on a coast, two peaks and two globes.",
+    youWill: ["Lay any two countries over each other", "Put their numbers side by side", "Watch a coast grow under a shorter ruler"]
+  },
+  "map-projections.html": {
+    wing: 5, title: "Map Projections",
+    summary: "A globe, a lamp and a screen, a globe cut into strips, circles that change, one country at three latitudes and three rolls of paper.",
+    youWill: ["Switch between seven maps of the world", "Push a country towards the pole", "Find the right map for your purpose"]
+  },
+  "map.html": {
+    wing: 5, title: "World Map",
+    summary: "A great tilted globe in a brass cradle, a wall map with true areas, five glowing circles, five oceans as boxes of water and plates of land.",
+    youWill: ["Turn globe and wall map to any country", "Walk along a circle of latitude", "Dig through the middle of the Earth"]
+  },
+  "prime-meridians.html": {
+    wing: 5, title: "Prime Meridians and the Grid of the Earth",
+    summary: "A telescope over a line of brass with a red one beside it, an Earth that is not round, six old zeros, a grid and two shapes that do not fit.",
+    youWill: ["Count longitude from six old zero lines", "Walk 102 metres to the zero of today", "Flatten the Earth until you see it"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",
@@ -692,11 +722,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
 
   // (wing numbers follow scripts/campus_map.py)
-  "map.html": {
-    wing: 5, title: "Astral View · Earth, Solar System & Galaxy",
-    summary: "Three-dimensional Earth and orbital models powered by the shared celestial catalogue — switch between globe, solar system and Milky Way schematic.",
-    youWill: ["Spin and explore interactive Earth", "Trace planetary orbits", "Open an illustrative Milky Way view"]
-  },
   "milky-way.html": {
     wing: 1, title: "The Milky Way",
     summary: "A model of our galaxy hangs over a slate basin. Its spiral arms follow a 2019 survey, and its 157 star clusters stand where the catalogue puts them.",
@@ -845,16 +870,6 @@ window.LLL_ROOM_DESCRIPTIONS = {
   },
 
   // (wing numbers follow scripts/campus_map.py)
-  "countries.html": {
-    wing: 5, title: "Countries & Cultures",
-    summary: "Country dossiers with capitals, regions and cultural entry points — the front door to the atlas.",
-    youWill: ["Open country field notes", "Jump to comparison lab", "Follow alliances and journeys"]
-  },
-  "atlas-comparison-lab.html": {
-    wing: 5, title: "Atlas Comparison Lab",
-    summary: "Place two countries side by side on capital, continent, land area, population and GDP-style chapters where figures are archived.",
-    youWill: ["Pick two countries", "Read metric-by-metric comparison", "Save pairs when the lab supports it"]
-  },
   "animals.html": {
     wing: 3, title: "Animals",
     summary: "Species log with field-note cards — names, habitats and exhibit photographs where the photo register has them.",

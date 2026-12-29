@@ -1,0 +1,49 @@
+{
+ "p": "mp",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Map Projections",
+ "desc": "No flat map of the Earth can be right everywhere. Switch between seven, watch true circles swell and lean, push a country towards the pole and find the map for your purpose.",
+ "lede": "Peel an orange and press the skin flat. Now you know the trouble with maps.",
+ "sections": [
+  [
+   "push",
+   "Push it north",
+   "The same country grows without gaining a single field.",
+   "The moved country is drawn from its true size in kilometres."
+  ],
+  [
+   "wrong",
+   "What is wrong where",
+   "Seven maps, four numbers.",
+   ""
+  ],
+  [
+   "choose",
+   "Which map for what?",
+   "Five purposes.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try sailor, area, phone, circle or 1569",
+ "made": "All seven maps are worked out in your browser from the formulas of their makers and the coastlines of Natural Earth.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "atlas-comparison-lab",
+   "The Atlas Comparison Lab"
+  ],
+  [
+   "map",
+   "World Map"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"projection-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-atlas2.js",
+ "script": "projection-room.js"
+}

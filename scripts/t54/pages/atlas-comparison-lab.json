@@ -1,0 +1,64 @@
+{
+ "p": "cl",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Atlas Comparison Lab",
+ "desc": "Lay any two of 195 countries over each other at true scale, turn and drag them, put their numbers side by side, walk a pair of dividers along a coast and open the study desk with land, history, people and food.",
+ "lede": "Two countries on one table of light. Which one covers the other?",
+ "sections": [
+  [
+   "numbers",
+   "Their numbers",
+   "For the two countries on the table.",
+   "People and economic output: rounded, about 2023 to 2024."
+  ],
+  [
+   "coast",
+   "A coast that grows",
+   "Shorten the ruler and watch the length.",
+   "Measured on our simplified outline, main part only. Real coasts are longer."
+  ],
+  [
+   "study",
+   "The study desk",
+   "Statistics, land, history, people, wildlife, food and places, chapter by chapter.",
+   ""
+  ]
+ ],
+ "raw": [
+  [
+   "study",
+   "<div class=\"cl-old\"><section aria-labelledby=\"compare-heading\" class=\"wrap comparison-controls\"><h2 id=\"compare-heading\">Choose two or three Research Logs</h2><form id=\"compare-form\"><label for=\"compare-a\">First country<select id=\"compare-a\" required=\"\"></select></label><button aria-label=\"Swap selected countries\" class=\"compare-secondary\" id=\"compare-swap\" type=\"button\">⇄ Swap</button><label for=\"compare-b\">Second country<select id=\"compare-b\" required=\"\"></select></label><label for=\"compare-c\">Third country (optional)<select id=\"compare-c\"><option value=\"\">None, compare two</option></select></label><button class=\"compare-primary\" id=\"compare-go\" type=\"submit\">Open study desk ↗</button></form><div class=\"comparison-year\"><label for=\"compare-year\">World Bank statistical reference year <select id=\"compare-year\"><option value=\"2024\" selected>2024 (shared reference year)</option><option value=\"2023\">2023</option><option value=\"2022\">2022</option></select></label><p>Population and GDP are optional, internet-dependent World Bank indicators. Capital, geographic region, land area and currency come from the existing Country Research Logs when present. All figures retain their dates and sources; missing observations are never estimated.</p></div><div class=\"comparison-quick\"><button id=\"compare-surprise\" type=\"button\">✦ Surprise pairing</button><button id=\"compare-save\" type=\"button\">☆ Save this pair</button><button id=\"compare-copy\" type=\"button\">Copy comparison link</button></div><p aria-live=\"polite\" id=\"compare-status\" role=\"status\">Compare any of the 195 country entries; 124 have bundled research dossiers.</p></section><section aria-labelledby=\"study-heading\" class=\"wrap comparison-study\"><div class=\"comparison-title\"><span class=\"eyebrow\">THE STUDY DESK</span><h2 id=\"study-heading\">Look at their statistics and stories</h2></div><div aria-label=\"Comparison chapter\" class=\"comparison-tabs\" role=\"tablist\"><button aria-selected=\"true\" data-chapter=\"statistics\" role=\"tab\" type=\"button\">Country Statistics</button><button aria-selected=\"false\" data-chapter=\"land\" role=\"tab\" type=\"button\">The Land</button><button aria-selected=\"false\" data-chapter=\"history\" role=\"tab\" type=\"button\">History</button><button aria-selected=\"false\" data-chapter=\"people\" role=\"tab\" type=\"button\">People</button><button aria-selected=\"false\" data-chapter=\"wildlife\" role=\"tab\" type=\"button\">Wildlife</button><button aria-selected=\"false\" data-chapter=\"food\" role=\"tab\" type=\"button\">Food &amp; Drinks</button><button aria-selected=\"false\" data-chapter=\"places\" role=\"tab\" type=\"button\">Destinations</button></div><div aria-live=\"polite\" class=\"comparison-books\" id=\"comparison-books\"><article class=\"comparison-book\"><p>Select countries above to open the dossiers.</p></article></div><p class=\"comparison-perspective\" id=\"comparison-perspective\">Each chapter is a starting point for further learning. It does not imply that one country is better or more important than another.</p></section><section class=\"wrap comparison-saved\"><h2>Your saved comparisons</h2><p>These pairings are saved only in this browser, never uploaded.</p><div aria-live=\"polite\" class=\"comparison-saved-list\" id=\"comparison-saved-list\"></div></section></div>"
+  ]
+ ],
+ "pre": [
+  "published-field-notes.js",
+  "country-compare-data-2026.js",
+  "country-facts-snapshot.js"
+ ],
+ "post": [
+  "atlas-comparison-lab.js"
+ ],
+ "css": [
+  "atlas-room.css",
+  "atlas-comparison-lab.css"
+ ],
+ "find": "Try coast, area, money or star",
+ "made": "Outlines: Natural Earth, public domain, a little simplified and brought to the true area. Island states scattered over a wide sea show only their larger islands.",
+ "read": "29 December 2026; the tables 22 December 2026",
+ "next": [
+  [
+   "map-projections",
+   "Map Projections"
+  ],
+  [
+   "countries",
+   "195 Country Research Logs"
+  ]
+ ],
+ "data": "country-shapes-data.js\"></script><script defer src=\"atlas-data.js\"></script><script defer src=\"compare-room-data.js",
+ "scene": "room3d-atlas.js\"></script><script defer src=\"room3d-atlas2.js",
+ "script": "compare-room.js"
+}
