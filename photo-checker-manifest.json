@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T02:59:20.000Z",
+ "generatedAt": "2026-12-29T03:18:22.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 18521,
+  "required": 18543,
   "found": 0,
-  "missing": 18521,
+  "missing": 18543,
   "invalid": 0,
   "planned": 0
  },
@@ -218,6 +218,13 @@
    "total": 13,
    "found": 0,
    "missing": 13,
+   "invalid": 0,
+   "planned": 0
+  },
+  "First Aid, CPR & AED Fundamentals": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -558,6 +565,13 @@
    "planned": 0
   },
   "Pulsars, Magnetars and Neutron Stars": {
+   "total": 12,
+   "found": 0,
+   "missing": 12,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Recoil, Airway and Shock": {
    "total": 12,
    "found": 0,
    "missing": 12,
@@ -232183,6 +232197,292 @@
    "status": "missing",
    "acceptedPaths": [
     "pressroom-jacket.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-kit.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "A first aid kit (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-kit.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-kit.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-responder.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "Neighbours who come running (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-responder.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-responder.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-course.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "Take a course (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-course.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-course.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-gasp.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "Gasping is not breathing (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-gasp.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-gasp.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-hands.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "Why hands alone are enough (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-hands.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-hands.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-box.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "The talking box (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-box.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-box.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-anne.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "The face of the manikin (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-anne.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-anne.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-belt.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "The tourniquet (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-belt.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-belt.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-thrust.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "A quarrel about choking (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-thrust.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-thrust.jpg"
+   ]
+  },
+  {
+   "path": "aidroom-bodies.jpg",
+   "section": "First Aid, CPR & AED Fundamentals",
+   "subject": "Who makes the rules? (one photograph, this subject only)",
+   "exhibit": "First Aid, CPR & AED Fundamentals",
+   "folder": "(site root)",
+   "filename": "aidroom-bodies.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "aidroom-bodies.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-recoil.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "Letting go is half the work (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-recoil.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-recoil.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-own.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "The heart feeds itself in the pause (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-own.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-own.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-pump.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "Two pumps in one (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-pump.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-pump.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-beat.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "Why 100 to 120? (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-beat.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-beat.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-valve.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "A valve that did not keep its promise (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-valve.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-valve.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-tongue.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "The tongue as a plug (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-tongue.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-tongue.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-jaw.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "The jaw thrust (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-jaw.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-jaw.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-chaos.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "A heart out of step (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-chaos.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-chaos.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-reset.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "Stop, then start (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-reset.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-reset.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-two.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "There and back again (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-two.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-store.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "A dam for electricity (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-store.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-store.jpg"
+   ]
+  },
+  {
+   "path": "pulseroom-body.jpg",
+   "section": "Recoil, Airway and Shock",
+   "subject": "The body as a resistor (one photograph, this subject only)",
+   "exhibit": "Recoil, Airway and Shock",
+   "folder": "(site root)",
+   "filename": "pulseroom-body.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "pulseroom-body.jpg"
    ]
   },
   {

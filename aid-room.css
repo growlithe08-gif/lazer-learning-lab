@@ -1,0 +1,19 @@
+/* First Aid (first-aid.html) and How CPR Works (cpr-physics.html) */
+#main .fa-tap{display:block;width:100%;max-width:320px;min-height:110px;margin:.8rem 0;border-radius:22px;border:3px solid #ffd08a!important;background:#a83224!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:1.6rem;font-weight:800;touch-action:manipulation;cursor:pointer}
+#main .fa-tap:active{background:#7a2016!important;transform:scale(.98)}
+.fa-note{font-size:.9rem;opacity:.9}
+#fa-topic-q{width:100%;max-width:420px;min-height:44px;box-sizing:border-box;display:block;margin:.3rem 0 .6rem}
+#main .fa-card{background:#fbf6e8!important;border-radius:16px;padding:1rem 1.1rem;margin-top:1rem;border-left:6px solid #a83224}
+#main .fa-card,#main .fa-card *{color:#1c1508!important;-webkit-text-fill-color:#1c1508!important}
+.fa-card h3{font-size:1.6rem;margin:.1rem 0 .5rem}.fa-card h4{margin:1.1rem 0 .3rem;font-size:1.12rem}
+.fa-stamp,.fa-lab{font-weight:700;font-size:.9rem;margin:.2rem 0}
+.fa-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .6rem}
+#main .fa-card button{background:#fff!important;border:2px solid #7a5a1c!important;min-height:44px;border-radius:12px;padding:.4rem .9rem;font-weight:700;font-size:1rem;cursor:pointer}
+#main .fa-card button[aria-pressed=true],#main .fa-card button[aria-current=step]{background:#f0c860!important;border-color:#1c1508!important}
+.fa-show{margin:.6rem 0;border-radius:14px;outline-offset:4px}.fa-show canvas{width:100%;height:auto;max-width:760px;display:block;border-radius:14px;border:1px solid #c8bc98}
+.fa-cap{font-weight:700;font-size:1.12rem;min-height:3.1em;margin:.6rem 0 .3rem;max-width:760px}
+.fa-dots,.fa-ctl{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0}
+#main .fa-card .fa-dot{width:44px;padding:0;border-radius:50%}
+.fa-steps,.fa-no{padding-left:1.4rem;margin:.3rem 0}.fa-steps li,.fa-no li{margin:.35rem 0}
+#main .fa-now{background:#f4c8b8!important;border-radius:12px;padding:.7rem .9rem;margin:1rem 0}
+.fa-diff dt{font-weight:700;margin-top:.5rem}.fa-diff dd{margin:0}.fa-src{font-size:.9rem}#main .fa-card a{text-decoration:underline}

@@ -590,6 +590,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A sheet that folds itself into sixteen pages, four blocks and a proof, a fox in the gutter, a stone press and two sewn gatherings.",
     youWill: ["Fold one sheet into sixteen pages", "Keep a fox out of the gutter", "Print a picture from four blocks"]
   },
+  "first-aid.html": {
+    wing: 11, title: "First Aid, CPR & AED Fundamentals",
+    summary: "A manikin with two gauges, a talking box on the wall, an arm with a tourniquet, the signs of a stroke, cool water and a mat.",
+    youWill: ["Click through seventeen emergencies step by step", "Tap the beat of chest compressions", "Look up the number for the country you travel to"]
+  },
+  "cpr-physics.html": {
+    wing: 11, title: "Recoil, Airway and Shock",
+    summary: "A chest as a pump, two heads with a tongue, a board of lamps out of step, two curves of current and a capacitor.",
+    youWill: ["Press too fast, too slow or lean on the chest", "Tilt a head and open the throat", "Compare one push of current with two"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

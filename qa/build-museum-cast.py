@@ -87,6 +87,8 @@ R=[
  (r'^comic-panels\.html','Printer of the Four Inks','rolled sleeves, goggles and a loupe on a string','goggles','#8a3a5a','#5aa8c8','pointer'),
  (r'^childrens-books\.html','Reader Aloud','a long knitted cardigan with a pocket for every book','star','#4a7a6a','#e8a84a','pointer'),
  (r'^picture-book-press\.html','Bookbinder','leather apron, a bone folder and red thread','compass','#7a4a3a','#d8b46a','pointer'),
+ (r'^first-aid\.html','First Aid Trainer','green polo shirt, a roll of gauze on the belt and a rucksack','backpack','#2a7a5a','#e8b040','pointer'),
+ (r'^cpr-physics\.html','Physicist of Small Pressures','white coat, goggles and a pocket full of gauges','goggles','#5a6a8a','#d86a4a','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

@@ -82,6 +82,8 @@ HOOKS = {
  'comic-panels': 'What happened between these two pictures?',
  'childrens-books': 'Who read to you first?',
  'picture-book-press': 'Why is page 11 standing on its head?',
+ 'first-aid': 'Do you know the number by heart?',
+ 'cpr-physics': 'Why does letting go help?',
  'phys-hardness': 'Diamond is 10 on the Mohs scale and talc is 1, yet diamond is about four times as hard as corundum, the mineral at 9. Where do glass and steel sit?',
  'phys-lasers': 'The first laser, invented by Theodore Maiman in May 1960, was a ruby laser shining at 694.3 nm. What else can be made to lase?',
  'phys-particles': 'The top quark is more than 300,000 times as heavy as the electron. Which other particles make up everything?',

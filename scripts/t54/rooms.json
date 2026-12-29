@@ -2412,5 +2412,73 @@
   "news": [
    "Page Turns, Gutters and Colour Plates is new beside it: a sheet that folds into sixteen pages, a fox that must not fall into the fold, and four blocks that print one picture. With 15 cards and 7 people; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "first-aid",
+  "wing": 11,
+  "after": "heat-cold-float",
+  "cast": [
+   "First Aid Trainer",
+   "green polo shirt, a roll of gauze on the belt and a rucksack",
+   "backpack",
+   "#2a7a5a",
+   "#e8b040",
+   "pointer"
+  ],
+  "title": "First Aid, CPR & AED Fundamentals",
+  "data": "aid-room-data.js",
+  "script": "first-aid.js",
+  "var": "LLL_AIDROOM",
+  "slot": "aidroom",
+  "hook": "Do you know the number by heart?",
+  "sum": "A manikin with two gauges, a talking box on the wall, an arm with a tourniquet, the signs of a stroke, cool water and a mat.",
+  "will": [
+   "Click through seventeen emergencies step by step",
+   "Tap the beat of chest compressions",
+   "Look up the number for the country you travel to"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "First Aid, CPR & AED Fundamentals is new in Wing 11: seventeen emergencies with steps for adults, children and babies, 83 drawings of our own, reasons, mistakes, the edition year of each guideline and where councils differ. It follows the Singapore guidelines of 2026. Education only, not medical advice: call 995 in Singapore; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "cpr-physics",
+  "wing": 11,
+  "after": "first-aid",
+  "cast": [
+   "Physicist of Small Pressures",
+   "white coat, goggles and a pocket full of gauges",
+   "goggles",
+   "#5a6a8a",
+   "#d86a4a",
+   "pointer"
+  ],
+  "title": "Recoil, Airway and Shock",
+  "data": "pulse-room-data.js",
+  "script": "cpr-physics.js",
+  "var": "LLL_PULSEROOM",
+  "slot": "pulseroom",
+  "hook": "Why does letting go help?",
+  "sum": "A chest as a pump, two heads with a tongue, a board of lamps out of step, two curves of current and a capacitor.",
+  "will": [
+   "Press too fast, too slow or lean on the chest",
+   "Tilt a head and open the throat",
+   "Compare one push of current with two"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Recoil, Airway and Shock is new beside it: the physics behind the rules, with a chest as a pump, a tilted head and two kinds of shock. With 12 cards and 4 people. Physics only, not medical advice; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]
