@@ -1,0 +1,55 @@
+{
+ "p": "xg",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Expected Goals and Win Probability",
+ "desc": "Shoot from anywhere and see what the shot is worth, play one match a hundred times, move two chess ratings, choose between two points and three, and ask after every out in baseball: who will win?",
+ "lede": "Two shots on goal, one goal, and still unlucky?",
+ "sections": [
+  [
+   "luck",
+   "The same match, a hundred times",
+   "Many small chances or a few big ones?",
+   "Every shot is thrown on its own, like a die."
+  ],
+  [
+   "elo",
+   "Who is stronger?",
+   "Two ratings and what happens to them.",
+   "Elo’s formula with 400 points."
+  ],
+  [
+   "three",
+   "Two points or three?",
+   "A sum that changed basketball.",
+   ""
+  ],
+  [
+   "inning",
+   "And now, in baseball?",
+   "Inning, outs, runners, score.",
+   "Worked out half-inning by half-inning with one average batter for everybody. Nobody steals a base, and there are no double plays."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try penalty, luck, Elo, three or baseball",
+ "made": "Our own simple model, made for looking and understanding: distance, angle, foot or head, and opponents in the way. It is not the model of any league or firm, and not meant for betting. Click on the pitch to shoot from there.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "tables-and-brackets",
+   "Tables and Brackets"
+  ],
+  [
+   "sports-sim",
+   "The Multi-Sport Simulation Arena"
+  ]
+ ],
+ "data": "xg-room-data.js",
+ "scene": "room3d-tables.js",
+ "script": "xg-room.js"
+}

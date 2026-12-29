@@ -860,6 +860,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A clay lamp cut open, five tubes in one dish, a large flame in layers, four lamps from shell to chimney and a candle that lights itself again.",
     youWill: ["Change the wick, the height and the cold", "Look inside a flame", "Take a candle into space"]
   },
+  "smithsonian.html": {
+    wing: 5, title: "The Smithsonian",
+    summary: "A red castle with eight towers, the first aeroplane, a blue diamond, a capsule from the Moon and a bronze elephant.",
+    youWill: ["Search the catalogue by name, number or region", "See things in their true size", "Work out how long you would need for everything"]
+  },
+  "digitization.html": {
+    wing: 5, title: "Digitization",
+    summary: "A vase in a ring of cameras, a colour chart, stripes of light on a bust, a sealed scroll and three stages from points to skin.",
+    youWill: ["Place cameras round a vase", "Turn a filter until the shine is gone", "Find the gap in a life story"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

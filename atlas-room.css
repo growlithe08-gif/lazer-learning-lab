@@ -18,3 +18,5 @@
 .ma-steps{margin:.6rem 0 0;padding-left:1.6em;display:grid;gap:.5rem;font-size:1.06rem;line-height:1.5}.ma-steps li::marker{color:#d8b46a;font-weight:700}
 #ma-lands .mk-tab td{white-space:normal;min-width:8.5rem}
 .mu-sw{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}.mu-sw .lllx-chip{min-height:44px}
+.sm-list{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.4rem;max-height:26rem;overflow:auto}.sm-it{display:block;width:100%;min-height:44px;text-align:left;padding:.5rem .8rem;border:1px solid #2c3850;border-radius:12px;background:#121a2c;color:#eef1f8;font-family:inherit;font-size:1rem;font-weight:600;line-height:1.35;cursor:pointer}.sm-it span{display:block;font-size:.86rem;font-weight:400;color:#a8b2c8}.sm-it:hover{border-color:#d8b46a}.sn-gap{color:#ffd9a0}
+.bk-res{display:grid;gap:.4rem;margin:.6rem 0}.bk-m{display:flex;align-items:center;gap:.5rem}.bk-m span{flex:1;min-width:0}.bk-g{min-width:44px;min-height:44px;border:1px solid #2c3850;border-radius:10px;background:#121a2c;color:#ffe9b0;font-family:inherit;font-size:1.1rem;font-weight:700;cursor:pointer}.bk-g:hover{border-color:#d8b46a}

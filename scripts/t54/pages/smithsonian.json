@@ -1,0 +1,49 @@
+{
+ "p": "sm",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "The Smithsonian",
+ "desc": "Eighteen things from the largest group of museums in the world, to search by name, number, material or region: the first aeroplane, a blue diamond, a bronze elephant and a dog who loved mailbags. In their true size, and with their stories.",
+ "lede": "157 million things. Where do we begin?",
+ "sections": [
+  [
+   "size",
+   "As big as you?",
+   "Thirteen things in their true size.",
+   "Widths of some pieces are only roughly right."
+  ],
+  [
+   "time",
+   "Seen it all?",
+   "157 million things and one pair of eyes.",
+   ""
+  ],
+  [
+   "houses",
+   "One name, many houses",
+   "Museums, a zoo, a jungle and a telescope.",
+   "Years of founding as given in Wikidata. Some houses opened later."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try gold, dog, F1906, Egypt or bronze",
+ "made": "Numbers, makers and sizes come from Wikidata and Wikipedia. Whether you may use a picture freely is stated in the museum’s own catalogue; we do not say anything about it here.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "digitization",
+   "Digitization"
+  ],
+  [
+   "world-festivals",
+   "Festivals Around the World"
+  ]
+ ],
+ "data": "smith-room-data.js",
+ "scene": "room3d-smith.js",
+ "script": "smith-room.js"
+}

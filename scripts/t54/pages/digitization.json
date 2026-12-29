@@ -1,0 +1,49 @@
+{
+ "p": "sn",
+ "wing": [
+  5,
+  "World & Cultures: 195 Nations"
+ ],
+ "title": "Digitization",
+ "desc": "How a vase gets into a computer: how many cameras it takes, how two filters take away the shine, how many dots a picture needs, and what to do about a gap in a thing’s life story.",
+ "lede": "Click. Turn a little. Click.",
+ "sections": [
+  [
+   "shine",
+   "Away with the shine",
+   "One filter on the lamp, one on the camera.",
+   "Malus’s law: what remains goes with the square of the cosine."
+  ],
+  [
+   "dots",
+   "How many dots?",
+   "The same picture, coarse and fine.",
+   ""
+  ],
+  [
+   "story",
+   "Where have you been?",
+   "The life story of a vase. It has a gap.",
+   "This vase and its story are invented."
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try scroll, stripes, David, free or colour",
+ "made": "Seen from above. A spot counts as seen when a camera looks at it at less than 60 degrees from straight on.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "smithsonian",
+   "The Smithsonian"
+  ],
+  [
+   "cut-paper",
+   "Cut Paper"
+  ]
+ ],
+ "data": "scan-room-data.js",
+ "scene": "room3d-smith.js",
+ "script": "scan-room.js"
+}

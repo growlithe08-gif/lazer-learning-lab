@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Smithsonian is new: eighteen things from seven of its museums with their stories, a catalogue to search, their true size, and a sum about 157 million things. With 18 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Digitization is new beside it: how many cameras a vase needs, how two filters take away the shine, how many dots a picture has, and a life story with a gap. With 11 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Hanukkah has a hall now: the lamp evening by evening in the right order, Hillel’s way or Shammai’s, a game of dreidel, the dates of the next eight years, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life.",
       "Oil Lamps and Flames is new beside it: how oil climbs a wick, the four parts of a flame, a candle in space, and how high liquids climb in fine tubes. With 10 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Día de los Muertos has a hall now: an altar with two, three or seven steps, what fire, water, earth and air are for, five places, and the archive as before. With 10 cards and 2 people; models are toy-style and not 1:1 with real life.",

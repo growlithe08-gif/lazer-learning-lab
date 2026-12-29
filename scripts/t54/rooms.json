@@ -4249,5 +4249,141 @@
   "news": [
    "Oil Lamps and Flames is new beside it: how oil climbs a wick, the four parts of a flame, a candle in space, and how high liquids climb in fine tubes. With 10 cards and 1 person; models are toy-style and not 1:1 with real life."
   ]
+ },
+ {
+  "f": "smithsonian",
+  "wing": 5,
+  "after": "oil-lamps",
+  "cast": [
+   "Keeper of 157 Million Things",
+   "brick-red jacket with a huge bunch of keys and a label on every pocket",
+   "backpack",
+   "#8a4030",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "The Smithsonian",
+  "data": "smith-room-data.js",
+  "script": "smith-room.js",
+  "var": "LLL_SMITHROOM",
+  "slot": "smithroom",
+  "hook": "What would you look at first in a house with 157 million things?",
+  "sum": "A red castle with eight towers, the first aeroplane, a blue diamond, a capsule from the Moon and a bronze elephant.",
+  "will": [
+   "Search the catalogue by name, number or region",
+   "See things in their true size",
+   "Work out how long you would need for everything"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "The Smithsonian is new: eighteen things from seven of its museums with their stories, a catalogue to search, their true size, and a sum about 157 million things. With 18 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "digitization",
+  "wing": 5,
+  "after": "smithsonian",
+  "cast": [
+   "Photographer of Vases",
+   "grey overall with a camera round the neck and a card with 24 colours",
+   "goggles",
+   "#46505a",
+   "#8ad0ff",
+   "pointer"
+  ],
+  "title": "Digitization",
+  "data": "scan-room-data.js",
+  "script": "scan-room.js",
+  "var": "LLL_SCANROOM",
+  "slot": "scanroom",
+  "hook": "How does a vase get into a computer?",
+  "sum": "A vase in a ring of cameras, a colour chart, stripes of light on a bust, a sealed scroll and three stages from points to skin.",
+  "will": [
+   "Place cameras round a vase",
+   "Turn a filter until the shine is gone",
+   "Find the gap in a life story"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Digitization is new beside it: how many cameras a vase needs, how two filters take away the shine, how many dots a picture has, and a life story with a gap. With 11 cards and 1 person; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "expected-goals",
+  "wing": 6,
+  "after": "sports-sim",
+  "cast": [
+   "Counter of Chances",
+   "green tracksuit with a decimal point on the back and chalk on the knees",
+   "compass",
+   "#2e4a3a",
+   "#ffd860",
+   "pointer"
+  ],
+  "title": "Expected Goals and Win Probability",
+  "data": "xg-room-data.js",
+  "script": "xg-room.js",
+  "var": "LLL_XGROOM",
+  "slot": "xgroom",
+  "hook": "How good was that chance, really?",
+  "sum": "A lit pitch with a cone from the ball to the posts, a basket, a baseball diamond, a seesaw with two kings and a jar of marbles.",
+  "will": [
+   "Shoot from anywhere on the pitch",
+   "Play one match a hundred times",
+   "Ask who will win after every out in baseball"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Expected Goals and Win Probability is new: what a shot is worth, the same match a hundred times, chess ratings, two points or three, and baseball half-inning by half-inning. With 9 cards and 2 people; models are toy-style and not 1:1 with real life."
+  ]
+ },
+ {
+  "f": "tables-and-brackets",
+  "wing": 6,
+  "after": "glossary",
+  "cast": [
+   "Maker of Timetables",
+   "brown waistcoat with eight buttons, then four, then two, then one",
+   "compass",
+   "#4e4038",
+   "#d8b46a",
+   "pointer"
+  ],
+  "title": "Tables and Brackets",
+  "data": "bracket-room-data.js",
+  "script": "bracket-room.js",
+  "var": "LLL_BRACKETROOM",
+  "slot": "bracketroom",
+  "hook": "Same results, another winner?",
+  "sum": "A brass tree for eight, four teams on steps, chess boards in pairs, two lives and a playoff for four.",
+  "will": [
+   "Change six results and swap the rule",
+   "Compare four kinds of tournament",
+   "Make a timetable for twenty teams"
+  ],
+  "art": [
+   "lamp",
+   "case",
+   "frame",
+   "tree"
+  ],
+  "news": [
+   "Tables and Brackets is new: one group with two rules, four kinds of tournament over 2,000 tries each, the Swiss system round by round, and a timetable for any number of teams. With 10 cards; models are toy-style and not 1:1 with real life."
+  ]
  }
 ]

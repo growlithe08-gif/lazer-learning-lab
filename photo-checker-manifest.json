@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T14:02:42.000Z",
+ "generatedAt": "2026-12-29T14:12:49.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19129,
+  "required": 19158,
   "found": 0,
-  "missing": 19129,
+  "missing": 19158,
   "invalid": 0,
   "planned": 0
  },
@@ -257,6 +257,13 @@
    "planned": 0
   },
   "Cut Paper": {
+   "total": 11,
+   "found": 0,
+   "missing": 11,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Digitization": {
    "total": 11,
    "found": 0,
    "missing": 11,
@@ -1086,6 +1093,13 @@
    "total": 8,
    "found": 0,
    "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "The Smithsonian": {
+   "total": 18,
+   "found": 0,
+   "missing": 18,
    "invalid": 0,
    "planned": 0
   },
@@ -240465,6 +240479,383 @@
    "status": "missing",
    "acceptedPaths": [
     "flameroom-cold.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-flyer.jpg",
+   "section": "The Smithsonian",
+   "subject": "Wright Flyer (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-flyer.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-flyer.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-columbia.jpg",
+   "section": "The Smithsonian",
+   "subject": "Columbia (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-columbia.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-columbia.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-hope.jpg",
+   "section": "The Smithsonian",
+   "subject": "Hope Diamond (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-hope.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-hope.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-pedro.jpg",
+   "section": "The Smithsonian",
+   "subject": "Dom Pedro (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-pedro.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-pedro.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-bombay.jpg",
+   "section": "The Smithsonian",
+   "subject": "Star of Bombay (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-bombay.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-bombay.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-tuxtla.jpg",
+   "section": "The Smithsonian",
+   "subject": "Tuxtla Statuette (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-tuxtla.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-tuxtla.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-martha.jpg",
+   "section": "The Smithsonian",
+   "subject": "Martha (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-martha.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-martha.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-elephant.jpg",
+   "section": "The Smithsonian",
+   "subject": "Elephant ewer (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-elephant.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-elephant.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-codex.jpg",
+   "section": "The Smithsonian",
+   "subject": "Codex Washingtonianus (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-codex.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-codex.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-jahangir.jpg",
+   "section": "The Smithsonian",
+   "subject": "Jahangir Preferring a Sufi Shaikh to Kings (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-jahangir.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-jahangir.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-waves.jpg",
+   "section": "The Smithsonian",
+   "subject": "Waves at Matsushima (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-waves.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-waves.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-peacock.jpg",
+   "section": "The Smithsonian",
+   "subject": "The Peacock Room (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-peacock.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-peacock.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-cleopatra.jpg",
+   "section": "The Smithsonian",
+   "subject": "The Death of Cleopatra (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-cleopatra.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-cleopatra.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-banner.jpg",
+   "section": "The Smithsonian",
+   "subject": "Star-Spangled Banner (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-banner.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-banner.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-bull.jpg",
+   "section": "The Smithsonian",
+   "subject": "John Bull (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-bull.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-bull.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-cher.jpg",
+   "section": "The Smithsonian",
+   "subject": "Cher Ami (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-cher.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-cher.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-owney.jpg",
+   "section": "The Smithsonian",
+   "subject": "Owney (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-owney.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-owney.jpg"
+   ]
+  },
+  {
+   "path": "smithroom-benin.jpg",
+   "section": "The Smithsonian",
+   "subject": "Heads and plates from Benin (one photograph, this subject only)",
+   "exhibit": "The Smithsonian",
+   "folder": "(site root)",
+   "filename": "smithroom-benin.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "smithroom-benin.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-round.jpg",
+   "section": "Digitization",
+   "subject": "Once round, please (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-round.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-round.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-stripe.jpg",
+   "section": "Digitization",
+   "subject": "Stripes give it away (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-stripe.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-stripe.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-glare.jpg",
+   "section": "Digitization",
+   "subject": "Away with the shine (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-glare.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-glare.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-patch.jpg",
+   "section": "Digitization",
+   "subject": "24 little squares (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-patch.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-patch.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-scroll.jpg",
+   "section": "Digitization",
+   "subject": "Read without being opened (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-scroll.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-scroll.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-david.jpg",
+   "section": "Digitization",
+   "subject": "Two thousand million triangles (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-david.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-david.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-baby.jpg",
+   "section": "Digitization",
+   "subject": "The first picture in a computer (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-baby.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-baby.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-free.jpg",
+   "section": "Digitization",
+   "subject": "Take it, it is yours (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-free.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-free.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-words.jpg",
+   "section": "Digitization",
+   "subject": "So that museums understand one another (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-words.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-words.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-whose.jpg",
+   "section": "Digitization",
+   "subject": "How did you get here? (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-whose.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-whose.jpg"
+   ]
+  },
+  {
+   "path": "scanroom-copy.jpg",
+   "section": "Digitization",
+   "subject": "A copy saves nothing (one photograph, this subject only)",
+   "exhibit": "Digitization",
+   "folder": "(site root)",
+   "filename": "scanroom-copy.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "scanroom-copy.jpg"
    ]
   },
   {

@@ -1,0 +1,49 @@
+{
+ "p": "bk",
+ "wing": [
+  6,
+  "Sports & Champions"
+ ],
+ "title": "Tables and Brackets",
+ "desc": "Change six results and see how the winner depends on the rule, compare four kinds of tournament over 2,000 tries each, play a Swiss-system tournament round by round, and make a timetable for any number of teams.",
+ "lede": "Same results, another winner. How can that be?",
+ "sections": [
+  [
+   "fair",
+   "Which way is fairest?",
+   "Eight players, four kinds of tournament.",
+   "Worked out in your browser by chance, so the figures change a little every time."
+  ],
+  [
+   "rounds",
+   "The Swiss system",
+   "Eight friends, five rounds, nobody goes home.",
+   "The results are thrown by chance."
+  ],
+  [
+   "plan",
+   "A timetable",
+   "Everybody against everybody, once.",
+   ""
+  ]
+ ],
+ "css": [
+  "atlas-room.css"
+ ],
+ "find": "Try rugby, penalties, chess, seven or circle",
+ "made": "Four invented teams. Head to head counts only the matches among the teams that are level.",
+ "read": "29 December 2026",
+ "next": [
+  [
+   "expected-goals",
+   "Expected Goals and Win Probability"
+  ],
+  [
+   "glossary",
+   "Cross-Sport Glossary"
+  ]
+ ],
+ "data": "bracket-room-data.js",
+ "scene": "room3d-tables.js",
+ "script": "bracket-room.js"
+}
