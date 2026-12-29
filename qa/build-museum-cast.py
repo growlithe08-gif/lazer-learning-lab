@@ -143,6 +143,8 @@ R=[
  (r'^oil-lamps\.html','Tender of the Lamps','sooty apron with a wick behind the ear and a small clay lamp on the belt','goggles','#5a4636','#ffb040','pointer'),
  (r'^smithsonian\.html','Keeper of 157 Million Things','brick-red jacket with a huge bunch of keys and a label on every pocket','backpack','#8a4030','#d8b46a','pointer'),
  (r'^digitization\.html','Photographer of Vases','grey overall with a camera round the neck and a card with 24 colours','goggles','#46505a','#8ad0ff','pointer'),
+ (r'^expected-goals\.html','Counter of Chances','green tracksuit with a decimal point on the back and chalk on the knees','compass','#2e4a3a','#ffd860','pointer'),
+ (r'^tables-and-brackets\.html','Maker of Timetables','brown waistcoat with eight buttons, then four, then two, then one','compass','#4e4038','#d8b46a','pointer'),
  (r'periodic|allotropes|failed-experiments|anatomy|fact-or-fiction','Quantum Physicist','lab coat, goggles and prism','goggles','#eef2f7','#4a90d9','flask'),
  (r'innovation|interdisciplinary|global-companies|economic','Workshop Inventor','leather apron, goggles and blueprint','goggles','#6b4a2b','#c9c9c9','blueprint'),
  (r'nobel','Laureate Host','white-tie evening wear and medal ribbon','none','#15151c','#d4af37','medal'),

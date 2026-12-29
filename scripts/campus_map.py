@@ -174,7 +174,7 @@ ROOMS = {
     3: 'animals wildlife-institute animal-locomotion animals-az animal-camouflage animal animal-senses fossils how-fossils-form lost-worlds mass-extinctions wild-fastest-animals drag-streamlines wild-heaviest-land-mammals square-cube-law wild-largest-birds bird-flight-bones wild-largest-fish fish-buoyancy',
     4: 'innovation patents-priority fact-or-fiction sources-hoaxes interdisciplinary-lab feedback-emergence arcade-classics crt-sprites tech-transistors chip-lithography tech-game-consoles console-media tech-video-games game-engines tech-best-selling-phones phone-networks tech-largest-companies undersea-cables tech-programming-languages compilers',
     5: 'countries sovereignty atlas-comparison-lab map-projections map prime-meridians global-breadth sampling-bias research-log citation-trails research-desk field-notes-challenge testing-effect world-land-borders enclaves world-capitals planned-capitals world-elevation-extremes measuring-heights world-time-zones solar-time world-festivals calendars world-religions sacred-space halloween turning-points lunar-new-year cycle-of-sixty mid-autumn-festival harvest-moon holi plant-colours obon lanterns-and-water dia-de-los-muertos cut-paper hanukkah oil-lamps smithsonian digitization',
-    6: ('sports-sim glossary venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
+    6: ('sports-sim expected-goals glossary tables-and-brackets venues-atlas olympics fifa-world-cup premier-league la-liga serie-a bundesliga ligue-1 efl nba mlb nfl nhl '
         'tennis cricket boxing-championship wrestling ufc athlete-registry field-hockey champions-league europa-league conference-league '
         'copa-libertadores afc-champions-league caf-champions-league euro copa-america afcon asian-cup wnba euroleague chess continental-hall referee-room sightlines'),
     7: 'people in-memoriam makers-and-moments-2026 makers moments makers-and-moments-week accessibility-lab people-oldest-verified people-apollo-astronauts people-time-person',
@@ -212,7 +212,7 @@ NAV_NAMES = {'gallery.html': 'Masterworks Gallery',   # short door names, where 
              'soundtracks.html': 'Soundtrack Listening Room', 'destinations.html': 'Destinations Atlas'}
 # Wing 06 room list grouped by sport (every Wing 06 room appears in exactly one group).
 GROUPS = {6: [
-    ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall referee-room sightlines'),
+    ('Across sports', 'sports-sim glossary venues-atlas athlete-registry continental-hall referee-room sightlines expected-goals tables-and-brackets'),
     ('Olympics', 'olympics'),
     ('Football: clubs', 'premier-league la-liga serie-a bundesliga ligue-1 efl champions-league europa-league conference-league copa-libertadores afc-champions-league caf-champions-league'),
     ('Football: national teams', 'fifa-world-cup euro copa-america afcon asian-cup'),

@@ -3631,6 +3631,8 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "Expected Goals and Win Probability is new: what a shot is worth, the same match a hundred times, chess ratings, two points or three, and baseball half-inning by half-inning. With 9 cards and 2 people; models are toy-style and not 1:1 with real life.",
+      "Tables and Brackets is new: one group with two rules, four kinds of tournament over 2,000 tries each, the Swiss system round by round, and a timetable for any number of teams. With 10 cards; models are toy-style and not 1:1 with real life.",
       "The Smithsonian is new: eighteen things from seven of its museums with their stories, a catalogue to search, their true size, and a sum about 157 million things. With 18 cards and 2 people; models are toy-style and not 1:1 with real life.",
       "Digitization is new beside it: how many cameras a vase needs, how two filters take away the shine, how many dots a picture has, and a life story with a gap. With 11 cards and 1 person; models are toy-style and not 1:1 with real life.",
       "Hanukkah has a hall now: the lamp evening by evening in the right order, Hillel’s way or Shammai’s, a game of dreidel, the dates of the next eight years, and the archive as before. With 10 cards; models are toy-style and not 1:1 with real life.",

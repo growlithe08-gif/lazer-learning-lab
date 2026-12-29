@@ -870,6 +870,16 @@ window.LLL_ROOM_DESCRIPTIONS = {
     summary: "A vase in a ring of cameras, a colour chart, stripes of light on a bust, a sealed scroll and three stages from points to skin.",
     youWill: ["Place cameras round a vase", "Turn a filter until the shine is gone", "Find the gap in a life story"]
   },
+  "expected-goals.html": {
+    wing: 6, title: "Expected Goals and Win Probability",
+    summary: "A lit pitch with a cone from the ball to the posts, a basket, a baseball diamond, a seesaw with two kings and a jar of marbles.",
+    youWill: ["Shoot from anywhere on the pitch", "Play one match a hundred times", "Ask who will win after every out in baseball"]
+  },
+  "tables-and-brackets.html": {
+    wing: 6, title: "Tables and Brackets",
+    summary: "A brass tree for eight, four teams on steps, chess boards in pairs, two lives and a playoff for four.",
+    youWill: ["Change six results and swap the rule", "Compare four kinds of tournament", "Make a timetable for twenty teams"]
+  },
   "failed-experiments.html": {
     wing: 2, title: "Failed Experiments and Null Results",
     summary: "A stone floats in mercury in the middle of the hall. Round it stand rays that did not exist, dirty water, a loose cable and a drawer of results nobody printed.",

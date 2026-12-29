@@ -1,12 +1,12 @@
 {
  "schemaVersion": 2,
  "sourceRelease": "qa/build-photo-manifest.py",
- "generatedAt": "2026-12-29T14:12:49.000Z",
+ "generatedAt": "2026-12-29T14:22:19.000Z",
  "method": "Local scan of exact file paths (qa/build-photo-manifest.py); a path counts as Found only if a JPEG with a valid start marker is on disk.",
  "counts": {
-  "required": 19158,
+  "required": 19177,
   "found": 0,
-  "missing": 19158,
+  "missing": 19177,
   "invalid": 0,
   "planned": 0
  },
@@ -316,6 +316,13 @@
    "total": 8,
    "found": 0,
    "missing": 8,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Expected Goals and Win Probability": {
+   "total": 9,
+   "found": 0,
+   "missing": 9,
    "invalid": 0,
    "planned": 0
   },
@@ -960,6 +967,13 @@
    "total": 18,
    "found": 0,
    "missing": 18,
+   "invalid": 0,
+   "planned": 0
+  },
+  "Tables and Brackets": {
+   "total": 10,
+   "found": 0,
+   "missing": 10,
    "invalid": 0,
    "planned": 0
   },
@@ -240856,6 +240870,253 @@
    "status": "missing",
    "acceptedPaths": [
     "scanroom-copy.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-what.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "What is a shot worth? (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-what.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-what.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-five.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "What matters (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-five.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-five.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-one.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "One match proves nothing (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-one.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-one.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-other.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "Two sums, two answers (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-other.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-other.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-elo.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "The professor and chess (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-elo.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-elo.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-four.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "400 points better (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-four.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-four.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-three.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "The line that changed a game (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-three.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-three.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-saber.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "Counting baseball (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-saber.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-saber.jpg"
+   ]
+  },
+  {
+   "path": "xgroom-win.jpg",
+   "section": "Expected Goals and Win Probability",
+   "subject": "And now? (one photograph, this subject only)",
+   "exhibit": "Expected Goals and Win Probability",
+   "folder": "(site root)",
+   "filename": "xgroom-win.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "xgroom-win.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-win3.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Three points, not two (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-win3.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-win3.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-diff.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Take away or divide? (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-diff.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-diff.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-rugby.jpg",
+   "section": "Tables and Brackets",
+   "subject": "A point for losing (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-rugby.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-rugby.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-triad.jpg",
+   "section": "Tables and Brackets",
+   "subject": "A beats B beats C beats A (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-triad.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-triad.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-all.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Everybody against everybody (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-all.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-all.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-ko.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Lose and go home (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-ko.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-ko.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-two.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Two lives (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-two.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-two.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-swiss.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Like against like (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-swiss.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-swiss.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-page.jpg",
+   "section": "Tables and Brackets",
+   "subject": "An advantage for the best (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-page.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-page.jpg"
+   ]
+  },
+  {
+   "path": "bracketroom-pens.jpg",
+   "section": "Tables and Brackets",
+   "subject": "Better than drawing lots (one photograph, this subject only)",
+   "exhibit": "Tables and Brackets",
+   "folder": "(site root)",
+   "filename": "bracketroom-pens.jpg",
+   "wiring": "wired",
+   "status": "missing",
+   "acceptedPaths": [
+    "bracketroom-pens.jpg"
    ]
   },
   {
