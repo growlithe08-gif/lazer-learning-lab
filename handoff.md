@@ -16,6 +16,8 @@ A museum website for students and families that feels made by a professional stu
 ## Where we are now
 **PAUSED by the user on 30 December 2026** because the weekly limit is close. Do not go on until the user says so. Everything up to T99 is committed and pushed; no follow-up is scheduled.
 
+**New briefs for after the weekly reset** are saved word for word in `qa/briefs/2026-12-30-after-weekly-reset-briefs.md` (not started; the user said "dont have to do it now"). In the order received: (1) finish the sweep, In Memoriam and its companion; (2) Campus Walk with college architecture; (3) nothing may float in any 3D room; (4) flat rooms become walkable; (5) all remaining briefs, a preview card before a room opens, short labels, update check with currency converter and rankings, photo staging; (6) lighter pages, starting with `f1.html`; (7) exam questions for all 21 wings; (8) one visual pass over all wings.
+
 **When the work goes on, do this first:**
 1. **Run the full page sweep.** It has not finished since T97 (428 pages, 0 problems). T98 (seven sports) and T99 (People Registry, Lost Days) passed only their own checks: page checks, walking, touch and labels at 375 px. The cloud machine sleeps between replies and stops the sweep, so wait for it within the same reply.
 2. **In Memoriam (Wing 07, Room 02)** has only been researched; nothing of it is in the repository. Keep the garden scene and the user's 54 chosen people (`in-memoriam-data.js`; the page still says 47). They come almost only from film, television and music, while the brief asks for a balance of fields and continents. The idea: a second list of people from 2026 taken from Wikidata, with exact dates, plus filters for month, field and region.
