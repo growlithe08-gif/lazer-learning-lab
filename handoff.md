@@ -9,11 +9,18 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T62.zip` or later (28 Dec 2026). `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T99.zip` (30 Dec 2026). `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
+**PAUSED by the user on 30 December 2026** because the weekly limit is close. Do not go on until the user says so. Everything up to T99 is committed and pushed; no follow-up is scheduled.
+
+**When the work goes on, do this first:**
+1. **Run the full page sweep.** It has not finished since T97 (428 pages, 0 problems). T98 (seven sports) and T99 (People Registry, Lost Days) passed only their own checks: page checks, walking, touch and labels at 375 px. The cloud machine sleeps between replies and stops the sweep, so wait for it within the same reply.
+2. **In Memoriam (Wing 07, Room 02)** has only been researched; nothing of it is in the repository. Keep the garden scene and the user's 54 chosen people (`in-memoriam-data.js`; the page still says 47). They come almost only from film, television and music, while the brief asks for a balance of fields and continents. The idea: a second list of people from 2026 taken from Wikidata, with exact dates, plus filters for month, field and region.
+3. **Its companion about obituaries:** the reading of sources was cut off by the usage limit, and nothing was reported. Start it again.
+
 **Finished in this batch (T99):** Wing 07, Room 01: a hall for the People Registry, and the new companion room Lost Days about old and new calendars and very great ages. **Next in the queue:** Wing 07, Room 02: In Memoriam with its companion about obituaries, then Makers and Moments, Makers, Moments, the weekly page, the Accessibility Lab, Mythical Creatures, Folklore, Languages.
 
 | Batch | What is done |
