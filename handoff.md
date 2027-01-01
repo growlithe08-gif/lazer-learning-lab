@@ -9,12 +9,14 @@ A museum website for students and families that feels made by a professional stu
 | What | Where |
 |---|---|
 | Project | GitHub `growlithe08-gif/lazer-learning-lab`, branch `main` (GitHub reports it as **public**; only the owner can change that); in a cloud session `/home/user/lazer-learning-lab` |
-| Newest zip | `lazer-learning-lab-T99.zip` (30 Dec 2026). `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
+| Newest zip | `lazer-learning-lab-T100.zip` (1 Jan 2027). `dist/` is not in git: rebuild with `python3 qa/tools/mkzip.py <tag>` |
 | Curators' `.jpg` photos | Only on the user's computer |
 | Old copy, do not use | `/home/user/lazer` |
 
 ## Where we are now
 **PAUSED by the user on 30 December 2026** because the weekly limit is close. Do not go on until the user says so. Everything up to T99 is committed and pushed; no follow-up is scheduled.
+
+**T100, 1 January 2027 (done during the pause at the user's request): photo slots.** Rule of the user: a `.jpg` slot only for prominent things one can find on the internet (food, drinks, known people, paintings, sights, logos, scenes from musicals, posters, flags, inventions, chemicals, animals), never for ideas, rules or stories. It stands in `qa/photo-slot-rules.json`; a new room gets no slots until it is listed there. 2,162 slots of automatic room cards are gone (their drawn pictures stay), 539 are new: every mythology figure (`myth-….jpg`, the page always asked for them), all 78 Formula 1 circuits, and the athlete cards of chess, cycling and motorcycle racing (`qa/athlete-slots.json`). The folder check no longer flags `flags/`. No file name has been changed or removed since 25 December. Brief 23 asks for `assets/myth/<slug>.jpg`, but the names `myth-<slug>.jpg` in the top folder already exist: keep them, or the user's photos stop working. **Open:** some food photos of the user are still flagged; probably older names (`country-xx-food-….jpg`, retired before 25 December). Waiting for examples. Checked: folder check with sample files at 1280 and 375 px, labels on eight pages; no full sweep.
 
 **New briefs for after the weekly reset** are saved word for word in `qa/briefs/2026-12-30-after-weekly-reset-briefs.md` (not started; the user said "dont have to do it now"). In the order received: (1) finish the sweep, In Memoriam and its companion; (2) Campus Walk with college architecture; (3) nothing may float in any 3D room; (4) flat rooms become walkable; (5) all remaining briefs, a preview card before a room opens, short labels, update check with currency converter and rankings, photo staging; (6) lighter pages, starting with `f1.html`; (7) exam questions for all 21 wings; (8) one visual pass over all wings.
 

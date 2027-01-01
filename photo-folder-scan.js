@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var host = document.getElementById('folder-scan'); if (!host) return;
-  var IMG = /\.(jpe?g|png|webp)$/i, PER = 40, SKIP = /(^|\/)(\.git|node_modules|dist|staging-photos)\//, OWN = /^(assets|images|favicon|icons)\//;
+  var IMG = /\.(jpe?g|png|webp)$/i, PER = 40, SKIP = /(^|\/)(\.git|node_modules|dist|staging-photos)\//, OWN = /^(assets|images|favicon|icons|flags)\//;
   var by = null, slots = [], R = null, tab = 'unused', page = 0, term = '', urls = [], own = 0, skipped = 0, name = '', stems = null;
   var TABS = [['all', 'All files'], ['unused', 'Not used by any page'], ['case', 'Wrong case or ending'], ['missing', 'Missing'], ['matched', 'Matched']];
   var el = function (t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }, fmt = function (n) { return Number(n).toLocaleString('en'); }, $ = function (i) { return document.getElementById(i); };

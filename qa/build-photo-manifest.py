@@ -116,6 +116,26 @@ for _p in json.loads(subprocess.check_output(['node','-e',_jt])):   # Tennis: on
     _nm,_tour,_cty=_p[0],_p[1],_p[2]; _slug=re.sub(r'^-|-$','',re.sub(r'[^a-z0-9]+','-',__import__('unicodedata').normalize('NFKD',_nm).encode('ascii','ignore').decode().lower()))
     _gs=sum(x for x in _p[3:7] if isinstance(x,int))
     add('tennis-%s.jpg'%_slug,'Athlete portraits — Tennis',_nm+' ('+_cty+', '+('ATP' if str(_tour).lower().startswith(('m','a')) else 'WTA')+'): head-and-shoulders portrait, ideally with a transparent or plain background; shown uncropped (contain). %d Grand Slam singles titles on the profile card.'%_gs,'Wing 06 · Tennis athlete profile card')
+# Only things one can really look up get a slot (qa/photo-slot-rules.json, rule of 1 January 2027); idea cards keep their drawn picture
+_RU=json.load(open('qa/photo-slot-rules.json',encoding='utf8'))
+def _findable(r):
+    if not re.search(r'\((one [^()]*only|one portrait or emblem[^()]*)\)\s*$',r['subject']) and not r.get('auto'): return True
+    g,_,i=os.path.basename(r['path'])[:-4].partition('-'); k=_RU['keep'].get(g); r['auto']=1
+    if k is None: return False
+    L=k.split(); ok=k=='all' or (('-'+i not in L) if L[0].startswith('-') else i in L)
+    if ok: r['subject']=_RU['names'].get(g+'-'+i) or re.sub(r'\s*\(one [^()]*\)\s*$','',r['subject'])
+    return ok
+rows=[r for r in rows if _findable(r)]
+# slots the pages have always asked for, but this list did not know: every mythology figure, every Formula One circuit, athletes with a card of their own
+_mt=json.loads(subprocess.check_output(['node','-e',"global.window={};require('./mythology-archive-data.js');console.log(JSON.stringify(window.LLL_MYTH_ARCHIVE.filter(x=>x.file).map(x=>[x.file,x.n,x.t])))"]))
+_hv={os.path.basename(r['path']) for r in rows}
+for _f,_n,_t in _mt:
+    if _f not in _hv: add(_f,'Mythology',_n+' ('+_t.replace('-',' ').title()+'): a statue, painting or old illustration','Mythology & Legends Archive'); _hv.add(_f)
+_ci=json.loads(subprocess.check_output(['node','-e',"const vm=require('vm'),c={window:{},console};vm.createContext(c);vm.runInContext(require('fs').readFileSync('sports-data.js','utf8')+';this.J=JSON.stringify(F1_DATA.circuits.map(x=>[x.id,x.fullName||x.name]))',c);console.log(c.J)"]))
+for _id,_n in _ci:
+    if 'circuit-%s.jpg'%_id not in _hv: add('circuit-%s.jpg'%_id,'Sports',_n+' (racing circuit)','Formula 1 circuits'); _hv.add('circuit-%s.jpg'%_id)
+for _f,_n,_sp in json.load(open('qa/athlete-slots.json',encoding='utf8')):
+    if _f not in _hv: add(_f,'Athlete portraits — '+_sp,_n+': portrait','Athlete card'); _hv.add(_f)
 _once={}   # one row per path: this script starts from its own last output, so slots added again above (wonders, airline tails) piled up on every rebuild
 for r in rows: _once[r['path']]=r   # the newest row wins
 rows=list(_once.values())

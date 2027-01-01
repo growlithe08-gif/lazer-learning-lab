@@ -3631,6 +3631,7 @@ const PATCH_NOTES = [
   {
     week: "Week of December 30, 2026",
     changes: [
+      "The Photo Checker now asks only for things one can really find: food, people, animals, sights, logos, posters, inventions, chemicals and the like. About 2,160 places for ideas and stories are gone. Every mythology figure, every Formula 1 circuit and the champions of chess, cycling and motorcycle racing are in the list now, and flags are no longer flagged.",
       "The People Registry has a hall now: who was alive in which year, why so many people come from films, and who lies in two drawers. The registry has stayed. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
       "Lost Days is new: how an old date becomes a new one, which countries left out ten days or more, and how a very great age is checked. With 8 cards and 3 people; models are toy-style and not 1:1 with real life.",
       "The Simulation Arena has seven more sports on its big table: ice hockey, American football, baseball, boxing, mixed martial arts, professional wrestling and road cycling. Go through moves and rules step by step, then kick a field goal, steal a base or sprint for the finish. Five quick games stay at the end of the list. Results are toy values, not real results, forecasts or betting advice; models are toy-style and not 1:1 with real life.",
